@@ -10,6 +10,8 @@ import { validateBackdrops, type SceneBackdrop, type SceneRef } from "./scenes";
 import { attachArticleAudio } from "./article-audio";
 import decryptageData from "@/content/decryptages.json";
 import todayData from "@/content/aujourdhui.json";
+import coverHintData from "@/content/cover-hints.json";
+import { validateCoverHint, type CoverHint } from "./covers";
 import { validateDecryptage, type Decryptage } from "./decryptage";
 import type { TodayConfig } from "./today";
 
@@ -174,9 +176,29 @@ function attachDecryptages(list: VerifiedPublication[]): VerifiedPublication[] {
   return result;
 }
 
-export const verifiedPublications: VerifiedPublication[] = attachDecryptages(attachArticleAudio(resolveScenes(
+/**
+ * Repères et comparaisons des couvertures (content/cover-hints.json, #139). Une entrée dont une valeur
+ * n'est plus écrite dans le texte approuvé (article corrigé, par exemple) est ignorée avec un avertissement :
+ * la publication garde sa couverture habituelle. Le contrôle tests/covers.test.mjs signale l'écart.
+ */
+function attachCoverHints(list: VerifiedPublication[]): VerifiedPublication[] {
+  if (testFile) return list;
+  const hints = coverHintData as Record<string, CoverHint>;
+  return list.map((p) => {
+    const hint = hints[p.slug];
+    if (!hint) return p;
+    const errors = validateCoverHint(p, hint);
+    if (errors.length) {
+      console.warn("Couverture ignorée : " + errors.join(" ; "));
+      return p;
+    }
+    return { ...p, cover: { ...p.cover, ...hint } };
+  });
+}
+
+export const verifiedPublications: VerifiedPublication[] = attachCoverHints(attachDecryptages(attachArticleAudio(resolveScenes(
   checkDataCards(attachEditorialPhotos(testFile ? loadTestFixtures(testFile).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)) : publishedArticles)),
-)));
+))));
 
 /**
  * Configuration de l'édition « Aujourd'hui ». Le site de test (publications inventées) n'a

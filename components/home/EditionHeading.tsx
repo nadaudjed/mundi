@@ -25,8 +25,8 @@ export function EditionHeading({ state, title, date, builtFor, selectionDate }: 
         {date && <span className="ml-2 font-normal tracking-normal text-muted normal-case" data-testid="home-edition-date">{date}</span>}
       </p>
       {passed && state === "a-jour" && selectionDate && (
-        <p className="mt-3 max-w-2xl border-l-2 border-accent pl-3 text-[0.85rem] leading-relaxed text-ink" data-testid="home-edition-notice" data-state="jour-passe">
-          Sélection de la rédaction du {formatDate(selectionDate)}. La prochaine édition arrive.
+        <p className="mt-1 text-[0.75rem] leading-snug text-muted" data-testid="home-edition-notice" data-state="jour-passe">
+          Sélection de la rédaction du {formatDate(selectionDate)} · la prochaine édition arrive
         </p>
       )}
     </>

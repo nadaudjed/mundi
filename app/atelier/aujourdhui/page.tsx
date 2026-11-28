@@ -68,7 +68,7 @@ export default function TodayStudioPage() {
             {review.map(({ pick, rank, p, d, sensitive, toReview }) => (
               <li key={p.slug} className={`border p-4 ${sensitive ? "border-accent" : "border-rule"}`} data-testid="today-review-item" data-sensitive={sensitive ? "true" : "false"}>
                 <p className="text-meta text-muted">
-                  Position {rank + 1} · {getTopic(p.topic)?.name} · {pick.reason === "selection" ? "choisi par la rédaction" : pick.reason === "actualite" ? "actualité la plus récente (repli)" : "sélection de secours"}
+                  Position {rank + 1} · {getTopic(p.topic)?.name} · {pick.reason === "selection" ? "choisi par la rédaction" : pick.reason === "actualite" ? "actualité la plus récente (repli)" : pick.reason === "recit" ? "récit ou concept (repli)" : pick.reason === "decouverte" ? "découverte d'une autre rubrique (repli)" : "sélection de secours"}
                 </p>
                 <p className="mt-1 font-semibold text-ink">
                   <Link href={publicationPath(p.slug)} className="underline underline-offset-2">{d?.shortTitle ?? p.title}</Link>

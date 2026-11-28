@@ -1,0 +1,13 @@
+{
+  "dette-s-p-garde-la-note-a-de-la-france-mais-passe-sa-perspective-a-negative": {
+    "mark": { "value": "A+", "caption": "Perspective négative", "note": "Note maintenue par S&P le 27 novembre 2026", "source": 0 }
+  },
+  "velos-sans-moteur-l-ue-en-a-produit-8-8-millions-en-2025-contre-13-7-millions-en": {
+    "compare": {
+      "items": [{ "value": "13,7", "year": "2015" }, { "value": "8,8", "year": "2025" }],
+      "unit": "millions de vélos sans moteur",
+      "scope": "Production de l'UE",
+      "source": 0
+    }
+  }
+}

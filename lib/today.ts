@@ -9,8 +9,11 @@
  */
 export type TodayConfig = { edition: string; title: string; intro?: string; selection: string[]; selectedBy?: string };
 
-/** selection : choisi par la rédaction ; secours : complété automatiquement ; actualite : actualité récente ajoutée (#125). */
-export type TodayPick<T> = { publication: T; reason: "selection" | "secours" | "actualite" };
+/**
+ * selection : choisi par la rédaction ; secours : complété automatiquement ; actualite : actualité récente ajoutée (#125) ;
+ * recit : récit ou concept pertinent, decouverte : sujet d'une autre rubrique (sélection automatique, #139).
+ */
+export type TodayPick<T> = { publication: T; reason: "selection" | "secours" | "actualite" | "recit" | "decouverte" };
 
 export const TODAY_SIZE = 3;
 
@@ -69,10 +72,38 @@ export type ResolvedToday<T> = {
   picks: TodayPick<T>[];
 };
 
-type Dated = { slug: string; publishedAt: string; kind?: string; eventDate?: string };
+type Dated = { slug: string; publishedAt: string; kind?: string; eventDate?: string; topic?: string };
 
+/** Du plus récent au plus ancien ; à date égale, l'ordre du catalogue (le plus récemment ajouté d'abord, tri stable). */
 const byRecency = <T extends Dated>(list: readonly T[]) =>
   [...list].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || (b.eventDate ?? "").localeCompare(a.eventDate ?? ""));
+
+/**
+ * Sélection automatique (#139), quand la rédaction n'a pas choisi pour aujourd'hui :
+ * 1. l'actualité la plus récente ;
+ * 2. un récit ou un concept, de la même rubrique que cette actualité s'il en existe, sinon le plus récent ;
+ * 3. un sujet de découverte d'une autre rubrique que les deux premiers ;
+ * puis, si le catalogue ne le permet pas, les publications les plus récentes. Ordre stable.
+ */
+export function autoPicks<T extends Dated>(publications: readonly T[], size = TODAY_SIZE): TodayPick<T>[] {
+  // Date de publication seule, puis l'ordre du catalogue (tri stable) ; l'actualité départage par la date du fait.
+  const recent = [...publications].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const picks: TodayPick<T>[] = [];
+  const used = new Set<string>();
+  const take = (p: T | undefined, reason: TodayPick<T>["reason"]) => {
+    if (!p || used.has(p.slug) || picks.length >= size) return;
+    used.add(p.slug);
+    picks.push({ publication: p, reason });
+  };
+  const news = latestNews(publications);
+  take(news, "actualite");
+  const stories = recent.filter((p) => (p.kind === "recit" || p.kind === "concept") && !used.has(p.slug));
+  take(stories.find((p) => news && p.topic === news.topic) ?? stories[0], "recit");
+  const topics = new Set(picks.map((p) => p.publication.topic));
+  take(recent.find((p) => !used.has(p.slug) && !topics.has(p.topic)), "decouverte");
+  for (const p of recent) take(p, "secours");
+  return picks;
+}
 
 /** L'actualité la plus récente (date de publication, puis date du fait). */
 export function latestNews<T extends Dated>(publications: readonly T[]): T | undefined {
@@ -91,10 +122,8 @@ export function resolveToday<T extends Dated>(
 ): ResolvedToday<T> {
   const today = parisDate(now);
   const newest = byRecency(publications)[0]?.publishedAt;
-  const news = latestNews(publications);
-  // Repli : les publications les plus récentes, une actualité en tête quand il y en a une.
-  const recent = (): TodayPick<T>[] =>
-    selectToday(publications, { selection: news ? [news.slug] : [] }, size).map((p) => ({ ...p, reason: p.publication === news ? "actualite" : "secours" }));
+  // Repli : une actualité récente en tête, puis un récit ou concept et un sujet d'une autre rubrique (#139).
+  const recent = (): TodayPick<T>[] => autoPicks(publications, size);
   if (!config) return { state: "automatique", edition: newest ?? today, today, picks: recent() };
   const base = { selectionDate: config.edition, today };
   if (config.edition >= today) {

@@ -9,8 +9,9 @@ import { getTopic } from "@/lib/topics";
 import { frenchSpacing } from "@/lib/typo";
 import type { FeedPublication } from "@/lib/verified";
 import { EditorialPhotoCredit } from "../EditorialPhotoLayer";
-import { MundiCover } from "../MundiCover";
-import { coverOf } from "@/lib/covers";
+import type { CSSProperties } from "react";
+import { MundiCover, type CoverTone } from "../MundiCover";
+import { coverOf, editionLooks, shortSource } from "@/lib/covers";
 import { Icon } from "../Icon";
 import { LatestPublications } from "./LatestPublications";
 import { EditionHeading } from "./EditionHeading";
@@ -34,6 +35,7 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
   const [main, ...secondary] = picks;
   const latest = latestAfter(publications, picks.map((p) => p.slug)).map(toHomeItem);
   const date = editionDate(edition.edition);
+  const looks = editionLooks(picks.map((p) => p.slug));
 
   return (
     <div data-home className="magazine mx-auto max-w-5xl px-4 pt-6 pb-[calc(var(--nav-h)+3rem)] min-[360px]:px-5 md:px-8 md:pt-10 md:pb-20">
@@ -42,19 +44,20 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
         <EditionHeading state={edition.state} title={today?.title} date={date} builtFor={edition.today} selectionDate={edition.selectionDate} />
         {/* Titre de la page pour les lecteurs d'écran (et repère du contrôle de production). */}
         <h1 className="sr-only">MUNDI — fil des publications sourcées</h1>
-        <p className="mt-1.5 max-w-2xl text-[0.95rem] leading-relaxed text-muted">
-          {edition.state === "a-jour" ? (today?.intro ?? "Une sélection courte, puis toutes les dernières publications.") : "Une sélection courte, puis toutes les dernières publications."}
-        </p>
+        {/* Sur téléphone, l'en-tête reste court pour que le titre du premier sujet apparaisse tôt (#139). */}
+        {edition.state === "a-jour" && today?.intro && <p className="mt-1.5 max-w-2xl text-[0.95rem] leading-relaxed text-muted">{today.intro}</p>}
         <EditionNotice edition={edition} />
       </header>
+      {/* Intensité de l'effet d'arrivée, pour comparer sur l'aperçu : ?effet=accent (filet seul) ou mouvement (défaut). */}
+      <script dangerouslySetInnerHTML={{ __html: EFFECT_SCRIPT }} />
 
       {main ? (
-        <section aria-label="Sujets du jour" data-testid="home-edition" className="mt-5 grid gap-8 md:grid-cols-[3fr_2fr] md:gap-10">
-          <Topic publication={main} rank={1} size={picks.length} lead />
+        <section aria-label="Sujets du jour" data-testid="home-edition" data-arrive className="mt-4 grid gap-8 md:mt-6 md:grid-cols-[3fr_2fr] md:gap-10">
+          <Topic publication={main} rank={1} size={picks.length} look={looks[0]} lead />
           {secondary.length > 0 && (
             <div className="grid content-start gap-8 border-t border-rule pt-6 md:border-t-0 md:border-l md:pt-0 md:pl-10">
               {secondary.map((p, i) => (
-                <Topic key={p.slug} publication={p} rank={i + 2} size={picks.length} />
+                <Topic key={p.slug} publication={p} rank={i + 2} size={picks.length} look={looks[i + 1]} />
               ))}
             </div>
           )}
@@ -84,32 +87,48 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
   );
 }
 
-/** Un sujet de l'édition. `lead` : le sujet principal, en grand, avec la première image prioritaire. */
-function Topic({ publication: p, rank, size, lead = false }: { publication: FeedPublication; rank: number; size: number; lead?: boolean }) {
+/**
+ * Un sujet de l'édition. `lead` : le sujet principal, en grand, avec la première image prioritaire.
+ * Sur téléphone, le titre, l'enjeu et l'action viennent d'abord, la couverture ensuite (#139) ;
+ * sur ordinateur, la couverture reste au-dessus du texte.
+ */
+function Topic({ publication: p, rank, size, lead = false, look }: { publication: FeedPublication; rank: number; size: number; lead?: boolean; look?: { tone: CoverTone; variant: 0 | 1 | 2 } }) {
   const topic = getTopic(p.topic);
   const href = publicationPath(p.slug);
   const title = frenchSpacing(p.decryptage?.shortTitle ?? p.title);
   const action = p.decryptage ? { href: `${href}#comprendre`, label: "Comprendre" } : { href, label: "Lire" };
   const H = lead ? "h2" : "h3";
   return (
-    <article data-testid="home-topic" data-publication={p.slug} data-rank={rank} aria-label={`Sujet ${rank} sur ${size} : ${title}`} className="min-w-0">
-      <Link href={href} tabIndex={-1} aria-hidden="true" className={`press relative block overflow-hidden bg-ivory-2 ${lead ? "aspect-[16/9] md:aspect-[3/2]" : "aspect-[16/9]"}`}>
+    <article
+      data-testid="home-topic"
+      data-publication={p.slug}
+      data-rank={rank}
+      aria-label={`Sujet ${rank} sur ${size} : ${title}`}
+      className="home-topic flex min-w-0 flex-col"
+      style={{ "--i": rank - 1 } as CSSProperties}
+    >
+      <div className="order-last mt-5 md:order-none md:mt-0">
+        <Link href={href} tabIndex={-1} aria-hidden="true" className={`press relative block overflow-hidden bg-ivory-2 ${lead ? "aspect-[16/9] md:aspect-[3/2]" : "aspect-[2/1] md:aspect-[16/9]"}`} data-testid="home-cover">
+          {p.photo ? (
+            // Photo d'illustration de Commons : la première est chargée en priorité, les suivantes à l'approche.
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.photo.src} alt="" decoding="async" loading={lead ? "eager" : "lazy"} fetchPriority={lead ? "high" : "low"} className="photo absolute inset-0 h-full w-full object-cover" data-testid="home-photo" />
+              <span className="cover-rule pointer-events-none absolute bottom-0 left-0 h-[3px] w-[38%] bg-brick" aria-hidden="true" />
+            </>
+          ) : (
+            <MundiCover publication={p} tone={look?.tone ?? "paper"} variant={look?.variant} size={lead ? "lg" : "compact"} className="absolute inset-0" accent />
+          )}
+        </Link>
         {p.photo ? (
-          // Photo d'illustration de Commons : la première est chargée en priorité, les suivantes à l'approche.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={p.photo.src} alt="" decoding="async" loading={lead ? "eager" : "lazy"} fetchPriority={lead ? "high" : "low"} className="photo absolute inset-0 h-full w-full object-cover" data-testid="home-photo" />
+          <p className="mt-1.5 text-[0.7rem] leading-snug text-muted">
+            <EditorialPhotoCredit photo={p.photo} />
+          </p>
         ) : (
-          <MundiCover publication={p} tone="paper" size={lead ? "lg" : "compact"} className="absolute inset-0" />
+          <CoverSource publication={p} />
         )}
-      </Link>
-      {p.photo ? (
-        <p className="mt-1.5 text-[0.7rem] leading-snug text-muted">
-          <EditorialPhotoCredit photo={p.photo} />
-        </p>
-      ) : (
-        <CoverSource publication={p} />
-      )}
-      <p className="mt-3 text-[0.75rem] font-semibold text-accent" data-testid="home-format">
+      </div>
+      <p className="text-[0.75rem] font-semibold text-accent md:mt-3" data-testid="home-format">
         {formatOf(p)}
         {topic && <span className="font-normal text-muted"> · {topic.name}</span>}
       </p>
@@ -118,16 +137,20 @@ function Topic({ publication: p, rank, size, lead = false }: { publication: Feed
         {p.kind === "actualite" && p.eventDate && p.eventDate !== p.publishedAt && <>Fait du {formatDate(p.eventDate)} · </>}
         Publié le {formatDate(p.publishedAt)}
       </p>
-      <H className={`font-serif mt-1 text-ink text-balance ${lead ? "text-[2rem] leading-[1.05] md:text-[2.5rem]" : "text-[1.5rem] leading-[1.1]"}`}>
+      <H className={`font-serif mt-1 text-ink text-balance ${lead ? "text-[1.85rem] leading-[1.05] min-[390px]:text-[2rem] md:text-[2.5rem]" : "text-[1.45rem] leading-[1.1] md:text-[1.5rem]"}`}>
         <Link href={href} className="title-link">{title}</Link>
       </H>
-      <p className={`mt-2 leading-relaxed text-muted ${lead ? "text-[1rem]" : "text-[0.92rem]"}`} data-testid="home-stake">{stakeOf(p)}</p>
-      <Link href={action.href} aria-label={`${action.label} : ${title}`} className={`btn mt-4 min-h-11 ${lead ? "btn-primary" : "btn-secondary"}`} data-testid="home-action">
+      <p className={`mt-2 leading-relaxed text-muted ${lead ? "line-clamp-3 text-[1rem] md:line-clamp-none" : "line-clamp-2 text-[0.92rem] md:line-clamp-none"}`} data-testid="home-stake">{stakeOf(p)}</p>
+      <Link href={action.href} aria-label={`${action.label} : ${title}`} className={`home-action press btn mt-4 min-h-11 self-start ${lead ? "btn-primary" : "btn-secondary"}`} data-testid="home-action">
         {action.label}
+        <Icon name="chevron-right" className="home-arrow size-4" />
       </Link>
     </article>
   );
 }
+
+/** Choix de l'intensité de l'effet d'arrivée, lu dans l'adresse avant l'affichage des couvertures. */
+const EFFECT_SCRIPT = `try{var e=new URLSearchParams(location.search).get("effet");if(e==="accent"||e==="mouvement")document.documentElement.setAttribute("data-effet",e)}catch(x){}`;
 
 /**
  * Pendant le pilote (ticket #120) : un lien visible vers le dossier suivi,
@@ -158,12 +181,13 @@ function PilotDossier() {
  */
 function EditionNotice({ edition }: { edition: ResolvedToday<FeedPublication> }) {
   if (edition.state === "a-jour" || !edition.selectionDate) return null;
+  // Mention discrète (#139) : une ligne, avec la date explicite de la dernière sélection.
   const text =
     edition.state === "perimee"
-      ? `La sélection de la rédaction date du ${formatDate(edition.selectionDate)}. En attendant la prochaine, voici les publications les plus récentes, une actualité en tête.`
-      : `Dernière édition de la rédaction, datée du ${formatDate(edition.selectionDate)} : rien de nouveau n'a été publié depuis.`;
+      ? `Sélection automatique · dernière sélection de la rédaction le ${formatDate(edition.selectionDate)}`
+      : `Édition de la rédaction du ${formatDate(edition.selectionDate)} · rien de nouveau depuis`;
   return (
-    <p className="mt-3 max-w-2xl border-l-2 border-accent pl-3 text-[0.85rem] leading-relaxed text-ink" data-testid="home-edition-notice" data-state={edition.state}>
+    <p className="mt-1 text-[0.75rem] leading-snug text-muted" data-testid="home-edition-notice" data-state={edition.state}>
       {text}
     </p>
   );
@@ -171,12 +195,14 @@ function EditionNotice({ edition }: { edition: ResolvedToday<FeedPublication> })
 
 /** Couverture « chiffre clé » : la source de la valeur reste accessible sous l'image. */
 function CoverSource({ publication: p }: { publication: FeedPublication }) {
-  const figure = coverOf(p).figure;
-  if (!figure) return null;
+  const cover = coverOf(p);
+  const source = cover.figure?.source ?? cover.source;
+  if (!source) return null;
+  const label = cover.figure ? "Chiffre clé" : cover.treatment === "comparaison" ? "Chiffres" : "Repère";
   return (
     <p className="mt-1.5 text-[0.7rem] leading-snug text-muted" data-testid="cover-source">
-      Chiffre clé :{" "}
-      <a href={figure.source.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{figure.source.label}</a>
+      {label} :{" "}
+      <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{cover.figure ? source.label : shortSource(source.label)}</a>
     </p>
   );
 }

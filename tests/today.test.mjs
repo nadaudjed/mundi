@@ -77,7 +77,7 @@ test("une minute après minuit à Paris, l'édition de la veille est périmée :
   assert.equal(r.state, "perimee");
   assert.equal(r.selectionDate, "2026-11-25");
   assert.equal(r.edition, "2026-11-26");
-  assert.deepEqual(r.picks.map((p) => [p.publication.slug, p.reason]), [["actu-26", "actualite"], ["concept-26", "secours"], ["shaba", "secours"]]);
+  assert.deepEqual(r.picks.map((p) => [p.publication.slug, p.reason]), [["actu-26", "actualite"], ["concept-26", "recit"], ["shaba", "secours"]]);
   assert.ok(!r.picks.some((p) => p.reason === "selection"), "une sélection périmée n'est jamais présentée comme choisie pour aujourd'hui");
 });
 

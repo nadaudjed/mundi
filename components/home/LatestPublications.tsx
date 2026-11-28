@@ -16,6 +16,9 @@ const STATE_KEY = "mundiHome";
 export function LatestPublications({ initial, total, exclude }: { initial: HomeItem[]; total: number; exclude: string[] }) {
   const [items, setItems] = useState(initial);
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
+  /** Début du dernier lot ajouté par le bouton : seules ces lignes apparaissent en fondu (#139). */
+  const [freshFrom, setFreshFrom] = useState<number | null>(null);
+  const [added, setAdded] = useState(0);
   const all = useRef<HomeItem[] | null>(null);
   const list = useRef<HTMLUListElement>(null);
 
@@ -31,9 +34,14 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
 
   async function more() {
     setStatus("loading");
+    const before = items.length;
     try {
-      await load(items.length + HOME_BATCH);
+      await load(before + HOME_BATCH);
+      setFreshFrom(before);
+      setAdded(Math.min(HOME_BATCH, (all.current?.length ?? before) - before));
       setStatus("idle");
+      // Le focus passe à la première nouvelle publication, sans faire défiler la page (#139).
+      requestAnimationFrame(() => list.current?.children[before]?.querySelector<HTMLAnchorElement>("a[href]")?.focus({ preventScroll: true }));
     } catch {
       setStatus("error");
     }
@@ -75,8 +83,8 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   return (
     <>
       <ul ref={list} data-testid="home-latest" className="mt-2">
-        {items.map((item) => (
-          <HomeRow key={item.slug} item={item} />
+        {items.map((item, i) => (
+          <HomeRow key={item.slug} item={item} fresh={freshFrom !== null && i >= freshFrom} />
         ))}
       </ul>
       <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2" aria-live="polite">
@@ -86,6 +94,11 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
           </button>
         )}
         <p className="text-meta text-muted" data-testid="home-latest-count">
+          {added > 0 && (
+            <span key={items.length} className="motion-pop mr-1 inline-block font-semibold text-ink" data-testid="home-latest-added">
+              {added} publication{added > 1 ? "s" : ""} ajoutée{added > 1 ? "s" : ""} ·
+            </span>
+          )}
           {items.length} sur {total} publication{total > 1 ? "s" : ""}
         </p>
         {status === "error" && <p className="w-full text-sm text-ink">Impossible de charger la suite. Vérifiez la connexion, puis réessayez.</p>}

@@ -1,4 +1,4 @@
-import { coverOf, type Cover, type CoverHint } from "@/lib/covers";
+import { coverOf, shortSource, type Cover, type CoverHint } from "@/lib/covers";
 import type { DataCard } from "@/lib/data-cards";
 import { formatValue } from "@/lib/data-cards";
 import { KIND_LABEL, publicationKind, type PublicationKind } from "@/lib/publication-kind";
@@ -13,7 +13,10 @@ import type { VisualPattern } from "@/lib/types";
  * Rendu en HTML et SVG en ligne : aucune image à télécharger, aucune génération.
  * Purement décorative pour les lecteurs d'écran : le sens est porté par le titre et le texte.
  */
-type Coverable = { slug: string; title: string; topic: string; kind?: PublicationKind; dataCards?: DataCard[]; cover?: CoverHint };
+type Coverable = {
+  slug: string; title: string; topic: string; kind?: PublicationKind; dataCards?: DataCard[]; cover?: CoverHint;
+  sources?: { label: string; url: string }[];
+};
 
 export type CoverTone = "night" | "paper" | "page";
 
@@ -26,10 +29,15 @@ const TONES: Record<CoverTone, { box: string; bg: string; accent: string; muted:
 /** Cadrage du motif selon la variation stable : à droite, en bas à gauche, ou en haut. */
 const FRAMING = ["xMaxYMid slice", "xMinYMax slice", "xMidYMin slice"] as const;
 
-export function MundiCover({ publication: p, tone = "night", size = "lg", className = "" }: {
-  publication: Coverable; tone?: CoverTone; size?: "lg" | "compact"; className?: string;
+/**
+ * `variant` : cadrage imposé (rythme de l'édition, #139), sinon la variation stable de l'identifiant.
+ * `accent` : filet rouge au pied de la couverture (accueil), révélé à l'arrivée par globals.css.
+ */
+export function MundiCover({ publication: p, tone = "night", size = "lg", className = "", variant, accent = false }: {
+  publication: Coverable; tone?: CoverTone; size?: "lg" | "compact"; className?: string; variant?: 0 | 1 | 2; accent?: boolean;
 }) {
-  const cover = coverOf(p);
+  const base = coverOf(p);
+  const cover = variant === undefined ? base : { ...base, variant };
   const topic = getTopic(p.topic);
   const t = TONES[tone];
   const color = topic?.color ?? "#e07a5f";
@@ -40,22 +48,55 @@ export function MundiCover({ publication: p, tone = "night", size = "lg", classN
       data-visual="couverture"
       data-cover={cover.treatment}
       data-variant={cover.variant}
-      className={`@container overflow-hidden ${t.box} ${className}`}
+      className={`@container overflow-hidden ${accent ? "cover-arrive" : ""} ${t.box} ${className}`}
     >
-      <Motif pattern={topic?.pattern ?? "rings"} color={color} opacity={cover.treatment === "chiffre" ? t.motif * 0.45 : t.motif} variant={cover.variant} />
+      <Motif pattern={topic?.pattern ?? "rings"} color={color} opacity={["chiffre", "repere", "comparaison"].includes(cover.treatment) ? t.motif * 0.45 : t.motif} variant={cover.variant} />
       <div className="relative flex h-full flex-col justify-between p-[6%]">
         {cover.treatment === "date" && <span className={`pointer-events-none absolute inset-[3%] border ${t.rule}`} />}
         <p className={`flex w-fit max-w-full items-center gap-2 py-0.5 pr-1.5 ${t.bg} font-mono text-[clamp(0.6rem,2.6cqi,0.8rem)] tracking-[0.14em] uppercase`}>
-          <span className="inline-block shrink-0 h-[0.35em] w-[1.8em] bg-brick" />
+          <span className="cover-filet inline-block shrink-0 h-[0.35em] w-[1.8em] bg-brick" />
           <span className={`truncate ${t.muted}`}>{kicker}</span>
         </p>
         <Focal cover={cover} tone={t} size={size} />
       </div>
+      {accent && <span className="cover-rule pointer-events-none absolute bottom-0 left-0 h-[3px] w-[38%] bg-brick" />}
     </div>
   );
 }
 
 function Focal({ cover, tone, size }: { cover: Cover; tone: (typeof TONES)[CoverTone]; size: "lg" | "compact" }) {
+  const from = cover.source ? `Source : ${shortSource(cover.source.label)}` : "";
+  if (cover.treatment === "repere" && cover.mark) {
+    const m = cover.mark;
+    return (
+      <div className="min-w-0" data-testid="cover-mark">
+        <p className={`font-display text-[clamp(2.6rem,24cqi,9rem)] leading-[0.85] font-semibold tracking-[-0.03em] ${tone.accent}`}>{m.value}</p>
+        <p className="mt-[0.25em] font-display text-[clamp(1rem,7cqi,2.6rem)] leading-[1] font-semibold">{m.caption}</p>
+        <p className={`mt-[0.6em] line-clamp-2 text-[clamp(0.62rem,3cqi,0.9rem)] leading-snug ${tone.muted}`}>
+          {size === "lg" && m.note ? `${m.note} · ` : ""}
+          {from}
+        </p>
+      </div>
+    );
+  }
+  if (cover.treatment === "comparaison" && cover.compare) {
+    const c = cover.compare;
+    return (
+      <div className="min-w-0" data-testid="cover-compare">
+        <div className="flex items-end gap-[6cqi]">
+          {c.items.map((it, i) => (
+            <p key={it.year} className="leading-[0.9]">
+              <span className={`block font-mono text-[clamp(0.65rem,3.4cqi,1rem)] tracking-[0.08em] ${tone.muted}`}>{it.year}</span>
+              <span className={`font-display text-[clamp(2rem,16cqi,6.5rem)] font-semibold tracking-[-0.03em] tabular-nums ${i === c.items.length - 1 ? tone.accent : ""}`}>{it.value}</span>
+            </p>
+          ))}
+        </div>
+        <p className={`mt-[0.5em] line-clamp-2 text-[clamp(0.62rem,3cqi,0.9rem)] leading-snug ${tone.muted}`}>
+          {c.unit} · {c.scope} · {from}
+        </p>
+      </div>
+    );
+  }
   if (cover.treatment === "chiffre" && cover.figure) {
     const m = cover.figure.measure;
     return (

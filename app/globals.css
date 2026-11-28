@@ -473,6 +473,87 @@ body:has([data-mini-player]) main {
   .press:active { transform: none; }
 }
 
+/*
+ * Accueil (ticket 139). Durées de #137, transform et opacity seulement, aucune boucle.
+ * Arrivée : les décors des trois couvertures (motif, filets rouges) entrent avec un décalage de
+ * 60 ms entre cartes, après l'intro du globe (html[data-intro] retiré). Titre, résumé et bouton
+ * ne bougent jamais et restent utilisables tout de suite.
+ * Intensité comparée sur l'aperçu : ?effet=accent (filets seuls) ou ?effet=mouvement (défaut).
+ */
+.home-topic {
+  --arrive-delay: calc(var(--i, 0) * 60ms + 60ms);
+}
+html:not([data-intro]) [data-arrive] .cover-arrive [data-motif] {
+  animation: cover-motif var(--motion-section) cubic-bezier(0.2, 0.7, 0.2, 1) var(--arrive-delay) backwards;
+}
+html:not([data-intro]) [data-arrive] .cover-filet,
+html:not([data-intro]) [data-arrive] .cover-rule {
+  transform-origin: 0 50%;
+  animation: cover-filet 260ms ease-out var(--arrive-delay) backwards;
+}
+/* Pendant l'intro, le motif attend : il entrera quand l'écran du globe aura disparu. */
+html[data-intro] [data-arrive] .cover-arrive [data-motif] {
+  opacity: 0;
+}
+html[data-effet="accent"] [data-arrive] .cover-arrive [data-motif] {
+  animation: none;
+}
+@keyframes cover-motif {
+  from { transform: translateX(18px); opacity: 0; }
+}
+@keyframes cover-filet {
+  from { transform: scaleX(0); }
+}
+
+/* Survol ou focus d'un sujet : le motif glisse un peu, la flèche avance, le titre prend l'accent. */
+.home-topic [data-motif],
+.home-arrow {
+  transition: transform var(--motion-panel) ease-out;
+}
+.home-topic:hover [data-motif],
+.home-topic:focus-within [data-motif] {
+  transform: translateX(-10px);
+}
+.home-topic:hover .home-arrow,
+.home-topic:focus-within .home-arrow {
+  transform: translateX(4px);
+}
+.home-topic .title-link {
+  transition-property: background-size, color;
+}
+.home-topic:hover .title-link,
+.home-topic:focus-within .title-link {
+  color: var(--accent);
+}
+/* Au toucher : brève pression de la carte et du bouton (.press). */
+.home-topic .press:active {
+  transform: scale(0.97);
+}
+
+/* « Afficher 12 de plus » : seules les nouvelles lignes apparaissent en fondu. */
+.home-fresh {
+  animation: home-fresh var(--motion-panel) ease-out backwards;
+}
+@keyframes home-fresh {
+  from { opacity: 0; transform: translateY(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html [data-arrive] .cover-arrive [data-motif],
+  html [data-arrive] .cover-filet,
+  html [data-arrive] .cover-rule,
+  .home-fresh {
+    animation: none !important;
+  }
+  .home-topic:hover [data-motif],
+  .home-topic:focus-within [data-motif],
+  .home-topic:hover .home-arrow,
+  .home-topic:focus-within .home-arrow,
+  .home-topic .press:active {
+    transform: none;
+  }
+}
+
 input[type="search"]::-webkit-search-cancel-button {
   -webkit-appearance: none;
   appearance: none;

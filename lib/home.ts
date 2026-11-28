@@ -56,14 +56,7 @@ export function toHomeItem(p: Source): HomeItem {
   };
 }
 
-/** Dernières publications, de la plus récente à la plus ancienne, sans les sujets déjà en tête. */
-export function latestAfter<T extends { slug: string; publishedAt: string }>(publications: readonly T[], exclude: Iterable<string>): T[] {
-  const skip = new Set(exclude);
-  const seen = new Set<string>();
-  return [...publications]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug))
-    .filter((p) => !skip.has(p.slug) && !seen.has(p.slug) && seen.add(p.slug));
-}
+export { latestAfter } from "./latest";
 
 /** Archive chronologique : blocs par mois de publication, dans l'ordre reçu (le plus récent d'abord). */
 export function byMonth<T extends { publishedAt: string }>(items: readonly T[]): { key: string; label: string; items: T[] }[] {

@@ -26,3 +26,9 @@ test("home and publications needles exist in the current pages",async()=>{
   assert.ok(readFileSync("app/explorer/page.tsx","utf8").includes("Explorer les sujets et les publications"));
   assert.ok(readFileSync("app/reviser/page.tsx","utf8").includes("Réviser les actualités et les cours"));
 });
+
+test("un titre avec « & » ou une espace insécable est reconnu dans le HTML échappé", async () => {
+  const { readable } = await import("../scripts/check-live-site.mjs");
+  const html = "<h1>Dette : S&amp;P garde la note A+</h1>";
+  assert.ok(readable(html).includes(readable("Dette : S&P ")));
+});

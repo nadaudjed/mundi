@@ -36,6 +36,10 @@ export function checkTargets(publications){
     }))
   ];
 }
+/** Texte comparable : entités courantes décodées, espaces insécables ramenées à une espace. */
+export function readable(s){
+  return String(s).replace(/&amp;/g,"&").replace(/&#x27;|&#39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/&nbsp;|&#160;|&#xa0;|\u00a0|\u202f/gi," ");
+}
 export async function probe(site,targets,fetcher=fetch){
   if(site!==SITE)throw new Error("Unexpected host in production smoke check");
   const results=[];
@@ -53,7 +57,8 @@ export async function probe(site,targets,fetcher=fetch){
       else{
         const html=await response.text();
         if(html.length<250)error="HTML response too small";
-        else if(!html.includes(t.needle))error="Expected public content missing: "+t.label;
+        // Le HTML échappe « & » (S&P) et peut mettre des espaces insécables : comparer au texte lisible.
+        else if(!readable(html).includes(readable(t.needle)))error="Expected public content missing: "+t.label;
         else ok=true;
       }
     }catch(e){error=String(e?.message||e).slice(0,150)}

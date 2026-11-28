@@ -5,7 +5,7 @@ import { Icon } from "./Icon";
 import { useToast } from "./Toast";
 import { SITE_URL } from "@/lib/site";
 
-type Variant = "rail" | "inline" | "paper";
+type Variant = "rail" | "inline" | "paper" | "icon";
 
 export function SaveButton({ slug, title, variant = "inline" }: { slug: string; title: string; variant?: Variant }) {
   const { isSaved, toggle } = useBookmarks();
@@ -66,5 +66,7 @@ function buttonClass(variant: Variant, active: boolean) {
   if (variant === "paper") {
     return `flex size-10 items-center justify-center rounded-sm transition-colors ${active ? "text-brick" : "text-graphite hover:text-brick"}`;
   }
+  // « icon » : bouton-icône sur le fond de page, lisible en clair comme en sombre.
+  if (variant === "icon") return "flex size-11 shrink-0 items-center justify-center rounded-sm text-muted transition-colors hover:text-ink";
   return `btn btn-secondary ${active ? "border-accent text-accent" : ""}`;
 }

@@ -66,10 +66,16 @@ test("Explorer : les adresses de filtres existantes ne montrent pas de dossier",
   }
 });
 
-test("accueil : un lien visible vers le dossier pilote", async ({ page }) => {
+test("accueil : l'immersion de la semaine remplace l'encadré du dossier pilote et y mène", async ({ page }) => {
   await page.goto("/");
-  const block = page.getByTestId("home-dossier");
-  await expect(block.getByRole("link", { name: TITLE })).toHaveAttribute("href", DOSSIER);
+  // Un seul encadré cobalt sur l'accueil (#142) : l'immersion, qui s'appuie sur le dossier.
+  await expect(page.getByTestId("home-dossier")).toHaveCount(0);
+  const block = page.getByTestId("home-immersion");
   await block.scrollIntoViewIfNeeded();
   await expect(block).toBeVisible();
+  await block.getByRole("link").click();
+  await expect(page).toHaveURL(/\/immersion\/cobalt-congolais\/$/);
+  await expect(page.getByTestId("dossier-follow")).toBeVisible();
+  await page.goto("/dossiers/cobalt-congolais/");
+  await expect(page.getByTestId("dossier-immersion").getByRole("link")).toHaveAttribute("href", "/immersion/cobalt-congolais/");
 });

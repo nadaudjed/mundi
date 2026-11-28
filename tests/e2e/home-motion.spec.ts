@@ -78,9 +78,9 @@ test.describe("Accueil — une et effets", () => {
     await page.close();
   });
 
-  test("dossier cobalt et fil immersif restent accessibles", async ({ page }) => {
+  test("immersion de la semaine (qui mène au dossier cobalt) et fil immersif restent accessibles", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByTestId("home-dossier")).toBeVisible();
+    await expect(page.getByTestId("home-immersion")).toBeVisible();
     await expect(page.getByTestId("home-immersive")).toBeVisible();
   });
 });

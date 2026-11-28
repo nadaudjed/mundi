@@ -1,5 +1,375 @@
 [
   {
+    "slug": "panique-de-1907-la-crise-bancaire-qui-a-conduit-a-creer-la-reserve-federale",
+    "title": "Panique de 1907 : la crise bancaire qui a conduit à créer la Réserve fédérale",
+    "summary": "En octobre 1907, l'échec d'une spéculation sur l'action United Copper déclenche des retraits massifs dans les sociétés fiduciaires de New York, faute de banque centrale pour les secourir. Ce récit s'appuie sur le site historique de la Réserve fédérale, le blog de la Fed de New York et Wikipédia. Il éclaire une question toujours actuelle, celle du prêteur en dernier ressort : qui fournit de l'argent liquide à des établissements solvables quand la panique s'installe.",
+    "topic": "finance",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 16 octobre 1907, F. Augustus Heinze et Charles W. Morse échouent à accaparer l'action United Copper ; la défiance gagne les établissements qui leur sont liés.",
+      "La Knickerbocker Trust, dont le président est associé à Morse, subit une ruée : après le retrait de près de 8 millions de dollars, elle suspend ses opérations le 22 octobre.",
+      "J.P. Morgan organise le sauvetage avec le Trésor et des banquiers ; l'épisode mène à la Commission monétaire nationale puis à la loi créant la Réserve fédérale en décembre 1913."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une spéculation ratée",
+        "text": "Selon le site historique de la Réserve fédérale, le 16 octobre 1907, deux spéculateurs, F. Augustus Heinze et Charles W. Morse, subissent de lourdes pertes en tentant d'accaparer l'action de la United Copper Company. Wikipédia précise que le frère de Heinze, Otto, avait conçu l'opération et que l'action tombe à 10 dollars ce jour-là. Les banques liées aux deux hommes subissent des retraits ; la chambre de compensation de New York leur accorde des prêts d'urgence à condition qu'elles rompent avec Heinze et Morse, rapporte le blog de la Fed de New York."
+      },
+      {
+        "kind": "fait",
+        "heading": "La ruée sur la Knickerbocker",
+        "text": "Le vendredi 18 octobre, la nouvelle que Charles T. Barney, président de la Knickerbocker Trust, est un associé de Morse déclenche une ruée, selon la Réserve fédérale. Le lundi 21, la chambre de compensation refuse un prêt et J.P. Morgan refuse d'aider la société. Le lendemain, après le retrait de près de 8 millions de dollars, elle suspend ses opérations. Ces sociétés fiduciaires, à charte d'État, concurrençaient les banques pour les dépôts mais ne gardaient qu'environ 5 % de réserves en liquide, contre 25 % pour les banques nationales, et n'avaient pas d'accès direct aux prêts d'urgence de la chambre de compensation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Morgan, le Trésor et le sauvetage",
+        "text": "Selon le blog de la Fed de New York, Morgan réunit de jeunes banquiers, dont Benjamin Strong, pour examiner les comptes des sociétés fiduciaires, puis prête aux survivantes avec le Trésor américain, la chambre de compensation et John D. Rockefeller. Wikipédia indique que le secrétaire au Trésor George Cortelyou dépose environ 25 millions de dollars dans des banques new-yorkaises et que, le 24 octobre, Morgan obtient 23,6 millions de dollars de présidents de banques pour que la Bourse reste ouverte. La Knickerbocker rouvre en mars 1908 après un apport de 2,4 millions de dollars de capital, selon la Réserve fédérale."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la panique à la Fed",
+        "text": "En 1908, la loi Aldrich-Vreeland crée la Commission monétaire nationale, présidée par le sénateur Nelson Aldrich, pour enquêter sur les paniques bancaires à répétition, selon Wikipédia et la Fed de New York. Le Congrès adopte le Federal Reserve Act le 23 décembre 1913 et le président Woodrow Wilson le signe aussitôt, d'après Wikipédia ; les douze banques de réserve ouvrent environ un an plus tard, précise la Fed de New York."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode a montré",
+        "text": "La panique a mis en lumière la dépendance du système à un financier privé, J.P. Morgan, pour fournir des liquidités en urgence, faute de banque centrale. Les sources divergent sur certains détails : la Knickerbocker est dite deuxième société fiduciaire du pays par la Fed de New York, troisième de New York par Wikipédia."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History : The Panic of 1907",
+        "url": "https://www.federalreservehistory.org/essays/panic-of-1907"
+      },
+      {
+        "label": "Fed de New York, Liberty Street Economics : la panique de 1907 et la naissance de la Fed",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2016/11/the-final-crisis-chronicle-the-panic-of-1907-and-the-birth-of-the-fed/"
+      },
+      {
+        "label": "Wikipédia : Panic of 1907",
+        "url": "https://en.wikipedia.org/wiki/Panic_of_1907"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel événement déclenche la panique de 1907 ?",
+        "answer": "L'échec, le 16 octobre 1907, d'une tentative de Heinze et Morse d'accaparer l'action United Copper."
+      },
+      {
+        "question": "Qu'arrive-t-il à la Knickerbocker Trust le 22 octobre 1907 ?",
+        "answer": "Après le retrait de près de 8 millions de dollars par ses déposants, elle suspend ses opérations."
+      },
+      {
+        "question": "Pourquoi les sociétés fiduciaires étaient-elles fragiles en 1907 ?",
+        "answer": "Elles gardaient environ 5 % de réserves en liquide, contre 25 % pour les banques nationales, sans accès direct aux prêts d'urgence."
+      },
+      {
+        "question": "Quelle loi naît des leçons de la panique de 1907 ?",
+        "answer": "Le Federal Reserve Act, adopté le 23 décembre 1913, qui crée la Réserve fédérale."
+      }
+    ]
+  },
+  {
+    "slug": "juste-a-temps-comment-toyota-a-reinvente-l-usine-apres-la-guerre",
+    "title": "Juste-à-temps : comment Toyota a réinventé l'usine après la guerre",
+    "summary": "Du métier à tisser de Sakichi Toyoda au système de production développé par Taiichi Ohno, Toyota a bâti une manière de produire fondée sur deux piliers, le juste-à-temps et le jidoka. Ce récit s'appuie sur le Lean Enterprise Institute et Wikipédia. Alors que l'Europe s'inquiète de la solidité de ses chaînes d'approvisionnement, il rappelle d'où vient l'usine sans stocks superflus et ce qu'elle exige.",
+    "topic": "industrie",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au début du XXe siècle, Sakichi Toyoda dote ses métiers à tisser automatiques d'un dispositif qui les arrête quand un fil casse : c'est le jidoka.",
+      "Dans les années 1930, son fils Kiichiro Toyoda développe le juste-à-temps ; Taiichi Ohno et Eiji Toyoda bâtissent le système de production entre 1948 et 1975.",
+      "Le système se diffuse hors du Japon avec la coentreprise NUMMI avec General Motors en 1984, puis sous le nom de production « lean » popularisé par des chercheurs du MIT."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un métier à tisser qui s'arrête tout seul",
+        "text": "Selon le Lean Enterprise Institute, Sakichi Toyoda invente le jidoka au début du XXe siècle en équipant ses métiers à tisser automatiques d'un dispositif qui stoppe la machine dès qu'un fil casse. Wikipédia traduit l'idée par « automatisation avec une touche humaine » : la machine s'arrête d'elle-même au lieu de produire des pièces défectueuses. Dans les années 1930, son fils Kiichiro Toyoda développe le concept de juste-à-temps et décide que Toyota ne gardera pas de stocks excédentaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Taiichi Ohno et le modèle du supermarché",
+        "text": "Le Lean Enterprise Institute attribue à Taiichi Ohno, chef de la production après la Seconde Guerre mondiale, le développement du système dans les années 1950 et 1960, puis sa diffusion aux fournisseurs dans les années 1960 et 1970. Wikipédia indique qu'Ohno et Eiji Toyoda développent le système entre 1948 et 1975. L'inspiration ne vient pas de l'industrie automobile américaine mais des supermarchés américains : un poste de travail « achète » ses pièces sur un rayon que le poste en amont réapprovisionne. Ce flux tiré est associé au kanban, mot japonais que Wikipédia traduit par enseigne ou fiche."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux piliers et la chasse au gaspillage",
+        "text": "Le Lean Enterprise Institute résume le système en deux piliers, le juste-à-temps et le jidoka. Wikipédia définit le juste-à-temps comme le fait de fabriquer seulement ce qui est nécessaire, quand c'est nécessaire et dans la quantité nécessaire. Le système cherche à supprimer la surcharge, l'irrégularité et le gaspillage, dont il distingue plusieurs formes. Toyota en publie une première description officielle en 1992, révisée en 1998."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du Japon au monde",
+        "text": "La diffusion hors du Japon commence vraiment avec NUMMI, la coentreprise de Toyota et General Motors en Californie, en 1984, selon le Lean Enterprise Institute. Le livre The Machine That Changed the World, fruit de cinq ans de recherche menée par le MIT et publié en 1990, popularise le terme de production « lean », forgé par ces chercheurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une méthode souvent mal copiée",
+        "text": "Wikipédia relève que beaucoup d'entreprises occidentales se sont attaquées directement à leurs stocks sans comprendre ce qui rendait leur réduction possible chez Toyota, ce qui a pu mener leurs projets à l'échec. Ohno lui-même insistait sur le fait que livrer des pièces trop tôt est aussi un problème. Réduire les stocks suppose un flux fiable, des fournisseurs proches et la capacité d'arrêter la ligne pour corriger les défauts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lean Enterprise Institute : Toyota Production System",
+        "url": "https://www.lean.org/lexicon/toyota-production-system"
+      },
+      {
+        "label": "Wikipédia : Toyota Production System",
+        "url": "https://en.wikipedia.org/wiki/Toyotism"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le jidoka chez Toyota ?",
+        "answer": "Le principe d'une machine qui s'arrête d'elle-même en cas de défaut, né des métiers à tisser de Sakichi Toyoda."
+      },
+      {
+        "question": "Que signifie produire en juste-à-temps ?",
+        "answer": "Fabriquer seulement ce qui est nécessaire, quand c'est nécessaire et dans la quantité nécessaire."
+      },
+      {
+        "question": "De quoi Taiichi Ohno s'est-il inspiré pour le flux tiré ?",
+        "answer": "Des supermarchés américains, où un rayon vidé est réapprovisionné par le poste en amont."
+      },
+      {
+        "question": "Comment le système Toyota s'est-il diffusé aux États-Unis ?",
+        "answer": "Avec NUMMI, coentreprise de Toyota et General Motors créée en Californie en 1984."
+      }
+    ]
+  },
+  {
+    "slug": "chili-11-juillet-1971-le-jour-ou-le-congres-a-nationalise-le-cuivre-a-l",
+    "title": "Chili, 11 juillet 1971 : le jour où le Congrès a nationalisé le cuivre à l'unanimité",
+    "summary": "Le 11 juillet 1971, le Congrès chilien adopte à l'unanimité une réforme constitutionnelle qui retire les grandes mines de cuivre aux compagnies américaines Anaconda et Kennecott. Ce récit s'appuie sur Memoria Chilena, le site patrimonial de la Bibliothèque nationale du Chili, et sur Wikipédia. Alors que des pays producteurs, comme la RDC avec le cobalt, cherchent à reprendre la main sur leurs minerais, il raconte l'un des actes fondateurs du nationalisme des ressources.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Sous Eduardo Frei, la « chilénisation » puis la « nationalisation négociée » de 1969 font entrer l'État au capital des mines : 51 % de Kennecott, 25 % d'Anaconda et de Cerro.",
+      "Le 11 juillet 1971, sous Salvador Allende, le Congrès vote à l'unanimité la réforme constitutionnelle de nationalisation totale, la loi 17.450.",
+      "L'État déduit des indemnités des « bénéfices excessifs » ; Chuquicamata, El Salvador et El Teniente ne reçoivent rien, et Codelco prend sa forme actuelle en 1976."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des mines géantes aux mains de compagnies américaines",
+        "text": "Selon Wikipédia, à la fin des années 1950, les trois grandes mines chiliennes sont Chuquicamata et El Salvador, détenues par Anaconda Copper, et El Teniente, détenue par Kennecott. Sous le président Eduardo Frei, la loi 16.425 du 25 janvier 1966 transforme le Bureau du cuivre en Corporation du cuivre et crée des sociétés mixtes. Le 26 juin 1969, Frei signe avec Anaconda, Kennecott et Cerro une « nationalisation négociée » : l'État acquiert 51 % des actions de Kennecott et 25 % de celles d'Anaconda et de Cerro, avec la possibilité de racheter le reste."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le vote unanime de 1971",
+        "text": "Arrivé au pouvoir, Salvador Allende envoie au Congrès un projet de réforme constitutionnelle au début de 1971. Memoria Chilena rapporte que le 11 juillet 1971, le Congrès l'approuve avec très peu de modifications et par un vote unanime : c'est la loi 17.450, qui organise la nationalisation totale. Wikipédia indique qu'elle est promulguée le 16 juillet et que la journée est baptisée « Jour de la dignité nationale ». Selon Wikipédia, la réforme transfère la pleine propriété des mines de cuivre à l'État."
+      },
+      {
+        "kind": "fait",
+        "heading": "La querelle des « bénéfices excessifs »",
+        "text": "L'indemnisation devait reposer sur la valeur comptable des actifs. Le gouvernement Allende y introduit une déduction pour « bénéfices excessifs » : en prenant 12 % comme taux de profit mondial, il estime que les compagnies ont gagné 774 millions de dollars de plus au Chili entre 1955 et 1970, selon Wikipédia. Cette déduction dépasse la valeur comptable : en octobre 1971, les mines de Chuquicamata, El Salvador et El Teniente ne reçoivent aucune indemnité. Le département d'État américain y voit une grave atteinte aux pratiques internationales. Le régime de Pinochet accepte plus tard de verser à Anaconda plus de 250 millions de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Codelco, héritière de 1971",
+        "text": "D'après Wikipédia, la Corporación Nacional del Cobre de Chile, Codelco, est formalisée par un décret du 1er avril 1976, sous Pinochet, à partir des compagnies nationalisées en 1971. En 2025, elle est le deuxième producteur mondial de cuivre avec 1,332 million de tonnes, et ses dividendes vont à l'État."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un précédent toujours invoqué",
+        "text": "La nationalisation de 1971 reste un symbole au Chili, puisque même l'opposition à Allende l'a votée. Elle montre aussi les limites de l'exercice : le différend sur les indemnités a pesé sur les relations avec les États-Unis, et Wikipédia note que la production de Codelco stagne ou recule depuis au moins 2004."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Memoria Chilena (Bibliothèque nationale du Chili) : la nationalisation de la grande mine de cuivre, 1964-1971",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3622.html"
+      },
+      {
+        "label": "Wikipédia : Chilean nationalization of copper",
+        "url": "https://en.wikipedia.org/wiki/Chilean_nationalization_of_copper"
+      },
+      {
+        "label": "Wikipédia : Codelco",
+        "url": "https://en.wikipedia.org/wiki/Codelco"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle loi nationalise le cuivre chilien en 1971 ?",
+        "answer": "La loi 17.450, réforme constitutionnelle votée à l'unanimité par le Congrès le 11 juillet 1971."
+      },
+      {
+        "question": "Qu'est-ce que la « nationalisation négociée » de 1969 au Chili ?",
+        "answer": "L'accord de Frei avec les compagnies : l'État prend 51 % de Kennecott et 25 % d'Anaconda et de Cerro."
+      },
+      {
+        "question": "Que sont les « bénéfices excessifs » déduits des indemnités par Allende ?",
+        "answer": "Les profits jugés supérieurs à un taux mondial de 12 %, estimés à 774 millions de dollars entre 1955 et 1970."
+      },
+      {
+        "question": "Quelle entreprise publique hérite des mines nationalisées en 1971 ?",
+        "answer": "Codelco, formalisée par un décret du 1er avril 1976."
+      }
+    ]
+  },
+  {
+    "slug": "bell-labs-decembre-1947-le-transistor-l-invention-qui-a-remplace-les-tubes-a",
+    "title": "Bell Labs, décembre 1947 : le transistor, l'invention qui a remplacé les tubes à vide",
+    "summary": "Le 16 décembre 1947, John Bardeen et Walter Brattain, aux Laboratoires Bell, font fonctionner le premier transistor, dit à pointes. Ce récit s'appuie sur le Computer History Museum, sur Nokia Bell Labs et sur l'American Physical Society. Alors que les puces électroniques, qui en contiennent des milliards, sont devenues un enjeu stratégique, il rappelle d'où vient leur composant de base.",
+    "topic": "technologie",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 16 décembre 1947, Bardeen et Brattain obtiennent aux Laboratoires Bell le premier amplificateur à semi-conducteur : deux contacts en or posés sur une plaquette de germanium.",
+      "Le dispositif est présenté aux responsables du laboratoire le 23 décembre 1947, puis annoncé publiquement lors d'une conférence de presse à New York le 30 juin 1948.",
+      "Bardeen, Brattain et William Shockley reçoivent le prix Nobel de physique 1956 pour leurs recherches sur les semi-conducteurs et la découverte de l'effet transistor."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Remplacer des tubes peu fiables",
+        "text": "Après la guerre, les Laboratoires Bell cherchent un substitut aux tubes à vide et aux relais électromécaniques utilisés dans les réseaux téléphoniques, rappelle Nokia Bell Labs. Selon l'American Physical Society, ces tubes, des sortes d'ampoules modifiées qui contrôlaient le flux d'électrons pour amplifier un courant, étaient peu fiables, consommaient trop d'énergie et produisaient trop de chaleur. Le Computer History Museum indique que le groupe travaille sur des remplaçants à semi-conducteur pour ces tubes et ces commutateurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le « mois miracle » de 1947",
+        "text": "L'American Physical Society parle d'un « mois miracle », du 17 novembre au 23 décembre 1947. D'abord sur du silicium, puis sur du germanium, les chercheurs poussent une pointe d'or dans le matériau. Le 16 décembre 1947, selon le Computer History Museum, leurs recherches aboutissent au premier amplificateur à semi-conducteur : deux contacts en or très rapprochés, tenus par un coin en plastique, sur une petite plaque de germanium de haute pureté. La tension appliquée sur un contact module le courant qui traverse l'autre, ce qui amplifie le signal jusqu'à 100 fois, d'après le musée. Le 23 décembre, l'appareil est montré aux responsables du laboratoire ; Nokia Bell Labs mentionne une démonstration avec un microphone où le signal est amplifié environ dix-huit fois."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'annonce au prix Nobel",
+        "text": "Le nom de « transistor » est proposé par John Pierce, selon le Computer History Museum. Un brevet est déposé le 17 juin 1948 et les Laboratoires Bell annoncent publiquement l'invention lors d'une conférence de presse à New York le 30 juin 1948. En 1956, John Bardeen, Walter Brattain et William Shockley reçoivent le prix Nobel de physique pour leurs « recherches sur les semi-conducteurs et leur découverte de l'effet transistor », rappelle l'American Physical Society."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'American Physical Society souligne que le transistor a été le premier dispositif capable à la fois d'amplifier un signal électrique et de l'allumer ou de l'éteindre, et le qualifie d'invention la plus importante du XXe siècle, une appréciation qui reste un jugement. Cette double fonction d'amplificateur et d'interrupteur est celle qu'exploitent les puces électroniques actuelles, au cœur des rivalités industrielles entre grandes puissances. Les chiffres d'amplification diffèrent selon les sources, car ils ne décrivent pas la même expérience."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum — 1947 : invention du transistor à pointes",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+      },
+      {
+        "label": "Nokia Bell Labs — Prix Nobel de physique 1956",
+        "url": "https://www.nokia.com/bell-labs/about/awards/1956-nobel-prize-physics/"
+      },
+      {
+        "label": "American Physical Society — Site historique des Bell Telephone Laboratories",
+        "url": "https://aps.org/programs/honors/history/historicsites/transistor.cfm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel jour de 1947 le premier transistor a-t-il fonctionné aux Laboratoires Bell ?",
+        "answer": "Le 16 décembre 1947, grâce à John Bardeen et Walter Brattain."
+      },
+      {
+        "question": "Sur quel matériau reposait le premier transistor à pointes ?",
+        "answer": "Sur une petite plaque de germanium de haute pureté, avec deux contacts en or très rapprochés."
+      },
+      {
+        "question": "Quel composant le transistor devait-il remplacer dans les réseaux téléphoniques ?",
+        "answer": "Les tubes à vide, peu fiables, gourmands en énergie et producteurs de chaleur, ainsi que les relais électromécaniques."
+      },
+      {
+        "question": "Pour quoi Bardeen, Brattain et Shockley ont-ils reçu le prix Nobel de physique 1956 ?",
+        "answer": "Pour leurs recherches sur les semi-conducteurs et leur découverte de l'effet transistor."
+      },
+      {
+        "question": "Quelle double fonction le transistor a-t-il été le premier à assurer ?",
+        "answer": "Amplifier un signal électrique et l'allumer ou l'éteindre, comme un interrupteur."
+      }
+    ]
+  },
+  {
+    "slug": "berlin-1948-1949-le-pont-aerien-qui-a-fait-echouer-le-blocus-sovietique",
+    "title": "Berlin, 1948-1949 : le pont aérien qui a fait échouer le blocus soviétique",
+    "summary": "Du 24 juin 1948 au 12 mai 1949, l'Union soviétique coupe les accès terrestres et fluviaux à Berlin-Ouest ; Américains et Britanniques ravitaillent la ville par avion. Ce récit s'appuie sur l'Office de l'historien du département d'État américain, sur les Archives nationales britanniques et sur l'Encyclopædia Britannica. Il rappelle comment une ville a été tenue par un couloir aérien, au début de la guerre froide.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 24 juin 1948, après l'introduction du nouveau Deutsche Mark dans les zones occidentales et à Berlin-Ouest, les forces soviétiques bloquent les accès ferroviaires, routiers et fluviaux de la ville.",
+      "Le pont aérien commence le 26 juin 1948 et se poursuit jusqu'au 30 septembre 1949 ; 277 804 vols alliés acheminent 2,3 millions de tonnes de marchandises.",
+      "Le blocus est levé le 12 mai 1949 ; peu avant, les Occidentaux créent l'OTAN, et la République fédérale d'Allemagne naît dans les semaines qui suivent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une monnaie et un blocus",
+        "text": "Selon l'Office de l'historien du département d'État, Américains et Britanniques introduisent en juin 1948 le nouveau Deutsche Mark dans leur zone commune et à Berlin-Ouest, sans en informer les Soviétiques. La crise commence le 24 juin 1948, quand les forces soviétiques bloquent les accès ferroviaires, routiers et fluviaux aux secteurs occidentaux de la ville. L'Encyclopædia Britannica précise que, le même jour, les Soviétiques annoncent que l'administration quadripartite de Berlin a cessé et que les Alliés n'y ont plus aucun droit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Opération Vittles, opération Plainfare",
+        "text": "Les États-Unis lancent l'opération Vittles le 26 juin 1948, et le Royaume-Uni suit deux jours plus tard avec l'opération Plainfare, indique l'Office de l'historien. Les Archives nationales britanniques précisent qu'il faut acheminer 4 500 tonnes de marchandises par jour, puis 5 000 tonnes à l'automne, dont environ 2 000 tonnes de nourriture, le reste étant surtout du charbon. Les avions atterrissent à Tempelhof, dans le secteur américain, et à Gatow, base britannique ; en novembre 1948, les Français achèvent l'aéroport de Tegel en 90 jours. Selon l'Office de l'historien, un avion atterrit alors toutes les 45 secondes à Tempelhof."
+      },
+      {
+        "kind": "fait",
+        "heading": "La levée du blocus",
+        "text": "Le blocus est levé le 12 mai 1949, selon l'Encyclopædia Britannica et les Archives nationales britanniques ; l'Office de l'historien mentionne aussi le 11 mai pour la décision de Moscou. Le pont aérien continue jusqu'au 30 septembre 1949 pour constituer des réserves. Les Archives nationales britanniques font état de 277 804 vols alliés et de 2,3 millions de tonnes de ravitaillement ; la Britannica donne 2 323 738 tonnes et un coût total de 224 millions de dollars. Peu avant la fin du blocus, les Occidentaux créent l'OTAN, et deux semaines après sa levée, l'État ouest-allemand est fondé, bientôt suivi de l'Allemagne de l'Est."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le blocus de Berlin est souvent cité lorsque l'accès à une ville ou à une route commerciale devient un levier de pression, comme aujourd'hui autour des couloirs d'exportation en mer Noire. Il montre qu'un blocus peut être contourné sans affrontement direct, au prix d'un effort logistique considérable, et qu'il peut renforcer l'alliance qu'il visait à diviser. Ces lectures relèvent de l'interprétation ; les sources consultées ne font pas état d'un bilan des victimes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office de l'historien, département d'État américain — Le pont aérien de Berlin, 1948-1949",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+      },
+      {
+        "label": "Archives nationales britanniques — Charbon, calories et bombardiers à bonbons",
+        "url": "https://history.blog.gov.uk/2018/06/18/coal-calories-and-candy-bombers-the-berlin-airlift-1948-9/"
+      },
+      {
+        "label": "Encyclopædia Britannica — Blocus de Berlin",
+        "url": "https://www.britannica.com/event/Berlin-blockade"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel événement monétaire a déclenché le blocus de Berlin en juin 1948 ?",
+        "answer": "L'introduction du nouveau Deutsche Mark dans les zones occidentales et à Berlin-Ouest."
+      },
+      {
+        "question": "Combien de tonnes fallait-il acheminer chaque jour à Berlin-Ouest au début du pont aérien ?",
+        "answer": "4 500 tonnes par jour, puis 5 000 tonnes à l'automne 1948."
+      },
+      {
+        "question": "Quand le blocus soviétique de Berlin a-t-il été levé ?",
+        "answer": "Le 12 mai 1949, le pont aérien continuant jusqu'au 30 septembre 1949."
+      },
+      {
+        "question": "Combien de vols alliés le pont aérien de Berlin a-t-il compté ?",
+        "answer": "277 804 vols, qui ont acheminé 2,3 millions de tonnes de ravitaillement."
+      }
+    ]
+  },
+  {
     "slug": "algerie-france-alger-dement-tout-boycott-et-denonce-la-detention-d-un-agent",
     "title": "Algérie-France : Alger dément tout boycott et dénonce la détention d’un agent consulaire",
     "summary": "Lors d'une conférence de presse à Alger le 26 novembre 2026, le ministre algérien des Affaires étrangères, Ahmed Attaf, a démenti toute consigne politique visant à écarter les produits français du marché algérien, après l'annonce par Paris, le 13 novembre, de son intention de saisir la Commission européenne. Il a aussi dénoncé les conditions d'arrestation et de détention d'un agent consulaire algérien détenu en France depuis avril 2025. Les propos sont rapportés par trois médias algériens, TSA, L'Express DZ et Observ'Algérie ; aucune réaction officielle française n'y est citée.",

@@ -1,0 +1,129 @@
+name: MUNDI — immersion de la semaine (sélection et publication automatiques)
+
+# Ticket #142. Le dimanche à 18 h (heure de Paris, réglable), publie au plus une immersion par semaine :
+# l'étude de la semaine si la vérification distincte l'a validée, sinon une étude de réserve prête, sinon
+# la précédente reste en tête avec sa vraie date. Aucun modèle n'est appelé ici : les angles, le classement,
+# la rédaction et la vérification sont faits avant par les tâches planifiées (stock privé, editorial/immersion/).
+# Plusieurs déclenchements couvrent l'heure d'hiver (17 h UTC) et l'heure d'été (16 h UTC), plus des relances :
+# le script n'agit qu'après l'heure locale et ne publie jamais deux fois la même semaine.
+on:
+  schedule:
+    - cron: '7 16 * * 0'
+    - cron: '7 17 * * 0'
+    - cron: '37 17 * * 0'
+    - cron: '7 19 * * 0'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Décider tout de suite, même avant l'heure (une seule immersion par semaine reste garantie)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mundi-immersion-weekly
+  cancel-in-progress: false
+
+jobs:
+  immersion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Unit tests for the weekly selection
+        run: node --test tests/immersions.test.mjs tests/immersion-weekly.test.mjs
+      - name: Private editorial stock
+        env:
+          MUNDI_STOCK_TOKEN: ${{ secrets.MUNDI_STOCK_TOKEN }}
+        run: |
+          set -euo pipefail
+          scripts/stock-remote.sh
+          git fetch stock refs/heads/editorial-stock:refs/remotes/stock/editorial-stock
+          git worktree add --detach "$RUNNER_TEMP/mundi-stock" stock/editorial-stock
+      - name: Decide this week's immersion
+        id: decide
+        env:
+          MUNDI_STOCK_DIR: ${{ runner.temp }}/mundi-stock
+          MUNDI_IMMERSION_DAY: ${{ vars.MUNDI_IMMERSION_DAY }}
+          MUNDI_IMMERSION_HOUR: ${{ vars.MUNDI_IMMERSION_HOUR }}
+          MUNDI_IMMERSION_TZ: ${{ vars.MUNDI_IMMERSION_TZ }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          set -euo pipefail
+          mkdir -p reports
+          node scripts/immersion-weekly.mjs decide $FORCE
+          echo "outcome=$(node -p "require('./reports/immersion-decision.json').outcome")" >> "$GITHUB_OUTPUT"
+          echo "study=$(node -p "require('./reports/immersion-decision.json').studyId ?? ''")" >> "$GITHUB_OUTPUT"
+      - name: Publish to main (kill switch MUNDI_AUTOPUBLISH=off)
+        id: publish
+        if: steps.decide.outputs.outcome == 'publiee' || steps.decide.outputs.outcome == 'reserve'
+        env:
+          MUNDI_AUTOPUBLISH: ${{ vars.MUNDI_AUTOPUBLISH }}
+        run: |
+          set -euo pipefail
+          if [ "${MUNDI_AUTOPUBLISH:-on}" = "off" ]; then echo "::warning::Interrupteur MUNDI_AUTOPUBLISH=off : rien n'est publié."; echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          npm ci
+          npx playwright install chromium
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          STUDY="${{ steps.decide.outputs.study }}"
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main
+            git checkout -q --detach
+            git reset -q --hard origin/main
+            # Rejoué sur le main le plus récent : une semaine déjà publiée n'est jamais réécrite.
+            node scripts/immersion-weekly.mjs apply
+            if git diff --quiet -- content/immersions.json; then echo "Déjà publiée sur main."; echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+            node scripts/immersion-share-image.mjs "$STUDY"
+            node --test tests/immersions.test.mjs
+            npm run build
+            git add content/immersions.json "public/og/immersion-$STUDY.png"
+            git commit -q -m "immersion: étude de la semaine ${{ steps.decide.outputs.outcome == 'reserve' && '(réserve) ' || '' }}$STUDY"
+            if git push origin HEAD:main; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::Immersion non écrite sur main après 4 tentatives."; exit 1
+      - name: Confirm on the official site (published only once visible)
+        if: steps.publish.outputs.pushed == 'true'
+        env:
+          MUNDI_SITE_URL: ${{ vars.MUNDI_SITE_URL }}
+        run: node scripts/immersion-weekly.mjs verify-live
+      - name: Record the week's report in the private stock
+        if: always() && steps.decide.outputs.outcome != '' && steps.decide.outputs.outcome != 'pas-encore'
+        env:
+          MUNDI_STOCK_DIR: ${{ runner.temp }}/mundi-stock
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/mundi-stock"
+          node scripts/immersion-weekly.mjs record
+          git -C "$S" config user.name "github-actions[bot]"
+          git -C "$S" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$S" add -A editorial/immersion
+          if git -C "$S" diff --cached --quiet; then echo "Rien à consigner."; exit 0; fi
+          git -C "$S" commit -q -m "immersion: bilan $(node -p "require('./reports/immersion-decision.json').week")"
+          for attempt in 1 2 3 4; do
+            git -C "$S" fetch stock refs/heads/editorial-stock:refs/remotes/stock/editorial-stock
+            git -C "$S" rebase stock/editorial-stock
+            if git -C "$S" push stock HEAD:refs/heads/editorial-stock; then exit 0; fi
+            sleep 3
+          done
+          echo "::warning::Bilan non enregistré dans le stock."
+      - name: Summary
+        if: always() && steps.decide.outputs.outcome != ''
+        run: |
+          node -e '
+            const d=require("./reports/immersion-decision.json");
+            const label={publiee:"Étude de la semaine publiée",reserve:"Étude de réserve publiée",precedente:"Aucune étude prête : la précédente reste en tête","deja-publiee":"Déjà publiée cette semaine","pas-encore":"Pas encore l’heure"}[d.outcome]||d.outcome;
+            const live=d.live?(d.live.ok?"oui, visible sur "+d.live.site:"non (voir le journal)"):"—";
+            const md=["## Immersion — "+d.week,"","| | |","| --- | --- |","| Résultat | "+label+" |","| Étude | "+(d.studyId||"—")+" |","| En ligne | "+live+" |",
+              "| Raisons | "+(d.reasons||[]).join(" ; ")+" |","| Écartées | "+((d.rejected||[]).map(r=>r.id+" : "+r.reasons.join(", ")).join(" ; ")||"—")+" |",""].join("\n");
+            require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY,md);'

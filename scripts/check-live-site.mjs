@@ -30,12 +30,19 @@ export function checkTargets(publications){
     {path:"/actualites/",needle:"Publications documentées",label:"Page Publications"},
     {path:"/explorer/",needle:"Explorer les sujets et les publications",label:"Recherche publique"},
     {path:"/reviser/",needle:"Réviser les actualités et les cours",label:"Révision des publications"},
+    // Rubrique Immersion (#142) : l'index et l'étude de la semaine.
+    {path:"/immersion/",needle:'data-testid="immersion-index"',label:"Immersion"},
     ...news.slice(0,5).map(p=>({
       path:"/actualites/"+encodeURIComponent(p.slug)+"/",
       needle:p.title.slice(0,12),label:p.slug
     }))
   ];
 }
+const ENTITIES={amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "};
+export const readable=html=>String(html)
+  .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi,(m,e)=>e[0]==="#"?String.fromCodePoint(e[1]==="x"||e[1]==="X"?parseInt(e.slice(2),16):Number(e.slice(1))):ENTITIES[e.toLowerCase()]??m)
+  .replace(/[\u00a0\u202f]/g," ");
+const plain=t=>readable(t);
 export async function probe(site,targets,fetcher=fetch){
   if(site!==SITE)throw new Error("Unexpected host in production smoke check");
   const results=[];
@@ -51,9 +58,11 @@ export async function probe(site,targets,fetcher=fetch){
       if(!response.ok)error="HTTP "+status;
       else if(effective.hostname!==HOST)error="Unexpected redirect";
       else{
-        const html=await response.text();
+        // Texte comparé une fois les entités HTML décodées et les espaces insécables ramenés à
+        // une espace : « S&P » est servi « S&amp;P » (fausse alerte #143).
+        const html=readable(await response.text());
         if(html.length<250)error="HTML response too small";
-        else if(!html.includes(t.needle))error="Expected public content missing: "+t.label;
+        else if(!html.includes(plain(t.needle)))error="Expected public content missing: "+t.label;
         else ok=true;
       }
     }catch(e){error=String(e?.message||e).slice(0,150)}

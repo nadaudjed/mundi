@@ -123,3 +123,41 @@ En cas de conflit sur `plan.json` pendant le rebase, garder la version distante 
 4. Lancer la publication : déclencher le workflow `max-publish.yml` sur `main` (outil GitHub « run workflow »). Si c'est
    impossible, ne rien faire : il tourne aussi seul à 10h37 et 13h47 (heure de Paris).
 5. Terminer par un court bilan : brouillons vérifiés, verdicts, agents sans brouillon.
+
+## Immersion hebdomadaire (ticket #142 : 6 tâches, une étude au plus par semaine)
+
+Une étude géopolitique de 6 à 8 chapitres paraît le dimanche à 18 h (heure de Paris), sans décision de Jacques.
+Les tâches écrivent seulement dans le stock privé, `../mundi-stock/editorial/immersion/` ; la publication est faite
+par `.github/workflows/immersion-weekly.yml`. Chaque commande affiche sa consigne et le format attendu :
+
+```
+node scripts/immersion-weekly.mjs brief <propose|rank|write|check|reserve>   # MUNDI_STOCK_DIR=../mundi-stock
+node scripts/immersion-weekly.mjs validate <fichier>                         # contrôle de forme : « OK » attendu
+```
+
+| Tâche | Quand (Paris) | Rôle | Fichier écrit |
+| --- | --- | --- | --- |
+| Immersion angles | vendredi 10 h 23 | `brief propose` : jusqu'à 3 angles et leurs sources | `semaines/<semaine>/angles.json` |
+| Immersion classement | vendredi 12 h 41 | `brief rank` : agent distinct, classe, retient, journalise rejets et points à vérifier | `semaines/<semaine>/classement.json` |
+| Immersion rédaction | samedi 10 h 13 | `brief write` : rédige l'angle retenu | `semaines/<semaine>/brouillon.json` |
+| Immersion vérification | samedi 13 h 37 | `brief check` : vérification distincte du brouillon de la semaine | `semaines/<semaine>/verification.json` |
+| Immersion réserve | mercredi 11 h 29 | `brief reserve` : si la réserve compte moins de 2 études, en rédige une | `reserve/<id>.json` (`{"study":…}`) |
+| Immersion réserve vérification | jeudi 11 h 43 | `brief check` : vérifie chaque réserve sans champ `verification` et l'ajoute au même fichier | `reserve/<id>.json` |
+
+Règles propres à l'immersion :
+
+- Ne pas modifier un fichier écrit par une autre tâche ; le vérificateur ne corrige jamais une étude.
+- Préférer, pour la première phase, des sujets historiques ou des angles structurels bien documentés.
+- Une étude dont une affirmation importante manque de sources, qui porte des allégations sensibles ou qui demande une
+  relecture humaine n'est pas validée (`verdict` autre que `pass`, `sensitiveFlags` ou `humanReviewRequired`) : elle
+  reste en attente (`attente/`) et la réserve est utilisée. Aucun brouillon n'est mis en ligne pour remplir la semaine.
+- Pas de bloc `timeline`, `map` ni `figures` (réservés aux dossiers déjà validés) ; un graphique `chart` seulement avec
+  des valeurs écrites telles quelles dans une source citée.
+- Les mises à jour d'une étude passent par son dossier et ne comptent pas comme une nouvelle immersion.
+
+Pousser comme les autres tâches (jamais de force) :
+
+```bash
+cd ../mundi-stock && git add editorial/immersion && git commit -m "immersion: <rôle> <semaine>"
+for i in 1 2 3 4; do git fetch origin editorial-stock && git rebase origin/editorial-stock && git push origin HEAD:refs/heads/editorial-stock && break; sleep 5; done
+```

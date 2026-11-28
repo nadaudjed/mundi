@@ -43,7 +43,7 @@ export function sortedUpdates<T extends { date: string }>(updates: readonly T[])
 }
 
 /** Résumé léger pour Bibliothèque : titre et mises à jour, sans le contenu du dossier. */
-export type DossierSummary = { id: string; title: string; updates: DossierUpdate[] };
+export type DossierSummary = { id: string; title: string; updates: DossierUpdate[]; immersion?: { href: string; title: string } };
 export const dossierSummaries = (): DossierSummary[] =>
   dossiers.map((d) => ({ id: d.id, title: d.title, updates: sortedUpdates(d.updates) }));
 

@@ -43,6 +43,11 @@ export function FollowedDossiers({ dossiers }: { dossiers: DossierSummary[] }) {
                 <h3 className="mt-1 text-[1.05rem] leading-snug font-semibold text-ink text-balance">
                   <Link href={dossierPath(id)} className="title-link">{d.title}</Link>
                 </h3>
+                {d.immersion && (
+                  <p className="mt-1 text-sm" data-testid="followed-immersion">
+                    <Link href={d.immersion.href} className="font-semibold text-accent underline underline-offset-4">Lire l&apos;immersion « {d.immersion.title} »</Link>
+                  </p>
+                )}
                 {latest ? (
                   <p className="mt-1.5 text-sm leading-relaxed text-ink" data-testid="followed-update">
                     <span className="mr-2 rounded-xs bg-accent px-1.5 py-0.5 text-[0.7rem] font-semibold text-white">Nouveau</span>

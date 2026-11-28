@@ -746,3 +746,10 @@ html[data-intro="wait"] .intro * {
     display: none;
   }
 }
+
+/* Immersion (ticket #142) : progression par chapitre, retour bref sans déplacement. */
+.immersion-step { transition: background-color 160ms ease-out; }
+.immersion-chapter > h2:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  .immersion-step { transition: none; }
+}

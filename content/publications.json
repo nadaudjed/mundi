@@ -1,5 +1,965 @@
 [
   {
+    "slug": "pourquoi-diversifier-un-portefeuille-correlation-repartition-et-risque-qui",
+    "title": "Pourquoi diversifier un portefeuille ? Corrélation, répartition et risque qui demeure",
+    "summary": "Diversifier, c'est répartir son argent entre des placements qui ne se comportent pas de la même façon au même moment, pour réduire le risque de tout perdre sur un seul pari. La méthode ne supprime pas les pertes : elle les amortit, à condition de regarder l'ensemble du patrimoine, de tenir compte de son horizon et de vérifier régulièrement la répartition. Article fondé sur deux fiches de l'Autorité des marchés financiers (octobre 2023) et sur les guides pour épargnants de la SEC, le gendarme boursier américain.",
+    "topic": "finance",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'AMF, il faut « associer des placements qui ne se comportent pas de la même façon au même moment » : c'est l'idée de corrélation, même si le mot n'est pas employé.",
+      "La diversification se joue entre grandes classes d'actifs (actions, obligations, liquidités, immobilier) et au sein de chacune : la SEC estime qu'il faut au moins une douzaine d'actions choisies avec soin pour être vraiment diversifié.",
+      "Elle ne garantit rien : tout placement comporte un risque, un fonds trop spécialisé peut ne pas diversifier, et multiplier les lignes ajoute des frais qui réduisent le rendement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ne pas mettre tous ses œufs dans le même panier",
+        "text": "L'Autorité des marchés financiers (AMF) présente la diversification comme « le premier conseil donné à tout épargnant » : ne pas placer toute son épargne sur le même placement, afin de réduire le risque de faire un placement perdant. La Securities and Exchange Commission (SEC) américaine la définit de la même manière, comme le fait de répartir son argent entre différents investissements pour réduire le risque. Ce n'est pas un portefeuille type : selon l'AMF, le choix reste personnel et dépend de la situation financière, des objectifs et de la tolérance au risque de chacun."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi cela réduit le risque",
+        "text": "Le mécanisme tient en une phrase de l'AMF : il faut associer des placements qui ne se comportent pas de la même façon au même moment. La SEC le formule ainsi : les facteurs qui pénalisent une classe d'actifs peuvent améliorer le rendement d'une autre, et historiquement les rendements des actions, des obligations et des liquidités n'ont pas monté et baissé en même temps. Les pertes d'un compartiment sont alors en partie compensées par la tenue d'un autre, ce qui rend l'évolution de l'ensemble plus régulière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Entre les classes d'actifs et à l'intérieur de chacune",
+        "text": "La SEC distingue l'allocation d'actifs, qui consiste à partager un portefeuille entre actions, obligations et liquidités, de la diversification au sein de chaque catégorie. Pour les actions, l'AMF recommande d'investir sur différentes zones géographiques et différents secteurs ; la SEC juge qu'une liste de quatre ou cinq titres ne suffit pas. Les fonds, qui regroupent l'argent de nombreux investisseurs, permettent de détenir une petite part de nombreux titres, mais la SEC prévient qu'un fonds étroitement spécialisé ne diversifie pas forcément. L'AMF ajoute qu'un patrimoine surtout immobilier gagne à être complété par des placements dont la valeur n'évolue pas comme l'immobilier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Horizon, vue d'ensemble et vérification régulière",
+        "text": "L'AMF rappelle de commencer par une épargne de précaution disponible et sans risque, puis de réserver les placements de long terme à l'argent dont on n'aura pas besoin avant longtemps. Elle note que les épargnants surestiment souvent leur risque global en ne regardant que leurs placements risqués : seule une vue complète du patrimoine permet de l'évaluer. Comme la part la plus risquée fluctue davantage, la répartition dérive d'elle-même ; l'AMF conseille de la vérifier périodiquement, par exemple une fois par an. La SEC appelle rééquilibrage le retour à la répartition d'origine, par exemple tous les six ou douze mois, et signale qu'il peut entraîner des frais de transaction ou des conséquences fiscales."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la diversification ne fait pas",
+        "text": "Diversifier ne rend pas un portefeuille sans risque. La SEC rappelle que tout investissement comporte un risque et qu'on peut perdre tout ou partie de sa mise, et qu'ajouter des placements entraîne en général des frais supplémentaires qui réduisent le rendement. L'AMF souligne aussi qu'une épargne entièrement garantie n'est pas tout à fait sans risque, car l'inflation peut éroder sa valeur réelle à long terme. La diversification sert donc à prendre des risques de façon maîtrisée, pas à les faire disparaître."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, « Bien diversifier son épargne pour atteindre ses objectifs », 19 octobre 2023",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/lexique-simulateurs-et-outils-pratiques/mon-zoom-epargne/bien-diversifier-son-epargne-pour-atteindre-ses-objectifs"
+      },
+      {
+        "label": "AMF, « Placements : qu'est-ce qu'une diversification adéquate ? », 19 octobre 2023",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/placements-quest-ce-quune-diversification-adequate"
+      },
+      {
+        "label": "SEC / Investor.gov, « Asset Allocation and Diversification »",
+        "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+      },
+      {
+        "label": "SEC, « Beginners' Guide to Asset Allocation, Diversification, and Rebalancing »",
+        "url": "https://www.sec.gov/investor/pubs/assetallocation.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Selon l'AMF, quels placements faut-il associer pour bien diversifier ?",
+        "answer": "Des placements qui ne se comportent pas de la même façon au même moment, afin que les pertes de l'un soient en partie compensées par les autres."
+      },
+      {
+        "question": "Combien d'actions la SEC juge-t-elle nécessaires pour être vraiment diversifié ?",
+        "answer": "Au moins une douzaine d'actions choisies avec soin ; une liste de quatre ou cinq titres ne suffit pas."
+      },
+      {
+        "question": "Qu'appelle-t-on rééquilibrer un portefeuille ?",
+        "answer": "Ramener le portefeuille à sa répartition d'origine entre classes d'actifs, par exemple tous les six ou douze mois selon la SEC."
+      },
+      {
+        "question": "Un fonds garantit-il toujours la diversification ?",
+        "answer": "Non : selon la SEC, un fonds étroitement spécialisé ne diversifie pas forcément."
+      },
+      {
+        "question": "La diversification supprime-t-elle le risque de perte ?",
+        "answer": "Non : tout investissement comporte un risque et l'on peut perdre tout ou partie de sa mise ; la diversification permet seulement de prendre des risques de façon maîtrisée."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-relocaliser-une-production-couts-caches-savoir-faire-et-limites",
+    "title": "Pourquoi relocaliser une production ? Coûts cachés, savoir-faire et limites",
+    "summary": "Relocaliser ne se résume pas à comparer des salaires : les entreprises qui reviennent en France invoquent aussi les coûts logistiques, les malfaçons, la réactivité, l'automatisation et la proximité des fournisseurs. Mais les relocalisations restent marginales dans l'emploi industriel, et la réindustrialisation se heurte au manque de main-d'œuvre, de foncier et d'énergie. Article fondé sur l'étude Pipame de la DGE (décembre 2013), un compte rendu de la Banque des Territoires (novembre 2020) et un document de travail de France Stratégie (juillet 2024).",
+    "topic": "industrie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'étude Pipame, fondée sur une trentaine de cas réels, décrit les vagues de relocalisations comme une « combinaison d'une automatisation efficiente et d'une meilleure réactivité face au marché ».",
+      "Les coûts cachés de la production lointaine pèsent : malfaçons à reprendre, surstockages, risques de péremption, aléas de livraison ; le coût salarial est relativisé, mais pas effacé.",
+      "Selon des travaux de Trendeo cités par la Banque des Territoires, les relocalisations n'ont représenté que 1 % des créations d'emplois industriels de 2009 à 2019 : elles restent un moyen parmi d'autres de réindustrialiser."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que recouvre le mot relocalisation",
+        "text": "En 2013, une étude du Pôle interministériel de prospective et d'anticipation des mutations économiques (Pipame), publiée par la Direction générale des entreprises (DGE), a analysé une trentaine de cas réels de relocalisations en France. Elle distingue trois familles : les relocalisations d'arbitrage, les relocalisations de retour, après une délocalisation, et les relocalisations de développement compétitif. Elle les rattache à plusieurs logiques : optimiser la production, se repositionner dans la chaîne de valeur, sécuriser un écosystème, valoriser une image ou réduire des coûts parfois cachés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les coûts qui ne se voient pas sur la fiche de paie",
+        "text": "L'étude souligne que l'évolution des coûts de transport et de logistique joue un rôle important, de même que des coûts cachés : reprise des malfaçons, surstockages, risques de péremption et aléas de livraison. Elle décrit les vagues de relocalisations comme la combinaison d'une automatisation efficiente et d'une meilleure réactivité face au marché, et cite la montée en qualité et la présence de fournisseurs locaux nombreux et compétents. Elle parle d'une relativisation, « mais non une disparition », du critère des coûts salariaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un phénomène réel mais modeste",
+        "text": "Un compte rendu publié par la Banque des Territoires en novembre 2020 rappelle que l'industrie est passée de 15 % à 10 % du PIB entre 2000 et 2020. Selon les travaux du cabinet Trendeo qui y sont cités, les relocalisations ont représenté 1 % des créations d'emplois industriels de 2009 à 2019, et les délocalisations ne sont pas la cause première des pertes d'emplois industriels. Les intervenants y défendent une politique générale de réindustrialisation plutôt que des mesures ciblées sur la seule relocalisation, et mettent en garde contre la perte des compétences et des savoir-faire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les contraintes d'une réindustrialisation",
+        "text": "Dans un document de travail de juillet 2024, France Stratégie chiffre plusieurs scénarios de réindustrialisation à l'horizon 2035. L'industrie y fournit 3,1 millions d'emplois en 2022, environ 11 % de l'emploi en France métropolitaine. Les auteurs relèvent des tensions sur la main-d'œuvre, l'électricité bas carbone, le foncier et l'eau : dans le scénario où l'industrie manufacturière atteindrait 12 % du PIB, il faudrait de 23 000 à 30 000 hectares supplémentaires d'ici 2035, et la consommation d'électricité de l'industrie passerait de 106 TWh en 2022 à 165 TWh."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une décision d'entreprise, un objectif public",
+        "text": "Pour une entreprise, relocaliser est un calcul de coût complet, qui intègre logistique, qualité, délais et capacité à embaucher et former. Pour les pouvoirs publics, l'enjeu est plus large : sécuriser des approvisionnements, comme l'ont montré les débats sur les dépendances pendant la crise sanitaire, et restaurer la compétitivité du site France. Les sources consultées convergent sur un point : relocaliser une usine ne suffit pas sans les compétences, les terrains et l'énergie pour la faire tourner."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pipame / DGE, « Relocalisations d'activités industrielles en France », synthèse, décembre 2013",
+        "url": "https://www.strategie-plan.gouv.fr/files/2025-02/2013-12-relocalisation-synthese.pdf"
+      },
+      {
+        "label": "DGE, présentation de l'étude « Relocalisations d'activités industrielles en France »",
+        "url": "https://www.entreprises.gouv.fr/fr/etudes-et-statistiques/dossiers-de-la-dge/relocalisations-d-activites-industrielles-france"
+      },
+      {
+        "label": "Banque des Territoires, « Désindustrialisation et relocalisation en France : quels enseignements ? », 3 novembre 2020",
+        "url": "https://www.banquedesterritoires.fr/desindustrialisation-et-relocalisation-en-france-quels-enseignements"
+      },
+      {
+        "label": "France Stratégie, « Reindustrialising France by 2035 », document de travail n° 2024-02, juillet 2024",
+        "url": "https://www.strategie-plan.gouv.fr/files/2025-02/fs-2024-traduction_uk_lluansi_synth_v3-juillet.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels coûts cachés de la production lointaine l'étude Pipame de 2013 cite-t-elle ?",
+        "answer": "La reprise des malfaçons, les surstockages, les risques de péremption et les aléas de livraison, en plus des coûts de transport et de logistique."
+      },
+      {
+        "question": "Quelle combinaison explique les vagues de relocalisations selon l'étude Pipame ?",
+        "answer": "Une automatisation efficiente associée à une meilleure réactivité face au marché."
+      },
+      {
+        "question": "Quelle part des créations d'emplois industriels les relocalisations ont-elles représenté de 2009 à 2019 selon Trendeo ?",
+        "answer": "1 % des créations d'emplois industriels."
+      },
+      {
+        "question": "Quelles contraintes France Stratégie relève-t-elle pour réindustrialiser la France d'ici 2035 ?",
+        "answer": "Des tensions sur la main-d'œuvre, l'électricité bas carbone, le foncier et l'eau."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-marches-de-nombreux-minerais-critiques-restent-ils-si-opaques",
+    "title": "Pourquoi les marchés de nombreux minerais critiques restent-ils si opaques ?",
+    "summary": "Contrairement au pétrole, beaucoup de minerais critiques n'ont pas de prix de référence reconnu dans le monde : ils s'achètent surtout par contrats bilatéraux confidentiels, sur des marchés petits et concentrés, avec des qualités hétérogènes et des statistiques en retard. Résultat : des prix difficiles à lire et très volatils. Article fondé sur une analyse de l'Agence américaine d'information sur l'énergie (EIA) du 10 décembre 2025 et sur les éditions 2025 et 2026 du rapport de l'Agence internationale de l'énergie (AIE) sur les minerais critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'EIA, la plupart des marchés de minerais critiques sont moins transparents que les marchés énergétiques mûrs comme le pétrole brut ou le charbon, et beaucoup n'ont pas de prix de référence mondialement reconnu.",
+      "Les acheteurs passent souvent par des contrats bilatéraux, comme les accords d'enlèvement (offtake), généralement confidentiels, ce qui masque des informations utiles à la formation des prix.",
+      "D'après l'AIE, sur 20 minerais stratégiques, 75 % ont été plus volatils que le pétrole entre janvier 2014 et mars 2025, et la Chine est le raffineur dominant pour 19 d'entre eux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Pas de prix de référence comme pour le pétrole",
+        "text": "Pour le pétrole ou le gaz, des prix de référence connus dans le monde entier servent de boussole. L'EIA, l'agence statistique américaine de l'énergie, constate que beaucoup de minerais critiques utiles à l'énergie n'ont pas de tels repères, et que la plupart de leurs marchés sont moins transparents que ceux du pétrole brut ou du charbon. Cette transparence limitée freine la découverte des prix, c'est-à-dire la manière dont un marché fixe un prix à partir des offres et des demandes visibles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des contrats bilatéraux et confidentiels",
+        "text": "Selon l'EIA, les acheteurs se fournissent souvent par contrats bilatéraux, notamment des accords d'enlèvement (offtake) passés directement avec un producteur, en partie parce que l'offre est concentrée. Ces accords sont en général confidentiels, ce qui cache des détails utiles à la formation des prix. L'EIA ajoute que la concentration géographique de la production masque aussi les coûts, que les entreprises dominantes peuvent considérer comme confidentiels."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des qualités hétérogènes et des données en retard",
+        "text": "Un même minerai peut se vendre sous différentes qualités, niveaux de raffinage et compositions chimiques, ce qui complique les comparaisons de prix entre régions et produits, note l'EIA. L'absence d'exigences de déclaration communes ajoute à l'opacité. Les données à jour sur les réserves, la production et les stocks sont rares : pour les minerais, les chiffres de production peuvent avoir un an de retard ou plus, et les sous-produits sont souvent absents des estimations. Le manque de données régulières sur les stocks et la consommation masque aussi la demande."
+      },
+      {
+        "kind": "fait",
+        "heading": "Petits marchés, prix volatils",
+        "text": "L'AIE juge que les marchés des minerais stratégiques restent relativement petits et opaques, ce qui rend les perturbations plus difficiles à détecter, et attribue leur volatilité à cette petite taille et à cette transparence limitée. Sur les 20 minerais qu'elle a analysés, 75 % ont été plus volatils que le pétrole entre janvier 2014 et mars 2025, et la moitié plus volatils que le gaz naturel. La Chine est le raffineur dominant pour 19 de ces 20 minerais, avec une part de marché moyenne d'environ 70 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est un enjeu de politique industrielle",
+        "text": "Dans son édition 2026, l'AIE estime que la transparence limitée des prix et l'incertitude sur la demande sur certains marchés contribuent à des risques élevés et compliquent le financement de nouveaux projets. Parmi les pistes qu'elle évoque figurent l'agrégation de la demande, des accords d'enlèvement facilités et des mécanismes de prix plancher et plafond ; l'édition 2025 recommandait déjà davantage de transparence et de traçabilité des chaînes d'approvisionnement. Tant que les prix restent difficiles à observer, investisseurs et industriels décident avec une information incomplète."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA, « Energy Minerals Observatory: The data deficits in critical supply chains », 10 décembre 2025",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=66824"
+      },
+      {
+        "label": "AIE, Global Critical Minerals Outlook 2025, « Broader view on energy-related strategic minerals »",
+        "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/broader-view-on-energy-related-strategic-minerals-what-risks-to-anticipate"
+      },
+      {
+        "label": "AIE, Global Critical Minerals Outlook 2026, « Policy pathways »",
+        "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/policy-pathways"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "volatilite-vs-petrole",
+        "kind": "stat",
+        "headline": "Trois minerais stratégiques sur quatre ont été plus volatils que le pétrole",
+        "source": {
+          "label": "AIE, Global Critical Minerals Outlook 2025, « Broader view on energy-related strategic minerals »",
+          "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/broader-view-on-energy-related-strategic-minerals-what-risks-to-anticipate"
+        },
+        "asOf": "2025-03-31",
+        "imageQuery": "copper cathode stack",
+        "measure": {
+          "value": 75,
+          "unit": "%",
+          "label": "Minerais stratégiques plus volatils que le pétrole",
+          "scope": "20 minerais stratégiques analysés par l'AIE",
+          "period": "Janvier 2014 à mars 2025",
+          "denominator": "des 20 minerais stratégiques analysés"
+        },
+        "context": "La moitié ont aussi été plus volatils que le gaz naturel."
+      },
+      {
+        "id": "raffinage-chinois",
+        "kind": "stat",
+        "headline": "La Chine domine le raffinage de 19 minerais stratégiques sur 20",
+        "source": {
+          "label": "AIE, Global Critical Minerals Outlook 2025, « Broader view on energy-related strategic minerals »",
+          "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/broader-view-on-energy-related-strategic-minerals-what-risks-to-anticipate"
+        },
+        "asOf": "2025-03-31",
+        "imageQuery": "metal refinery furnace",
+        "measure": {
+          "value": 19,
+          "unit": "minerais",
+          "label": "Minerais pour lesquels la Chine est le raffineur dominant",
+          "scope": "20 minerais stratégiques analysés par l'AIE",
+          "period": "Édition 2025"
+        },
+        "context": "Part de marché moyenne d'environ 70 %."
+      },
+      {
+        "id": "sources-d-opacite",
+        "kind": "explication",
+        "headline": "D'où vient l'opacité des prix",
+        "source": {
+          "label": "EIA, « Energy Minerals Observatory: The data deficits in critical supply chains », 10 décembre 2025",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=66824"
+        },
+        "asOf": "2025-12-10",
+        "imageQuery": "ore samples laboratory",
+        "steps": [
+          {
+            "label": "Contrats confidentiels",
+            "text": "Les achats passent souvent par des accords bilatéraux d'enlèvement, généralement confidentiels.",
+            "nature": "fait"
+          },
+          {
+            "label": "Qualités hétérogènes",
+            "text": "Qualités, niveaux de raffinage et compositions différents compliquent la comparaison des prix.",
+            "nature": "fait"
+          },
+          {
+            "label": "Statistiques en retard",
+            "text": "Les données de production peuvent avoir un an de retard ou plus ; stocks et consommation sont mal connus.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qui manque à beaucoup de minerais critiques, par rapport au pétrole, selon l'EIA ?",
+        "answer": "Un prix de référence reconnu dans le monde entier, qui servirait de repère au marché."
+      },
+      {
+        "question": "Qu'est-ce qu'un accord d'enlèvement (offtake) pour un minerai ?",
+        "answer": "Un contrat bilatéral passé directement entre un acheteur et un producteur, généralement confidentiel."
+      },
+      {
+        "question": "Pourquoi les qualités hétérogènes compliquent-elles la lecture des prix des minerais ?",
+        "answer": "Parce qu'un même minerai se vend sous différentes qualités, niveaux de raffinage et compositions chimiques, ce qui rend les comparaisons de prix difficiles."
+      },
+      {
+        "question": "Pour combien des 20 minerais stratégiques étudiés par l'AIE la Chine est-elle le raffineur dominant ?",
+        "answer": "Pour 19 sur 20, avec une part de marché moyenne d'environ 70 %."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-villes-sont-elles-plus-chaudes-que-la-campagne-l-ilot-de-chaleur",
+    "title": "Pourquoi les villes sont-elles plus chaudes que la campagne ? L'îlot de chaleur urbain",
+    "summary": "En ville, bitume et bâtiments stockent l'énergie du soleil le jour et la restituent la nuit, alors que la végétation et les sols perméables rafraîchissent l'air à la campagne. Ce phénomène, l'îlot de chaleur urbain, est surtout nocturne et aggrave les vagues de chaleur. Article fondé sur une brochure de Météo-France (2023), sur les pages de l'Agence américaine de protection de l'environnement (EPA) et sur un article de la Banque des Territoires du 17 novembre 2025 consacré aux cartes publiées par Météo-France.",
+    "topic": "environnement",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Météo-France, l'îlot de chaleur urbain se traduit par une température plus élevée la nuit en ville qu'à la campagne ; le phénomène est essentiellement nocturne.",
+      "Trois facteurs le favorisent : la forme de la ville, les propriétés des matériaux et la répartition entre surfaces minéralisées et végétalisées ; la chaleur des activités humaines joue, mais dans une moindre mesure.",
+      "Les cartes publiées par Météo-France le 13 novembre 2025 pour 47 agglomérations montrent des écarts avec la périphérie rurale pouvant atteindre +6,4 °C à Paris, +5,6 °C à Grenoble et +4,6 °C à Lyon."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un phénomène surtout nocturne",
+        "text": "Météo-France définit l'îlot de chaleur urbain comme une température plus élevée la nuit en ville qu'à la campagne, un phénomène essentiellement nocturne. L'agence américaine de protection de l'environnement (EPA) décrit les îlots de chaleur comme des zones urbanisées plus chaudes que les zones environnantes, qui peuvent se former de jour comme de nuit et sous tous les climats. Elle distingue les îlots de surface, généralement plus intenses le jour quand le soleil brille, des îlots atmosphériques, qui concernent l'air et varient beaucoup moins en intensité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des matériaux qui stockent la chaleur",
+        "text": "À la campagne, explique Météo-France, la végétation et les sols perméables évaporent de l'eau et consomment ainsi une partie de l'énergie solaire. En ville, cette énergie est emmagasinée dans les matériaux des bâtiments et dans les surfaces imperméables comme le bitume, qui la restituent la nuit. L'EPA ajoute que chaussées et toitures classiques réfléchissent moins le rayonnement solaire que les arbres et la végétation, et que des rues étroites bordées de bâtiments hauts forment des canyons urbains qui bloquent le vent. Un temps calme et un ciel dégagé aggravent le phénomène ; le vent et les nuages le limitent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Forme urbaine, matériaux, végétation",
+        "text": "Météo-France retient trois facteurs : la morphologie de la ville, c'est-à-dire la taille et l'orientation des bâtiments et leur exposition au soleil et au vent ; les propriétés radiatives et thermiques des matériaux ; et le mode d'occupation des sols, entre surfaces minéralisées et végétalisées. La chaleur rejetée par les véhicules, les climatiseurs ou l'industrie peut aussi jouer, mais dans une moindre mesure selon Météo-France. L'organisme précise que la pollution de l'air ne crée pas l'îlot de chaleur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts mesurés en France",
+        "text": "Le 13 novembre 2025, Météo-France a publié en libre accès des cartes d'îlot de chaleur urbain pour 47 agglomérations, à 250 mètres de résolution, pour une journée d'été fortement ensoleillée, rapporte la Banque des Territoires. Les écarts avec la périphérie rurale peuvent atteindre +6,4 °C à Paris, +5,6 °C à Grenoble et +4,6 °C à Lyon. Ces cartes sont issues d'une modélisation combinant données météorologiques, occupation du sol et caractéristiques urbaines, dans le cadre du projet de recherche MApUCE. Aux États-Unis, l'EPA estime l'écart avec les zones périphériques à environ 1 à 7 °F le jour et 2 à 5 °F la nuit."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Santé et adaptation",
+        "text": "Météo-France qualifie l'îlot de chaleur de phénomène aggravant des vagues de chaleur, qui pèse sur le bien-être et la santé des habitants. L'EPA rappelle que les épisodes de forte chaleur contribuent à des décès et que les îlots de chaleur réduisent le rafraîchissement nocturne ; personnes âgées, jeunes enfants, ménages modestes et travailleurs en extérieur sont les plus exposés. Les leviers étudiés sont connus : davantage de végétation, des matériaux plus réfléchissants, des toits végétalisés ou réfléchissants, des chaussées plus fraîches et des espaces d'eau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Météo-France, brochure « Comprendre le phénomène d'îlot de chaleur urbain », 2023",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Brochure_ICU_web_V11.pdf"
+      },
+      {
+        "label": "EPA, « Learn About Heat Island Effects »",
+        "url": "https://epa.gov/heatislands/learn-about-heat-island-effects"
+      },
+      {
+        "label": "EPA, « What Are Heat Islands? »",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      },
+      {
+        "label": "EPA, « Adapting to Heat »",
+        "url": "https://www.epa.gov/heatislands/adapting-heat"
+      },
+      {
+        "label": "Banque des Territoires (Localtis), cartes d'îlot de chaleur urbain de Météo-France, 17 novembre 2025",
+        "url": "https://www.banquedesterritoires.fr/meteo-france-publie-des-cartes-dilot-de-chaleur-urbain-pour-47-agglomerations"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "ecarts-trois-villes",
+        "kind": "comparaison",
+        "headline": "Jusqu'à +6,4 °C à Paris par rapport à la campagne alentour",
+        "source": {
+          "label": "Banque des Territoires (Localtis), cartes d'îlot de chaleur urbain de Météo-France, 17 novembre 2025",
+          "url": "https://www.banquedesterritoires.fr/meteo-france-publie-des-cartes-dilot-de-chaleur-urbain-pour-47-agglomerations"
+        },
+        "asOf": "2025-11-13",
+        "imageQuery": "city rooftops aerial",
+        "items": [
+          {
+            "value": 6.4,
+            "unit": "°C",
+            "label": "Paris",
+            "scope": "Écart maximal avec la périphérie rurale",
+            "period": "Journée d'été fortement ensoleillée, modélisation",
+            "decimals": 1
+          },
+          {
+            "value": 5.6,
+            "unit": "°C",
+            "label": "Grenoble",
+            "scope": "Écart maximal avec la périphérie rurale",
+            "period": "Journée d'été fortement ensoleillée, modélisation",
+            "decimals": 1
+          },
+          {
+            "value": 4.6,
+            "unit": "°C",
+            "label": "Lyon",
+            "scope": "Écart maximal avec la périphérie rurale",
+            "period": "Journée d'été fortement ensoleillée, modélisation",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "agglomerations-cartographiees",
+        "kind": "stat",
+        "headline": "47 agglomérations françaises disposent d'une carte d'îlot de chaleur",
+        "source": {
+          "label": "Banque des Territoires (Localtis), cartes d'îlot de chaleur urbain de Météo-France, 17 novembre 2025",
+          "url": "https://www.banquedesterritoires.fr/meteo-france-publie-des-cartes-dilot-de-chaleur-urbain-pour-47-agglomerations"
+        },
+        "asOf": "2025-11-13",
+        "imageQuery": "weather station instruments",
+        "measure": {
+          "value": 47,
+          "unit": "villes",
+          "label": "Agglomérations cartographiées par Météo-France",
+          "scope": "France",
+          "period": "Publication du 13 novembre 2025"
+        },
+        "context": "Cartes en libre accès, à 250 mètres de résolution."
+      },
+      {
+        "id": "jour-nuit-materiaux",
+        "kind": "explication",
+        "headline": "Comment la ville piège la chaleur du jour pour la rendre la nuit",
+        "source": {
+          "label": "Météo-France, brochure « Comprendre le phénomène d'îlot de chaleur urbain », 2023",
+          "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Brochure_ICU_web_V11.pdf"
+        },
+        "asOf": "2023-01-01",
+        "imageQuery": "asphalt road heat",
+        "steps": [
+          {
+            "label": "Le jour",
+            "text": "L'énergie solaire est emmagasinée dans les matériaux des bâtiments et les surfaces imperméables comme le bitume.",
+            "nature": "fait"
+          },
+          {
+            "label": "La nuit",
+            "text": "Ces matériaux restituent la chaleur stockée : la ville reste plus chaude que la campagne.",
+            "nature": "fait"
+          },
+          {
+            "label": "À la campagne",
+            "text": "Végétation et sols perméables évaporent de l'eau et consomment une partie de l'énergie solaire.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un îlot de chaleur urbain selon Météo-France ?",
+        "answer": "Une température plus élevée la nuit en ville qu'à la campagne ; le phénomène est essentiellement nocturne."
+      },
+      {
+        "question": "Pourquoi la ville reste-t-elle chaude la nuit ?",
+        "answer": "Parce que l'énergie solaire, emmagasinée le jour dans les bâtiments et les surfaces imperméables comme le bitume, est restituée la nuit."
+      },
+      {
+        "question": "Quels sont les trois facteurs qui favorisent l'îlot de chaleur urbain selon Météo-France ?",
+        "answer": "La morphologie de la ville, les propriétés radiatives et thermiques des matériaux et la répartition entre surfaces minéralisées et végétalisées."
+      },
+      {
+        "question": "La pollution de l'air crée-t-elle l'îlot de chaleur urbain ?",
+        "answer": "Non : selon Météo-France, la pollution atmosphérique ne crée pas l'îlot de chaleur urbain."
+      },
+      {
+        "question": "Quels leviers permettent de réduire l'îlot de chaleur urbain ?",
+        "answer": "Plus de végétation, des matériaux réfléchissants, des toits végétalisés ou réfléchissants, des chaussées plus fraîches et des espaces d'eau."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-un-modele-d-ia-open-source-et-pourquoi-les-poids-ne-suffisent-pas",
+    "title": "Qu'est-ce qu'un modèle d'IA open source, et pourquoi les poids ne suffisent pas",
+    "summary": "Publier les poids d'un modèle d'intelligence artificielle ne suffit pas à le rendre open source. L'Open Source Initiative exige, depuis la version 1.0 de sa définition, les poids, le code d'entraînement et une description détaillée des données. Le règlement européen sur l'IA retient de son côté une licence libre et la publication des paramètres pour alléger certaines obligations. L'article compare ces deux textes, sans juger aucun modèle en particulier.",
+    "topic": "technologie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Open Source Initiative, une IA open source doit pouvoir être utilisée, étudiée, modifiée et partagée par tous, pour tout usage et sans demander d'autorisation.",
+      "La définition 1.0 exige trois éléments : les paramètres du modèle, comme les poids, le code complet d'entraînement et d'exécution, et des informations suffisantes sur les données d'entraînement.",
+      "Le règlement européen sur l'IA dispense les modèles sous licence libre, dont les poids et l'architecture sont publics, de deux obligations de documentation, sauf s'ils présentent un risque systémique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quatre libertés héritées du logiciel libre",
+        "text": "L'Open Source Initiative, l'organisation qui tient la liste des licences open source reconnues, a publié la version 1.0 de sa définition de l'IA open source. Elle reprend les libertés du logiciel libre : utiliser le système pour n'importe quel usage sans demander la permission, étudier son fonctionnement et inspecter ses composants, le modifier pour n'importe quel usage, y compris pour changer ses résultats, et le partager, modifié ou non. Pour l'organisation, ces libertés supposent un préalable : avoir accès à la forme qui permet réellement de modifier le système."
+      },
+      {
+        "kind": "fait",
+        "heading": "Poids, code et informations sur les données",
+        "text": "Un logiciel classique se modifie à partir de son code source. Un modèle d'apprentissage automatique est plus composite. La définition exige donc trois éléments. D'abord les paramètres, comme les poids, ces valeurs numériques fixées pendant l'entraînement. Ensuite le code complet utilisé pour entraîner et faire fonctionner le système, y compris le traitement et le filtrage des données. Enfin des informations sur les données d'entraînement assez détaillées pour qu'une personne compétente puisse construire un système substantiellement équivalent : provenance, sélection, étiquetage, filtrage, et liste des données publiques ou accessibles auprès de tiers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les données elles-mêmes ne sont pas exigées",
+        "text": "La définition n'impose pas de publier toutes les données d'entraînement. Sa foire aux questions avance plusieurs raisons : certaines données ne peuvent pas être partagées légalement, comme en IA médicale, à cause du droit d'auteur ou de la protection de la vie privée, et le droit de les rediffuser varie selon les pays. Exiger toutes les données reléguerait, selon l'organisation, l'IA open source à une niche de modèles entraînés sur des données ouvertes. Les informations sur les données doivent en revanche permettre à d'autres de reprendre le travail. Ce compromis reste discuté : il ne garantit pas une reproduction à l'identique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Poids ouverts ne veut pas dire open source",
+        "text": "Beaucoup de modèles sont diffusés avec leurs poids téléchargeables, mais sous une licence qui limite certains usages ou sans le code d'entraînement. L'Open Source Initiative indique que plusieurs modèles analysés pendant l'élaboration de sa définition ne la respectaient pas, faute de composants requis ou parce que leurs conditions juridiques étaient incompatibles avec ses principes. Elle précise que ces analyses ne valent pas certification."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que retient le droit européen",
+        "text": "Le règlement européen sur l'IA impose aux fournisseurs de modèles d'IA à usage général quatre obligations : une documentation technique, des informations pour les entreprises qui intègrent le modèle, une politique de respect du droit d'auteur et un résumé public des contenus d'entraînement. Les deux premières ne s'appliquent pas aux modèles publiés sous une licence libre permettant l'accès, l'usage, la modification et la distribution, dont les paramètres, y compris les poids, l'architecture et les informations d'usage sont publics. Les deux dernières restent dues, et l'exemption ne vaut pas pour les modèles présentant un risque systémique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux définitions, deux usages",
+        "text": "Les deux textes ne poursuivent pas le même but. La définition de l'Open Source Initiative est une norme de communauté, qui sert à juger si un système peut être librement étudié et repris. Le règlement européen est une loi, qui fixe des obligations et ne mentionne pas la définition de l'organisation dans son article 53. Un même modèle peut donc bénéficier de l'allègement européen sans remplir la définition de l'Open Source Initiative, par exemple si son code d'entraînement n'est pas publié."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Open Source Initiative, The Open Source AI Definition 1.0",
+        "url": "https://opensource.org/ai/open-source-ai-definition"
+      },
+      {
+        "label": "Open Source Initiative, FAQ de la définition de l'IA open source",
+        "url": "https://opensource.org/ai/faq"
+      },
+      {
+        "label": "Commission européenne, AI Act Service Desk, article 53",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les quatre libertés de la définition de l'IA open source de l'Open Source Initiative ?",
+        "answer": "Utiliser le système pour tout usage sans demander la permission, l'étudier, le modifier et le partager, modifié ou non."
+      },
+      {
+        "question": "Quels trois éléments un modèle d'IA doit-il fournir pour être open source selon l'Open Source Initiative ?",
+        "answer": "Ses paramètres comme les poids, le code complet d'entraînement et d'exécution, et des informations détaillées sur les données d'entraînement."
+      },
+      {
+        "question": "Pourquoi la définition de l'IA open source n'exige-t-elle pas de publier toutes les données d'entraînement ?",
+        "answer": "Parce que certaines données ne peuvent pas être partagées légalement, par exemple en IA médicale, à cause du droit d'auteur ou de la vie privée."
+      },
+      {
+        "question": "Quelles obligations le règlement européen sur l'IA allège-t-il pour un modèle sous licence libre ?",
+        "answer": "La documentation technique et les informations destinées aux entreprises qui l'intègrent ; la politique de droit d'auteur et le résumé des contenus d'entraînement restent dus."
+      },
+      {
+        "question": "Dans quel cas un modèle sous licence libre ne bénéficie-t-il pas de l'allègement européen ?",
+        "answer": "Lorsqu'il s'agit d'un modèle d'IA à usage général présentant un risque systémique."
+      }
+    ]
+  },
+  {
+    "slug": "comment-une-entreprise-gagne-de-l-argent-du-chiffre-d-affaires-au-resultat-net",
+    "title": "Comment une entreprise gagne de l'argent : du chiffre d'affaires au résultat net",
+    "summary": "Vendre ne suffit pas : entre le chiffre d'affaires et le bénéfice, une entreprise paie ses achats, ses salariés, ses impôts et ses dettes. Cet article suit les étapes du compte de résultat, de la valeur ajoutée à l'excédent brut d'exploitation puis au résultat net, à partir des fiches du ministère de l'Économie et de Bpifrance Création, et des taux de marge par secteur publiés par l'Insee pour 2021.",
+    "topic": "entreprises",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le compte de résultat regroupe sur un an les revenus et les charges de l'entreprise : si les revenus dépassent les charges, elle est bénéficiaire, sinon elle est en perte.",
+      "La valeur ajoutée mesure ce que l'entreprise ajoute aux achats faits à l'extérieur ; une fois payés les salariés et certains impôts, il reste l'excédent brut d'exploitation, ressource pour investir et rémunérer le capital.",
+      "En 2021, selon l'Insee, le taux de marge des entreprises françaises était de 29,9 %, de 21,1 % dans la construction à 33,9 % dans les transports, et de 59,5 % dans l'immobilier."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le compte de résultat, film d'une année",
+        "text": "Le ministère de l'Économie décrit le compte de résultat comme le document qui regroupe sur un an l'ensemble des enrichissements et des appauvrissements de l'entreprise. Il additionne les produits de l'année, au premier rang desquels le chiffre d'affaires, c'est-à-dire les ventes, et en soustrait toutes les charges. La différence s'appelle le résultat net : un bénéfice s'il est positif, une perte s'il est négatif. Bpifrance Création rappelle que c'est ce document qu'un créateur d'entreprise présente aux financeurs pour prouver que son projet peut être rentable."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la vente à la valeur ajoutée",
+        "text": "Pour comprendre d'où vient l'argent, les comptables découpent ce calcul en soldes intermédiaires de gestion. Pour un commerçant, la marge commerciale est la différence entre les ventes nettes et le coût d'achat des marchandises vendues. La valeur ajoutée additionne cette marge et la production de l'exercice, puis retire les consommations achetées à des tiers, comme l'énergie, les matières ou les services. Le ministère la présente comme la valeur que l'entreprise ajoute à ce qu'elle se procure auprès d'acteurs extérieurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'excédent brut d'exploitation, cœur de la rentabilité",
+        "text": "De la valeur ajoutée, on ajoute les subventions d'exploitation, puis on retire les impôts et taxes et les charges de personnel : on obtient l'excédent brut d'exploitation, ou EBE. Selon le ministère, il correspond au flux de trésorerie que peut générer l'activité courante une fois tous les produits encaissés et toutes les charges payées. L'Insee appelle taux de marge le rapport entre l'EBE et la valeur ajoutée : il indique la part de la richesse créée qui reste à l'entreprise, notamment pour rémunérer le capital et investir, après les salaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du résultat d'exploitation au résultat net",
+        "text": "L'EBE ne tient pas compte de l'usure des machines ni des dettes. Le résultat d'exploitation retire notamment les dotations aux amortissements et aux provisions. Vient ensuite le résultat financier, différence entre produits et charges financières, souvent négatif pour une entreprise endettée, puis le résultat exceptionnel, qui retrace par exemple la vente d'une machine. Le ministère prévient qu'une plus-value exceptionnelle ne signifie pas que l'exploitation soit rentable. Après la participation des salariés et l'impôt sur les bénéfices, reste le résultat net."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une marge élevée n'est pas toujours une forte rentabilité",
+        "text": "Les taux de marge varient beaucoup selon les métiers. En 2021, l'Insee mesure 29,9 % pour l'ensemble des entreprises des secteurs marchands non agricoles et non financiers, 21,1 % dans la construction, 33,9 % dans les transports et l'entreposage et 59,5 % dans l'immobilier. Mais l'Insee souligne qu'un taux de marge élevé reflète souvent un gros capital à financer : l'immobilier n'affichait qu'une rentabilité économique de 3,5 %, contre 12,5 % pour la construction. Bpifrance Création ajoute que la capacité d'autofinancement reste un excédent monétaire théorique, dont la disponibilité dépend des délais d'encaissement et de paiement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de l'Économie, Facileco, Le compte de résultat",
+        "url": "https://www.economie.gouv.fr/facileco/compte-resultats"
+      },
+      {
+        "label": "Bpifrance Création, Le compte de résultat d'un projet de création d'entreprise",
+        "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/compte-resultat-dun-projet"
+      },
+      {
+        "label": "Insee, définition du taux de marge",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1835"
+      },
+      {
+        "label": "Insee Références, Les entreprises en France, édition 2023, Taux de marge",
+        "url": "https://www.insee.fr/fr/statistiques/7678544"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que regroupe le compte de résultat d'une entreprise ?",
+        "answer": "Sur un an, l'ensemble de ses revenus et de ses charges ; la différence est le résultat net, bénéfice ou perte."
+      },
+      {
+        "question": "Comment calcule-t-on la valeur ajoutée d'une entreprise ?",
+        "answer": "Marge commerciale plus production de l'exercice, moins les consommations achetées à des tiers."
+      },
+      {
+        "question": "Qu'est-ce que l'excédent brut d'exploitation ?",
+        "answer": "La valeur ajoutée plus les subventions d'exploitation, moins les impôts et taxes et les charges de personnel."
+      },
+      {
+        "question": "Comment l'Insee définit-il le taux de marge ?",
+        "answer": "Le rapport de l'excédent brut d'exploitation à la valeur ajoutée."
+      },
+      {
+        "question": "Pourquoi un taux de marge élevé n'implique-t-il pas forcément une forte rentabilité ?",
+        "answer": "Parce qu'il reflète souvent un gros capital d'exploitation : en 2021, l'immobilier avait 59,5 % de taux de marge mais 3,5 % de rentabilité économique."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-une-correlation-ne-prouve-pas-une-causalite",
+    "title": "Pourquoi une corrélation ne prouve pas une causalité",
+    "summary": "Deux phénomènes qui évoluent ensemble ne sont pas forcément liés par une relation de cause à effet. Un troisième facteur, le hasard ou un raisonnement trop rapide peuvent expliquer le lien observé. Cet article s'appuie sur les explications pédagogiques du Bureau australien de statistique et de Statistique Canada, et présente les critères qui rendent une causalité plus probable.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une corrélation est une mesure chiffrée de la force et du sens d'un lien entre deux variables ; le coefficient r va de -1 à +1, et 0 signifie aucune relation linéaire.",
+      "Un lien peut venir d'un troisième facteur : les ventes de glaces et les coups de soleil augmentent ensemble parce que le temps chaud et ensoleillé provoque les deux.",
+      "Pour établir une causalité, l'étude contrôlée reste la méthode la plus efficace ; à défaut, on vérifie que la cause précède l'effet, que le lien est plausible et qu'aucune autre variable ne l'explique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Mesurer un lien",
+        "text": "Deux variables sont liées quand leurs valeurs changent ensemble, dans le même sens ou en sens opposé : le nombre d'heures travaillées et le revenu, par exemple. La corrélation est une mesure statistique, exprimée par un nombre, de la taille et du sens de ce lien. Le coefficient de corrélation, noté r, va de -1 à +1. Positif, les deux variables montent ensemble ; négatif, l'une baisse quand l'autre monte ; proche de 0, il n'y a pas de relation. Le Bureau australien de statistique précise qu'il mesure surtout une relation linéaire, et peut passer à côté d'un lien d'une autre forme."
+      },
+      {
+        "kind": "fait",
+        "heading": "Corrélation et causalité, deux notions distinctes",
+        "text": "La causalité signifie qu'un événement est le résultat d'un autre : c'est la relation de cause à effet. Le Bureau australien de statistique donne un exemple : fumer augmente le risque de cancer du poumon, ce qui est une causalité, alors que le tabagisme est corrélé à l'alcoolisme sans le provoquer. Statistique Canada résume la différence ainsi : le coefficient indique à quel point deux variables évoluent ensemble, mais il ne dit pas pourquoi ni comment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le piège du troisième facteur",
+        "text": "Les ventes de glaces et les coups de soleil, ou les ventes de glaces et de crème solaire, montent et descendent ensemble au fil de l'année. Acheter une glace ne donne pourtant pas de coup de soleil : c'est le temps chaud et ensoleillé qui fait augmenter les deux. Statistique Canada parle de relation fallacieuse. Autre exemple qu'elle cite : les cours de musique sont corrélés aux résultats scolaires, mais le milieu socio-économique et un environnement familial attaché aux études peuvent expliquer les deux. Enfin, même une corrélation forte peut n'être qu'une coïncidence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment se rapprocher d'une preuve",
+        "text": "Selon le Bureau australien de statistique, l'étude contrôlée est le moyen le plus efficace d'établir une causalité : on divise un échantillon en deux groupes comparables, on leur applique des traitements différents, par exemple un placebo et un nouveau médicament, et on compare les résultats. Quand l'expérience serait contraire à l'éthique, on recourt à des études d'observation, qui suivent comportements et résultats dans le temps mais ne suffisent pas, seules, à prouver une causalité. Statistique Canada propose quatre critères : les variables varient ensemble, le lien est plausible, la cause précède l'effet, et aucune troisième variable ne l'explique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un réflexe utile face aux chiffres",
+        "text": "Les deux organismes notent que la confusion entre corrélation et causalité est fréquente. Statistique Canada ajoute un biais humain : on accepte plus volontiers une conclusion qui confirme ce qu'on pense déjà, et il faut donc examiner avec la même rigueur les résultats qui nous plaisent. Devant un titre affirmant qu'un comportement « fait » vivre plus longtemps ou réussir, la bonne question est de savoir si l'étude a comparé des groupes comparables ou seulement observé une association."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Australian Bureau of Statistics, Correlation and causation",
+        "url": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation"
+      },
+      {
+        "label": "Statistique Canada, Statistics 101 : Correlation and causality",
+        "url": "https://www.statcan.gc.ca/en/wtc/data-literacy/catalogue/892000062021002"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure un coefficient de corrélation ?",
+        "answer": "La force et le sens du lien entre deux variables, sur une échelle de -1 à +1 ; 0 signifie aucune relation linéaire."
+      },
+      {
+        "question": "Pourquoi les ventes de glaces et les coups de soleil augmentent-ils ensemble ?",
+        "answer": "Parce que le temps chaud et ensoleillé provoque les deux : c'est un troisième facteur, pas une relation de cause à effet."
+      },
+      {
+        "question": "Quelle est la méthode la plus efficace pour établir une causalité ?",
+        "answer": "L'étude contrôlée : deux groupes comparables reçoivent des traitements différents, puis on compare les résultats."
+      },
+      {
+        "question": "Quels sont les quatre critères de causalité proposés par Statistique Canada ?",
+        "answer": "Les variables varient ensemble, le lien est plausible, la cause précède l'effet et aucune troisième variable ne l'explique."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-frontieres-changent-et-ce-que-le-droit-international-autorise",
+    "title": "Pourquoi les frontières changent, et ce que le droit international autorise",
+    "summary": "Les frontières bougent par accord, par décision d'un juge, par la naissance de nouveaux États ou par la force. Le droit international n'accepte pas ces modes de la même façon. Cet article s'appuie sur la déclaration de l'Assemblée générale de l'ONU du 24 octobre 1970 sur les relations amicales entre États et sur l'arrêt de la Cour internationale de Justice du 22 décembre 1986 entre le Burkina Faso et le Mali.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la déclaration de l'ONU de 1970, nulle acquisition territoriale obtenue par la menace ou l'emploi de la force ne sera reconnue comme légale.",
+      "Les peuples peuvent exercer leur droit à disposer d'eux-mêmes en créant un État, en s'associant ou en s'intégrant à un autre, mais ce droit ne justifie pas de démembrer un État qui représente toute sa population.",
+      "En Afrique, le principe de l'uti possidetis juris fige les limites héritées de la colonisation au jour de l'indépendance, pour éviter que des contestations de frontières ne menacent la stabilité des nouveaux États."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La force ne crée pas de titre",
+        "text": "La Déclaration relative aux principes du droit international touchant les relations amicales et la coopération entre les États, adoptée par l'Assemblée générale des Nations unies le 24 octobre 1970, interprète la Charte de l'ONU. Elle pose que le territoire d'un État ne peut faire l'objet d'une acquisition par un autre État à la suite de la menace ou de l'emploi de la force, et que nulle acquisition territoriale obtenue ainsi ne sera reconnue comme légale. Elle demande aussi à chaque État de s'abstenir d'employer la force pour violer les frontières internationales existantes d'un autre État ou pour régler des différends territoriaux, et étend cette obligation aux lignes de démarcation comme les lignes d'armistice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le droit des peuples, et sa limite",
+        "text": "La même déclaration reconnaît le droit des peuples à disposer d'eux-mêmes. Elle énumère plusieurs moyens de l'exercer : la création d'un État souverain et indépendant, la libre association ou l'intégration avec un État indépendant, ou tout autre statut politique librement décidé par un peuple. Mais elle ajoute une clause de sauvegarde : rien ne doit être interprété comme autorisant une action qui démembrerait ou menacerait l'intégrité territoriale d'un État souverain qui respecte ce principe et qui est doté d'un gouvernement représentant l'ensemble du peuple, sans distinction de race, de croyance ou de couleur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les limites coloniales figées à l'indépendance",
+        "text": "Lors des décolonisations, les nouveaux États ont souvent hérité de limites administratives tracées par les puissances coloniales. En 1986, une chambre de la Cour internationale de Justice devait départager le Burkina Faso et le Mali, deux anciens territoires français. Elle a appliqué le principe de l'uti possidetis juris, qui accorde au titre juridique la prééminence sur la possession effective comme base de souveraineté. Son but, selon la Chambre, est d'éviter que l'indépendance et la stabilité des nouveaux États ne soient mises en danger par des luttes nées de la contestation des frontières. Elle rappelle la résolution adoptée au Caire en juillet 1964 par l'Organisation de l'unité africaine, par laquelle les États membres s'engagent à respecter les frontières existant au moment de leur indépendance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand un juge trace la ligne",
+        "text": "Dans cet arrêt, la Chambre précise que le principe gèle le titre territorial à la date de l'indépendance, et que le droit colonial français ne compte que comme élément de fait ou de preuve de ce legs. Elle refuse de statuer en équité pure, faute de mandat des parties, mais retient l'équité dans son aspect infra legem, comme méthode d'interprétation du droit. À l'unanimité, elle a fixé le tracé dans la zone contestée, en divisant notamment la mare de Soum en parts égales entre les deux États."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Trois voies légales, une voie illégale",
+        "text": "Ces textes dessinent une hiérarchie. Une frontière peut changer légalement par accord entre États, par décision d'un juge ou d'un arbitre qu'ils ont saisi, ou par l'exercice du droit des peuples dans les limites fixées en 1970. Le changement par la force, lui, n'est pas reconnu, même s'il s'impose dans les faits. Ce principe n'empêche pas les annexions ; il prive leur auteur d'un titre juridique et fonde la position des États qui refusent de les reconnaître."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Assemblée générale des Nations unies, résolution 2625 (XXV) du 24 octobre 1970",
+        "url": "https://documents.un.org/doc/resolution/gen/nr0/350/22/pdf/nr035022.pdf"
+      },
+      {
+        "label": "Cour internationale de Justice, résumé de l'arrêt du 22 décembre 1986, Différend frontalier (Burkina Faso/République du Mali)",
+        "url": "https://www.icj-cij.org/fr/node/103906"
+      },
+      {
+        "label": "Cour internationale de Justice, communiqué de presse 86/18 du 22 décembre 1986",
+        "url": "https://www.icj-cij.org/fr/node/100989"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que dit la déclaration de l'ONU de 1970 sur une conquête territoriale par la force ?",
+        "answer": "Nulle acquisition territoriale obtenue par la menace ou l'emploi de la force ne sera reconnue comme légale."
+      },
+      {
+        "question": "Quels moyens d'exercer le droit des peuples à disposer d'eux-mêmes cite la déclaration de 1970 ?",
+        "answer": "Créer un État indépendant, s'associer librement ou s'intégrer à un État indépendant, ou choisir librement un autre statut politique."
+      },
+      {
+        "question": "Qu'est-ce que le principe de l'uti possidetis juris ?",
+        "answer": "Un principe qui fait primer le titre juridique sur la possession effective et fige les limites héritées au moment de l'indépendance."
+      },
+      {
+        "question": "Comment la Cour internationale de Justice a-t-elle traité la mare de Soum en 1986 ?",
+        "answer": "Elle l'a divisée en parts égales entre le Burkina Faso et le Mali."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-une-recession-deux-trimestres-de-recul-ou-bien-plus",
+    "title": "Qu'est-ce qu'une récession ? Deux trimestres de recul, ou bien plus",
+    "summary": "Le mot récession désigne un recul temporaire de l'activité, mais il n'a pas de définition unique. En Europe, on retient le plus souvent deux trimestres consécutifs de baisse du PIB ; aux États-Unis, un comité du NBER regarde l'ampleur, la diffusion et la durée du repli. Cet article compare ces deux approches et les illustre avec les variations trimestrielles du PIB français publiées par Eurostat, mises à jour le 27 novembre 2026.",
+    "topic": "economie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'Insee, une récession est une période de recul temporaire de l'activité ; on en parle le plus souvent quand le PIB baisse au moins deux trimestres consécutifs.",
+      "Le NBER américain définit la récession comme un déclin significatif de l'activité, étendu à toute l'économie et qui dure plus de quelques mois, en suivant notamment l'emploi et les revenus.",
+      "Selon Eurostat, le PIB français a reculé de 0,5 % fin 2019, de 5 % au premier trimestre 2020 puis de 12,2 % au deuxième : une récession au sens des deux trimestres."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La règle des deux trimestres",
+        "text": "L'Insee définit la récession comme une période de recul temporaire de l'activité économique d'un pays. Il précise que, le plus souvent, on parle de récession lorsque le produit intérieur brut recule sur au moins deux trimestres consécutifs. Cette convention a un avantage : elle est simple et se vérifie dès la publication des comptes trimestriels. Elle a aussi des limites, car elle repose sur un seul indicateur, révisable, et ne dit rien de l'ampleur de la baisse."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'approche américaine : ampleur, diffusion, durée",
+        "text": "Aux États-Unis, le comité de datation des cycles du National Bureau of Economic Research définit la récession comme un déclin significatif de l'activité économique, étendu à l'ensemble de l'économie et qui dure plus de quelques mois. Il traite ses trois critères, profondeur, diffusion et durée, comme en partie interchangeables : un repli très brutal peut compenser une durée courte. Il ne s'appuie pas sur le seul PIB mais sur plusieurs indicateurs mensuels, en particulier les revenus réels des ménages hors transferts et l'emploi salarié non agricole."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le NBER écarte la règle simple",
+        "text": "Le NBER reconnaît que la plupart des récessions qu'il identifie comportent deux trimestres ou plus de baisse du PIB, mais pas toutes : celle de 2001 n'en comptait pas deux consécutifs. Il avance plusieurs raisons : il ne confond pas l'activité avec le seul PIB, il exige un déclin significatif, alors que le PIB peut baisser faiblement deux trimestres de suite sans véritable retournement, et il date les cycles au mois près. Selon sa chronologie, la récession de 2020 a commencé après un pic en février 2020 et s'est achevée en avril 2020, deux mois plus tard."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France au fil des trimestres",
+        "text": "Les données d'Eurostat, corrigées des variations saisonnières, montrent comment la règle s'applique. Le PIB français a reculé de 0,5 % au quatrième trimestre 2019, de 5 % au premier trimestre 2020 et de 12,2 % au deuxième, avant de rebondir de 15,2 % au troisième. En 2026, la série affiche -0,2 % au premier trimestre, 0 % au deuxième et -0,1 % au troisième : deux baisses, mais séparées par un trimestre de stagnation, ce qui ne remplit pas la condition de deux reculs consécutifs. Ces chiffres sont susceptibles d'être révisés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la définition change pour les ménages",
+        "text": "Le choix de la définition n'est pas qu'une querelle de vocabulaire. Une économie qui stagne longtemps peut peser sur l'emploi et le pouvoir d'achat sans jamais être officiellement en récession, tandis qu'un choc bref et violent, comme au printemps 2020, en est une sans ambiguïté. C'est pourquoi le NBER regarde l'emploi et les revenus, plus proches de ce que vivent les ménages que le PIB seul."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la récession",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c2129"
+      },
+      {
+        "label": "NBER, Business Cycle Dating",
+        "url": "https://www.nber.org/research/business-cycle-dating"
+      },
+      {
+        "label": "NBER, Business Cycle Dating Procedure: Frequently Asked Questions",
+        "url": "https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions"
+      },
+      {
+        "label": "Eurostat, PIB trimestriel en volume, variation par rapport au trimestre précédent (namq_10_gdp)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "pib-france-2020",
+        "kind": "comparaison",
+        "headline": "Trois trimestres de recul du PIB français, de fin 2019 au printemps 2020",
+        "source": {
+          "label": "Eurostat, namq_10_gdp",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
+        },
+        "asOf": "2026-11-27",
+        "note": "Variation par rapport au trimestre précédent, données désaisonnalisées et corrigées des effets de calendrier.",
+        "imageQuery": "empty city street",
+        "items": [
+          {
+            "value": -0.5,
+            "unit": "%",
+            "label": "4e trimestre 2019",
+            "scope": "France, PIB en volume, données corrigées",
+            "period": "2019-T4",
+            "denominator": "PIB du trimestre précédent",
+            "decimals": 1
+          },
+          {
+            "value": -5,
+            "unit": "%",
+            "label": "1er trimestre 2020",
+            "scope": "France, PIB en volume, données corrigées",
+            "period": "2020-T1",
+            "denominator": "PIB du trimestre précédent",
+            "decimals": 0
+          },
+          {
+            "value": -12.2,
+            "unit": "%",
+            "label": "2e trimestre 2020",
+            "scope": "France, PIB en volume, données corrigées",
+            "period": "2020-T2",
+            "denominator": "PIB du trimestre précédent",
+            "decimals": 1
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "deux-definitions",
+        "kind": "explication",
+        "headline": "Deux façons de dire qu'une économie est en récession",
+        "source": {
+          "label": "NBER, Business Cycle Dating Procedure: FAQ",
+          "url": "https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions"
+        },
+        "asOf": "2025-10-07",
+        "imageQuery": "factory assembly line",
+        "steps": [
+          {
+            "label": "Point de départ",
+            "text": "L'activité économique d'un pays recule : faut-il parler de récession ?",
+            "nature": "fait"
+          },
+          {
+            "label": "Règle des deux trimestres",
+            "text": "Le PIB recule au moins deux trimestres consécutifs : c'est la convention la plus courante, rappelée par l'Insee.",
+            "nature": "fait"
+          },
+          {
+            "label": "Approche du NBER",
+            "text": "Un déclin significatif de l'activité, étendu à toute l'économie et durant plus de quelques mois, jugé sur un ensemble d'indicateurs et pas sur le seul PIB.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la définition la plus courante d'une récession selon l'Insee ?",
+        "answer": "Un recul du PIB sur au moins deux trimestres consécutifs."
+      },
+      {
+        "question": "Comment le NBER américain définit-il une récession ?",
+        "answer": "Comme un déclin significatif de l'activité, étendu à toute l'économie et qui dure plus de quelques mois."
+      },
+      {
+        "question": "Quels sont les trois critères du NBER pour juger une récession ?",
+        "answer": "La profondeur, la diffusion et la durée du repli."
+      },
+      {
+        "question": "Pourquoi le NBER n'utilise-t-il pas la règle des deux trimestres ?",
+        "answer": "Parce qu'il ne réduit pas l'activité au PIB, exige un déclin significatif et date les cycles au mois près ; la récession de 2001 n'avait pas deux trimestres de baisse."
+      },
+      {
+        "question": "De combien le PIB français a-t-il reculé au deuxième trimestre 2020 selon Eurostat ?",
+        "answer": "De 12,2 % par rapport au trimestre précédent."
+      }
+    ]
+  },
+  {
     "slug": "bce-son-vice-president-juge-probable-la-hausse-des-taux-attendue-par-les-marches",
     "title": "BCE : son vice-président juge probable la hausse des taux attendue par les marchés",
     "summary": "Dans un entretien au quotidien autrichien Kurier publié par la BCE le 28 novembre 2026, son vice-président Boris Vujčić estime que les anticipations de hausse des taux pour la réunion de décembre se vérifieront probablement, sauf imprévu. Avec le gouverneur de la banque centrale autrichienne, Martin Kocher, il écarte toute comparaison entre la France et la Grèce de la crise de la dette, tout en rappelant que les déficits élevés restent un problème. Ce sont des propos d'interview, pas une décision.",

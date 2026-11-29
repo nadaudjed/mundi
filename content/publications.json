@@ -1,5 +1,846 @@
 [
   {
+    "slug": "ltcm-septembre-1998-quand-la-fed-a-reuni-wall-street-pour-sauver-un-fonds",
+    "title": "LTCM, septembre 1998 : quand la Fed a réuni Wall Street pour sauver un fonds spéculatif",
+    "summary": "Le 23 septembre 1998, quatorze banques et maisons de titres réunies à la Réserve fédérale de New York injectent 3,6 milliards de dollars dans le fonds Long-Term Capital Management, au bord de la faillite. Ce récit s'appuie sur Federal Reserve History et sur le témoignage du président de la Fed de New York devant le Congrès, le 1er octobre 1998. Il éclaire les débats actuels sur l'endettement des fonds non bancaires et le risque de ventes forcées sur les marchés.",
+    "topic": "finance",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Fondé en février 1994 par John Meriwether, LTCM détenait fin 1997 environ 30 dollars de dette pour 1 dollar de capital, selon Federal Reserve History.",
+      "Après la dévaluation du rouble et le moratoire russe annoncés le 17 août 1998, le fonds perd 44 % de sa valeur sur le seul mois d'août.",
+      "Le 23 septembre 1998, quatorze établissements apportent 3,625 milliards de dollars contre 90 % du fonds ; aucun argent public n'est engagé, selon la Fed de New York."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un fonds de vedettes, très endetté",
+        "text": "Selon Federal Reserve History, Long-Term Capital Management (LTCM) est fondé en février 1994 par John Meriwether, ancien vice-président de Salomon Brothers, avec une équipe comptant deux lauréats du prix Nobel. Le fonds affiche des rendements de 20 % en 1994, 43 % en 1995, 41 % en 1996 et 17 % en 1997. Il utilise largement les produits dérivés, swaps, contrats à terme et options, et fin 1997 il détient environ 30 dollars de dette pour chaque dollar de capital. William McDonough, président de la Réserve fédérale de New York, décrit au Congrès un partenariat d'investissement qui emprunte pour démultiplier son capital."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le choc russe d'août 1998",
+        "text": "Le 17 août 1998, le gouvernement russe annonce une dévaluation de fait du rouble et un moratoire sur sa dette, rappelle William McDonough. Les écarts de taux sur lesquels LTCM avait parié évoluent alors tous contre lui en même temps. Federal Reserve History indique que le fonds perd 44 % de sa valeur sur le seul mois d'août ; le 2 septembre, ses associés écrivent à leurs investisseurs pour reconnaître une perte de 52 % depuis le début de l'année jusqu'au 31 août."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois jours à la Fed de New York",
+        "text": "Le 18 septembre, les dirigeants de LTCM contactent William McDonough ; une équipe de la Fed de New York examine leur portefeuille le dimanche 20 septembre. Le 22 septembre, la Fed invite trois établissements, Goldman Sachs, Merrill Lynch et J.P. Morgan, rejoints ensuite par UBS. Le 23 septembre 1998, après l'échec d'une offre de reprise concurrente, quatorze banques et maisons de titres acceptent de recapitaliser le fonds ; deux refusent. Selon Federal Reserve History, elles apportent 3,625 milliards de dollars contre 90 % de la propriété du fonds, et la part des associés et des anciens investisseurs est réduite à 10 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas un centime d'argent public",
+        "text": "« Pas un centime d'argent public n'a été dépensé ni engagé », affirme William McDonough devant la commission bancaire de la Chambre des représentants le 1er octobre 1998 ; aucune garantie de la Fed ou de l'État n'a été offerte. Il justifie l'intervention par le risque qu'une liquidation brutale et désordonnée des positions de LTCM, qui avait plus de 75 contreparties, fasse peser des risques inacceptables sur l'économie américaine. Il rappelle aussi que la Fed n'a aucun pouvoir de supervision sur les fonds spéculatifs. Selon Federal Reserve History, le consortium a récupéré la totalité de sa mise de 3,6 milliards de dollars à la fin de 1999."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'épisode LTCM reste la référence lorsqu'on s'inquiète de fonds non bancaires très endettés, dont les ventes forcées pourraient déstabiliser des marchés entiers. Federal Reserve History souligne que la Fed a facilité un sauvetage privé sans prêter ses propres fonds. L'interprétation reste débattue : pour les uns, l'intervention a évité une crise ; pour d'autres, réunir les créanciers sous l'égide de la banque centrale a pu encourager la prise de risque. Les sources consultées ne chiffrent ni la taille totale du bilan ni le montant notionnel des dérivés du fonds."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History — Near Failure of Long-Term Capital Management",
+        "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+      },
+      {
+        "label": "Federal Reserve Bank of New York — Déclaration de William J. McDonough devant la Chambre des représentants, 1er octobre 1998",
+        "url": "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'était Long-Term Capital Management (LTCM) ?",
+        "answer": "Un fonds spéculatif fondé en février 1994 par John Meriwether, très endetté : environ 30 dollars de dette pour 1 dollar de capital fin 1997."
+      },
+      {
+        "question": "Quel événement de l'été 1998 a provoqué les pertes de LTCM ?",
+        "answer": "La dévaluation de fait du rouble et le moratoire sur la dette russe annoncés le 17 août 1998 ; le fonds perd 44 % en août."
+      },
+      {
+        "question": "Comment LTCM a-t-il été sauvé en septembre 1998 ?",
+        "answer": "Quatorze banques et maisons de titres réunies à la Fed de New York ont apporté 3,625 milliards de dollars contre 90 % du fonds."
+      },
+      {
+        "question": "De l'argent public a-t-il servi à sauver LTCM ?",
+        "answer": "Non : selon la Fed de New York, pas un centime d'argent public n'a été dépensé ni engagé, et aucune garantie n'a été offerte."
+      }
+    ]
+  },
+  {
+    "slug": "rana-plaza-24-avril-2013-l-effondrement-qui-a-oblige-les-marques-a-repondre-des",
+    "title": "Rana Plaza, 24 avril 2013 : l'effondrement qui a obligé les marques à répondre des usines",
+    "summary": "Le 24 avril 2013, l'immeuble Rana Plaza, qui abritait des ateliers de confection près de Dhaka, s'effondre et tue plus de 1 100 personnes ; le bilan varie selon les sources entre 1 134 et 1 138 morts. Ce récit s'appuie sur l'Organisation internationale du travail (OIT), la Clean Clothes Campaign et le syndicat mondial IndustriALL. Il raconte comment la catastrophe a conduit marques et syndicats à signer un accord contraignant sur la sécurité des usines, dont la version actuelle court jusqu'à fin 2026.",
+    "topic": "industrie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 24 avril 2013, le Rana Plaza s'effondre près de Dhaka : l'OIT compte 1 135 morts, IndustriALL 1 134 et la Clean Clothes Campaign 1 138, ainsi que près de 2 600 blessés.",
+      "Des fissures étaient apparues dans les murs la veille ; selon IndustriALL, les ouvriers qui ont donné l'alerte se sont entendu dire que le bâtiment était sûr.",
+      "Le 13 mai 2013, syndicats et marques signent l'Accord sur la sécurité incendie et bâtiment au Bangladesh ; renouvelé en novembre 2023 en Accord international, il court jusqu'à fin 2026."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un immeuble fissuré, une matinée d'avril",
+        "text": "Le 24 avril 2013, des ouvrières et ouvriers de la confection arrivent pour leur journée de travail au Rana Plaza, un immeuble de la région de Dhaka, au Bangladesh, qui abrite plusieurs ateliers. Selon la Clean Clothes Campaign, des fissures étaient apparues dans les murs la veille, et des ouvriers ont refusé d'entrer le matin ; IndustriALL précise que ceux qui ont donné l'alerte se sont entendu dire que le bâtiment était sûr. Vers 9 heures, l'immeuble s'effondre ; selon IndustriALL, ses huit étages sont à terre en quelques heures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan qui varie selon les sources",
+        "text": "L'OIT, dans sa chronologie du secteur, fait état de 1 135 vies perdues, en majorité des ouvriers des ateliers de confection installés dans l'immeuble. IndustriALL retient 1 134 morts, en majorité des femmes, et la Clean Clothes Campaign 1 138 morts et près de 2 600 blessés, ce qui en fait selon elle la catastrophe la plus meurtrière de l'histoire de la confection. Les secours, qui durent trois semaines, sortent environ 2 000 personnes vivantes des décombres, indique la Clean Clothes Campaign. Cinq mois plus tôt, le 24 novembre 2012, l'incendie de l'usine Tazreen Fashions avait déjà tué 112 ouvriers, rappelle l'OIT."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Accord : des marques engagées par écrit",
+        "text": "Le 13 mai 2013, deux fédérations syndicales mondiales, IndustriALL et UNI Global, signent avec des marques et des distributeurs internationaux l'Accord sur la sécurité incendie et bâtiment au Bangladesh, un programme de cinq ans par lequel les entreprises s'engagent à faire appliquer des mesures de santé et de sécurité, selon l'OIT, qui en assure la présidence neutre. IndustriALL le décrit comme un accord juridiquement contraignant qui rend les marques directement responsables de la sécurité dans leurs chaînes d'approvisionnement. Le 10 juillet 2013, 26 distributeurs et marques nord-américains lancent de leur côté l'Alliance pour la sécurité des travailleurs au Bangladesh, rapporte l'OIT. Le 18 mars 2014, le comité de coordination du Rana Plaza adopte l'« arrangement Rana Plaza », cadre d'indemnisation des pertes de revenus et des frais médicaux des victimes et de leurs proches."
+      },
+      {
+        "kind": "fait",
+        "heading": "Treize ans plus tard",
+        "text": "Selon IndustriALL, l'Accord a permis plus de 48 000 inspections d'usines, un taux de mise en conformité de 81 % et la formation de plus de 2,5 millions de travailleurs. En novembre 2023, marques et syndicats l'ont renouvelé sous la forme d'un Accord international, étendu au Pakistan, où 351 usines avaient été inspectées en mars 2026. Il compte 297 marques signataires et l'accord en vigueur court jusqu'à fin 2026, précise le syndicat."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le Rana Plaza est devenu la référence des débats sur la responsabilité des donneurs d'ordre envers les usines de leurs sous-traitants, que ces débats portent sur des engagements volontaires ou sur des obligations légales. L'échéance de l'accord actuel, fin 2026, remet ce modèle d'engagement contraignant au premier plan. Les chiffres de bilan diffèrent légèrement d'un organisme à l'autre et les résultats de l'Accord sont ceux qu'en donne IndustriALL, partie prenante ; les sources consultées ne fixent pas le montant total versé aux victimes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OIT — Chronologie des événements récents dans le secteur de la confection au Bangladesh",
+        "url": "https://www.ilo.org/resource/chronology-recent-events-bangladesh-ready-made-garment-rmg-sector"
+      },
+      {
+        "label": "Clean Clothes Campaign — L'effondrement du Rana Plaza",
+        "url": "https://cleanclothes.org/ua/2013/cases/ranaplaza"
+      },
+      {
+        "label": "IndustriALL — Treize ans après, l'Accord qui a changé une industrie",
+        "url": "https://www.industriall-union.org/rana-plaza-anniversary-international-accord"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand l'immeuble Rana Plaza s'est-il effondré au Bangladesh ?",
+        "answer": "Le 24 avril 2013, près de Dhaka, vers 9 heures du matin."
+      },
+      {
+        "question": "Combien de morts a fait l'effondrement du Rana Plaza ?",
+        "answer": "Plus de 1 100 : 1 135 selon l'OIT, 1 134 selon IndustriALL et 1 138 selon la Clean Clothes Campaign."
+      },
+      {
+        "question": "Quel signe de danger était apparu la veille de l'effondrement du Rana Plaza ?",
+        "answer": "Des fissures dans les murs de l'immeuble ; les ouvriers qui ont alerté se sont entendu dire que le bâtiment était sûr."
+      },
+      {
+        "question": "Qu'est-ce que l'Accord signé le 13 mai 2013 au Bangladesh ?",
+        "answer": "Un accord entre syndicats et marques sur la sécurité incendie et bâtiment des usines de confection, présenté comme juridiquement contraignant pour les marques."
+      },
+      {
+        "question": "Jusqu'à quand court l'Accord international sur la sécurité des usines ?",
+        "answer": "Renouvelé en novembre 2023 et étendu au Pakistan, l'accord en vigueur court jusqu'à fin 2026."
+      }
+    ]
+  },
+  {
+    "slug": "sumitomo-1996-le-trader-qui-controlait-le-cuivre-mondial-et-2-6-milliards-de",
+    "title": "Sumitomo, 1996 : le trader qui contrôlait le cuivre mondial et 2,6 milliards de pertes",
+    "summary": "En juin 1996, le groupe japonais Sumitomo révèle qu'un de ses traders a manipulé pendant des mois le marché mondial du cuivre, pour une perte annoncée de 2,6 milliards de dollars. Ce récit s'appuie sur la décision et le communiqué de la Commodity Futures Trading Commission (CFTC), le régulateur américain des marchés à terme, du 11 mai 1998, et sur le Japan Times. Il rappelle comment un acteur dominant peut faire monter le prix d'un métal en accaparant les stocks d'une bourse, une question toujours vive sur les marchés des métaux.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la CFTC, Sumitomo a manipulé le marché du cuivre en 1995 et 1996 via le London Metal Exchange (LME), avec une position dominante sur le physique et les contrats à terme.",
+      "Au 24 novembre 1995, Sumitomo détenait 93 % de tous les stocks des entrepôts du LME par une seule maison de courtage ; le cuivre passe ensuite d'environ 2 800 à moins de 2 000 dollars la tonne.",
+      "Le 11 mai 1998, Sumitomo accepte de payer 150 millions de dollars à la CFTC ; le trader Yasuo Hamanaka est condamné au Japon en 1998 à huit ans de prison."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un trader, des carnets personnels",
+        "text": "La décision de la CFTC retrace la carrière du trader, que le Japan Times nomme : Yasuo Hamanaka. Entré chez Sumitomo en avril 1970, affecté au cuivre en avril 1973, il devient chef de l'équipe cuivre en août 1987. Ses opérations spéculatives sont tenues hors des comptes normaux, dans une série de carnets personnels. À partir de fin 1993, il signe avec un négociant new-yorkais des contrats d'approvisionnement portant sur 1 194 000 tonnes de cuivre pour 1994-1997 et utilise des comptes de courtage au nom de Sumitomo, avec des documents portant de fausses signatures de ses supérieurs, selon la CFTC."
+      },
+      {
+        "kind": "fait",
+        "heading": "Accaparer les stocks du LME",
+        "text": "Selon la CFTC, de l'été au quatrième trimestre 1995, le trader cherche à faire monter les prix : à l'automne 1995, il autorise l'achat de la totalité des stocks des entrepôts du LME. Au 24 novembre 1995, Sumitomo détient 93 % de tous ces stocks par une seule maison de courtage, et avec le négociant américain il contrôle par moments jusqu'à 100 % des stocks. Le prix au comptant dépasse alors nettement celui des contrats à terme : cet écart, appelé déport, monte à plus de 300 dollars. Les prix du Comex, à New York, sont faussés eux aussi par arbitrage, et du cuivre est déplacé d'entrepôts de l'Arizona vers un entrepôt du LME à Long Beach, en Californie."
+      },
+      {
+        "kind": "fait",
+        "heading": "La chute de juin 1996",
+        "text": "La position dominante de Sumitomo dure jusqu'au printemps 1996 et décline après l'annonce de la mutation du trader, le 8 mai 1996, indique la CFTC. En juin 1996, le groupe rend publiques ses positions et ses pertes, qu'il chiffre à 2,6 milliards de dollars. Après l'annonce de son renvoi, le cuivre tombe d'un sommet d'environ 2 800 dollars la tonne à moins de 2 000 dollars. Le Japan Times rapporte qu'en novembre 1996, le parquet japonais inculpe Yasuo Hamanaka pour falsification de documents ; il plaide coupable et est condamné en 1998 à huit ans de prison."
+      },
+      {
+        "kind": "fait",
+        "heading": "150 millions de dollars d'amende",
+        "text": "Le 11 mai 1998, la CFTC annonce que Sumitomo, sans reconnaître ni contester ses conclusions, paiera 150 millions de dollars : 125 millions d'amende civile et 25 millions placés sous séquestre pour indemniser les personnes lésées. La Commission précise que l'amende correspond à peu près aux gains de Sumitomo et salue la coopération de l'autorité financière britannique et du gouvernement japonais. Sumitomo soutenait que son trader avait agi sans autorisation ; la CFTC ne s'est pas prononcée sur ce point. En 2002, selon le Japan Times, J.P. Morgan accepte de verser 125 millions de dollars à Sumitomo pour clore un procès lié à ces opérations, sans reconnaître de faute."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'affaire Sumitomo montre qu'un marché de métal peut être faussé non par la rareté physique, mais par le contrôle des stocks livrables d'une bourse. Elle reste citée chaque fois que des stocks se concentrent ou que des écarts anormaux entre prix au comptant et prix à terme apparaissent sur les métaux industriels. Le rôle exact de la direction de Sumitomo n'a pas été tranché par la CFTC, et les accusations du groupe contre J.P. Morgan n'ont pas été jugées puisque l'affaire s'est réglée par un accord."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFTC — Communiqué 4144-98, 11 mai 1998",
+        "url": "https://www.cftc.gov/sites/default/files/opa/enf98/opa4144-98.htm"
+      },
+      {
+        "label": "CFTC — Décision et sanctions visant Sumitomo Corporation",
+        "url": "https://www.cftc.gov/sites/default/files/ogc/oporders98/ogcfsumitomo.htm"
+      },
+      {
+        "label": "The Japan Times — Sumitomo et J.P. Morgan transigent, 2 avril 2002",
+        "url": "https://www.japantimes.co.jp/news/2002/04/02/business/sumitomo-u-s-firm-settle-over-copper-trading-lawsuit"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "stocks-lme-1995",
+        "kind": "stat",
+        "headline": "Fin novembre 1995, Sumitomo détenait 93 % des stocks de cuivre des entrepôts du LME par une seule maison de courtage",
+        "source": {
+          "label": "CFTC — Décision visant Sumitomo Corporation",
+          "url": "https://www.cftc.gov/sites/default/files/ogc/oporders98/ogcfsumitomo.htm"
+        },
+        "asOf": "1995-11-24",
+        "imageQuery": "copper cathodes warehouse",
+        "measure": {
+          "value": 93,
+          "unit": "%",
+          "label": "Part des stocks des entrepôts du LME détenue par Sumitomo via une maison de courtage",
+          "scope": "London Metal Exchange, cuivre",
+          "period": "24 novembre 1995",
+          "denominator": "ensemble des stocks des entrepôts du LME"
+        }
+      },
+      {
+        "id": "amende-cftc-1998",
+        "kind": "comparaison",
+        "headline": "La sanction de la CFTC en 1998 : 125 millions d'amende et 25 millions pour indemniser les victimes",
+        "source": {
+          "label": "CFTC — Communiqué 4144-98",
+          "url": "https://www.cftc.gov/sites/default/files/opa/enf98/opa4144-98.htm"
+        },
+        "asOf": "1998-05-11",
+        "imageQuery": "courthouse columns facade",
+        "items": [
+          {
+            "value": 125,
+            "unit": "millions de dollars",
+            "label": "Amende civile",
+            "scope": "Sumitomo Corporation",
+            "period": "1998"
+          },
+          {
+            "value": 25,
+            "unit": "millions de dollars",
+            "label": "Fonds sous séquestre pour indemnisation",
+            "scope": "Sumitomo Corporation",
+            "period": "1998"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment Sumitomo a-t-il manipulé le marché du cuivre en 1995 ?",
+        "answer": "En accaparant les stocks des entrepôts du LME : il en détenait 93 % fin novembre 1995 par une seule maison de courtage."
+      },
+      {
+        "question": "Combien Sumitomo a-t-il annoncé avoir perdu dans l'affaire du cuivre ?",
+        "answer": "2,6 milliards de dollars, pertes rendues publiques en juin 1996."
+      },
+      {
+        "question": "Qu'est-ce que le déport sur un marché de métal ?",
+        "answer": "L'écart quand le prix au comptant dépasse celui des contrats à terme ; dans l'affaire Sumitomo, il a dépassé 300 dollars."
+      },
+      {
+        "question": "Quelle sanction la CFTC a-t-elle infligée à Sumitomo en 1998 ?",
+        "answer": "150 millions de dollars : 125 millions d'amende civile et 25 millions sous séquestre pour indemniser les personnes lésées."
+      }
+    ]
+  },
+  {
+    "slug": "tchernobyl-26-avril-1986-l-essai-qui-a-fait-exploser-un-reacteur-et-vide-une",
+    "title": "Tchernobyl, 26 avril 1986 : l'essai qui a fait exploser un réacteur et vidé une région",
+    "summary": "Le 26 avril 1986, le réacteur n° 4 de la centrale de Tchernobyl, en Ukraine soviétique, échappe à tout contrôle pendant un essai et explose. Ce récit s'appuie sur l'Agence internationale de l'énergie atomique (AIEA) et sur les données du comité scientifique des Nations unies (UNSCEAR) reprises par la World Nuclear Association. Il rappelle les bilans établis, leurs écarts selon les sources, et pourquoi la sûreté des centrales en zone de guerre et des réacteurs anciens renvoie encore à cet accident.",
+    "topic": "energie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 26 avril 1986, le réacteur RBMK n° 4 échappe à tout contrôle lors d'un essai à faible puissance ; ce type de réacteur n'a pas d'enceinte de confinement, selon l'AIEA.",
+      "Selon l'UNSCEAR, 30 employés et pompiers meurent en quelques jours ou semaines, dont 28 atteints du syndrome d'irradiation aiguë ; 134 cas de ce syndrome sont confirmés.",
+      "Environ 116 000 personnes sont évacuées en 1986 puis 220 000 relogées ensuite ; quelque 150 000 km² sont contaminés en Biélorussie, Russie et Ukraine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un essai qui tourne mal",
+        "text": "Selon l'AIEA, le 26 avril 1986, le réacteur n° 4 de type RBMK de la centrale de Tchernobyl échappe à tout contrôle lors d'un essai à faible puissance ; des mesures de sûreté sont ignorées et le combustible fond à travers les barrières de protection. Les réacteurs RBMK n'ont pas d'enceinte de confinement. La World Nuclear Association précise que l'essai d'un système de sûreté était mené juste avant un arrêt de maintenance de routine. L'explosion initiale tue deux travailleurs, indique l'AIEA."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les victimes de la première heure",
+        "text": "D'après les données de l'UNSCEAR reprises par la World Nuclear Association, environ 600 travailleurs d'urgence étaient sur le site cette nuit-là ; le syndrome d'irradiation aiguë est confirmé chez 134 d'entre eux. Trente employés et pompiers meurent en quelques jours ou semaines, dont 28 atteints de ce syndrome. L'AIEA indique de son côté que 28 pompiers et intervenants sont morts du syndrome dans les trois mois suivant l'explosion. Environ 600 000 personnes, civiles et militaires, ont ensuite reçu le statut de « liquidateur » chargé de l'intervention et du nettoyage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Évacuer, puis abandonner",
+        "text": "La ville de Pripiat, 49 360 habitants à environ 3 km de la centrale, est entièrement évacuée 36 heures après l'accident selon l'AIEA ; la source UNSCEAR parle d'une évacuation pour l'essentiel en 48 heures. Selon l'UNSCEAR, environ 116 000 personnes sont évacuées en 1986, puis environ 220 000 relogées après 1986 en Biélorussie, en Russie et en Ukraine. Quelque 150 000 km² sont contaminés, et environ cinq millions de personnes vivent dans ces territoires. Le dernier réacteur du site est arrêté le 15 décembre 2000, rappelle l'AIEA."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les effets sur la santé, des bilans discutés",
+        "text": "L'AIEA recense au moins 1 800 cas documentés de cancer de la thyroïde chez des personnes qui avaient de 0 à 14 ans au moment de l'accident ; l'UNSCEAR fait état d'une hausse importante de ces cancers après une exposition dans l'enfance. L'AIEA souligne aussi des effets psychologiques étendus. En revanche, les sources consultées ne reprennent pas d'estimation consolidée du nombre de décès à long terme, qui fait l'objet de débats ; cet article n'en avance donc aucune."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Tchernobyl reste la référence lorsqu'on discute de la sûreté des réacteurs anciens, de la prolongation des centrales ou des risques pour les installations nucléaires situées dans des zones de conflit, comme en Ukraine. Selon l'AIEA, tous les réacteurs RBMK ont ensuite été modernisés pour corriger les défauts de conception, améliorer les mécanismes d'arrêt et renforcer la culture de sûreté. Les écarts entre les chiffres de l'AIEA et de l'UNSCEAR, sur l'évacuation ou les délais, rappellent la difficulté d'établir des bilans précis après une catastrophe de cette ampleur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIEA — Questions fréquentes sur Tchernobyl",
+        "url": "https://www.iaea.org/newscenter/focus/chernobyl/faqs"
+      },
+      {
+        "label": "World Nuclear Association — Tchernobyl, annexe 2 : effets sur la santé (données UNSCEAR)",
+        "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/appendices/chernobyl-accident-appendix-2-health-impacts.aspx"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "evacuation-tchernobyl",
+        "kind": "comparaison",
+        "headline": "Évacuer puis reloger : deux vagues de déplacements après Tchernobyl, selon l'UNSCEAR",
+        "source": {
+          "label": "World Nuclear Association — données UNSCEAR",
+          "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/appendices/chernobyl-accident-appendix-2-health-impacts.aspx"
+        },
+        "asOf": "1986-04-26",
+        "imageQuery": "abandoned apartment building",
+        "items": [
+          {
+            "value": 116000,
+            "unit": "personnes",
+            "label": "Évacuées en 1986",
+            "scope": "Biélorussie, Russie, Ukraine",
+            "period": "1986"
+          },
+          {
+            "value": 220000,
+            "unit": "personnes",
+            "label": "Relogées après 1986",
+            "scope": "Biélorussie, Russie, Ukraine",
+            "period": "après 1986"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "thyroide-tchernobyl",
+        "kind": "stat",
+        "headline": "Au moins 1 800 cancers de la thyroïde documentés chez des enfants exposés en 1986",
+        "source": {
+          "label": "AIEA — Questions fréquentes sur Tchernobyl",
+          "url": "https://www.iaea.org/newscenter/focus/chernobyl/faqs"
+        },
+        "asOf": "1986-04-26",
+        "imageQuery": "thyroid ultrasound examination",
+        "measure": {
+          "value": 1800,
+          "unit": "cas",
+          "label": "Cancers de la thyroïde documentés chez les 0-14 ans au moment de l'accident",
+          "scope": "Biélorussie, Russie, Ukraine",
+          "period": "depuis 1986"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé à Tchernobyl le 26 avril 1986 ?",
+        "answer": "Le réacteur RBMK n° 4 a échappé à tout contrôle lors d'un essai à faible puissance et a explosé ; il n'avait pas d'enceinte de confinement."
+      },
+      {
+        "question": "Combien de cas de syndrome d'irradiation aiguë l'UNSCEAR a-t-il confirmés après Tchernobyl ?",
+        "answer": "134 cas parmi environ 600 travailleurs d'urgence ; 28 des 30 morts des premières semaines en étaient atteints."
+      },
+      {
+        "question": "Quelle surface a été contaminée par l'accident de Tchernobyl ?",
+        "answer": "Quelque 150 000 km² en Biélorussie, en Russie et en Ukraine, où vivent environ cinq millions de personnes."
+      },
+      {
+        "question": "Qu'appelle-t-on les « liquidateurs » de Tchernobyl ?",
+        "answer": "Les personnes chargées de l'intervention et du nettoyage après l'accident ; environ 600 000 ont reçu ce statut."
+      },
+      {
+        "question": "Quel effet sanitaire de Tchernobyl est le mieux documenté chez les enfants ?",
+        "answer": "Le cancer de la thyroïde : au moins 1 800 cas documentés chez ceux qui avaient de 0 à 14 ans en 1986."
+      }
+    ]
+  },
+  {
+    "slug": "allemagne-12-juin-1991-le-decret-qui-a-fait-payer-les-emballages-a-leurs",
+    "title": "Allemagne, 12 juin 1991 : le décret qui a fait payer les emballages à leurs fabricants",
+    "summary": "Le 12 juin 1991, l'Allemagne adopte son décret sur les emballages, la Verpackungsverordnung, qui oblige industriels et distributeurs à reprendre ou à faire recycler leurs emballages. Ce récit s'appuie sur l'Agence fédérale allemande d'éducation civique (bpb), sur le registre central allemand des emballages (ZSVR) et sur le Rachel Carson Center. Il montre comment est né le « point vert » et, avec lui, le principe de la responsabilité des producteurs qui structure aujourd'hui les filières d'emballages en Europe.",
+    "topic": "recyclage",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le décret allemand du 12 juin 1991 s'applique par étapes : emballages de transport au 1er décembre 1991, suremballages au 1er avril 1992, emballages de vente au 1er janvier 1993.",
+      "Faute d'atteindre au moins 80 % de collecte de tous les types d'emballages au 1er juillet 1995, les magasins auraient dû les reprendre eux-mêmes et appliquer une consigne.",
+      "Pour l'éviter, l'industrie crée un « système dual » de collecte et de tri, signalé par le « point vert » ; la loi sur les emballages le remplace pleinement le 1er janvier 2019."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un décret contre le « flot d'emballages »",
+        "text": "Selon la chronique de l'Agence fédérale allemande d'éducation civique (bpb), le décret sur les emballages du 12 juin 1991 doit endiguer progressivement le « flot d'emballages » par la prévention des déchets et le recyclage des matières. Il s'applique par étapes : aux emballages de transport à partir du 1er décembre 1991, aux suremballages à partir du 1er avril 1992, puis aux emballages de vente à partir du 1er janvier 1993. Le registre central allemand des emballages (ZSVR) rappelle que le texte, porté par le ministre de l'Environnement Klaus Töpfer, fixait pour la première fois dans la loi une seconde voie d'élimination des emballages ménagers, à côté de la gestion municipale des déchets."
+      },
+      {
+        "kind": "fait",
+        "heading": "Reprendre, ou financer la collecte",
+        "text": "D'après le ZSVR, les producteurs et les distributeurs devaient reprendre gratuitement les emballages ou payer une contribution, et participer à leur valorisation : le commerce et l'industrie devaient en assumer la responsabilité. La bpb précise la menace prévue par le texte : si, au 1er juillet 1995, au moins 80 % de tous les types d'emballages n'étaient pas collectés, une obligation de reprise et de consigne s'appliquerait dans les magasins. Pour l'éviter, l'industrie pouvait mettre en place un système de reprise couvrant tout le territoire, proche des consommateurs : ce fut le « système dual » de collecte, de tri et de recyclage, reconnaissable à son « point vert »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le point vert, de la marque au monopole",
+        "text": "Le Rachel Carson Center, dans sa base Environment & Society, indique que l'entreprise Duales System Deutschland (DSD) avait déjà, l'année précédant l'entrée en vigueur du décret, accordé des licences de son logo, le « point vert », aux fabricants. Le ZSVR la décrit comme le premier système privé de gestion des déchets venant appuyer les collectivités, avec une première version du dispositif qui prévoyait un monopole ; l'Office fédéral des ententes a décidé d'y mettre fin en 2003. Entre-temps, le décret de 1998, qui transpose la directive européenne 94/62/CE de 1994, a remplacé et abrogé celui de 1991."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la crise de 2014 à la loi de 2019",
+        "text": "Selon le ZSVR, le système a failli s'effondrer en 2014, et une étude de novembre 2015 estimait ses failles à environ 200 millions d'euros par an. Une loi sur les emballages, la Verpackungsgesetz, est publiée au Journal officiel fédéral le 12 juillet 2017 et entre pleinement en vigueur le 1er janvier 2019, en remplaçant le décret. Elle crée le registre central chargé de contrôler le financement et les obligations des producteurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le décret de 1991 est l'un des premiers textes à faire porter le coût de la fin de vie d'un produit à ceux qui le mettent sur le marché, un principe repris depuis dans les filières d'emballages de nombreux pays, dont les écocontributions font régulièrement l'actualité. Son bilan reste discuté : le Rachel Carson Center relève que, malgré des campagnes d'information coûteuses, le système est critiqué pour ne pas avoir obtenu un tri correct de la part des consommateurs. Les sources consultées ne donnent pas de chiffres de tonnages recyclés ; cet article n'en avance donc pas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundeszentrale für politische Bildung — Chronique, 12 juin 1991",
+        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132628/12-juni-1991/"
+      },
+      {
+        "label": "Zentrale Stelle Verpackungsregister — Histoire",
+        "url": "https://www.verpackungsregister.org/en/foundation-authority/about-us/history"
+      },
+      {
+        "label": "Rachel Carson Center, Environment & Society — Le système du point vert allemand",
+        "url": "https://www.environmentandsociety.org/node/1786"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand l'Allemagne a-t-elle adopté son décret sur les emballages, la Verpackungsverordnung ?",
+        "answer": "Le 12 juin 1991 ; il s'est appliqué par étapes de décembre 1991 à janvier 1993."
+      },
+      {
+        "question": "Que risquaient les magasins allemands si la collecte des emballages restait sous 80 % en 1995 ?",
+        "answer": "Une obligation de reprendre eux-mêmes les emballages et d'appliquer une consigne en magasin."
+      },
+      {
+        "question": "Qu'est-ce que le « système dual » allemand ?",
+        "answer": "Un système de collecte, de tri et de recyclage des emballages financé par l'industrie, à côté de la collecte municipale, signalé par le point vert."
+      },
+      {
+        "question": "Quel principe le décret allemand de 1991 a-t-il inscrit dans la loi ?",
+        "answer": "La responsabilité des producteurs et distributeurs : ils doivent reprendre leurs emballages ou payer, et contribuer à leur valorisation."
+      },
+      {
+        "question": "Quel texte a remplacé le décret allemand sur les emballages en 2019 ?",
+        "answer": "La loi sur les emballages, la Verpackungsgesetz, pleinement en vigueur depuis le 1er janvier 2019."
+      }
+    ]
+  },
+  {
+    "slug": "sommet-de-la-terre-rio-1992-la-conference-qui-a-lance-les-cop-du-climat",
+    "title": "Sommet de la Terre, Rio 1992 : la conférence qui a lancé les COP du climat",
+    "summary": "Du 3 au 14 juin 1992, la conférence des Nations unies sur l'environnement et le développement réunit à Rio de Janeiro des délégations de 179 pays. Ce récit s'appuie sur les Nations unies et sur l'Earth Negotiations Bulletin de l'Institut international du développement durable (IISD). Il raconte comment Rio a ouvert à la signature la convention-cadre sur le climat, dont les conférences des parties, les COP, rythment encore les négociations, comme la COP31 qui vient de s'achever sans accord final.",
+    "topic": "environnement",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le sommet de Rio, du 3 au 14 juin 1992, marque les 20 ans de la conférence de Stockholm de 1972 et réunit dirigeants, diplomates, scientifiques, médias et ONG de 179 pays.",
+      "Deux traités y sont signés : la convention-cadre des Nations unies sur les changements climatiques (CCNUCC) et la convention sur la diversité biologique.",
+      "Rio adopte aussi la Déclaration et ses 27 principes, Agenda 21 et une déclaration sur les forêts, et crée la Commission du développement durable."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Vingt ans après Stockholm",
+        "text": "Selon les Nations unies, la conférence sur l'environnement et le développement se tient à Rio de Janeiro, au Brésil, du 3 au 14 juin 1992, pour le 20e anniversaire de la première conférence sur l'environnement humain, organisée à Stockholm en 1972. Elle réunit des responsables politiques, des diplomates, des scientifiques, des représentants des médias et d'organisations non gouvernementales (ONG) de 179 pays. Un « Forum mondial » des ONG se tient au même moment à Rio, avec un nombre de participants sans précédent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux traités et trois textes",
+        "text": "L'Earth Negotiations Bulletin de l'IISD rappelle que Rio a vu la signature de deux nouveaux traités environnementaux : la convention-cadre des Nations unies sur les changements climatiques et la convention sur la diversité biologique. La conférence adopte la Déclaration de Rio sur l'environnement et le développement, qui compte 27 principes universels selon les Nations unies, le programme d'action Agenda 21 et une déclaration de principes sur la gestion des forêts. Les Nations unies décrivent Agenda 21 comme l'un des résultats majeurs de la conférence, un programme d'action audacieux."
+      },
+      {
+        "kind": "fait",
+        "heading": "La société civile entre dans les négociations",
+        "text": "Selon l'IISD, Rio est la première conférence des Nations unies à accueillir pleinement la participation des ONG et des milieux économiques. Elle crée la notion de « grands groupes » : entreprises et industrie, enfants et jeunes, agriculteurs, peuples autochtones, autorités locales, ONG, communauté scientifique et technique, femmes, travailleurs et syndicats. Le sommet donne aussi naissance à la Commission du développement durable des Nations unies, et ouvre la voie, selon l'ONU, à une première conférence mondiale sur les petits États insulaires en développement en 1994."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La convention-cadre sur le climat signée à Rio est le traité dont les États parties se réunissent chaque année en conférence des parties, les COP. Quand une COP s'achève sans accord final, comme la COP31, c'est ce cadre né en 1992, fondé sur le consensus, qui montre ses limites autant que sa durée. Le bilan de Rio fait débat : ses textes ont installé durablement l'idée de développement durable, mais Agenda 21 et la déclaration sur les forêts ne sont pas des traités contraignants. Les sources consultées ne précisent pas le nombre de chefs d'État présents ni celui des signatures des conventions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies — Conférence sur l'environnement et le développement, Rio de Janeiro, 3-14 juin 1992",
+        "url": "https://www.un.org/en/node/89028"
+      },
+      {
+        "label": "IISD Earth Negotiations Bulletin — Conférence des Nations unies sur l'environnement et le développement",
+        "url": "https://enb.iisd.org/negotiations/un-conference-environment-and-development-unced"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand et où s'est tenu le Sommet de la Terre ?",
+        "answer": "À Rio de Janeiro, au Brésil, du 3 au 14 juin 1992, avec des représentants de 179 pays."
+      },
+      {
+        "question": "Quels traités ont été signés au Sommet de la Terre de Rio en 1992 ?",
+        "answer": "La convention-cadre des Nations unies sur les changements climatiques et la convention sur la diversité biologique."
+      },
+      {
+        "question": "Qu'est-ce qu'Agenda 21 ?",
+        "answer": "Le programme d'action adopté au Sommet de la Terre de Rio en 1992, présenté par l'ONU comme l'un de ses résultats majeurs."
+      },
+      {
+        "question": "Combien de principes compte la Déclaration de Rio de 1992 ?",
+        "answer": "27 principes universels sur l'environnement et le développement."
+      },
+      {
+        "question": "Que sont les « grands groupes » nés à Rio en 1992 ?",
+        "answer": "Les catégories de la société civile associées aux négociations de l'ONU : entreprises, jeunes, agriculteurs, peuples autochtones, autorités locales, ONG, scientifiques, femmes, syndicats."
+      }
+    ]
+  },
+  {
+    "slug": "tylenol-1982-sept-morts-a-chicago-et-le-rappel-qui-a-invente-l-emballage-scelle",
+    "title": "Tylenol, 1982 : sept morts à Chicago et le rappel qui a inventé l'emballage scellé",
+    "summary": "Fin septembre 1982, sept personnes meurent dans la région de Chicago après avoir pris des gélules de Tylenol empoisonnées au cyanure. Johnson & Johnson retire son produit de tout le pays et le relance avec un emballage inviolable. Récit fondé sur PBS NewsHour, le Smithsonian Magazine et le blog juridique de HeinOnline ; certains détails, comme le nom ou l'âge de victimes, diffèrent selon les sources.",
+    "topic": "entreprises",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 29 septembre 1982, Mary Kellerman, 12 ans, meurt après avoir pris du Tylenol extra-fort ; sept personnes au total sont tuées dans la région de Chicago par des gélules contenant du cyanure.",
+      "Johnson & Johnson rappelle plus de 31 millions de flacons et revient en rayon deux mois plus tard, avec un emballage à triple protection.",
+      "Le Congrès fait de la falsification de produits de consommation un délit fédéral en 1983 ; les meurtres n'ont jamais été élucidés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sept morts en quelques jours",
+        "text": "Selon PBS NewsHour, le 29 septembre 1982 au matin, Mary Kellerman, 12 ans, prend une gélule de Tylenol extra-fort et meurt dans la journée ; l'heure de son décès diffère selon les sources. Dans les jours qui suivent, sept personnes de la région de Chicago meurent, dont trois membres de la famille Janus. Le poison est du cyanure de potassium, placé dans des gélules, indique PBS ; le blog juridique de HeinOnline précise que du cyanure a été retrouvé dans les flacons des Janus et de Mary Kellerman."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un rappel national",
+        "text": "Johnson & Johnson rappelle immédiatement plus de 31 millions de flacons en circulation, écrit PBS. HeinOnline date du 1er octobre le rappel dans la région de Chicago et du 5 octobre le rappel national de tous les produits Tylenol, d'une valeur de 100 millions de dollars à l'époque. Le Smithsonian Magazine le décrit comme l'un des premiers rappels de produits de l'histoire américaine et indique que le médicament revient en rayon deux mois plus tard, sous une forme plus sûre. HeinOnline décrit ce triple dispositif : une boîte aux rabats collés, un film plastique sur le bouchon et le col, et un opercule sous le bouchon."
+      },
+      {
+        "kind": "fait",
+        "heading": "De nouvelles règles",
+        "text": "Selon HeinOnline, la FDA publie le mois suivant de nouvelles règles imposant un emballage inviolable aux médicaments en vente libre, et le Congrès adopte en 1983 une loi fédérale contre la falsification des produits ; PBS parle d'une « loi Tylenol ». Le Smithsonian rapporte que la FDA a recensé plus de 270 incidents de falsification de produits dans le mois qui a suivi. James Lewis, qui avait envoyé à Johnson & Johnson une lettre réclamant un million de dollars, est condamné pour extorsion et passe treize ans en prison ; selon HeinOnline, aucun lien clair entre lui et les meurtres n'a jamais été établi. Personne n'a été condamné pour les meurtres."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Les rappels de produits restent fréquents, et l'affaire Tylenol est souvent présentée comme un cas d'école de gestion de crise : l'entreprise a choisi un retrait massif et coûteux plutôt que d'attendre. PBS mentionne un investissement de plus de 100 millions de dollars pour relancer la marque. Faire de ce choix un modèle universel relève de l'interprétation : chaque crise dépend de la nature du risque et de ce que sait l'entreprise."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PBS NewsHour — Les meurtres au Tylenol de 1982",
+        "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982"
+      },
+      {
+        "label": "Smithsonian Magazine — Comment la terreur du Tylenol de 1982 a mené aux emballages scellés",
+        "url": "https://www.smithsonianmag.com/smart-news/how-1982-tylenol-terror-led-sealed-packaging-180965019/"
+      },
+      {
+        "label": "HeinOnline — Les lois fédérales contre la falsification de produits et les meurtres au Tylenol",
+        "url": "https://heinonline.com/blog/2020/11/poison-on-the-shelves-federal-product-tampering-laws-and-the-chicago-tylenol-murders/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien de personnes sont mortes dans l'affaire du Tylenol en 1982 ?",
+        "answer": "Sept personnes de la région de Chicago, empoisonnées par des gélules contenant du cyanure."
+      },
+      {
+        "question": "Combien de flacons Johnson & Johnson a-t-il rappelés en 1982 ?",
+        "answer": "Plus de 31 millions de flacons de Tylenol en circulation."
+      },
+      {
+        "question": "Quel emballage le Tylenol a-t-il adopté après 1982 ?",
+        "answer": "Une triple protection : boîte aux rabats collés, film plastique sur le bouchon et opercule sous le bouchon."
+      },
+      {
+        "question": "Les meurtres au Tylenol ont-ils été élucidés ?",
+        "answer": "Non : personne n'a été condamné pour les meurtres ; James Lewis a été condamné seulement pour extorsion."
+      }
+    ]
+  },
+  {
+    "slug": "janvier-1994-le-jour-ou-le-franc-cfa-a-perdu-la-moitie-de-sa-valeur",
+    "title": "Janvier 1994 : le jour où le franc CFA a perdu la moitié de sa valeur",
+    "summary": "Le 11 janvier 1994, la parité du franc CFA passe de 50 à 100 francs CFA pour un franc français : une dévaluation de 50 %, restée fixe depuis 1948. Le franc comorien est dévalué d'un tiers. Récit fondé sur la Banque de France, une réponse ministérielle publiée par le Sénat et l'Encyclopædia Universalis ; le Sénat date l'opération du 12 janvier.",
+    "topic": "afrique",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Créé à la fin de 1945, le franc CFA vaut d'abord 1,70 franc français, puis 2 francs en 1948 ; la parité de 50 francs CFA pour un franc reste inchangée jusqu'au 11 janvier 1994.",
+      "La dévaluation de 50 % fixe la valeur de 100 francs CFA à un franc français ; le franc comorien est dévalué de 33,33 %.",
+      "Depuis 1999, le franc CFA est arrimé à l'euro : un euro vaut 655,957 francs CFA, et sa convertibilité reste garantie par le Trésor français."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une monnaie née en 1945",
+        "text": "Selon l'Encyclopædia Universalis, le franc CFA est créé à la fin de 1945 ; il vaut alors 1,70 franc français, puis 2 francs à partir de 1948. La Banque de France rappelle qu'il s'appelait à l'origine franc des colonies françaises d'Afrique, puis, à partir de 1958, franc de la Communauté française d'Afrique. Sa convertibilité est garantie par la France ; selon Universalis, les pays concernés devaient en contrepartie déposer 50 % de leurs réserves de change auprès du Trésor français."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une parité divisée par deux",
+        "text": "La parité de 50 francs CFA pour un franc français est restée immuable jusqu'au 11 janvier 1994, écrit Universalis : la dévaluation de 50 % fixe alors la valeur de 100 francs CFA à un franc français, et le franc comorien est dévalué de 33,33 %. Universalis parle de quatorze pays d'Afrique et des Comores. Une réponse ministérielle publiée par le Sénat en août 1998 date l'opération du 12 janvier 1994 et rappelle que cent francs CFA valent un franc français."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pensions amputées",
+        "text": "La même réponse ministérielle évoque une diminution de 50 % de la valeur, convertie en francs français, de certaines pensions versées en francs CFA. Un dispositif d'indemnisation de 60 millions de francs a été prévu : environ 1 000 dossiers ont été déposés, 300 ont été jugés recevables, et le dispositif a été clos le 1er mars 1995."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'euro à la réforme de 2019",
+        "text": "Selon la Banque de France, la France est liée à quinze pays africains par des accords de coopération monétaire, répartis entre l'Union économique et monétaire ouest-africaine, la Communauté économique et monétaire de l'Afrique centrale et les Comores. La parité est aujourd'hui d'un euro pour 655,957 francs CFA et 491,968 francs comoriens, et le Trésor français garantit une convertibilité illimitée. La Banque de France précise qu'un accord de décembre 2019 prévoit que la monnaie ouest-africaine changera de nom à l'avenir."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le débat sur l'avenir du franc CFA et sur sa transformation en eco en Afrique de l'Ouest revient régulièrement dans l'actualité. La dévaluation de 1994 en est le précédent le plus marquant : elle montre ce que coûte, pour les revenus et les pensions, l'ajustement brutal d'une parité fixe. Juger si elle fut nécessaire ou évitable relève du débat entre économistes ; les sources consultées ne donnent pas de chiffre d'inflation après la dévaluation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France — Partenariat monétaire Afrique-France",
+        "url": "https://www.banque-france.fr/en/banque-de-france/strong-transparent-governance/international-ecosystem/africa-France-partnership"
+      },
+      {
+        "label": "Sénat — Question écrite n° 09202 et réponse ministérielle, 1998",
+        "url": "https://www.senat.fr/questions/base/1998/qSEQ980609202.html"
+      },
+      {
+        "label": "Encyclopædia Universalis — Franc CFA",
+        "url": "https://www.universalis.fr/encyclopedie/franc-cfa-communaute-financiere-africaine/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "De combien le franc CFA a-t-il été dévalué en janvier 1994 ?",
+        "answer": "De 50 % : 100 francs CFA valent désormais un franc français, contre 50 auparavant."
+      },
+      {
+        "question": "Combien de francs CFA vaut un euro ?",
+        "answer": "655,957 francs CFA pour un euro, parité fixe."
+      },
+      {
+        "question": "Qui garantit la convertibilité du franc CFA ?",
+        "answer": "Le Trésor français, qui garantit une convertibilité illimitée."
+      },
+      {
+        "question": "De combien le franc comorien a-t-il été dévalué en 1994 ?",
+        "answer": "De 33,33 %, soit un tiers."
+      }
+    ]
+  },
+  {
+    "slug": "1er-juillet-1968-le-traite-qui-a-voulu-fermer-le-club-des-puissances-nucleaires",
+    "title": "1er juillet 1968 : le traité qui a voulu fermer le club des puissances nucléaires",
+    "summary": "Ouvert à la signature le 1er juillet 1968 à Londres, Moscou et Washington, le traité sur la non-prolifération des armes nucléaires entre en vigueur le 5 mars 1970. Il compte aujourd'hui 191 États parties. Récit fondé sur le Bureau des affaires de désarmement de l'ONU, l'Agence pour l'énergie nucléaire de l'OCDE et l'Arms Control Association, qui compte de son côté 190 États parties.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 17 octobre 1958, l'Irlande propose à l'ONU la première résolution visant à interdire la dissémination des armes nucléaires ; le traité est ouvert à la signature le 1er juillet 1968.",
+      "Il entre en vigueur le 5 mars 1970 avec 46 États parties ; il repose sur la non-prolifération, les usages pacifiques et le désarmement, sous le contrôle des garanties de l'AIEA.",
+      "Prorogé indéfiniment le 11 mai 1995, il reste hors de portée de l'Inde, d'Israël, du Pakistan et du Soudan du Sud ; la Corée du Nord a annoncé son retrait en 2003."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "D'une résolution irlandaise au traité",
+        "text": "Selon l'Arms Control Association (ACA), l'Irlande propose le 17 octobre 1958 la première résolution de l'ONU visant à interdire la « dissémination » des armes nucléaires. Le traité sur la non-prolifération (TNP) est ouvert à la signature le 1er juillet 1968 à Londres, Moscou et Washington, indique l'Agence pour l'énergie nucléaire de l'OCDE ; l'ACA précise qu'il est signé le jour même par l'Union soviétique, le Royaume-Uni et les États-Unis. Son entrée en vigueur exigeait la ratification de ces trois États dépositaires et de quarante autres ; elle intervient le 5 mars 1970, avec 46 États parties."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché en trois volets",
+        "text": "L'Agence pour l'énergie nucléaire résume les trois buts du traité : empêcher la diffusion des armes nucléaires, favoriser la coopération dans les usages pacifiques de l'énergie nucléaire et faire progresser le désarmement. L'ACA nomme les cinq États dotés de l'arme reconnus par le traité : les États-Unis, la Russie, la Chine, la France et le Royaume-Uni. Le Bureau des affaires de désarmement de l'ONU (UNODA) indique que le traité établit un système de garanties confié à l'Agence internationale de l'énergie atomique (AIEA), qui vérifie son respect par des inspections."
+      },
+      {
+        "kind": "fait",
+        "heading": "Prorogé, contesté, toujours débattu",
+        "text": "Le 11 mai 1995, le traité est prorogé indéfiniment, selon l'UNODA, l'OCDE et l'ACA. Il prévoit une conférence d'examen tous les cinq ans ; l'UNODA note que celles de 2015 et 2020 se sont achevées sans document final de consensus, et que celle de 2026 était prévue du 27 avril au 22 mai à New York. L'UNODA et l'OCDE comptent 191 États parties, l'ACA 190. Selon l'ACA, seuls le Soudan du Sud, l'Inde, Israël et le Pakistan restent hors du traité ; la Corée du Nord a annoncé son retrait le 10 janvier 2003, dont la légalité reste discutée. L'article X permet de se retirer avec un préavis de trois mois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Les tensions sur les programmes nucléaires de certains États et les difficultés des dernières conférences d'examen ramènent régulièrement le TNP au centre de l'actualité. Son histoire montre un compromis fragile : les États non dotés renoncent à l'arme en échange de l'accès au nucléaire civil et d'un engagement de désarmement des puissances nucléaires. Savoir si ce marché est respecté par toutes les parties fait l'objet de vifs débats."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau des affaires de désarmement de l'ONU (UNODA) — Traité sur la non-prolifération des armes nucléaires",
+        "url": "https://disarmament.unoda.org/en/our-work/weapons-mass-destruction/nuclear-weapons/treaty-non-proliferation-nuclear-weapons"
+      },
+      {
+        "label": "Agence pour l'énergie nucléaire de l'OCDE — Traité sur la non-prolifération des armes nucléaires",
+        "url": "https://oecd-nea.org/jcms/pl_29138/treaty-on-the-non-proliferation-of-nuclear-weapons-non-proliferation-treaty-or-npt"
+      },
+      {
+        "label": "Arms Control Association — Chronologie du traité sur la non-prolifération",
+        "url": "https://www.armscontrol.org/factsheets/Timeline-of-the-Treaty-on-the-Non-Proliferation-of-Nuclear-Weapons-NPT"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le traité sur la non-prolifération a-t-il été ouvert à la signature ?",
+        "answer": "Le 1er juillet 1968, à Londres, Moscou et Washington."
+      },
+      {
+        "question": "Quels sont les trois buts du traité sur la non-prolifération ?",
+        "answer": "Empêcher la diffusion des armes nucléaires, favoriser les usages pacifiques du nucléaire et faire progresser le désarmement."
+      },
+      {
+        "question": "Quelle organisation vérifie le respect du traité sur la non-prolifération ?",
+        "answer": "L'Agence internationale de l'énergie atomique, par un système de garanties et des inspections."
+      },
+      {
+        "question": "Quels États restent hors du traité sur la non-prolifération ?",
+        "answer": "Le Soudan du Sud, l'Inde, Israël et le Pakistan ; la Corée du Nord a annoncé son retrait en 2003."
+      }
+    ]
+  },
+  {
+    "slug": "aout-1982-le-mexique-ne-peut-plus-payer-et-la-crise-de-la-dette-gagne-l-amerique",
+    "title": "Août 1982 : le Mexique ne peut plus payer, et la crise de la dette gagne l'Amérique latine",
+    "summary": "Le 12 août 1982, le ministre mexicain des Finances prévient Washington et le FMI que son pays ne pourra pas honorer l'échéance du 16 août sur une dette de 80 milliards de dollars. S'ouvre la crise de la dette latino-américaine, la « décennie perdue ». Récit fondé sur Federal Reserve History, l'histoire des années 1980 publiée par la FDIC et l'histoire officielle du FMI.",
+    "topic": "economie",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La dette de l'Amérique latine passe d'environ 29 milliards de dollars fin 1970 à 159 milliards fin 1978, puis 327 milliards en 1982, financée en grande partie par les grandes banques américaines.",
+      "La hausse record des taux d'intérêt américains au début des années 1980, destinée à combattre l'inflation, et la récession mondiale rendent ces dettes insoutenables.",
+      "En octobre 1983, 27 pays devant 239 milliards de dollars ont rééchelonné ou rééchelonnent leurs dettes ; le plan Brady de 1989 conduit à effacer 61 milliards de prêts."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le coup de téléphone du 12 août",
+        "text": "Selon l'histoire des années 1980 publiée par l'agence américaine de garantie des dépôts (FDIC), la crise commence le 12 août 1982, quand le ministre mexicain des Finances informe les autorités américaines et le Fonds monétaire international (FMI) que son pays ne pourra pas honorer, le 16 août, le service d'une dette de 80 milliards de dollars, principalement libellée en dollars. L'histoire officielle du FMI raconte que Jesús Silva Herzog appelle ce jour-là notamment le président de la Réserve fédérale, Paul Volcker, et qu'une lettre informe les créanciers que le Mexique ne peut pas rembourser le principal dû le lundi suivant. Le directeur général du FMI, Jacques de Larosière, lui fait savoir que le Mexique devra éviter le défaut avant tout grand programme du Fonds."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une dette qui a explosé",
+        "text": "Federal Reserve History indique que la dette totale de l'Amérique latine passe d'environ 29 milliards de dollars fin 1970 à 159 milliards fin 1978, puis atteint 327 milliards en 1982. La FDIC chiffre la croissance de 1970 à 1978 à près de 24 % par an et rappelle qu'à l'époque, recycler les pétrodollars vers les pays en développement était perçu comme bénéfique. Selon le FMI, la dette extérieure du secteur public mexicain passe de 4 à 43 milliards de dollars entre 1973 et 1981. Les taux d'intérêt record du début des années 1980, liés aux efforts de la Réserve fédérale pour freiner l'inflation, provoquent une récession mondiale et contribuent à déclencher la crise, écrit la FDIC."
+      },
+      {
+        "kind": "fait",
+        "heading": "Rééchelonnements et plan Brady",
+        "text": "En octobre 1983, selon la FDIC, 27 pays devant 239 milliards de dollars ont rééchelonné leurs dettes auprès des banques ou sont en train de le faire, dont 16 d'Amérique latine. Federal Reserve History parle d'une « décennie perdue » et indique qu'en 1989, le secrétaire au Trésor Nicholas Brady propose un plan : de 1989 à 1994, les prêteurs privés effacent 61 milliards de dollars de prêts, environ un tiers de la dette en cours, pour les dix-huit pays signataires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Après des années de taux bas, la remontée des taux d'intérêt a de nouveau alourdi la charge de la dette de nombreux pays en développement endettés en dollars. La crise de 1982 montre comment une décision de politique monétaire prise à Washington peut se transmettre aux pays emprunteurs. Le parallèle a ses limites : les créanciers d'aujourd'hui sont plus variés qu'en 1982, et juger du risque actuel relève de l'analyse, pas des sources historiques consultées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History — La crise de la dette latino-américaine des années 1980",
+        "url": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis"
+      },
+      {
+        "label": "FDIC — Histoire des années 1980, chapitre 5 : la crise de la dette des pays en développement",
+        "url": "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-05.pdf"
+      },
+      {
+        "label": "FMI — Histoire du FMI, chapitre 7 : la crise mexicaine",
+        "url": "https://www.imf.org/external/pubs/ft/history/2001/ch07.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel événement déclenche la crise de la dette latino-américaine ?",
+        "answer": "Le 12 août 1982, le Mexique annonce qu'il ne peut plus honorer le service de sa dette de 80 milliards de dollars."
+      },
+      {
+        "question": "Comment la hausse des taux américains a-t-elle aggravé la crise de 1982 ?",
+        "answer": "Les taux record, destinés à freiner l'inflation, ont provoqué une récession mondiale et alourdi la charge de la dette."
+      },
+      {
+        "question": "Comment surnomme-t-on les années qui suivent la crise de 1982 en Amérique latine ?",
+        "answer": "La « décennie perdue »."
+      },
+      {
+        "question": "Qu'a permis le plan Brady de 1989 ?",
+        "answer": "De 1989 à 1994, les prêteurs privés ont effacé 61 milliards de dollars de prêts, environ un tiers de la dette."
+      }
+    ]
+  },
+  {
     "slug": "polystyrene-expanse-la-plasturgie-britannique-vise-80-de-recyclage-en-2035",
     "title": "Polystyrène expansé : la plasturgie britannique vise 80 % de recyclage en 2035",
     "summary": "La Fédération britannique des plastiques (BPF) a présenté fin novembre 2026 une feuille de route pour faire passer le taux de recyclage des emballages en polystyrène expansé (PSE) de 61 % à 68 % en 2030, puis à 80 % en 2035, selon les sites spécialisés PlastikMedia (26 novembre) et letsrecycle.com (27 novembre). Le taux de départ de 61 % porte sur 2024 selon letsrecycle ; un article antérieur de la BPF citait 66 % pour 2023, une différence que les sources n'expliquent pas. Les objectifs dépendent de mesures publiques que la fédération réclame.",

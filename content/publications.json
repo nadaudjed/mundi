@@ -1,5 +1,848 @@
 [
   {
+    "slug": "qu-est-ce-qu-un-materiau-critique-importance-economique-et-risque-de-rupture",
+    "title": "Qu'est-ce qu'un matériau critique ? Importance économique et risque de rupture",
+    "summary": "Un matériau est dit critique quand il est à la fois important pour l'économie et exposé à un risque élevé de rupture d'approvisionnement. L'Union européenne inscrit depuis 2024 dans la loi une liste de matières premières critiques et une liste plus restreinte de matières stratégiques ; les États-Unis publient de leur côté une liste de 60 minéraux critiques, mise à jour en novembre 2025. Article fondé sur les documents de la Commission européenne publiés à l'entrée en vigueur du règlement, le 23 mai 2024, et sur ceux du département américain de l'Intérieur et de l'USGS.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'UE, une matière première critique est importante pour l'ensemble de l'économie et présente un risque élevé de rupture d'approvisionnement ; les deux listes sont réexaminées au moins tous les 3 ans.",
+      "Le règlement européen fixe des niveaux de référence : extraction d'au moins 10 %, traitement d'au moins 40 % et recyclage d'au moins 25 % de la consommation annuelle de matières stratégiques.",
+      "La liste américaine de 2025 compte 60 minéraux, dont 10 nouveaux comme le cuivre et l'argent, retenus par un modèle de plus de 1 200 scénarios de perturbation du commerce."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux critères qui se croisent",
+        "text": "Selon la Commission européenne, les matières premières critiques sont considérées comme importantes pour l'ensemble de l'économie européenne et présentent un risque élevé de rupture d'approvisionnement. Le règlement sur les matières premières critiques, entré en vigueur le 23 mai 2024, codifie pour la première fois en droit cette liste ainsi que la méthode d'évaluation qui sert à la mettre à jour. Il y ajoute une liste de matières premières stratégiques : celles utilisées dans les énergies renouvelables, le numérique, l'aérospatial et la défense, pour lesquelles la croissance attendue de la demande, conjuguée aux difficultés d'augmenter la production, risque de créer des tensions dans un avenir proche. Les deux listes sont réexaminées au moins tous les 3 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des seuils pour réduire la dépendance",
+        "text": "Le règlement fixe des niveaux de référence pour les matières stratégiques : une capacité d'extraction dans l'UE d'au moins 10 % de la consommation annuelle, une capacité de traitement d'au moins 40 % et une capacité de recyclage d'au moins 25 %. Pour chaque matière stratégique, pas plus de 65 % de la consommation annuelle de l'UE ne doit dépendre d'un seul pays tiers, à chaque étape de la chaîne de valeur. La Commission relève que moins de 1 % des terres rares consommées dans l'UE sont aujourd'hui recyclées. Les projets dits stratégiques bénéficient d'autorisations accélérées : 27 mois au plus pour l'extraction, 15 mois pour la transformation et le recyclage."
+      },
+      {
+        "kind": "fait",
+        "heading": "La méthode américaine",
+        "text": "Aux États-Unis, la loi sur l'énergie de 2020 définit les minéraux critiques comme essentiels à la sécurité économique ou nationale, dotés d'une chaîne d'approvisionnement vulnérable aux perturbations et remplissant une fonction essentielle dans la fabrication d'un produit. Le département de l'Intérieur a publié en novembre 2025 une liste finale de 60 minéraux, qui reprend les 50 de la liste de 2022 et en ajoute 10, dont le bore, le cuivre, le plomb, le silicium, l'argent et l'uranium. L'Institut d'études géologiques (USGS) s'appuie sur un modèle économique qui regroupe 84 matières minérales en chaînes d'approvisionnement et analyse plus de 400 industries et plus de 1 200 scénarios de perturbation du commerce."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une notion relative, qui évolue",
+        "text": "La criticité n'est pas une propriété physique du métal : elle dépend de l'économie qui le consomme et de la structure de l'offre à un moment donné. C'est pourquoi les listes diffèrent d'un pays à l'autre et sont révisées régulièrement. Côté européen, l'accent est mis sur la concentration de l'approvisionnement, avec le seuil de 65 % par pays tiers ; côté américain, le risque est pondéré par la probabilité et l'impact de scénarios de perturbation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, questions et réponses sur le règlement sur les matières premières critiques (23 mai 2024)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/fr/qanda_24_2749"
+      },
+      {
+        "label": "Commission européenne, communiqué sur l'entrée en vigueur du règlement (23 mai 2024)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_24_2748"
+      },
+      {
+        "label": "Département américain de l'Intérieur, liste finale 2025 des minéraux critiques (7 novembre 2025)",
+        "url": "https://www.doi.gov/pressreleases/interior-department-releases-final-2025-list-critical-minerals"
+      },
+      {
+        "label": "USGS, présentation de la liste 2025 des minéraux critiques",
+        "url": "https://www.usgs.gov/programs/mineral-resources-program/science/about-2025-list-critical-minerals"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "seuils-capacites-ue",
+        "kind": "comparaison",
+        "headline": "Les niveaux de référence européens pour les matières premières stratégiques",
+        "source": {
+          "label": "Commission européenne, questions et réponses (23 mai 2024)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/qanda_24_2749"
+        },
+        "asOf": "2024-05-23",
+        "note": "Minimums de capacité visés par le règlement.",
+        "imageQuery": "open pit mine",
+        "items": [
+          {
+            "value": 10,
+            "unit": "%",
+            "label": "Extraction dans l'UE",
+            "scope": "Union européenne",
+            "period": "niveau de référence du règlement",
+            "denominator": "consommation annuelle de matières premières stratégiques de l'UE"
+          },
+          {
+            "value": 40,
+            "unit": "%",
+            "label": "Traitement dans l'UE",
+            "scope": "Union européenne",
+            "period": "niveau de référence du règlement",
+            "denominator": "consommation annuelle de matières premières stratégiques de l'UE"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Recyclage dans l'UE",
+            "scope": "Union européenne",
+            "period": "niveau de référence du règlement",
+            "denominator": "consommation annuelle de matières premières stratégiques de l'UE"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "plafond-dependance",
+        "kind": "stat",
+        "headline": "Au plus 65 % de la consommation d'une matière stratégique venant d'un seul pays tiers",
+        "source": {
+          "label": "Commission européenne, questions et réponses (23 mai 2024)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/qanda_24_2749"
+        },
+        "asOf": "2024-05-23",
+        "imageQuery": "container ship port",
+        "measure": {
+          "value": 65,
+          "unit": "%",
+          "label": "Part maximale venant d'un seul pays tiers",
+          "scope": "Union européenne, chaque matière première stratégique",
+          "period": "niveau de référence du règlement",
+          "denominator": "consommation annuelle de l'UE de la matière concernée"
+        },
+        "context": "Le plafond s'applique à chaque étape pertinente de la chaîne de valeur."
+      },
+      {
+        "id": "liste-americaine-2025",
+        "kind": "stat",
+        "headline": "60 minéraux sur la liste critique américaine de 2025, dont 10 nouveaux",
+        "source": {
+          "label": "Département américain de l'Intérieur (7 novembre 2025)",
+          "url": "https://www.doi.gov/pressreleases/interior-department-releases-final-2025-list-critical-minerals"
+        },
+        "asOf": "2025-11-07",
+        "imageQuery": "copper cathode sheets",
+        "measure": {
+          "value": 60,
+          "unit": "minéraux",
+          "label": "Minéraux de la liste finale 2025",
+          "scope": "États-Unis",
+          "period": "liste 2025"
+        },
+        "context": "Parmi les ajouts : cuivre, argent, uranium, silicium."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels sont les deux critères d'une matière première critique pour l'UE ?",
+        "answer": "Elle est importante pour l'ensemble de l'économie européenne et présente un risque élevé de rupture d'approvisionnement."
+      },
+      {
+        "question": "Quelle part de la consommation annuelle l'UE vise-t-elle à traiter elle-même pour les matières stratégiques ?",
+        "answer": "Au moins 40 % de sa consommation annuelle de matières premières stratégiques, selon le règlement de 2024."
+      },
+      {
+        "question": "Quelle dépendance maximale envers un seul pays tiers le règlement européen fixe-t-il ?",
+        "answer": "Pas plus de 65 % de la consommation annuelle de l'UE pour chaque matière stratégique, à chaque étape de la chaîne de valeur."
+      },
+      {
+        "question": "Combien de minéraux compte la liste critique américaine de 2025 ?",
+        "answer": "60 minéraux : les 50 de la liste 2022 et 10 nouveaux, dont le cuivre et l'argent."
+      },
+      {
+        "question": "Quelle part des terres rares consommées dans l'UE est recyclée ?",
+        "answer": "Moins de 1 %, selon la Commission européenne."
+      }
+    ]
+  },
+  {
+    "slug": "facteur-de-charge-pourquoi-1-gw-de-solaire-ne-produit-pas-autant-que-1-gw",
+    "title": "Facteur de charge : pourquoi 1 GW de solaire ne produit pas autant que 1 GW nucléaire",
+    "summary": "La puissance installée d'une centrale dit ce qu'elle pourrait produire au maximum ; le facteur de charge mesure ce qu'elle produit réellement sur une période. En France, il a été de 21,8 % pour l'éolien terrestre et de 13 % pour le solaire en 2024, selon RTE ; aux États-Unis, l'EIA mesure 91,1 % pour le nucléaire en 2025. Chiffres du Bilan électrique 2024 de RTE, publié en septembre 2025, et des tableaux annuels de l'Agence américaine d'information sur l'énergie.",
+    "topic": "energie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'EIA définit le facteur de charge comme une mesure, en pourcentage, de la fréquence à laquelle un générateur fonctionne sur une période donnée : il rapporte la production réelle au maximum possible.",
+      "En France en 2024, le facteur de charge moyen a atteint 21,8 % pour l'éolien terrestre, autour de 31,6 % pour le parc en mer de Saint-Nazaire et 13 % pour le solaire, selon RTE.",
+      "Aux États-Unis en 2025, l'EIA mesure 91,1 % pour le nucléaire, 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque des centrales de grande taille."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Puissance et énergie, deux grandeurs différentes",
+        "text": "La puissance installée, exprimée en gigawatts (GW), indique ce qu'un parc peut fournir à un instant donné s'il fonctionne à plein. L'énergie produite, en térawattheures (TWh), dépend du temps pendant lequel il tourne réellement et à quel niveau. L'Agence américaine d'information sur l'énergie (EIA) définit le facteur de charge comme une mesure, exprimée en pourcentage, de la fréquence à laquelle un générateur fonctionne pendant une période donnée. Un facteur de 100 % signifierait une production à pleine puissance sans interruption."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres français de 2024",
+        "text": "Selon le Bilan électrique 2024 de RTE, le facteur de charge annuel moyen de l'éolien terrestre a atteint 21,8 %, égalant son minimum historique de 2017. Le parc éolien en mer de Saint-Nazaire, seul à fonctionner à pleine capacité toute l'année, s'est établi autour de 31,6 %. Le solaire photovoltaïque a connu un facteur de charge historiquement bas de 13 % en moyenne. L'écart se lit dans les volumes : l'éolien terrestre, avec 22,9 GW installés, a produit 42,8 TWh, tandis que le solaire, avec 24,3 GW, en a produit 24,8."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le nucléaire et la comparaison américaine",
+        "text": "Pour le nucléaire, RTE publie un autre indicateur, le taux de disponibilité, qui rapporte la capacité disponible à la capacité installée : il a été de 71,5 % en 2024, pour une production de 361,7 TWh. Aux États-Unis, l'EIA publie des facteurs de charge pour les centrales de grande taille : en 2025, 91,1 % pour le nucléaire, 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le facteur de charge ne dit pas",
+        "text": "Un facteur de charge bas ne signifie pas forcément une installation défaillante : il reflète le vent et l'ensoleillement disponibles, mais aussi la maintenance, les arrêts ou les baisses de production demandées quand l'offre dépasse la demande. Comparer des filières sur leur seule puissance installée est donc trompeur ; il faut regarder l'énergie produite, et la période considérée, car le facteur varie d'une année à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RTE, Bilan électrique 2024, rapport complet (septembre 2025)",
+        "url": "https://assets.rte-france.com/prod/public/2025-09/04092025-Bilan-electrique-2024-rapport-complet.pdf"
+      },
+      {
+        "label": "EIA, FAQ sur le facteur de charge",
+        "url": "https://www.eia.gov/tools/faqs/faq.php?id=101"
+      },
+      {
+        "label": "EIA, Electric Power Annual, tableau 4.08.B des facteurs de charge",
+        "url": "https://www.eia.gov/electricity/annual/html/epa_04_08_b.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure le facteur de charge d'une centrale ?",
+        "answer": "La part de sa production maximale possible qu'elle produit réellement sur une période, exprimée en pourcentage."
+      },
+      {
+        "question": "Quel a été le facteur de charge de l'éolien terrestre en France en 2024 ?",
+        "answer": "21,8 % en moyenne, égalant le minimum historique de 2017, selon RTE."
+      },
+      {
+        "question": "Quel a été le facteur de charge moyen du solaire en France en 2024 ?",
+        "answer": "13 % en moyenne, un niveau historiquement bas selon RTE."
+      },
+      {
+        "question": "Quel facteur de charge l'EIA mesure-t-elle pour le nucléaire américain en 2025 ?",
+        "answer": "91,1 % pour les centrales nucléaires de grande taille."
+      },
+      {
+        "question": "Pourquoi comparer des filières sur la seule puissance installée est-il trompeur ?",
+        "answer": "Parce que l'énergie produite dépend du temps de fonctionnement réel : 24,3 GW de solaire ont produit 24,8 TWh, contre 42,8 TWh pour 22,9 GW d'éolien terrestre."
+      }
+    ]
+  },
+  {
+    "slug": "comment-fonctionne-la-consigne-des-bouteilles-et-pourquoi-elle-divise-en-france",
+    "title": "Comment fonctionne la consigne des bouteilles, et pourquoi elle divise en France",
+    "summary": "La consigne ajoute au prix d'une boisson une somme rendue au retour de l'emballage vide. Les pays qui l'appliquent aux bouteilles en plastique en collectent au moins 85 %, contre 60,3 % en France en 2022. L'UE exige d'ici 2029 la collecte séparée d'au moins 90 % des bouteilles en plastique et canettes à usage unique, et impose une consigne aux pays qui n'y parviennent pas autrement. Article fondé sur le rapport d'information n° 850 du Sénat (juillet 2023), qui reprend des données de l'Ademe, et sur la page de la Commission européenne consacrée au règlement emballages.",
+    "topic": "recyclage",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans les pays dotés d'une consigne pour recyclage, les bouteilles en PET sont collectées à au moins 85 %, et à environ 98 % en Allemagne, selon les données reprises par le Sénat.",
+      "La France collectait 60,3 % de ses bouteilles de boisson en plastique pour recyclage en 2022, loin de l'objectif européen de 90 % en 2029.",
+      "Selon la Commission, les États qui n'atteignent pas 90 % de collecte séparée par d'autres moyens devront mettre en place un système de consigne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le principe : un montant rendu au retour",
+        "text": "Avec la consigne, l'acheteur paie une petite somme en plus du produit et la récupère en rapportant l'emballage vide. Le Sénat distingue la consigne pour recyclage, qui concerne surtout les bouteilles en PET et les canettes en aluminium à usage unique, et la consigne pour réemploi, qui porte notamment sur les emballages en verre réutilisés après lavage. La Commission européenne précise que tous les systèmes doivent respecter certaines exigences, comme un étiquetage clair et une valeur de consigne suffisante."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux de collecte élevés",
+        "text": "Le rapport d'information du Sénat de juillet 2023, qui s'appuie sur une étude de l'Ademe, indique que les pays dotés d'une consigne pour recyclage collectent au moins 85 % de leurs bouteilles en PET, contre 58 % en moyenne dans l'Union européenne en 2018. L'Allemagne atteint environ 98 %, la Croatie 88 % et la Suède 86 %. En France, les bouteilles de boisson en plastique étaient collectées pour recyclage à hauteur de 60,3 % en 2022. Le règlement européen sur les emballages impose aux États membres de collecter séparément au moins 90 % des bouteilles en plastique et des contenants métalliques de boisson à usage unique d'ici 2029 ; ceux qui n'y parviennent pas par d'autres moyens devront instaurer une consigne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les objections du Sénat",
+        "text": "Le rapport juge le dispositif moins performant qu'il n'y paraît. Il rappelle que les bouteilles de boisson en plastique représentent 1 % des déchets ménagers et que la consigne ne couvre qu'entre 11 % et 18 % des emballages légers. Il craint des coûts élevés d'investissement et de fonctionnement, que les collectivités, et donc le contribuable local, devraient compenser, ainsi qu'une complexification du geste de tri. Le Sénat se montre en revanche favorable à la consigne pour réemploi du verre : plus de 90 % des 1 800 élus locaux consultés jugent sa généralisation pertinente."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil parmi d'autres",
+        "text": "La consigne agit d'abord comme une incitation : le montant rendu pousse à rapporter l'emballage, ce qui explique les taux de collecte élevés et une matière mieux triée. Mais elle ne concerne qu'une petite partie des déchets, et son coût dépend du nombre de points de retour à équiper. Le débat français oppose donc deux priorités : atteindre vite l'objectif européen sur les bouteilles, ou préserver et améliorer la collecte existante par le bac de tri."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sénat, rapport d'information n° 850 (2022-2023), « Réduction, réemploi et recyclage des emballages : sortir du statu quo », chapitre III",
+        "url": "https://www.senat.fr/rap/r22-850/r22-8506.html"
+      },
+      {
+        "label": "Sénat, rapport d'information n° 850, page de présentation (5 juillet 2023)",
+        "url": "https://www.senat.fr/rap/r22-850/r22-850.html"
+      },
+      {
+        "label": "Commission européenne, les nouvelles règles de l'UE sur les emballages et déchets d'emballages",
+        "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste/facts-about-new-eu-rules-packaging-and-packaging-waste_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle différence entre consigne pour recyclage et consigne pour réemploi ?",
+        "answer": "La première concerne des emballages à usage unique, comme les bouteilles en PET, ensuite recyclés ; la seconde des emballages, souvent en verre, réutilisés."
+      },
+      {
+        "question": "Quel taux de collecte des bouteilles en PET atteignent les pays dotés d'une consigne ?",
+        "answer": "Au moins 85 %, et environ 98 % en Allemagne, selon les données reprises par le Sénat."
+      },
+      {
+        "question": "Quel était le taux de collecte pour recyclage des bouteilles plastiques en France en 2022 ?",
+        "answer": "60,3 %, selon le rapport d'information du Sénat de juillet 2023."
+      },
+      {
+        "question": "Quel objectif l'UE fixe-t-elle pour 2029 aux bouteilles plastiques et canettes ?",
+        "answer": "Collecter séparément au moins 90 % de ces contenants à usage unique ; sinon, instaurer une consigne."
+      },
+      {
+        "question": "Quelle part des emballages légers la consigne couvrirait-elle selon le Sénat ?",
+        "answer": "Entre 11 % et 18 % seulement des emballages légers."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-que-le-stress-hydrique-quand-on-preleve-trop-d-eau-douce-disponible",
+    "title": "Qu'est-ce que le stress hydrique ? Quand on prélève trop d'eau douce disponible",
+    "summary": "Le stress hydrique mesure la pression exercée sur les ressources en eau douce : la part de l'eau renouvelable disponible qui est prélevée par l'agriculture, l'industrie et les villes. L'indicateur mondial suivi par la FAO atteignait 18 % en moyenne en 2018, mais dépasse 100 % en Afrique du Nord. Dans l'UE, Eurostat suit un indice voisin, très élevé à Chypre. Chiffres de la FAO (indicateur 6.4.2 des objectifs de développement durable) et d'Eurostat, mis à jour en avril 2026.",
+    "topic": "environnement",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indicateur 6.4.2 rapporte l'eau douce prélevée par tous les grands secteurs aux ressources renouvelables, une fois déduits les débits nécessaires aux écosystèmes ; la FAO en est l'agence responsable.",
+      "Sous 25 %, il n'y a pas de stress ; au-delà de 100 %, le stress est critique. La moyenne mondiale était de 18 % en 2018, 8,3 % en Europe, plus de 100 % en Afrique du Nord.",
+      "Selon Eurostat, l'indice d'exploitation de l'eau WEI+ de l'UE était de 5,15 % en 2023, contre 75,29 % à Chypre et 3,19 % en France, valeur estimée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition internationale",
+        "text": "Le niveau de stress hydrique est l'indicateur 6.4.2 des objectifs de développement durable des Nations unies, dont l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) est l'agence responsable. Il rapporte l'eau douce prélevée par tous les grands secteurs aux ressources renouvelables en eau douce, après prise en compte des besoins des écosystèmes, appelés débits environnementaux. Le résultat est exprimé en pourcentage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq niveaux, de l'absence de stress au stress critique",
+        "text": "Selon la FAO, un ratio de 0 à 25 % indique l'absence de stress, de 25 à 50 % un stress faible, de 50 à 75 % un stress moyen, de 75 à 100 % un stress élevé, et au-delà de 100 % un stress critique : on prélève alors plus que la ressource renouvelable disponible. La FAO indique que l'indicateur atteignait en moyenne 18 % dans le monde en 2018. L'Europe connaît un stress faible, à 8,3 %, tandis que l'Asie centrale et du Sud dépasse 70 % et l'Afrique du Nord 100 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Prélèvements et ressources",
+        "text": "La FAO estime les ressources internes renouvelables en eau à 44 000 km3 par an, et les prélèvements de tous les secteurs à plus de 4 000 km3 par an, soit près de 10 % de ces ressources. Les prélèvements agricoles pèsent lourd en Asie centrale, au Moyen-Orient et en Afrique du Nord. Les prélèvements d'eau souterraine pour l'irrigation sont estimés à 820 km3 par an en 2018, plus de 30 % des prélèvements d'eau douce de l'agriculture. Dans l'UE, Eurostat publie un indice voisin, l'indice d'exploitation de l'eau plus (WEI+) : en 2023, il valait 5,15 % pour l'UE, 7,12 % en Espagne, 3,19 % en France, valeur estimée, et 75,29 % à Chypre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une moyenne qui masque des écarts",
+        "text": "Une moyenne mondiale modérée peut cacher des situations critiques : le stress dépend de la région, de la saison et du bassin considéré. L'indicateur ne dit pas non plus quelle eau est utilisée ni pour quel usage ; il rend surtout visible le point où les prélèvements empiètent sur l'eau nécessaire aux milieux naturels et aux autres usagers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAO, L'état des terres, des sols et de l'eau, chapitre 1.3 « Water scarcity »",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/bc8810ae-2a13-4cfe-b019-339158c7e608/content/src/html/chapter-1-3.html"
+      },
+      {
+        "label": "Métadonnées de l'indicateur ODD 6.4.2 (FAO, agence responsable), hébergées par la Banque mondiale",
+        "url": "https://worldbank.github.io/sdg-metadata/phase-2/metadata/en/6-4-2"
+      },
+      {
+        "label": "ONU-Eau, infographie sur l'indicateur 6.4.2 (décembre 2021)",
+        "url": "https://www.unwater.org/sites/default/files/app/uploads/2022/03/SDG-642-Infographic_Introducing-water-stress_Dec-2021.pdf"
+      },
+      {
+        "label": "Eurostat, indice d'exploitation de l'eau plus (WEI+), sdg_06_60, mise à jour du 28 avril 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_06_60/default/table"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'indicateur de stress hydrique 6.4.2 ?",
+        "answer": "La part de l'eau douce renouvelable disponible, après déduction des besoins des écosystèmes, qui est prélevée par tous les grands secteurs."
+      },
+      {
+        "question": "À partir de quel niveau parle-t-on de stress hydrique critique ?",
+        "answer": "Au-delà de 100 % : les prélèvements dépassent la ressource renouvelable disponible."
+      },
+      {
+        "question": "Quel était le niveau moyen mondial de stress hydrique en 2018 selon la FAO ?",
+        "answer": "18 % en moyenne, avec 8,3 % en Europe et plus de 100 % en Afrique du Nord."
+      },
+      {
+        "question": "Quel pays de l'UE affiche l'indice WEI+ le plus élevé cité par Eurostat pour 2023 ?",
+        "answer": "Chypre, avec 75,29 % en 2023, contre 5,15 % pour l'ensemble de l'UE."
+      }
+    ]
+  },
+  {
+    "slug": "ia-generative-comment-elle-produit-du-contenu-et-pourquoi-elle-peut-se-tromper",
+    "title": "IA générative : comment elle produit du contenu, et pourquoi elle peut se tromper",
+    "summary": "Une IA générative produit du texte, des images ou des sons nouveaux en imitant la structure des données sur lesquelles elle a été entraînée. Ce fonctionnement statistique explique aussi ses erreurs affirmées avec aplomb, que l'institut américain de normalisation NIST appelle « confabulations ». Article fondé sur le profil d'IA générative du NIST (NIST AI 600-1, juillet 2024) et sur la présentation par la Commission européenne du règlement européen sur l'IA, entré en vigueur le 1er août 2024.",
+    "topic": "technologie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le NIST reprend une définition de l'IA générative : la classe de modèles qui imitent la structure et les caractéristiques des données d'entrée pour générer un contenu synthétique dérivé.",
+      "Les grands modèles de langage prédisent le mot ou le fragment suivant ; ce calcul peut produire des réponses exactes, mais aussi fausses ou incohérentes présentées avec assurance.",
+      "Le règlement européen sur l'IA impose que certains contenus générés, comme les hypertrucages, soient signalés et que les contenus synthétiques portent un marquage lisible par machine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Imiter pour générer",
+        "text": "Dans son profil consacré à l'IA générative, publié en juillet 2024, l'institut américain des normes et de la technologie (NIST) reprend une définition selon laquelle il s'agit de la classe de modèles d'IA qui imitent la structure et les caractéristiques des données d'entrée afin de générer un contenu synthétique dérivé : textes, images, sons ou vidéos. Le NIST précise que le terme désigne en général des modèles dits de fondation. La Commission européenne décrit de son côté les modèles d'IA à usage général comme des modèles très performants conçus pour accomplir un large éventail de tâches, comme générer des textes semblables à ceux qu'écrirait un humain."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'où viennent les erreurs",
+        "text": "Le NIST appelle « confabulation » le phénomène par lequel un système d'IA générative produit et présente avec assurance un contenu erroné ou faux en réponse à une demande ; on parle aussi couramment d'hallucinations. Selon l'institut, c'est une conséquence naturelle de la conception de ces modèles : ils génèrent des sorties qui approchent la distribution statistique de leurs données d'entraînement, les grands modèles de langage prédisant par exemple le mot suivant d'une phrase. Cette prédiction peut donner des réponses exactes et cohérentes, mais aussi des réponses factuellement inexactes ou incohérentes. Le risque naît quand l'utilisateur croit un contenu faux, souvent à cause du ton assuré de la réponse ; le système peut même fournir une logique ou des citations inventées pour justifier sa réponse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Douze risques et des règles de transparence",
+        "text": "Le NIST recense douze risques propres à l'IA générative ou aggravés par elle, parmi lesquels la confabulation, la protection des données personnelles, l'intégrité de l'information, la sécurité informatique, la propriété intellectuelle et les impacts environnementaux. Dans l'Union européenne, le règlement sur l'IA, entré en vigueur le 1er août 2024, impose aux dialogueurs d'indiquer clairement qu'ils sont des machines, exige que certains contenus générés, comme les hypertrucages, soient signalés comme tels, et demande que les contenus synthétiques fassent l'objet d'un marquage lisible par machine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Vérifier plutôt que croire",
+        "text": "Parce qu'une IA générative calcule une réponse plausible plutôt qu'elle ne consulte une vérité établie, sa fluidité ne garantit pas son exactitude. Les usages les plus sûrs sont ceux où le résultat peut être contrôlé : vérification des faits et des citations auprès de sources, relecture humaine pour les décisions importantes, et signalement clair des contenus générés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST, AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (juillet 2024)",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388"
+      },
+      {
+        "label": "NIST, page de présentation du profil d'IA générative (26 juillet 2024)",
+        "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+      },
+      {
+        "label": "Commission européenne, entrée en vigueur du règlement européen sur l'intelligence artificielle (1er août 2024)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_24_4123"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment le NIST définit-il l'IA générative ?",
+        "answer": "Comme la classe de modèles d'IA qui imitent la structure et les caractéristiques des données d'entrée pour générer un contenu synthétique dérivé."
+      },
+      {
+        "question": "Qu'appelle-t-on une confabulation en IA générative ?",
+        "answer": "Le fait qu'un système produise et présente avec assurance un contenu erroné ou faux en réponse à une demande ; on parle aussi d'hallucination."
+      },
+      {
+        "question": "Pourquoi une IA générative peut-elle affirmer des choses fausses ?",
+        "answer": "Parce qu'elle produit des sorties qui approchent la distribution statistique de ses données d'entraînement, par exemple en prédisant le mot suivant."
+      },
+      {
+        "question": "Combien de risques propres à l'IA générative le NIST recense-t-il ?",
+        "answer": "Douze, parmi lesquels la confabulation, la protection des données et l'intégrité de l'information."
+      },
+      {
+        "question": "Que prévoit le règlement européen sur l'IA pour les contenus générés ?",
+        "answer": "Certains contenus générés, comme les hypertrucages, doivent être signalés, et les contenus synthétiques porter un marquage lisible par machine."
+      }
+    ]
+  },
+  {
+    "slug": "sauvegarde-redressement-liquidation-que-se-passe-t-il-quand-une-entreprise-va",
+    "title": "Sauvegarde, redressement, liquidation : que se passe-t-il quand une entreprise va mal",
+    "summary": "En France, une entreprise en difficulté peut passer par trois procédures collectives devant le tribunal, selon la gravité de sa situation. Cet article s'appuie sur les fiches du site officiel Service Public Entreprendre et de Justice.fr (vérifiées au 1er janvier 2025) et sur l'encyclopédie de Bpifrance Création (février 2025).",
+    "topic": "entreprises",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La notion clé est la cessation des paiements : l'entreprise ne peut plus faire face à son passif exigible avec son actif disponible ; elle sépare la sauvegarde, ouverte avant, du redressement et de la liquidation, ouverts après.",
+      "Le dirigeant doit demander l'ouverture d'un redressement ou d'une liquidation au plus tard 45 jours après la cessation des paiements ; un créancier ou le ministère public peuvent aussi saisir le tribunal.",
+      "Dès l'ouverture, les poursuites individuelles des créanciers sont suspendues et les dettes antérieures ne peuvent plus être payées ; un plan de sauvegarde ou de redressement peut durer jusqu'à 10 ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La ligne de partage : la cessation des paiements",
+        "text": "Bpifrance Création définit la cessation des paiements comme la situation où l'actif disponible de l'entreprise est insuffisant pour faire face à son passif exigible : en clair, la trésorerie ne permet plus de payer les dettes arrivées à échéance. Avant ce stade, le dirigeant peut demander une procédure de sauvegarde. Après, il s'agit d'un redressement judiciaire si un plan paraît possible, ou d'une liquidation judiciaire si le redressement est manifestement impossible. Le tribunal compétent est le tribunal de commerce, ou dans douze villes le tribunal des activités économiques depuis le 1er janvier 2025, et le tribunal judiciaire pour les professions libérales."
+      },
+      {
+        "kind": "fait",
+        "heading": "La sauvegarde, une protection demandée à temps",
+        "text": "Selon Service Public Entreprendre, la sauvegarde s'adresse à une entreprise qui rencontre des difficultés qu'elle ne peut pas surmonter seule, sans être en cessation des paiements. Seul le représentant légal peut la demander. Une période d'observation de six mois, renouvelable une fois, soit douze mois au plus, permet de faire le bilan. Un administrateur judiciaire est obligatoire à partir de 20 salariés et 3 millions d'euros de chiffre d'affaires hors taxe ; un mandataire judiciaire vérifie les créances. La procédure doit déboucher sur un plan qui ne peut excéder 10 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le redressement, pour tenter de sauver l'activité",
+        "text": "Le redressement judiciaire concerne une entreprise en cessation des paiements. Le dirigeant doit le demander au plus tard dans les 45 jours ; un créancier ou le ministère public peuvent aussi le faire. La période d'observation dure six mois, renouvelable, jusqu'à 18 mois au total. Le dirigeant reste en place, assisté et surveillé par l'administrateur. Les créanciers ont deux mois après la publication au Bodacc pour déclarer leurs créances au mandataire judiciaire, qui représente la collectivité des créanciers. À l'issue, le tribunal arrête un plan de continuation de 10 ans au plus, une cession partielle ou totale, ou prononce la liquidation."
+      },
+      {
+        "kind": "fait",
+        "heading": "La liquidation, quand il n'y a plus d'issue",
+        "text": "La liquidation judiciaire intervient quand la situation est irrémédiablement compromise. Selon Bpifrance Création, le dirigeant est alors obligatoirement dessaisi : un liquidateur judiciaire gère l'entreprise, vérifie les créances et vend les actifs pour payer les créanciers. Avant d'en arriver aux procédures collectives, il existe des outils amiables et confidentiels : le mandat ad hoc et la conciliation, cette dernière durant quatre mois, prolongeables d'un mois au plus, et possible jusqu'à 45 jours après la cessation des paiements."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Agir tôt change l'issue",
+        "text": "Le droit français offre plus de marge de manœuvre à l'entreprise qui réagit avant la cessation des paiements : le dirigeant garde l'initiative et peut négocier avec ses créanciers. Un dépôt tardif expose au contraire le dirigeant à des sanctions, comme une interdiction de gérer, et réduit les chances de sauver l'activité et les emplois. Ces règles évoluent : les fiches consultées datent de début 2025."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Service Public Entreprendre, Procédure de sauvegarde d'une société",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22327"
+      },
+      {
+        "label": "Service Public Entreprendre, Redressement judiciaire d'une société",
+        "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F37434"
+      },
+      {
+        "label": "Bpifrance Création, Procédures collectives : généralités",
+        "url": "https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/traitement-difficultes/procedures-collectives-generalites"
+      },
+      {
+        "label": "Justice.fr, Redressement judiciaire d'une société",
+        "url": "https://www.justice.fr/fiche/redressement-judiciaire-societe"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la cessation des paiements ?",
+        "answer": "La situation d'une entreprise dont l'actif disponible ne suffit plus à faire face à son passif exigible, c'est-à-dire aux dettes arrivées à échéance."
+      },
+      {
+        "question": "Quelle procédure collective peut s'ouvrir avant la cessation des paiements ?",
+        "answer": "La procédure de sauvegarde, demandée par le seul dirigeant quand l'entreprise a des difficultés qu'elle ne peut surmonter seule."
+      },
+      {
+        "question": "Dans quel délai le dirigeant doit-il demander un redressement judiciaire ?",
+        "answer": "Au plus tard 45 jours après la cessation des paiements."
+      },
+      {
+        "question": "Combien de temps peut durer un plan de sauvegarde ou de redressement ?",
+        "answer": "Dix ans au plus."
+      },
+      {
+        "question": "Que devient le dirigeant en liquidation judiciaire ?",
+        "answer": "Il est obligatoirement dessaisi : un liquidateur judiciaire gère l'entreprise, vérifie les créances et vend les actifs."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-un-biais-de-selection-et-pourquoi-il-fausse-tant-de-conclusions",
+    "title": "Qu'est-ce qu'un biais de sélection, et pourquoi il fausse tant de conclusions",
+    "summary": "Quand les personnes étudiées ne ressemblent pas à la population qu'on veut décrire, les résultats s'écartent de la réalité, quelle que soit la taille de l'échantillon. Cet article s'appuie sur la fiche de Statistique Canada consacrée aux biais statistiques et sur l'entrée « biais de sélection » du Catalogue of Bias, un projet de l'université d'Oxford.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un biais statistique est un écart systématique entre la mesure et la valeur réelle, dû à la façon dont les données ont été produites ; il ne disparaît pas en répétant la mesure, contrairement à l'erreur aléatoire.",
+      "Il y a biais de sélection quand les participants d'une étude diffèrent systématiquement de la population qui intéresse le chercheur : volontaires, non-répondants ou groupes exclus d'une enquête en sont des sources classiques.",
+      "Le tirage au sort des groupes, une population de départ large et bien décrite, et le suivi de ceux qui quittent l'étude limitent ce biais ; dans les études d'observation, il est difficile à corriger par le seul calcul."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un écart qui ne doit rien au hasard",
+        "text": "Statistique Canada définit le biais statistique comme ce qui se produit quand des statistiques diffèrent systématiquement de la réalité qu'elles cherchent à mesurer, à cause de problèmes dans la façon dont les données ont été produites. L'organisme le distingue de l'erreur aléatoire, qui fait varier les mesures d'une fois à l'autre : l'erreur systématique, elle, tire toujours la mesure dans la même direction, loin de la vraie valeur. Ces biais peuvent apparaître à la collecte, à la mesure ou à l'analyse. Le biais de sélection relève de la première étape : il tient au choix des personnes ou des cas étudiés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Définition et premières formes",
+        "text": "Le Catalogue of Bias, tenu par des chercheurs d'Oxford, parle de biais de sélection quand les individus ou les groupes d'une étude diffèrent systématiquement de la population d'intérêt, ce qui produit une erreur systématique sur une association ou un résultat. Statistique Canada en décrit plusieurs formes. L'autosélection : ceux qui se portent volontaires pour répondre diffèrent de ceux qui ne le font pas. La non-réponse : ceux qui répondent diffèrent de ceux qui s'abstiennent, par exemple parce qu'un sujet ne les intéresse pas. Le biais de couverture : une enquête sur les dépenses quotidiennes des Canadiens proposée seulement sur téléphone intelligent laisse de côté toutes les personnes qui n'en ont pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des exemples tirés de la recherche médicale",
+        "text": "Le Catalogue of Bias cite un essai de vaccin contre la grippe mené sur de jeunes adultes en bonne santé, alors que le vaccin vise surtout des personnes âgées souffrant de plusieurs maladies. Autre cas : dans un comté américain, sur 31 personnes atteintes de la maladie de Parkinson repérées lors d'une enquête porte-à-porte, 13 n'avaient jamais consulté ; une étude fondée sur les seuls dossiers médicaux aurait manqué plus de 40 % des malades. Enfin, les études d'observation sur le traitement hormonal de la ménopause portaient sur des femmes plus soucieuses de leur santé, plus actives et plus aisées, ce qui a faussé l'évaluation de son effet sur le cœur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment le limiter",
+        "text": "Selon le Catalogue of Bias, l'ampleur et même le sens de l'effet d'un biais de sélection sont souvent difficiles à déterminer. Dans les essais, le tirage au sort des groupes vise à offrir la comparaison la plus équitable possible, et l'analyse en intention de traiter préserve l'équivalence de départ entre groupes. Les auteurs doivent indiquer combien de personnes ont été examinées et incluses, et comment les données manquantes ont été traitées. Dans les études d'observation, le biais est difficile à corriger par des méthodes statistiques ; on recourt à des analyses de sensibilité ou à des pondérations. Pour que les résultats soient généralisables, la population choisie doit être large et décrite dans les critères d'inclusion."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une question à poser devant tout chiffre",
+        "text": "Un sondage en ligne, un avis client ou une étude sur des volontaires peuvent compter des milliers de réponses et rester trompeurs : un grand échantillon mal choisi ne corrige pas le biais, il le reproduit à plus grande échelle. Avant de retenir un résultat, il est utile de se demander qui a été interrogé, qui manque et pourquoi ces personnes pourraient différer des autres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Statistique Canada, Statistics 101 : Statistical Bias",
+        "url": "https://www.statcan.gc.ca/en/wtc/data-literacy/catalogue/892000062022005"
+      },
+      {
+        "label": "Catalogue of Bias (université d'Oxford), Selection bias",
+        "url": "https://catalogofbias.org/biases/selection-bias/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un biais statistique selon Statistique Canada ?",
+        "answer": "Un écart systématique entre les statistiques et la réalité qu'elles mesurent, causé par la façon dont les données ont été produites."
+      },
+      {
+        "question": "Quand parle-t-on de biais de sélection ?",
+        "answer": "Quand les participants d'une étude diffèrent systématiquement de la population qu'on veut décrire, ce qui fausse le résultat."
+      },
+      {
+        "question": "Qu'est-ce qu'un biais de couverture dans une enquête ?",
+        "answer": "L'enquête exclut des groupes de la population visée, par exemple les personnes sans téléphone intelligent si le questionnaire n'existe que sur ce support."
+      },
+      {
+        "question": "Quel outil des essais cliniques vise à rendre les groupes comparables ?",
+        "answer": "Le tirage au sort des participants entre les groupes, complété par l'analyse en intention de traiter."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-certains-detroits-pesent-si-lourd-dans-la-geopolitique-mondiale",
+    "title": "Pourquoi certains détroits pèsent si lourd dans la géopolitique mondiale",
+    "summary": "Quelques passages maritimes étroits voient transiter une part massive du pétrole et des marchandises. Les chiffres de l'Agence américaine d'information sur l'énergie (EIA, mise à jour de mars 2026, données du premier semestre 2025) et de la CNUCED (octobre 2024) montrent ce qui se joue quand l'un d'eux se ferme ou devient dangereux.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'EIA, environ 76 % du pétrole et des liquides produits dans le monde au premier semestre 2025, soit 79,8 millions de barils par jour, ont circulé par la mer.",
+      "Malacca (23,2 millions de barils par jour) et Ormuz (20,9 millions) sont les deux principaux points de passage ; Ormuz représente environ un quart du pétrole échangé par voie maritime.",
+      "Après les attaques en mer Rouge à partir de novembre 2023, la CNUCED a relevé une chute de plus de 50 % du trafic de Suez et de Panama par rapport à leurs pics, et une hausse de 89 % des arrivées de navires autour du cap de Bonne-Espérance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des goulets sur les routes du monde",
+        "text": "La CNUCED rappelle que le transport maritime porte plus de 80 % du volume du commerce mondial. Une partie de ce trafic doit franchir des passages étroits, détroits ou canaux, que l'EIA appelle des « points d'étranglement ». Au premier semestre 2025, selon l'EIA, environ 76 % des 104,4 millions de barils de pétrole et autres liquides produits chaque jour dans le monde ont voyagé par la mer. Le détroit de Malacca, entre l'Indonésie et la Malaisie, en a vu passer 23,2 millions par jour, soit 29 % des flux maritimes ; le détroit d'Ormuz, à la sortie du golfe Persique, 20,9 millions, environ un quart du pétrole échangé par mer et environ 20 % de la consommation mondiale de produits pétroliers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi un passage devient stratégique",
+        "text": "Un détroit pèse d'autant plus que les alternatives sont rares. Pour Ormuz, l'EIA ne recense que des oléoducs saoudien et émirien d'une capacité d'environ 4,7 millions de barils par jour, loin des volumes qui transitent par le détroit. Ormuz voit aussi passer plus de 20 % du commerce mondial de gaz naturel liquéfié, surtout qatari, et 89 % de son pétrole brut partait vers l'Asie au premier semestre 2025. D'autres passages sont étroits physiquement : le Bosphore mesure moins d'un demi-mille nautique à son point le plus resserré, et plus de 45 000 navires ont emprunté les détroits turcs en 2024. Pour Malacca, l'EIA signale aussi la piraterie, en hausse depuis 2023 autour de Singapour."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mer Rouge, un cas d'école",
+        "text": "Les attaques des Houthis contre des navires ont commencé en novembre 2023. Selon la CNUCED, le tonnage passant par le golfe d'Aden a chuté de 76 % et celui du canal de Suez de 70 % par rapport à la fin de 2023, tandis que les arrivées de navires autour du cap de Bonne-Espérance ont bondi de 89 %. À la mi-octobre 2024, Suez comptait en moyenne 33 passages par jour, 57 % de moins que son pic. Au même moment, le canal de Panama, touché par la sécheresse, était 30 % sous son pic. D'après l'EIA, les flux pétroliers par Bab el-Mandeb sont tombés à 4,2 millions de barils par jour au premier semestre 2025, environ la moitié de 2023."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que coûte un détour",
+        "text": "La CNUCED estime que les déviations depuis la mer Rouge et Panama ont accru la demande mondiale de navires de 3 % et celle de porte-conteneurs de 12 % à la mi-2024. Pour un grand porte-conteneurs entre l'Extrême-Orient et l'Europe, le surcoût lié au système d'échange de quotas d'émission de l'UE atteint 400 000 dollars par voyage. Si les hausses du fret observées entre octobre 2023 et juin 2024 se prolongeaient jusqu'à fin 2025, les prix à la consommation mondiaux pourraient augmenter de 0,6 %, et de 0,9 % dans les petits États insulaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un levier pour les États et les groupes armés",
+        "text": "Ces chiffres expliquent pourquoi les pays riverains, les grandes marines et même des groupes armés peuvent peser sur l'économie mondiale en menaçant un seul passage. Les pays importateurs cherchent à réduire cette dépendance par des oléoducs de contournement ou des routes plus longues, mais ces solutions coûtent cher et n'absorbent qu'une partie des volumes. Les chiffres de la CNUCED datent de 2024 et ceux de l'EIA s'arrêtent à mi-2025 : la situation de chaque passage peut avoir changé depuis."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA, World Oil Transit Chokepoints (mise à jour du 3 mars 2026)",
+        "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints"
+      },
+      {
+        "label": "CNUCED, Vulnerability of supply chains exposed as global maritime chokepoints come under pressure (22 octobre 2024)",
+        "url": "https://unctad.org/news/vulnerability-supply-chains-exposed-global-maritime-chokepoints-come-under-pressure"
+      },
+      {
+        "label": "CNUCED, Suez and Panama Canal disruptions threaten global trade and development (22 octobre 2024)",
+        "url": "https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel est le premier point de passage maritime du pétrole par volume selon l'EIA ?",
+        "answer": "Le détroit de Malacca, avec 23,2 millions de barils par jour au premier semestre 2025, soit 29 % des flux maritimes de pétrole."
+      },
+      {
+        "question": "Quelle part du pétrole échangé par mer passe par le détroit d'Ormuz ?",
+        "answer": "Environ un quart, soit 20,9 millions de barils par jour au premier semestre 2025 selon l'EIA."
+      },
+      {
+        "question": "Pourquoi Ormuz est-il difficile à contourner ?",
+        "answer": "Les oléoducs saoudien et émirien qui l'évitent n'offrent qu'environ 4,7 millions de barils par jour de capacité, bien moins que le trafic du détroit."
+      },
+      {
+        "question": "Comment les navires ont-ils réagi aux attaques en mer Rouge selon la CNUCED ?",
+        "answer": "Beaucoup ont contourné l'Afrique : les arrivées autour du cap de Bonne-Espérance ont augmenté de 89 %, tandis que le tonnage passant par Suez chutait de 70 %."
+      }
+    ]
+  },
+  {
+    "slug": "comment-les-taux-de-la-banque-centrale-se-propagent-a-toute-l-economie",
+    "title": "Comment les taux de la banque centrale se propagent à toute l'économie",
+    "summary": "Quand la BCE change son taux directeur, l'effet passe par plusieurs canaux avant d'atteindre les prix : crédit, anticipations, prix des actifs, taux de change. Cet article s'appuie sur la fiche « ABC de l'économie » de la Banque de France (juin 2025) et sur la page de la BCE consacrée au mécanisme de transmission.",
+    "topic": "economie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La banque centrale fixe le taux auquel elle prête aux banques ; ce taux agit directement sur les taux du marché monétaire puis, indirectement, sur les taux des crédits et des dépôts proposés aux ménages et aux entreprises.",
+      "Quatre grands canaux relaient la décision selon la Banque de France : les taux d'intérêt, les anticipations, le prix des actifs et le taux de change ; la BCE ajoute l'offre de crédit des banques et la prise de risque.",
+      "L'effet n'est pas immédiat : la Banque de France l'estime souvent entre 6 et 18 mois, parfois plus de 24 mois, et la BCE parle de délais longs, variables et incertains."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le point de départ : le taux directeur",
+        "text": "La BCE fournit des liquidités aux banques et leur facture un intérêt ; grâce à son monopole d'émission de la monnaie, elle détermine entièrement ce taux. Selon la Banque de France, pour contenir l'inflation, la banque centrale augmente son taux directeur. La BCE décrit la suite : la décision modifie directement les taux du marché monétaire, sur lequel les banques se prêtent entre elles, puis, indirectement, les taux que les banques appliquent à leurs clients pour les crédits et les dépôts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Crédit, épargne et dépenses",
+        "text": "Quand les taux montent, les banques répercutent la hausse sur leurs crédits. La Banque de France résume : le coût de l'emprunt augmentant, les agents économiques empruntent moins, ce qui freine leur consommation et leurs investissements. La BCE ajoute que des taux plus élevés augmentent le risque que les emprunteurs ne remboursent pas, si bien que les banques peuvent réduire les montants prêtés. Moins de consommation et d'investissement réduit la demande face à l'offre, ce qui diminue la pression sur les prix ; à l'inverse, quand la demande dépasse l'offre, les prix tendent à monter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Anticipations, actifs et monnaie",
+        "text": "Les anticipations comptent autant que la décision elle-même. Pour la BCE, les taux à moyen et long terme dépendent en partie de ce que les marchés attendent des taux courts futurs, et une banque centrale crédible ancre les anticipations de stabilité des prix. La Banque de France donne l'exemple de ménages qui, s'attendant à de l'inflation, avancent leurs achats et négocient des hausses de salaire. Les décisions modifient aussi le prix des actions et des obligations, avec un effet de richesse sur la consommation, ainsi que le taux de change : une baisse des taux peut entraîner des sorties de capitaux, une baisse de la monnaie et donc des importations plus chères."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des effets lents et inégaux",
+        "text": "La transmission peut prendre plusieurs mois, souvent de 6 à 18 mois et dans certains cas plus de 24 mois, selon la Banque de France, qui évoque un délai d'environ deux ans pour un plein effet. La fiche souligne aussi que les emprunteurs à taux variable ressentent tout de suite une hausse, pas ceux à taux fixe, et que l'effet est plus direct et rapide là où les entreprises dépendent davantage du crédit bancaire. Elle note une asymétrie : les banques sont plus enclines à répercuter les hausses de taux directeurs que les baisses."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est difficile à piloter",
+        "text": "Ces délais obligent la banque centrale à décider en fonction de l'inflation attendue dans un ou deux ans plutôt que de celle du mois. Ils expliquent aussi pourquoi l'effet d'une hausse ou d'une baisse de taux se discute longtemps après coup : de nombreux autres facteurs, comme les prix de l'énergie, agissent en même temps sur l'économie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, ABC de l'économie : La transmission de la politique monétaire (juin 2025, PDF)",
+        "url": "https://www.banque-france.fr/system/files/2025-06/Eco-en-Bref-Transmission-politique-monetaire.pdf"
+      },
+      {
+        "label": "Banque de France, La transmission de la politique monétaire (page web)",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-transmission-de-la-politique-monetaire"
+      },
+      {
+        "label": "Banque centrale européenne, Transmission mechanism of monetary policy",
+        "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les quatre canaux de transmission de la politique monétaire selon la Banque de France ?",
+        "answer": "Les taux d'intérêt, les anticipations, le prix des actifs et le taux de change."
+      },
+      {
+        "question": "Comment une hausse des taux directeurs freine-t-elle l'activité ?",
+        "answer": "Les banques relèvent les taux de leurs crédits ; emprunter coûte plus cher, on emprunte moins, ce qui freine consommation et investissement."
+      },
+      {
+        "question": "Combien de temps met la politique monétaire à produire ses effets ?",
+        "answer": "Souvent 6 à 18 mois, parfois plus de 24 mois selon la Banque de France ; la BCE parle de délais longs, variables et incertains."
+      },
+      {
+        "question": "Pourquoi une baisse des taux peut-elle renchérir les importations ?",
+        "answer": "Elle peut provoquer des sorties de capitaux et une baisse du taux de change, ce qui rend les produits importés plus chers."
+      }
+    ]
+  },
+  {
+    "slug": "valeur-temps-de-l-argent-pourquoi-100-euros-aujourd-hui-valent-plus-que-demain",
+    "title": "Valeur temps de l'argent : pourquoi 100 euros aujourd'hui valent plus que demain",
+    "summary": "Un euro disponible maintenant peut rapporter des intérêts, qui eux-mêmes rapportent : c'est pourquoi on « actualise » les sommes futures pour les comparer. L'article s'appuie sur le Bureau américain de protection financière des consommateurs (CFPB) pour les intérêts composés, et sur une note du ministère français de la Transition écologique (septembre 2025) et le guide de France Stratégie (2023) pour le taux d'actualisation public.",
+    "topic": "finance",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Avec les intérêts composés, on gagne des intérêts sur la somme placée et sur les intérêts déjà gagnés : 1 000 dollars à 5 % par an deviennent 1 050 dollars après un an, puis 1 102,50 dollars après deux ans, selon le CFPB.",
+      "L'actualisation fait le chemin inverse : elle ramène une somme future à sa valeur d'aujourd'hui grâce à un taux d'actualisation, ce qui permet de comparer des coûts et des gains étalés dans le temps.",
+      "L'État français utilise un taux d'actualisation pour évaluer ses investissements ; le guide de 2018 cité par le ministère retenait 2,5 % jusqu'en 2070 puis 1,5 %, et une note de 2025 préconise 1,6 % pour les projets de prévention des inondations."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Les intérêts qui rapportent des intérêts",
+        "text": "Le Bureau américain de protection financière des consommateurs (CFPB) explique les intérêts composés ainsi : on gagne des intérêts sur l'argent épargné et sur les intérêts accumulés en chemin. Son exemple : 1 000 dollars placés à 5 % par an, avec des intérêts calculés une fois par an. Après un an, 5 % de 1 000 dollars donnent 50 dollars, soit 1 050 dollars. La deuxième année, les 5 % s'appliquent à 1 050 dollars : 52,50 dollars d'intérêts, soit 1 102,50 dollars. L'organisme note qu'une capitalisation plus fréquente, un taux plus élevé et des versements supplémentaires font croître l'épargne plus vite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ramener le futur au présent",
+        "text": "Puisqu'une somme disponible aujourd'hui peut rapporter, une somme promise dans dix ans vaut moins qu'une somme équivalente versée tout de suite. L'actualisation consiste à convertir un montant futur en valeur présente à l'aide d'un taux d'actualisation. Le guide de France Stratégie sur l'évaluation des investissements publics (édition 2023) précise que les résultats d'une évaluation sont « actualisés » de cette façon, et que le taux à utiliser par la puissance publique est différent du taux d'actualisation financier, qui représente le coût de la ressource financière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le taux de l'État français",
+        "text": "Une note du Commissariat général au développement durable, datée du 17 septembre 2025, rappelle que le guide de 2018, citant France Stratégie, retenait un taux de 2,5 % jusqu'en 2070, puis de 1,5 %. Les formules recommandées ajoutent à un taux sans risque une prime liée au risque macroéconomique du projet ; elles ont été révisées en 2021 par un comité d'experts. Pour les projets de prévention des inondations, la note préconise désormais un taux fixé à 1,6 %, constant sur toute la durée étudiée, avec un test de sensibilité entre 1,2 % et 3,2 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un exemple chiffré",
+        "text": "La note donne l'exemple fictif d'une digue : 400 000 euros d'investissement étalés sur cinq ans, pour 52 000 euros de dommages évités chaque année pendant des décennies. Avec le taux retenu, un euro de dommage évité dans 10 ans compte pour 0,85 euro d'aujourd'hui, et dans 50 ans pour 0,45 euro. Additionnés et actualisés sur 50 ans, gains et coûts donnent une valeur actuelle nette socio-économique d'environ 1 192 000 euros : le projet est jugé rentable pour la collectivité."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un choix qui pèse sur l'avenir",
+        "text": "Plus le taux d'actualisation est élevé, moins les effets lointains comptent dans le calcul : c'est pourquoi son niveau est discuté pour les projets dont les bénéfices arrivent tard, comme la lutte contre les inondations ou le climat. Pour un épargnant, la même logique explique l'intérêt de commencer tôt : le temps laisse aux intérêts composés la possibilité de s'accumuler."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Consumer Financial Protection Bureau, How does compound interest work?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
+      },
+      {
+        "label": "Ministère de la Transition écologique (CGDD), Taux d'actualisation pour les projets de prévention d'inondation, 17 septembre 2025",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Note_taux_actualisation_VF.pdf"
+      },
+      {
+        "label": "France Stratégie, Guide de l'évaluation socioéconomique des investissements publics, édition 2023",
+        "url": "https://www.strategie-plan.gouv.fr/files/2025-01/fs-2023-guide-evaluation-investissements-publics-septembre.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que sont les intérêts composés ?",
+        "answer": "Des intérêts gagnés à la fois sur la somme épargnée et sur les intérêts déjà accumulés."
+      },
+      {
+        "question": "Combien deviennent 1 000 dollars placés deux ans à 5 % par an avec intérêts composés ?",
+        "answer": "1 102,50 dollars : 1 050 dollars après la première année, puis 52,50 dollars d'intérêts la deuxième."
+      },
+      {
+        "question": "À quoi sert l'actualisation ?",
+        "answer": "À convertir une somme future en valeur d'aujourd'hui avec un taux d'actualisation, pour comparer des coûts et des gains étalés dans le temps."
+      },
+      {
+        "question": "Quel taux d'actualisation la note de 2025 préconise-t-elle pour les projets contre les inondations ?",
+        "answer": "Un taux de 1,6 %, constant sur toute la durée étudiée, avec un test de sensibilité entre 1,2 % et 3,2 %."
+      }
+    ]
+  },
+  {
     "slug": "zone-euro-les-menages-voient-l-inflation-a-4-1-au-plus-haut-depuis-juillet-2024",
     "title": "Zone euro : les ménages voient l'inflation à 4,1 %, au plus haut depuis juillet 2024",
     "summary": "Selon l'enquête de la BCE sur les anticipations des consommateurs publiée le 27 novembre 2026, l'inflation perçue sur les douze derniers mois est passée de 3,6 % en septembre à 4,1 % en octobre (valeurs médianes). Les ménages attendent 3,5 % sur les douze prochains mois. Eurostat mesure de son côté une inflation de 4 % sur un an en octobre dans la zone euro, et l'Insee 3,7 % pour la France selon l'indice harmonisé. Enquête menée du 1er octobre au 2 novembre auprès d'environ 19 000 adultes de 11 pays.",

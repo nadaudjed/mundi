@@ -1,5 +1,365 @@
 [
   {
+    "slug": "zone-euro-les-menages-voient-l-inflation-a-4-1-au-plus-haut-depuis-juillet-2024",
+    "title": "Zone euro : les ménages voient l'inflation à 4,1 %, au plus haut depuis juillet 2024",
+    "summary": "Selon l'enquête de la BCE sur les anticipations des consommateurs publiée le 27 novembre 2026, l'inflation perçue sur les douze derniers mois est passée de 3,6 % en septembre à 4,1 % en octobre (valeurs médianes). Les ménages attendent 3,5 % sur les douze prochains mois. Eurostat mesure de son côté une inflation de 4 % sur un an en octobre dans la zone euro, et l'Insee 3,7 % pour la France selon l'indice harmonisé. Enquête menée du 1er octobre au 2 novembre auprès d'environ 19 000 adultes de 11 pays.",
+    "topic": "economie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'inflation perçue médiane sur les douze derniers mois est montée à 4,1 % en octobre, contre 3,6 % en septembre, son plus haut niveau depuis juillet 2024 selon la BCE.",
+      "Les ménages attendent une inflation de 3,5 % sur les douze prochains mois (3,1 % en septembre), de 3,0 % à trois ans et de 2,5 % à cinq ans, ce dernier chiffre étant inchangé pour le troisième mois.",
+      "Eurostat mesure une hausse des prix de 4 % sur un an en octobre 2026 dans la zone euro, après 3,8 % en septembre, avec des prix de l'énergie en hausse de 21 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une perception des prix qui s'envole",
+        "text": "La Banque centrale européenne a publié le 27 novembre 2026 les résultats d'octobre de son enquête mensuelle sur les anticipations des consommateurs. L'inflation perçue sur les douze derniers mois, en valeur médiane, est passée de 3,6 % en septembre à 4,1 % en octobre, son plus haut niveau depuis juillet 2024. L'inflation attendue pour les douze prochains mois est montée de 3,1 % à 3,5 %, en restant sous le niveau de 4,0 % atteint en mars 2026, au début du conflit au Moyen-Orient. Les anticipations à trois ans ont légèrement progressé, de 2,9 % à 3,0 %, et celles à cinq ans sont restées à 2,5 % pour le troisième mois consécutif, le niveau le plus élevé depuis le début de la série en août 2022. L'incertitude sur l'inflation à douze mois a augmenté pour le deuxième mois de suite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Revenus, croissance et chômage",
+        "text": "Les ménages interrogés attendent désormais une hausse de leurs revenus nominaux de 0,6 % sur douze mois, contre 1,1 % en septembre, tandis que leurs dépenses prévues restent attendues en hausse de 3,7 %. Ils sont un peu moins pessimistes sur l'activité : la croissance économique attendue sur douze mois remonte de -1,5 % à -1,3 %, et le taux de chômage attendu dans un an recule de 11,3 % à 11,0 %. La part nette des ménages qui s'attendent à un durcissement de l'accès au crédit a atteint son plus haut niveau depuis octobre 2023. Les ménages les plus modestes continuent de percevoir et d'anticiper une inflation plus forte que les plus aisés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure la statistique officielle",
+        "text": "L'inflation mesurée par Eurostat, l'office statistique de l'Union européenne, a atteint 4 % sur un an en octobre 2026 dans la zone euro, après 3,8 % en septembre et 3,2 % en août. Les prix de l'énergie y progressent de 21 % sur un an. Hors énergie, alimentation, alcool et tabac, la hausse est de 2,6 %. En France, l'un des onze pays couverts par l'enquête, l'Insee a publié le 13 novembre 2026 une hausse de 3,4 % sur un an de l'indice des prix à la consommation en octobre, et de 3,7 % pour l'indice harmonisé, avec des prix de l'énergie en hausse de 24,1 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ces chiffres comptent pour la BCE",
+        "text": "L'enquête ne mesure pas les prix mais ce que les ménages en pensent : la BCE précise que ses résultats ne représentent pas l'avis de ses instances. Ces anticipations sont toutefois suivies de près, car des ménages qui s'attendent à une inflation durable peuvent en tenir compte dans leurs dépenses et leurs demandes salariales. L'écart entre l'inflation perçue, 4,1 %, et l'inflation mesurée, 4 %, est faible ce mois-ci, mais la hausse des anticipations à cinq ans à leur plus haut niveau depuis 2022 sera un élément du débat. Les résultats de novembre sont annoncés pour le 7 janvier 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE, Consumer Expectations Survey results – October 2026 (27 novembre 2026)",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
+      },
+      {
+        "label": "Eurostat, indices des prix à la consommation harmonisés, données mensuelles (ei_cphi_m), mise à jour du 18 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ei_cphi_m/default/table"
+      },
+      {
+        "label": "Insee, Informations rapides n° 271, indice des prix à la consommation d'octobre 2026, résultats définitifs (13 novembre 2026)",
+        "url": "https://www.insee.fr/fr/statistiques/9131332"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-27",
+    "dataCards": [
+      {
+        "id": "anticipations-inflation-menages",
+        "kind": "comparaison",
+        "headline": "Ce que les ménages de la zone euro pensent de l'inflation, en octobre 2026",
+        "source": {
+          "label": "BCE, enquête sur les anticipations des consommateurs",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
+        },
+        "asOf": "2026-10-31",
+        "note": "Enquête menée du 1er octobre au 2 novembre 2026 auprès d'environ 19 000 adultes.",
+        "imageQuery": "supermarket shopping basket",
+        "items": [
+          {
+            "value": 4.1,
+            "unit": "%",
+            "label": "Inflation perçue sur 12 mois passés",
+            "scope": "Zone euro, 11 pays",
+            "period": "octobre 2026",
+            "denominator": "médiane des réponses, variation des prix sur un an",
+            "decimals": 1
+          },
+          {
+            "value": 3.5,
+            "unit": "%",
+            "label": "Inflation attendue sur 12 mois",
+            "scope": "Zone euro, 11 pays",
+            "period": "octobre 2026",
+            "denominator": "médiane des réponses, variation des prix sur un an",
+            "decimals": 1
+          },
+          {
+            "value": 3,
+            "unit": "%",
+            "label": "Inflation attendue dans 3 ans",
+            "scope": "Zone euro, 11 pays",
+            "period": "octobre 2026",
+            "denominator": "médiane des réponses, variation des prix sur un an",
+            "decimals": 1
+          },
+          {
+            "value": 2.5,
+            "unit": "%",
+            "label": "Inflation attendue dans 5 ans",
+            "scope": "Zone euro, 11 pays",
+            "period": "octobre 2026",
+            "denominator": "médiane des réponses, variation des prix sur un an",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "inflation-mesuree-eurostat",
+        "kind": "stat",
+        "headline": "L'inflation mesurée dans la zone euro atteint 4 % sur un an en octobre 2026",
+        "source": {
+          "label": "Eurostat, IPCH mensuel",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ei_cphi_m/default/table"
+        },
+        "asOf": "2026-10-31",
+        "imageQuery": "price tags market stall",
+        "measure": {
+          "value": 4,
+          "unit": "%",
+          "label": "Hausse des prix à la consommation sur un an",
+          "scope": "Zone euro",
+          "period": "octobre 2026",
+          "denominator": "indice des prix d'octobre 2025"
+        },
+        "context": "Après 3,8 % en septembre et 3,2 % en août ; énergie : +21 %."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure l'enquête de la BCE sur les anticipations des consommateurs ?",
+        "answer": "Elle mesure ce que les ménages de la zone euro pensent de l'inflation, de leurs revenus, de la croissance et du chômage, et non les prix eux-mêmes."
+      },
+      {
+        "question": "Quelle inflation les ménages de la zone euro ont-ils perçue sur les douze mois précédant octobre 2026 ?",
+        "answer": "4,1 % en valeur médiane, contre 3,6 % en septembre, le plus haut niveau depuis juillet 2024."
+      }
+    ]
+  },
+  {
+    "slug": "electricite-deuxieme-jour-rouge-tempo-de-l-hiver-ce-lundi-30-novembre",
+    "title": "Électricité : deuxième jour rouge Tempo de l'hiver ce lundi 30 novembre",
+    "summary": "Le lundi 30 novembre 2026 est un jour rouge pour les abonnés à l'option Tempo, le deuxième de l'hiver après le jeudi 26 novembre, selon les données de RTE relayées par le comparateur Selectra. Le kWh en heures pleines y coûte 0,7295 euro, contre 0,1654 euro un jour bleu. Depuis le 1er novembre, les jours rouges sont choisis selon une nouvelle méthode décidée par la Commission de régulation de l'énergie le 21 octobre 2026.",
+    "topic": "energie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Selectra, qui s'appuie sur les données transmises par RTE le 29 novembre, ce lundi 30 novembre est le deuxième jour rouge Tempo de l'hiver 2026-2027, après le jeudi 26 novembre.",
+      "Un jour rouge, le kWh en heures pleines est facturé 0,7295 euro, soit 4,4 fois le prix d'un jour bleu (0,1654 euro) ; en heures creuses, de 22 h à 6 h, il est de 0,1615 euro.",
+      "Par sa délibération du 21 octobre 2026, la CRE a fait correspondre les jours rouges aux jours de pointe du mécanisme de capacité et exclu les 24 et 31 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un deuxième jour rouge cet hiver",
+        "text": "Les abonnés à l'option Tempo paient ce lundi 30 novembre 2026 le prix d'un jour rouge. Le comparateur Selectra indique que cette couleur résulte des données transmises par RTE, le gestionnaire du réseau de transport d'électricité, le dimanche 29 novembre au matin, et qu'il s'agit du deuxième jour rouge de l'hiver 2026-2027, après le jeudi 26 novembre. Selectra évoque des températures prévues entre 1 °C et 5 °C à Paris. Il reste ensuite 20 jours rouges à placer d'ici au 31 mars, selon le comparateur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des prix multipliés en heures pleines",
+        "text": "Selon les tarifs publiés par Selectra, le kWh en heures pleines coûte 0,7295 euro un jour rouge, contre 0,1654 euro un jour bleu, soit 4,4 fois plus. En heures creuses, de 22 h à 6 h, il est de 0,1615 euro un jour rouge, contre 0,1356 euro un jour bleu. L'option Tempo des tarifs réglementés existe depuis 1998 ; la CRE comptait environ 900 000 clients aux tarifs réglementés sur cette option en 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "De nouvelles règles de tirage",
+        "text": "Par une délibération du 21 octobre 2026, la Commission de régulation de l'énergie a décidé qu'à partir du 1er novembre 2026, RTE utiliserait pour les jours rouges Tempo la méthode de sélection des jours de période de pointe du mécanisme de capacité : un jour de pointe correspond désormais à un jour rouge. Les 22 jours rouges restent tirés entre le 1er novembre et le 31 mars, hors week-ends et jours fériés, et les 24 et 31 décembre sont désormais exclus. La couleur du lendemain reste publiée par RTE la veille à 10 h 30. La CRE justifie cette réforme par l'hiver 2025-2026, où 13 jours rouges consécutifs, hors week-ends, avaient été tirés en mars pour atteindre le quota, sans correspondre à des jours de forte consommation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change pour les abonnés",
+        "text": "Selon les simulations de RTE citées par la CRE, la nouvelle méthode cible presque aussi bien les jours de forte consommation que l'ancienne, 94 % contre 95 % sur les quatre derniers hivers, mais évite les rattrapages : au plus 3 jours dits d'apurement, contre 13 lors de l'hiver 2025-2026. Pour les ménages, l'enjeu est de déplacer les usages vers les heures creuses ou les jours bleus. À partir du 1er novembre 2027, RTE devrait annoncer la couleur au plus tard une heure après le tirage du jour de pointe, parfois dès l'avant-veille."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Selectra, Alerte : un jour rouge Tempo arrive ce lundi (29 novembre 2026)",
+        "url": "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-lundi-30-novembre"
+      },
+      {
+        "label": "CRE, délibération n° 2026-189 du 21 octobre 2026 sur le tirage des jours Tempo",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261021_2026-189_algorithme_de_tirage_jours_Tempo.pdf"
+      },
+      {
+        "label": "RTE, calendrier des offres de fourniture de type Tempo",
+        "url": "https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un jour rouge pour l'option Tempo ?",
+        "answer": "Un des 22 jours de l'hiver, entre le 1er novembre et le 31 mars, où l'électricité est bien plus chère en heures pleines pour les abonnés Tempo."
+      },
+      {
+        "question": "Quels jours ne peuvent plus être des jours rouges Tempo depuis novembre 2026 ?",
+        "answer": "Outre les week-ends et jours fériés, les 24 et 31 décembre, exclus par la CRE dans sa délibération du 21 octobre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "fin-de-la-3g-l-arcep-alerte-sur-au-moins-2-millions-de-telephones-4g-prives-d",
+    "title": "Fin de la 3G : l'Arcep alerte sur au moins 2 millions de téléphones 4G privés d'appels",
+    "summary": "Le 27 novembre 2026, l'Autorité de régulation des communications électroniques (Arcep) a publié des recommandations aux opérateurs mobiles pour préparer l'extinction de la 3G, prévue entre 2028 et fin 2029 en métropole. Elle estime qu'au moins 2 millions d'appareils 4G sans voix sur 4G (VoLTE) activée pourraient ne plus passer d'appels, un chiffre qui exclut les appareils compatibles mais non activés. Certains téléphones compatibles risquent aussi de ne plus joindre les secours. Ces recommandations n'ont pas de force contraignante : l'Arcep rappelle que les opérateurs fixent eux-mêmes leur calendrier.",
+    "topic": "technologie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Arcep a publié le 27 novembre 2026 ses recommandations sur l'extinction des réseaux 3G, qui doit s'étaler de 2028 à fin 2029 : Orange en 2028, SFR fin 2028, Bouygues Telecom fin 2029.",
+      "Au moins 2 millions d'appareils fonctionnant en 4G sans VoLTE activée pourraient perdre les appels vocaux ; certains téléphones compatibles VoLTE risquent en outre de ne plus pouvoir joindre les numéros d'urgence.",
+      "Les opérateurs sont invités à recenser les appareils concernés, à prévenir individuellement leurs clients et à proposer un outil de vérification ; ils pourraient revoir leur calendrier ou envisager de bloquer certains appareils."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Après la 2G, la 3G",
+        "text": "L'extinction de la 2G est en cours en France et doit s'achever au plus tard fin 2026 : Orange l'a terminée le 20 octobre 2026, SFR la mène du 16 novembre au 15 décembre 2026 et Bouygues Telecom la généralise du 1er au 15 décembre, après Brest et Nancy à la mi-novembre. La 3G suivra entre 2028 et fin 2029 : en 2028 chez Orange, fin 2028 chez SFR et fin 2029 chez Bouygues Telecom. Free Mobile, qui n'a pas de réseau 2G propre et peu de 3G, s'appuie sur le réseau d'Orange en itinérance. Le 27 novembre 2026, l'Arcep a publié un communiqué et un document de recommandations consacrés à cette seconde étape."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le risque : des téléphones 4G muets",
+        "text": "Couper la 3G met fin aux réseaux mobiles dits à commutation de circuits, qui transportent encore une partie des appels vocaux. Un téléphone 4G qui ne sait pas téléphoner en VoLTE, la voix sur le réseau 4G, ou chez qui cette fonction n'est pas activée, repasse aujourd'hui en 3G pour chaque appel. Selon l'Arcep, au moins 2 millions d'appareils fonctionnant uniquement en 4G sans VoLTE activée pourraient ainsi perdre les appels vocaux ; cette estimation ne compte pas les appareils compatibles dont la fonction est désactivée. Le régulateur signale aussi que certains appareils compatibles VoLTE ne pourront plus passer d'appels d'urgence après l'extinction, sans en donner le nombre. Ascenseurs, téléalarmes et capteurs qui reposent uniquement sur la 2G ou la 3G cesseront également de fonctionner."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'Arcep demande",
+        "text": "Aux opérateurs, l'Arcep recommande d'informer tous leurs clients, entreprises comprises, d'identifier les appareils incompatibles, de contacter individuellement leurs utilisateurs pour leur proposer une solution, de mettre à disposition un outil de vérification de la compatibilité avec les appels d'urgence et de lui rendre compte de l'évolution de ce parc. Ils pourraient être amenés à revoir leur calendrier ou à envisager le blocage de certains appareils. Aux fabricants, elle demande de proposer des mises à jour logicielles quand c'est possible et de faciliter l'activation de la VoLTE ; aux vendeurs, d'afficher clairement la compatibilité 4G et VoLTE. Elle insiste enfin sur le recyclage : en 2024, environ 1,55 million de mobiles ont été collectés, dont quelque 260 000 envoyés au recyclage."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une recommandation, pas une obligation",
+        "text": "En vertu du principe de neutralité technologique du code européen des communications électroniques, les opérateurs choisissent leurs technologies et n'ont pas besoin d'autorisation préalable pour en éteindre une, tant qu'ils respectent leurs autres obligations. Le texte de l'Arcep n'est donc pas contraignant : il fixe des attentes et prépare un suivi. Les médias spécialisés Clubic et JeChange, qui ont relayé ces recommandations, en retiennent surtout la question des appels d'urgence, que l'utilisateur ne peut pas vérifier lui-même faute de test public."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un chiffre probablement plancher",
+        "text": "Le chiffre de 2 millions est présenté comme un minimum, puisqu'il exclut les appareils compatibles VoLTE dont la fonction n'est pas activée. Le nombre de téléphones incapables de joindre les secours n'est pas estimé. L'ampleur réelle du problème dépendra donc des relevés que les opérateurs transmettront au régulateur d'ici 2028, et de la capacité des fabricants à corriger les appareils par mise à jour."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arcep — Extinction des réseaux mobiles 2G et 3G, communiqué du 27 novembre 2026",
+        "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/extinction-des-reseaux-mobiles-2g-et-3g-271126.html"
+      },
+      {
+        "label": "Arcep — Recommandations relatives à l'extinction par les opérateurs mobiles des réseaux 3G (27 novembre 2026, PDF)",
+        "url": "https://www.arcep.fr/uploads/tx_gspublication/recommandations-Arcep-extinction-reseaux-3G_271126.pdf"
+      },
+      {
+        "label": "Clubic — Des téléphones 4G pourraient ne plus joindre les secours après l'extinction de la 3G (27 novembre 2026)",
+        "url": "https://www.clubic.com/actualite-641563-des-telephones-4g-pourraient-ne-plus-joindre-les-secours-apres-l-extinction-de-la-3g-l-arcep-inquiete.html"
+      },
+      {
+        "label": "JeChange — Téléphone 4G : 2 millions d'appareils perdront les appels à la fin de la 3G",
+        "url": "https://www.jechange.fr/telecom/mobile/news/fin-3g-2-millions-telephones-4g-perdront-appels-2028-orange-sfr"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-27",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la VoLTE ?",
+        "answer": "La voix sur le réseau 4G : elle permet de téléphoner en 4G. Un téléphone sans VoLTE activée repasse en 3G pour appeler et risque de ne plus pouvoir téléphoner une fois la 3G éteinte."
+      },
+      {
+        "question": "Quand la 3G doit-elle être éteinte en France métropolitaine ?",
+        "answer": "Entre 2028 et fin 2029 : en 2028 chez Orange, fin 2028 chez SFR et fin 2029 chez Bouygues Telecom."
+      }
+    ]
+  },
+  {
+    "slug": "vih-en-europe-pres-de-97-000-diagnostics-en-2025-plus-de-la-moitie-trop-tardifs",
+    "title": "VIH en Europe : près de 97 000 diagnostics en 2025, plus de la moitié trop tardifs",
+    "summary": "Le Centre européen de prévention et de contrôle des maladies (ECDC) et le bureau régional de l'Organisation mondiale de la santé (OMS/Europe) ont publié le 30 novembre 2026 leur rapport annuel de surveillance du VIH. En 2025, 96 971 personnes ont reçu un diagnostic d'infection par le VIH dans les 53 pays de la région européenne de l'OMS, dont 23 591 dans l'Union européenne et l'Espace économique européen (UE/EEE). Le taux de diagnostic recule depuis 2016, mais 54,2 % des diagnostics sont tardifs et l'Est concentre près des deux tiers des cas. Les deux organismes rappellent que la baisse des diagnostics ne prouve pas à elle seule une baisse des infections, car elle dépend aussi du dépistage et des pratiques de déclaration.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'ECDC et l'OMS/Europe, 96 971 personnes ont été diagnostiquées porteuses du VIH en 2025 dans la région européenne de l'OMS, soit 10,8 pour 100 000 habitants, contre 16,6 en 2016.",
+      "La sous-région orientale compte 60 890 diagnostics, près des deux tiers du total, avec un taux de 23,7 pour 100 000 ; 63,3 % de ces diagnostics y sont tardifs, contre 47,4 % dans l'UE/EEE.",
+      "Dans l'UE/EEE, 95 % des personnes diagnostiquées reçoivent un traitement et 95 % d'entre elles ont une charge virale indétectable, mais seulement 93 % des personnes vivant avec le VIH connaissent leur statut, sous l'objectif de 95 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport publié à la veille de la Journée mondiale",
+        "text": "Le rapport « HIV/AIDS Surveillance in Europe 2026 », publié conjointement le 30 novembre 2026 par l'ECDC, agence de l'Union européenne basée à Stockholm, et par le bureau régional de l'OMS pour l'Europe, basé à Copenhague, porte sur les diagnostics et les décès de l'année 2025. Il couvre les 53 pays de la région européenne de l'OMS, qui s'étend de l'Atlantique à l'Asie centrale, ainsi que les 30 pays de l'UE/EEE. Selon ce document, 96 971 personnes ont appris leur infection en 2025, soit 10,8 diagnostics pour 100 000 habitants, contre 16,6 en 2016. Près de 2,6 millions de personnes vivent avec le VIH dans la région. La Journée mondiale de lutte contre le sida a lieu le 1er décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois épidémies dans une même région",
+        "text": "Les deux organismes décrivent trois situations distinctes. Dans la sous-région orientale, qui regroupe 15 pays, 60 890 diagnostics ont été enregistrés, soit 23,7 pour 100 000 habitants, contre environ 5 dans la sous-région occidentale ; les rapports hétérosexuels y représentent 78,9 % des cas dont le mode de transmission est connu, et l'injection de drogues 16,7 %. Dans la sous-région centrale, le taux est passé de 3,1 à 6,1 pour 100 000 entre 2016 et 2025, une hausse que le rapport attribue surtout à une meilleure surveillance et à un dépistage élargi dans certains pays, et non à une hausse confirmée des transmissions. À l'Ouest, les rapports sexuels entre hommes et les rapports hétérosexuels expliquent la quasi-totalité des cas, et les personnes nées hors du pays de diagnostic représentent 62,4 % des diagnostics dont l'origine est connue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le diagnostic tardif, principal point faible",
+        "text": "Dans l'ensemble de la région, 54,2 % des personnes ont été diagnostiquées tardivement, c'est-à-dire avec un nombre de lymphocytes CD4 inférieur à 350 par millimètre cube, signe d'un système immunitaire déjà affaibli ; 33,5 % l'ont été à un stade avancé, sous 200 CD4. Cette part atteint 63,3 % à l'Est, 53,6 % au Centre et 46,9 % à l'Ouest. Dans l'UE/EEE, elle est de 47,4 %. Le rapport recense par ailleurs 1 913 décès liés au sida déclarés par 47 pays, un chiffre qu'il juge sous-estimé faute de lien entre les données de surveillance et les registres de décès."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dans l'Union européenne, deux objectifs sur trois atteints",
+        "text": "L'UE/EEE a enregistré 23 591 diagnostics en 2025, soit 5,2 pour 100 000 habitants, en baisse de 14,8 % depuis 2016. Selon l'ECDC, 95 % des personnes diagnostiquées reçoivent un traitement et 95 % de celles-ci ont une charge virale indétectable, ce qui empêche la transmission sexuelle du virus. Le troisième objectif, que 95 % des personnes vivant avec le VIH connaissent leur statut, n'est pas atteint : la proportion est de 93 %. L'agence indique aussi que les nouvelles infections estimées n'ont baissé que de 20 % depuis 2010, loin de la réduction de 75 % visée pour 2025, et que la prophylaxie préexposition, un traitement préventif, est désormais accessible dans 29 pays de l'UE/EEE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une tendance européenne qui rejoint le constat mondial",
+        "text": "Ces chiffres régionaux s'inscrivent dans le bilan mondial publié par l'Onusida, le programme commun des Nations unies sur le VIH, dans son rapport de la Journée mondiale 2026 présenté le 24 novembre. L'Onusida estime que 1,2 million de personnes ont été infectées dans le monde en 2025 et que 570 000 sont mortes de causes liées au sida, tandis que près de 9 millions de personnes vivant avec le VIH n'ont toujours pas accès au traitement. Il signale aussi une baisse de 18 % des financements extérieurs consacrés au VIH. En France, Santé publique France a indiqué le 5 novembre 2026 que 4 983 personnes avaient découvert leur séropositivité en 2025, contre 5 318 en 2023, avec 9 millions de tests réalisés en laboratoire."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des données à interpréter avec prudence",
+        "text": "Le nombre de diagnostics ne mesure pas directement le nombre de nouvelles infections : il dépend de l'effort de dépistage et de la qualité des déclarations, qui varient fortement d'un pays à l'autre. Une hausse peut donc refléter un meilleur dépistage, comme le rapport le suggère pour l'Europe centrale, et une baisse peut masquer des infections non détectées. Le rapport note aussi que, dans l'Est, une partie des cas classés comme hétérosexuels pourrait relever d'autres modes de transmission, en raison de la stigmatisation. Pour réduire les diagnostics tardifs, l'ECDC et l'OMS/Europe recommandent notamment un dépistage plus systématique, l'autotest et un accès élargi à la prophylaxie préexposition, quel que soit le statut migratoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ECDC et OMS/Europe — One Region, three HIV epidemics, communiqué du 30 novembre 2026",
+        "url": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response"
+      },
+      {
+        "label": "ECDC et OMS/Europe — HIV/AIDS Surveillance in Europe 2026, rapport du 30 novembre 2026",
+        "url": "https://www.ecdc.europa.eu/en/publications-data/hivaids-surveillance-europe-2026"
+      },
+      {
+        "label": "ECDC — World AIDS Day 2026, 30 novembre 2026",
+        "url": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026"
+      },
+      {
+        "label": "Onusida — Journée mondiale de lutte contre le sida 2026 : mettre fin au sida commence par l'accès",
+        "url": "https://www.unaids.org/fr/2026-world-aids-day_fr"
+      },
+      {
+        "label": "Onusida — Avis aux médias sur le rapport de la Journée mondiale 2026, 19 novembre 2026",
+        "url": "https://unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261119_MA_WAD26_report"
+      },
+      {
+        "label": "Santé publique France — Une dynamique encourageante du dépistage du VIH en France en 2025, 5 novembre 2026",
+        "url": "https://www.santepubliquefrance.fr/presse/une-dynamique-encourageante-du-depistage-du-vih-en-france-en-2025"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "À partir de quel seuil de lymphocytes CD4 un diagnostic du VIH est-il considéré comme tardif dans le rapport européen ?",
+        "answer": "Un diagnostic est dit tardif quand la personne a moins de 350 lymphocytes CD4 par millimètre cube, signe d'un système immunitaire déjà affaibli."
+      },
+      {
+        "question": "Quelle part des diagnostics du VIH étaient tardifs en 2025 dans la région européenne de l'OMS ?",
+        "answer": "Selon l'ECDC et l'OMS/Europe, 54,2 % des diagnostics étaient tardifs en 2025, avec 63,3 % dans la sous-région orientale et 47,4 % dans l'UE/EEE."
+      }
+    ]
+  },
+  {
     "slug": "le-parc-naturel-regional-du-vexin-francais-reclasse-pour-quinze-ans",
     "title": "Le parc naturel régional du Vexin français reclassé pour quinze ans",
     "summary": "Un décret du 26 novembre 2026 renouvelle le classement du parc naturel régional du Vexin français, à cheval sur le Val-d'Oise et les Yvelines, pour quinze ans, et adopte sa nouvelle charte. Ce texte conclut une révision lancée par la Région Île-de-France en 2019 et une enquête publique de 47 jours tenue à l'automne 2024, qui a reçu un avis favorable. Le décret ne donne pas de superficie : le territoire est défini par la liste des communes concernées.",

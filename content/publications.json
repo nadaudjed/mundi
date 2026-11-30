@@ -1,5 +1,654 @@
 [
   {
+    "slug": "lip-1973-quand-les-ouvriers-horlogers-de-besancon-ont-fabrique-et-vendu-sans",
+    "title": "Lip, 1973 : quand les ouvriers horlogers de Besançon ont fabriqué et vendu sans patron",
+    "summary": "En 1973, menacés de licenciements massifs, les salariés de l'horloger Lip, à Besançon, occupent leur usine, cachent le stock de montres et le vendent pour se payer. Récit fondé sur la revue La Vie des idées, le centre Cooperism de l'université Columbia, une dépêche AFP reprise par maCommune.info et l'encyclopédie Wikipédia. Il éclaire les fermetures et reprises d'usines d'aujourd'hui, et la question de ce que peuvent les salariés face à elles.",
+    "topic": "industrie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 12 juin 1973, les salariés de Lip découvrent un plan de 480 licenciements ; ils occupent l'usine de Palente et cachent un stock de 25 000 montres, selon Wikipédia.",
+      "Leur mot d'ordre, « On fabrique, on vend, on se paie », résume l'expérience : les ouvriers produisent et vendent eux-mêmes ; le 29 septembre 1973, 100 000 personnes défilent à Besançon.",
+      "L'accord de Dole, signé le 29 janvier 1974, prévoit la reprise de tout le personnel ; Lip est pourtant liquidée en 1977 et des coopératives prennent le relais."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une maison horlogère en difficulté",
+        "text": "Lip est fondée en 1867 par Charles Lipmann, rappelle l'AFP via maCommune.info ; dans les années 1960, l'entreprise fabrique 300 000 montres par an. Selon Wikipédia, Fred Lip cède 33 % des parts à la société suisse Ébauches SA en 1967. Il est écarté en 1971, indiquent l'AFP et La Vie des idées. Le 17 avril 1973, le directeur général démissionne et l'entreprise dépose le bilan."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les montres prises en otage",
+        "text": "Le 12 juin 1973, lors d'un comité d'entreprise, les salariés découvrent un projet de 480 licenciements, selon Wikipédia ; le centre Cooperism de Columbia parle d'environ 450 postes. Les administrateurs sont retenus pendant la nuit, l'usine de Palente est occupée et un stock de 25 000 montres est caché. Le centre Cooperism évoque un inventaire de 60 000 à 80 000 montres : les estimations divergent. Les ouvriers relancent la production et vendent les montres eux-mêmes sous le mot d'ordre « On fabrique, on vend, on se paie »."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France entière à Besançon",
+        "text": "Le 14 août 1973, sur ordre du ministre de l'Intérieur, les CRS évacuent l'usine, selon Wikipédia. Le 29 septembre 1973, 100 000 personnes défilent à Besançon, rapporte l'AFP. Charles Piaget, syndicaliste de la CFDT entré chez Lip en 1946, devient la figure du conflit. La Vie des idées note qu'un plan de reprise est rejeté le 12 octobre 1973."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un accord, puis la liquidation",
+        "text": "L'accord de Dole est signé le 29 janvier 1974, selon Wikipédia : reprise de tout le personnel contre la restitution des documents, de l'équipement et de 15 000 à 20 000 montres. Claude Neuschwander, venu de Publicis, prend la direction, et 830 salariés sont réintégrés à partir du 11 mars 1974. Il est écarté en 1976 ; l'entreprise est liquidée le 12 septembre 1977 et six coopératives ouvrières sont créées le 28 novembre 1977. La Vie des idées indique que la coopérative quitte le site de Palente en 1981."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Lip reste la référence française quand une usine ferme ou change de mains : l'épisode a montré qu'une production pouvait continuer sans direction, mais aussi qu'une autogestion de crise ne suffit pas à rendre une entreprise viable à long terme. Les historiens débattent encore de sa portée politique ; les chiffres de licenciements, de montres saisies et de manifestants varient selon les sources consultées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "La Vie des idées — Donald Reid, L'affaire Lip, 1968-1981",
+        "url": "https://laviedesidees.fr/Donald-Reid-L-affaire-Lip-1968-1981"
+      },
+      {
+        "label": "Columbia University, Cooperism — Bernard E. Harcourt, The Lip worker occupation and cooperative experiment, 1973-1974",
+        "url": "https://cooperism.law.columbia.edu/bernard-e-harcourt-the-lip-worker-occupation-and-cooperative-experiment-1973-1974"
+      },
+      {
+        "label": "maCommune.info (AFP) — Les montres Lip à Besançon : quand les salariés prennent les devants",
+        "url": "https://www.macommune.info/retour-sur-50-ans-dhistoire-des-montres-lip-a-besancon"
+      },
+      {
+        "label": "Wikipédia (en) — LIP affair",
+        "url": "https://en.wikipedia.org/wiki/LIP_affair"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel était le mot d'ordre des ouvriers de Lip en 1973 ?",
+        "answer": "« On fabrique, on vend, on se paie » : ils produisaient et vendaient eux-mêmes les montres pour se verser leurs salaires."
+      },
+      {
+        "question": "Qu'ont fait les salariés de Lip le 12 juin 1973 ?",
+        "answer": "Ils ont occupé l'usine de Palente, retenu les administrateurs pendant la nuit et caché un stock de montres."
+      },
+      {
+        "question": "Combien de personnes ont défilé à Besançon le 29 septembre 1973 pour Lip ?",
+        "answer": "100 000 personnes, selon l'AFP."
+      },
+      {
+        "question": "Que prévoyait l'accord de Dole du 29 janvier 1974 ?",
+        "answer": "La reprise de tout le personnel de Lip, en échange de la restitution des documents, de l'équipement et d'une partie des montres."
+      }
+    ]
+  },
+  {
+    "slug": "mountain-pass-la-mine-californienne-qui-dominait-les-terres-rares-avant-la-chine",
+    "title": "Mountain Pass : la mine californienne qui dominait les terres rares avant la Chine",
+    "summary": "Découverte en 1949 par des prospecteurs qui cherchaient de l'uranium, la mine de Mountain Pass, en Californie, a fourni l'essentiel des terres rares du monde jusqu'aux années 1980, avant de fermer en 2002 face aux fuites toxiques et à la concurrence chinoise. Récit fondé sur le laboratoire Ames du département américain de l'Énergie, l'exploitant MP Materials et l'encyclopédie Wikipédia. Il éclaire les efforts actuels pour bâtir des chaînes de terres rares hors de Chine.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au printemps 1949, trois prospecteurs munis de compteurs Geiger trouvent de la bastnaésite à Mountain Pass ; la production commence en 1952, selon le laboratoire Ames et MP Materials.",
+      "Dans les années 1960, la mine se développe pour fournir l'europium des écrans de télévision couleur ; elle a fourni l'essentiel des terres rares mondiales de 1965 à 1995.",
+      "Fuites toxiques et concurrence chinoise conduisent à l'arrêt de 2002 ; après la faillite de Molycorp en 2015, MP Materials relance la mine en 2017."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une découverte par hasard",
+        "text": "Selon le laboratoire Ames, au printemps 1949, trois prospecteurs équipés de compteurs Geiger cherchent de l'uranium et tombent sur de la bastnaésite, un minerai de terres rares. Ils vendent leur concession à la Molybdenum Corporation of America, plus tard appelée Molycorp. MP Materials date de 1952 le début de la production de terres rares à Mountain Pass."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mine de la télévision couleur",
+        "text": "Entre 1960 et 1970, la production grimpe pour fournir l'europium qui donne la teinte rouge des téléviseurs couleur, indique MP Materials. Le laboratoire Ames ajoute que l'europium servait aussi aux lampes fluorescentes. Selon Wikipédia, la mine a fourni 70 % des terres rares mondiales jusqu'au début des années 1980, et l'essentiel de la consommation mondiale entre 1965 et 1995."
+      },
+      {
+        "kind": "fait",
+        "heading": "Fuites et concurrence chinoise",
+        "text": "D'après Wikipédia, une enquête fédérale recense une soixantaine de fuites sur le pipeline d'eaux usées entre 1984 et 1998, pour environ 600 000 gallons rejetés ; Unocal paie plus de 1,4 million de dollars d'amendes et d'accords. Le laboratoire Ames rappelle qu'à la fin des années 1980 la Chine exploite intensément ses propres terres rares et les vend moins cher, et qu'une série de fuites toxiques met la mine à l'arrêt en 2002. En 2009, la Chine fournissait plus de 96 % des terres rares mondiales, selon Wikipédia."
+      },
+      {
+        "kind": "fait",
+        "heading": "Relance, faillite, renaissance",
+        "text": "MP Materials indique qu'un projet de modernisation baptisé Phoenix est lancé en 2010. Molycorp se place sous la protection de la loi sur les faillites en 2015, rappellent le laboratoire Ames et Wikipédia, qui chiffre ses obligations en circulation à 1,4 milliard de dollars. MP Materials, fondée en 2017, relance la mine la même année. En 2022, Mountain Pass produisait 15 % des terres rares mondiales, selon le laboratoire Ames ; Wikipédia note qu'en 2025 l'essentiel de la production était encore traitée en Chine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'histoire de Mountain Pass montre qu'une mine ne suffit pas : extraire n'a de sens stratégique que si l'on sait aussi séparer et raffiner. Les pays qui veulent aujourd'hui des terres rares hors de Chine retrouvent les mêmes obstacles que la mine californienne : coûts environnementaux, prix chinois plus bas, dépendance au raffinage. Les sources divergent sur certains montants, comme le coût de la relance de 2010."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ames Laboratory (DOE) — Rare earth mining may be key to our renewable energy future",
+        "url": "https://www.ameslab.gov/news/science-news-rare-earth-mining-may-be-key-to-our-renewable-energy-future-but-at-what-cost"
+      },
+      {
+        "label": "MP Materials — History",
+        "url": "https://mpmaterials.com/history/"
+      },
+      {
+        "label": "Wikipédia (en) — Mountain Pass Rare Earth Mine",
+        "url": "https://en.wikipedia.org/wiki/Mountain_Pass_Rare_Earth_Mine"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Comment le gisement de Mountain Pass a-t-il été découvert ?",
+        "answer": "En 1949, par trois prospecteurs munis de compteurs Geiger qui cherchaient de l'uranium et ont trouvé de la bastnaésite."
+      },
+      {
+        "question": "À quoi servait l'europium extrait à Mountain Pass dans les années 1960 ?",
+        "answer": "À donner la teinte rouge des écrans de télévision couleur ; il servait aussi aux lampes fluorescentes."
+      },
+      {
+        "question": "Pourquoi la mine de Mountain Pass s'est-elle arrêtée en 2002 ?",
+        "answer": "Après une série de fuites toxiques, alors que la Chine vendait ses terres rares moins cher."
+      },
+      {
+        "question": "Quelle part des terres rares mondiales Mountain Pass produisait-elle en 2022 ?",
+        "answer": "15 % des terres rares mondiales, selon le laboratoire Ames."
+      }
+    ]
+  },
+  {
+    "slug": "fresh-kills-22-mars-2001-la-derniere-barge-de-la-plus-grande-decharge-du-monde",
+    "title": "Fresh Kills, 22 mars 2001 : la dernière barge de la plus grande décharge du monde",
+    "summary": "Ouverte en 1948 sur des marais de Staten Island, la décharge de Fresh Kills a reçu les ordures de New York pendant plus d'un demi-siècle avant de fermer le 22 mars 2001 et de devenir un parc. Récit fondé sur l'association Freshkills Park Alliance, le Baruch College (City University of New York) et l'encyclopédie Wikipédia. Il éclaire une question actuelle : ce que coûte la fin d'une décharge quand les déchets doivent partir ailleurs.",
+    "topic": "recyclage",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1948, le commissaire aux parcs Robert Moses lance la décharge de Fresh Kills sur un site de 2 200 acres, en grande partie des marais salés, selon la Freshkills Park Alliance et le Baruch College.",
+      "En 1986 et 1987, la décharge recevait jusqu'à 29 000 tonnes d'ordures par jour, selon le Baruch College ; dès 1971, elle accueillait la moitié des déchets ménagers de la ville.",
+      "Après la dernière barge du 22 mars 2001, les ordures de New York partent vers d'autres États, comme l'Ohio, la Pennsylvanie, la Caroline du Sud et la Virginie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une décharge sur des marais",
+        "text": "Selon la Freshkills Park Alliance, Robert Moses, commissaire aux parcs, lance la décharge de Fresh Kills en 1948 sur un site de 2 200 acres de Staten Island. Le Baruch College précise que l'essentiel de ces terres était des marais salés ou intertidaux. En 1971, Fresh Kills recevait déjà la moitié des déchets ménagers de New York, indique l'Alliance, et elle était devenue la principale décharge de la ville."
+      },
+      {
+        "kind": "fait",
+        "heading": "La plus grande du monde",
+        "text": "D'après Wikipédia, Fresh Kills est la plus grande décharge du monde dès 1955 et le reste jusqu'à sa fermeture. Le Baruch College indique qu'en 1986 et 1987 elle acceptait jusqu'à 29 000 tonnes d'ordures par jour. Les quatre buttes de déchets mesurent de 90 à environ 225 pieds de haut et contiennent environ 150 millions de tonnes courtes, selon Wikipédia, qui note qu'en restant ouverte la décharge aurait atteint 500 pieds ou plus."
+      },
+      {
+        "kind": "fait",
+        "heading": "La dernière barge, puis le 11 septembre",
+        "text": "La dernière barge de déchets ménagers arrive le 22 mars 2001, 53 ans après le début de l'exploitation, rappelle l'Alliance. Après les attentats du 11 septembre 2001, une partie du site rouvre : environ 1,2 million de tonnes de matériaux venus du World Trade Center y sont triées en dix mois, selon l'Alliance, et environ 300 victimes sont identifiées, indique le Baruch College. Les sources divergent sur le volume exact et sur la surface où les débris restants ont été enfouis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les déchets partent ailleurs, le parc pousse lentement",
+        "text": "Selon le Baruch College, les ordures de New York sont désormais envoyées hors de l'État, vers l'Ohio, la Pennsylvanie, la Caroline du Sud et la Virginie, pour un coût allant jusqu'à 300 millions de dollars par an. La ville lance un concours international de conception ; l'agence James Corner Field Operations le remporte en 2003, et le plan directeur provisoire paraît en mars 2006, selon Wikipédia. Les travaux commencent en octobre 2008 pour une trentaine d'années ; une première partie du parc ouvre en 2012."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Fermer une décharge ne fait pas disparaître les déchets : New York a déplacé le problème vers d'autres États, à un coût élevé. Cette histoire éclaire les débats actuels sur l'export des déchets, la hiérarchie entre réduction, réemploi et recyclage, et la reconversion des anciens sites. Les chiffres de tonnage et de hauteur varient selon les sources consultées, ce qui invite à la prudence sur les records."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Freshkills Park Alliance — The Last Barge to Fresh Kills Landfill",
+        "url": "https://freshkillspark.org/blog/last-barge-to-fresh-kills-landfill"
+      },
+      {
+        "label": "Baruch College (CUNY), NYCdata — Fresh Kills Landfill",
+        "url": "https://www.baruch.cuny.edu/nycdata/infrastructure/freshkills.html"
+      },
+      {
+        "label": "Wikipédia (en) — Fresh Kills Landfill",
+        "url": "https://en.wikipedia.org/wiki/Fresh_Kills_Landfill"
+      },
+      {
+        "label": "Wikipédia (en) — Freshkills Park",
+        "url": "https://en.wikipedia.org/wiki/Freshkills_Park"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand la décharge de Fresh Kills a-t-elle reçu sa dernière barge de déchets ménagers ?",
+        "answer": "Le 22 mars 2001, 53 ans après le début de son exploitation en 1948."
+      },
+      {
+        "question": "Combien de tonnes d'ordures Fresh Kills recevait-elle par jour à son pic ?",
+        "answer": "Jusqu'à 29 000 tonnes par jour en 1986 et 1987."
+      },
+      {
+        "question": "Où partent les ordures de New York depuis la fermeture de Fresh Kills ?",
+        "answer": "Hors de l'État de New York, vers l'Ohio, la Pennsylvanie, la Caroline du Sud et la Virginie."
+      },
+      {
+        "question": "Que devient le site de Fresh Kills après sa fermeture ?",
+        "answer": "Un parc, Freshkills Park, conçu par l'agence James Corner Field Operations et construit par étapes depuis 2008."
+      }
+    ]
+  },
+  {
+    "slug": "berlin-1884-1885-la-conference-qui-a-fixe-les-regles-du-partage-de-l-afrique",
+    "title": "Berlin, 1884-1885 : la conférence qui a fixé les règles du partage de l'Afrique",
+    "summary": "Du 15 novembre 1884 au 26 février 1885, quatorze États réunis à Berlin par Bismarck fixent les règles de la colonisation de l'Afrique, sans aucun représentant africain. Ce récit s'appuie sur les Archives politiques du ministère fédéral allemand des Affaires étrangères, qui conservent l'Acte général, sur la World History Encyclopedia, sur un cours d'histoire de l'université d'État de New York (SUNY) et sur Al Jazeera. Il éclaire les débats actuels sur l'héritage colonial et les frontières africaines.",
+    "topic": "afrique",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La conférence se tient à Berlin du 15 novembre 1884 au 26 février 1885, à l'invitation du chancelier Otto von Bismarck ; 14 États y participent et aucun représentant africain n'est consulté.",
+      "L'Acte général garantit la liberté du commerce dans le bassin du Congo et de la navigation sur le Congo et le Niger, et pose aux articles 34 et 35 le principe de l'occupation effective.",
+      "La conférence ne trace pas de frontières précises, mais elle donne un cadre juridique au partage : selon la World History Encyclopedia, en 1914 tout le continent sauf l'Éthiopie et le Liberia est sous contrôle européen."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quatorze États autour d'une table, sans Africains",
+        "text": "La conférence s'ouvre à Berlin le 15 novembre 1884 et s'achève le 26 février 1885, à l'invitation du chancelier allemand Otto von Bismarck, selon les Archives politiques du ministère fédéral allemand des Affaires étrangères. Quatorze États y participent, dont l'Empire allemand, la France, le Royaume-Uni, le Portugal, la Belgique, l'Empire ottoman et les États-Unis. Aucun représentant africain n'est consulté à aucun moment, souligne le ministère allemand. Al Jazeera rapporte qu'une demande du sultan de Zanzibar d'y assister a été écartée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit l'Acte général",
+        "text": "L'Acte général signé à l'issue de la conférence garantit la liberté du commerce et de la navigation dans le bassin du fleuve Congo et la libre navigation sur le Niger et le Congo. Il interdit la traite des esclaves dans le bassin du Congo. Ses articles 34 et 35 posent le principe de l'occupation effective : selon le cours d'histoire de SUNY, aucun territoire ne peut être revendiqué formellement sans être directement administré, et toute nouvelle prise de possession sur la côte africaine doit être notifiée aux autres signataires. En marge de la conférence, le Congo est reconnu comme la possession privée du roi des Belges Léopold II, sous le nom d'État indépendant du Congo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas de frontières, mais un cadre pour le partage",
+        "text": "Contrairement à une idée répandue, la conférence ne trace aucune frontière précise, rappellent le ministère allemand et la World History Encyclopedia. Elle établit en revanche un cadre de droit international pour partager l'Afrique. La World History Encyclopedia estime qu'elle a accéléré, élargi et approfondi les conquêtes. En 1914, tout le continent, à l'exception de l'Abyssinie, l'actuelle Éthiopie, et du Liberia, est passé sous contrôle européen."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un récit qui fait débat",
+        "text": "Les sources ne s'accordent pas sur tous les détails. Al Jazeera note que les États-Unis n'ont finalement pas ratifié le traité, et cite l'historien Jack Paine, pour qui la conférence n'a guère créé d'États, à la seule exception de l'actuelle République démocratique du Congo. Le cours de SUNY qualifie la clause contre l'esclavage de non contraignante et rapporte que des critiques y voient une façade humanitaire. Selon le ministère allemand, les effets économiques, politiques et culturels de la conférence se font encore sentir sur le continent. C'est pourquoi cet épisode revient dans les débats actuels sur la mémoire coloniale, la restitution des biens culturels et l'intégration régionale africaine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Auswärtiges Amt, Archives politiques, « General Act of the Berlin Conference »",
+        "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+      },
+      {
+        "label": "World History Encyclopedia, « Berlin Conference 1884-5 »",
+        "url": "https://www.worldhistory.org/Berlin_Conference_1884-5/"
+      },
+      {
+        "label": "SUNY World History (Lumen Learning), « The General Act of the Conference »",
+        "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/28-1-4-the-general-act-of-the-conference/"
+      },
+      {
+        "label": "Al Jazeera, « Colonising Africa: What happened at the Berlin Conference of 1884-1885? »",
+        "url": "https://www.aljazeera.com/news/2025/2/26/colonising-africa-what-happened-at-the-berlin-conference-of-1884-1885"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand et où s'est tenue la conférence qui a fixé les règles du partage de l'Afrique ?",
+        "answer": "À Berlin, du 15 novembre 1884 au 26 février 1885, à l'invitation du chancelier allemand Otto von Bismarck."
+      },
+      {
+        "question": "Les Africains étaient-ils représentés à la conférence de Berlin de 1884-1885 ?",
+        "answer": "Non : aucun représentant africain n'a été consulté, et la demande du sultan de Zanzibar d'y assister a été écartée."
+      },
+      {
+        "question": "Que signifie le principe d'occupation effective posé à Berlin en 1885 ?",
+        "answer": "Un territoire ne pouvait être revendiqué que s'il était directement administré, et toute nouvelle prise de possession sur la côte devait être notifiée."
+      },
+      {
+        "question": "La conférence de Berlin a-t-elle tracé les frontières de l'Afrique ?",
+        "answer": "Non, elle n'a tracé aucune frontière précise, mais elle a fixé un cadre de droit international pour le partage du continent."
+      }
+    ]
+  },
+  {
+    "slug": "decembre-1898-marie-et-pierre-curie-annoncent-la-decouverte-du-radium",
+    "title": "Décembre 1898 : Marie et Pierre Curie annoncent la découverte du radium",
+    "summary": "Le 26 décembre 1898, Marie et Pierre Curie, avec Gustave Bémont, annoncent un deuxième élément inconnu, le radium, après le polonium en juillet. Ce récit s'appuie sur l'exposition de l'université PSL consacrée à Marie Curie, sur l'American Institute of Physics et sur Live Science. Il éclaire, à l'heure où les programmes européens Marie Curie financent de jeunes chercheurs, la façon dont une découverte fondamentale naît d'une mesure patiente.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 18 juillet 1898, Pierre et Marie Curie annoncent à l'Académie des sciences la découverte du polonium, nommé en hommage à la Pologne natale de Marie.",
+      "Le 26 décembre 1898, ils annoncent, avec Gustave Bémont, un second élément, le radium, du mot latin désignant le rayon ; ils ne l'ont alors repéré que par sa radioactivité.",
+      "Il faut plus de trois ans de travail sur des tonnes de pechblende pour obtenir un décigramme de radium pur en 1902 ; le prix Nobel de physique 1903 récompense les Curie et Henri Becquerel."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un minerai trop actif",
+        "text": "La pechblende, ou uraninite, est un minerai complexe qui peut contenir jusqu'à 30 éléments chimiques différents, rappellent l'American Institute of Physics (AIP) et Live Science. Les Curie y mesurent un rayonnement plus fort que ne l'explique l'uranium seul. Ils utilisent une méthode nouvelle d'analyse chimique : séparer le minerai en fractions et suivre celle où le rayonnement se concentre, explique l'AIP."
+      },
+      {
+        "kind": "fait",
+        "heading": "Juillet 1898, le polonium",
+        "text": "Le 18 juillet 1898, Pierre et Marie Curie annoncent dans une note à l'Académie des sciences que la fraction contenant le bismuth renferme un nouvel élément, selon l'exposition de l'université PSL. Ils le nomment polonium, en l'honneur de la Pologne, pays natal de Marie. Marie Curie n'est jamais parvenue à isoler le polonium, dont la demi-vie n'est que de 138 jours, précise l'AIP."
+      },
+      {
+        "kind": "fait",
+        "heading": "26 décembre 1898, le radium",
+        "text": "Le 26 décembre 1898, les Curie annoncent, avec l'aide de Gustave Bémont, un second élément nouveau trouvé dans la fraction contenant le baryum : le radium, du mot latin qui désigne le rayon, selon PSL et l'AIP. Live Science présente Bémont comme le responsable de la chimie à l'École supérieure de physique et de chimie industrielles de la Ville de Paris. À ce stade, ils n'ont pas assez de matière pour voir ou peser les nouveaux éléments : leur existence n'est connue que par leur radioactivité, souligne l'AIP."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des tonnes de minerai pour un décigramme",
+        "text": "Pour prouver l'existence du radium, Marie Curie doit traiter de très grandes quantités de pechblende, dont une tonne offerte par le gouvernement autrichien, selon l'AIP. Le couple travaille dans un hangar de la cour de l'école, mal ventilé selon Live Science. Il faut plus de trois ans pour isoler un dixième de gramme de chlorure de radium pur, écrit l'AIP ; l'exposition de PSL date de 1902 l'obtention de ce décigramme. Le radium provoque chez les deux Curie des brûlures et des troubles liés aux radiations, rapporte Live Science."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "En 1903, le prix Nobel de physique récompense les Curie et Henri Becquerel pour leurs recherches sur les radiations ; Marie Curie reçoit en 1911 un second prix Nobel, de chimie, pour ses travaux sur le radium, rappelle Live Science. Les sources divergent sur des détails de date : Live Science situe au 21 décembre le repérage du radium et au 26 décembre sa présentation à l'Académie. L'épisode montre qu'une découverte majeure naît souvent d'une anomalie de mesure suivie avec obstination, une leçon utile quand on débat du financement de la recherche fondamentale et des jeunes chercheurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université PSL, exposition virtuelle « Marie Curie (1867-1934) : premières découvertes, 1898-1906 »",
+        "url": "https://explore.psl.eu/en/discover/virtual-exhibits/marie-curie-1867-1934/first-discoveries-1898-1906"
+      },
+      {
+        "label": "American Institute of Physics, « Marie Curie – Research Breakthroughs (1897-1904) »",
+        "url": "https://history.aip.org/exhibits/curie/resbr2.htm"
+      },
+      {
+        "label": "American Institute of Physics, « Marie Curie: Discovery of Radium »",
+        "url": "https://history.aip.org/exhibits/curie/brief/03_radium/radium_3.html"
+      },
+      {
+        "label": "Live Science, « Science history: Marie Curie discovers a strange radioactive substance »",
+        "url": "https://www.livescience.com/physics-mathematics/science-history-marie-curie-discovers-a-strange-radioactive-substance-that-would-eventually-kill-her-dec-26-1898"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quels deux éléments les Curie ont-ils annoncés en 1898 ?",
+        "answer": "Le polonium, annoncé le 18 juillet 1898, et le radium, annoncé le 26 décembre 1898."
+      },
+      {
+        "question": "D'où vient le nom du polonium ?",
+        "answer": "Il a été choisi en l'honneur de la Pologne, pays natal de Marie Curie."
+      },
+      {
+        "question": "Comment les Curie savaient-ils que le radium existait en 1898 ?",
+        "answer": "Uniquement par sa radioactivité : ils n'avaient pas encore assez de matière pour le voir ou le peser."
+      },
+      {
+        "question": "Quelle quantité de radium les Curie ont-ils isolée après plus de trois ans de travail ?",
+        "answer": "Environ un décigramme, soit un dixième de gramme, obtenu en 1902 à partir de grandes quantités de pechblende."
+      }
+    ]
+  },
+  {
+    "slug": "octobre-1973-l-embargo-petrolier-qui-a-quadruple-le-prix-du-baril",
+    "title": "Octobre 1973 : l'embargo pétrolier qui a quadruplé le prix du baril",
+    "summary": "Le 19 octobre 1973, les pays arabes exportateurs de pétrole décrètent un embargo contre les États-Unis. Le baril passe de 2,90 dollars à 11,65 dollars en janvier 1974. Ce récit s'appuie sur Federal Reserve History, sur le Bureau de l'historien du département d'État américain et sur l'Agence internationale de l'énergie. Il éclaire la sensibilité actuelle des économies aux décisions des pays producteurs.",
+    "topic": "economie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 19 octobre 1973, l'Organisation des pays arabes exportateurs de pétrole décrète un embargo contre les États-Unis, après la demande de Richard Nixon d'une aide d'urgence de 2,2 milliards de dollars à Israël.",
+      "Le prix du baril passe de 2,90 dollars avant l'embargo à 11,65 dollars en janvier 1974 ; l'embargo est levé en mars 1974 mais les prix restent élevés.",
+      "La crise conduit à créer l'Agence internationale de l'énergie, dont l'accord fondateur est signé le 18 novembre 1974, ainsi qu'une réserve stratégique de pétrole aux États-Unis."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une guerre, puis un embargo",
+        "text": "En octobre 1973 éclate la guerre israélo-arabe. Le 19 octobre, juste après la demande du président Richard Nixon d'une aide d'urgence de 2,2 milliards de dollars à Israël, l'Organisation des pays arabes exportateurs de pétrole (OPAEP) décrète un embargo pétrolier contre les États-Unis, rappelle Federal Reserve History. Selon le Bureau de l'historien du département d'État, l'embargo vise aussi les Pays-Bas, le Portugal et l'Afrique du Sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix multiplié par quatre",
+        "text": "Le prix du pétrole passe de 2,90 dollars le baril avant l'embargo à 11,65 dollars en janvier 1974, soit presque quatre fois plus, selon Federal Reserve History. Le département d'État résume : le prix a d'abord doublé, puis quadruplé. L'embargo est officiellement levé en mars 1974, mais les prix plus élevés demeurent. Le département d'État décrit une forte inflation et une stagnation dans les pays importateurs, au point qu'une récession mondiale semblait imminente."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les réponses : économiser et stocker",
+        "text": "Aux États-Unis, le choc conduit à créer une réserve stratégique de pétrole et à fixer une limite de vitesse nationale de 55 miles par heure sur les autoroutes, puis des normes de consommation des véhicules, selon le département d'État. Il pousse aussi à créer l'Agence internationale de l'énergie (AIE), proposée par le secrétaire d'État Henry Kissinger. L'AIE indique elle-même avoir été fondée en 1974, en réponse à la crise de 1973-1974, pour garantir la sécurité des approvisionnements en pétrole ; son accord fondateur est signé le 18 novembre 1974, et elle est accueillie par l'OCDE à Paris."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le dilemme des banques centrales",
+        "text": "Le choc pétrolier pose un problème nouveau aux banques centrales. Federal Reserve History rappelle qu'à l'époque, beaucoup de responsables jugeaient que l'inflation venue des coûts échappait à la politique monétaire. L'essai cite l'ancien président de la Fed Ben Bernanke, en 2004 : la politique monétaire ne peut pas compenser en même temps les effets récessifs et inflationnistes d'une hausse du pétrole. C'est le dilemme auquel les banques centrales font encore face quand l'énergie renchérit."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Un demi-siècle plus tard, les décisions de production des grands pays exportateurs restent suivies de près, et les stocks d'urgence coordonnés par l'AIE, dont la première action collective date de janvier 1991, sont un héritage direct de 1973. L'épisode montre comment un choc d'offre peut à la fois freiner l'activité et faire monter les prix."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History, « Oil Shock of 1973-74 »",
+        "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+      },
+      {
+        "label": "Département d'État des États-Unis, Bureau de l'historien, « Oil Embargo, 1973–1974 »",
+        "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+      },
+      {
+        "label": "Agence internationale de l'énergie, « History »",
+        "url": "https://www.iea.org/about/history"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "prix-du-baril-1973-1974",
+        "kind": "comparaison",
+        "headline": "Le prix du baril presque multiplié par quatre en trois mois",
+        "source": {
+          "label": "Federal Reserve History",
+          "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+        },
+        "asOf": "1974-01-31",
+        "imageQuery": "oil tanker at sea",
+        "items": [
+          {
+            "value": 2.9,
+            "unit": "dollars par baril",
+            "label": "Avant l'embargo",
+            "scope": "Pétrole brut",
+            "period": "Octobre 1973",
+            "decimals": 2
+          },
+          {
+            "value": 11.65,
+            "unit": "dollars par baril",
+            "label": "Janvier 1974",
+            "scope": "Pétrole brut",
+            "period": "Janvier 1974",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "aide-israel-1973",
+        "kind": "stat",
+        "headline": "La demande d'aide qui a précédé l'embargo",
+        "source": {
+          "label": "Federal Reserve History",
+          "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+        },
+        "asOf": "1973-10-19",
+        "imageQuery": "gas station pumps 1970s",
+        "measure": {
+          "value": 2.2,
+          "unit": "milliards de dollars",
+          "label": "Aide d'urgence à Israël demandée par Nixon",
+          "scope": "États-Unis",
+          "period": "Octobre 1973",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui a décrété l'embargo pétrolier du 19 octobre 1973 ?",
+        "answer": "L'Organisation des pays arabes exportateurs de pétrole (OPAEP), contre les États-Unis, pendant la guerre israélo-arabe."
+      },
+      {
+        "question": "De combien le prix du baril a-t-il augmenté avec l'embargo de 1973 ?",
+        "answer": "Il est passé de 2,90 dollars avant l'embargo à 11,65 dollars en janvier 1974, presque quatre fois plus."
+      },
+      {
+        "question": "Quelle institution internationale est née de la crise pétrolière de 1973-1974 ?",
+        "answer": "L'Agence internationale de l'énergie, fondée en 1974 pour garantir la sécurité des approvisionnements en pétrole."
+      },
+      {
+        "question": "Pourquoi un choc pétrolier embarrasse-t-il les banques centrales ?",
+        "answer": "Parce que la politique monétaire ne peut pas compenser en même temps ses effets récessifs et ses effets inflationnistes."
+      }
+    ]
+  },
+  {
+    "slug": "barings-fevrier-1995-un-seul-trader-a-singapour-fait-tomber-une-banque-de",
+    "title": "Barings, février 1995 : un seul trader à Singapour fait tomber une banque de Londres",
+    "summary": "Le 26 février 1995, la banque britannique Barings est placée sous administration après 827 millions de livres de pertes accumulées par un trader de sa filiale de Singapour, Nick Leeson. Ce récit s'appuie sur la Banque de réserve d'Australie, sur les débats de la Chambre des communes du 18 juillet 1995, sur la Bibliothèque nationale de Singapour et sur l'Encyclopædia Britannica. Il éclaire les débats actuels sur le contrôle interne et la séparation des tâches dans les banques.",
+    "topic": "finance",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 26 février 1995, Barings est placée sous administration ; les pertes cumulées des opérations non autorisées de sa filiale de Singapour atteignent 827 millions de livres le 27 février.",
+      "Nick Leeson cachait ses pertes dans un compte d'erreurs numéroté 88888 ; après le séisme de Kobe du 17 janvier 1995, la chute de l'indice Nikkei fait exploser ses positions.",
+      "Le rapport du Board of Banking Supervision, publié le 18 juillet 1995, conclut à une défaillance quasi totale des systèmes de contrôle des risques et rappelle que la séparation des tâches est fondamentale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un compte d'erreurs qui cache tout",
+        "text": "Nick Leeson travaille pour Barings Futures Singapore, la filiale de la banque à Singapour. L’activité autorisée de la filiale consiste à profiter de petits écarts de prix entre les marchés à terme de Singapour et d'Osaka, explique la Banque de réserve d'Australie (RBA). Le 3 juillet 1992, il ouvre un compte d'erreurs, numéroté 88888, selon la Bibliothèque nationale de Singapour, qui lui sert à masquer ses pertes. Selon le ministre britannique des Finances Kenneth Clarke devant la Chambre des communes, la perte cumulée dépasse 20 millions de livres fin 1993 et 200 millions fin 1994."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le séisme de Kobe et la chute du Nikkei",
+        "text": "Leeson parie massivement sur la hausse des contrats à terme sur l'indice japonais Nikkei, tout en vendant des contrats à terme sur les obligations d'État japonaises, selon la RBA. Le 17 janvier 1995, un séisme frappe Kobe, au Japon, et le Nikkei chute, rapportent la Bibliothèque nationale de Singapour et l'Encyclopædia Britannica. Leeson continue pourtant de miser sur l'indice en janvier 1995. Le 23 février, il quitte Singapour, selon Britannica."
+      },
+      {
+        "kind": "fait",
+        "heading": "La faillite et le rachat pour une livre",
+        "text": "Le 26 février 1995, des administrateurs sont nommés pour gérer Barings. Les pertes cumulées atteignent 827 millions de livres le 27 février, et 927 millions avec les frais de clôture des positions, selon la RBA. La banque néerlandaise ING rachète Barings pour une livre symbolique, indique Britannica ; selon la Bibliothèque nationale de Singapour, ING achève la reprise le 6 mars et injecte 540 millions de livres pour payer les créanciers. Le 1er décembre 1995, Leeson est condamné à Singapour à six ans et demi de prison pour fraude et faux ; il est libéré le 3 juillet 1999."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'a conclu l'enquête britannique",
+        "text": "Le Board of Banking Supervision, chargé de l’enquête annoncée le 27 février par Kenneth Clarke, publie son rapport le 18 juillet 1995. Selon la RBA, il conclut à une défaillance quasi totale des systèmes de gestion des risques et de contrôle, et retient notamment qu'une séparation claire des tâches est indispensable à tout système de contrôle efficace. Devant les Communes, Kenneth Clarke indique que 17 recommandations sont adressées à la Banque d'Angleterre, qui les accepte toutes, et résume : les dispositifs ne valent que par les personnes qui les appliquent."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L’affaire Barings est devenue l’exemple type de ce qui arrive quand les contrôles ne suivent pas une activité de marché lointaine et très rentable en apparence : la RBA relève que des comptes provisoires faisaient même apparaître un bénéfice avant impôt de 102 millions de livres, alors que des pertes de 185 millions n’avaient pas été comptabilisées en 1994. La RBA en tire aussi une leçon pour les superviseurs : de simples déclarations statistiques ne suffisent généralement pas à alerter à temps sur un risque de marché. Chaque nouvelle affaire de trader isolé ravive le souvenir de Barings et la même question : qui, dans la banque, contrôle vraiment les positions prises sur les marchés ?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de réserve d'Australie, Bulletin, « Implications of the Barings Collapse for Bank Supervisors » (novembre 1995)",
+        "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html"
+      },
+      {
+        "label": "Parlement britannique, Hansard, Chambre des communes, débat « Barings » du 18 juillet 1995",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings"
+      },
+      {
+        "label": "Bibliothèque nationale de Singapour, Infopedia, « Collapse of Barings »",
+        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1531_2009-06-11.html"
+      },
+      {
+        "label": "Encyclopædia Britannica, « Bankruptcy of Barings Bank »",
+        "url": "https://www.britannica.com/event/bankruptcy-of-Barings-Bank"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "pertes-cumulees-barings",
+        "kind": "comparaison",
+        "headline": "Des pertes cachées multipliées en quelques semaines",
+        "source": {
+          "label": "Banque de réserve d'Australie",
+          "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html"
+        },
+        "asOf": "1995-02-27",
+        "imageQuery": "futures exchange trading pit",
+        "items": [
+          {
+            "value": 200,
+            "unit": "millions de livres",
+            "label": "Pertes cumulées fin décembre 1994 (plus de)",
+            "scope": "Barings Futures Singapore",
+            "period": "Décembre 1994",
+            "decimals": 0
+          },
+          {
+            "value": 827,
+            "unit": "millions de livres",
+            "label": "Pertes cumulées au 27 février 1995",
+            "scope": "Barings Futures Singapore",
+            "period": "Février 1995",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "recommandations-banque-angleterre",
+        "kind": "stat",
+        "headline": "Les recommandations adressées à la Banque d'Angleterre après l'enquête",
+        "source": {
+          "label": "Parlement britannique, Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings"
+        },
+        "asOf": "1995-07-18",
+        "imageQuery": "Bank of England building",
+        "measure": {
+          "value": 17,
+          "unit": "recommandations",
+          "label": "Recommandations du rapport adressées à la Banque d'Angleterre",
+          "scope": "Royaume-Uni",
+          "period": "Juillet 1995",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'était le compte 88888 de la banque Barings ?",
+        "answer": "Un compte d'erreurs ouvert en 1992 par le trader Nick Leeson à Singapour, où il cachait ses pertes."
+      },
+      {
+        "question": "Quel événement a fait exploser les pertes de Nick Leeson en 1995 ?",
+        "answer": "Le séisme de Kobe du 17 janvier 1995, qui a fait chuter l'indice Nikkei sur lequel il pariait à la hausse."
+      },
+      {
+        "question": "Combien a perdu Barings avant sa faillite de février 1995 ?",
+        "answer": "827 millions de livres au 27 février 1995, et 927 millions avec les frais de clôture des positions."
+      },
+      {
+        "question": "Quelle leçon principale le rapport sur Barings a-t-il tirée ?",
+        "answer": "Une séparation claire des tâches est fondamentale à tout système de contrôle efficace."
+      }
+    ]
+  },
+  {
     "slug": "albanie-2027-peut-etre-l-annee-de-l-albanie-dit-la-commissaire-marta-kos",
     "title": "Albanie : « 2027 peut être l'année de l'Albanie », dit la commissaire Marta Kos",
     "summary": "Devant le Conseil national pour l'intégration européenne, à Tirana le 26 novembre 2026, la commissaire européenne à l'élargissement Marta Kos a jugé possible une conclusion des négociations d'adhésion de l'Albanie en 2027, en prévenant que la feuille de route publiée début novembre « n'est pas une garantie ». Quatre chapitres sur 33 sont fermés ; Bruxelles vise la fin 2027 pour boucler les négociations.",

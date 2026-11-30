@@ -1,5 +1,381 @@
 [
   {
+    "slug": "three-mile-island-28-mars-1979-la-vanne-restee-ouverte-qui-a-change-le-nucleaire",
+    "title": "Three Mile Island, 28 mars 1979 : la vanne restée ouverte qui a changé le nucléaire civil",
+    "summary": "Le 28 mars 1979, le réacteur n° 2 de la centrale de Three Mile Island, en Pennsylvanie, fond en partie après une suite de pannes et d'erreurs de lecture. Ce récit s'appuie sur l'autorité de sûreté américaine (NRC), l'Institut de l'énergie nucléaire (NEI) et la Société nucléaire européenne (ENS). Il éclaire les débats actuels sur la prolongation des réacteurs et la formation des opérateurs.",
+    "topic": "energie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Vers 4 heures du matin le 28 mars 1979, une vanne de décharge du réacteur TMI-2 reste ouverte alors que les instruments indiquent aux opérateurs qu'elle est fermée, selon la NRC.",
+      "Selon le NEI, environ la moitié du combustible a fondu avant que la circulation de l'eau de refroidissement soit rétablie ; l'accident n'a fait ni blessé ni mort.",
+      "La dose moyenne reçue par les quelque 2 millions d'habitants des environs est estimée à environ 1 millirem au-dessus du rayonnement naturel, selon la NRC."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une vanne coincée, des instruments trompeurs",
+        "text": "Selon la NRC, l'accident commence vers 4 heures du matin, le mercredi 28 mars 1979. Une panne côté circuit secondaire arrête les pompes d'alimentation en eau. La vanne de décharge pilotée du circuit primaire s'ouvre puis reste coincée en position ouverte, alors que les instruments de la salle de commande indiquent au personnel qu'elle est fermée. Les opérateurs ne comprennent pas que la centrale perd son eau de refroidissement. Le NEI précise que la vanne est restée ouverte plus de deux heures. La NRC résume : une combinaison de défaillances d'équipement, de problèmes de conception et d'erreurs humaines a conduit à la fusion partielle du réacteur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cœur à moitié fondu",
+        "text": "Les pompes du circuit primaire, qui vibraient, sont arrêtées ; le cœur se découvre et surchauffe, indique la NRC, qui parle d'une fusion partielle et du plus grave accident de l'histoire des centrales commerciales américaines. Le NEI estime qu'environ la moitié du combustible a fondu et que tout le combustible a été endommagé ; environ 700 000 gallons d'eau radioactive se retrouvent dans le sous-sol du bâtiment réacteur et dans les réservoirs du bâtiment auxiliaire. Selon l'ENS, l'enceinte de confinement a rempli sa fonction de rétention comme prévu : seuls du xénon 133 et de très faibles quantités d'iode 131 ont été rejetés dans l'environnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des doses faibles, un choc durable",
+        "text": "D'après la NRC, les quelque 2 millions de personnes vivant autour de TMI-2 auraient reçu en moyenne environ 1 millirem de plus que le rayonnement naturel, quand une radiographie du thorax en représente environ 6. Le NEI indique que l'accident n'a causé ni blessé ni mort et que les rejets étaient trop faibles pour avoir des effets directs décelables sur la santé. Deux semaines après l'accident, le président Jimmy Carter nomme une commission de 12 membres présidée par John Kemeny, président du Dartmouth College, dont le rapport paraît en octobre 1979."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui a changé ensuite",
+        "text": "La NRC énumère les suites : exigences renforcées sur la conception et les équipements, refonte de la formation et des effectifs des opérateurs, extension de son programme d'inspecteurs résidents. Le NEI rappelle que l'industrie crée l'INPO dans les neuf mois, puis une académie nationale de formation nucléaire en 1985. Le combustible est retiré d'octobre 1985 à janvier 1990, selon la NRC, et le réacteur est placé sous surveillance en décembre 1993. Le réacteur voisin, TMI-1, a cessé définitivement de fonctionner en septembre 2019."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Alors que plusieurs pays prolongent ou relancent leurs réacteurs, Three Mile Island reste l'exemple d'un accident né moins d'une panne isolée que d'une interface trompeuse et d'opérateurs mal préparés. Les sources consultées divergent sur l'ampleur de la fusion : la NRC parle de fusion partielle, le NEI de la moitié du combustible. Ces écarts de vocabulaire rappellent qu'un bilan technique dépend de la façon dont il est formulé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NRC — Backgrounder on the Three Mile Island Accident",
+        "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+      },
+      {
+        "label": "NEI — Lessons From the 1979 Accident at Three Mile Island",
+        "url": "https://nei.org/resources/fact-sheets/lessons-from-1979-accident-at-three-mile-island"
+      },
+      {
+        "label": "Société nucléaire européenne (ENS) — Three Mile Island",
+        "url": "https://www.euronuclear.org/glossary/three-mile-island/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel défaut a déclenché l'accident de Three Mile Island en 1979 ?",
+        "answer": "Une vanne de décharge du réacteur TMI-2 est restée coincée ouverte alors que les instruments indiquaient aux opérateurs qu'elle était fermée."
+      },
+      {
+        "question": "Quelle part du combustible de TMI-2 a fondu selon le NEI ?",
+        "answer": "Environ la moitié du combustible a fondu avant le rétablissement du refroidissement, et tout le combustible a été endommagé."
+      },
+      {
+        "question": "Quelle dose moyenne ont reçue les habitants autour de Three Mile Island ?",
+        "answer": "Environ 1 millirem au-dessus du rayonnement naturel selon la NRC, moins qu'une radiographie du thorax, qui en représente environ 6."
+      },
+      {
+        "question": "Qui a présidé la commission d'enquête nommée par Jimmy Carter après Three Mile Island ?",
+        "answer": "John Kemeny, président du Dartmouth College ; la commission comptait 12 membres et a rendu son rapport en octobre 1979."
+      }
+    ]
+  },
+  {
+    "slug": "minamata-1956-le-mercure-d-une-usine-chimique-qui-a-empoisonne-une-baie",
+    "title": "Minamata, 1956 : le mercure d'une usine chimique qui a empoisonné une baie japonaise",
+    "summary": "Le 1er mai 1956, un médecin signale à Minamata, au Japon, une maladie neurologique inconnue. Il faudra douze ans pour que l'État reconnaisse la cause : le méthylmercure rejeté par l'usine chimique Chisso. Récit fondé sur le ministère japonais de l'Environnement, l'Institut national de la maladie de Minamata (NIMD) et l'Agence européenne pour l'environnement (AEE). Il éclaire les débats actuels sur la pollution industrielle et le mercure, dont l'accord mondial porte le nom de Minamata.",
+    "topic": "environnement",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'usine Chisso fabriquait de l'acétaldéhyde depuis 1932 avec du mercure comme catalyseur ; ses effluents chargés de méthylmercure ont contaminé la baie de Minamata, selon l'AEE.",
+      "La maladie est officiellement signalée le 1er mai 1956 ; dès le 3 novembre 1956, l'université de Kumamoto désigne un empoisonnement par des poissons contaminés par un métal lourd.",
+      "Le gouvernement ne reconnaît la responsabilité du méthylmercure de Chisso et de Showa Denko qu'en 1968 ; fin mars 2001, 2 265 malades étaient reconnus autour de la mer de Yatsushiro."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine et un catalyseur",
+        "text": "Selon l'AEE, Chisso, alors le plus grand chimiste du Japon, produit de l'acétaldéhyde à Minamata à partir de 1932, en utilisant du mercure comme catalyseur. La production atteint 9 159 tonnes en 1940 puis 45 200 tonnes en 1960. Le NIMD indique qu'en 1951 l'usine remplace le dioxyde de manganèse par du sulfate ferreux comme co-catalyseur, et qu'en septembre 1958 le canal d'évacuation de l'acétaldéhyde est déplacé vers l'estuaire de la rivière Minamata."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les premiers malades",
+        "text": "Le médecin Noda informe le centre de santé publique de Minamata le 1er mai 1956, rapporte l'AEE, et 30 cas, dont 11 décès, sont recensés au 29 août. Le 3 novembre 1956, le groupe de recherche de l'université de Kumamoto conclut à un empoisonnement par des poissons et coquillages contaminés par un métal lourd, selon le NIMD. Le 22 juillet 1959, il désigne le mercure organique comme cause probable. Le NIMD note qu'un équipement d'épuration installé en décembre 1959 n'avait aucun effet sur le méthylmercure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Douze ans pour reconnaître la cause",
+        "text": "Le ministère japonais de l'Environnement indique qu'une seconde vague de malades apparaît en 1965 dans le bassin de la rivière Agano, dans la préfecture de Niigata. En 1968, le gouvernement attribue officiellement la maladie au méthylmercure produit lors de la fabrication d'acétaldéhyde par Chisso à Minamata et par Showa Denko. L'AEE souligne que Chisso savait rejeter du méthylmercure et a entravé la recherche, et qu'elle n'a d'abord versé qu'une « somme de sympathie » symbolique aux victimes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des victimes reconnues au compte-gouttes",
+        "text": "Selon le ministère de l'Environnement, 2 265 personnes avaient été reconnues malades sur la côte de la mer de Yatsushiro et 690 dans le bassin de l'Agano à la fin mars 2001. L'AEE compte 2 273 malades officiellement reconnus en septembre 2011. Elle retrace une définition de la maladie élargie en 1971, restreinte en 1977, une solution politique en 1995-1996, puis l'invalidation de cette définition par la Cour suprême en 2004."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Minamata est devenu le symbole des pollutions industrielles reconnues trop tard. L'AEE rappelle que le Japon a proposé en juin 2010 de donner le nom de Minamata à l'accord mondial sur la sortie du mercure. Les chiffres de malades varient selon les dates et les critères retenus, et les débats sur la reconnaissance des victimes montrent qu'un bilan sanitaire dépend aussi de définitions juridiques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de l'Environnement du Japon — Minamata Disease, The History and Measures, chapitre 2",
+        "url": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html"
+      },
+      {
+        "label": "NIMD — Minamata Disease Archives, enquête sur la cause",
+        "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation"
+      },
+      {
+        "label": "Agence européenne pour l'environnement — Late lessons from early warnings II, chapitre 5",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-5/@@download/file"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle substance a causé la maladie de Minamata ?",
+        "answer": "Le méthylmercure rejeté par l'usine chimique Chisso, qui utilisait du mercure comme catalyseur pour fabriquer de l'acétaldéhyde."
+      },
+      {
+        "question": "Quand la maladie de Minamata a-t-elle été officiellement signalée ?",
+        "answer": "Le 1er mai 1956, quand le médecin Noda en a informé le centre de santé publique de Minamata."
+      },
+      {
+        "question": "En quelle année le gouvernement japonais a-t-il reconnu la cause de la maladie de Minamata ?",
+        "answer": "En 1968, en l'attribuant au méthylmercure produit par Chisso et par Showa Denko."
+      },
+      {
+        "question": "Où une seconde vague de maladie de Minamata est-elle apparue en 1965 ?",
+        "answer": "Dans le bassin de la rivière Agano, dans la préfecture de Niigata."
+      }
+    ]
+  },
+  {
+    "slug": "bogue-de-l-an-2000-le-chantier-mondial-qui-a-evite-la-panne-puis-passe-pour-un",
+    "title": "Bogue de l'an 2000 : le chantier mondial qui a évité la panne, puis passé pour un canular",
+    "summary": "Pour économiser de la mémoire, des générations de programmes ont noté les années sur deux chiffres, au risque de lire 2000 comme 1900. Le monde a dépensé des centaines de milliards de dollars pour corriger ce bogue avant le 1er janvier 2000. Récit fondé sur The Conversation, la radio publique américaine NPR et Computerworld, qui rend compte du rapport d'une commission du Sénat américain. Il éclaire le prochain écueil annoncé, celui de 2038.",
+    "topic": "technologie",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Des programmes des années 1970 à 1990 stockaient l'année sur deux chiffres : « 00 » risquait d'être lu comme 1900, selon The Conversation et NPR.",
+      "La préparation a coûté environ 300 milliards de dollars dans le monde selon The Conversation ; les estimations fédérales chiffraient le coût aux États-Unis à 100 milliards.",
+      "Le passage à l'an 2000 n'a provoqué que des incidents mineurs, ce qui a nourri l'idée d'un danger exagéré ; une commission du Sénat a jugé ces dépenses justifiées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux chiffres pour gagner de la place",
+        "text": "Selon The Conversation, les systèmes conçus dans les années 1970, 1980 et au début des années 1990 notaient l'année de « 0 » à « 99 » pour économiser de la mémoire : « 80 » signifiait 1980. En passant de « 99 » à « 00 », un programme risquait de croire qu'on était en 1900. NPR cite Stephanie Moore, alors au cabinet Giga Information Group : le problème aurait été évitable avec des années à quatre chiffres dès le départ."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plus grand chantier de gestion informatique",
+        "text": "L'administration Clinton qualifiait le bogue de probablement « le plus grand défi de gestion technologique de l'histoire », rapporte NPR. John Koskinen préside le conseil présidentiel sur la conversion à l'an 2000. Le système américain de contrôle aérien comptait à lui seul 23 millions de lignes de code. The Conversation explique les remèdes : passer aux années à quatre chiffres, ou appliquer une « fenêtre » qui lit « 00 » à « 50 » comme des années 2000 ; certains équipements embarqués ont dû être remplacés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien a coûté la parade",
+        "text": "The Conversation estime le coût total de la préparation à environ 300 milliards de dollars. D'après Computerworld, les estimations fédérales évaluaient le coût aux États-Unis à 100 milliards de dollars, dont 8,4 % dépensés par l'État ; le cabinet Gartner l'estimait entre 150 et 225 milliards, et IDC chiffrait la dépense mondiale à 320 milliards."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une nuit presque calme",
+        "text": "Le 1er janvier 2000, John Koskinen se dit « agréablement surpris », rapporte NPR : hormis un ralentissement d'Internet et des horloges déréglées, le passage se fait sans chaos. Selon Computerworld, la commission spéciale du Sénat sur le problème de l'an 2000 juge en février 2000 le bogue « pratiquement mort » et les quelque 100 milliards dépensés justifiés, tout en recensant des centaines d'incidents mineurs dans 74 autres pays et, aux États-Unis, des anomalies dans sept centrales nucléaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Parce que rien de grave n'est arrivé, l'idée s'est installée que le danger avait été exagéré ; The Conversation répond que ce sont justement les corrections qui ont évité la panne, et note que la Corée du Sud et la Russie, qui en avaient fait peu, ont profité des correctifs diffusés ailleurs. Le même article signale un prochain écueil : les systèmes Unix comptent le temps en secondes depuis le 1er janvier 1970 sur 32 bits, un compteur qui débordera en 2038."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation — If you think the millennium bug was a hoax, here comes a history lesson",
+        "url": "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042"
+      },
+      {
+        "label": "NPR, repris par GBH — Y2K seems like a joke now, but in 1999 people were really freaking out",
+        "url": "https://www.wgbh.org/news/national/2024-12-30/y2k-seems-like-a-joke-now-but-in-1999-people-were-really-freaking-out"
+      },
+      {
+        "label": "Computerworld — Senate: Y2K fixes worth the billions spent",
+        "url": "https://www.computerworld.com/article/2593290/senate--y2k-fixes-worth-the-billions-spent.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi les programmes informatiques risquaient-ils de se tromper en l'an 2000 ?",
+        "answer": "Ils notaient l'année sur deux chiffres pour économiser de la mémoire, si bien que « 00 » risquait d'être lu comme 1900."
+      },
+      {
+        "question": "Combien a coûté la préparation au bogue de l'an 2000 dans le monde ?",
+        "answer": "Environ 300 milliards de dollars selon The Conversation ; IDC estimait la dépense mondiale à 320 milliards."
+      },
+      {
+        "question": "Qu'a conclu la commission du Sénat américain sur le bogue de l'an 2000 ?",
+        "answer": "Que le bogue était pratiquement mort et que les quelque 100 milliards de dollars dépensés aux États-Unis étaient justifiés."
+      },
+      {
+        "question": "Quel problème informatique est attendu en 2038 ?",
+        "answer": "Le débordement du compteur Unix, qui compte sur 32 bits le temps écoulé depuis le 1er janvier 1970."
+      }
+    ]
+  },
+  {
+    "slug": "ford-janvier-1914-la-journee-a-cinq-dollars-qui-a-double-le-salaire-des-ouvriers",
+    "title": "Ford, janvier 1914 : la journée à cinq dollars qui a doublé le salaire des ouvriers",
+    "summary": "Le 5 janvier 1914, Ford annonce qu'il double la paie de ses ouvriers, à cinq dollars par jour, et ramène la journée à huit heures. Ce récit s'appuie sur le musée The Henry Ford, sur les archives de l'entreprise Ford et sur une étude de cas de la Kellogg School of Management. Il éclaire les débats actuels sur les salaires, la fidélisation des salariés et le partage de la valeur dans l'entreprise.",
+    "topic": "entreprises",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 5 janvier 1914, Ford annonce une paie de cinq dollars par jour, le double de ce que gagnaient ses ouvriers, versée sous forme de participation aux bénéfices, et une journée réduite de neuf à huit heures.",
+      "Le constructeur faisait face à un fort renouvellement de sa main-d'œuvre : le musée The Henry Ford évoque un taux de rotation de 370 %, l'entreprise Ford indique qu'elle réembauchait jusqu'à 60 % de ses effectifs chaque année.",
+      "Le bonus était soumis à des conditions de mode de vie, contrôlées par un « département sociologique » largement dissous en 1921 ; Henry Ford a ensuite décrit la mesure comme l'une de ses meilleures économies."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine qui ne garde pas ses ouvriers",
+        "text": "Au début des années 1910, Ford a transformé la fabrication de la Model T : selon le musée The Henry Ford, des essais ont fait passer le temps d'assemblage d'une voiture de 12 heures et demie à 93 minutes. Mais le travail à la chaîne est répétitif et les ouvriers partent. Le musée évoque un taux de rotation de la main-d'œuvre de 370 %. L'entreprise Ford, dans ses propres archives, indique qu'elle devait réembaucher jusqu'à 60 % de ses effectifs chaque année. Les deux chiffres ne sont pas calculés de la même façon, mais ils décrivent le même problème : former sans cesse de nouveaux venus."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'annonce du 5 janvier 1914",
+        "text": "Le 5 janvier 1914, Ford annonce que ses ouvriers de l'usine de Highland Park, près de Detroit, toucheront cinq dollars par jour, soit le double de leur paie précédente, versés sous forme de participation aux bénéfices. La journée de travail passe de neuf à huit heures, ce qui permet d'ajouter une troisième équipe de production. Selon l'étude de cas de la Kellogg School of Management, le salaire journalier minimum passe de 2,34 à 5 dollars. Le musée The Henry Ford décrit la répartition : environ 2,30 dollars de salaire de base et un bonus de 2,70 dollars pour qui remplit les conditions fixées par l'entreprise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix mille candidats devant l'usine",
+        "text": "Le lendemain de l'annonce, 10 000 personnes se pressent devant le bureau d'embauche de Highland Park, certaines arrivées dès 3 heures du matin, selon l'étude de cas de Kellogg et les archives de Ford. Face à l'afflux, l'entreprise annonce qu'elle n'embauchera que des personnes installées à Detroit depuis au moins six mois, rapporte le musée The Henry Ford. Selon Ford, le taux d'absentéisme quotidien tombe de 10 % à moins de 1 % en 1916, et le salaire atteint sept dollars par jour avant la Grande Dépression."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bonus sous conditions",
+        "text": "Le musée The Henry Ford souligne que la hausse n'était pas, à proprement parler, une augmentation : c'était un plan de participation aux bénéfices. Pour toucher le bonus, l'ouvrier devait notamment s'abstenir d'alcool, ne pas maltraiter sa famille, ne pas héberger de pensionnaires, tenir son logement propre et épargner régulièrement. Un « département sociologique » de l'entreprise contrôlait ces critères. Il a été largement dissous en 1921."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Générosité ou calcul ?",
+        "text": "Henry Ford a présenté la mesure de deux façons. Il disait vouloir donner du travail à davantage d'hommes, et il a aussi qualifié ce programme de l'une des meilleures mesures d'économie de coûts jamais prises par l'entreprise, rappelle l'étude de cas de Kellogg. C'est tout l'intérêt de cet épisode, encore enseigné en école de gestion : un salaire plus élevé peut réduire les départs, l'absentéisme et les frais de formation. Il rappelle aussi qu'un avantage salarial peut s'accompagner d'un contrôle de la vie privée des salariés, une pratique qui serait aujourd'hui contestée. Cet épisode éclaire les débats actuels sur la fidélisation des salariés et le partage de la valeur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Henry Ford, « Ford's Five-Dollar Day »",
+        "url": "https://www.thehenryford.org/collections/explore/articles/fords-five-dollar-day"
+      },
+      {
+        "label": "Ford Motor Company, archives « TBT : Ford rings in New Year in 1914 with promise of $5 workday »",
+        "url": "https://www.at.ford.com/us/en/home/news-media/news/2024/1/tbt-01-04.html"
+      },
+      {
+        "label": "Kellogg School of Management, étude de cas « Henry Ford's Five-Dollar Day »",
+        "url": "https://www.kellogg.northwestern.edu/faculty/research/detail/2023/henry-fords-five-dollar-day/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a annoncé Ford le 5 janvier 1914 ?",
+        "answer": "Une paie de cinq dollars par jour, le double de la paie précédente, versée en participation aux bénéfices, avec une journée réduite de neuf à huit heures."
+      },
+      {
+        "question": "Quel problème de main-d'œuvre Ford cherchait-il à résoudre en 1914 ?",
+        "answer": "Un très fort renouvellement des ouvriers : l'entreprise réembauchait jusqu'à 60 % de ses effectifs chaque année."
+      },
+      {
+        "question": "À quelles conditions les ouvriers de Ford touchaient-ils le bonus de 1914 ?",
+        "answer": "Ils devaient notamment s'abstenir d'alcool, ne pas maltraiter leur famille, ne pas héberger de pensionnaires, tenir leur logement propre et épargner."
+      },
+      {
+        "question": "Comment Henry Ford a-t-il jugé après coup la journée à cinq dollars ?",
+        "answer": "Comme l'une des meilleures mesures d'économie de coûts jamais prises par l'entreprise."
+      }
+    ]
+  },
+  {
+    "slug": "octobre-1962-treize-jours-de-crise-des-missiles-de-cuba-au-bord-de-la-guerre",
+    "title": "Octobre 1962 : treize jours de crise des missiles de Cuba au bord de la guerre nucléaire",
+    "summary": "Du 16 au 28 octobre 1962, les États-Unis et l'Union soviétique s'affrontent sur des missiles nucléaires soviétiques installés à Cuba, jusqu'à leur retrait annoncé par Nikita Khrouchtchev. Ce récit s'appuie sur le Bureau de l'historien du département d'État américain et sur la revue Prologue des Archives nationales des États-Unis. Il éclaire les débats actuels sur la dissuasion nucléaire et les canaux de communication entre grandes puissances.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 14 octobre 1962, un avion espion américain U-2 photographie à Cuba des installations de missiles soviétiques ; le 22 octobre, John F. Kennedy annonce une « quarantaine » navale de l'île.",
+      "Selon les Archives nationales américaines, l'URSS prévoyait d'y installer deux types de missiles : des R-12 d'une portée de 1 100 miles et des R-14 capables de parcourir 2 500 miles.",
+      "Le 28 octobre, Khrouchtchev annonce le démantèlement des missiles ; les missiles américains Jupiter sont retirés de Turquie en avril 1963 et une ligne directe relie ensuite la Maison-Blanche au Kremlin."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des photos prises à haute altitude",
+        "text": "Le 14 octobre 1962, un avion de reconnaissance américain U-2 prend plusieurs photos de Cuba, présentées à la Maison-Blanche le lendemain, selon le Bureau de l'historien du département d'État. Le 16 octobre au matin, le président John F. Kennedy réunit un comité restreint de conseillers, l'ExComm, après avoir appris que l'U-2 avait photographié des preuves indiscutables, rapporte la revue Prologue des Archives nationales américaines. D'après Prologue, l'URSS prévoyait de déployer des missiles balistiques de moyenne portée R-12, d'une portée de 1 100 miles chacun, et des missiles de portée intermédiaire R-14, capables de parcourir 2 500 miles, avec des charges de 200 kilotonnes à 1 mégatonne."
+      },
+      {
+        "kind": "fait",
+        "heading": "La « quarantaine » plutôt que le blocus",
+        "text": "Le lundi 22 octobre 1962 à 19 heures, heure de la côte est, Kennedy annonce à la télévision une « quarantaine » navale de Cuba. Le mot est choisi avec soin : selon Prologue, parler de blocus serait revenu à décrire un acte de guerre, et le département d'État souligne que le terme distinguait juridiquement la mesure d'un blocus. Le 24 octobre, Khrouchtchev répond que ce « blocus » est un acte d'agression qui pousse l'humanité vers l'abîme d'une guerre mondiale nucléaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le samedi le plus dangereux",
+        "text": "Le 26 octobre au soir, Khrouchtchev adresse un message à Kennedy. Le lendemain, 27 octobre, un second message exige que tout accord inclue le retrait des missiles américains Jupiter installés en Turquie, selon le département d'État. Le même jour, un U-2 américain est abattu au-dessus de Cuba par un missile sol-air soviétique, et son pilote est tué, rapporte Prologue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le dénouement du 28 octobre",
+        "text": "Le 28 octobre au matin, Khrouchtchev déclare publiquement que les missiles soviétiques seront démantelés et retirés de Cuba, annonce diffusée par Radio Moscou. Les États-Unis lèvent leur quarantaine le 20 novembre 1962. Les missiles américains Jupiter sont retirés de Turquie en avril 1963, selon le département d'État, qui précise qu'une liaison directe est ensuite établie entre la Maison-Blanche et le Kremlin, connue en anglais sous le nom de « Hotline », et que les deux pays font leurs premiers pas vers un traité d'interdiction des essais nucléaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La crise de Cuba reste le cas d'école de la dissuasion nucléaire : chaque camp a cherché à faire reculer l'autre sans franchir le seuil de la guerre. Elle a montré le danger d'une crise sans moyen de communication direct, ce que la ligne entre Washington et Moscou devait corriger. Le compromis sur les missiles en Turquie rappelle aussi qu'une sortie de crise passe souvent par des concessions que chacun peut présenter comme une victoire. Ces leçons reviennent dans les débats actuels sur les risques d'escalade entre puissances nucléaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Département d'État des États-Unis, Bureau de l'historien, « The Cuban Missile Crisis, October 1962 »",
+        "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+      },
+      {
+        "label": "Archives nationales des États-Unis, revue Prologue, « The Cuban Missile Crisis » (automne 2012)",
+        "url": "https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Comment les États-Unis ont-ils découvert les missiles soviétiques à Cuba en 1962 ?",
+        "answer": "Grâce aux photos prises le 14 octobre 1962 par un avion de reconnaissance U-2, présentées à la Maison-Blanche le lendemain."
+      },
+      {
+        "question": "Pourquoi Kennedy a-t-il parlé de « quarantaine » et non de blocus de Cuba ?",
+        "answer": "Parce qu'un blocus aurait été un acte de guerre : le mot « quarantaine » distinguait juridiquement la mesure."
+      },
+      {
+        "question": "Comment la crise des missiles de Cuba s'est-elle dénouée ?",
+        "answer": "Le 28 octobre 1962, Khrouchtchev a annoncé le démantèlement et le retrait des missiles soviétiques de Cuba."
+      },
+      {
+        "question": "Quelle contrepartie américaine figurait dans la sortie de crise de Cuba ?",
+        "answer": "Le retrait des missiles américains Jupiter installés en Turquie, effectué en avril 1963."
+      }
+    ]
+  },
+  {
     "slug": "lip-1973-quand-les-ouvriers-horlogers-de-besancon-ont-fabrique-et-vendu-sans",
     "title": "Lip, 1973 : quand les ouvriers horlogers de Besançon ont fabriqué et vendu sans patron",
     "summary": "En 1973, menacés de licenciements massifs, les salariés de l'horloger Lip, à Besançon, occupent leur usine, cachent le stock de montres et le vendent pour se payer. Récit fondé sur la revue La Vie des idées, le centre Cooperism de l'université Columbia, une dépêche AFP reprise par maCommune.info et l'encyclopédie Wikipédia. Il éclaire les fermetures et reprises d'usines d'aujourd'hui, et la question de ce que peuvent les salariés face à elles.",

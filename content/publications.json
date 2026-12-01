@@ -1,5 +1,85 @@
 [
   {
+    "slug": "comment-un-gps-trouve-votre-position-quatre-satellites-et-des-horloges-atomiques",
+    "title": "Comment un GPS trouve votre position : quatre satellites et des horloges atomiques",
+    "summary": "Un récepteur GPS ou Galileo ne calcule pas une position par magie : il mesure le temps mis par des signaux venus de l'espace, à la vitesse de la lumière. D'où le rôle central des horloges atomiques. Article fondé sur les pages explicatives de l'Agence spatiale européenne (ESA), de l'institut américain des normes NIST et du site officiel du GPS, gps.gov.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le récepteur mesure le temps de trajet du signal de chaque satellite et le multiplie par la vitesse de la lumière pour obtenir une distance.",
+      "Il faut au moins quatre satellites : trois pour la latitude, la longitude et l'altitude, un quatrième pour corriger le décalage d'horloge du récepteur.",
+      "Une erreur d'une nanoseconde, soit un milliardième de seconde, correspond à un peu moins de 30 cm, d'où les horloges atomiques à bord des satellites."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Mesurer un temps pour obtenir une distance",
+        "text": "Chaque satellite de navigation émet un signal horodaté. Selon l'Agence spatiale européenne (ESA), ces signaux voyagent à la vitesse de la lumière : en calculant l'écart entre l'heure d'émission inscrite dans le signal et l'heure de réception, le récepteur en déduit la distance parcourue. Il lui suffit de multiplier le temps de trajet par la vitesse de la lumière. Connaissant la position des satellites et sa distance à chacun, l'appareil calcule sa propre position, explique l'institut américain des normes NIST."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi quatre satellites",
+        "text": "L'ESA précise que quatre satellites sont le minimum absolu : trois servent à déterminer la longitude, la latitude et l'altitude, le quatrième à déterminer le décalage de temps. Car le récepteur, un téléphone par exemple, n'a pas d'horloge atomique : ces horloges ne sont pas assez compactes, et il utilise de petits oscillateurs à quartz, comme ceux d'une montre. Le quatrième signal permet de corriger son heure. Le NIST ajoute que davantage de satellites améliore le résultat."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une affaire de nanosecondes",
+        "text": "Dans un article de 2014 consacré à Galileo, l'ESA rappelle qu'une nanoseconde, un milliardième de seconde, représente un peu moins de 30 cm de distance. Chaque satellite embarque donc des horloges atomiques. Le NIST indique que celles des satellites GPS tiennent le temps à trois milliardièmes de seconde près. Pour Galileo, l'heure de référence du système est fixée par des horloges à maser à hydrogène actif installées au centre de chronométrie de Fucino, en Italie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les constellations",
+        "text": "Selon gps.gov, les satellites GPS circulent en orbite moyenne à environ 20 200 km d'altitude et font deux fois le tour de la Terre par jour ; les États-Unis s'engagent à maintenir au moins 24 satellites opérationnels 95 % du temps, une disposition qui permet de voir au moins quatre satellites depuis presque n'importe quel point du globe. Le NIST indique que le GPS compte 31 satellites, dont 27 en service. Les satellites européens Galileo orbitent à 23 222 km, selon l'ESA."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bien plus qu'un outil pour se repérer",
+        "text": "Parce que ces systèmes diffusent une heure extrêmement précise, ils servent aussi d'horloge commune. L'ESA souligne leur rôle pour synchroniser les réseaux bancaires, électriques et de données, et le NIST note que des opérateurs financiers les utilisent pour horodater leurs transactions. Une panne ou un brouillage touche donc bien plus que la navigation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA, How satellite navigation works",
+        "url": "https://www.esa.int/Applications/Satellite_navigation/How_satellite_navigation_works"
+      },
+      {
+        "label": "ESA, Galileo: it's all about the time (2014)",
+        "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo_it_s_all_about_the_time"
+      },
+      {
+        "label": "gps.gov, Space Segment",
+        "url": "https://www.gps.gov/node/198"
+      },
+      {
+        "label": "NIST, How do you measure your location using GPS?",
+        "url": "https://www.nist.gov/node/1875741"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment un récepteur GPS calcule-t-il sa distance à un satellite ?",
+        "answer": "Il mesure le temps de trajet du signal et le multiplie par la vitesse de la lumière."
+      },
+      {
+        "question": "Pourquoi faut-il au moins quatre satellites pour se positionner ?",
+        "answer": "Trois donnent la latitude, la longitude et l'altitude ; le quatrième corrige le décalage d'horloge du récepteur."
+      },
+      {
+        "question": "Quelle distance représente une erreur d'une nanoseconde en navigation par satellite ?",
+        "answer": "Un peu moins de 30 cm, une nanoseconde étant un milliardième de seconde."
+      },
+      {
+        "question": "À quelle altitude circulent les satellites GPS ?",
+        "answer": "À environ 20 200 km, en orbite moyenne, en faisant deux fois le tour de la Terre par jour."
+      }
+    ]
+  },
+  {
     "slug": "metaux-critiques-pourquoi-la-transformation-compte-autant-que-l-extraction",
     "title": "Métaux critiques : pourquoi la transformation compte autant que l'extraction",
     "summary": "Extraire un minerai ne suffit pas : il faut ensuite le raffiner en un produit assez pur pour l'industrie. Or cette étape est encore plus concentrée que la mine. Article fondé sur les Perspectives mondiales des minerais critiques de l'Agence internationale de l'énergie (éditions 2025 et 2026) et sur la présentation du règlement européen sur les matières premières critiques par la Commission européenne.",

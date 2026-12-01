@@ -1,5 +1,701 @@
 [
   {
+    "slug": "neodyme-fer-bore-1982-l-aimant-ne-d-une-penurie-de-cobalt-qui-fait-tourner-l",
+    "title": "Néodyme-fer-bore, 1982 : l'aimant né d'une pénurie de cobalt qui fait tourner l'électrique",
+    "summary": "Au début de 1982, deux chercheurs, Masato Sagawa au Japon et John Croat chez General Motors aux États-Unis, découvrent chacun de leur côté l'aimant néodyme-fer-bore, présenté à Pittsburgh en novembre 1983. Ce récit s'appuie sur l'IEEE (revue Spectrum et wiki d'histoire ETHW) et sur le gouvernement japonais. Il éclaire l'actualité des terres rares : cet aimant, devenu presque universel, dépend du néodyme dont la Chine domine le marché.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À la fin des années 1970, la guerre au Zaïre, grand fournisseur de cobalt, fait monter le prix du métal vers 45 dollars le kilo et freine les recherches sur l'aimant samarium-cobalt, puissant mais cher.",
+      "Masato Sagawa, chez Sumitomo Special Metals, et John Croat, aux laboratoires de recherche de General Motors, découvrent l'alliage néodyme-fer-bore au début de 1982 et présentent leurs travaux à Pittsburgh en novembre 1983.",
+      "Selon IEEE Spectrum, environ 95 % des aimants permanents sont aujourd'hui en néodyme-fer-bore : moteurs de voitures électriques, éoliennes, IRM et disques durs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une crise du cobalt",
+        "text": "Dans les années 1970, l'aimant le plus puissant est le samarium-cobalt, fort et fiable mais cher, rappelle IEEE Spectrum. John Croat y raconte comment la guerre au Zaïre, l'actuelle République démocratique du Congo et grand fournisseur de cobalt, a fait monter le prix du métal vers 45 dollars le kilo, ce qui a mis fin aux recherches de General Motors sur le samarium-cobalt. Le wiki d'histoire de l'IEEE (ETHW) parle d'une « crise du cobalt » que la découverte a permis de surmonter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux inventeurs, deux procédés",
+        "text": "Masato Sagawa entre chez Fujitsu en 1972 pour améliorer l'aimant samarium-cobalt, selon IEEE Spectrum. Après avoir rejoint Sumitomo Special Metals, il met au point l'aimant néodyme-fer-bore en 1982, indique le gouvernement japonais. Il obtient la force de l'aimant par frittage, avec un excès de néodyme. Aux laboratoires de recherche de General Motors, John Croat emprunte une autre voie : la solidification rapide du métal fondu. Les deux découvrent l'alliage au début de 1982, note ETHW, et présentent leurs résultats à la même conférence de Pittsburgh en novembre 1983, selon IEEE Spectrum. General Motors obtient les brevets en Amérique du Nord, Sumitomo au Japon et en Europe, avant un accord de licences croisées."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'aimant du monde moderne",
+        "text": "Selon IEEE Spectrum, environ 95 % des aimants permanents sont aujourd'hui en néodyme-fer-bore, et la plupart des moteurs de véhicules électriques utilisent sa version frittée. Il équipe aussi des générateurs d'éoliennes et des appareils d'IRM, et a permis de miniaturiser les disques durs. Le gouvernement japonais cite également les ordinateurs personnels et les climatiseurs. Sagawa a reçu le Queen Elizabeth Prize for Engineering en février 2022, et les deux inventeurs ont partagé la même année une médaille de l'IEEE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un paradoxe de dépendance",
+        "text": "Né pour échapper à la dépendance au cobalt congolais, l'aimant néodyme-fer-bore a créé une autre dépendance, aux terres rares, dont IEEE Spectrum souligne la forte part chinoise du marché. Cette histoire éclaire pourquoi les restrictions à l'exportation de terres rares et d'aimants, comme les suspensions d'exportations de cobalt, pèsent aujourd'hui autant sur l'industrie automobile et l'éolien : une innovation qui résout une pénurie peut en déplacer le risque vers un autre métal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE Spectrum, « The Magnet That Made the Modern World »",
+        "url": "https://spectrum.ieee.org/the-men-who-made-the-magnet-that-made-the-modern-world"
+      },
+      {
+        "label": "Gouvernement du Japon, Kizuna, « Magnet innovation »",
+        "url": "https://www.japan.go.jp/kizuna/2022/04/magnet_innovation.html"
+      },
+      {
+        "label": "Engineering and Technology History Wiki (IEEE), « John J. Croat »",
+        "url": "https://ethw.org/John_J._Croat"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel aimant l'aimant néodyme-fer-bore a-t-il supplanté ?",
+        "answer": "L'aimant samarium-cobalt, fort et fiable mais cher, dont le développement a été freiné par la flambée du prix du cobalt."
+      },
+      {
+        "question": "Qui a inventé l'aimant néodyme-fer-bore ?",
+        "answer": "Deux chercheurs, chacun de son côté au début de 1982 : Masato Sagawa chez Sumitomo Special Metals et John Croat chez General Motors."
+      },
+      {
+        "question": "Quelle part des aimants permanents est aujourd'hui en néodyme-fer-bore, selon IEEE Spectrum ?",
+        "answer": "Environ 95 %, notamment dans les moteurs de voitures électriques, les éoliennes, les IRM et les disques durs."
+      },
+      {
+        "question": "Quel événement a fait flamber le prix du cobalt à la fin des années 1970 ?",
+        "answer": "La guerre au Zaïre, l'actuelle République démocratique du Congo, grand fournisseur de cobalt : le prix est monté vers 45 dollars le kilo."
+      }
+    ]
+  },
+  {
+    "slug": "fukushima-11-mars-2011-la-vague-qui-a-prive-trois-reacteurs-de-refroidissement",
+    "title": "Fukushima, 11 mars 2011 : la vague qui a privé trois réacteurs de refroidissement",
+    "summary": "Le 11 mars 2011, un séisme de magnitude 9,0 puis un tsunami privent la centrale japonaise de Fukushima Daiichi de son alimentation électrique : les cœurs de trois réacteurs fondent en grande partie. Ce récit s'appuie sur l'Agence internationale de l'énergie atomique (AIEA) et sur la World Nuclear Association, organisation de l'industrie nucléaire. Il éclaire les débats actuels sur la sûreté et la relance du nucléaire, car l'accident a conduit à des tests de résistance en Europe et à un plan d'action mondial.",
+    "topic": "energie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le séisme de magnitude 9,0 survient à 14 h 46, heure locale, le vendredi 11 mars 2011 ; à terre, les vagues du tsunami atteignent environ 15 mètres à Fukushima Daiichi, bien au-delà de la hauteur prise en compte à la conception.",
+      "À partir de 15 h 42, la centrale perd toute alimentation électrique : 12 des 13 générateurs de secours sont hors service, et les cœurs des réacteurs 1, 2 et 3 fondent en grande partie dans les trois premiers jours.",
+      "L'accident est classé au niveau 7, « accident majeur », de l'échelle INES ; plus de 100 000 personnes sont évacuées et aucun décès n'est attribué aux radiations, selon la World Nuclear Association."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un séisme, puis une vague",
+        "text": "Le vendredi 11 mars 2011 à 14 h 46, heure locale, un séisme de magnitude 9,0 frappe le nord-est du Japon, rapportent l'AIEA et la World Nuclear Association (WNA). Le tsunami qui suit produit des vagues de plus de 10 mètres, selon l'AIEA. À Fukushima Daiichi, les vagues atteignent environ 15 mètres à terre, d'après la WNA. La hauteur de référence retenue à la construction était de 3,1 mètres, fondée sur le tsunami chilien de 1960, relevée à 5,7 mètres en 2002 puis 6,1 mètres en 2009 ; l'exploitant Tepco avait pourtant calculé en 2008 qu'une vague de 15,7 mètres était possible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus d'électricité, plus de refroidissement",
+        "text": "À partir de 15 h 42, le site est privé de toute alimentation électrique : l'eau a mis hors service 12 des 13 générateurs de secours et les échangeurs qui évacuaient la chaleur vers la mer, explique la WNA. Les réacteurs 1 à 3 perdent leur refroidissement. Le combustible du réacteur 1 commence à fondre environ quatre heures après l'arrêt, ceux des réacteurs 2 et 3 un ou deux jours plus tard. Des explosions d'hydrogène détruisent ensuite le haut des bâtiments : réacteur 1 le 12 mars à 15 h 36, réacteur 3 le 14 mars à 11 h, réacteur 4 le 15 mars vers 6 h, alimenté par de l'hydrogène venu du réacteur 3 par des conduits communs. Le réacteur 4, en maintenance, n'avait pas de combustible dans sa cuve."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un accident de niveau 7",
+        "text": "L'accident est classé au niveau 7, « accident majeur », de l'échelle internationale INES, indique l'AIEA. Selon la WNA, plus de 100 000 personnes ont été évacuées de leur domicile par précaution. La même organisation indique qu'aucun décès ni cas de mal des rayons n'est dû à l'accident nucléaire, mais elle recense 2 313 décès liés à la catastrophe parmi les évacués de la préfecture de Fukushima, en plus d'environ 19 500 morts causés par le séisme et le tsunami."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que Fukushima a changé",
+        "text": "L'AIEA rappelle qu'un plan d'action sur la sûreté nucléaire a été élaboré dès septembre 2011 et approuvé par ses États membres, et cite les tests de résistance européens parmi les initiatives qui ont renforcé la sûreté. La leçon principale porte sur les agressions externes et la perte d'électricité : une centrale doit pouvoir être refroidie même quand tout le site est inondé. Les estimations des rejets radioactifs ont varié selon les organismes et les dates, ce qui montre la difficulté de mesurer un accident en cours. Quinze ans plus tard, chaque projet de nouveau réacteur ou de prolongation est examiné à l'aune de ces leçons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIEA, « Fukushima Daiichi Nuclear Accident »",
+        "url": "https://www.iaea.org/topics/response/fukushima-daiichi-nuclear-accident"
+      },
+      {
+        "label": "World Nuclear Association, « Fukushima Daiichi Accident »",
+        "url": "https://world-nuclear.org/focus/fukushima-daiichi-accident/nuclear-radiation-and-health-effects.aspx"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi les réacteurs de Fukushima Daiichi ont-ils perdu leur refroidissement en mars 2011 ?",
+        "answer": "Le tsunami a inondé le site et mis hors service 12 des 13 générateurs de secours : la centrale a perdu toute alimentation électrique à partir de 15 h 42."
+      },
+      {
+        "question": "Quel niveau de l'échelle INES a été attribué à l'accident de Fukushima ?",
+        "answer": "Le niveau 7, « accident majeur », le plus élevé de l'échelle internationale INES."
+      },
+      {
+        "question": "Quelle hauteur de tsunami avait été retenue à la construction de Fukushima Daiichi ?",
+        "answer": "3,1 mètres, fondés sur le tsunami chilien de 1960, relevés ensuite à 5,7 m puis 6,1 m ; les vagues ont atteint environ 15 m à terre."
+      },
+      {
+        "question": "Combien de réacteurs de Fukushima Daiichi ont subi une fusion du cœur ?",
+        "answer": "Trois : les cœurs des réacteurs 1, 2 et 3 ont fondu en grande partie dans les trois premiers jours."
+      }
+    ]
+  },
+  {
+    "slug": "minitel-1978-2012-l-ascension-et-l-extinction-du-reseau-telematique-francais",
+    "title": "Minitel, 1978-2012 : l'ascension et l'extinction du réseau télématique français",
+    "summary": "Né d'un rapport commandé par Valéry Giscard d'Estaing à Simon Nora et Alain Minc, testé à Vélizy à partir de 1981, le Minitel a équipé des millions de foyers avant de s'éteindre le 30 juin 2012. Ce récit s'appuie sur une chronologie de la télématique publiée par l'université Bordeaux Montaigne, sur Futura Sciences, la Long Now Foundation et Ozap. Il éclaire l'actualité des réseaux que l'on éteint, comme la 3G aujourd'hui.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le rapport Nora-Minc est commandé le 20 décembre 1976 ; un conseil interministériel fait de la télématique un « grand enjeu national » le 6 décembre 1978, et l'expérience de Vélizy est inaugurée le 9 juillet 1981.",
+      "Le réseau Télétel s'ouvre à l'échelle nationale à partir de 1982-1983, avec des Minitel loués 70 francs par mois ; en 1985, l'annuaire électronique rend joignables 23 millions d'abonnés.",
+      "Concurrencé par Internet, gratuit et ouvert, le Minitel décline dans les années 2000 et s'éteint le 30 juin 2012, alors qu'il compte encore environ un million d'utilisateurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "D'un rapport à une expérience",
+        "text": "Le 20 décembre 1976, le président Valéry Giscard d'Estaing commande à Simon Nora et Alain Minc un rapport sur l'informatisation de la société, rappelle la chronologie de l'université Bordeaux Montaigne. Futura Sciences indique qu'il est remis en février 1978, la chronologie situant au 20 janvier 1978 la naissance du mot « télématique » à son propos. Le 6 décembre 1978, un conseil interministériel restreint fait de la télématique un « grand enjeu national ». À Vélizy, près de Paris, les premiers tests techniques ont lieu en janvier 1981, les premiers services sont essayés par 100 utilisateurs en mars, et le ministre Louis Mexandeau inaugure l'expérience le 9 juillet 1981."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un terminal dans des millions de foyers",
+        "text": "Le 28 mai 1982, la Direction générale des télécommunications annonce un réseau Télétel national ouvert en octobre, avec des terminaux loués 70 francs par mois, selon la même chronologie. Le parc installé passe de 11 000 terminaux fin 1982 à 530 000 fin 1984. Le 7 mai 1985, la base nationale de l'annuaire électronique rend joignables les 23 millions d'abonnés en composant le 11. La Long Now Foundation cite la BBC pour 1997 : neuf millions de terminaux dans les foyers et 26 000 services. Futura Sciences évoque un pic de treize millions d'utilisateurs en 2002 et, selon France Télécom, un marché qui a atteint un milliard d'euros par an à la fin des années 1990, avant de tomber à 30 millions."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'extinction du 30 juin 2012",
+        "text": "Prévu le 30 septembre 2011, l'arrêt est repoussé de neuf mois, indique Futura Sciences. Le Minitel s'éteint le samedi 30 juin 2012, confirment Ozap et la Long Now Foundation. Deux jours avant, il restait environ un million d'utilisateurs, dont environ 600 000 connectés par un terminal Minitel, selon Ozap."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Internet l'a emporté",
+        "text": "Ozap explique que l'accès illimité et gratuit, hors abonnement, à des services du monde entier a fait fuir les utilisateurs dans les années 2000. La Long Now Foundation oppose un Internet ouvert à un Minitel très réglementé et centralisé sous France Télécom, devenu obsolète et coûteux à entretenir. L'histoire du Minitel rappelle qu'éteindre un réseau prend des années et laisse derrière lui des usagers, souvent âgés, encore dépendants de l'ancienne technologie : une question qui se pose de nouveau avec l'arrêt des réseaux mobiles anciens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université Bordeaux Montaigne, « Chronologie de la télématique en France »",
+        "url": "https://resendem.u-bordeaux-montaigne.fr/IMG/pdf/Chronologie_telematique_France.pdf"
+      },
+      {
+        "label": "Futura Sciences, « En sursis, le Minitel survivra jusqu'au 30 juin 2012 »",
+        "url": "https://www.futura-sciences.com/tech/actualites/internet-sursis-minitel-survivra-jusquau-30-juin-2012-31555/"
+      },
+      {
+        "label": "Long Now Foundation, « Minitel Signs Off For Good »",
+        "url": "https://longnow.org/ideas/minitel-signs-off-for-good"
+      },
+      {
+        "label": "Ozap, « France Télécom débranche le Minitel »",
+        "url": "https://www.ozap.com/actu/le-minitel-s-eteint-le-30-juin/441666"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "De quel rapport est née la télématique française qui a conduit au Minitel ?",
+        "answer": "Du rapport commandé le 20 décembre 1976 par Valéry Giscard d'Estaing à Simon Nora et Alain Minc sur l'informatisation de la société."
+      },
+      {
+        "question": "Où le Minitel a-t-il été expérimenté avant son lancement national ?",
+        "answer": "À Vélizy, près de Paris : premiers services testés par 100 utilisateurs en mars 1981, inauguration le 9 juillet 1981."
+      },
+      {
+        "question": "Quand le Minitel s'est-il définitivement éteint ?",
+        "answer": "Le samedi 30 juin 2012, après un report de neuf mois de l'arrêt prévu en septembre 2011."
+      },
+      {
+        "question": "Pourquoi le Minitel a-t-il perdu face à Internet ?",
+        "answer": "Internet offrait un accès illimité et gratuit, hors abonnement, à des services mondiaux, alors que le Minitel était centralisé et devenu coûteux à entretenir."
+      }
+    ]
+  },
+  {
+    "slug": "nokia-3-septembre-2013-le-geant-du-mobile-vend-ses-telephones-a-microsoft",
+    "title": "Nokia, 3 septembre 2013 : le géant du mobile vend ses téléphones à Microsoft",
+    "summary": "Le 3 septembre 2013, Microsoft annonce le rachat de l'activité téléphones de Nokia pour 5,44 milliards d'euros, licence de brevets comprise, avec environ 32 000 salariés. Ce récit s'appuie sur le communiqué de Microsoft et sur les sites spécialisés GSMArena et The Register. Il éclaire une question toujours actuelle pour les entreprises : comment un leader se réinvente quand son marché bascule, en vendant son activité historique pour garder les réseaux, la cartographie et les brevets.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Microsoft paie 3,79 milliards d'euros pour l'activité Appareils et services de Nokia et 1,65 milliard pour une licence de dix ans sur ses brevets, soit 5,44 milliards d'euros en numéraire.",
+      "Environ 32 000 salariés doivent passer chez Microsoft, dont 4 700 en Finlande et 18 300 dans la fabrication et l'assemblage ; le directeur général Stephen Elop doit rejoindre Microsoft.",
+      "Nokia conserve son réseau d'infrastructures NSN, sa cartographie HERE, ses technologies avancées, ses brevets et la marque Nokia, dont Microsoft obtient une licence d'usage."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une annonce à 5,44 milliards d'euros",
+        "text": "Le 3 septembre 2013, Microsoft annonce le rachat de l'activité Appareils et services de Nokia pour 3,79 milliards d'euros, et une licence sur les brevets de Nokia pour 1,65 milliard, soit 5,44 milliards d'euros payés en numéraire, selon son communiqué, repris par GSMArena et The Register. Microsoft précise que la somme proviendra de ses liquidités détenues hors des États-Unis. La licence de brevets dure dix ans et n'est pas exclusive, précise GSMArena. La clôture est alors attendue au premier trimestre 2014, sous réserve de l'accord des actionnaires et des autorités."
+      },
+      {
+        "kind": "fait",
+        "heading": "32 000 salariés et un dirigeant",
+        "text": "Environ 32 000 personnes doivent rejoindre Microsoft à la clôture, dont 4 700 en Finlande et 18 300 directement employées à la fabrication, à l'assemblage et au conditionnement dans le monde, indique Microsoft. Stephen Elop quitte son poste de directeur général de Nokia pour diriger l'activité Appareils et services, et doit rejoindre Microsoft à la clôture ; Risto Siilasmaa devient directeur général par intérim de Nokia. Selon The Register, un courriel du patron de Microsoft, Steve Ballmer, annonce qu'Elop dirigera une équipe Appareils élargie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que Nokia garde",
+        "text": "Nokia conserve son portefeuille de brevets et la marque Nokia, dont Microsoft obtient une licence d'usage pour les téléphones, tout en acquérant la marque Asha, selon Microsoft. Le communiqué de Nokia cité par The Register présente trois activités conservées : les réseaux NSN, la cartographie HERE et les technologies avancées. Microsoft devient aussi licencié de la plateforme HERE pour quatre ans, et accorde à Nokia un financement de 1,5 milliard d'euros en obligations convertibles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Se réinventer en vendant son cœur historique",
+        "text": "L'opération illustre un choix rare : céder l'activité qui a fait la renommée d'une entreprise pour se recentrer sur d'autres métiers. Pour Microsoft, il s'agissait de contrôler à la fois le logiciel et l'appareil, comme ses concurrents ; pour Nokia, de miser sur les réseaux et les brevets. The Register anticipait déjà des suppressions de postes dans les fonctions support. Les sources consultées datent de l'annonce : elles ne permettent pas, à elles seules, de juger du résultat de l'opération pour l'une ou l'autre entreprise."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft, « Microsoft to acquire Nokia's devices & services business, license Nokia's patents and mapping services », 3 septembre 2013",
+        "url": "https://news.microsoft.com/source/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/"
+      },
+      {
+        "label": "GSMArena, « Microsoft officially acquires Nokia's devices & services units »",
+        "url": "https://www.gsmarena.com/microsoft_officially_acquires_nokia_devices___services_units-news-6705.php"
+      },
+      {
+        "label": "The Register, « Microsoft buys Nokia's mobile business »",
+        "url": "https://www.theregister.com/2013/09/03/microsoft_buys_nokia/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien Microsoft a-t-il annoncé payer en 2013 pour l'activité téléphones de Nokia et ses brevets ?",
+        "answer": "5,44 milliards d'euros en numéraire : 3,79 milliards pour l'activité Appareils et services et 1,65 milliard pour une licence de brevets de dix ans."
+      },
+      {
+        "question": "Combien de salariés de Nokia devaient passer chez Microsoft lors du rachat de 2013 ?",
+        "answer": "Environ 32 000, dont 4 700 en Finlande et 18 300 dans la fabrication et l'assemblage."
+      },
+      {
+        "question": "Quelles activités Nokia a-t-il conservées après la vente de ses téléphones à Microsoft ?",
+        "answer": "Les réseaux NSN, la cartographie HERE, les technologies avancées, ainsi que ses brevets et la marque Nokia."
+      }
+    ]
+  },
+  {
+    "slug": "kimberley-2000-comment-l-afrique-australe-a-voulu-tarir-les-diamants-de-la",
+    "title": "Kimberley, 2000 : comment l'Afrique australe a voulu tarir les « diamants de la guerre »",
+    "summary": "En mai 2000, les pays producteurs de diamants d'Afrique australe se réunissent à Kimberley, en Afrique du Sud, pour empêcher les rebelles de financer leurs guerres avec des pierres brutes. Récit fondé sur un communiqué de l'Assemblée générale des Nations unies, une fiche du Service européen pour l'action extérieure, The New Humanitarian et Wikipédia. Le système de certification entré en vigueur en 2003 est salué pour ses résultats, mais critiqué pour sa définition étroite. Il éclaire les débats actuels sur les minerais qui alimentent les conflits.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lancé en 2000 par les pays producteurs d'Afrique australe, le processus de Kimberley vise les diamants bruts utilisés par des rebelles pour financer des guerres contre des gouvernements légitimes.",
+      "Le système de certification, adopté à Interlaken le 5 novembre 2002, est appliqué depuis le 1er janvier 2003 ; selon le SEAE, il couvre plus de 99 % de la production mondiale de diamants bruts.",
+      "La part identifiable des diamants de la guerre serait passée de 15 % en 2003 à moins de 1 %, mais l'ONG Global Witness a quitté le processus en 2011, le jugeant inefficace."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des pierres qui financent des guerres",
+        "text": "Le processus de Kimberley est lancé en 2000 par les pays producteurs de diamants d'Afrique australe pour enrayer le commerce des diamants bruts utilisés par des forces rebelles, rappellent les Nations unies et The New Humanitarian. Selon Wikipédia, il fait suite au rapport Fowler de mars 2000 et à une réunion tenue en mai 2000 à Kimberley, en Afrique du Sud. La définition retenue, reprise par le Service européen pour l'action extérieure (SEAE), vise les diamants bruts utilisés par des mouvements rebelles ou leurs alliés pour financer des conflits visant à renverser des gouvernements légitimes. En décembre 2000, l'Assemblée générale de l'ONU adopte la résolution 55/56 pour soutenir la démarche."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un certificat pour chaque lot",
+        "text": "Le système de certification est adopté lors d'une réunion ministérielle à Interlaken, en Suisse, le 5 novembre 2002, et s'applique depuis le 1er janvier 2003, indiquent les Nations unies. L'Union européenne adopte dès le 20 décembre 2002 un règlement qui organise la certification et les contrôles à l'importation et à l'exportation, selon le SEAE ; elle compte comme un seul participant. Le SEAE dénombre 54 participants représentant 81 pays et plus de 99 % de la production et du commerce mondiaux de diamants bruts ; Wikipédia en recense 59, représentant 85 pays, au 1er janvier 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des résultats et des critiques",
+        "text": "Selon le SEAE, la part identifiable des diamants de la guerre est passée de 15 % en 2003 à moins de 1 %. En 2003, des délégations citées par l'ONU évoquaient jusqu'à 20 % du commerce mondial à une époque. Les critiques restent fortes : l'ONG Global Witness quitte le processus le 5 décembre 2011, estimant qu'il ne traite pas efficacement le non-respect des règles, la contrebande, le blanchiment et les atteintes aux droits humains, rapporte Wikipédia. La recommandation faite en 2010 d'autoriser le Zimbabwe à vendre comme « sans conflit » les diamants de Marange est contestée, et Human Rights Watch juge le processus trop étroit. La Centrafrique est suspendue de 2013 à 2015."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit compte aujourd'hui",
+        "text": "Le processus de Kimberley a été l'un des premiers mécanismes de traçabilité d'une matière première liée aux conflits. Sa définition, limitée aux rebelles, laisse de côté les violences commises par des États ou les fraudes comme la sous-facturation, ce qui nourrit les critiques. Le débat reste d'actualité pour l'or, l'étain ou le coltan extraits dans des régions en guerre, comme l'est de la République démocratique du Congo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies, communiqué de presse GA/10132 de l'Assemblée générale, 2003",
+        "url": "https://press.un.org/en/2003/ga10132.doc.htm"
+      },
+      {
+        "label": "Service européen pour l'action extérieure (SEAE), fiche sur le processus de Kimberley",
+        "url": "https://eeas.europa.eu/sites/eeas/files/factsheet_final.pdf_kimberly_process.pdf"
+      },
+      {
+        "label": "The New Humanitarian (ex-IRIN), « UN welcomes diamond certification plan »",
+        "url": "https://www.thenewhumanitarian.org/node/211327"
+      },
+      {
+        "label": "Wikipédia (en anglais), « Kimberley Process Certification Scheme »",
+        "url": "https://en.wikipedia.org/wiki/Kimberley_Process_Certification_Scheme"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que sont les « diamants de la guerre » selon le processus de Kimberley ?",
+        "answer": "Des diamants bruts utilisés par des mouvements rebelles ou leurs alliés pour financer des conflits visant à renverser des gouvernements légitimes."
+      },
+      {
+        "question": "Depuis quand le système de certification de Kimberley s'applique-t-il ?",
+        "answer": "Depuis le 1er janvier 2003, après son adoption à Interlaken, en Suisse, le 5 novembre 2002."
+      },
+      {
+        "question": "Quelle part de la production mondiale de diamants bruts le processus de Kimberley couvre-t-il ?",
+        "answer": "Plus de 99 % de la production et du commerce mondiaux de diamants bruts, selon le Service européen pour l'action extérieure."
+      },
+      {
+        "question": "Pourquoi l'ONG Global Witness a-t-elle quitté le processus de Kimberley en 2011 ?",
+        "answer": "Elle estimait qu'il ne traitait pas efficacement le non-respect des règles, la contrebande, le blanchiment et les atteintes aux droits humains."
+      }
+    ]
+  },
+  {
+    "slug": "le-cap-3-decembre-1967-christiaan-barnard-reussit-la-premiere-greffe-de-c-ur",
+    "title": "Le Cap, 3 décembre 1967 : Christiaan Barnard réussit la première greffe de cœur humain",
+    "summary": "Dans la nuit du 2 au 3 décembre 1967, à l'hôpital Groote Schuur du Cap, le chirurgien sud-africain Christiaan Barnard transplante le cœur d'une jeune femme morte dans un accident à un homme de 53 ans. Récit fondé sur la division de chirurgie cardiothoracique de l'université du Cap, un article historique de David K. C. Cooper publié dans Global Cardiology Science & Practice et History.com. Il éclaire les débats actuels sur le don d'organes, la mort cérébrale et le rejet des greffes.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 3 décembre 1967, à l'hôpital Groote Schuur du Cap, Christiaan Barnard greffe à Louis Washkansky, 53 ans, le cœur de Denise Darvall, 25 ans, déclarée en mort cérébrale.",
+      "Washkansky meurt 18 jours plus tard d'une pneumonie ; l'autopsie ne montre pas de rejet, mais l'infection survient après un renforcement du traitement antirejet.",
+      "Le deuxième patient, Philip Blaiberg, vit près de 19 mois ; l'arrivée de la ciclosporine permet ensuite de mieux maîtriser le rejet, selon l'article de David K. C. Cooper."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un donneur, un receveur",
+        "text": "Louis Washkansky, homme d'affaires de Sea Point âgé de 53 ans, a un cœur presque entièrement détruit par des infarctus, rappelle l'université du Cap. L'article de David K. C. Cooper précise qu'il est diabétique et alité, en insuffisance cardiaque sévère. Denise Darvall, 25 ans, et sa mère sont renversées par une voiture devant une boulangerie d'Observatory. Sa mère meurt sur le coup ; Denise est conduite à l'hôpital Groote Schuur, puis déclarée en mort cérébrale. Son père, Edward Darvall, accepte le don de son cœur et de ses reins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq heures d'opération",
+        "text": "L'opération commence peu après minuit. Selon Cooper, la loi sud-africaine de l'époque laissait au médecin le soin de déclarer la mort, mais Barnard attend malgré tout l'arrêt du cœur de la donneuse : il débranche le respirateur et patiente environ six minutes, jusqu'à ce que l'électrocardiogramme ne montre plus d'activité efficace. Juste avant 6 heures, le dimanche 3 décembre, le nouveau cœur est relancé par un choc électrique, indique l'université du Cap. D'une incision à la fermeture, l'intervention a duré près de cinq heures, écrit Cooper. La technique opératoire avait été mise au point par Norman Shumway et son équipe à l'université Stanford ; History.com rappelle que Shumway avait réalisé en 1958 une greffe de cœur réussie chez le chien."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix-huit jours, puis dix-neuf mois",
+        "text": "Washkansky reçoit des médicaments contre le rejet. Il meurt 18 jours après la greffe, le 21 décembre, d'une pneumonie ; selon History.com, le cœur a fonctionné normalement jusqu'au bout. L'autopsie ne trouve pas de signe de rejet, mais Cooper note que la pneumonie est apparue après un renforcement de l'immunosuppression. Pour le deuxième patient, Philip Blaiberg, un donneur devient disponible le 2 janvier 1968 ; il quitte l'hôpital au 74e jour et vit près de 19 mois, avant de mourir d'une athérosclérose du greffon, forme de rejet chronique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le rejet, obstacle durable",
+        "text": "Selon Cooper, l'équipe du Cap essaie en 1975 une greffe dite hétérotopique, où le cœur du donneur est ajouté à celui du malade. L'arrivée de la ciclosporine, un immunosuppresseur qui réduit le rejet, permet ensuite de revenir le plus souvent à la greffe classique. History.com note qu'à la fin des années 1970, de nombreux patients de Barnard vivaient jusqu'à cinq ans, et que trouver des donneurs reste très difficile. C'est pourquoi ce récit éclaire l'actualité : la pénurie de greffons, la définition de la mort cérébrale et le contrôle du rejet restent au cœur des débats sur le don d'organes."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que les sources ne tranchent pas",
+        "text": "Les sources consultées ne donnent pas la taille exacte de l'équipe ni des chiffres actuels de greffes cardiaques ; l'orthographe du nom du patient varie aussi dans l'article de Cooper. Ce récit s'en tient donc aux faits que les trois sources établissent de façon concordante : la date, l'âge des deux personnes et la survie de 18 jours."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université du Cap, division de chirurgie cardiothoracique Chris Barnard, « First human heart transplant »",
+        "url": "https://health.uct.ac.za/node/127576"
+      },
+      {
+        "label": "David K. C. Cooper, Global Cardiology Science & Practice, 2018 (PubMed Central)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6062759"
+      },
+      {
+        "label": "History.com, « First human heart transplant »",
+        "url": "https://www.history.com/this-day-in-history/december-3/first-human-heart-transplant"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui a réalisé la première greffe de cœur humain, et où ?",
+        "answer": "Le chirurgien sud-africain Christiaan Barnard, à l'hôpital Groote Schuur du Cap, le 3 décembre 1967."
+      },
+      {
+        "question": "Combien de temps Louis Washkansky a-t-il survécu après sa greffe de cœur ?",
+        "answer": "18 jours ; il est mort d'une pneumonie, et l'autopsie n'a pas montré de rejet du greffon."
+      },
+      {
+        "question": "Qui avait mis au point la technique opératoire de la greffe de cœur ?",
+        "answer": "Norman Shumway et son équipe de l'université Stanford, qui avaient réussi une greffe de cœur chez le chien en 1958."
+      },
+      {
+        "question": "Quel médicament a permis de mieux maîtriser le rejet des greffes cardiaques ?",
+        "answer": "La ciclosporine, un immunosuppresseur qui réduit le rejet du greffon."
+      }
+    ]
+  },
+  {
+    "slug": "decembre-1991-trois-dirigeants-signent-dans-une-foret-la-fin-de-l-union",
+    "title": "Décembre 1991 : trois dirigeants signent dans une forêt la fin de l'Union soviétique",
+    "summary": "Le 8 décembre 1991, les dirigeants de la Russie, de l'Ukraine et de la Biélorussie constatent que l'URSS n'existe plus et créent la Communauté des États indépendants ; treize jours plus tard, onze républiques confirment à Alma-Ata. Récit fondé sur la bibliothèque présidentielle Boris-Eltsine, Radio Free Europe/Radio Liberty, l'Encyclopedia of Russian History et le texte de la déclaration d'Alma-Ata publié par World History Commons. Il éclaire les relations actuelles entre la Russie, l'Ukraine et leurs voisins.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 8 décembre 1991, à Viskouli, en Biélorussie, Boris Eltsine, Leonid Kravtchouk et Stanislaw Chouchkievitch déclarent que l'URSS n'existe plus comme sujet du droit international et réalité géopolitique.",
+      "Le même texte crée la Communauté des États indépendants (CEI) ; le 21 décembre, à Alma-Ata, onze anciennes républiques soviétiques la rejoignent, sans les pays baltes ni la Géorgie.",
+      "La déclaration d'Alma-Ata prévoit de conserver un contrôle unique des armes nucléaires ; le 25 décembre, le drapeau soviétique est retiré du Kremlin."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une réunion dans la forêt de Białowieża",
+        "text": "Le 8 décembre 1991, les dirigeants de trois républiques de l'Union soviétique se retrouvent à Viskouli, dans la forêt de Białowieża, en Biélorussie, rapporte la bibliothèque présidentielle Boris-Eltsine. Signent Boris Eltsine et Guennadi Bourboulis pour la Russie, Stanislaw Chouchkievitch et Viatcheslav Kebitch pour la Biélorussie, Leonid Kravtchouk et Vitold Fokine pour l'Ukraine. Le préambule constate que l'URSS, en tant que sujet du droit international et réalité géopolitique, a cessé d'exister. Radio Free Europe/Radio Liberty rappelle qu'entre mars 1990 et la fin de 1991, les 15 républiques soviétiques avaient toutes proclamé leur indépendance."
+      },
+      {
+        "kind": "fait",
+        "heading": "La naissance de la CEI",
+        "text": "Le premier article de l'accord crée la Communauté des États indépendants (CEI), dont les organes de coordination siègent à Minsk, selon la bibliothèque présidentielle. Le Soviet suprême de Russie ratifie le texte le 12 décembre 1991 et dénonce le traité d'union de 1922 ; l'Encyclopedia of Russian History note que seuls cinq députés russes ont voté contre, et que l'Ukraine a ajouté douze réserves. Le 21 décembre 1991, à Alma-Ata, au Kazakhstan, onze États signent la déclaration : l'Arménie, l'Azerbaïdjan, la Biélorussie, le Kazakhstan, le Kirghizstan, la Moldavie, l'Ouzbékistan, la Russie, le Tadjikistan, le Turkménistan et l'Ukraine. Le texte affirme qu'avec la formation de la CEI, l'URSS cesse d'exister, et que la Communauté n'est ni un État ni une structure supra-étatique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le sort des armes nucléaires",
+        "text": "La déclaration d'Alma-Ata prévoit le maintien d'un contrôle unique sur les armes nucléaires, et indique que les signataires respecteront le souhait de certains d'obtenir le statut d'État non nucléaire ou neutre. Les pays baltes, la Lettonie, la Lituanie et l'Estonie, ne rejoignent pas la CEI ; la Géorgie y adhère en décembre 1993, selon la bibliothèque présidentielle. Le 25 décembre 1991, le Soviet suprême de Russie rebaptise la république « Fédération de Russie », et le drapeau soviétique est retiré du sommet du Kremlin, selon l'Encyclopedia of Russian History."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit compte aujourd'hui",
+        "text": "La dissolution de décembre 1991 a fixé le cadre dans lequel la Russie, l'Ukraine et les autres anciennes républiques ont bâti leurs relations : frontières héritées des républiques soviétiques, sort de l'arsenal nucléaire, ambitions de la CEI. L'Encyclopedia of Russian History souligne que Mikhaïl Gorbatchev a tenté en vain de préserver l'Union. La manière dont l'URSS a pris fin, par un accord entre républiques plutôt que par une guerre, est toujours invoquée dans les débats sur la souveraineté de ces États."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bibliothèque présidentielle Boris-Eltsine, « The Belavezha Accords signed »",
+        "url": "https://www.prlib.ru/en/node/619792"
+      },
+      {
+        "label": "Radio Free Europe/Radio Liberty, 8 décembre 2011",
+        "url": "https://www.rferl.org/a/world_marks_20_years_since_dissolution_of_soviet_union/24415293.html"
+      },
+      {
+        "label": "Encyclopedia of Russian History (Paul J. Kubicek), via Encyclopedia.com, « Belovezh Accords »",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/belovezh-accords"
+      },
+      {
+        "label": "World History Commons (université George-Mason), texte de la déclaration d'Alma-Ata du 21 décembre 1991",
+        "url": "https://worldhistorycommons.org/alma-ata-declaration"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "onze-signataires-alma-ata",
+        "kind": "stat",
+        "headline": "À Alma-Ata, le 21 décembre 1991, onze anciennes républiques soviétiques signent la déclaration qui acte la fin de l'URSS",
+        "source": {
+          "label": "World History Commons (université George-Mason), texte de la déclaration d'Alma-Ata du 21 décembre 1991",
+          "url": "https://worldhistorycommons.org/alma-ata-declaration"
+        },
+        "asOf": "1991-12-21",
+        "imageQuery": "Almaty city panorama",
+        "measure": {
+          "value": 11,
+          "unit": "États",
+          "label": "Signataires de la déclaration d'Alma-Ata",
+          "scope": "Anciennes républiques soviétiques",
+          "period": "21 décembre 1991"
+        }
+      },
+      {
+        "id": "quinze-republiques",
+        "kind": "stat",
+        "headline": "Entre mars 1990 et la fin de 1991, les 15 républiques soviétiques avaient toutes proclamé leur indépendance",
+        "source": {
+          "label": "Radio Free Europe/Radio Liberty, 8 décembre 2011",
+          "url": "https://www.rferl.org/a/world_marks_20_years_since_dissolution_of_soviet_union/24415293.html"
+        },
+        "asOf": "1991-12-31",
+        "imageQuery": "Kremlin flag tower",
+        "measure": {
+          "value": 15,
+          "unit": "républiques",
+          "label": "Républiques soviétiques ayant proclamé leur indépendance",
+          "scope": "Union soviétique",
+          "period": "mars 1990 à fin 1991"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels dirigeants ont signé les accords de Belovej le 8 décembre 1991 ?",
+        "answer": "Boris Eltsine pour la Russie, Leonid Kravtchouk pour l'Ukraine et Stanislaw Chouchkievitch pour la Biélorussie."
+      },
+      {
+        "question": "Quelle organisation les accords de décembre 1991 ont-ils créée à la place de l'URSS ?",
+        "answer": "La Communauté des États indépendants (CEI), dont les organes de coordination siègent à Minsk."
+      },
+      {
+        "question": "Combien d'États ont signé la déclaration d'Alma-Ata le 21 décembre 1991 ?",
+        "answer": "Onze anciennes républiques soviétiques ; les pays baltes et la Géorgie n'en faisaient pas partie."
+      },
+      {
+        "question": "Que prévoit la déclaration d'Alma-Ata sur les armes nucléaires soviétiques ?",
+        "answer": "Le maintien d'un contrôle unique sur les armes nucléaires, et le respect du souhait de certains États de devenir non nucléaires ou neutres."
+      }
+    ]
+  },
+  {
+    "slug": "allemagne-1923-l-hyperinflation-qui-a-mis-un-pain-a-201-milliards-de-marks",
+    "title": "Allemagne, 1923 : l'hyperinflation qui a mis un pain à 201 milliards de marks",
+    "summary": "En novembre 1923, il faut 4 200 milliards de marks pour un dollar et un pain coûte 201 milliards de marks en Allemagne. Récit de l'hyperinflation de la république de Weimar, fondé sur la page d'histoire du Bundestag, le magazine MoneyWeek et un article de l'économiste Thorsten Polleit pour le Mises Institute ; ses causes profondes restent débattues. Alors que l'inflation préoccupe de nouveau les ménages de la zone euro, il rappelle pourquoi l'indépendance de la banque centrale compte tant en Allemagne.",
+    "topic": "economie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La guerre de 1914-1918 est financée par la dette et la planche à billets ; la masse monétaire de la Reichsbank est multipliée par 10,8 entre août 1914 et novembre 1918, selon le Bundestag.",
+      "Après l'occupation de la Ruhr en janvier 1923, l'État paie la résistance passive en imprimant des billets : en novembre, un dollar vaut 4 200 milliards de marks.",
+      "Le Rentenmark, émis à partir du 15 novembre 1923, vaut 1 000 milliards de marks-papier et stoppe l'emballement ; les petits épargnants et les retraités sortent ruinés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une guerre payée à crédit",
+        "text": "Le 4 août 1914, la convertibilité en or des billets de la Reichsbank est suspendue, rappelle le Bundestag. La guerre est financée par l'emprunt plutôt que par l'impôt, et la masse monétaire de la banque centrale est multipliée par 10,8 entre août 1914 et novembre 1918. Thorsten Polleit, pour le Mises Institute, indique que la dette publique passe de 5,2 à 105,3 milliards de marks-papier entre 1914 et 1918. Après la guerre, les réparations dues aux Alliés sont payables en devises ou en marks-or, mais l'État trouve l'argent en faisant tourner la planche à billets, selon le Bundestag."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Ruhr, puis l'emballement",
+        "text": "Le dollar, qui valait 45 marks au début de 1922, en vaut 1 807 en décembre 1922, selon le Bundestag. Le 11 janvier 1923, des troupes françaises et belges occupent la Ruhr. Deux jours plus tard, le gouvernement appelle à la résistance passive et paie les salaires des grévistes, des fonctionnaires et des cheminots, ce qui transforme l'inflation galopante en hyperinflation. En juillet 1923, un dollar vaut un million de marks ; en novembre, 4 200 milliards. Le prix du pain, de 0,80 mark en décembre 1919, atteint 250 marks en janvier 1923, 1,5 million en septembre et 201 milliards en novembre, indique le Bundestag."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le « miracle du Rentenmark »",
+        "text": "Un décret du 15 octobre 1923 crée la Rentenbank ; le Rentenmark est émis à partir du 15 novembre 1923, explique le Bundestag. Un Rentenmark vaut 1 000 milliards de marks-papier et un dollar 4,20 Rentenmarks, le taux d'avant-guerre ; la monnaie est adossée à une charge hypothécaire sur l'économie. Le même jour, selon Polleit, la Reichsbank cesse de financer la dette publique, et Hjalmar Schacht, président de la Reichsbank à partir de décembre, stabilise le mark. MoneyWeek rappelle que l'économiste Costantino Bresciani-Turroni parlait du « miracle du Rentenmark », aidé par la fin de la grève de la Ruhr et par le plan Dawes de 1924, qui réduit les réparations ; le Reichsmark prend le relais en 1924."
+      },
+      {
+        "kind": "fait",
+        "heading": "Gagnants et perdants",
+        "text": "Les salaires réels chutent, le chômage et les grèves augmentent, et des émeutes de la faim éclatent, rapporte le Bundestag. Les petits épargnants, les retraités et les invalides de guerre perdent leurs avoirs, tandis que les débiteurs, l'industriel Hugo Stinnes et l'État lui-même y gagnent. La stabilisation est brutale : un décret du 27 octobre 1923 supprime 400 000 emplois publics, environ un quart des effectifs. Selon Polleit, le chômage passe de 19,1 % en octobre 1923 à 28,2 % en décembre."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une cause débattue",
+        "text": "Le Bundestag met en avant le financement monétaire de la guerre, des réparations et de la résistance passive. Thorsten Polleit, économiste de l'école autrichienne, juge peu convaincante l'explication par les réparations et voit dans l'hyperinflation une décision politique délibérée. Les historiens continuent de discuter du poids respectif de ces facteurs. Le souvenir de 1923 reste un argument central, en Allemagne, en faveur d'une banque centrale indépendante qui ne finance pas l'État."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundestag, « 100 Jahre Weimar : Hyperinflation »",
+        "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722"
+      },
+      {
+        "label": "MoneyWeek, « Week in history : the Rentenmark miracle », 15 novembre 2013",
+        "url": "https://moneyweek.com/294854/week-in-history-rentenmark-miracle"
+      },
+      {
+        "label": "Thorsten Polleit, Mises Institute, « 100 years ago today: the end of German hyperinflation », 15 novembre 2023",
+        "url": "https://mises.org/library/100-years-ago-today-end-german-hyperinflation"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien de marks fallait-il pour un dollar en novembre 1923 ?",
+        "answer": "4 200 milliards de marks pour un dollar, au sommet de l'hyperinflation allemande."
+      },
+      {
+        "question": "Quel événement de janvier 1923 a fait basculer l'Allemagne dans l'hyperinflation ?",
+        "answer": "L'occupation de la Ruhr par la France et la Belgique : l'État a payé la résistance passive en imprimant des billets."
+      },
+      {
+        "question": "Combien valait un Rentenmark lors de son lancement en novembre 1923 ?",
+        "answer": "1 000 milliards de marks-papier ; un dollar valait 4,20 Rentenmarks, le taux d'avant-guerre."
+      },
+      {
+        "question": "Qui a perdu le plus avec l'hyperinflation allemande de 1923 ?",
+        "answer": "Les petits épargnants, les retraités et les invalides de guerre, dont l'épargne a été anéantie ; les débiteurs, dont l'État, y ont gagné."
+      }
+    ]
+  },
+  {
+    "slug": "bhopal-3-decembre-1984-la-fuite-de-gaz-devenue-la-pire-catastrophe-industrielle",
+    "title": "Bhopal, 3 décembre 1984 : la fuite de gaz devenue la pire catastrophe industrielle",
+    "summary": "Dans la nuit du 2 au 3 décembre 1984, une usine de pesticides de Union Carbide, à Bhopal en Inde, laisse échapper un nuage d'isocyanate de méthyle sur des quartiers très peuplés. Récit fondé sur la fiche d'accident de l'autorité britannique HSE, l'Encyclopaedia Britannica et le Smithsonian Magazine. Les bilans divergent selon les sources et restent débattus. Quarante-deux ans après, ce drame éclaire toujours les débats sur la sécurité des sites chimiques et la responsabilité des groupes envers leurs filiales.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la nuit du 2 au 3 décembre 1984, environ 40 à 45 tonnes d'isocyanate de méthyle s'échappent d'une usine de pesticides de la filiale indienne de Union Carbide, à Bhopal.",
+      "Selon la HSE, l'entrée d'eau dans un réservoir a provoqué une réaction qui a fait monter la pression, alors que la torchère, la réfrigération et le laveur de gaz ne fonctionnaient pas.",
+      "Les bilans divergent : environ 2 000 morts rapides selon la HSE, au moins 3 000 la nuit même selon le Smithsonian, et 15 000 à 20 000 au total selon Britannica."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une nuit de décembre",
+        "text": "Le 2 décembre 1984 vers 23 heures, un opérateur de l'usine de Bhopal remarque une pression anormale dans un réservoir, selon la fiche de l'autorité britannique de sécurité au travail (HSE) ; à 0 h 15, une fuite est signalée. Le Smithsonian Magazine situe la découverte de la fuite vers 23 h 30. La soupape de sûreté du réservoir cède et de l'isocyanate de méthyle, un gaz très toxique utilisé pour fabriquer un insecticide, s'échappe. Britannica parle d'environ 45 tonnes, le Smithsonian d'environ 40 tonnes, répandues sur près de 15 miles carrés. Le nuage dérive sur les quartiers densément peuplés qui entourent l'usine, propriété de la filiale indienne de l'américain Union Carbide."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des sécurités hors service",
+        "text": "La HSE attribue l'emballement à une entrée d'eau dans le réservoir, qui a déclenché une réaction dégageant de la chaleur ; le point d'entrée exact reste incertain. Plusieurs protections ne fonctionnaient pas : la torchère était hors service depuis environ trois mois, la réfrigération avait été arrêtée, si bien que le réservoir dépassait sa température prévue de 0 °C, et le laveur de gaz n'était pas en état de marche. Le Smithsonian évoque aussi des équipes d'opérateurs réduites de moitié et des sirènes identiques à celles des exercices, déclenchées une vingtaine de fois par semaine. Britannica résume les enquêtes : des procédures d'exploitation et de sécurité insuffisantes, dans une usine en sous-effectif."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des bilans incertains",
+        "text": "La HSE indique qu'environ 2 000 personnes sont mortes en peu de temps et que des dizaines de milliers ont été blessées, en précisant que les chiffres exacts restent incertains car des victimes sont mortes des séquelles pendant des années. Le Smithsonian fait état d'au moins 3 000 morts la nuit même et cite Amnesty International, qui estime à 570 000 le nombre de personnes exposées et à plus de 22 000 les décès attribuables à la fuite. Britannica retient un bilan final estimé entre 15 000 et 20 000 morts, et environ un demi-million de survivants atteints de troubles respiratoires, oculaires ou d'autres maux. La HSE qualifie l'accident de pire jamais enregistré dans l'industrie chimique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des suites judiciaires et un site pollué",
+        "text": "Selon le Smithsonian, le président de Union Carbide, Warren Anderson, est arrêté pour homicide par négligence, puis libéré sous caution ; il quitte l'Inde et n'est jamais jugé. Britannica rapporte que beaucoup de victimes n'ont reçu que quelques centaines de dollars d'indemnisation. En 1998, le site est remis à l'État du Madhya Pradesh ; au début du XXIe siècle, plus de 400 tonnes de déchets industriels y restent. Ni Dow Chemical, qui a racheté Union Carbide en 2001, ni le gouvernement indien ne l'ont correctement dépollué, selon Britannica. En 2004, la Cour suprême indienne ordonne de fournir de l'eau potable aux habitants ; en 2010, d'anciens dirigeants de la filiale indienne, tous Indiens, sont condamnés pour négligence."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit compte aujourd'hui",
+        "text": "Bhopal reste la référence quand on discute de la sécurité des sites chimiques, de l'entretien des équipements de sûreté et de la responsabilité d'un groupe envers les usines de ses filiales à l'étranger. La fiche de la HSE, utilisée comme cas d'étude, insiste sur des failles cumulées : maintenance, systèmes de sécurité arrêtés, plan d'urgence inefficace et hôpitaux qui ignoraient la nature du gaz. Les écarts entre bilans montrent aussi combien il est difficile de compter les victimes d'une exposition chronique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "HSE (autorité britannique de sécurité au travail), fiche d'accident Union Carbide India, Bhopal",
+        "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+      },
+      {
+        "label": "Encyclopaedia Britannica, « Bhopal disaster »",
+        "url": "https://www.britannica.com/event/Bhopal-disaster"
+      },
+      {
+        "label": "Smithsonian Magazine, « The world's deadliest industrial disaster… »",
+        "url": "https://www.smithsonianmag.com/smart-news/the-worlds-deadliest-industrial-disaster-exposed-500000-people-to-toxic-gas-and-claimed-thousands-of-lives-180985434/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel gaz s'est échappé de l'usine de Bhopal en décembre 1984 ?",
+        "answer": "De l'isocyanate de méthyle, un gaz très toxique utilisé pour fabriquer un insecticide."
+      },
+      {
+        "question": "Quelle cause l'autorité britannique HSE retient-elle pour la fuite de Bhopal ?",
+        "answer": "Une entrée d'eau dans un réservoir, qui a déclenché une réaction dégageant de la chaleur et fait monter la pression."
+      },
+      {
+        "question": "Quels systèmes de sécurité ne fonctionnaient pas à Bhopal la nuit de l'accident ?",
+        "answer": "La torchère, hors service depuis environ trois mois, la réfrigération du réservoir et le laveur de gaz."
+      },
+      {
+        "question": "Pourquoi le bilan humain de Bhopal reste-t-il incertain ?",
+        "answer": "Parce que des victimes sont mortes des séquelles pendant des années ; les estimations vont d'environ 2 000 morts rapides à 15 000 à 20 000, voire plus de 22 000."
+      }
+    ]
+  },
+  {
     "slug": "otan-les-ministres-des-affaires-etrangeres-reunis-mercredi-a-bruxelles",
     "title": "OTAN : les ministres des Affaires étrangères réunis mercredi à Bruxelles",
     "summary": "Les ministres des Affaires étrangères des pays de l'OTAN se réunissent le mercredi 2 décembre 2026 au siège de l'Alliance, à Bruxelles, sous la présidence du secrétaire général Mark Rutte. La journée s'ouvre par un Conseil OTAN-Ukraine, avant une session du Conseil de l'Atlantique Nord. Selon le département d'État cité par l'agence IANS, le secrétaire d'État américain Marco Rubio y défendra un meilleur partage des dépenses de défense. Programme publié par l'OTAN, susceptible de changer.",

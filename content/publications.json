@@ -1,5 +1,858 @@
 [
   {
+    "slug": "puces-l-ue-presse-washington-de-renoncer-au-match-act-qui-viserait-asml",
+    "title": "Puces : l'UE presse Washington de renoncer au MATCH Act, qui viserait ASML",
+    "summary": "Réunis à Bruxelles le 30 novembre 2026, les ministres du Commerce de l'UE ont fait part aux États-Unis de leurs inquiétudes sur le MATCH Act, une proposition de loi américaine qui imposerait aux alliés des contrôles à l'exportation d'équipements de fabrication de puces vers la Chine. Le commissaire Maroš Šefčovič a jugé que « les contrôles entre alliés doivent être convenus, pas imposés ». Ce compte rendu s'appuie sur la Commission européenne, l'agence Reuters, EUobserver et Eurostat.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le MATCH Act, proposition de loi déposée au Congrès américain en avril avec un soutien des deux partis, donnerait aux Pays-Bas et au Japon 150 jours pour aligner leurs contrôles à l'exportation sur les règles américaines, selon EUobserver.",
+      "Le ministre néerlandais du Commerce, Sjoerd Sjoerdsma, a dit vouloir d'abord empêcher l'adoption du texte, qui toucherait le fabricant de machines ASML, selon Reuters ; Maroš Šefčovič a exprimé de « sérieuses préoccupations ».",
+      "La Commission dit aussi que 76 % des dérivés d'acier et d'aluminium sont revenus sous le plafond de droits de douane de 15 %, mais qu'environ 22 milliards d'euros d'exportations européennes restent plus taxées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un front européen contre une loi américaine",
+        "text": "Lors du Conseil des affaires étrangères consacré au commerce, le 30 novembre 2026 à Bruxelles, le ministre néerlandais du Commerce, Sjoerd Sjoerdsma, a soulevé le cas du MATCH Act, rapporte l'agence Reuters. Les Pays-Bas, où est installé ASML, fabricant de machines de lithographie pour les puces, font campagne contre ce texte. « Notre première priorité est d'empêcher qu'il soit adopté », a-t-il déclaré, en indiquant que ses collègues étaient convenus d'une réponse européenne commune si nécessaire. Le représentant américain au Commerce, Jamieson Greer, a assisté à une partie de la réunion par visioconférence ; selon EUobserver, il a affirmé que l'initiative venait du Congrès et non de l'administration."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoirait le texte",
+        "text": "Selon EUobserver, le MATCH Act a été déposé au Congrès en avril avec le soutien de républicains et de démocrates. Il donnerait aux Pays-Bas et au Japon 150 jours pour aligner leurs contrôles à l'exportation d'équipements de fabrication de puces sur les règles américaines ; passé ce délai, Washington pourrait appliquer directement ses propres restrictions. Reuters résume son objectif : préserver l'avance américaine dans l'intelligence artificielle en empêchant les entreprises chinoises d'obtenir des outils qu'elles ne savent pas fabriquer, et soumettre les entreprises des pays alliés aux mêmes restrictions que leurs concurrentes américaines. Le texte n'est pas adopté."
+      },
+      {
+        "kind": "fait",
+        "heading": "La position de la Commission",
+        "text": "Dans sa déclaration à la presse, Maroš Šefčovič a dit partager l'objectif d'empêcher le détournement de technologies avancées, mais a ajouté que les contrôles entre alliés devaient être convenus et non imposés, et que les contrôles européens étaient efficaces, sans fuite. Il a rappelé que les échanges de biens et de services entre l'UE et les États-Unis atteignent 1 800 milliards d'euros par an. Selon Eurostat, les exportations de biens de l'UE vers les États-Unis ont atteint 554,6 milliards d'euros en 2025, contre 535,6 milliards en 2024. Le commissaire a aussi indiqué que 76 % des dérivés d'acier et d'aluminium étaient revenus sous le plafond de 15 %, laissant environ 22 milliards d'euros d'exportations soumis à des droits plus élevés, et annoncé pour la semaine suivante un paquet sur la sécurité économique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu de souveraineté pour l'Europe",
+        "text": "Le différend dépasse la seule question des puces : il touche au droit d'un allié de fixer lui-même ses règles d'exportation. Pour l'UE, accepter un alignement imposé créerait un précédent ; pour Washington, l'efficacité des restrictions vers la Chine dépend des fournisseurs européens et japonais. Reuters rapporte que le Premier ministre néerlandais, Rob Jetten, prévoit d'en parler avec Donald Trump au G20 de Miami, les 14 et 15 décembre. L'issue dépendra d'abord du Congrès, où le texte doit encore être examiné."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, déclaration de Maroš Šefčovič après le Conseil des affaires étrangères (Commerce), 30 novembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+      },
+      {
+        "label": "Reuters (repris par WKZO), EU joins Dutch in urging US not to impose export controls law, 30 novembre 2026",
+        "url": "https://wkzo.com/2026/11/30/eu-joins-dutch-in-urging-us-not-to-impose-export-controls-law/"
+      },
+      {
+        "label": "EUobserver, EU trade boss Šefčovič raises serious concerns over US chip law targeting Dutch giant ASML, 30 novembre 2026",
+        "url": "https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml/"
+      },
+      {
+        "label": "Eurostat, commerce extra-UE par partenaire (ext_lt_maineu)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ext_lt_maineu/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "exportations-ue-etats-unis",
+        "kind": "comparaison",
+        "headline": "Les exportations de biens de l'UE vers les États-Unis ont progressé en 2025",
+        "source": {
+          "label": "Eurostat, commerce extra-UE par partenaire",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ext_lt_maineu/default/table"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "container ship port cranes",
+        "items": [
+          {
+            "value": 535602.2,
+            "unit": "millions d'euros",
+            "label": "Exportations de biens vers les États-Unis",
+            "scope": "Union européenne à 27",
+            "period": "2024",
+            "decimals": 1
+          },
+          {
+            "value": 554623.7,
+            "unit": "millions d'euros",
+            "label": "Exportations de biens vers les États-Unis",
+            "scope": "Union européenne à 27",
+            "period": "2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "derives-acier-plafond",
+        "kind": "stat",
+        "headline": "76 % des dérivés d'acier et d'aluminium européens sont revenus sous le plafond de 15 %",
+        "source": {
+          "label": "Commission européenne, déclaration de Maroš Šefčovič",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "aluminium coils warehouse",
+        "measure": {
+          "value": 76,
+          "unit": "%",
+          "label": "Dérivés d'acier et d'aluminium sous le plafond de droits de 15 %",
+          "scope": "Exportations de l'UE vers les États-Unis",
+          "period": "novembre 2026",
+          "denominator": "ensemble des dérivés d'acier et d'aluminium exportés vers les États-Unis"
+        },
+        "context": "Environ 22 milliards d'euros d'exportations restent soumis à des droits plus élevés."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que prévoirait le MATCH Act américain pour les Pays-Bas et le Japon ?",
+        "answer": "Un délai de 150 jours pour aligner leurs contrôles à l'exportation d'équipements de fabrication de puces sur les règles américaines, faute de quoi Washington pourrait appliquer ses propres restrictions."
+      }
+    ]
+  },
+  {
+    "slug": "bce-pour-sa-derniere-audition-lagarde-se-mefie-d-une-politique-industrielle-mal",
+    "title": "BCE : pour sa dernière audition, Lagarde se méfie d'une politique industrielle mal conçue",
+    "summary": "Le 30 novembre 2026, Christine Lagarde a été entendue pour la dernière fois, en tant que présidente de la BCE, par la commission des affaires économiques et monétaires du Parlement européen. Elle a rappelé une inflation de 4,0 % en octobre dans la zone euro, tirée par l'énergie, et prévenu qu'une politique industrielle mal conçue pourrait créer de nouveaux chocs d'offre. Les chiffres d'inflation, de croissance et de chômage qu'elle cite correspondent aux données publiées par Eurostat ; interrogée sur la France, elle a rappelé la vocation de l'instrument anti-crise de la BCE.",
+    "topic": "economie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Christine Lagarde a présenté le 30 novembre 2026 à Bruxelles ce qu'elle a désigné comme sa dernière audition devant la commission ECON du Parlement européen, plus de sept ans après sa première.",
+      "Selon Eurostat, l'inflation de la zone euro a atteint 4,0 % sur un an en octobre 2026, après 3,8 % en septembre ; le PIB a progressé de 0,4 % au troisième trimestre, après 0,6 % au deuxième, et le chômage était de 6,5 % en septembre.",
+      "Pour la présidente de la BCE, une politique industrielle bien conçue peut accroître la productivité sans inflation, mais une politique mal conçue peut renchérir les coûts et obliger la politique monétaire à réagir."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une dernière audition devant les députés",
+        "text": "Christine Lagarde s'est exprimée le 30 novembre 2026 à Bruxelles devant la commission des affaires économiques et monétaires (ECON) du Parlement européen. Elle a indiqué qu'il s'agissait de sa dernière audition, plus de sept ans après sa première venue devant cette commission pour son audition de confirmation, en 2019. Le thème retenu pour la séance était la politique industrielle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Inflation à 4,0 %, tirée par l'énergie",
+        "text": "Selon les données d'Eurostat, l'inflation annuelle de la zone euro, mesurée par l'indice des prix à la consommation harmonisé, est passée de 3,8 % en septembre à 4,0 % en octobre 2026. Christine Lagarde a attribué cette hausse surtout à l'énergie, dont l'inflation a atteint 21,0 % en octobre, après 19,0 % en septembre, avec la hausse des prix du gaz et de l'électricité. L'inflation hors énergie et alimentation est passée de 2,5 % à 2,6 %. Elle a ajouté que les salaires ne montraient pas, à ce stade, de réaction notable au choc énergétique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une croissance qui tient, des taux inchangés en octobre",
+        "text": "Eurostat indique que le PIB de la zone euro a augmenté de 0,4 % au troisième trimestre 2026, après 0,6 % au deuxième, et que le taux de chômage était de 6,5 % en septembre. Christine Lagarde a rappelé que la BCE avait relevé ses trois taux directeurs de 25 points de base en juin puis en septembre, avant de les laisser inchangés en octobre. Elle a dit que la Banque ne s'engageait sur aucune trajectoire de taux et que les prochaines projections des économistes de l'Eurosystème seraient publiées le 17 décembre. Interrogée sur la France, selon le site FinancialMarkets.com, elle a rappelé que l'instrument anti-crise de la BCE, le TPI, ne vise pas les fondamentaux d'une économie particulière mais une situation de marché désordonnée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La politique industrielle vue par la banque centrale",
+        "text": "Christine Lagarde a soutenu que l'effet de la politique industrielle sur l'inflation dépend de sa conception. Des aides bien ciblées sur les nouvelles technologies numériques ou énergétiques peuvent accroître la productivité et donc la capacité de croissance sans tension sur les prix. Des mesures mal conçues peuvent au contraire freiner la productivité et renchérir les coûts, créant de nouveaux chocs d'offre auxquels la politique monétaire devrait peut-être répondre. Elle a proposé trois questions : l'intervention répond-elle à une défaillance de marché, préserve-t-elle la concurrence, et est-elle menée au niveau européen plutôt que par 27 politiques nationales qui fragmenteraient le marché unique ? Ces critères sont ceux de la BCE ; les choix eux-mêmes reviennent, a-t-elle dit, aux gouvernements et au Parlement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE, discours de Christine Lagarde devant la commission ECON du Parlement européen (30 novembre 2026)",
+        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+      },
+      {
+        "label": "Eurostat, IPCH, taux de variation annuel, données mensuelles (prc_hicp_minr)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+      },
+      {
+        "label": "Eurostat, PIB trimestriel, volumes chaînés, variation par rapport au trimestre précédent (namq_10_gdp)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
+      },
+      {
+        "label": "FinancialMarkets.com, compte rendu de l'audition de Christine Lagarde (30 novembre 2026)",
+        "url": "https://www.financialmarkets.com/article/germanys-inflation-cooled-on-energy-in-her-final-hearing-lagarde-said-the-ecbs-c"
+      },
+      {
+        "label": "Eurostat, chômage mensuel par sexe et âge (une_rt_m)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "Quel était le taux d'inflation annuel de la zone euro en octobre 2026 selon Eurostat ?",
+        "answer": "4,0 %, après 3,8 % en septembre 2026, une hausse tirée surtout par l'énergie."
+      },
+      {
+        "question": "Selon Christine Lagarde, de quoi dépend l'effet d'une politique industrielle sur l'inflation ?",
+        "answer": "De sa conception : bien conçue, elle peut accroître la productivité sans inflation ; mal conçue, elle peut renchérir les coûts et créer des chocs d'offre."
+      }
+    ]
+  },
+  {
+    "slug": "plan-de-relance-bruxelles-valide-la-derniere-demande-de-l-italie-28-4-milliards",
+    "title": "Plan de relance : Bruxelles valide la dernière demande de l'Italie, 28,4 milliards d'euros",
+    "summary": "Le 30 novembre 2026, la Commission européenne a donné son feu vert à la dixième et dernière demande de paiement de l'Italie au titre de la facilité pour la reprise et la résilience, pour 28,4 milliards d'euros. Elle a validé en partie les dernières demandes de l'Espagne (25,9 milliards), de la Roumanie (6 milliards) et de la Slovaquie (647 millions), certains objectifs n'étant pas atteints. Les montants sont bruts et le versement attend encore l'avis du comité économique et financier des États membres.",
+    "topic": "finance",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission estime que l'Italie a rempli les 44 jalons et 112 cibles de sa dernière demande, déposée le 29 septembre 2026 ; son plan totalise 194,4 milliards d'euros, dont 71,8 milliards de subventions et 122,6 milliards de prêts.",
+      "Pour l'Espagne, la Roumanie et la Slovaquie, le feu vert n'est que partiel : la Commission juge certains jalons et cibles non atteints, ce qui pourra réduire proportionnellement les montants versés.",
+      "La facilité, cœur de NextGenerationEU, ferme fin 2026 : les États devaient atteindre tous leurs objectifs avant fin août 2026 et déposer leurs dernières demandes avant fin septembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'Italie remplit tous ses objectifs",
+        "text": "La Commission européenne a annoncé le 30 novembre 2026 avoir évalué positivement la dixième et dernière demande de paiement de l'Italie, d'un montant de 28,4 milliards d'euros, au titre de la facilité pour la reprise et la résilience. Selon elle, l'Italie a rempli les 44 jalons et 112 cibles prévus, soit 156 objectifs. Le quotidien ItaliaOggi rapportait dès septembre que la cabine de pilotage du plan, présidée par le ministre Tommaso Foti, considérait ces 156 objectifs comme atteints, pour une dernière tranche de 28,4 milliards d'euros. La demande a été déposée le 29 septembre 2026. Le plan italien, le plus important de l'Union, totalise 194,4 milliards d'euros : 71,8 milliards de subventions et 122,6 milliards de prêts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois feux verts partiels",
+        "text": "Le même jour, la Commission a validé en partie la septième et dernière demande de l'Espagne, de 25,9 milliards d'euros bruts : 93 jalons sur 97 et 48 cibles sur 51 sont jugés remplis. Elle a aussi confirmé une réduction définitive de 627 millions d'euros liée à la réforme de l'emploi temporaire dans la fonction publique. Pour la Roumanie, la demande de 6 milliards d'euros est validée en partie, avec 34 jalons sur 40 et 47 cibles sur 64 remplis. Pour la Slovaquie, 52 jalons et cibles sur 55 sont remplis, sur une demande de 647 millions d'euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui reste à faire avant le versement",
+        "text": "Les évaluations préliminaires sont transmises au comité économique et financier, qui réunit les États membres et dispose de quatre semaines pour rendre son avis. Le paiement intervient ensuite par une décision de la Commission. Pour les objectifs jugés non atteints, les États concernés ont deux mois pour présenter leurs observations ; si la Commission confirme son évaluation, elle réduit proportionnellement le montant de la demande."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La fin d'un emprunt commun inédit",
+        "text": "Ces décisions interviennent à quelques semaines de la fermeture de la facilité, prévue fin 2026. Elles montrent l'écart entre les pays qui ont tenu tout leur programme, comme l'Italie selon la Commission, et ceux qui risquent de perdre une partie des fonds. Les montants annoncés sont bruts : les sommes réellement versées dépendront des réductions éventuelles et, pour les prêts, s'ajouteront à la dette des États bénéficiaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, feu vert à la dernière demande de paiement de l'Italie (30 novembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619"
+      },
+      {
+        "label": "Commission européenne, feu vert partiel à la dernière demande de l'Espagne (30 novembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622"
+      },
+      {
+        "label": "Commission européenne, feu vert partiel à la dernière demande de la Roumanie (30 novembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621"
+      },
+      {
+        "label": "Commission européenne, feu vert partiel à la dernière demande de la Slovaquie (30 novembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620"
+      },
+      {
+        "label": "Commission européenne, Daily News du 30 novembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625"
+      },
+      {
+        "label": "ItaliaOggi, PNRR : 576 objectifs atteints, dernière tranche de 28,4 milliards attendue de l'UE (septembre 2026)",
+        "url": "https://www.italiaoggi.it/enti-locali-e-pa/pnrr/pnrr-raggiunti-tutti-i-576-obiettivi-in-arrivo-lultima-rata-da-28-4-miliardi-dallue-wab93f6u"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "dernieres-demandes-30-novembre",
+        "kind": "comparaison",
+        "headline": "Trois dernières demandes de paiement examinées le 30 novembre 2026",
+        "source": {
+          "label": "Commission européenne, Daily News du 30 novembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625"
+        },
+        "asOf": "2026-11-30",
+        "note": "Montants bruts demandés ; le versement attend l'avis du comité économique et financier.",
+        "imageQuery": "euro banknotes stack",
+        "items": [
+          {
+            "value": 28.4,
+            "unit": "milliards d'euros",
+            "label": "Italie, dixième demande, feu vert",
+            "scope": "Italie",
+            "period": "dernière demande de paiement"
+          },
+          {
+            "value": 6,
+            "unit": "milliards d'euros",
+            "label": "Roumanie, sixième demande, feu vert partiel",
+            "scope": "Roumanie",
+            "period": "dernière demande de paiement"
+          },
+          {
+            "value": 647,
+            "unit": "millions d'euros",
+            "label": "Slovaquie, neuvième demande, feu vert partiel",
+            "scope": "Slovaquie",
+            "period": "dernière demande de paiement"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "plan-italien-total",
+        "kind": "stat",
+        "headline": "Le plan de relance italien totalise 194,4 milliards d'euros",
+        "source": {
+          "label": "Commission européenne, dernière demande de l'Italie",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "tram line construction",
+        "measure": {
+          "value": 194.4,
+          "unit": "milliards d'euros",
+          "label": "Financement total du plan italien",
+          "scope": "Italie",
+          "period": "plan 2021-2026"
+        },
+        "context": "Dont 71,8 milliards de subventions et 122,6 milliards de prêts."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que se passe-t-il quand la Commission juge des jalons d'un plan de relance non atteints ?",
+        "answer": "L'État a deux mois pour présenter ses observations ; si la Commission confirme son évaluation, elle réduit proportionnellement le montant de la demande de paiement."
+      }
+    ]
+  },
+  {
+    "slug": "ia-industrielle-un-plan-remis-a-bruxelles-donne-12-a-18-mois-a-l-europe",
+    "title": "IA industrielle : un plan remis à Bruxelles donne 12 à 18 mois à l'Europe",
+    "summary": "Le 30 novembre 2026, Jim Hagemann Snabe, émissaire spécial de la Commission pour l'IA industrielle, a remis à Ursula von der Leyen un plan qui propose dix initiatives, dont porter la part européenne de la puissance de calcul mondiale en IA à 15 % d'ici 2030. Selon Euronews, le rapport estime que l'Europe dispose d'environ 12 à 18 mois pour accélérer. Ce n'est pas une stratégie officielle : la Commission va examiner les recommandations et fera le point en mars 2027.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le plan cible six secteurs prioritaires (santé, transports, agroalimentaire, défense et espace, industrie avancée, robotique) et quatre couches technologiques : modèles d'IA, gouvernance, énergie et calcul, semi-conducteurs.",
+      "Selon Euronews, le rapport compte 59 modèles d'IA de pointe aux États-Unis, 35 en Chine et 2 en Europe, Royaume-Uni compris, et vise une part européenne du calcul mondial passant de moins de 5 % à 15 % en 2030.",
+      "Les contributions sur les recommandations sont ouvertes jusqu'au 22 janvier 2027 ; la Commission fera le point sur les progrès en mars 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plan remis plus tôt que prévu",
+        "text": "La présidente de la Commission européenne, Ursula von der Leyen, a reçu le 30 novembre 2026 un plan sur l'intelligence artificielle industrielle rédigé par Jim Hagemann Snabe, nommé émissaire spécial le 3 juin 2026. Le rapport, d'abord prévu pour mars, a été avancé en raison de la rapidité des progrès de l'IA, indique la Commission. Il repose sur trois principes : préserver la capacité de décision humaine, créer une valeur réelle et partagée, et servir les personnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix initiatives pour 2030",
+        "text": "Le document identifie six secteurs prioritaires : santé, transports, agroalimentaire, défense et espace, industrie manufacturière avancée et robotique. Il examine quatre couches technologiques : les modèles d'IA, la gouvernance, l'énergie et le calcul, et les semi-conducteurs. Il propose dix initiatives, chacune avec un objectif pour 2030 et des étapes à franchir en douze mois, dont porter la capacité de calcul de l'Europe à 15 % du total mondial et renforcer son rôle dans les semi-conducteurs avancés. Quatre conditions sont jugées nécessaires : des règles simplifiées, un meilleur partage des données, la certification des modèles d'IA et des financements ciblés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un constat sévère sur le retard européen",
+        "text": "Selon Euronews, dont l'article est repris par Newswav, le rapport affirme qu'il faut être honnête sur le point de départ : l'Europe est loin derrière dans le développement de l'IA. Il recense 59 modèles d'IA de pointe aux États-Unis, 35 en Chine et 2 en Europe, Royaume-Uni compris, et vise à faire passer la part européenne de la puissance de calcul mondiale en IA de moins de 5 % aujourd'hui à 15 % en 2030. Le rapport estime que l'Europe dispose d'environ 12 à 18 mois pour accélérer et choisir une direction. Le site ouzbek Tafs rapporte les mêmes chiffres et la même échéance."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à décider",
+        "text": "Le plan n'est pas une stratégie officielle de la Commission, soulignent Euronews et Tafs. La Commission a indiqué qu'elle allait examiner les recommandations et dresser un bilan en mars 2027 ; les contributions du public sont attendues jusqu'au 22 janvier 2027. Pour l'industrie, l'enjeu est l'adoption rapide de l'IA dans les usines, les hôpitaux et les exploitations agricoles, que la présidente de la Commission souhaite voir arriver « en quelques mois ». Le financement reste ouvert : la Commission a proposé la semaine précédente un fonds souverain pour les technologies, dans sa proposition de loi sur le quantique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, la présidente reçoit le plan pour l'IA industrielle (30 novembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617"
+      },
+      {
+        "label": "Euronews, repris par Newswav, Europe has 12-18 months to catch up with US and China in AI race, says EU envoy",
+        "url": "https://newswav.com/article/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-en-A2612_1olm3V"
+      },
+      {
+        "label": "Tafs, EU Commission receives AI action plan (30 novembre 2026)",
+        "url": "https://tafs.uz/en/2026/11/30/eu-commission-receives-ai-action-plan-europe-has-12-18-months-to-catch-up-with-the-us-and-china"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "modeles-ia-de-pointe",
+        "kind": "comparaison",
+        "headline": "Modèles d'IA de pointe : l'Europe loin derrière les États-Unis et la Chine",
+        "source": {
+          "label": "Euronews, repris par Newswav",
+          "url": "https://newswav.com/article/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-en-A2612_1olm3V"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "server racks data center",
+        "items": [
+          {
+            "value": 59,
+            "unit": "modèles",
+            "label": "États-Unis",
+            "scope": "Modèles d'IA de pointe",
+            "period": "selon le rapport de novembre 2026"
+          },
+          {
+            "value": 35,
+            "unit": "modèles",
+            "label": "Chine",
+            "scope": "Modèles d'IA de pointe",
+            "period": "selon le rapport de novembre 2026"
+          },
+          {
+            "value": 2,
+            "unit": "modèles",
+            "label": "Europe, Royaume-Uni compris",
+            "scope": "Modèles d'IA de pointe",
+            "period": "selon le rapport de novembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "objectif-calcul-2030",
+        "kind": "stat",
+        "headline": "Objectif : 15 % de la puissance de calcul mondiale en IA pour l'Europe en 2030",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "semiconductor wafer cleanroom",
+        "measure": {
+          "value": 15,
+          "unit": "%",
+          "label": "Part visée de la capacité de calcul mondiale",
+          "scope": "Europe",
+          "period": "2030",
+          "denominator": "capacité de calcul mondiale"
+        },
+        "context": "Selon Euronews, cette part est aujourd'hui inférieure à 5 %."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle part de la puissance de calcul mondiale en IA le plan Snabe vise-t-il pour l'Europe en 2030 ?",
+        "answer": "15 %, contre moins de 5 % aujourd'hui selon le rapport cité par Euronews."
+      }
+    ]
+  },
+  {
+    "slug": "cobalt-apres-l-arret-des-exportations-congolaises-les-prix-se-raffermissent-en",
+    "title": "Cobalt : après l'arrêt des exportations congolaises, les prix se raffermissent en Chine",
+    "summary": "Au lendemain de l'entrée en vigueur, le 30 novembre 2026, de la suspension de toutes les exportations de cobalt de la République démocratique du Congo, le service d'information chinois Shanghai Metals Market décrit une réévaluation des prix dans toute la filière, avec un cobalt métal à 350 000 yuans la tonne. L'agence Ecofin rappelle que Kinshasa veut enrayer la chute des cours. Les prix cités sont des indications de marché, pas des cotations officielles.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Shanghai Metals Market, le prix départ usine du cobalt métal raffiné atteignait 350 000 yuans la tonne le 1er décembre 2026, et les contrats à terme ont dépassé ce niveau.",
+      "Certains mineurs refusent de vendre les produits intermédiaires sous 20 dollars la livre, quand les acheteurs acceptent 18 à 19 dollars ; une partie des acheteurs reste en retrait.",
+      "Selon l'agence Ecofin, la RDC a exporté 61 440 tonnes de cobalt de janvier à septembre 2026 pour un quota annuel de 96 600 tonnes, et réévaluera la suspension quatre mois après son entrée en vigueur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une suspension sans date de fin",
+        "text": "La République démocratique du Congo a suspendu toutes ses exportations de cobalt à partir du 30 novembre 2026, y compris la production artisanale, sans date de reprise, rapporte l'agence Ecofin. L'autorité de régulation, l'ARECOMS, invoque le ralentissement de la consommation mondiale, la hausse des stocks, la spéculation et l'excès d'offre qui faisaient baisser les prix. Elle prévoit de réévaluer la mesure quatre mois après son entrée en vigueur. Selon Ecofin, la RDC avait exporté 61 440 tonnes de janvier à septembre 2026, pour un quota annuel de 96 600 tonnes, contre 44 338 tonnes sur l'ensemble de 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des prix en hausse le long de la filière",
+        "text": "Dans son point du 1er décembre 2026, le service d'information Shanghai Metals Market indique que la suspension a entraîné une réévaluation des prix dans toute la chaîne du cobalt. Le cobalt métal raffiné s'affichait à 350 000 yuans la tonne départ usine et les contrats à terme dépassaient ce niveau. Pour les produits intermédiaires, les acheteurs acceptaient 18 à 19 dollars la livre, tandis que certains mineurs demandaient plus de 20 dollars. Le sulfate de cobalt s'échangeait par petits lots entre 74 000 et 76 000 yuans la tonne, certains vendeurs visant 80 000 yuans avant de reprendre leurs livraisons. Le service signale aussi des prix plus élevés hors de Chine, notamment en Europe, certaines transactions n'étant pas confirmées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un enjeu pour l'Europe",
+        "text": "Le site L'EnerGeek rappelle que la RDC fournit environ les trois quarts du cobalt extrait dans le monde et que la Chine domine son raffinage. Il cite l'Agence internationale de l'énergie, selon laquelle l'écart entre la demande de cobalt primaire en 2035 et la production attendue des mines existantes ou annoncées dépasse 25 % dans son scénario de politiques déclarées, contre un peu plus de 15 % dans ses projections précédentes. Le règlement européen sur les matières premières critiques fixe pour 2030 l'objectif qu'aucun pays tiers ne fournisse plus de 65 % de la consommation de chaque matière stratégique."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une hausse à confirmer",
+        "text": "Les prix rapportés reflètent les premières réactions du marché chinois et des indications de vendeurs, pas un équilibre durable. Selon Shanghai Metals Market, une partie des acheteurs attend, et l'ampleur de la hausse dépendra de la durée de la suspension et des stocks accumulés pendant les mois d'exportations élevées. La réévaluation prévue par Kinshasa après quatre mois sera l'échéance à suivre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shanghai Metals Market, point du matin cobalt-lithium (1er décembre 2026)",
+        "url": "https://news.metal.com/newscontent/NHHPTWNTXRKYSEYK3I3ZB3XSYUQM4NK7YEWMNIQ-smm-cobalt-lithium-morning-meeting-summary-lithium-ore-under-pressure-cobalt-prices-surging-nickel-salts-weak-new-energy-demand-still-diverging"
+      },
+      {
+        "label": "Agence Ecofin, la RDC suspend de nouveau ses exportations de cobalt (24 novembre 2026)",
+        "url": "https://ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply"
+      },
+      {
+        "label": "L'EnerGeek, Cobalt : l'embargo congolais fragilise la souveraineté énergétique (1er décembre 2026)",
+        "url": "https://lenergeek.com/2026/12/01/cobalt-rdc-embargo-souverainete-energetique-europe/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "exportations-cobalt-rdc",
+        "kind": "comparaison",
+        "headline": "Les exportations congolaises de cobalt ont bondi en 2026 avant la suspension",
+        "source": {
+          "label": "Agence Ecofin",
+          "url": "https://ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply"
+        },
+        "asOf": "2026-09-30",
+        "imageQuery": "cobalt ore mine truck",
+        "items": [
+          {
+            "value": 44338,
+            "unit": "tonnes",
+            "label": "Exportations de cobalt",
+            "scope": "RD Congo",
+            "period": "année 2025"
+          },
+          {
+            "value": 61440,
+            "unit": "tonnes",
+            "label": "Exportations de cobalt",
+            "scope": "RD Congo",
+            "period": "janvier à septembre 2026"
+          },
+          {
+            "value": 96600,
+            "unit": "tonnes",
+            "label": "Quota d'exportation annuel",
+            "scope": "RD Congo",
+            "period": "2026"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "cobalt-metal-chine",
+        "kind": "stat",
+        "headline": "Le cobalt métal raffiné à 350 000 yuans la tonne en Chine au 1er décembre",
+        "source": {
+          "label": "Shanghai Metals Market",
+          "url": "https://news.metal.com/newscontent/NHHPTWNTXRKYSEYK3I3ZB3XSYUQM4NK7YEWMNIQ-smm-cobalt-lithium-morning-meeting-summary-lithium-ore-under-pressure-cobalt-prices-surging-nickel-salts-weak-new-energy-demand-still-diverging"
+        },
+        "asOf": "2026-12-01",
+        "imageQuery": "metal ingots warehouse",
+        "measure": {
+          "value": 350000,
+          "unit": "yuans la tonne",
+          "label": "Prix départ usine du cobalt métal raffiné",
+          "scope": "Chine, principaux producteurs",
+          "period": "1er décembre 2026"
+        },
+        "context": "Les contrats à terme ont dépassé ce niveau après la suspension congolaise."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle part du cobalt extrait dans le monde provient de la RD Congo ?",
+        "answer": "Environ les trois quarts ; la Chine domine de son côté le raffinage du cobalt."
+      }
+    ]
+  },
+  {
+    "slug": "eaux-usees-bruxelles-consulte-sur-les-exemptions-pour-medicaments-et-cosmetiques",
+    "title": "Eaux usées : Bruxelles consulte sur les exemptions pour médicaments et cosmétiques",
+    "summary": "Le 30 novembre 2026, la Commission européenne a lancé un appel à contributions, ouvert jusqu'au 6 janvier 2027, pour fixer les critères permettant d'exempter certains médicaments et cosmétiques du financement de l'élimination des micropolluants dans les stations d'épuration. La directive révisée sur les eaux urbaines résiduaires impose à ces producteurs de couvrir au moins 80 % de ces coûts, un principe contesté devant la justice européenne, selon le site spécialisé Smart Water Magazine. L'acte d'exécution est envisagé pour la mi-2027.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission européenne recueille jusqu'au 6 janvier 2027 des contributions pour un acte d'exécution fixant les critères d'exemption des médicaments à usage humain et des cosmétiques, qu'elle envisage d'adopter à la mi-2027.",
+      "La directive révisée prévoit un traitement dit quaternaire pour éliminer les micropolluants d'ici 2045, financé à au moins 80 % par les producteurs de médicaments et de cosmétiques, au titre de la responsabilité élargie des producteurs.",
+      "Les producteurs qui démontrent que leurs substances sont rapidement biodégradables dans l'eau ou ne génèrent pas de micropolluants en fin de vie doivent être exemptés ; le principe même de ce financement fait l'objet de recours devant la Cour de justice de l'UE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un appel à contributions jusqu'au 6 janvier",
+        "text": "La direction générale de l'environnement de la Commission européenne a annoncé le 30 novembre 2026 un appel à contributions sur les exemptions à la responsabilité élargie des producteurs prévue par la directive révisée sur le traitement des eaux urbaines résiduaires. Les avis, attendus jusqu'au 6 janvier 2027 dans l'une des 24 langues officielles de l'UE, serviront à préparer un acte d'exécution qui fixera les critères d'exemption pour les médicaments à usage humain et les produits cosmétiques. La Commission envisage de l'adopter à la mi-2027 et ne prévoit pas d'analyse d'impact, le champ et la base juridique étant déjà fixés par la directive."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui paie l'élimination des micropolluants",
+        "text": "La directive prévoit d'équiper les stations d'épuration d'un traitement supplémentaire, dit quaternaire, pour éliminer les micropolluants d'ici 2045. Selon la Commission, les producteurs de médicaments et de cosmétiques doivent couvrir au moins 80 % des coûts de ce traitement. Les États membres doivent exempter ceux qui démontrent que leurs substances sont rapidement biodégradables dans l'eau ou ne génèrent pas de micropolluants en fin de vie. La Commission invite les industries pharmaceutique et cosmétique, les services d'eau, les autorités et les chercheurs à contribuer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un financement contesté",
+        "text": "Selon Smart Water Magazine, des recours contre ce mécanisme sont pendants devant la Cour de justice de l'UE, après le rejet pour irrecevabilité, en février 2026, de recours de laboratoires pharmaceutiques et de leurs fédérations par le Tribunal de l'UE. La Pologne a aussi demandé l'annulation partielle de la directive ; le 3 septembre 2026, l'avocate générale Kokott a proposé d'annuler la disposition sur la responsabilité des producteurs, faute d'explication suffisante sur la part de pollution attribuée aux médicaments et aux cosmétiques. Cet avis ne lie pas la Cour."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des critères qui pèseront sur la facture",
+        "text": "La portée des exemptions déterminera la part des coûts effectivement supportée par les industriels. Si la Cour de justice suivait l'avocate générale, le mécanisme de financement pourrait devoir être revu, ce qui pèserait aussi sur l'acte d'exécution en préparation. Les sources consultées ne donnent pas de calendrier pour l'arrêt de la Cour."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement — Commission seeks views on urban wastewater EPR exemptions (30 novembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en"
+      },
+      {
+        "label": "Commission européenne — Urban wastewater",
+        "url": "https://environment.ec.europa.eu/topics/water/urban-wastewater_en"
+      },
+      {
+        "label": "Smart Water Magazine — EU wastewater directive deadline nears as quaternary funding faces court challenge (6 novembre 2026)",
+        "url": "https://smartwatermagazine.com/news/newsroom/eu-wastewater-directive-deadline-nears-as-quaternary-funding-faces-court-challenge"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le traitement quaternaire des eaux usées ?",
+        "answer": "Une étape supplémentaire de traitement dans les stations d'épuration, destinée à éliminer les micropolluants, prévue dans l'UE d'ici 2045."
+      }
+    ]
+  },
+  {
+    "slug": "tchequie-le-portail-citoyen-et-l-appli-d-identite-edoklady-coupes-apres-une",
+    "title": "Tchéquie : le portail citoyen et l'appli d'identité eDoklady coupés après une cyberattaque",
+    "summary": "Le 29 novembre 2026, l'Agence numérique et de l'information tchèque (DIA) a annoncé une tentative de cyberattaque contre le Portail du citoyen, puis la mise hors ligne préventive du Portail de l'administration publique et de l'application de documents numériques eDoklady. Selon la DIA, aucune fuite de données n'a été constatée à ce stade. Le 30 novembre, les trois services restaient inaccessibles selon la télévision publique ČT24 et l'agence de presse ČTK ; la police et l'autorité nationale de cybersécurité (NÚKIB) enquêtent. Aucune attribution officielle n'a été faite.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La DIA a annoncé le 29 novembre 2026 une tentative de cyberattaque contre le Portail du citoyen et la coupure, à titre préventif, du Portail de l'administration publique et de l'application eDoklady.",
+      "Selon la DIA et son vice-directeur Matouš Fišer, les données des utilisateurs n'ont pas fui d'après les informations disponibles ; les services devaient revenir au plus tard dans quelques jours, après des tests de sécurité.",
+      "La page du portail affichait le message « HACKED BY GOTHIC PANDA ENTERPRISES », selon ČTK ; ni la DIA ni le NÚKIB n'ont attribué l'attaque, et la police enquête."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois services publics hors ligne",
+        "text": "L'Agence numérique et de l'information (DIA), chargée de la numérisation de l'État tchèque, a annoncé le dimanche 29 novembre 2026 une tentative de cyberattaque survenue le matin même contre le Portail du citoyen, qui permet de faire des démarches administratives en ligne. Elle a ensuite coupé, à titre préventif, le Portail de l'administration publique et eDoklady, l'application qui permet de présenter des documents d'identité sur son téléphone. Le lundi 30 novembre, ces trois services restaient inaccessibles, selon la télévision publique ČT24 et l'agence de presse ČTK."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas de fuite de données constatée",
+        "text": "Selon la DIA, les informations disponibles n'indiquent aucune fuite de données. Son vice-directeur, Matouš Fišer, a déclaré que les données des utilisateurs n'avaient pas fui et que la faille avait été identifiée. Il prévoit un retour des services au plus tard dans quelques jours, après des tests de sécurité menés notamment par l'Office national de cybersécurité et de sécurité de l'information (NÚKIB). La DIA indique sécuriser les preuves pour l'enquête."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une signature, pas une attribution",
+        "text": "Selon ČTK, la page du portail affichait le message « HACKED BY GOTHIC PANDA ENTERPRISES », un nom associé à un groupe d'espionnage chinois. Ce message ne vaut pas attribution : la DIA ne nomme aucun auteur, et le porte-parole du NÚKIB a indiqué ne pas pouvoir donner plus de détails sur un incident en cours. Selon ČTK, la police et le NÚKIB enquêtent."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "La confiance dans l'identité numérique en jeu",
+        "text": "L'incident touche des outils que l'État tchèque met en avant pour les démarches à distance et l'identité numérique. Sa portée réelle dépendra des conclusions de l'enquête, que les sources consultées ne donnent pas encore. Le site spécialisé ID Tech situe l'attaque le samedi, alors que la DIA et ČTK la situent le dimanche : la version des sources tchèques est retenue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digitální a informační agentura (DIA) — Kybernetický útok na Portál občana (29 novembre 2026)",
+        "url": "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana"
+      },
+      {
+        "label": "ČT24 — Portály občana a veřejné správy a eDoklady zůstávají po kyberútoku dál nedostupné (30 novembre 2026)",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne-380071"
+      },
+      {
+        "label": "ČTK / České noviny — même sujet (30 novembre 2026)",
+        "url": "https://www.ceskenoviny.cz/zpravy/-portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne/2908251"
+      },
+      {
+        "label": "ID Tech — Czechia Takes Digital ID App and Citizen Portal Offline After Cyberattack",
+        "url": "https://idtechwire.com/czechia-takes-digital-id-app-and-citizen-portal-offline-after-cyberattack/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-29",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'application tchèque eDoklady ?",
+        "answer": "Une application publique tchèque qui permet de présenter des documents d'identité sur son téléphone."
+      }
+    ]
+  },
+  {
+    "slug": "ebola-en-rdc-plus-de-6-000-morts-depuis-mai-l-epidemie-continue-de-progresser",
+    "title": "Ebola en RDC : plus de 6 000 morts depuis mai, l'épidémie continue de progresser",
+    "summary": "Selon des chiffres publiés le 30 novembre 2026 par l'Organisation mondiale de la santé (OMS) et repris par ONU Info, l'épidémie d'Ebola due au virus Bundibugyo en République démocratique du Congo a causé 12 254 cas, dont 6 025 décès, d'après les autorités sanitaires congolaises. Le Centre européen de prévention et de contrôle des maladies (ECDC) comptait 12 021 cas confirmés et 5 904 décès dans sa mise à jour du 26 novembre. Aucun vaccin homologué ni traitement spécifique n'existe contre cette souche ; des essais de vaccins expérimentaux sont en cours ou annoncés. Les chiffres diffèrent selon la date d'arrêt des données.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "D'après les chiffres de l'OMS publiés le 30 novembre 2026, l'épidémie compte 12 254 cas, dont 6 025 décès et 3 387 guérisons, selon les autorités sanitaires congolaises ; la létalité avoisine 50 %.",
+      "L'Ituri reste l'épicentre avec 8 219 cas et 3 879 décès, mais le Nord-Kivu progresse rapidement avec 3 314 cas et 1 860 morts ; huit provinces sont touchées.",
+      "Il n'existe ni vaccin homologué ni traitement spécifique contre le virus Bundibugyo ; l'OMS annonce des essais de deux vaccins expérimentaux dans l'est du pays, alors que l'insécurité entrave la riposte."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un nouveau seuil franchi",
+        "text": "Plus de six mois après sa déclaration, à la mi-mai 2026 dans la province de l'Ituri, l'épidémie d'Ebola due au virus Bundibugyo a dépassé les 6 000 morts en République démocratique du Congo. Selon les chiffres de l'OMS publiés le 30 novembre et repris par ONU Info, les autorités sanitaires congolaises recensent 12 254 cas, dont 6 025 décès et 3 387 guérisons, soit une létalité d'environ 50 %. La précédente épidémie la plus meurtrière dans le pays, entre 2018 et 2020, avait fait environ 2 300 morts pour 3 500 cas."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Ituri et le Nord-Kivu en première ligne",
+        "text": "L'Ituri, dans le nord-est, reste l'épicentre avec 8 219 cas et 3 879 décès. Le Nord-Kivu compte 3 314 cas et 1 860 morts et progresse rapidement depuis plusieurs semaines. Selon ONU Info, le virus s'est propagé à sept autres provinces et à 69 zones de santé de l'est et du nord du pays. Le Centre européen de prévention et de contrôle des maladies (ECDC), dans sa mise à jour du 26 novembre fondée sur des données arrêtées au 24 novembre, comptait 12 021 cas confirmés et 5 904 décès, contre 11 504 cas et 5 630 décès une semaine plus tôt."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vaccins à l'essai, renforts sur le terrain",
+        "text": "Il n'existe ni vaccin homologué ni traitement spécifique contre cette souche. Selon l'OMS, les essais de deux vaccins expérimentaux doivent débuter dans l'est du pays, en priorité pour les contacts des malades et les personnes à haut risque. L'organisation annonce aussi le déploiement de 80 professionnels de santé dans des équipes d'intervention rapide, notamment près des frontières avec l'Ouganda et le Soudan du Sud. Elle veut limiter la transmission dans les établissements de santé et raccourcir les délais entre l'apparition des symptômes, le diagnostic et les soins."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une riposte freinée par l'insécurité",
+        "text": "Depuis fin octobre, les attaques de groupes armés se sont multipliées dans l'est, ce qui, selon l'OMS, affecte sérieusement la riposte. Mi-novembre, le directeur général des Centres africains de contrôle et de prévention des maladies (Africa CDC), Jean Kaseya, jugeait l'épidémie toujours pas maîtrisée : selon lui, plus de 80 % des nouveaux cas n'apparaissaient pas sur les listes de contacts suivis, et plus de 65 % des décès survenaient dans la communauté, hors des centres de santé."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un bilan probablement sous-estimé",
+        "text": "Les écarts entre les chiffres de l'OMS et de l'ECDC tiennent surtout aux dates d'arrêt des données. L'ECDC estime par ailleurs probable que l'épidémie soit plus étendue que ce qui est rapporté, ce qui laisse penser que le bilan réel pourrait être plus lourd que les chiffres officiels."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Ebola en RDC : la barre des 6 000 morts a été franchie (30 novembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/11/1159918"
+      },
+      {
+        "label": "ECDC — Mises à jour sur l'épidémie d'Ebola due au virus Bundibugyo, 2026",
+        "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026"
+      },
+      {
+        "label": "ECDC — Mise à jour du 19 novembre 2026",
+        "url": "https://www.ecdc.europa.eu/en/epipulse_event/2144"
+      },
+      {
+        "label": "Al Jazeera — Africa CDC says Ebola outbreak in DR Congo still not under control (15 novembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "bilan-ebola-30-novembre",
+        "kind": "stat",
+        "headline": "Plus de 6 000 décès dus à Ebola en RDC depuis la mi-mai 2026",
+        "source": {
+          "label": "ONU Info, d'après l'OMS",
+          "url": "https://news.un.org/fr/story/2026/11/1159918"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "field hospital tent",
+        "measure": {
+          "value": 6025,
+          "unit": "décès",
+          "label": "Décès dus à Ebola (virus Bundibugyo)",
+          "scope": "République démocratique du Congo",
+          "period": "de la mi-mai au 30 novembre 2026"
+        },
+        "context": "Sur 12 254 cas recensés par les autorités sanitaires congolaises."
+      },
+      {
+        "id": "progression-ecdc-une-semaine",
+        "kind": "comparaison",
+        "headline": "En une semaine, les décès confirmés passent de 5 630 à 5 904 selon l'ECDC",
+        "source": {
+          "label": "ECDC, mises à jour sur l'épidémie",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026"
+        },
+        "asOf": "2026-11-24",
+        "note": "Décès liés aux cas confirmés, selon l'ECDC.",
+        "imageQuery": "medical laboratory samples",
+        "items": [
+          {
+            "value": 5630,
+            "unit": "décès",
+            "label": "Mise à jour du 19 novembre",
+            "scope": "République démocratique du Congo",
+            "period": "données au 16 novembre 2026"
+          },
+          {
+            "value": 5904,
+            "unit": "décès",
+            "label": "Mise à jour du 26 novembre",
+            "scope": "République démocratique du Congo",
+            "period": "données au 24 novembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel virus est à l'origine de l'épidémie d'Ebola déclarée en RDC en mai 2026 ?",
+        "answer": "Le virus Bundibugyo, contre lequel il n'existe ni vaccin homologué ni traitement spécifique."
+      },
+      {
+        "question": "Quelle province de RDC est l'épicentre de l'épidémie d'Ebola de 2026 ?",
+        "answer": "L'Ituri, dans le nord-est, avec 8 219 cas et 3 879 décès selon les chiffres publiés le 30 novembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "station-spatiale-le-cargo-cygnus-xl-emporte-des-experiences-sur-le-cancer",
+    "title": "Station spatiale : le cargo Cygnus XL emporte des expériences sur le cancer",
+    "summary": "Le 29 novembre 2026, le cargo Cygnus XL de Northrop Grumman a décollé de Floride sur une fusée Falcon 9 de SpaceX pour la 25e mission de ravitaillement de l'entreprise vers la Station spatiale internationale (CRS-25). Il emporte environ 11 000 livres, soit près de cinq tonnes, de fret et d'expériences scientifiques, selon la NASA et Northrop Grumman. Son arrivée à la station était prévue le 1er décembre ; les sources consultées, publiées avant cette date, ne confirment pas encore l'amarrage.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Cygnus XL a décollé le 29 novembre 2026 à 10 h 47, heure de l'Est des États-Unis, depuis la station de Cape Canaveral, en Floride, à bord d'une Falcon 9 de SpaceX.",
+      "Il transporte environ 11 000 livres de fret, dont des dizaines d'expériences : administration de médicaments contre le cancer et l'arthrose, perte musculaire, détection des radiations, production alimentaire pour de futures missions lunaires et martiennes.",
+      "La capture par le bras robotique Canadarm2 était prévue le 1er décembre ; le vaisseau doit rester amarré jusqu'en mai 2027, puis se désintégrer lors de sa rentrée dans l'atmosphère."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un lancement depuis la Floride",
+        "text": "Le vaisseau cargo Cygnus XL de Northrop Grumman a décollé le dimanche 29 novembre 2026 à 10 h 47, heure de l'Est des États-Unis, à bord d'une fusée Falcon 9 de SpaceX, depuis le complexe de lancement 40 de la base de Cape Canaveral, en Floride. Il s'agit de la 25e mission de ravitaillement commercial de Northrop Grumman pour la NASA, baptisée CRS-25. Le vaisseau a été nommé S.S. James « Jim » A. Lovell, en hommage à l'astronaute des missions Gemini VII, Gemini XII, Apollo 8 et Apollo 13."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des expériences pour la médecine et les missions lointaines",
+        "text": "Selon la NASA, le Cygnus XL emporte environ 11 000 livres, soit près de cinq tonnes, de fret et d'expériences. Parmi elles figurent des recherches sur l'administration de médicaments contre le cancer et l'arthrose, la prédiction de la propagation du cancer, le traitement de la perte musculaire, la détection des radiations et la production de nourriture pour les futures missions vers la Lune et Mars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une capture prévue le 1er décembre",
+        "text": "La NASA prévoyait la capture du vaisseau le mardi 1er décembre vers 2 h 35, heure de l'Est, par le bras robotique Canadarm2, manœuvré depuis la station par les astronautes Jessica Watkins et Luke Delaney. Le Cygnus doit ensuite être installé sur le module Unity. Il restera à la station jusqu'en mai 2027, puis repartira chargé de plusieurs milliers de livres de déchets avant de se désintégrer en rentrant dans l'atmosphère."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le ravitaillement, maillon discret de la recherche en orbite",
+        "text": "Depuis 2013, Northrop Grumman indique avoir livré plus de 169 000 livres de fret à la station. Ces cargos non réutilisables servent aussi de poubelle : leur destruction lors de la rentrée permet d'évacuer les déchets de l'équipage. Les sources consultées, publiées le 29 novembre, ne permettent pas de confirmer que la capture a bien eu lieu à l'heure prévue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 (29 novembre 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      },
+      {
+        "label": "Northrop Grumman — NASA Commercial Resupply Mission NG-25",
+        "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-29",
+    "flashcards": [
+      {
+        "question": "Quel bras robotique sert à capturer les cargos Cygnus à la Station spatiale internationale ?",
+        "answer": "Le bras robotique Canadarm2, manœuvré depuis la station par des astronautes."
+      }
+    ]
+  },
+  {
     "slug": "three-mile-island-28-mars-1979-la-vanne-restee-ouverte-qui-a-change-le-nucleaire",
     "title": "Three Mile Island, 28 mars 1979 : la vanne restée ouverte qui a changé le nucléaire civil",
     "summary": "Le 28 mars 1979, le réacteur n° 2 de la centrale de Three Mile Island, en Pennsylvanie, fond en partie après une suite de pannes et d'erreurs de lecture. Ce récit s'appuie sur l'autorité de sûreté américaine (NRC), l'Institut de l'énergie nucléaire (NEI) et la Société nucléaire européenne (ENS). Il éclaire les débats actuels sur la prolongation des réacteurs et la formation des opérateurs.",

@@ -1,5 +1,760 @@
 [
   {
+    "slug": "metaux-critiques-pourquoi-la-transformation-compte-autant-que-l-extraction",
+    "title": "Métaux critiques : pourquoi la transformation compte autant que l'extraction",
+    "summary": "Extraire un minerai ne suffit pas : il faut ensuite le raffiner en un produit assez pur pour l'industrie. Or cette étape est encore plus concentrée que la mine. Article fondé sur les Perspectives mondiales des minerais critiques de l'Agence internationale de l'énergie (éditions 2025 et 2026) et sur la présentation du règlement européen sur les matières premières critiques par la Commission européenne.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'AIE, la part moyenne des trois premiers pays raffineurs de minerais énergétiques clés est passée d'environ 82 % en 2020 à 86 % en 2024, contre 77 % en 2024 pour les trois premiers pays miniers.",
+      "La Chine est le premier raffineur pour 19 des 20 minerais analysés par l'AIE, avec une part de marché moyenne d'environ 70 %.",
+      "L'Union européenne vise d'ici 2030 à transformer sur son sol au moins 40 % de sa consommation annuelle de matières premières stratégiques, contre au moins 10 % pour l'extraction."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De la mine au métal utilisable",
+        "text": "Un minerai sorti de terre n'est pas directement utilisable par une usine de batteries ou d'aimants : il doit être concentré puis raffiné pour obtenir un métal ou un composé chimique de haute pureté. Cette transformation demande des installations, des procédés et des savoir-faire spécifiques. L'Agence internationale de l'énergie (AIE) observe que les restrictions commerciales visent désormais non seulement les matières brutes et raffinées, mais aussi les technologies de transformation, comme celles du raffinage du lithium et des terres rares."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une étape encore plus concentrée que la mine",
+        "text": "Dans ses Perspectives mondiales des minerais critiques 2025, l'AIE indique que la part moyenne des trois premiers pays raffineurs de minerais énergétiques clés est passée d'environ 82 % en 2020 à 86 % en 2024. Pour l'extraction minière, la part des trois premiers pays est passée de 73 % à 77 % sur la même période : la mine reste un peu moins concentrée que le raffinage. La Chine est le premier raffineur pour 19 des 20 minerais analysés, avec une part de marché moyenne d'environ 70 %. Elle produit aussi 75 % de l'acide phosphorique purifié mondial et 95 % du sulfate de manganèse de haute pureté, deux produits utilisés dans les batteries."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi c'est un point de fragilité",
+        "text": "Quand une étape est tenue par un seul pays, une décision de ce pays peut perturber toute la chaîne en aval. L'AIE rappelle que la Chine a restreint en décembre 2024 l'exportation de gallium, de germanium et d'antimoine vers les États-Unis, et que les contrôles chinois à l'exportation de terres rares introduits en avril 2025 ont contraint certains constructeurs automobiles à réduire ou suspendre temporairement leur production. Dans son édition 2026, l'agence note que l'investissement se concentre dans les mines, tandis que l'expansion du raffinage et des capacités en aval prend du retard ; pour les terres rares, la capacité de raffinage prévue n'atteindrait qu'environ les deux tiers de la production minière attendue en 2035."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réponse européenne : viser la transformation",
+        "text": "Le règlement européen sur les matières premières critiques fixe pour 2030 des repères le long de la chaîne de valeur des matières premières stratégiques : au moins 10 % de la consommation annuelle de l'UE pour l'extraction, au moins 40 % pour la transformation, au moins 25 % pour le recyclage, et pas plus de 65 % de la consommation annuelle provenant d'un seul pays tiers. La Commission européenne souligne que l'Europe dépend fortement des importations, souvent d'un seul pays tiers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela implique",
+        "text": "Ouvrir une mine hors des pays dominants ne suffit pas à réduire la dépendance si le minerai doit ensuite être expédié vers ces mêmes pays pour être raffiné. D'où l'objectif européen de transformation, quatre fois plus élevé que celui d'extraction. Mais l'AIE relève que les coûts d'investissement des projets situés dans des régions diversifiées sont en général environ 50 % plus élevés que ceux des producteurs en place, ce qui freine cette diversification."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIE, Global Critical Minerals Outlook 2025, résumé",
+        "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+      },
+      {
+        "label": "AIE, communiqué sur le Global Critical Minerals Outlook 2026",
+        "url": "https://iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk"
+      },
+      {
+        "label": "Commission européenne, Critical Raw Materials Act",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi un minerai extrait doit-il être transformé avant d'être utilisé par l'industrie ?",
+        "answer": "Il doit être concentré puis raffiné pour obtenir un métal ou un composé chimique de haute pureté, utilisable par exemple dans les batteries ou les aimants."
+      },
+      {
+        "question": "Le raffinage des minerais énergétiques est-il plus ou moins concentré que leur extraction ?",
+        "answer": "Plus concentré : selon l'AIE, les trois premiers pays raffineurs détenaient en moyenne 86 % du marché en 2024, contre 77 % pour les trois premiers pays miniers."
+      },
+      {
+        "question": "Quelle place occupe la Chine dans le raffinage des minerais analysés par l'AIE ?",
+        "answer": "Elle est le premier raffineur pour 19 des 20 minerais analysés, avec une part de marché moyenne d'environ 70 %."
+      },
+      {
+        "question": "Quel repère l'UE s'est-elle fixé pour 2030 en matière de transformation des matières premières stratégiques ?",
+        "answer": "Transformer sur son sol au moins 40 % de sa consommation annuelle, contre au moins 10 % pour l'extraction et 25 % pour le recyclage."
+      }
+    ]
+  },
+  {
+    "slug": "efficacite-ou-sobriete-energetique-deux-facons-differentes-de-consommer-moins",
+    "title": "Efficacité ou sobriété énergétique : deux façons différentes de consommer moins",
+    "summary": "L'efficacité énergétique consiste à obtenir le même service avec moins d'énergie ; la sobriété, à réduire le besoin lui-même. Les deux se complètent, mais leur frontière reste parfois floue. Article fondé sur le rapport Energy Efficiency 2025 de l'Agence internationale de l'énergie, sur sa note de 2023 consacrée au doublement des progrès d'efficacité, sur la fiche terminologique de l'Office québécois de la langue française et sur les exemples publiés par l'Ademe.",
+    "topic": "energie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La sobriété énergétique vise une consommation modeste en énergie et implique un changement d'habitudes ; l'efficacité optimise la consommation pour un même usage.",
+      "À la COP28 en 2023, près de 200 gouvernements se sont engagés à doubler d'ici 2030 le rythme annuel moyen d'amélioration de l'efficacité énergétique mondiale.",
+      "Selon l'AIE, ce rythme est tombé à 1,3 % par an en moyenne depuis 2019, loin de l'objectif de 4 % par an fixé à la COP28 pour 2030."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux définitions",
+        "text": "L'Office québécois de la langue française définit la sobriété énergétique comme une démarche individuelle ou collective qui vise une consommation modeste en énergie, et précise qu'elle implique un changement dans les habitudes de consommation. Elle est complémentaire à l'efficacité énergétique, mais met avant tout l'accent sur une réduction de la consommation plutôt que sur son optimisation. L'Ademe, citée par Connaissance des énergies, reconnaît qu'il n'existe pas de définition précise et consensuelle de la sobriété, et la frontière entre les deux démarches est parfois encore floue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des exemples concrets",
+        "text": "L'Ademe donne des ordres de grandeur pour les collectivités : réduire d'un degré la température des pièces en période de chauffage fait consommer 7 % d'énergie en moins ; passer de 22 °C à 26 °C avec la climatisation, 50 % de moins. Ce sont des gestes de sobriété : le service rendu change un peu. Utiliser un ordinateur portable plutôt qu'un poste fixe permet de consommer de 50 à 80 % d'énergie en moins : c'est plutôt de l'efficacité, puisque l'usage reste le même."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un objectif mondial chiffré",
+        "text": "En 2023, à la COP28 de Dubaï, près de 200 gouvernements ont convenu de doubler d'ici 2030 le rythme annuel moyen mondial d'amélioration de l'efficacité énergétique. L'Agence internationale de l'énergie (AIE) mesure ce progrès par l'évolution de l'intensité énergétique primaire, c'est-à-dire l'énergie consommée par unité de production économique. Dans son rapport 2025, elle indique que ce progrès est tombé à 1,3 % par an en moyenne depuis 2019, à peine plus de la moitié de sa moyenne d'environ 2 % par an sur 2010-2019, et bien en dessous de l'objectif de 4 % par an. Il devrait atteindre 1,8 % en 2025, après environ 1 % en 2024."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les deux leviers dans les calculs de l'AIE",
+        "text": "Dans sa note de 2023, l'AIE décompose le doublement en trois familles d'actions : passer à des combustibles plus efficaces, améliorer l'efficacité technique, et utiliser l'énergie et les matériaux plus efficacement, ce qui évite de la demande. Dans cette dernière catégorie, elle cite des changements de comportement des consommateurs, comme l'ajustement des températures de chauffage : un levier proche de la sobriété. L'agence ajoute qu'aucun grand pays n'a soutenu une amélioration moyenne annuelle supérieure à 4 % sur une décennie entière."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "La limite de l'efficacité seule",
+        "text": "Un équipement plus efficace ne garantit pas une baisse de la consommation totale : Connaissance des énergies évoque l'effet « rebond », lorsque le gain d'efficacité est compensé par un usage accru. C'est l'un des arguments avancés pour associer efficacité et sobriété."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIE, Energy Efficiency 2025, résumé",
+        "url": "https://www.iea.org/reports/energy-efficiency-2025/executive-summary"
+      },
+      {
+        "label": "AIE, What does doubling global progress on energy efficiency entail?",
+        "url": "https://www.iea.org/reports/energy-efficiency-2023/what-does-doubling-global-progress-on-energy-efficiency-entail"
+      },
+      {
+        "label": "Office québécois de la langue française, sobriété énergétique",
+        "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26561180/sobriete-energetique"
+      },
+      {
+        "label": "Ademe, Agir pour la transition, sobriété énergétique",
+        "url": "https://agirpourlatransition.ademe.fr/collectivites/amenager-territoire/energies-renouvelables-sobriete/sobriete-energetique"
+      },
+      {
+        "label": "Connaissance des énergies, Qu'est-ce que la sobriété énergétique ?",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/quest-ce-que-la-sobriete-energetique"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle différence principale entre efficacité et sobriété énergétiques ?",
+        "answer": "L'efficacité obtient le même usage avec moins d'énergie ; la sobriété réduit la consommation elle-même en changeant les habitudes."
+      },
+      {
+        "question": "Quel objectif d'efficacité énergétique a été adopté à la COP28 en 2023 ?",
+        "answer": "Doubler d'ici 2030 le rythme annuel moyen mondial d'amélioration de l'efficacité énergétique, soit viser 4 % par an."
+      },
+      {
+        "question": "À quel rythme l'efficacité énergétique mondiale a-t-elle progressé depuis 2019 selon l'AIE ?",
+        "answer": "1,3 % par an en moyenne, contre environ 2 % par an sur 2010-2019."
+      },
+      {
+        "question": "Combien d'énergie économise-t-on en baissant le chauffage d'un degré, selon l'Ademe ?",
+        "answer": "Environ 7 % d'énergie consommée en moins en période de chauffage."
+      }
+    ]
+  },
+  {
+    "slug": "apres-la-poubelle-recyclage-incineration-ou-decharge-les-trois-destins-d-un",
+    "title": "Après la poubelle : recyclage, incinération ou décharge, les trois destins d'un déchet",
+    "summary": "Une fois jeté, un déchet est collecté puis orienté vers le recyclage, l'incinération ou la mise en décharge. Dans l'Union européenne, un peu moins de la moitié des déchets municipaux est recyclée. Article fondé sur les statistiques d'Eurostat sur les déchets municipaux de 2023 et sur le bilan du service statistique du ministère de la Transition écologique (SDES) publié en 2026, qui porte sur tous les déchets produits en France en 2022.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2023, chaque habitant de l'UE a produit 511 kg de déchets municipaux, selon Eurostat : 48,0 % ont été recyclés, 25,2 % incinérés et 22,5 % mis en décharge.",
+      "En France, la gestion des déchets suit une hiérarchie : la décharge ou l'incinération sans récupération d'énergie sont les options les moins souhaitables.",
+      "Le service public des déchets est géré par les collectivités, surtout les groupements de communes, et financé à plus de 50 % par les ménages."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Combien de déchets, et que deviennent-ils",
+        "text": "Eurostat définit les déchets municipaux comme les déchets des ménages et d'autres déchets de nature comparable. En 2023, leur quantité s'est élevée à 511 kg par habitant dans l'UE. Ont été recyclés en moyenne 246 kg par personne, soit 48,0 % du total, contre 37,2 % en 2013. 129 kg par personne ont été incinérés (25,2 %) et 115 kg ont fini en décharge (22,5 %)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois grandes voies",
+        "text": "Le recyclage transforme le déchet en nouvelle matière. L'incinération le brûle, avec ou sans récupération de l'énergie produite. La mise en décharge, appelée stockage en France, l'enfouit. Le service statistique du ministère de la Transition écologique (SDES) rappelle que la gestion des déchets repose sur une hiérarchie des modes de traitement, dans laquelle la mise en décharge et l'incinération sans valorisation énergétique sont les options ultimes, les moins souhaitables."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas français, tous déchets confondus",
+        "text": "Selon le SDES, la France a produit 343 millions de tonnes de déchets en 2022, chantiers et industrie compris, pas seulement les ordures ménagères. 71 % ont fait l'objet d'une valorisation matière (recyclage ou remblaiement), 20 % ont été stockés en décharge et 7,3 % incinérés avec récupération d'énergie. Le recyclage des plastiques atteint 20 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui organise et qui paie",
+        "text": "En France, le service public de gestion des déchets est assuré par les collectivités, principalement les groupements de communes. Il est financé à plus de 50 % par les ménages, surtout via la taxe d'enlèvement des ordures ménagères, selon le SDES. Les dépenses de gestion des déchets s'élevaient à 22 milliards d'euros en 2023."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Lire les chiffres avec prudence",
+        "text": "Les deux séries ne mesurent pas la même chose : Eurostat parle des déchets municipaux, le SDES de l'ensemble des déchets, dont les déblais de chantier qui pèsent lourd dans les tonnages et se prêtent bien au remblaiement. Un taux élevé de valorisation pour tous les déchets ne dit donc pas ce que deviennent les emballages d'un foyer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, Municipal waste down by second consecutive year (13 février 2025)",
+        "url": "https://ec.europa.eu/eurostat/de/web/products-eurostat-news/w/ddn-20250213-1"
+      },
+      {
+        "label": "SDES, Gestion des déchets et économie circulaire en France, état des connaissances en 2025",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/gestion-des-dechets-et-economie-circulaire-en-france-etat-des-connaissances-en-2025"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien de déchets municipaux un habitant de l'UE a-t-il produits en 2023 ?",
+        "answer": "511 kg par personne, selon Eurostat."
+      },
+      {
+        "question": "Quelle part des déchets municipaux de l'UE a été recyclée en 2023 ?",
+        "answer": "48,0 %, contre 37,2 % en 2013 ; 25,2 % ont été incinérés et 22,5 % mis en décharge."
+      },
+      {
+        "question": "Quels modes de traitement des déchets sont les moins souhaitables dans la hiérarchie ?",
+        "answer": "La mise en décharge et l'incinération sans récupération d'énergie."
+      },
+      {
+        "question": "Qui finance surtout le service public des déchets en France ?",
+        "answer": "Les ménages, à plus de 50 %, principalement via la taxe d'enlèvement des ordures ménagères."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-restaurer-les-sols-ce-qu-ils-nous-rendent-et-ce-que-leur-degradation",
+    "title": "Pourquoi restaurer les sols : ce qu'ils nous rendent et ce que leur dégradation coûte",
+    "summary": "Les sols produisent l'essentiel de notre nourriture, filtrent l'eau et régulent le climat, mais leur dégradation progresse. Restaurer un sol, c'est changer les pratiques pour lui rendre ces fonctions. Article fondé sur deux publications de l'Organisation des Nations unies pour l'alimentation et l'agriculture (rapport sur la situation mondiale de l'alimentation et de l'agriculture 2025 et rapport présenté à la COP17 sur la désertification), et sur la directive européenne de surveillance des sols, en vigueur depuis le 16 décembre 2025.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la FAO, les sols produisent plus de 95 % de la nourriture que nous mangeons ; ils stockent et filtrent aussi l'eau, régulent le climat et soutiennent la biodiversité.",
+      "Environ 1,7 milliard de personnes vivent dans des zones où les rendements agricoles sont 10 % plus faibles à cause de la dégradation des terres d'origine humaine.",
+      "Dans l'UE, 60 à 70 % des sols sont jugés en mauvaise santé ; une directive entrée en vigueur le 16 décembre 2025 vise des sols sains d'ici 2050."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que les sols nous rendent",
+        "text": "L'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) rappelle que les sols produisent plus de 95 % de la nourriture que nous mangeons. Ils stockent et filtrent l'eau, régulent le climat, soutiennent la biodiversité et font vivre de nombreuses personnes. La Commission européenne souligne que des sols sains sont essentiels à la productivité agricole, à la résistance des plantes aux ravageurs et à la qualité nutritionnelle des aliments."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une dégradation qui s'aggrave",
+        "text": "Dans son rapport 2025 sur la situation mondiale de l'alimentation et de l'agriculture, la FAO estime qu'environ 1,7 milliard de personnes vivent dans des zones où les rendements sont 10 % plus faibles en raison de la dégradation des terres causée par l'homme. En cause : des facteurs naturels comme l'érosion et la salinisation, aggravés par la déforestation, le surpâturage et des pratiques de culture et d'irrigation non durables. Dans un rapport présenté à la COP17, la FAO juge que la dégradation des sols continue de s'aggraver dans de nombreuses régions et que l'érosion est la menace la plus grave ; 81 % des évaluations régionales jugent sa gestion mauvaise ou très mauvaise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Restaurer : des pratiques connues",
+        "text": "La FAO cite des pratiques éprouvées : travail du sol réduit, gestion intégrée des nutriments, diversification des cultures, couverts végétaux, amendements organiques et agroforesterie. Selon elle, ces pratiques peuvent atténuer les menaces tout en maintenant ou en améliorant la productivité agricole, mais leur adoption reste faible dans plus de la moitié des évaluations régionales examinées. Son rapport 2025 calcule qu'inverser seulement 10 % de la dégradation d'origine humaine sur les terres cultivées existantes permettrait de nourrir 154 millions de personnes de plus chaque année."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réponse européenne",
+        "text": "La Commission européenne estime que 60 à 70 % des sols de l'UE sont en mauvaise santé, et que la dégradation touche tous les États membres. La directive sur la surveillance et la résilience des sols, publiée au Journal officiel le 26 novembre 2025 et entrée en vigueur le 16 décembre 2025, vise des sols sains en Europe d'ici 2050. Elle oblige les États à surveiller et évaluer la santé des sols avec des descripteurs communs, à fixer des valeurs cibles non contraignantes et à établir sous dix ans un registre public des sites potentiellement contaminés. Selon le Parlement européen, elle n'impose aucune nouvelle obligation aux propriétaires ou gestionnaires de terres, mais demande aux États de les aider. Les États ont jusqu'au 16 décembre 2028 pour la transposer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est un enjeu durable",
+        "text": "Un sol dégradé produit moins, retient moins d'eau et soutient moins de vie. Comme ces fonctions ne se voient pas directement, la mesure est une première étape : c'est le choix de l'UE, qui commence par surveiller avant de cibler des actions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAO, rapport présenté à la COP17 sur la dégradation des sols",
+        "url": "https://www.fao.org/global-soil-partnership/resources/news/details/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en"
+      },
+      {
+        "label": "FAO, La situation mondiale de l'alimentation et de l'agriculture 2025",
+        "url": "https://www.fao.org/newsroom/detail/fao-report--1.7-billion-people-experience-lower-crop-yields-due-to-land-degradation/en"
+      },
+      {
+        "label": "Commission européenne, Soil Monitoring Law",
+        "url": "https://environment.ec.europa.eu/topics/soil-health/soil-monitoring-law_en"
+      },
+      {
+        "label": "Parlement européen, communiqué du 23 octobre 2025",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20251017IPR31009/soil-monitoring-parliament-adopts-new-eu-law-with-better-support-for-farmers"
+      },
+      {
+        "label": "Commission européenne, Mission Soil, publication au Journal officiel",
+        "url": "https://mission-soil-platform.ec.europa.eu/news-events/latest-news/soil-monitoring-law-published-eu-official-journal"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle part de notre nourriture provient des sols, selon la FAO ?",
+        "answer": "Plus de 95 % de la nourriture que nous mangeons."
+      },
+      {
+        "question": "Quelle est la menace la plus grave pour la santé des sols selon la FAO ?",
+        "answer": "L'érosion, jugée mal ou très mal gérée dans 81 % des évaluations régionales."
+      },
+      {
+        "question": "Quelle part des sols de l'Union européenne est jugée en mauvaise santé ?",
+        "answer": "De 60 à 70 % des sols de l'UE, selon la Commission européenne."
+      },
+      {
+        "question": "Quel objectif fixe la directive européenne sur la surveillance des sols ?",
+        "answer": "Des sols sains en Europe d'ici 2050, en commençant par surveiller leur santé avec des descripteurs communs."
+      },
+      {
+        "question": "Quelles pratiques aident à restaurer les sols agricoles ?",
+        "answer": "Travail du sol réduit, couverts végétaux, diversification des cultures, amendements organiques, gestion des nutriments et agroforesterie."
+      }
+    ]
+  },
+  {
+    "slug": "entreprise-individuelle-sarl-sas-ou-sa-ce-qui-change-vraiment-selon-le-statut",
+    "title": "Entreprise individuelle, SARL, SAS ou SA : ce qui change vraiment selon le statut",
+    "summary": "Créer une entreprise, c'est d'abord choisir entre l'entreprise individuelle et la société, puis entre plusieurs formes de société. Ce choix détermine la responsabilité de l'entrepreneur, la direction, l'impôt et la protection sociale du dirigeant. Article fondé sur les fiches comparatives de Bpifrance Création, de l'Institut national de la propriété industrielle (INPI) et de la CCI Paris Île-de-France ; les règles décrites sont celles du droit français.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Depuis le 15 mai 2022, l'entrepreneur individuel bénéficie d'une séparation entre patrimoine professionnel et patrimoine personnel ; l'EIRL ne peut plus être choisie.",
+      "Dans une SARL, une SAS ou une SA, la responsabilité des associés est en principe limitée au montant de leurs apports.",
+      "Le gérant majoritaire de SARL relève du régime des travailleurs indépendants ; le président rémunéré de SAS relève du régime général de la Sécurité sociale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'entreprise individuelle : seul aux commandes",
+        "text": "En entreprise individuelle, il n'y a pas d'associé ni de capital social : l'entrepreneur est seul « maître à bord », souligne Bpifrance Création. Depuis le 15 mai 2022, un statut unique d'entrepreneur individuel s'applique, avec une séparation entre patrimoine professionnel et patrimoine personnel, et il n'est plus possible de choisir l'EIRL, rappelle l'INPI. Vis-à-vis de ses créanciers professionnels, la responsabilité de l'entrepreneur est limitée à son patrimoine professionnel. Le bénéfice est soumis à l'impôt sur le revenu dans la catégorie correspondant à l'activité, avec une option possible pour l'impôt sur les sociétés."
+      },
+      {
+        "kind": "fait",
+        "heading": "La SARL : un gérant et des associés protégés",
+        "text": "La SARL compte de 1 à 100 associés, personnes physiques ou morales ; avec un seul associé, on parle d'EURL. Le capital est librement fixé par les associés dans les statuts. Leur responsabilité est en principe limitée au montant de leurs apports, sauf cautions personnelles. La société est dirigée par au moins un gérant, obligatoirement une personne physique. Le gérant majoritaire relève du régime des travailleurs indépendants ; un gérant minoritaire ou égalitaire est assimilé salarié. La SARL est soumise à l'impôt sur les sociétés, avec une option pour l'impôt sur le revenu sous conditions pour celles de moins de 5 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "La SAS : la souplesse d'un président",
+        "text": "La SAS est dirigée par un président, personne physique ou morale ; avec un seul associé, on parle de SASU. Le capital est librement fixé et la responsabilité des associés est limitée à leurs apports. Selon la CCI Paris Île-de-France, le président rémunéré, associé ou non, relève du régime général de la Sécurité sociale. La SAS est soumise à l'impôt sur les sociétés et peut, sous conditions, notamment d'avoir moins de 5 ans, opter pour l'impôt sur le revenu."
+      },
+      {
+        "kind": "fait",
+        "heading": "La SA : la forme des grandes entreprises",
+        "text": "La société anonyme exige un capital minimum de 37 000 euros. Elle compte au moins 2 actionnaires si elle n'est pas cotée, au moins 7 si elle l'est, sans maximum. Elle peut être administrée par un conseil d'administration de 3 à 18 membres, et dirigée par un président-directeur général. Les actionnaires ne répondent des dettes qu'à hauteur de leurs apports. Elle est soumise à l'impôt sur les sociétés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire ces différences",
+        "text": "Le choix ne se résume pas à la protection du patrimoine, désormais assurée aussi à l'entrepreneur individuel pour ses dettes professionnelles. Il pèse sur la protection sociale du dirigeant, son imposition et la facilité d'accueillir des associés ou des investisseurs. Les règles évoluent : les fiches officielles et un professionnel restent la référence avant de créer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bpifrance Création, Structures juridiques : comparaison rapide",
+        "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/choix-du-statut-generalites/structures-juridiques-comparaison"
+      },
+      {
+        "label": "INPI, Différents statuts et formes juridiques de l'entreprise",
+        "url": "https://www.inpi.fr/ressources/formalites-dentreprises/differents-statuts-et-formes-juridiques-de-lentreprise"
+      },
+      {
+        "label": "CCI Paris Île-de-France, Comparatif des principales structures juridiques",
+        "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/entreprendre-plusieurs-comparatif-des-principales-structures-juridiques"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'a changé le statut unique de l'entrepreneur individuel du 15 mai 2022 ?",
+        "answer": "Il sépare le patrimoine professionnel du patrimoine personnel, et l'EIRL ne peut plus être choisie."
+      },
+      {
+        "question": "Jusqu'où va la responsabilité des associés d'une SARL ou d'une SAS ?",
+        "answer": "En principe, elle est limitée au montant de leurs apports."
+      },
+      {
+        "question": "Quel est le capital minimum d'une société anonyme ?",
+        "answer": "37 000 euros ; pour une SARL ou une SAS, le capital est librement fixé."
+      },
+      {
+        "question": "Quel régime social s'applique au président rémunéré d'une SAS ?",
+        "answer": "Le régime général de la Sécurité sociale, alors que le gérant majoritaire de SARL relève du régime des travailleurs indépendants."
+      }
+    ]
+  },
+  {
+    "slug": "electrifier-les-campagnes-africaines-reseau-mini-reseaux-ou-solaire-autonome",
+    "title": "Électrifier les campagnes africaines : réseau, mini-réseaux ou solaire autonome ?",
+    "summary": "L'Afrique subsaharienne concentre l'essentiel des personnes privées d'électricité, et ce manque se loge surtout dans les zones rurales. Trois solutions coexistent : étendre le réseau national, installer des mini-réseaux locaux, ou équiper les foyers de kits solaires autonomes. Le rapport Tracking SDG7 publié en juin 2026 porte sur des données de 2024 ; l'Agence internationale de l'énergie (AIE) commente l'année 2025.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le rapport Tracking SDG7 de juin 2026, 655 millions de personnes n'avaient pas d'électricité en 2024 ; en Afrique subsaharienne, le déficit rural est passé de 376 millions en 2010 à 447 millions.",
+      "D'après l'AIE, les raccordements au réseau ont représenté environ deux tiers des nouveaux accès en Afrique subsaharienne en 2025, mais ils restent concentrés en ville et en périphérie.",
+      "La Banque mondiale juge les mini-réseaux solaires le moyen le moins coûteux d'apporter une électricité continue aux localités hors réseau ; leur coût est passé de 0,55 à 0,38 dollar le kWh entre 2018 et 2022."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un manque devenu surtout rural et africain",
+        "text": "Le rapport Tracking SDG7, présenté en juin 2026 par plusieurs organisations dont la Banque mondiale, compte 655 millions de personnes sans électricité dans le monde en 2024, avec un taux d'accès mondial resté à 92 %. Plus de 560 millions vivent en Afrique subsaharienne. Le déficit rural de la région a augmenté, de 376 millions de personnes en 2010 à 447 millions en 2024. Le rapport de l'année précédente, sur des données de 2023, indiquait déjà que 85 % des personnes privées d'électricité vivaient dans cette région. Pour atteindre l'accès universel en 2030, le rythme d'électrification devrait tripler."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le réseau avance, mais d'abord en ville",
+        "text": "Étendre le réseau national reste la voie principale : selon l'AIE, les raccordements au réseau ont représenté environ deux tiers des personnes ayant obtenu l'accès en Afrique subsaharienne en 2025, année où le nombre de personnes sans électricité y a reculé d'un record de 8 millions. Mais ces nouveaux raccordements restent concentrés dans les zones urbaines et périurbaines, et l'AIE note que la situation financière des compagnies d'électricité freine leur extension vers les zones rurales."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mini-réseaux et kits solaires pour les zones isolées",
+        "text": "Un mini-réseau alimente une localité à partir d'une petite centrale, le plus souvent solaire ou hybride. La Banque mondiale indiquait en 2022 que le coût de l'électricité des mini-réseaux solaires était passé de 0,55 dollar le kWh en 2018 à 0,38 dollar, avec un objectif de 0,20 dollar en 2030 ; elle estimait qu'alimenter 490 millions de personnes d'ici 2030 demanderait plus de 217 000 mini-réseaux, pour 127 milliards de dollars. Les kits solaires domestiques, eux, équipent un seul foyer : selon l'AIE, 9 millions de personnes ont obtenu l'accès par ce moyen en 2025, au-delà du précédent record de 7,5 millions en 2022."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pas de solution unique",
+        "text": "Les trois options répondent à des situations différentes : le réseau pour les zones denses et proches des lignes, les mini-réseaux pour les bourgs éloignés qui ont besoin d'un courant continu, les kits pour l'habitat dispersé. Le rapport Tracking SDG7 juge les solutions renouvelables décentralisées, mini-réseaux et solaire hors réseau, rentables pour l'accès à l'électricité. Il rappelle aussi une limite commune : beaucoup de ménages ne peuvent pas payer les frais de raccordement, le câblage ou les services de base. La Banque mondiale désignait en 2025 le manque de financements suffisants et abordables comme une raison clé des inégalités régionales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESMAP (Banque mondiale), communiqué sur le rapport Tracking SDG7, juin 2026",
+        "url": "https://www.esmap.org/news/tracking-sdg7-655-million-people-still-without-electricity-underscore-urgent-need-deliver"
+      },
+      {
+        "label": "AIE, commentaire « A record number of people in Africa gained electricity access in 2025 »",
+        "url": "https://www.iea.org/commentaries/a-record-number-of-people-in-africa-gained-electricity-access-in-2025"
+      },
+      {
+        "label": "Banque mondiale, communiqué sur les mini-réseaux solaires, 27 septembre 2022",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/09/27/solar-mini-grids-could-power-half-a-billion-people-by-2030-if-action-is-taken-now"
+      },
+      {
+        "label": "Banque mondiale, communiqué sur le rapport Tracking SDG7 2025, 25 juin 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/25/energy-access-has-improved-yet-international-financial-support-still-needed-to-boost-progress-and-address-disparities"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien de personnes n'avaient pas d'électricité dans le monde en 2024, selon le rapport Tracking SDG7 ?",
+        "answer": "655 millions, dont plus de 560 millions en Afrique subsaharienne."
+      },
+      {
+        "question": "Comment a évolué le déficit rural d'électricité en Afrique subsaharienne entre 2010 et 2024 ?",
+        "answer": "Il a augmenté, de 376 millions à 447 millions de personnes sans électricité dans les zones rurales."
+      },
+      {
+        "question": "Qu'est-ce qu'un mini-réseau électrique ?",
+        "answer": "Un réseau local qui alimente une localité à partir d'une petite centrale, le plus souvent solaire ou hybride, sans passer par le réseau national."
+      },
+      {
+        "question": "Quelle part des nouveaux accès à l'électricité en Afrique subsaharienne venait du réseau en 2025, selon l'AIE ?",
+        "answer": "Environ deux tiers, mais ces raccordements restent concentrés en ville et en périphérie."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-villes-continuent-de-grandir-ce-que-montrent-les-donnees-de-l-onu",
+    "title": "Pourquoi les villes continuent de grandir : ce que montrent les données de l'ONU",
+    "summary": "En 2025, 45 % des 8,2 milliards d'habitants de la planète vivent dans des villes, contre 20 % en 1950, selon le rapport World Urbanization Prospects 2025 de l'ONU, publié le 18 novembre 2025. Ce rapport utilise pour la première fois une méthode commune, le « degré d'urbanisation », qui classe le territoire en villes, villes moyennes et zones rurales. La croissance urbaine se concentre désormais en Afrique et en Asie, et dans des villes petites et moyennes.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'ONU, les villes abritent 45 % de la population mondiale en 2025, les petites villes 36 % et les zones rurales 19 %, une part divisée par deux depuis 1950.",
+      "Le nombre de mégapoles a quadruplé, de 8 en 1975 à 33 en 2025 ; plus de la moitié de la hausse prévue des citadins d'ici 2050 viendra de sept pays, dont l'Inde et le Nigeria.",
+      "La méthode du degré d'urbanisation classe des carrés de 1 km² selon la densité, la contiguïté et la taille de population, ce qui permet de comparer les pays entre eux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une même règle pour tous les pays",
+        "text": "Chaque pays définissait jusqu'ici l'urbain à sa manière. Le rapport World Urbanization Prospects 2025 de la division de la population de l'ONU utilise pour la première fois le « degré d'urbanisation », une approche géospatiale harmonisée en trois catégories : villes, petites villes et zones rurales. Eurostat, qui applique cette méthode, explique qu'elle repose sur une grille de carrés de 1 km², classés selon la densité de population, la contiguïté et la taille de population. L'ONU définit les petites villes comme des groupements d'au moins 5 000 habitants avec une densité d'au moins 300 habitants au km². L'écart avec les définitions nationales est grand : additionnées, celles-ci donnent 58 % de population urbaine en 2025, contre 81 % vivant en villes ou petites villes selon la méthode commune."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des villes plus nombreuses, mais surtout petites",
+        "text": "En 2025, les villes abritent 45 % des 8,2 milliards d'habitants de la planète, plus du double des 20 % de 1950 ; la part des petites villes est passée de 40 à 36 % et celle des zones rurales a été divisée par deux, à 19 %. Le nombre de mégapoles a quadruplé, de 8 en 1975 à 33 en 2025, dont 19 en Asie, et devrait atteindre 37 en 2050. Mais sur les 12 000 villes recensées en 2025, 96 % ont moins d'un million d'habitants. Les petites et moyennes villes croissent plus vite, notamment en Afrique subsaharienne et en Asie centrale et du Sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où se fera la croissance",
+        "text": "Selon l'ONU, plus de la moitié des 986 millions de citadins supplémentaires attendus d'ici 2050 se concentreront dans sept pays : Inde, Nigeria, Pakistan, République démocratique du Congo, Égypte, Bangladesh et Éthiopie. Les deux tiers de la croissance démographique mondiale d'ici 2050 devraient avoir lieu dans les villes, et l'essentiel du reste dans les petites villes. La population rurale mondiale devrait culminer dans les années 2040 puis décliner ; l'Afrique subsaharienne est la seule région où elle continue de croître nettement. À l'inverse, plus de 3 000 villes ont perdu des habitants entre 2015 et 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Services et espace : le prix de la croissance",
+        "text": "L'ONU décrit des campagnes confrontées au vieillissement et au départ des jeunes vers les villes et petites villes. Cette croissance consomme de l'espace : la surface bâtie par personne est passée de 43 à 63 m² entre 1975 et 2025, et environ 60 % des terres converties à un usage urbain depuis 1970 étaient des terres agricoles productives. Les villes qui grandissent doivent fournir des services à davantage d'habitants, alors que les plus petites manquent souvent de capacités de planification. L'ONU appelle à des investissements coordonnés dans les transports, le numérique, les infrastructures et les services essentiels."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU, division de la population, World Urbanization Prospects 2025 : dix messages clés (novembre 2025)",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+      },
+      {
+        "label": "ONU DESA, « Latest urbanization data reveal world's most populous cities », décembre 2025",
+        "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+      },
+      {
+        "label": "Eurostat, méthodologie du degré d'urbanisation",
+        "url": "https://ec.europa.eu/eurostat/web/degree-of-urbanisation/methodology"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle part de la population mondiale vit dans des villes en 2025, selon l'ONU ?",
+        "answer": "45 % des 8,2 milliards d'habitants, contre 20 % en 1950."
+      },
+      {
+        "question": "Qu'est-ce que la méthode du « degré d'urbanisation » ?",
+        "answer": "Une méthode commune qui classe le territoire en villes, petites villes et zones rurales à partir de carrés de 1 km², selon la densité, la contiguïté et la taille de population."
+      },
+      {
+        "question": "Combien de mégapoles comptait le monde en 2025 ?",
+        "answer": "33, contre 8 en 1975 ; 19 sont en Asie, et l'ONU en prévoit 37 en 2050."
+      },
+      {
+        "question": "Dans quelle région la population rurale continue-t-elle de croître nettement ?",
+        "answer": "En Afrique subsaharienne, seule région dans ce cas selon l'ONU."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-un-deficit-commercial-et-pourquoi-il-n-est-pas-forcement-mauvais",
+    "title": "Qu'est-ce qu'un déficit commercial, et pourquoi il n'est pas forcément mauvais",
+    "summary": "Un pays est en déficit commercial quand il importe plus de biens qu'il n'en exporte. La France l'est chaque année : -64,9 milliards d'euros en 2025, après -159,7 milliards en 2022, selon les douanes reprises par l'Insee. Le FMI rappelle que ce solde reflète surtout l'écart entre l'épargne et l'investissement d'un pays, et qu'un déficit ne se juge qu'en connaissant ses causes. Chiffres en données brutes, exportations et importations comptées franco à bord.",
+    "topic": "economie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En France, la balance commerciale ne couvre que les biens : elle compare la valeur des biens exportés et celle des biens importés ; les services sont suivis à part.",
+      "Selon les douanes, diffusées par l'Insee, le solde des biens de la France est passé de -159,7 milliards d'euros en 2022 à -64,9 milliards en 2025.",
+      "Pour le FMI, un déficit peut signaler un problème de compétitivité comme une économie qui investit beaucoup ; sans en connaître les causes, on ne peut pas le dire bon ou mauvais."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition plus étroite qu'on ne croit",
+        "text": "L'Insee définit la balance commerciale comme le compte qui retrace la valeur des biens exportés et celle des biens importés. Si les exportations dépassent les importations, la balance est excédentaire ; dans le cas inverse, le pays a un déficit commercial. En France, ce compte ne couvre que les biens : les services sont pris en compte dans la balance des biens et des services, alors que dans d'autres pays la balance commerciale inclut directement les services. Comparer deux pays demande donc de vérifier ce que chacun range sous ce nom."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas français en chiffres",
+        "text": "D'après les chiffres des douanes diffusés par l'Insee, la France a exporté pour 616,5 milliards d'euros de biens en 2025 et en a importé pour 681,4 milliards, soit un solde de -64,9 milliards. Le déficit avait atteint -159,7 milliards en 2022, avant de revenir à -96,6 milliards en 2023 puis -77,7 milliards en 2024. Ce sont des données brutes estimées, où exportations et importations sont comptées franco à bord, y compris le matériel militaire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un miroir de l'épargne et de l'investissement",
+        "text": "Le FMI rappelle que la balance courante, qui ajoute au commerce les revenus et transferts venus de l'étranger, peut s'écrire comme la différence entre l'épargne nationale et l'investissement. Pour la plupart des pays, l'écart entre balance commerciale et balance courante est faible, si bien que les déficits commerciaux entraînent souvent les déficits courants. Un déficit peut donc venir d'une épargne faible, d'un investissement élevé, ou des deux. Le FMI ajoute que des mesures protectionnistes ont peu de chances d'améliorer ce solde, faute de lien évident avec l'épargne ou l'investissement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Quand un déficit devient un risque",
+        "text": "Un déficit persistant accumule des dettes envers le reste du monde, qu'il faudra un jour rembourser. Le FMI cite des retournements brutaux quand les financements privés se sont retirés, comme au Mexique en 1995 ou en Thaïlande en 1997, et des facteurs souvent associés à ces crises : taux de change réel surévalué, réserves de change insuffisantes, crédit intérieur trop rapide. À l'inverse, un déficit peut refléter un choc temporaire ou une économie productive qui investit plus qu'elle n'épargne. Dans un article de septembre 2026, le FMI souligne enfin que le déficit d'un pays est l'excédent d'un autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la balance commerciale",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1649"
+      },
+      {
+        "label": "Insee, solde de la balance commerciale en biens, données annuelles de 1971 à 2025 (source DGDDI)",
+        "url": "https://www.insee.fr/fr/statistiques/2381430"
+      },
+      {
+        "label": "FMI, Finance & Développement, « Current Account Deficits » (série Back to Basics)",
+        "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Current-Account-Deficits"
+      },
+      {
+        "label": "FMI, Finance & Développement, « A World Seeking Balance », septembre 2026",
+        "url": "https://www.imf.org/en/publications/fandd/issues/2026/09/back-to-basics-a-world-seeking-balance-manasa-patnam"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "En France, que couvre la balance commerciale ?",
+        "answer": "Seulement les biens : elle compare la valeur des biens exportés et celle des biens importés. Les services sont suivis dans la balance des biens et des services."
+      },
+      {
+        "question": "Quand dit-on qu'un pays a un déficit commercial ?",
+        "answer": "Quand la valeur de ses importations de biens dépasse celle de ses exportations."
+      },
+      {
+        "question": "Quel était le solde commercial des biens de la France en 2025 ?",
+        "answer": "-64,9 milliards d'euros, selon les douanes diffusées par l'Insee, contre -159,7 milliards en 2022."
+      },
+      {
+        "question": "Selon le FMI, de quel écart la balance courante est-elle le reflet ?",
+        "answer": "De l'écart entre l'épargne nationale et l'investissement : un déficit peut venir d'une épargne faible, d'un investissement élevé, ou des deux."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-marches-financiers-reagissent-aux-surprises-plutot-qu-aux-nouvelles",
+    "title": "Pourquoi les marchés financiers réagissent aux surprises plutôt qu'aux nouvelles attendues",
+    "summary": "Les prix des actions et des obligations intègrent ce que les investisseurs attendent déjà : seule une information nouvelle, une surprise, les fait bouger. C'est l'idée récompensée par le prix Nobel d'économie 2013, décerné à Eugene Fama, Lars Peter Hansen et Robert Shiller. Les chercheurs de la Banque centrale européenne (BCE) l'illustrent en mesurant, minute par minute, la réaction des taux à ses annonces.",
+    "topic": "finance",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon les travaux récompensés par le Nobel 2013, il est impossible de prévoir l'évolution des cours sur quelques jours ou semaines, mais possible d'anticiper leur tendance générale sur de longues périodes.",
+      "Les marchés intègrent très vite l'information : après la réaction initiale à une nouvelle, le prix d'une action devient très difficile à prévoir.",
+      "La BCE mesure l'effet de ses décisions par l'écart entre ce que les marchés attendaient et ce qui est annoncé ; les journées sans aucune surprise sont étonnamment rares."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prix qui contient déjà l'avenir attendu",
+        "text": "Le comité Nobel résume le constat central : il n'existe aucun moyen de prévoir si le prix des actions et des obligations va monter ou baisser dans les prochains jours ou semaines. Si les marchés fonctionnent bien, les prix devraient avoir très peu de prévisibilité, car les cours passés sont de très peu d'utilité pour prédire les rendements immédiats. Eugene Fama a montré que le marché semblait intégrer l'information très rapidement : après la réaction initiale à une nouvelle, le prix d'une action est extrêmement difficile à prévoir. Ce qui reste, ce sont des mouvements aléatoires qui reflètent l'arrivée de nouvelles."
+      },
+      {
+        "kind": "fait",
+        "heading": "La surprise, mesurée à la minute",
+        "text": "Les économistes de la BCE étudient la réaction des marchés en comparant les prix juste avant et juste après une annonce. La BCE publie sa décision dans un communiqué à 13h45, puis l'explique en conférence de presse à 14h30 ; les chercheurs mesurent les variations des taux d'intérêt dans chaque fenêtre. Le 3 décembre 2015, les marchés ont été déçus : ils attendaient une baisse de taux plus forte et une extension plus importante des achats de titres, et les rendements sont montés. À l'inverse, certains jours n'apportent aucune surprise, mais ils sont étonnamment rares : il y a généralement une nouvelle, surtout pendant la conférence de presse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Anticipations, oui ; prédiction parfaite, non",
+        "text": "Une décision connue d'avance ne fait donc presque pas bouger les prix : c'est l'écart avec ce qui était attendu qui compte. Cela ne veut pas dire que les marchés voient juste. Robert Shiller, colauréat du Nobel 2013, a montré que les cours des actions bougent beaucoup plus que ce que peuvent expliquer les dividendes, et que les rendements suivent une tendance prévisible sur le long terme. Les marchés anticipent l'avenir avec l'information disponible, mais leurs anticipations peuvent être excessives ou se corriger brutalement."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que cela change pour un lecteur",
+        "text": "Quand un titre annonce qu'une hausse de taux a été « bien accueillie » ou « sanctionnée » par les marchés, la vraie question est souvent : était-elle attendue ? Une bonne nouvelle déjà anticipée peut laisser les cours stables, voire les faire baisser si elle est moins bonne que prévu, comme le montre l'exemple de décembre 2015 relevé par la BCE."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Prix Nobel, information grand public sur le prix d'économie 2013 (Fama, Hansen, Shiller)",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/popular-information/"
+      },
+      {
+        "label": "BCE, Research Bulletin, « How do financial markets react to monetary policy signals? », 2020",
+        "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2020/html/ecb.rb200722~528ea64f0d.en.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Peut-on prévoir l'évolution des cours de Bourse sur quelques jours ?",
+        "answer": "Non : selon les travaux récompensés par le Nobel 2013, c'est impossible à court terme, mais la tendance générale est plus prévisible sur de longues périodes."
+      },
+      {
+        "question": "Pourquoi une décision attendue fait-elle peu bouger les marchés ?",
+        "answer": "Parce que les prix intègrent déjà ce que les investisseurs attendent : seul l'écart avec les attentes, la surprise, les fait réagir."
+      },
+      {
+        "question": "Qui a reçu le prix Nobel d'économie 2013 ?",
+        "answer": "Eugene Fama, Lars Peter Hansen et Robert Shiller."
+      },
+      {
+        "question": "Qu'a montré Robert Shiller sur les cours des actions ?",
+        "answer": "Qu'ils bougent beaucoup plus que ce que peuvent expliquer les dividendes, et que les rendements suivent une tendance prévisible sur le long terme."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-une-usine-ralentit-ou-s-arrete-demande-pieces-main-d-uvre-et",
+    "title": "Pourquoi une usine ralentit ou s'arrête : demande, pièces, main-d'œuvre et maintenance",
+    "summary": "Une usine peut tourner au ralenti faute de commandes, faute de pièces, faute de bras, ou s'arrêter pour maintenance. Les enquêtes de l'Insee auprès des industriels mesurent ces freins, et la direction générale du Trésor les analyse trimestre après trimestre. En 2025, la demande insuffisante était le premier frein en France, loin devant les pénuries d'approvisionnement qui dominaient jusqu'en 2023. Chiffres tirés des enquêtes de conjoncture de l'Insee, réponses déclaratives des chefs d'entreprise.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le Trésor, la demande est restée en 2025 le principal frein à la production industrielle : en novembre 2025, 37 % des entreprises déclaraient une demande insuffisante, selon l'Insee.",
+      "Les difficultés d'approvisionnement, qui avaient culminé près de 70 %, ont nettement reculé depuis 2023 ; mais en 2026 des tensions sur les moteurs et équipements ont encore freiné l'aéronautique.",
+      "En juillet 2026, l'Insee mesurait un taux d'utilisation des capacités de 82 %, et 42 % des industriels disaient ne pas pouvoir produire plus avec leurs moyens actuels."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Premier frein : les commandes",
+        "text": "Une usine ne produit que ce qu'elle peut vendre. Selon la direction générale du Trésor, la demande est restée en 2025 le principal frein à la production dans l'industrie française : en novembre 2025, 37 % des entreprises industrielles déclaraient une demande insuffisante, d'après l'Insee, un niveau proche de ceux d'avant 2020. Quand les carnets de commandes se vident, les entreprises réduisent les cadences, ferment des équipes ou arrêtent temporairement des lignes. Les industries agroalimentaires ont ainsi vu leur production reculer en 2025, en miroir d'une consommation alimentaire en berne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pièces manquantes et main-d'œuvre",
+        "text": "Une usine peut aussi avoir des commandes et ne pas pouvoir les honorer. Les difficultés d'approvisionnement ont été très fortes jusqu'en 2023, avec un pic proche de 70 %, avant de reculer nettement, selon le Trésor. Elles n'ont pas disparu : au troisième trimestre 2026, des tensions d'approvisionnement en moteurs et en équipements ont freiné les cadences de l'aéronautique, malgré des carnets de commandes bien garnis. Le manque de personnel est une contrainte plus persistante : en novembre 2025, 11,1 % des entreprises industrielles déclaraient manquer de main-d'œuvre, et les difficultés de recrutement freinaient la montée en cadence, notamment dans l'aéronautique et le ferroviaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Arrêts programmés et aléas extérieurs",
+        "text": "Certains arrêts sont prévus. Le Trésor relevait que la production de cokéfaction et de raffinage avait rebondi de 10,6 % au troisième trimestre 2025, après plusieurs arrêts planifiés de raffineries pour maintenance entre mars et mai. D'autres viennent de l'extérieur : en 2026, une sécheresse prolongée jusqu'en septembre a réduit la disponibilité de certaines centrales nucléaires et la production hydroélectrique, et les faibles récoltes de l'été ont pénalisé l'agroalimentaire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Mesurer la marge de manœuvre",
+        "text": "L'enquête trimestrielle de l'Insee donne deux repères. Le taux d'utilisation des capacités de production indique la part des moyens réellement utilisée : 82 % en juillet 2026, juste au-dessous de sa moyenne de longue période de 83 %. Les « goulots de production » mesurent la part d'entreprises qui ne pourraient pas produire davantage avec leurs moyens actuels si elles recevaient plus de commandes : 42 % en juillet 2026, nettement au-dessus de la moyenne de 25 %. Une usine peut donc être à la fois freinée par la demande dans un secteur et bloquée par ses capacités dans un autre : ces indicateurs sont des déclarations des chefs d'entreprise, utiles pour repérer le frein dominant plutôt que pour expliquer chaque arrêt."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, Informations rapides n° 179, enquête trimestrielle de conjoncture dans l'industrie, juillet 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9030956"
+      },
+      {
+        "label": "Direction générale du Trésor, Flash conjoncture France, « La demande a été le principal frein à la production industrielle en 2025 », 21 novembre 2025",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2025/11/21/flash-conjoncture-france-la-demande-a-ete-le-principal-frein-a-la-production-industrielle-en-2025"
+      },
+      {
+        "label": "Direction générale du Trésor, Flash conjoncture France sur l'activité industrielle au 3e trimestre 2026, 13 novembre 2026",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/11/13/l-activite-dans-l-industrie-a-fortement-recule-au-3e-trimestre-mais-un-rebond-est-attendu-au-4e-trimestre"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel était le principal frein à la production industrielle en France en 2025 ?",
+        "answer": "La demande insuffisante : en novembre 2025, 37 % des entreprises industrielles la déclaraient, selon l'Insee."
+      },
+      {
+        "question": "Que mesure le taux d'utilisation des capacités de production ?",
+        "answer": "La part des moyens de production réellement utilisée ; il était de 82 % en juillet 2026 dans l'industrie manufacturière, selon l'Insee."
+      },
+      {
+        "question": "Qu'appelle-t-on « goulots de production » dans l'enquête de l'Insee ?",
+        "answer": "La part d'entreprises qui ne pourraient pas produire davantage avec leurs moyens actuels si elles recevaient plus de commandes : 42 % en juillet 2026."
+      },
+      {
+        "question": "Quel frein a nettement reculé depuis 2023 dans l'industrie ?",
+        "answer": "Les difficultés d'approvisionnement, qui avaient culminé près de 70 % avant de reculer nettement, selon le Trésor."
+      }
+    ]
+  },
+  {
     "slug": "puces-l-ue-presse-washington-de-renoncer-au-match-act-qui-viserait-asml",
     "title": "Puces : l'UE presse Washington de renoncer au MATCH Act, qui viserait ASML",
     "summary": "Réunis à Bruxelles le 30 novembre 2026, les ministres du Commerce de l'UE ont fait part aux États-Unis de leurs inquiétudes sur le MATCH Act, une proposition de loi américaine qui imposerait aux alliés des contrôles à l'exportation d'équipements de fabrication de puces vers la Chine. Le commissaire Maroš Šefčovič a jugé que « les contrôles entre alliés doivent être convenus, pas imposés ». Ce compte rendu s'appuie sur la Commission européenne, l'agence Reuters, EUobserver et Eurostat.",

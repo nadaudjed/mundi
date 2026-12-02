@@ -1,5 +1,361 @@
 [
   {
+    "slug": "texas-fevrier-2021-le-grand-froid-qui-a-prive-d-electricite-4-5-millions-de",
+    "title": "Texas, février 2021 : le grand froid qui a privé d'électricité 4,5 millions de personnes",
+    "summary": "En février 2021, une vague de froid gèle centrales et puits de gaz au Texas. L'opérateur ERCOT coupe 20 000 MW de consommation pour éviter l'effondrement du réseau ; plus de 4,5 millions de personnes perdent le courant, parfois quatre jours. Le régulateur fédéral FERC a ensuite publié 28 recommandations. Un récit utile alors que l'hiver met à l'épreuve les réseaux européens.",
+    "topic": "energie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le régulateur fédéral FERC, au Texas et dans le centre-sud des États-Unis, 1 045 unités de production ont subi 4 124 arrêts, baisses de puissance ou échecs de démarrage, soit 61 800 MW perdus.",
+      "Sur l'ensemble de cette zone, le gel des équipements et les problèmes de combustible expliquent 75,6 % de ces défaillances ; les centrales au gaz représentent 58 % des unités touchées.",
+      "Au moins 246 personnes sont mortes directement ou indirectement, selon le bilan repris par Wikipedia ; certaines estimations vont jusqu'à 702."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des centrales qui gèlent",
+        "text": "Du 10 au 27 février 2021, plusieurs tempêtes hivernales frappent le Texas, dont celle baptisée Uri du 13 au 17 février. Les équipements électriques n'y étaient pas adaptés au grand froid. Selon l'enquête des régulateurs américains FERC et NERC, qui couvre le Texas et le reste du centre-sud des États-Unis, 1 045 unités de production ont connu 4 124 arrêts, baisses de puissance ou échecs de démarrage, soit 61 800 MW de production perdue. La production de gaz combinée du Texas, de l'Oklahoma et de la Louisiane a chuté de plus de 50 % par rapport à la moyenne du 1er au 5 février, à environ 20 milliards de pieds cubes par jour."
+      },
+      {
+        "kind": "fait",
+        "heading": "20 000 MW coupés pour sauver le réseau",
+        "text": "Le 15 février à 1 h 25, l'opérateur du réseau texan, ERCOT, lance des coupures tournantes. Il ordonne au total 20 000 MW de délestage, le plus important délestage contrôlé de l'histoire des États-Unis selon la FERC. Plus de 4,5 millions de personnes perdent l'électricité, certaines pendant quatre jours. Selon ERCOT, cité par Wikipedia, le réseau était à 4 minutes et 37 secondes d'une défaillance complète. Le réseau texan est largement séparé des deux grands réseaux nationaux, ce qui a limité les importations d'électricité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Causes et bilan",
+        "text": "Selon le rapport final de la FERC, qui porte sur le Texas et le centre-sud des États-Unis, le gel (44,2 %) et les problèmes de combustible (31,4 %) expliquent 75,6 % des défaillances imprévues. Les centrales au gaz représentent 58 % des unités touchées, devant l'éolien (27 %), le charbon (6 %) et le solaire (2 %). Au moins 246 personnes sont mortes directement ou indirectement, certaines estimations allant jusqu'à 702. Le rapport final contient 28 recommandations, dont des règles de protection des centrales contre le froid."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode apprend aux réseaux européens",
+        "text": "La crise texane montre que la sécurité électrique en hiver ne dépend pas seulement des capacités installées, mais de leur résistance au froid, de l'approvisionnement en combustible et des liaisons avec les voisins. Ce sont ces mêmes questions que posent, en Europe, la pointe de consommation hivernale et les jours de forte tension sur le réseau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FERC – Final report on February 2021 freeze",
+        "url": "https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations"
+      },
+      {
+        "label": "FERC – FERC-NERC staff review of 2021 winter freeze",
+        "url": "https://www.ferc.gov/news-events/news/ferc-nerc-staff-review-2021-winter-freeze-recommend-standards-improvements"
+      },
+      {
+        "label": "Wikipedia – 2021 Texas power crisis",
+        "url": "https://en.wikipedia.org/wiki/2021_Texas_power_crisis"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien de mégawatts l'opérateur texan ERCOT a-t-il délestés en février 2021 ?",
+        "answer": "20 000 MW, le plus important délestage contrôlé de l'histoire des États-Unis selon la FERC."
+      },
+      {
+        "question": "Quelles sont les deux principales causes des défaillances de centrales au Texas et dans le centre-sud des États-Unis en février 2021 ?",
+        "answer": "Le gel des équipements (44,2 %) et les problèmes de combustible (31,4 %), soit 75,6 % des défaillances."
+      },
+      {
+        "question": "Combien de personnes ont perdu l'électricité au Texas en février 2021 ?",
+        "answer": "Plus de 4,5 millions, certaines pendant quatre jours."
+      },
+      {
+        "question": "Pourquoi le Texas a-t-il eu du mal à importer de l'électricité en 2021 ?",
+        "answer": "Son réseau est largement séparé des deux grands réseaux nationaux américains, avec peu de liaisons."
+      }
+    ]
+  },
+  {
+    "slug": "paris-1883-le-prefet-poubelle-impose-la-boite-a-ordures-et-deja-le-tri",
+    "title": "Paris, 1883 : le préfet Poubelle impose la boîte à ordures, et déjà le tri",
+    "summary": "Le 24 novembre 1883, le préfet de la Seine Eugène Poubelle oblige les propriétaires parisiens à fournir des récipients fermés pour les ordures. Un second arrêté, le 7 mars 1884, organise la collecte. Les sources divergent sur l'arrêté qui prévoyait le tri en trois catégories, mais toutes montrent que la mesure était mal acceptée. Ce récit éclaire une question toujours d'actualité : faire trier les déchets à la maison.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 24 novembre 1883, Eugène Poubelle, préfet de la Seine, oblige les propriétaires d'immeubles parisiens à fournir des récipients fermés par un couvercle pour les ordures ménagères.",
+      "Le 7 mars 1884, un second arrêté organise un ramassage quotidien par des voitures à cheval ; le tri en trois catégories y figure selon une source, il en disparaît selon une autre.",
+      "La mesure se heurte aux propriétaires, aux chiffonniers et à une campagne de presse ; le mot « poubelle » entre en 1890 dans un supplément du Grand Dictionnaire universel du XIXe siècle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un arrêté contre les ordures jetées dans la rue",
+        "text": "Le 24 novembre 1883, sous la IIIe République, Eugène Poubelle, préfet du département de la Seine, oblige les propriétaires d'immeubles parisiens à fournir des récipients munis d'un couvercle pour les ordures ménagères. Selon le magazine Connexion, un second arrêté, le 7 mars 1884, organise les premières collectes municipales, assurées chaque jour par des voitures à cheval. Poubelle a été préfet de la Seine de 1883 à 1896, après avoir dirigé d'autres départements, dont la Charente, l'Isère, la Corse, le Doubs et les Bouches-du-Rhône."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois récipients et un premier tri",
+        "text": "Selon l'encyclopédie Wikipedia, l'arrêté du 7 mars 1884 oblige les propriétaires à fournir à leurs résidents trois récipients couverts de 40 à 120 litres, entre lesquels les déchets devaient être répartis : ce qui peut être composté, le papier et le chiffon, la vaisselle et les coquilles. Le magazine Connexion place au contraire les trois récipients (matières compostables, papiers et tissus, vaisselle, verre et coquilles d'huîtres) dans l'arrêté du 24 novembre 1883 et indique que celui du 7 mars 1884 les remplace par une seule boîte. Les deux sources s'accordent sur l'existence d'un tri prévu dès l'origine, pas sur le texte qui le contenait."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mesure mal accueillie",
+        "text": "Les propriétaires rechignent à payer les récipients. Les chiffonniers, qui vivaient de ce qu'ils récupéraient dans les ordures, y voient une menace pour leur gagne-pain. Selon Connexion, une vaste campagne de presse cherche à discréditer le projet, et un article du Figaro du 16 janvier 1884 emploie pour la première fois l'expression « boîtes Poubelle ». Le nom reste : le mot poubelle, devenu nom commun, apparaît en 1890 dans un supplément du Grand Dictionnaire universel du XIXe siècle. Après un retour du choléra en 1892, Poubelle décide en 1894 que tous les immeubles devront être raccordés directement aux égouts, aux frais des propriétaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire parle encore aujourd'hui",
+        "text": "L'épisode montre que le tri à la source n'est pas une idée récente, et que sa difficulté non plus : il fallait déjà convaincre ceux qui payent les équipements et ceux qui vivaient de la récupération. Les débats actuels sur le tri et le recyclage des déchets ménagers posent des questions comparables de coût, d'habitudes et de partage des rôles, même si les techniques et les règles ont profondément changé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Connexion – Dustbins are named after French recycling innovator",
+        "url": "https://connexionfrance.com/Mag/French-Facts/Dustbins-are-named-after-French-recycling-innovator"
+      },
+      {
+        "label": "Wikipedia – Eugène Poubelle",
+        "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Poubelle"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle obligation le préfet Poubelle impose-t-il le 24 novembre 1883 ?",
+        "answer": "Les propriétaires d'immeubles parisiens doivent fournir des récipients munis d'un couvercle pour les ordures ménagères."
+      },
+      {
+        "question": "Que prévoit l'arrêté du 7 mars 1884 selon l'encyclopédie Wikipedia ?",
+        "answer": "Les propriétaires doivent fournir à leurs résidents trois récipients couverts de 40 à 120 litres."
+      },
+      {
+        "question": "Pourquoi les chiffonniers s'opposent-ils aux boîtes du préfet Poubelle ?",
+        "answer": "Ils vivaient de ce qu'ils récupéraient dans les ordures et y voyaient une menace pour leur gagne-pain."
+      },
+      {
+        "question": "Quand le mot « poubelle » entre-t-il dans un dictionnaire ?",
+        "answer": "En 1890, dans un supplément du Grand Dictionnaire universel du XIXe siècle."
+      }
+    ]
+  },
+  {
+    "slug": "3-decembre-1992-merry-christmas-le-premier-sms-envoye-d-un-ordinateur",
+    "title": "3 décembre 1992 : « Merry Christmas », le premier SMS envoyé d'un ordinateur",
+    "summary": "Le 3 décembre 1992, l'ingénieur britannique Neil Papworth envoie depuis un ordinateur le premier SMS de l'histoire, « Merry Christmas », au téléphone d'un dirigeant de Vodafone. Limité à 160 caractères, le message texte devient un usage de masse. Une histoire qui éclaire la fin programmée des anciens réseaux mobiles.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 3 décembre 1992, Neil Papworth, ingénieur de 22 ans travaillant pour Sema Group Telecoms, envoie « Merry Christmas » depuis un ordinateur au téléphone de Richard Jarvis, directeur de Vodafone.",
+      "Les téléphones de l'époque ne pouvaient pas encore répondre par texte ; Nokia sort un an plus tard un téléphone capable d'envoyer des SMS, et les échanges entre réseaux arrivent en 1999.",
+      "En 2001, environ un milliard de textos sont envoyés chaque mois au Royaume-Uni, selon History.com."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un message tapé sur un clavier d'ordinateur",
+        "text": "Le 3 décembre 1992, Neil Papworth, ingénieur de 22 ans qui travaille pour Sema Group Telecoms comme développeur et testeur pour Vodafone, envoie le premier SMS depuis un ordinateur. Le texte tient en deux mots, « Merry Christmas ». Il arrive, via le réseau Vodafone, sur le téléphone de Richard Jarvis, directeur de Vodafone, qui assiste à une fête de fin d'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "160 caractères, puis un usage de masse",
+        "text": "Les premiers messages sont limités à 160 caractères en raison des contraintes de bande passante. À l'époque, les téléphones ne peuvent pas répondre par texte. Un an plus tard, Nokia commercialise un téléphone capable d'envoyer des SMS, et à partir de 1999 les messages peuvent circuler entre réseaux différents. En 2001, environ un milliard de textos sont envoyés chaque mois au Royaume-Uni, selon History.com."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cette histoire dit des réseaux d'aujourd'hui",
+        "text": "Le SMS est né comme un service annexe des réseaux mobiles de deuxième génération et a survécu à plusieurs générations de technologies. Son histoire rappelle qu'un usage peut dépendre longtemps d'une infrastructure ancienne : c'est l'un des enjeux de l'arrêt progressif des vieux réseaux mobiles, qui oblige à vérifier que les services les plus simples continuent de fonctionner sur les nouveaux."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vodafone – 25 ans du premier SMS",
+        "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
+      },
+      {
+        "label": "History.com – First SMS text message sent",
+        "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel est le texte du premier SMS de l'histoire ?",
+        "answer": "« Merry Christmas », envoyé le 3 décembre 1992 par l'ingénieur Neil Papworth."
+      },
+      {
+        "question": "Depuis quel appareil le premier SMS a-t-il été envoyé ?",
+        "answer": "Depuis un ordinateur, car les téléphones de l'époque ne pouvaient pas encore écrire de messages."
+      },
+      {
+        "question": "Quelle était la longueur maximale des premiers SMS ?",
+        "answer": "160 caractères, en raison des contraintes de bande passante."
+      },
+      {
+        "question": "Depuis quand les SMS peuvent-ils circuler entre réseaux mobiles différents ?",
+        "answer": "Depuis 1999."
+      }
+    ]
+  },
+  {
+    "slug": "argentine-decembre-2001-la-fin-du-peso-a-parite-avec-le-dollar",
+    "title": "Argentine, décembre 2001 : la fin du peso à parité avec le dollar",
+    "summary": "En décembre 2001, l'Argentine fait défaut sur sa dette publique après dix ans de peso arrimé au dollar à parité, et abandonne ce régime début janvier 2002. Récit fondé sur l'évaluation publiée en 2004 par le Bureau indépendant d'évaluation du FMI et sur une analyse diffusée par l'université de Californie à Los Angeles (UCLA) ; les chiffres sociaux cités par cette dernière sont ceux d'un politologue et restent à prendre avec prudence. Il éclaire les débats actuels sur la dette et les régimes de change.",
+    "topic": "economie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Depuis 1991, le peso argentin était arrimé à parité au dollar américain pour casser une inflation qui atteignait environ 27 % par mois au début de 1991.",
+      "Début décembre 2001, le FMI annonce qu'il ne peut pas achever la revue de son programme, ce qui coupe de fait son soutien ; l'Argentine fait défaut ce même mois et abandonne la parité début janvier 2002.",
+      "En 2004, le bureau d'évaluation du FMI conclut que l'institution a eu tort de soutenir trop longtemps des politiques faibles, en accordant des dérogations répétées aux objectifs de déficit."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un peso égal à un dollar",
+        "text": "En 1991, l'Argentine arrime son peso au dollar américain, à parité, pour stopper l'hyperinflation, rappelle le Bureau indépendant d'évaluation du FMI : au début de 1991, l'inflation mensuelle tournait autour de 27 %. Le dispositif fonctionne d'abord, mais il prive le pays de la possibilité d'ajuster son taux de change. Selon ce bureau, les objectifs de déficit budgétaire sont manqués chaque année à partir de 1994, sans que le financement du FMI soit interrompu, grâce à des dérogations répétées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Décembre 2001, le décrochage",
+        "text": "Début décembre 2001, le FMI annonce que la revue en cours de son programme ne peut pas être achevée, ce qui marque selon son bureau d'évaluation la fin effective de son soutien financier ; ses engagements envers l'Argentine avaient atteint 22 milliards de dollars. Le même mois, l'Argentine fait défaut sur sa dette souveraine. La crise entraîne la démission du président, et début janvier 2002 le gouvernement abandonne la convertibilité. Les dépôts bancaires avaient été gelés, mesure restée connue sous le nom de « corralito »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un choc social",
+        "text": "Selon une analyse publiée en 2003 par le centre d'études latino-américaines de l'UCLA, qui rapporte une conférence du politologue Atilio Boron, des manifestations les 19 et 20 décembre 2001 font plus de 20 morts et le gouvernement de Fernando de la Rúa doit démissionner. Le politologue évoque aussi un peso tombé à environ 3,5 pour un dollar. Ces chiffres sont les siens et ne proviennent pas d'une statistique officielle consultée ici."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le FMI juge ses propres erreurs",
+        "text": "Dans son rapport de 2004, le bureau d'évaluation du FMI estime que l'institution a « commis une erreur » en soutenant trop longtemps des politiques faibles avant la crise. Il juge le soutien à la parité en 2001 justifiable au départ, mais considère que les fonds auraient ensuite été mieux employés à amortir le coût inévitable d'une sortie. Il recommande notamment des règles d'arrêt des pertes pour les programmes qui dérapent ; le conseil d'administration du FMI a approuvé ces conclusions dans leurs grandes lignes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La crise argentine reste un cas d'école chaque fois qu'un pays endetté défend un taux de change fixe ou négocie avec le FMI. Elle montre qu'un ancrage monétaire peut vaincre l'inflation, puis devenir un piège si les finances publiques ne suivent pas, et que repousser la sortie peut en alourdir le coût."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FMI, Bureau indépendant d'évaluation, « The IMF and Argentina, 1991-2001 » (2004)",
+        "url": "https://www.imf.org/external/np/ieo/2004/arg/eng/index.htm"
+      },
+      {
+        "label": "FMI, Bureau indépendant d'évaluation, résumé du rapport sur l'Argentine",
+        "url": "https://ieo.imf.org/-/media/IEO/Files/evaluations/completed/07-28-2004-report-on-the-evaluation-of-the-role-of-the-imf-in-argentina-1991-2001/072920043-exesum.ashx"
+      },
+      {
+        "label": "FMI, communiqué du Bureau indépendant d'évaluation n° 04/02, 29 juillet 2004",
+        "url": "https://www.imf.org/External/NP/ieo/2004/pr/eng/pr0402.htm"
+      },
+      {
+        "label": "UCLA Latin American Institute, « The Crisis in Argentina » (2003)",
+        "url": "https://www.international.ucla.edu/cisa/article/3566"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'était la convertibilité argentine instaurée en 1991 ?",
+        "answer": "Un régime qui arrimait le peso argentin au dollar américain à parité, pour stopper l'hyperinflation."
+      },
+      {
+        "question": "Que s'est-il passé pour la dette argentine en décembre 2001 ?",
+        "answer": "L'Argentine a fait défaut sur sa dette souveraine, après la fin effective du soutien financier du FMI."
+      },
+      {
+        "question": "Quand l'Argentine a-t-elle abandonné la parité peso-dollar ?",
+        "answer": "Début janvier 2002."
+      },
+      {
+        "question": "Quelle erreur le bureau d'évaluation du FMI a-t-il reprochée au FMI en Argentine ?",
+        "answer": "Avoir soutenu trop longtemps des politiques faibles, en accordant des dérogations répétées aux objectifs de déficit."
+      }
+    ]
+  },
+  {
+    "slug": "northern-rock-2007-premiere-panique-bancaire-britannique-depuis-l-epoque",
+    "title": "Northern Rock, 2007 : première panique bancaire britannique depuis l'époque victorienne",
+    "summary": "En septembre 2007, des files d'épargnants se forment devant les agences de la banque britannique Northern Rock après l'annonce d'une aide d'urgence de la Banque d'Angleterre. Récit fondé sur le rapport de la commission du Trésor de la Chambre des communes (janvier 2008) et sur la Cour des comptes britannique (NAO, mars 2009). Il éclaire les débats actuels sur la garantie des dépôts et la supervision des banques.",
+    "topic": "finance",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 13 septembre 2007 au soir, la BBC révèle que Northern Rock a demandé et obtenu une aide d'urgence de la Banque d'Angleterre ; dès le lendemain, de longues files se forment devant ses agences.",
+      "Les députés britanniques parlent de la première panique sur les dépôts d'une banque du Royaume-Uni depuis l'époque victorienne, la plus célèbre restant celle d'Overend, Gurney en mai 1866.",
+      "La commission juge le modèle de la banque « imprudent », trop dépendant des financements de marché, et estime que le régulateur a « systématiquement failli » ; la banque est nationalisée début 2008."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une banque financée par les marchés",
+        "text": "Selon la commission du Trésor de la Chambre des communes, les dirigeants de Northern Rock ont mené un modèle d'activité « imprudent », excessivement dépendant des financements de gros, c'est-à-dire des fonds empruntés sur les marchés plutôt que des dépôts. Le 9 août 2007, certains de ces marchés se ferment, rappelle la commission, qui consacre un second rapport à cette fermeture."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois jours de panique",
+        "text": "Le 13 septembre 2007, vers 20 h 30, la BBC annonce que Northern Rock a demandé et obtenu une aide financière d'urgence de la Banque d'Angleterre ; les conditions sont rendues publiques le lendemain à 7 heures. Le 14 septembre, de longues files se forment devant certaines agences, le site internet de la banque s'effondre et ses lignes téléphoniques sont saturées. Pour la commission, c'est la première panique bancaire au Royaume-Uni depuis l'époque victorienne ; la plus célèbre de l'histoire britannique avait touché Overend, Gurney and Co. en mai 1866, et une panique plus modeste avait frappé plusieurs banques fin 1878."
+      },
+      {
+        "kind": "fait",
+        "heading": "La garantie de l'État, puis la nationalisation",
+        "text": "La panique ne s'arrête qu'avec l'annonce d'une garantie publique des dépôts de Northern Rock, que les autorités n'avaient pas préparée à l'avance, selon la commission. La Cour des comptes britannique (NAO) indique que le Trésor a mis en place des garanties pour les déposants particuliers et pour les créanciers de gros, et qu'il a atteint son objectif de protéger les déposants et d'arrêter la panique. La banque est nationalisée début 2008, une option qui offrait selon le NAO la meilleure perspective de protéger l'intérêt des contribuables."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les leçons tirées par les députés",
+        "text": "Dans son rapport de janvier 2008, la commission estime que l'autorité des services financiers (FSA) a « systématiquement failli » à son devoir de s'assurer que Northern Rock ne ferait pas peser un risque systémique. Elle juge « discrédité » le système de co-assurance qui laissait une partie des pertes aux déposants, et recommande un fonds de protection des dépôts financé par les banques participantes. Le NAO, de son côté, reproche au Trésor de ne pas avoir évalué de façon assez systématique les risques qu'il prenait."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Northern Rock montre qu'une banque solvable sur le papier peut tomber faute de liquidités quand ses financements de marché se tarissent, et que la confiance des déposants se perd en quelques heures. La garantie des dépôts et la supervision de la liquidité, au cœur des règles bancaires débattues aujourd'hui en Europe et au Royaume-Uni, découlent en partie de cet épisode."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chambre des communes, commission du Trésor, « The run on the Rock », résumé (janvier 2008)",
+        "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtreasy/56/5603.htm"
+      },
+      {
+        "label": "Chambre des communes, commission du Trésor, « The run on the Rock », introduction",
+        "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtreasy/56/5604.htm"
+      },
+      {
+        "label": "National Audit Office, « HM Treasury: The nationalisation of Northern Rock » (mars 2009)",
+        "url": "https://www.nao.org.uk/wp-content/uploads/2009/03/0809298.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a déclenché la panique chez Northern Rock en septembre 2007 ?",
+        "answer": "L'annonce, le 13 septembre 2007, que la banque avait obtenu une aide d'urgence de la Banque d'Angleterre."
+      },
+      {
+        "question": "Pourquoi le modèle de Northern Rock était-il fragile ?",
+        "answer": "Il dépendait excessivement des financements de marché, qui se sont fermés à partir d'août 2007."
+      },
+      {
+        "question": "Qu'est-ce qui a arrêté la panique chez Northern Rock ?",
+        "answer": "L'annonce d'une garantie publique des dépôts de la banque par les autorités britanniques."
+      },
+      {
+        "question": "Quelle panique bancaire britannique est la plus célèbre avant Northern Rock ?",
+        "answer": "Celle d'Overend, Gurney and Co., en mai 1866."
+      }
+    ]
+  },
+  {
     "slug": "euro-numerique-la-bce-prepare-un-test-grandeur-nature-au-second-semestre-2027",
     "title": "Euro numérique : la BCE prépare un test grandeur nature au second semestre 2027",
     "summary": "Le 2 décembre 2026, la Banque centrale européenne (BCE) a publié le premier rapport d'étape de la phase actuelle du projet d'euro numérique, qui couvre la période de novembre 2025 à octobre 2026. Un projet pilote doit commencer au second semestre 2027 avec 36 prestataires de paiement, auprès du personnel des banques centrales. L'émission reste suspendue à l'adoption du règlement européen, toujours en négociation entre le Parlement et le Conseil.",

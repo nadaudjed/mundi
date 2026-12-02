@@ -1,5 +1,809 @@
 [
   {
+    "slug": "comment-fonctionne-le-dns-l-annuaire-qui-traduit-les-noms-de-sites-en-adresses",
+    "title": "Comment fonctionne le DNS, l'annuaire qui traduit les noms de sites en adresses",
+    "summary": "Le DNS traduit un nom de domaine lisible, comme afnic.fr, en adresse IP utilisable par les machines. Il repose sur une arborescence qui part de la racine, puis des extensions comme .fr, et sur des résolveurs qui interrogent ces serveurs et gardent les réponses en cache. Les chiffres sur la racine datent d'un document de l'ICANN de mai 2020, ceux du .fr de fin 2023.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le DNS sert à traduire un nom de domaine convivial en une adresse IP ; un résolveur interroge successivement la racine, les serveurs de l'extension puis ceux du domaine.",
+      "La racine est servie par 13 identités, de a à m, administrées par douze organisations et réparties sur plus de 1 000 instances, selon l'ICANN en 2020.",
+      "DNSSEC ajoute des signatures pour garantir l'authenticité des réponses et limiter l'empoisonnement de cache ; le .fr a été signé le 14 septembre 2010."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des noms pour les humains, des numéros pour les machines",
+        "text": "Les ordinateurs se repèrent sur Internet grâce à des adresses numériques, les adresses IP. Le système de noms de domaine, ou DNS, sert à traduire un nom de domaine convivial en une adresse IP. Quand on tape une adresse dans un navigateur, celui-ci envoie la question à un résolveur, souvent fourni par le fournisseur d'accès, qui se charge de trouver la réponse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une arborescence qui part de la racine",
+        "text": "Les noms sont organisés en arbre inversé : la racine au sommet, puis les domaines de premier niveau comme .fr ou .com, puis les domaines de deuxième niveau comme afnic.fr. Le résolveur interroge d'abord un serveur racine, qui ne connaît que les domaines de premier niveau et indique les serveurs compétents pour .fr. Ceux-ci désignent à leur tour les serveurs qui font autorité pour le domaine recherché. Selon un document de l'ICANN de mai 2020, la racine repose sur 13 identités, nommées de a.root-servers.net à m.root-servers.net, administrées par douze organisations et réparties sur plus de 1 000 machines dans des centaines de villes. Le .fr est géré par l'Afnic, qui comptait 4 133 832 noms fin 2023."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cache, et ses failles",
+        "text": "Pour ne pas refaire tout le chemin à chaque requête, le résolveur garde une copie des réponses dans un cache. Chaque entrée a une durée de vie, le TTL, pendant laquelle il répond sans relancer la résolution. Ce cache est aussi une cible : l'empoisonnement de cache consiste à y glisser de fausses informations pour rediriger les utilisateurs vers des adresses frauduleuses. La faille dite Kaminsky, révélée en 2008, a montré l'ampleur du risque. Le DNS est aussi visé par des attaques par déni de service distribué, qui cherchent à saturer les serveurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Signer plutôt que chiffrer",
+        "text": "La parade principale est DNSSEC, une extension de sécurité qui garantit l'authenticité et l'intégrité des réponses grâce à des signatures cryptographiques : le résolveur vérifie ces signatures et rejette les données altérées. DNSSEC ne chiffre pas les échanges, il ne cache donc pas les sites consultés. La racine n'a été signée qu'en 2010, et le .fr le 14 septembre 2010. Les registres comme l'Afnic exigent par ailleurs que chaque nom soit installé sur au moins deux serveurs de noms, pour qu'une panne isolée ne rende pas un site introuvable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ICANN, OCTO-010, bref aperçu du système des serveurs racine",
+        "url": "https://icann.org/octo-010-fr.pdf"
+      },
+      {
+        "label": "Afnic, La Lettre Afnic n°5",
+        "url": "https://www.afnic.fr/wp-media/uploads/2024/04/La-Lettre-Afnic-N%C2%B05.pdf"
+      },
+      {
+        "label": "Afnic, DNS : types d'attaques et techniques de sécurisation",
+        "url": "https://afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-se%CC%81curisation.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert le DNS ?",
+        "answer": "À traduire un nom de domaine lisible par les humains en adresse IP utilisée par les machines."
+      },
+      {
+        "question": "Qu'est-ce qu'un résolveur DNS ?",
+        "answer": "Le serveur, souvent fourni par le fournisseur d'accès, qui interroge la racine puis les serveurs compétents pour trouver l'adresse d'un nom."
+      },
+      {
+        "question": "Combien d'identités de serveurs racine existe-t-il ?",
+        "answer": "13, nommées de a à m, administrées par douze organisations et réparties sur plus de 1 000 machines, selon l'ICANN en 2020."
+      },
+      {
+        "question": "Qu'est-ce que l'empoisonnement de cache DNS ?",
+        "answer": "Une attaque qui glisse de fausses informations dans le cache d'un résolveur pour rediriger les utilisateurs vers des adresses frauduleuses."
+      },
+      {
+        "question": "Que garantit DNSSEC, et que ne fait-il pas ?",
+        "answer": "Il garantit l'authenticité et l'intégrité des réponses par des signatures, mais il ne chiffre pas les échanges."
+      }
+    ]
+  },
+  {
+    "slug": "microentreprise-pme-eti-grande-entreprise-comment-classe-t-on-les-entreprises",
+    "title": "Microentreprise, PME, ETI, grande entreprise : comment classe-t-on les entreprises ?",
+    "summary": "En France, un décret de 2008 range les entreprises en quatre catégories selon leur effectif, leur chiffre d'affaires et leur total de bilan, sur le modèle de la définition européenne des PME de 2003. Ces seuils servent aux statistiques et à l'accès à de nombreuses aides. Les chiffres de répartition cités portent sur 2021, selon l'Insee.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une PME occupe moins de 250 personnes et réalise au plus 50 millions d'euros de chiffre d'affaires ou 43 millions d'euros de total de bilan ; une microentreprise, moins de 10 personnes et au plus 2 millions d'euros.",
+      "Une ETI compte moins de 5 000 personnes et au plus 1 500 millions d'euros de chiffre d'affaires ou 2 000 millions d'euros de bilan ; au-delà, c'est une grande entreprise.",
+      "En 2021, 294 grandes entreprises employaient 28 % des salariés en équivalent temps plein, contre 17 % pour 4,3 millions de microentreprises, selon l'Insee."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois critères, quatre catégories",
+        "text": "Le décret n°2008-1354, pris en application de la loi de modernisation de l'économie, définit quatre catégories d'entreprises pour les besoins de l'analyse statistique et économique : les microentreprises, les petites et moyennes entreprises, les entreprises de taille intermédiaire et les grandes entreprises. Le classement repose sur trois données du dernier exercice clos : l'effectif, le chiffre d'affaires et le total du bilan, c'est-à-dire la valeur de ce que l'entreprise possède."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les seuils",
+        "text": "Une PME occupe moins de 250 personnes et a un chiffre d'affaires annuel n'excédant pas 50 millions d'euros ou un total de bilan n'excédant pas 43 millions d'euros. Parmi elles, une microentreprise occupe moins de 10 personnes, avec un chiffre d'affaires ou un total de bilan d'au plus 2 millions d'euros. Une ETI n'est pas une PME, occupe moins de 5 000 personnes et a un chiffre d'affaires d'au plus 1 500 millions d'euros ou un total de bilan d'au plus 2 000 millions d'euros. Les autres sont des grandes entreprises. Le critère financier joue aussi seul : selon l'Insee, une entreprise de moins de 250 salariés qui dépasse à la fois 50 millions d'euros de chiffre d'affaires et 43 millions d'euros de bilan est une ETI."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une définition d'origine européenne",
+        "text": "Ces seuils reprennent la recommandation de la Commission européenne du 6 mai 2003, applicable depuis le 1er janvier 2005. Celle-ci distingue en plus la petite entreprise, qui occupe moins de 50 personnes et dont le chiffre d'affaires ou le total du bilan n'excède pas 10 millions d'euros. Elle demande de regarder les liens entre sociétés : une entreprise qui détient 25 % ou plus du capital ou des droits de vote d'une autre en est partenaire, et leurs chiffres doivent alors être en partie additionnés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Beaucoup de petites, quelques géantes",
+        "text": "Selon l'Insee, en 2021, 294 grandes entreprises employaient 4,2 millions de salariés en équivalent temps plein, soit 28 % du total, et réalisaient 33 % de la valeur ajoutée. À l'opposé, 4,3 millions de microentreprises employaient 17 % des salariés. Entre les deux, 6 600 ETI et 159 000 PME hors microentreprises employaient respectivement 25 % et 29 % des salariés. La taille d'une entreprise ne se lit donc pas seulement à son nombre d'unités : elle se mesure au groupe entier, ce qui explique qu'une filiale modeste d'un grand groupe ne soit pas une PME."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la catégorie d'entreprise",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1057"
+      },
+      {
+        "label": "Insee, définition de l'entreprise de taille intermédiaire",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c2034"
+      },
+      {
+        "label": "Insee, Les entreprises en France, catégories d'entreprises",
+        "url": "https://www.insee.fr/fr/statistiques/7678530?sommaire=7681078"
+      },
+      {
+        "label": "EUR-Lex, recommandation 2003/361/CE de la Commission",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32003H0361"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les trois critères utilisés pour classer une entreprise par taille ?",
+        "answer": "L'effectif, le chiffre d'affaires et le total du bilan du dernier exercice clos."
+      },
+      {
+        "question": "Quels sont les seuils d'une PME ?",
+        "answer": "Moins de 250 personnes et un chiffre d'affaires d'au plus 50 millions d'euros ou un total de bilan d'au plus 43 millions d'euros."
+      },
+      {
+        "question": "Qu'est-ce qu'une microentreprise au sens statistique ?",
+        "answer": "Une entreprise de moins de 10 personnes dont le chiffre d'affaires ou le total de bilan n'excède pas 2 millions d'euros."
+      },
+      {
+        "question": "Qu'est-ce qu'une ETI ?",
+        "answer": "Une entreprise qui n'est pas une PME, occupe moins de 5 000 personnes et a au plus 1 500 millions d'euros de chiffre d'affaires ou 2 000 millions d'euros de bilan."
+      }
+    ]
+  },
+  {
+    "slug": "comment-fonctionne-un-essai-clinique-de-la-premiere-dose-au-suivi-apres-la-mise",
+    "title": "Comment fonctionne un essai clinique, de la première dose au suivi après la mise en vente",
+    "summary": "Avant d'arriver en pharmacie, un médicament est testé chez l'humain en plusieurs phases, de quelques volontaires à des milliers de malades, puis surveillé une fois commercialisé. En France, chaque essai doit être autorisé par l'Agence nationale de sécurité du médicament (ANSM) et recevoir l'avis favorable d'un comité de protection des personnes. Explication fondée sur les pages de l'ANSM et de l'Inserm.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La phase I teste sur un petit groupe de volontaires, sains ou malades, la toxicité du produit et son devenir dans l'organisme.",
+      "La phase II cherche la dose minimale efficace, puis la donne à 100 à 300 malades ; la phase III compare le produit à un traitement de référence ou à un placebo sur des centaines à des milliers de patients.",
+      "En France, un essai sur un médicament doit être autorisé par l'ANSM, obtenir l'avis favorable d'un comité de protection des personnes et recueillir par écrit le consentement éclairé des participants."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quatre phases, des volontaires de plus en plus nombreux",
+        "text": "Selon l'Inserm, la phase I est menée sur un petit groupe de volontaires, sains ou malades, souvent hébergés quelques jours dans un centre spécialisé : on y étudie la toxicité du produit et son devenir dans l'organisme au cours du temps. La phase II se déroule chez des malades, en milieu hospitalier : elle détermine d'abord la dose minimale efficace, puis administre cette dose à 100 à 300 malades pour rechercher un bénéfice thérapeutique. La phase III évalue ce bénéfice sur quelques centaines à plusieurs milliers de patients. La phase IV, après la mise sur le marché, suit l'utilisation du médicament à long terme pour repérer des effets indésirables rares ou des complications tardives."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comparer pour prouver",
+        "text": "Un médicament ne se juge pas seul. En phase III, les volontaires sont le plus souvent répartis en deux groupes : l'un reçoit le produit testé, l'autre un traitement de référence, s'il en existe un, ou un placebo, c'est-à-dire une substance neutre. C'est la différence entre les deux groupes qui renseigne sur l'intérêt réel du traitement, et non la seule amélioration observée chez ceux qui l'ont pris."
+      },
+      {
+        "kind": "fait",
+        "heading": "Autorisation, consentement et surveillance",
+        "text": "En France, l'ANSM est l'autorité compétente pour évaluer et autoriser un essai clinique portant sur un médicament. Tout essai doit aussi obtenir l'avis favorable d'un comité de protection des personnes, qui examine notamment les conditions d'information et de consentement des participants, la méthodologie et la confidentialité des données. L'investigateur doit recueillir par écrit le consentement éclairé de chaque volontaire, qui peut se retirer à tout moment, et le promoteur doit souscrire une assurance obligatoire. Pendant toute la durée de l'essai, l'ANSM est informée des effets indésirables graves ; elle peut modifier le protocole, suspendre les inclusions ou interdire l'essai."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'un essai réussi ne dit pas",
+        "text": "Même une phase III concluante porte sur un nombre limité de personnes, suivies pendant une durée limitée. Des effets indésirables rares ou tardifs peuvent n'apparaître qu'une fois le médicament prescrit à grande échelle : c'est pourquoi la surveillance continue après la commercialisation fait partie du processus. Un essai clinique répond à une question précise, dans une population précise ; il ne garantit pas l'absence de tout risque."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ANSM, « Encadrer les essais cliniques »",
+        "url": "https://ansm.sante.fr/qui-sommes-nous/nos-missions/faciliter-lacces-a-linnovation-therapeutique/p/encadrer-les-essais-cliniques"
+      },
+      {
+        "label": "Inserm, « Clinical trials (interventional studies on a health product) », 12 juillet 2021",
+        "url": "https://www.inserm.fr/?p=119581"
+      },
+      {
+        "label": "Santé.fr, « Les essais cliniques (recherches interventionnelles portant sur un produit de santé) », d'après l'Inserm",
+        "url": "https://www.sante.fr/node/2184457"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que cherche-t-on surtout en phase I d'un essai clinique ?",
+        "answer": "La toxicité du produit et son devenir dans l'organisme, sur un petit groupe de volontaires sains ou malades."
+      },
+      {
+        "question": "Combien de malades reçoivent la dose retenue en phase II, selon l'Inserm ?",
+        "answer": "Entre 100 et 300 malades, après la recherche de la dose minimale efficace."
+      },
+      {
+        "question": "À quoi compare-t-on un médicament en phase III ?",
+        "answer": "À un traitement de référence s'il en existe un, ou à un placebo, une substance neutre, dans un second groupe de volontaires."
+      },
+      {
+        "question": "Quelles deux autorisations faut-il en France pour lancer un essai sur un médicament ?",
+        "answer": "Une autorisation de l'ANSM et l'avis favorable d'un comité de protection des personnes."
+      },
+      {
+        "question": "À quoi sert la phase IV d'un essai clinique ?",
+        "answer": "À suivre l'utilisation du médicament à long terme après sa mise sur le marché, pour repérer des effets indésirables rares ou tardifs."
+      }
+    ]
+  },
+  {
+    "slug": "que-change-la-reconnaissance-d-un-etat-et-pourquoi-l-onu-ne-reconnait-personne",
+    "title": "Que change la reconnaissance d'un État, et pourquoi l'ONU ne reconnaît personne",
+    "summary": "Un territoire peut se proclamer État, mais son existence internationale dépend en pratique de la façon dont les autres États le traitent. La convention de Montevideo de 1933 a fixé la définition de référence d'un État ; la reconnaissance, elle, reste une décision politique de chaque gouvernement. L'ONU, qui n'est pas un État, n'en reconnaît aucun : elle admet des membres selon l'article 4 de sa Charte.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La convention de Montevideo, signée le 26 décembre 1933, décrit l'État comme une population permanente, un territoire délimité, un gouvernement et la capacité de nouer des accords avec d'autres États.",
+      "Selon l'ONU, reconnaître un nouvel État ou gouvernement est un acte que seuls les autres États et gouvernements peuvent accorder ou refuser.",
+      "L'admission à l'ONU exige une recommandation du Conseil de sécurité, avec 9 voix sur 15 et aucun veto, puis un vote à la majorité des deux tiers de l'Assemblée générale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui fait un État",
+        "text": "Signée à Montevideo, en Uruguay, le 26 décembre 1933 et entrée en vigueur l'année suivante, la convention sur les droits et devoirs des États a établi, selon l'Encyclopædia Britannica, la définition de référence de l'État en droit international : une population permanente, un territoire aux frontières définies, un gouvernement et la capacité de conclure des accords avec d'autres États. Le texte, signé par des États des Amériques dont les États-Unis, pose aussi le principe de non-intervention et refuse de reconnaître les gains territoriaux obtenus par la force."
+      },
+      {
+        "kind": "fait",
+        "heading": "Reconnaître, un acte des États",
+        "text": "La reconnaissance n'est pas délivrée par une autorité centrale. L'ONU l'écrit explicitement : la reconnaissance d'un nouvel État ou d'un nouveau gouvernement est un acte que seuls les autres États et gouvernements peuvent accorder ou refuser. L'Organisation, qui n'est ni un État ni un gouvernement, ne possède aucune autorité pour reconnaître l'un ou l'autre. Chaque capitale décide donc, souvent pour des raisons politiques autant que juridiques, si elle traite une entité comme un État : ouverture d'ambassades, signature de traités, acceptation de ses passeports."
+      },
+      {
+        "kind": "fait",
+        "heading": "Entrer à l'ONU, une autre procédure",
+        "text": "L'article 4 de la Charte des Nations unies ouvre l'adhésion aux États pacifiques qui acceptent les obligations de la Charte et sont, au jugement de l'Organisation, capables de les remplir. L'admission est décidée par l'Assemblée générale sur recommandation du Conseil de sécurité. Selon l'ONU, l'État candidat adresse une demande au secrétaire général avec une lettre acceptant ces obligations ; la recommandation du Conseil doit recueillir 9 voix sur 15, sans vote contraire d'un membre permanent, puis l'Assemblée doit voter à la majorité des deux tiers. L'adhésion prend effet le jour de l'adoption de la résolution."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la reconnaissance compte",
+        "text": "Remplir les critères de Montevideo ne suffit pas à agir pleinement sur la scène internationale : sans reconnaissance, une entité peine à signer des traités ou à faire valoir ses droits auprès d'autres États. À l'inverse, l'entrée à l'ONU, qui passe par le Conseil de sécurité, peut être bloquée par un seul membre permanent, même lorsque de nombreux États ont déjà reconnu le candidat. Reconnaissance bilatérale et appartenance à l'ONU sont donc deux étapes distinctes, que l'on confond souvent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies, « How does a country become a Member of the United Nations? »",
+        "url": "https://www.un.org/en/node/122427"
+      },
+      {
+        "label": "Nations unies, Répertoire de la pratique, article 4 de la Charte",
+        "url": "https://legal.un.org/repertory/art4.shtml"
+      },
+      {
+        "label": "Encyclopædia Britannica, « Montevideo Convention »",
+        "url": "https://www.britannica.com/event/Montevideo-Convention"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "adhesion-onu-etapes",
+        "kind": "explication",
+        "headline": "Entrer à l'ONU : trois étapes, dont un passage obligé au Conseil de sécurité",
+        "source": {
+          "label": "Nations unies",
+          "url": "https://www.un.org/en/node/122427"
+        },
+        "asOf": "2026-12-02",
+        "imageQuery": "flags outside headquarters",
+        "steps": [
+          {
+            "label": "Demande",
+            "text": "L'État candidat écrit au secrétaire général et accepte les obligations de la Charte.",
+            "nature": "fait"
+          },
+          {
+            "label": "Conseil de sécurité",
+            "text": "La recommandation doit obtenir 9 voix sur 15, sans vote contraire d'un membre permanent.",
+            "nature": "fait"
+          },
+          {
+            "label": "Assemblée générale",
+            "text": "L'admission est votée à la majorité des deux tiers et prend effet le jour de l'adoption.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "reconnaissance-qui-decide",
+        "kind": "explication",
+        "headline": "Reconnaître un État ou l'admettre à l'ONU : deux décisions différentes",
+        "source": {
+          "label": "Nations unies",
+          "url": "https://www.un.org/en/node/122427"
+        },
+        "asOf": "2026-12-02",
+        "imageQuery": "embassy building gate",
+        "steps": [
+          {
+            "label": "Point de départ",
+            "text": "Une entité se proclame État et cherche à être traitée comme tel par les autres.",
+            "nature": "fait"
+          },
+          {
+            "label": "Reconnaissance",
+            "text": "Acte que seuls les autres États et gouvernements peuvent accorder ou refuser.",
+            "nature": "fait"
+          },
+          {
+            "label": "Admission à l'ONU",
+            "text": "Décision de l'Assemblée générale sur recommandation du Conseil de sécurité ; l'ONU ne reconnaît ni États ni gouvernements.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels critères la convention de Montevideo retient-elle pour définir un État ?",
+        "answer": "Une population permanente, un territoire aux frontières définies, un gouvernement et la capacité de conclure des accords avec d'autres États."
+      },
+      {
+        "question": "L'ONU peut-elle reconnaître un État ?",
+        "answer": "Non : n'étant ni un État ni un gouvernement, elle n'a aucune autorité pour reconnaître ; seuls les autres États et gouvernements le peuvent."
+      },
+      {
+        "question": "Quelle majorité faut-il à l'Assemblée générale pour admettre un nouvel État à l'ONU ?",
+        "answer": "Une majorité des deux tiers, après une recommandation du Conseil de sécurité."
+      },
+      {
+        "question": "Combien de voix faut-il au Conseil de sécurité pour recommander une admission à l'ONU ?",
+        "answer": "9 voix sur 15, sans vote contraire d'un membre permanent."
+      }
+    ]
+  },
+  {
+    "slug": "richesse-ou-niveau-de-vie-pourquoi-revenu-et-patrimoine-ne-disent-pas-la-meme",
+    "title": "Richesse ou niveau de vie : pourquoi revenu et patrimoine ne disent pas la même chose",
+    "summary": "Être « riche » peut vouloir dire gagner beaucoup chaque année ou posséder beaucoup. La statistique publique sépare les deux : le niveau de vie mesure un revenu annuel rapporté à la taille du ménage, le patrimoine mesure un stock de biens. En France, l'Insee montre que le second est bien plus inégalement réparti que le premier. Chiffres de l'Insee pour 2022 (niveau de vie, France métropolitaine) et début 2021 (patrimoine, enquête Histoire de vie et Patrimoine).",
+    "topic": "economie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le niveau de vie est le revenu disponible du ménage divisé par le nombre d'unités de consommation ; Eurostat parle de « revenu disponible équivalent ».",
+      "En 2022, en France métropolitaine, le niveau de vie médian était de 24 330 euros par an, et les 10 % les plus aisés dépassaient 43 840 euros, selon l'Insee.",
+      "Le patrimoine est plus inégalitaire : début 2021, la moitié des ménages la mieux dotée, au-delà de 177 200 euros de patrimoine brut, en détenait 92 % de la masse totale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un flux et un stock",
+        "text": "Le revenu est un flux : ce qui entre chaque année dans un ménage. Selon Eurostat, le revenu disponible comprend les revenus du travail salarié ou indépendant, les revenus de placements et de la propriété, les transferts entre ménages et les prestations sociales en espèces, dont les pensions de retraite ; les impôts et cotisations payés sont ensuite déduits. Le patrimoine, lui, est un stock : ce que le ménage possède à un moment donné. D'après l'Insee, le patrimoine brut des ménages est constitué à 62 % de biens immobiliers, à 21 % d'actifs financiers, à 11 % d'actifs professionnels et à 7 % d'autres biens durables et objets de valeur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment on calcule le niveau de vie",
+        "text": "Un même revenu ne fait pas vivre de la même façon une personne seule et une famille. L'Insee définit donc le niveau de vie comme le revenu disponible du ménage divisé par le nombre d'unités de consommation. L'échelle dite de l'OCDE modifiée, utilisée aussi par Eurostat, compte 1 unité pour le premier adulte, 0,5 pour chaque autre personne de 14 ans ou plus et 0,3 pour chaque enfant de moins de 14 ans. Le résultat est attribué à chaque membre du ménage : tous ont le même niveau de vie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres français",
+        "text": "En 2022, en France métropolitaine, la moitié de la population avait un niveau de vie inférieur à 24 330 euros par an, soit 2 028 euros par mois. Les 10 % les plus modestes étaient sous 12 970 euros, les 10 % les plus aisés au-dessus de 43 840 euros : un rapport de 3,4. Pour le patrimoine, l'écart change d'échelle. Début 2021, la moitié des ménages possédait un patrimoine brut supérieur à 177 200 euros et détenait 92 % de la masse totale. Les 30 % les moins dotés avaient moins de 33 200 euros. L'Insee conclut que la répartition du patrimoine est plus inégalitaire que celle du niveau de vie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les deux divergent",
+        "text": "Un ménage peut avoir un revenu confortable sans patrimoine, par exemple en début de carrière, et un autre un patrimoine important avec un revenu modeste. L'Insee relève que le patrimoine moyen augmente avec l'âge jusqu'à 50 ans environ, que trois personnes sur dix ont hérité au cours de leur vie et que ces ménages ont presque deux fois plus de patrimoine brut que les autres. En vingt ans, la hausse des prix de l'immobilier a creusé l'écart entre propriétaires et non-propriétaires. Parler de « riches » sans préciser s'il s'agit de revenu ou de patrimoine mélange donc deux réalités distinctes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du niveau de vie",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1890"
+      },
+      {
+        "label": "Insee, France, portrait social 2024, fiche « Niveaux de vie », 21 novembre 2024",
+        "url": "https://www.insee.fr/fr/statistiques/8242355"
+      },
+      {
+        "label": "Insee Références, « En vingt ans, les inégalités de patrimoine se sont accrues », 17 octobre 2024",
+        "url": "https://www.insee.fr/fr/statistiques/7941439"
+      },
+      {
+        "label": "Eurostat, glossaire : revenu disponible équivalent",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Equivalised_disposable_income"
+      },
+      {
+        "label": "Eurostat, glossaire : revenu disponible",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Disposable_income"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment l'Insee calcule-t-il le niveau de vie d'un ménage ?",
+        "answer": "Il divise le revenu disponible du ménage par son nombre d'unités de consommation ; chaque membre du ménage a alors le même niveau de vie."
+      },
+      {
+        "question": "Combien d'unités de consommation compte un enfant de moins de 14 ans selon l'échelle de l'OCDE modifiée ?",
+        "answer": "0,3 unité, contre 1 pour le premier adulte et 0,5 pour chaque autre personne de 14 ans ou plus."
+      },
+      {
+        "question": "Quelle est la différence entre revenu et patrimoine ?",
+        "answer": "Le revenu est un flux, ce qui entre chaque année dans le ménage ; le patrimoine est un stock, ce que le ménage possède à un moment donné."
+      },
+      {
+        "question": "Quel était le niveau de vie médian en France métropolitaine en 2022 ?",
+        "answer": "24 330 euros par an, soit 2 028 euros par mois, selon l'Insee."
+      },
+      {
+        "question": "Le patrimoine est-il plus ou moins inégalement réparti que le niveau de vie en France ?",
+        "answer": "Plus inégalement : début 2021, la moitié des ménages la mieux dotée détenait 92 % de la masse totale de patrimoine brut."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-une-action-en-bourse-une-part-d-entreprise-des-droits-et-un-vrai",
+    "title": "Qu'est-ce qu'une action en Bourse ? Une part d'entreprise, des droits et un vrai risque",
+    "summary": "Acheter une action, c'est devenir copropriétaire d'une entreprise : on gagne un droit de vote et un droit sur les bénéfices distribués, mais rien ne garantit de récupérer sa mise. L'Autorité des marchés financiers (AMF) et l'Institut national de la consommation (INC) expliquent ce que recouvre ce titre, comment son prix varie et pourquoi diversifier.",
+    "topic": "finance",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Investir en actions revient à acquérir une part du capital d'une entreprise, avec deux droits principaux : voter en assemblée générale et recevoir une part du bénéfice distribué, le dividende.",
+      "Le cours varie à la hausse comme à la baisse selon les anticipations des investisseurs sur les bénéfices futurs ; à court terme, la probabilité de perte est importante, préviennent l'AMF et l'INC.",
+      "Les deux organismes conseillent de ne pas mettre tous ses œufs dans le même panier ; l'AMF recommande un horizon d'au moins 5 ans pour un portefeuille d'actions géré en direct."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un titre de propriété",
+        "text": "Selon l'AMF comme l'INC, investir en actions revient à acquérir une part du capital d'une entreprise. Ce titre donne deux droits principaux. Le premier est le droit de vote : en assemblée générale, l'actionnaire dispose d'autant de voix que d'actions ayant le droit de vote, certaines actions détenues au nominatif pouvant donner un droit de vote double. Le second est le droit au dividende, la part du bénéfice que l'entreprise décide de distribuer ; son montant est fixé par une résolution de l'assemblée sur l'affectation du résultat."
+      },
+      {
+        "kind": "fait",
+        "heading": "La voix de l'actionnaire",
+        "text": "L'AMF rappelle que l'actionnaire peut poser par écrit toutes les questions nécessaires pour éclairer son vote, au plus tard quatre jours ouvrés avant l'assemblée, et qu'il doit détenir ses titres au troisième jour ouvré qui la précède pour y participer. Elle signale aussi que les augmentations de capital peuvent diminuer le pourcentage de participation de l'actionnaire, et donc son droit à dividendes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix qui bouge sans cesse",
+        "text": "La valeur d'une action varie à la hausse comme à la baisse, en fonction des anticipations des investisseurs sur l'évolution des bénéfices de l'entreprise, écrivent l'AMF et l'INC. Si les résultats dépassent les attentes, le cours finit en général par monter, même si rien n'est garanti. L'AMF prévient que l'investisseur n'est pas sûr de récupérer sa mise de départ et qu'à court terme la probabilité d'essuyer une perte est importante. L'INC conseille de n'investir que des sommes dont on peut se passer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Diversifier et durer",
+        "text": "Parce qu'une seule entreprise peut décevoir, les deux organismes recommandent de ne pas mettre tous ses œufs dans le même panier : répartir son investissement entre secteurs et zones géographiques réduit le risque de perte en capital. L'AMF recommande un horizon d'au moins cinq ans pour un portefeuille d'actions géré en direct. L'INC cite une étude de l'AMF : des actions françaises achetées en 1988 et conservées jusqu'en 2013 ont rapporté 6,6 % par an en moyenne, dividendes réinvestis et après inflation. Ce chiffre décrit une période passée et ne préjuge pas des rendements futurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, « Investir en actions cotées en bourse »",
+        "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/59275/fr/Investir_en_actions_cotees_en_bourse.pdf?1765767874"
+      },
+      {
+        "label": "AMF, « Participer à l'assemblée générale d'une société cotée »",
+        "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/59208/fr/Participer_a_l%27assemblee_generale_d%27une_societe_cotee.pdf?1785998088"
+      },
+      {
+        "label": "Institut national de la consommation, fiche « Investir en actions »",
+        "url": "https://www.inc-conso.fr/sites/default/files/pdf/FICHE_Actions.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que possède-t-on quand on achète une action ?",
+        "answer": "Une part du capital d'une entreprise, qui donne un droit de vote en assemblée générale et un droit au dividende."
+      },
+      {
+        "question": "Qu'est-ce qu'un dividende ?",
+        "answer": "La part du bénéfice que l'entreprise distribue à ses actionnaires, fixée par une résolution de l'assemblée générale."
+      },
+      {
+        "question": "Selon quoi varie la valeur d'une action, d'après l'AMF ?",
+        "answer": "Selon les anticipations des investisseurs sur l'évolution des bénéfices de l'entreprise ; elle peut monter comme baisser."
+      },
+      {
+        "question": "Quel horizon de placement l'AMF recommande-t-elle pour un portefeuille d'actions géré en direct ?",
+        "answer": "Au moins cinq ans."
+      }
+    ]
+  },
+  {
+    "slug": "chaine-d-approvisionnement-resiliente-stocks-fournisseurs-et-arbitrages",
+    "title": "Chaîne d'approvisionnement résiliente : stocks, fournisseurs et arbitrages",
+    "summary": "Pandémie, guerre en Ukraine, tensions géopolitiques : les ruptures d'approvisionnement ont poussé les industriels à revoir le modèle du « juste-à-temps ». Stocks de précaution, diversification des fournisseurs, rapprochement de la production : l'OCDE et la Banque centrale européenne ont étudié ce que ces choix apportent et ce qu'ils coûtent. Les chiffres d'entreprises proviennent d'une enquête de la BCE menée en juillet-août 2023 auprès de 65 grands groupes.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le juste-à-temps réduit les stocks au minimum pour baisser les coûts ; face aux pénuries, des industriels ont au contraire accumulé des intrants par précaution, rappelle la BCE.",
+      "Selon une étude de l'OCDE sur le choc du Covid-19, diversifier ses fournisseurs aurait des bénéfices sensibles, alors qu'une relocalisation partielle n'apporterait que de faibles gains supplémentaires.",
+      "Dans l'enquête de la BCE de 2023, 55 % des grandes entreprises dépendaient d'un pays précis pour des intrants critiques, et 74 % prévoyaient de rapprocher, diversifier ou déplacer leur production."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du juste-à-temps au juste-au-cas-où",
+        "text": "Le modèle du juste-à-temps cherche à réduire les stocks au minimum pour abaisser les coûts de production, avec des contrats d'approvisionnement courts, ajustables rapidement à la demande, rappelle la Banque centrale européenne. Les stocks servent d'amortisseur : ils permettent une production régulière et limitent les coûts d'ajustement quand les ventes varient. Lors des goulets d'étranglement de 2021, la BCE a observé un « effet coup de fouet » : face à une demande forte et à des livraisons incertaines, des industriels ont accumulé des intrants par précaution, et gonflé parfois leurs commandes au-delà de leurs besoins réels."
+      },
+      {
+        "kind": "fait",
+        "heading": "Diversifier plutôt que tout relocaliser",
+        "text": "Une étude de l'OCDE publiée en 2023 à partir du choc du Covid-19 conclut que les effets d'une rupture d'approvisionnement sont particulièrement forts quand les pays et les entreprises fournisseurs sont très concentrés. Ses simulations indiquent qu'une diversification des fournisseurs aurait des bénéfices sensibles pour protéger la production nationale contre un choc touchant un pays, alors qu'une relocalisation partielle de la production n'apporterait que de faibles bénéfices supplémentaires. L'OCDE plaide pour renforcer la résilience sans recourir à des mesures protectionnistes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que font les grandes entreprises",
+        "text": "En juillet-août 2023, la BCE a interrogé 65 grandes entreprises actives dans la zone euro. 42 % déclaraient avoir rapproché, diversifié ou déplacé leur production vers des pays alliés au cours des cinq années précédentes, et 74 % prévoyaient de le faire dans les cinq suivantes. 55 % s'approvisionnaient en intrants critiques auprès d'un pays précis, la Chine étant le plus souvent citée comme source de risque. Parmi les entreprises exposées à un tel risque, près de deux sur trois jugeaient qu'il serait « très difficile » de remplacer ces intrants."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le prix de la sécurité",
+        "text": "La résilience n'est pas gratuite. Des stocks plus élevés immobilisent de la trésorerie, et la BCE note que des stocks de produits finis plus importants que d'habitude augmentent le coût du fonds de roulement. Multiplier les fournisseurs demande du temps et des contrats nouveaux. Une chaîne résiliente combine donc plusieurs outils, stocks ciblés, sources multiples, suivi des risques, dosés selon la gravité d'une rupture pour chaque intrant. L'enquête de la BCE porte toutefois sur un petit échantillon de très grandes entreprises et ne décrit pas l'ensemble du tissu industriel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OCDE, « Policies to strengthen the resilience of global value chains: Empirical evidence from the COVID-19 shock », 20 février 2023",
+        "url": "https://www.oecd.org/en/publications/policies-to-strengthen-the-resilience-of-global-value-chains_fd82abd4-en.html"
+      },
+      {
+        "label": "OCDE, thème « Resilient supply chains »",
+        "url": "https://www.oecd.org/en/topics/sub-issues/resilient-supply-chains.html"
+      },
+      {
+        "label": "BCE, Bulletin économique 2/2022, encadré sur les stocks et la reprise",
+        "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2022/html/ecb.ebbox202202_05~3fd7124b00.fr.html"
+      },
+      {
+        "label": "BCE, Bulletin économique 7/2023, encadré sur l'enquête auprès de grandes entreprises de la zone euro",
+        "url": "https://www.ecb.europa.eu/pub/economic-bulletin/focus/2023/html/ecb.ebbox202307_01~2a0bcf0b48.fr.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "entreprises-reorganisation",
+        "kind": "comparaison",
+        "headline": "Rapprocher, diversifier ou déplacer sa production : un mouvement que les grandes entreprises veulent amplifier",
+        "source": {
+          "label": "BCE, Bulletin économique 7/2023",
+          "url": "https://www.ecb.europa.eu/pub/economic-bulletin/focus/2023/html/ecb.ebbox202307_01~2a0bcf0b48.fr.html"
+        },
+        "asOf": "2023-08-31",
+        "imageQuery": "container ship port cranes",
+        "items": [
+          {
+            "value": 42,
+            "unit": "%",
+            "label": "L'ont fait ces cinq dernières années",
+            "scope": "65 grandes entreprises actives dans la zone euro",
+            "period": "2018-2023",
+            "denominator": "entreprises ayant répondu à l'enquête"
+          },
+          {
+            "value": 74,
+            "unit": "%",
+            "label": "Prévoient de le faire dans les cinq ans",
+            "scope": "65 grandes entreprises actives dans la zone euro",
+            "period": "2023-2028",
+            "denominator": "entreprises ayant répondu à l'enquête"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "intrants-critiques-dependance",
+        "kind": "stat",
+        "headline": "Plus d'une grande entreprise sur deux dépend d'un pays précis pour des intrants critiques",
+        "source": {
+          "label": "BCE, Bulletin économique 7/2023",
+          "url": "https://www.ecb.europa.eu/pub/economic-bulletin/focus/2023/html/ecb.ebbox202307_01~2a0bcf0b48.fr.html"
+        },
+        "asOf": "2023-08-31",
+        "imageQuery": "warehouse pallets shelves",
+        "measure": {
+          "value": 55,
+          "unit": "%",
+          "label": "Entreprises dépendant d'un pays précis pour des intrants critiques",
+          "scope": "65 grandes entreprises actives dans la zone euro",
+          "period": "juillet-août 2023",
+          "denominator": "entreprises ayant répondu à l'enquête"
+        },
+        "context": "La Chine est le pays le plus souvent cité comme source de risque."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel est le principe du juste-à-temps ?",
+        "answer": "Réduire les stocks au minimum pour abaisser les coûts, avec des contrats d'approvisionnement courts ajustables rapidement à la demande."
+      },
+      {
+        "question": "Qu'est-ce que l'« effet coup de fouet » observé par la BCE en 2021 ?",
+        "answer": "Face à une demande forte et à des livraisons incertaines, des industriels accumulent des intrants par précaution et gonflent leurs commandes."
+      },
+      {
+        "question": "Selon l'OCDE, quelle stratégie protège le mieux contre un choc touchant un pays fournisseur ?",
+        "answer": "La diversification des fournisseurs ; une relocalisation partielle n'apporterait que de faibles bénéfices supplémentaires."
+      },
+      {
+        "question": "Quelle part des grandes entreprises interrogées par la BCE en 2023 dépendait d'un pays précis pour des intrants critiques ?",
+        "answer": "55 %, la Chine étant le pays le plus souvent cité comme source de risque."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-terres-rares-sont-elles-si-importantes-aimants-raffinage-et",
+    "title": "Pourquoi les terres rares sont-elles si importantes ? Aimants, raffinage et dépendance",
+    "summary": "Les terres rares, un groupe de 17 éléments, servent surtout à fabriquer des aimants permanents pour les moteurs électriques, les éoliennes ou la défense. Leur rareté n'est pas géologique : la difficulté tient à leur séparation et à leur transformation, que la Chine domine. Explication fondée sur le rapport de l'Agence internationale de l'énergie et les données 2026 de l'Institut d'études géologiques des États-Unis (USGS) ; tonnages en équivalent oxydes de terres rares.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les aimants permanents représentent environ 95 % de la consommation de terres rares en valeur, selon l'AIE ; la demande de terres rares pour aimants a doublé depuis 2015.",
+      "En 2024, la Chine assurait 60 % de l'extraction des terres rares pour aimants, 91 % du raffinage et 94 % de la production d'aimants frittés, contre environ 50 % en 2005.",
+      "Selon l'USGS, la production minière mondiale a atteint environ 390 000 tonnes en 2025, dont 270 000 pour la Chine, quota officiel qui n'inclut pas la production non déclarée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des éléments discrets mais indispensables",
+        "text": "Les terres rares forment un ensemble de 17 éléments. L'USGS les compte en regroupant les lanthanides et l'yttrium. Leur principal débouché mondial est la fabrication d'aimants : selon l'Agence internationale de l'énergie (AIE), les aimants permanents représentent environ 95 % de la consommation de terres rares en valeur. Ces aimants néodyme-fer-bore équipent les véhicules électriques, les éoliennes, les moteurs industriels et les centres de données, ainsi que des applications médicales, aéronautiques et militaires. Les terres rares servent aussi de catalyseurs, dans les batteries, le verre, la céramique ou les alliages."
+      },
+      {
+        "kind": "fait",
+        "heading": "Extraire ne suffit pas",
+        "text": "Selon l'USGS, la production minière mondiale a atteint environ 390 000 tonnes d'équivalent oxydes en 2025, dont 270 000 tonnes pour la Chine, un chiffre qui correspond à un quota de production et n'inclut pas la production non déclarée. Les États-Unis en ont extrait 51 000 tonnes, l'Australie 29 000. Mais l'essentiel de la valeur se joue après la mine, lors de la séparation et du raffinage. En 2024, la Chine assurait, selon l'AIE, 60 % de l'extraction des terres rares pour aimants, 91 % de leur raffinage et 94 % de la production d'aimants frittés, contre environ 50 % en 2005."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une dépendance devenue un levier",
+        "text": "En avril 2025, la Chine a soumis à contrôle à l'exportation sept terres rares lourdes, dont le dysprosium et le terbium, ainsi que des composés et des aimants ; en octobre, cinq autres éléments ont été ajoutés, avant que ces mesures d'octobre soient suspendues pour un an en novembre, rapportent l'AIE et l'USGS. L'AIE estime qu'une application complète de ces contrôles pourrait exposer chaque année 6 500 milliards de dollars d'activité économique hors de Chine. Aux États-Unis, la dépendance nette aux importations de composés et métaux de terres rares était de 67 % de la consommation apparente en 2025, selon l'USGS."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Diversifier prendra du temps",
+        "text": "Selon l'AIE, les capacités existantes et annoncées hors de Chine ne couvriraient en 2035 qu'environ la moitié des besoins d'extraction, un quart des besoins de raffinage et moins d'un cinquième de la demande d'aimants. L'agence évalue à environ 60 milliards de dollars l'investissement nécessaire sur dix ans, et estime que le recyclage pourrait réduire jusqu'à 35 % le besoin de production primaire d'ici 2050. Le recyclage reste aujourd'hui limité, note l'USGS. L'importance des terres rares tient donc moins à leur quantité qu'à la concentration de leur transformation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence internationale de l'énergie, « Rare earth elements », résumé",
+        "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+      },
+      {
+        "label": "Agence internationale de l'énergie, communiqué sur les risques d'approvisionnement en terres rares",
+        "url": "https://www.iea.org/news/new-projects-partnerships-and-policies-are-needed-to-address-supply-chain-risks-for-rare-earth-elements"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026, « Rare earths », février 2026",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "chine-chaine-terres-rares",
+        "kind": "comparaison",
+        "headline": "Plus on avance dans la chaîne des terres rares pour aimants, plus la part de la Chine grimpe",
+        "source": {
+          "label": "AIE, Rare earth elements",
+          "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+        },
+        "asOf": "2024-12-31",
+        "note": "Part de la Chine à chaque étape.",
+        "imageQuery": "open pit mine trucks",
+        "items": [
+          {
+            "value": 60,
+            "unit": "%",
+            "label": "Extraction",
+            "scope": "Terres rares pour aimants, monde",
+            "period": "2024",
+            "denominator": "production minière mondiale"
+          },
+          {
+            "value": 91,
+            "unit": "%",
+            "label": "Raffinage",
+            "scope": "Terres rares pour aimants, monde",
+            "period": "2024",
+            "denominator": "production raffinée mondiale"
+          },
+          {
+            "value": 94,
+            "unit": "%",
+            "label": "Aimants frittés",
+            "scope": "Aimants permanents, monde",
+            "period": "2024",
+            "denominator": "production mondiale d'aimants frittés"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "production-miniere-2025",
+        "kind": "comparaison",
+        "headline": "Production minière de terres rares en 2025 : la Chine loin devant les États-Unis et l'Australie",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Le chiffre chinois est un quota de production et n'inclut pas la production non déclarée.",
+        "imageQuery": "rare earth oxide powder",
+        "items": [
+          {
+            "value": 270000,
+            "unit": "tonnes",
+            "label": "Chine (quota)",
+            "scope": "Équivalent oxydes de terres rares",
+            "period": "2025"
+          },
+          {
+            "value": 51000,
+            "unit": "tonnes",
+            "label": "États-Unis",
+            "scope": "Équivalent oxydes de terres rares",
+            "period": "2025"
+          },
+          {
+            "value": 29000,
+            "unit": "tonnes",
+            "label": "Australie",
+            "scope": "Équivalent oxydes de terres rares",
+            "period": "2025"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "usage-aimants",
+        "kind": "stat",
+        "headline": "Les aimants permanents pèsent environ 95 % de la consommation de terres rares en valeur",
+        "source": {
+          "label": "AIE, Rare earth elements",
+          "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "wind turbine nacelle",
+        "measure": {
+          "value": 95,
+          "unit": "%",
+          "label": "Part des aimants permanents",
+          "scope": "Consommation mondiale de terres rares",
+          "period": "2024",
+          "denominator": "consommation totale de terres rares en valeur"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi servent principalement les terres rares ?",
+        "answer": "À fabriquer des aimants permanents, qui représentent environ 95 % de leur consommation en valeur, pour les véhicules électriques, les éoliennes ou la défense."
+      },
+      {
+        "question": "Quelle part du raffinage des terres rares pour aimants la Chine assurait-elle en 2024 ?",
+        "answer": "91 %, selon l'Agence internationale de l'énergie."
+      },
+      {
+        "question": "Pourquoi l'importance des terres rares tient-elle surtout à leur transformation ?",
+        "answer": "Parce que l'essentiel de la valeur se joue lors de la séparation et du raffinage, étapes que la Chine domine bien plus que l'extraction."
+      },
+      {
+        "question": "Jusqu'à quelle proportion le recyclage pourrait-il réduire le besoin de terres rares primaires d'ici 2050, selon l'AIE ?",
+        "answer": "Jusqu'à 35 %."
+      }
+    ]
+  },
+  {
     "slug": "schengen-bruxelles-juge-chypre-prete-la-decision-revient-aux-etats-membres",
     "title": "Schengen : Bruxelles juge Chypre prête, la décision revient aux États membres",
     "summary": "Le 1er décembre 2026, la Commission européenne a conclu que Chypre remplit toutes les conditions pour appliquer pleinement les règles de Schengen et lever les contrôles aux frontières intérieures. L'espace sans contrôle passerait à 30 pays. La décision finale appartient au Conseil, qui doit statuer à l'unanimité. La Commission propose aussi un cadre propre à la « ligne verte », qui sépare la République de Chypre du nord de l'île, sans en changer le statut.",

@@ -1,5 +1,970 @@
 [
   {
+    "slug": "schengen-bruxelles-juge-chypre-prete-la-decision-revient-aux-etats-membres",
+    "title": "Schengen : Bruxelles juge Chypre prête, la décision revient aux États membres",
+    "summary": "Le 1er décembre 2026, la Commission européenne a conclu que Chypre remplit toutes les conditions pour appliquer pleinement les règles de Schengen et lever les contrôles aux frontières intérieures. L'espace sans contrôle passerait à 30 pays. La décision finale appartient au Conseil, qui doit statuer à l'unanimité. La Commission propose aussi un cadre propre à la « ligne verte », qui sépare la République de Chypre du nord de l'île, sans en changer le statut.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission estime que Chypre a pris toutes les mesures nécessaires après les évaluations Schengen menées de 2019 à 2023 : contrôle des frontières renforcé, effectifs et formation, échange d'informations entre polices.",
+      "Avec Chypre, l'espace Schengen compterait 30 pays et plus de 450 millions de citoyens ; l'île applique encore des contrôles de passeports depuis son adhésion à l'UE en 2004.",
+      "La ligne verte n'est pas une frontière extérieure de l'UE : la Commission propose une décision du Conseil reconnaissant que les contrôles qui y sont faits équivalent aux normes Schengen."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le feu vert de la Commission",
+        "text": "Le 1er décembre 2026, la Commission européenne a conclu que Chypre avait pris toutes les mesures nécessaires pour remplir les conditions d'une pleine participation à l'espace Schengen. Elle s'appuie sur les évaluations conduites entre 2019 et 2023 : stratégie nationale de gestion intégrée des frontières, surveillance renforcée, effectifs et formation accrus, échanges d'informations entre services de police. Le système d'information Schengen (SIS) fonctionne à Chypre depuis juillet 2023. Le commissaire aux affaires intérieures, Magnus Brunner, a déclaré que Chypre avait « fait tout le travail », selon Euronews."
+      },
+      {
+        "kind": "fait",
+        "heading": "La ligne verte, cas particulier",
+        "text": "La ligne verte sépare les zones contrôlées par le gouvernement de la République de Chypre de celles qui échappent à son contrôle, au nord de l'île. La Commission rappelle que cette ligne n'est pas une frontière extérieure de l'UE. Elle propose une décision du Conseil établissant que les contrôles qui y sont faits équivalent aux normes Schengen, sans modifier le règlement « ligne verte ». Des arrangements renforcés avec le Royaume-Uni prévoient des contrôles dans les deux sens aux points de passage de la base souveraine britannique de l'Est. Selon Politis, Magnus Brunner a assuré que le statut des Chypriotes turcs ne changerait pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "La décision appartient aux États membres",
+        "text": "Il revient désormais au Conseil, c'est-à-dire aux États membres, de décider de l'application complète des règles de Schengen à Chypre et de la levée des contrôles aux frontières intérieures. Cette décision requiert l'unanimité. Selon Euronews, aucune date d'adhésion n'a été fixée et Magnus Brunner a appelé les gouvernements à se prononcer le plus vite possible. Le quotidien chypriote Politis indique que le sujet est inscrit à l'ordre du jour du Conseil Justice et affaires intérieures de jeudi, et que certains États avaient exprimé des réserves."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "L'avis de la Commission est une étape technique nécessaire, pas une adhésion : tant que les États membres n'ont pas décidé à l'unanimité, les contrôles de passeports demeurent. Le dossier chypriote est plus sensible que d'autres parce qu'une partie de l'île échappe au contrôle du gouvernement, ce qui explique le cadre spécifique proposé pour la ligne verte et les arrangements avec le Royaume-Uni. Le rythme de la suite dépendra des réserves que certains États ont exprimées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, communiqué du 1er décembre 2026 sur Chypre et Schengen",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639"
+      },
+      {
+        "label": "Commission européenne, DG Migration et affaires intérieures, actualité du 1er décembre 2026",
+        "url": "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en"
+      },
+      {
+        "label": "Politis (Chypre), « Cyprus ready for Schengen, Commission says »",
+        "url": "https://en.politis.com.cy/news/1077503/cyprus-ready-for-schengen-commission-says-what-it-means-for-the-green-line"
+      },
+      {
+        "label": "Euronews (via Yahoo News), « EU Commission gives Cyprus green light to join Schengen area »",
+        "url": "https://au.news.yahoo.com/eu-commission-gives-cyprus-green-153611499.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "dataCards": [
+      {
+        "id": "schengen-30-pays",
+        "kind": "stat",
+        "headline": "Avec Chypre, l'espace Schengen compterait 30 pays",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639"
+        },
+        "asOf": "2026-12-01",
+        "imageQuery": "passport control booth",
+        "measure": {
+          "value": 30,
+          "unit": "pays",
+          "label": "Pays membres de l'espace Schengen avec Chypre",
+          "scope": "Espace Schengen",
+          "period": "Après une adhésion de Chypre"
+        },
+        "context": "Plus de 450 millions de citoyens vivraient dans cet espace sans contrôle aux frontières intérieures."
+      },
+      {
+        "id": "etapes-chypre-schengen",
+        "kind": "explication",
+        "headline": "De l'adhésion à l'UE à la décision du Conseil : les étapes pour Chypre",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639"
+        },
+        "asOf": "2026-12-01",
+        "imageQuery": "Nicosia old city walls",
+        "steps": [
+          {
+            "label": "2004",
+            "text": "Chypre adhère à l'UE ; rejoindre pleinement Schengen devient une obligation.",
+            "nature": "fait"
+          },
+          {
+            "label": "2019-2023",
+            "text": "Évaluations Schengen et plans d'action pour corriger les manques.",
+            "nature": "fait"
+          },
+          {
+            "label": "Juillet 2023",
+            "text": "Le système d'information Schengen devient opérationnel à Chypre.",
+            "nature": "fait"
+          },
+          {
+            "label": "1er décembre 2026",
+            "text": "La Commission conclut que Chypre remplit les conditions.",
+            "nature": "fait"
+          },
+          {
+            "label": "Prochaine étape",
+            "text": "Le Conseil doit décider de lever les contrôles aux frontières intérieures.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui décide finalement de l'entrée de Chypre dans l'espace Schengen ?",
+        "answer": "Le Conseil de l'UE, c'est-à-dire les États membres, qui doivent statuer à l'unanimité après l'avis de la Commission."
+      },
+      {
+        "question": "La ligne verte à Chypre est-elle une frontière extérieure de l'UE ?",
+        "answer": "Non. La Commission rappelle qu'elle n'en est pas une et propose de reconnaître que les contrôles qui y sont faits équivalent aux normes Schengen."
+      }
+    ]
+  },
+  {
+    "slug": "regions-de-l-ue-86-sous-le-seuil-de-75-du-pib-moyen-contre-78-il-y-a-dix-ans",
+    "title": "Régions de l'UE : 86 sous le seuil de 75 % du PIB moyen, contre 78 il y a dix ans",
+    "summary": "Le 10e rapport sur la cohésion, présenté le 1er décembre 2026 par la Commission européenne, montre une convergence forte des pays entrés dans l'UE depuis 2004, dont le PIB par habitant est passé de 52 % à 80 % de la moyenne. Mais sur la dernière décennie, le nombre de régions sous 75 % de la moyenne est passé de 78 à 86, et des régions d'Europe de l'Ouest stagnent, y compris en France.",
+    "topic": "economie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le vice-président exécutif Raffaele Fitto, les États entrés dans l'UE depuis 2004 sont passés de 52 % à 80 % du PIB moyen par habitant de l'UE.",
+      "En dix ans, les régions dont le PIB par habitant est inférieur à 75 % de la moyenne de l'UE sont passées de 78 à 86, et la part des régions sous la moyenne de 59 % à plus de 62 %.",
+      "Les 30 % de régions les moins productives ont généré un peu plus de 50 % de la croissance de la productivité de l'UE entre 2014 et 2023, selon la Commission."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une convergence forte à l'Est",
+        "text": "La Commission européenne a présenté le 1er décembre 2026 son 10e rapport sur la cohésion, consacré aux écarts entre régions. Selon Raffaele Fitto, vice-président exécutif chargé de la cohésion, les États membres entrés dans l'UE en 2004 ou après, surtout en Europe centrale et orientale, sont passés de 52 % à 80 % du PIB moyen par habitant de l'UE. Beaucoup de régions d'Europe du Sud, durement touchées par les crises de 2008-2012 puis par la pandémie, convergent de nouveau, mais lentement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Davantage de régions à la traîne",
+        "text": "Le rapport relève une troisième catégorie : un nombre croissant de régions d'Europe de l'Ouest et du Nord dont la croissance est faible et le niveau de vie stagne depuis au moins dix ans, en Belgique, en France, en Allemagne et en Autriche. Sur la dernière décennie, le nombre de régions dont le PIB par habitant est inférieur à 75 % de la moyenne de l'UE est passé de 78 à 86, et la part des régions sous la moyenne de 59 % à plus de 62 %. En Italie, selon Eunews, les taux de risque de pauvreté ou d'exclusion sociale varient de plus de 15 points entre régions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Productivité et effets d'entraînement",
+        "text": "Les 30 % de régions les moins productives ont généré un peu plus de 50 % de la croissance de la productivité de l'UE entre 2014 et 2023, contre environ 20 % pour les 20 % de régions les plus productives. Environ un tiers de l'effet de la politique de cohésion sur le PIB profite à d'autres régions que celles qui reçoivent les fonds, par le commerce, la recherche et le numérique. L'agence bulgare BTA rappelle que cette politique dispose de 378 milliards d'euros pour 2021-2027. Lors de la révision à mi-parcours achevée en 2025, 34,6 milliards d'euros ont été réorientés vers de nouvelles priorités, dont la compétitivité et la défense."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu pour le prochain budget",
+        "text": "Le rapport arrive alors que se négocie le prochain cadre financier pluriannuel de l'UE, où la place de la politique de cohésion est discutée. Raffaele Fitto présente la stagnation de certaines régions comme un problème autant politique qu'économique, des habitants se sentant abandonnés. Les chiffres régionaux décrivent des moyennes : ils ne disent pas à eux seuls si les fonds de cohésion sont la cause des rattrapages observés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, intervention de Raffaele Fitto sur le 10e rapport sur la cohésion, 1er décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
+      },
+      {
+        "label": "BTA (agence de presse bulgare), article du 1er décembre 2026 sur le 10e rapport sur la cohésion",
+        "url": "https://www.bta.bg/en/news/world/1258455-russia-s-war-in-ukraine-hybrid-threats-are-obstacle-to-eu-regions-development-"
+      },
+      {
+        "label": "Eunews, « Italy is struggling to bridge the North-South divide », 1er décembre 2026",
+        "url": "https://www.eunews.it/en/2026/12/01/italy-is-struggling-to-bridge-the-north-south-divide-despite-eu-and-cohesion-policy/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Que mesure le seuil de 75 % utilisé dans la politique régionale européenne ?",
+        "answer": "Il désigne les régions dont le PIB par habitant est inférieur à 75 % de la moyenne de l'UE ; selon le 10e rapport sur la cohésion, elles sont passées de 78 à 86 en dix ans."
+      }
+    ]
+  },
+  {
+    "slug": "banques-bruxelles-envisage-de-relever-a-10-milliards-le-seuil-des-petites",
+    "title": "Banques : Bruxelles envisage de relever à 10 milliards le seuil des « petites banques »",
+    "summary": "Le 1er décembre 2026, la commissaire européenne aux services financiers, Maria Luís Albuquerque, a détaillé le paquet législatif sur la compétitivité des banques prévu au premier trimestre 2027. La Commission étudie le relèvement de 5 à 10 milliards d'euros d'actifs du seuil permettant à une banque d'être traitée comme « petite et non complexe », avec des règles plus simples. Elle veut aussi lever les obstacles aux groupes bancaires transfrontaliers.",
+    "topic": "finance",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission étudie un relèvement de 5 à 10 milliards d'euros d'actifs totaux du seuil pour être reconnue comme « petite banque non complexe », soumise à des exigences plus proportionnées.",
+      "Le paquet législatif doit être présenté au premier trimestre 2027 ; il prolonge la communication de juillet 2026 sur la compétitivité du secteur bancaire.",
+      "Selon l'analyse de la Commission, les grandes banques américaines dépensent environ deux fois et demie plus en technologie, rapporté à leurs actifs, que les banques européennes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un régime simplifié pour davantage de banques",
+        "text": "Devant un groupe de travail parlementaire à Bruxelles, le 1er décembre 2026, Maria Luís Albuquerque a indiqué que la Commission prépare un régime pour les petites banques dans le règlement sur les exigences de fonds propres. Elle étudie le relèvement du seuil de 5 à 10 milliards d'euros d'actifs totaux pour être qualifiée de « petite banque non complexe », ce qui permettrait à davantage d'établissements de bénéficier d'exigences plus simples. La commissaire précise que ce régime doit rester fondé sur les risques et que la complexité d'une banque ne se résume pas à sa taille."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un paquet attendu début 2027",
+        "text": "Le paquet législatif doit être présenté au premier trimestre 2027, a rappelé la commissaire, comme elle l'avait déjà annoncé en octobre selon Agence Europe. Il s'appuie sur la communication de la Commission sur la compétitivité du secteur bancaire du 17 juillet 2026, qui, selon une note du cabinet Sullivan & Cromwell, prévoit des propositions d'ici fin mars 2027. Trois défis sont visés : un marché bancaire encore fragmenté par pays, des règles devenues trop complexes et des normes internationales mal adaptées à l'économie européenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Taille, technologie et consolidation",
+        "text": "La commissaire a souligné l'écart d'investissement technologique : selon l'analyse de la Commission, les grandes banques américaines dépensent environ deux fois et demie plus en technologie, rapporté à leurs actifs totaux, que leurs homologues européennes. Elle a dit accueillir favorablement les fusions transfrontalières décidées par le marché, citant les développements récents entre UniCredit et Commerzbank, tout en précisant que chaque opération doit être examinée par les autorités compétentes. La Commission veut faciliter la circulation des ressources au sein des groupes bancaires, avec des garanties pour les pays d'accueil."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un équilibre délicat",
+        "text": "Le discours cherche un équilibre entre stabilité financière et capacité des banques à prendre des risques et à grandir. Les États membres ne sont pas tous d'accord sur le contenu et l'ordre des mesures : selon Agence Europe, certains veulent un paquet unique incluant l'achèvement de l'union bancaire, d'autres préfèrent avancer par étapes. Le chiffre de 10 milliards reste une piste à l'étude, pas une proposition adoptée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, discours de Maria Luís Albuquerque sur la compétitivité du secteur bancaire, 1er décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2652"
+      },
+      {
+        "label": "Agence Europe, « Maria Luís Albuquerque reiterates... legislative package on banking sector competitiveness », octobre 2026",
+        "url": "https://agenceurope.eu/en/bulletin/article/13956/4/maria-luis-albuquerque-reiterates-european-commissions-intention-to-present-a-legislative-package-on-banking-sector-competitiveness"
+      },
+      {
+        "label": "Sullivan & Cromwell, « European Commission Outlines Banking Reform Agenda », 26 août 2026",
+        "url": "https://www.sullcrom.com/insights/memo/2026/August/EU-Banking-Competitiveness-Cross-Border-MA"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Que change un relèvement du seuil de « petite banque non complexe » ?",
+        "answer": "Davantage de banques pourraient bénéficier d'exigences plus simples et proportionnées ; la Commission étudie un seuil de 10 milliards d'euros d'actifs au lieu de 5."
+      }
+    ]
+  },
+  {
+    "slug": "industrie-8-des-entreprises-francaises-mais-28-de-la-valeur-ajoutee-selon-l",
+    "title": "Industrie : 8 % des entreprises françaises mais 28 % de la valeur ajoutée, selon l'Insee",
+    "summary": "Dans une étude publiée le 1er décembre 2026 sur le tissu productif en 2024, l'Insee montre que l'industrie ne compte que 8 % des entreprises des secteurs marchands non agricoles et non financiers, mais réalise 28 % de leur valeur ajoutée et 30 % de leurs investissements. Les grandes entreprises et les ETI, souvent industrielles, assurent 88 % des exportations. À l'échelle du pays, l'industrie manufacturière pèse environ 9,5 % du PIB, selon la Banque mondiale.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, 8 % des entreprises des secteurs principalement marchands appartiennent à l'industrie, qui génère 30 % du chiffre d'affaires, 28 % de la valeur ajoutée et 30 % des investissements en 2024.",
+      "Les entreprises de taille intermédiaire et les grandes entreprises, moins de 0,2 % des entreprises, réalisent 61 % de la valeur ajoutée et 88 % du chiffre d'affaires à l'export.",
+      "Selon la Banque mondiale, la valeur ajoutée manufacturière représente environ 9,5 % du PIB de la France en 2025, contre environ 14,3 % pour l'Union européenne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Peu d'entreprises, beaucoup de valeur",
+        "text": "L'Insee a publié le 1er décembre 2026 une étude sur le tissu productif français en 2024. Dans les secteurs principalement marchands, non agricoles et non financiers, qui comptent 4,4 millions d'entreprises, seules 8 % appartiennent à l'industrie. Elles réalisent pourtant 30 % du chiffre d'affaires, 28 % de la valeur ajoutée et 30 % des investissements. À l'inverse, les services marchands regroupent 57 % des entreprises mais 35 % de la valeur ajoutée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les grandes entreprises tournées vers l'industrie",
+        "text": "Les entreprises de taille intermédiaire (ETI) et les grandes entreprises, moins de 0,2 % du total, réalisent 61 % de la valeur ajoutée et 67 % des investissements. Elles sont nettement plus industrielles que les autres : 29 % des ETI et 35 % des grandes entreprises appartiennent à l'industrie, qui assure 34 % et 38 % de la valeur ajoutée de ces deux catégories. Les très petites entreprises, 96 % des entreprises, sont surtout tournées vers les services et le commerce ; 7 % seulement ont une activité principalement industrielle."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'export concentré sur quelques acteurs",
+        "text": "Ensemble, ETI et grandes entreprises réalisent 88 % du chiffre d'affaires à l'export, en partie parce que la plupart appartiennent à des multinationales qui échangent avec leurs filiales étrangères. L'industrie représente 65 % de leur chiffre d'affaires à l'export. Les PME pèsent 10 % des exportations, les très petites entreprises 2 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un poids industriel modeste à l'échelle du pays",
+        "text": "Ces parts portent sur les seules entreprises marchandes. À l'échelle de toute l'économie, la Banque mondiale estime la valeur ajoutée manufacturière à environ 9,5 % du PIB de la France en 2025, contre environ 14,3 % pour l'Union européenne. Les deux mesures n'ont pas le même champ ni le même dénominateur, mais elles décrivent la même réalité : une industrie concentrée dans un petit nombre de grandes entreprises exportatrices, dont dépend une large part de l'investissement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee Focus n° 394, « Le tissu productif français en 2024 », décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9164328"
+      },
+      {
+        "label": "Banque mondiale, valeur ajoutée manufacturière en % du PIB, France",
+        "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=FR"
+      },
+      {
+        "label": "Banque mondiale, valeur ajoutée manufacturière en % du PIB, Union européenne",
+        "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=EUU"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Quelle part de la valeur ajoutée des entreprises marchandes l'industrie réalise-t-elle en France en 2024 ?",
+        "answer": "28 %, alors qu'elle ne compte que 8 % des entreprises des secteurs principalement marchands non agricoles et non financiers, selon l'Insee."
+      }
+    ]
+  },
+  {
+    "slug": "acier-et-aluminium-la-taxe-carbone-aux-frontieres-s-etendra-a-417-produits-en",
+    "title": "Acier et aluminium : la taxe carbone aux frontières s'étendra à 417 produits en 2028",
+    "summary": "Le Parlement européen et le Conseil se sont accordés, dans la nuit du 30 novembre au 1er décembre 2026, pour étendre le mécanisme d'ajustement carbone aux frontières (MACF) à 417 produits transformés à forte teneur en acier et en aluminium, à partir du 1er janvier 2028. Le but : éviter que la production de pièces en métal ne soit déplacée hors de l'UE pour échapper au prix du carbone. L'accord renforce aussi la lutte contre le contournement.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Commission, l'extension couvre une sélection ciblée de 417 produits en aval, à forte intensité d'acier et d'aluminium et à risque élevé de fuite de carbone, à partir du 1er janvier 2028.",
+      "Eunews cite parmi ces produits des vis, boulons, fils métalliques, tuyaux, radiateurs, appareils ménagers et meubles métalliques ; la liste complète sera publiée avec le texte juridique.",
+      "Les ventes à distance aux consommateurs seront aussi couvertes à partir du 1er juillet 2028, et la Commission pourra agir plus fortement contre le contournement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "417 produits ajoutés",
+        "text": "La Commission européenne a salué l'accord politique conclu dans la nuit du 30 novembre au 1er décembre 2026 entre le Parlement européen et le Conseil sur la révision du mécanisme d'ajustement carbone aux frontières (MACF, ou CBAM en anglais). Ce mécanisme fait payer aux importateurs un prix du carbone sur certains produits, comme le paient les producteurs européens. L'accord ajoute, à partir du 1er janvier 2028, 417 produits en aval à forte intensité d'acier et d'aluminium, choisis pour leur fort impact climatique et leur risque élevé de fuite de carbone. Eunews cite des vis, boulons, fils métalliques, tuyaux, radiateurs, appareils ménagers et meubles métalliques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Contre le contournement",
+        "text": "Jusqu'ici, le mécanisme visait surtout les matières de base comme l'acier ou l'aluminium bruts : un importateur pouvait éviter le coût en important directement la pièce fabriquée. Selon Eurometal, l'accord renforce le pouvoir de la Commission d'intervenir contre les pratiques de contournement. Selon Eunews, les ventes à distance aux consommateurs seront couvertes à partir du 1er juillet 2028, et une clause de sauvegarde est prévue si le prix moyen à l'importation d'un produit dépendant augmente de plus de 62 % par rapport à la moyenne des cinq années précédentes pendant au moins six mois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela concerne les matériaux",
+        "text": "L'acier et l'aluminium sont des intrants de base de l'industrie. En visant aussi les produits transformés, l'UE cherche à ce que les émissions soient réellement réduites plutôt que déplacées ailleurs, et à traiter de la même façon tous les fabricants qui vendent sur le marché européen, selon la Commission. Les importateurs de pièces métalliques devront tenir compte des métaux contenus dans leurs produits. L'accord doit encore être approuvé formellement par le Parlement et le Conseil."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, Daily News du 1er décembre 2026 (accord sur le renforcement du MACF)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2638"
+      },
+      {
+        "label": "Eurometal, « EU agrees to add 417 downstream products to CBAM scope », 1er décembre 2026",
+        "url": "https://eurometal.net/eu-agrees-to-add-417-downstream-products-to-cbam-scope/"
+      },
+      {
+        "label": "Eunews, « CBAM: the EU extends the scope of the industrial sustainability mechanism », 1er décembre 2026",
+        "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "dataCards": [
+      {
+        "id": "macf-417-produits",
+        "kind": "stat",
+        "headline": "417 produits en acier et en aluminium entreront dans le MACF",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2638"
+        },
+        "asOf": "2026-12-01",
+        "imageQuery": "steel bolts and screws",
+        "measure": {
+          "value": 417,
+          "unit": "produits",
+          "label": "Produits en aval ajoutés au mécanisme",
+          "scope": "Union européenne",
+          "period": "À partir du 1er janvier 2028"
+        },
+        "context": "Une sélection ciblée de produits à fort impact climatique et à risque élevé de fuite de carbone."
+      },
+      {
+        "id": "macf-calendrier",
+        "kind": "explication",
+        "headline": "Le calendrier de l'extension du mécanisme carbone aux frontières",
+        "source": {
+          "label": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/"
+        },
+        "asOf": "2026-12-01",
+        "imageQuery": "aluminium extrusion profiles",
+        "steps": [
+          {
+            "label": "1er décembre 2026",
+            "text": "Accord politique entre le Parlement européen et le Conseil.",
+            "nature": "fait"
+          },
+          {
+            "label": "Avant adoption",
+            "text": "Vote en commission ENVI, puis en plénière, puis adoption formelle par le Conseil.",
+            "nature": "fait"
+          },
+          {
+            "label": "1er janvier 2028",
+            "text": "Les 417 nouveaux produits entrent dans le mécanisme.",
+            "nature": "fait"
+          },
+          {
+            "label": "1er juillet 2028",
+            "text": "Les ventes à distance aux consommateurs sont couvertes.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi l'UE étend-elle le MACF à des produits transformés en acier et en aluminium ?",
+        "answer": "Pour éviter que la fabrication de ces produits ne soit déplacée hors de l'UE afin d'échapper au prix du carbone, ce qu'on appelle une fuite de carbone."
+      }
+    ]
+  },
+  {
+    "slug": "reseaux-d-energie-accord-europeen-pour-mieux-financer-les-liaisons-entre-pays",
+    "title": "Réseaux d'énergie : accord européen pour mieux financer les liaisons entre pays",
+    "summary": "Dans la nuit du 1er au 2 décembre 2026, les négociateurs du Parlement européen et du Conseil se sont accordés sur la révision du règlement RTE-E, qui encadre les infrastructures énergétiques transfrontalières. Le texte prévoit une planification du réseau à l'échelle de l'UE, des autorisations simplifiées pour les projets clés et, selon le compte rendu du Conseil repris par la presse, l'affectation de 30 % des recettes de congestion aux projets transfrontaliers d'ici 2032. L'accord doit encore être formellement adopté.",
+    "topic": "energie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Parlement européen indique que l'accord simplifie l'autorisation des projets clés, allège les charges administratives et prévoit un développement du réseau à l'échelle de l'Union sur dix ans.",
+      "Selon le compte rendu du Conseil cité par The Daily Scrum News, les gestionnaires de réseau devront affecter 30 % de leurs recettes de congestion aux projets transfrontaliers, en partant de 10 % en 2028.",
+      "Le texte doit encore être voté en commission de l'industrie du Parlement au début de 2027, puis approuvé par le Parlement et le Conseil avant publication."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord dans la nuit",
+        "text": "Tôt le mercredi 2 décembre 2026, les négociateurs du Parlement européen et du Conseil se sont mis d'accord sur la révision du règlement sur les infrastructures énergétiques transeuropéennes (RTE-E). Ce texte encadre les projets qui relient les pays de l'UE entre eux et avec des pays tiers. Il fait partie du paquet « réseaux » présenté par la Commission le 10 décembre 2025. Selon le Parlement, l'accord simplifie l'autorisation des projets clés, réduit la charge administrative pour les États et les opérateurs et optimise l'usage des capacités du réseau. La députée bulgare Tsvetelina Penkova (S&D), qui menait les négociations pour le Parlement, affirme que cette planification fera baisser les factures d'électricité des ménages et de l'industrie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Planifier à l'échelle de l'Union",
+        "text": "L'accord prévoit un développement du réseau à l'échelle de l'Union sur dix ans. La Commission devra évaluer la possibilité de créer un planificateur européen indépendant du système. Un mécanisme financera la réparation d'infrastructures transeuropéennes après une perturbation intentionnelle. Selon The Daily Scrum News, qui cite le communiqué du Conseil, la Commission préparera tous les quatre ans un scénario de planification couvrant l'électricité, l'hydrogène et le gaz jusqu'en 2050, et une nouvelle catégorie de projets prioritaires visera la sécurité des infrastructures existantes, dont les câbles sous-marins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les recettes de congestion mises à contribution",
+        "text": "Quand une interconnexion est saturée, les gestionnaires de réseau perçoivent des recettes dites de congestion. Selon le même compte rendu, la congestion a coûté 5,2 milliards d'euros à l'UE en 2022 et pourrait atteindre 26 milliards en 2030, d'après des estimations de la Commission. Les gestionnaires devront affecter 30 % de ces recettes aux projets transfrontaliers, contre 25 % proposés par la Commission : la part commencera à 10 % en 2028 et augmentera de cinq points par an jusqu'en 2032."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à faire",
+        "text": "Il s'agit d'un accord provisoire. La commission de l'industrie et de l'énergie du Parlement doit voter le texte au début de 2027, puis le Parlement et le Conseil doivent l'approuver avant sa publication au Journal officiel. L'effet sur les factures dépendra de la réalisation effective des interconnexions, longues à construire. Les chiffres détaillés sur les recettes de congestion proviennent d'un compte rendu de presse du communiqué du Conseil et devront être confirmés par le texte final."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parlement européen, « Deal on new EU energy infrastructure rules to lower energy prices », 2 décembre 2026",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/deal-on-new-eu-energy-infrastructure-rules-to-lower-energy-prices"
+      },
+      {
+        "label": "The Daily Scrum News, « European Union agrees new rules for cross border energy infrastructure », 2 décembre 2026",
+        "url": "https://www.thedailyscrumnews.com/european-union-agrees-new-rules-for-cross-border-energy-infrastructure/"
+      },
+      {
+        "label": "Agence Europe, négociations RTE-E sur le scénario central et les recettes de congestion, novembre 2026",
+        "url": "https://agenceurope.eu/en/bulletin/article/13980/29/ten-e-regulation-council-and-parliament-make-progress-on-central-scenario-and-congestion-income-and-expect-agreement-in-early-december"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-02",
+    "flashcards": [
+      {
+        "question": "Que sont les recettes de congestion d'un réseau électrique ?",
+        "answer": "Ce que perçoivent les gestionnaires de réseau quand une interconnexion est saturée ; l'accord RTE-E prévoit d'en affecter 30 % aux projets transfrontaliers."
+      }
+    ]
+  },
+  {
+    "slug": "emballages-accord-europeen-pour-alleger-une-obligation-des-petits-producteurs",
+    "title": "Emballages : accord européen pour alléger une obligation des petits producteurs",
+    "summary": "Le Parlement européen et le Conseil sont parvenus à un accord politique provisoire, salué le 1er décembre 2026 par la Commission européenne, pour suspendre une obligation du règlement sur les emballages : désigner un représentant autorisé dans chaque État membre où une entreprise de l'UE met moins d'une tonne d'emballages par an sur le marché. Les entreprises restent tenues de s'enregistrer et de payer leurs contributions à la responsabilité élargie du producteur. L'accord doit encore être formellement adopté. Article fondé sur le communiqué de la Commission, le mandat du Conseil et la fiche de procédure EUR-Lex.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'accord provisoire suspend l'obligation, prévue à l'article 45, paragraphe 3, du règlement sur les emballages, de nommer un représentant autorisé dans chaque État membre où un producteur de l'UE met moins d'une tonne d'emballages par an sur le marché.",
+      "Selon la Commission, les États membres pourront aller plus loin et dispenser toutes les micro-entreprises de cette désignation ; les petits producteurs restent tenus de s'enregistrer et de payer leurs contributions aux filières de responsabilité élargie.",
+      "Le Parlement européen et le Conseil doivent encore adopter formellement le texte, proposé par la Commission en décembre 2025, avant sa publication au Journal officiel."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que change l'accord",
+        "text": "Le règlement européen sur les emballages et les déchets d'emballages s'applique depuis le 12 août 2026, avec des obligations introduites progressivement, la plupart à partir de 2030. Son article 45, paragraphe 3, impose à une entreprise qui vend des emballages ou des produits emballés directement aux consommateurs d'un autre État membre d'y désigner un représentant autorisé, chargé de ses obligations de responsabilité élargie du producteur. Selon la Commission, l'accord provisoire du Parlement et du Conseil suspend cette obligation lorsque l'entreprise met moins d'une tonne d'emballages par an sur le marché de cet État, et permet aux États membres d'en dispenser toutes les micro-entreprises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui ne change pas",
+        "text": "La Commission précise que, comme avant le règlement, ces petits producteurs devront toujours s'enregistrer auprès des filières de responsabilité élargie du producteur et leur verser des contributions dans les États membres où ils vendent leurs produits. Le principe de la responsabilité élargie, qui fait payer aux producteurs la gestion des déchets de leurs emballages, n'est donc pas remis en cause."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du projet à l'accord",
+        "text": "La Commission avait proposé cette suspension le 11 décembre 2025, selon la fiche de procédure EUR-Lex. Le Parlement européen a adopté sa position le 20 octobre 2026, et les représentants permanents des États membres ont arrêté le mandat du Conseil le 21 octobre. Ce mandat retenait le seuil d'une tonne par an et par État membre, une clause permettant à une autorité nationale d'exiger un représentant d'un producteur en infraction, et un réexamen de la durée de la suspension par la Commission au plus tard le 31 décembre 2030. Le texte final de l'accord provisoire n'est pas encore publié."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une simplification en attendant une réforme plus large",
+        "text": "La mesure vise à réduire la charge administrative des entreprises qui vendent de petites quantités dans plusieurs pays, sans toucher au financement du recyclage des emballages. La Commission annonce un réexamen plus large des filières de responsabilité élargie dans son futur règlement sur l'économie circulaire, avec un objectif de simplification et d'harmonisation. D'ici l'adoption formelle, elle recommande aux États membres une approche pragmatique envers les petits producteurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Accord politique sur la suspension de l'obligation de représentant autorisé dans le règlement emballages (1er décembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2610"
+      },
+      {
+        "label": "Conseil de l'UE — Mandat de négociation avec le Parlement européen, document 14765/26 (21 octobre 2026)",
+        "url": "https://www.consilium.europa.eu/media/vsldwcbf/st14765en26.pdf"
+      },
+      {
+        "label": "EUR-Lex — Procédure 2025/0395/COD",
+        "url": "https://eur-lex.europa.eu/procedure/EN/2025_395"
+      },
+      {
+        "label": "Packaging Europe — EU Council agrees negotiating stance for small business EPR exemptions (23 octobre 2026)",
+        "url": "https://packagingeurope.com/eu-council-agrees-negotiating-stance-for-small-business-epr-exemptions"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un représentant autorisé dans le règlement européen sur les emballages ?",
+        "answer": "Une personne qu'une entreprise vendant directement aux consommateurs d'un autre État membre doit désigner dans cet État pour ses obligations de responsabilité élargie du producteur."
+      },
+      {
+        "question": "Quel seuil retient l'accord européen pour suspendre l'obligation de représentant autorisé ?",
+        "answer": "Moins d'une tonne d'emballages mise sur le marché d'un État membre par an."
+      }
+    ]
+  },
+  {
+    "slug": "developpement-humain-le-pnud-constate-le-plus-faible-progres-en-35-ans",
+    "title": "Développement humain : le PNUD constate le plus faible progrès en 35 ans",
+    "summary": "Le Programme des Nations unies pour le développement (PNUD) a publié le 1er décembre 2026 son rapport sur le développement humain 2026, intitulé « Prospérer ensemble ». L'indice de développement humain (IDH) n'a progressé que de 0,001 point en 2025, un cinquième de sa hausse annuelle moyenne entre 1999 et 2019. Le monde n'atteindrait le niveau de développement humain « très élevé » que vers 2060, au lieu de 2030. Le rapport introduit un nouvel indice de relation avec la nature, calculé pour 152 pays. Article fondé sur le communiqué et le rapport du PNUD et sur ONU Info.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le PNUD, l'indice de développement humain n'a augmenté que de 0,001 point en 2025, soit un cinquième de sa progression annuelle moyenne entre 1999 et 2019 : le rythme le plus lent depuis la création de l'indice, hors années de pandémie.",
+      "Alors que le monde semblait en voie d'atteindre un développement humain « très élevé » vers 2030, il n'y parviendrait désormais que vers 2060 ; le retard des pays les moins avancés est près de 2,5 fois plus important que celui des pays de l'OCDE.",
+      "Le rapport 2026, « Prospérer ensemble », lance un indice de relation avec la nature qui mesure, dans 152 pays, si la nature est accessible, respectée et protégée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indice qui progresse à peine",
+        "text": "L'indice de développement humain, créé en 1990, combine l'espérance de vie, l'éducation et le revenu par habitant. Selon le communiqué du PNUD daté du 1er décembre 2026 à New York, il n'a augmenté que de 0,001 point en 2025, ce qui représente un cinquième de sa progression annuelle moyenne entre 1999 et 2019. Dans l'avant-propos du rapport, l'administrateur du PNUD, Alexander De Croo, écrit que les progrès de l'indice sont à leur rythme le plus lent depuis sa création, il y a plus de 35 ans, en laissant de côté les années de pandémie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trente ans de retard sur la trajectoire",
+        "text": "Le rapport estime qu'un monde qui semblait en voie d'atteindre un développement humain très élevé vers 2030 ne l'atteindrait désormais que vers 2060. Selon le PNUD, chaque région en développement reste en dessous de sa trajectoire d'avant 2020. Le déficit des pays les moins avancés par rapport à leur trajectoire est près de 2,5 fois plus important que celui des pays de l'OCDE. Le nombre de personnes en situation de pauvreté multidimensionnelle, qui cumule des privations en santé, en éducation et en conditions de vie, a augmenté pour la première fois depuis que cet indicateur est mesuré, en 2010."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un nouvel indice pour la nature",
+        "text": "Intitulé « Prospérer ensemble : faire progresser le développement humain sur une voie commune pour les personnes et la nature », le rapport 2026 introduit un indice de relation avec la nature. Il mesure, dans 152 pays, si la nature est accessible, respectée et protégée. Selon le communiqué, les pays du groupe au développement humain le plus faible et ceux du groupe le plus élevé obtiennent des moyennes proches, 0,62 et 0,61, tandis que les pays intermédiaires ont les scores les plus bas. Le lancement mondial du rapport est prévu à Bonn, en Allemagne, le 4 décembre 2026."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'indice ne dit pas",
+        "text": "L'indice de développement humain est une moyenne : une stagnation mondiale peut cacher des pays qui progressent et d'autres qui reculent. Les projections vers 2060 prolongent les tendances récentes et ne sont pas des prévisions certaines. Le nouvel indice de relation avec la nature est une première édition ; ses résultats devront être confirmés par les éditions suivantes avant d'en tirer des conclusions durables."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNUD — Le développement humain mondial est à bout de souffle (communiqué, 1er décembre 2026)",
+        "url": "https://www.undp.org/fr/communiques/le-developpement-humain-mondial-est-bout-de-souffle-previent-le-programme-des-nations-unies-pour-le-developpement"
+      },
+      {
+        "label": "PNUD — Human Development Report 2026, Thriving Together (rapport complet)",
+        "url": "https://hdr.undp.org/system/files/documents/global-report-document/hdr26fullreporten.pdf"
+      },
+      {
+        "label": "PNUD — Annonce de la publication du rapport 2026 (6 novembre 2026)",
+        "url": "https://hdr.undp.org/content/2026-human-development-report-release-announcement"
+      },
+      {
+        "label": "ONU Info — Le développement humain stagne et les pays les plus pauvres décrochent (1er décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1159927"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Quelles dimensions combine l'indice de développement humain du PNUD ?",
+        "answer": "L'espérance de vie, l'éducation et le revenu par habitant ; l'indice a été créé en 1990."
+      },
+      {
+        "question": "De combien l'indice de développement humain a-t-il progressé en 2025 selon le PNUD ?",
+        "answer": "De 0,001 point seulement, un cinquième de sa progression annuelle moyenne entre 1999 et 2019."
+      }
+    ]
+  },
+  {
+    "slug": "telecoms-en-afrique-l-ue-et-la-bei-mobilisent-433-millions-d-euros-avec-vodafone",
+    "title": "Télécoms en Afrique : l'UE et la BEI mobilisent 433 millions d'euros avec Vodafone",
+    "summary": "La Commission européenne et la Banque européenne d'investissement (BEI) ont annoncé le 1er décembre 2026 un programme de 433 millions d'euros pour étendre les réseaux mobiles et la fibre en Égypte, en Éthiopie, au Mozambique, en Afrique du Sud et en Tanzanie. Il associe un prêt de la BEI de 350 millions d'euros et une subvention européenne de 83 millions. Mis en œuvre par Vodafone, il prévoit environ 5 500 sites mobiles et la fibre pour 463 000 foyers. Il s'agit, selon la Commission, du plus gros investissement de la stratégie Global Gateway dans les télécoms africaines. Article fondé sur les communiqués de la Commission et de Vodafone ; ce sont des objectifs annoncés.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le programme de 433 millions d'euros réunit un prêt de 350 millions d'euros de la Banque européenne d'investissement et une subvention de 83 millions d'euros de la Commission européenne.",
+      "Il doit contribuer à la construction de 5 500 sites mobiles en Égypte, en Éthiopie et en Afrique du Sud, et raccorder à la fibre 463 000 foyers au Mozambique et en Tanzanie.",
+      "La subvention européenne vise surtout les zones rurales et mal desservies ; selon la Commission, elle devrait donner accès à Internet à plus de quatre millions de personnes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prêt et une subvention",
+        "text": "Selon le communiqué de la Commission européenne du 1er décembre 2026, le programme d'investissement de 433 millions d'euros se compose d'un prêt de 350 millions d'euros de la BEI et d'une subvention de 83 millions d'euros de la Commission. Il s'inscrit dans Global Gateway, la stratégie européenne d'investissement dans les infrastructures des pays partenaires, et représente selon la Commission le plus important investissement soutenu par l'Union dans les télécommunications en Afrique dans ce cadre. Vodafone, qui a obtenu ce financement, le présente de la même façon dans son propre communiqué publié le même jour."
+      },
+      {
+        "kind": "fait",
+        "heading": "Antennes et fibre dans cinq pays",
+        "text": "Les réseaux mobiles et fixes doivent être étendus et modernisés en Égypte, en Éthiopie, au Mozambique, en Afrique du Sud et en Tanzanie, pour plus de 65 millions de clients. Le programme prévoit la construction d'environ 5 500 sites mobiles en Égypte, en Éthiopie et en Afrique du Sud, la modernisation de sites existants dans ces pays, et des raccordements à la fibre optique pour 463 000 foyers au Mozambique et en Tanzanie. Selon Vodafone, c'est sa filiale africaine Vodacom qui construira les sites. Les équipements viendront des fournisseurs européens Ericsson et Nokia."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cibler les zones mal desservies",
+        "text": "La subvention de 83 millions d'euros doit porter en priorité sur les zones rurales et mal desservies, où les contraintes d'accessibilité financière et des rendements commerciaux limités freinent l'investissement privé, selon la Commission. Elle devrait permettre de donner accès à Internet à plus de quatre millions de personnes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des objectifs encore à réaliser",
+        "text": "Les chiffres de sites, de foyers et de personnes connectées sont des objectifs annoncés, pas des résultats. Le programme montre aussi la logique de Global Gateway : combiner argent public européen, prêts de la BEI et entreprises privées, ici un opérateur et des équipementiers européens. Son effet réel dépendra du rythme des déploiements et de l'accessibilité des abonnements pour les nouveaux usagers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — La Commission et la BEI annoncent le plus important investissement Global Gateway dans les télécoms en Afrique (1er décembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2629"
+      },
+      {
+        "label": "Vodafone — EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa (1er décembre 2026)",
+        "url": "https://www.vodafone.com/news/newsroom/public-policy/eu-eib-expansion"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "dataCards": [
+      {
+        "id": "financement-433-millions",
+        "kind": "comparaison",
+        "headline": "Un prêt de la BEI de 350 millions d'euros et une subvention européenne de 83 millions",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2629"
+        },
+        "asOf": "2026-12-01",
+        "note": "Total : 433 millions d'euros.",
+        "imageQuery": "bank building facade",
+        "items": [
+          {
+            "value": 350,
+            "unit": "millions d'euros",
+            "label": "Prêt de la BEI",
+            "scope": "Égypte, Éthiopie, Mozambique, Afrique du Sud, Tanzanie",
+            "period": "annoncé le 1er décembre 2026"
+          },
+          {
+            "value": 83,
+            "unit": "millions d'euros",
+            "label": "Subvention de la Commission européenne",
+            "scope": "Égypte, Éthiopie, Mozambique, Afrique du Sud, Tanzanie",
+            "period": "annoncé le 1er décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "sites-mobiles",
+        "kind": "stat",
+        "headline": "Environ 5 500 sites mobiles prévus en Égypte, en Éthiopie et en Afrique du Sud",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2629"
+        },
+        "asOf": "2026-12-01",
+        "note": "Objectif annoncé, pas un résultat.",
+        "imageQuery": "cell tower antenna",
+        "measure": {
+          "value": 5500,
+          "unit": "sites mobiles",
+          "label": "Sites mobiles à construire",
+          "scope": "Égypte, Éthiopie et Afrique du Sud",
+          "period": "programme annoncé le 1er décembre 2026"
+        }
+      },
+      {
+        "id": "fibre-foyers",
+        "kind": "stat",
+        "headline": "La fibre optique pour 463 000 foyers au Mozambique et en Tanzanie",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2629"
+        },
+        "asOf": "2026-12-01",
+        "note": "Objectif annoncé, pas un résultat.",
+        "imageQuery": "fiber optic cable",
+        "measure": {
+          "value": 463000,
+          "unit": "foyers",
+          "label": "Foyers raccordables à la fibre",
+          "scope": "Mozambique et Tanzanie",
+          "period": "programme annoncé le 1er décembre 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que Global Gateway ?",
+        "answer": "La stratégie de l'Union européenne pour investir dans les infrastructures des pays partenaires, par exemple les télécommunications en Afrique."
+      }
+    ]
+  },
+  {
+    "slug": "airbaltic-bruxelles-autorise-une-garantie-de-sauvetage-lettone-de-175-millions-d",
+    "title": "airBaltic : Bruxelles autorise une garantie de sauvetage lettone de 175 millions d'euros",
+    "summary": "La Commission européenne a autorisé le 1er décembre 2026 la Lettonie à accorder à la compagnie aérienne airBaltic une garantie de sauvetage pouvant atteindre 175 millions d'euros, pour couvrir ses besoins de liquidités pendant six mois. Elle a aussi conclu qu'un prêt public de 30 millions d'euros accordé en avril 2026 ne constituait pas une aide d'État. Fragilisée par la hausse des prix du carburant liée au conflit au Moyen-Orient, la compagnie restructure ses dettes devant un tribunal américain depuis septembre. Article fondé sur le communiqué de la Commission et sur le média public letton LSM.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission européenne autorise une garantie de sauvetage lettone pouvant aller jusqu'à 175 millions d'euros pour maintenir airBaltic en activité au cours des six prochains mois.",
+      "Saisie d'une plainte, la Commission juge qu'un prêt de 30 millions d'euros accordé par la Lettonie en avril 2026, et les reports de son remboursement, ont été consentis aux conditions du marché.",
+      "Si l'aide devait être prolongée au-delà de six mois, la Lettonie s'est engagée à présenter un plan de restructuration ; airBaltic a lancé en septembre une procédure de Chapter 11 aux États-Unis."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une garantie limitée à six mois",
+        "text": "Selon le communiqué publié le 1er décembre 2026, la Commission européenne a autorisé, au titre des règles de l'Union sur les aides d'État, le projet de la Lettonie d'accorder à airBaltic une aide au sauvetage pouvant atteindre 175 millions d'euros, sous la forme d'une garantie. Elle doit permettre de maintenir l'entreprise en activité au cours des six prochains mois. La Commission a jugé la mesure conforme à ses lignes directrices sur les aides au sauvetage et à la restructuration, en tenant compte du fait que l'aide est limitée aux besoins de liquidités de la compagnie et du rôle clé d'airBaltic pour la connectivité de la Lettonie, de la Lituanie et de l'Estonie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le prêt d'avril jugé conforme au marché",
+        "text": "À la suite d'une plainte, la Commission a aussi examiné un prêt à court terme de 30 millions d'euros accordé par la Lettonie à airBaltic en avril 2026, ainsi que les reports de son remboursement en juillet et en août. Elle estime que ce prêt a été consenti aux conditions du marché et que les reports ne sont pas une aide d'État, la Lettonie ayant agi comme l'aurait fait un opérateur de marché. Selon LSM, le Parlement letton avait approuvé ce prêt le 16 avril 2026 par 49 voix pour, 23 contre et une abstention, après un débat animé sur ses conditions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une compagnie en restructuration",
+        "text": "AirBaltic est la plus grande compagnie aérienne lettone et dessert la Lettonie, la Lituanie et l'Estonie. Selon la Commission, la forte hausse des prix du carburant liée au conflit au Moyen-Orient l'a placée en grave difficulté financière, et elle a demandé l'ouverture d'une procédure d'insolvabilité au titre du chapitre 11 aux États-Unis le 14 septembre 2026. D'après LSM, le Premier ministre Andris Kulbergs présentait alors cette procédure comme un bouclier contre les créanciers, et la direction assurait que les vols continuaient normalement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à trancher",
+        "text": "Les règles européennes limitent une aide au sauvetage à six mois : au-delà, elle doit être remboursée ou accompagnée d'un plan de restructuration soumis à la Commission. La garantie donne donc du temps, sans régler l'avenir de la compagnie, qui dépend aussi de l'issue de la procédure américaine avec ses créanciers. Les versions non confidentielles des décisions doivent être publiées plus tard dans le registre des aides d'État."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Aide d'État lettone de 175 millions d'euros en faveur d'airBaltic (1er décembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2615"
+      },
+      {
+        "label": "LSM — airBaltic claims 'Chapter 11' status in U.S. court (14 septembre 2026)",
+        "url": "https://eng.lsm.lv/article/economy/transport/14.09.2026-airbaltic-claims-chapter-11-status-in-us-court.a663067/"
+      },
+      {
+        "label": "LSM — Saeima backs EUR 30 million loan to airBaltic (16 avril 2026)",
+        "url": "https://eng.lsm.lv/article/politics/saeima/16.04.2026-saeima-backs-eur-30-million-loan-to-airbaltic.a643241/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "dataCards": [
+      {
+        "id": "garantie-sauvetage-airbaltic",
+        "kind": "stat",
+        "headline": "Jusqu'à 175 millions d'euros de garantie publique pour six mois de liquidités",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2615"
+        },
+        "asOf": "2026-12-01",
+        "note": "Au-delà de six mois, un plan de restructuration doit être présenté.",
+        "imageQuery": "airport departure board",
+        "measure": {
+          "value": 175,
+          "unit": "millions d'euros",
+          "label": "Garantie de sauvetage autorisée",
+          "scope": "airBaltic, aide de la Lettonie",
+          "period": "six mois à compter de décembre 2026"
+        }
+      },
+      {
+        "id": "vote-pret-saeima",
+        "kind": "comparaison",
+        "headline": "Le prêt de 30 millions d'euros d'avril 2026 voté par 49 députés lettons contre 23",
+        "source": {
+          "label": "LSM",
+          "url": "https://eng.lsm.lv/article/politics/saeima/16.04.2026-saeima-backs-eur-30-million-loan-to-airbaltic.a643241/"
+        },
+        "asOf": "2026-04-16",
+        "note": "Une abstention. La Commission a jugé ce prêt conforme aux conditions du marché.",
+        "imageQuery": "parliament voting chamber",
+        "items": [
+          {
+            "value": 49,
+            "unit": "voix",
+            "label": "Pour",
+            "scope": "Saeima, Parlement letton",
+            "period": "vote du 16 avril 2026"
+          },
+          {
+            "value": 23,
+            "unit": "voix",
+            "label": "Contre",
+            "scope": "Saeima, Parlement letton",
+            "period": "vote du 16 avril 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de temps peut durer une aide au sauvetage selon les règles européennes sur les aides d'État ?",
+        "answer": "Six mois au plus ; ensuite, l'aide doit être remboursée ou un plan de restructuration doit être soumis à la Commission."
+      }
+    ]
+  },
+  {
+    "slug": "soudan-sans-carburant-ni-electricite-les-hopitaux-peinent-a-soigner-alerte-l-oms",
+    "title": "Soudan : sans carburant ni électricité, les hôpitaux peinent à soigner, alerte l'OMS",
+    "summary": "L'Organisation mondiale de la santé (OMS) a alerté le 1er décembre 2026, lors d'un point de presse à Genève rapporté par ONU Info, sur l'état des hôpitaux soudanais : coupures de courant, manque de carburant, d'oxygène et de médicaments perturbent la chirurgie, les soins aux nouveau-nés et les analyses, notamment à El Obeid. Depuis le début de 2026, l'OMS recense 33 attaques contre des établissements de santé, qui ont fait 198 morts et 330 blessés ; la date d'arrêt de ce décompte n'est pas précisée. Article fondé sur ONU Info et sur les bilans antérieurs de l'OMS.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'OMS, citée par ONU Info le 1er décembre 2026, 33 attaques contre des établissements de santé ont fait 198 morts et 330 blessés au Soudan depuis le début de l'année.",
+      "Aux principaux hôpitaux d'El Obeid, dans le Kordofan du Nord, les pénuries d'oxygène, de médicaments et de carburant et les coupures de courant perturbent la chirurgie, les soins néonatals et les analyses.",
+      "L'OMS propose notamment des panneaux solaires pour alimenter les établissements de santé ; sur 2,9 milliards de dollars demandés cette année pour l'aide humanitaire au Soudan, à peine plus de la moitié a été mobilisée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'énergie, premier obstacle aux soins",
+        "text": "Selon ONU Info, le représentant de l'OMS au Soudan a décrit le 1er décembre 2026, lors d'un point de presse à Genève, un système de santé fragilisé par les attaques contre les infrastructures civiles, les coupures d'électricité et les pénuries de carburant. Il s'est rendu à l'hôpital de Kosti et à l'hôpital Early Bird, dans l'État du Nil Blanc, ainsi qu'à l'hôpital koweïtien, dans le Kordofan du Nord. Aux principaux hôpitaux d'El Obeid, le manque d'oxygène, de médicaments et de matériel de laboratoire, ajouté aux coupures de courant et au manque de carburant, perturbe la chirurgie, les soins néonatals et les analyses. Pour réduire cette dépendance, l'OMS suggère l'énergie solaire, notamment des panneaux photovoltaïques dans les établissements de santé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des attaques contre les soins",
+        "text": "D'après l'OMS, citée par ONU Info, 33 attaques contre des établissements de santé ont été recensées depuis le début de 2026, causant 198 morts et 330 blessés. Dans le Kordofan occidental, les combats limitent l'accès, et certains patients évitent les hôpitaux par peur d'être pris pour cible. En février 2026, l'OMS comptait déjà, depuis le début de la guerre, 205 attaques contre les soins de santé ayant fait 1 924 morts, dont 1 620 pour la seule année 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Épidémies et financement",
+        "text": "L'OMS signale des risques de choléra, de rougeole, de dengue et de paludisme, aggravés par un assainissement et une eau de mauvaise qualité, en particulier dans les camps de déplacés. Elle déploie des cliniques mobiles et des moyens de surveillance, et un nouveau bloc opératoire a été achevé avec son soutien à l'hôpital universitaire d'El Obeid. Selon ONU Info, sur les 2,9 milliards de dollars nécessaires cette année à l'aide humanitaire au Soudan, à peine plus de la moitié a été mobilisée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des chiffres à lire avec prudence",
+        "text": "Les bilans d'attaques sont ceux que l'OMS a pu vérifier ; dans les zones de combat difficiles d'accès, le nombre réel peut être plus élevé. Les chiffres de décembre et ceux de février ne portent pas sur la même période et ne se comparent pas directement. Ils montrent toutefois qu'au-delà des attaques, le manque d'énergie et de fournitures prive de soins une partie des malades, sans qu'un nombre de victimes puisse être avancé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Soudan : les drones et les pénuries d'énergie paralysent les hôpitaux, alerte l'OMS (1er décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1159926"
+      },
+      {
+        "label": "OMS, bureau régional de la Méditerranée orientale — Attacks push Sudan's health system to the brink (10 février 2026)",
+        "url": "https://www.emro.who.int/sdn/sudan-news/attacks-push-sudans-health-system-to-the-brink.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Quelle solution l'OMS propose-t-elle face aux coupures de courant dans les hôpitaux soudanais ?",
+        "answer": "L'énergie solaire, notamment des panneaux photovoltaïques installés dans les établissements de santé."
+      }
+    ]
+  },
+  {
+    "slug": "agrivoltaisme-2-4-des-terres-agricoles-de-l-ue-depasseraient-l-objectif-solaire",
+    "title": "Agrivoltaïsme : 2,4 % des terres agricoles de l'UE dépasseraient l'objectif solaire",
+    "summary": "Une étude du Centre commun de recherche de la Commission européenne (JRC), publiée le 30 novembre 2026 dans la revue à comité de lecture Sustainable Energy Research et présentée le 1er décembre, cartographie pour la première fois à haute résolution le potentiel de l'agrivoltaïsme, qui associe panneaux solaires et cultures, dans l'Union. Installer de tels systèmes sur 2,4 % à 13 % de la surface agricole utile permettrait de dépasser largement l'objectif européen de 600 GW de solaire en 2030. Il s'agit d'un potentiel théorique, pas d'une prévision d'installation.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le JRC, une fois pris en compte l'aptitude des terres et les risques climatiques, le potentiel agrivoltaïque de l'UE va de 1,8 à 9,1 térawatts de puissance installée, sur 2,4 % à 13 % de la surface agricole utile.",
+      "Les terres arables concentrent 75 % de ce potentiel, les cultures permanentes comme les vergers et les vignes 15 %, et les pâturages 10 %.",
+      "La stratégie solaire de l'UE vise 600 GW en courant alternatif, environ 720 GW en courant continu, d'ici 2030 ; l'agrivoltaïsme pourrait y contribuer largement selon l'étude."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une carte de l'Europe à 100 mètres près",
+        "text": "L'agrivoltaïsme consiste à installer des panneaux photovoltaïques sur des parcelles qui restent cultivées ou pâturées. Des chercheurs du JRC ont évalué l'aptitude de toute la surface agricole utile de l'Union à ce type d'installation, avec une résolution de 100 mètres sur 100 mètres. Leur article, publié en ligne le 30 novembre 2026 dans la revue Sustainable Energy Research (Springer Nature), modélise trois types de systèmes : des panneaux verticaux orientés est-ouest, des panneaux semi-transparents surélevés, et des panneaux orientés au sud, largement espacés."
+      },
+      {
+        "kind": "fait",
+        "heading": "De 1,8 à 9,1 térawatts selon les critères",
+        "text": "Une fois exclues ou pondérées les zones à enjeux, le potentiel installable va de 1,8 térawatt, avec des critères environnementaux stricts (zones protégées, santé des sols, risque de sécheresse), à 9,1 térawatts avec des critères plus souples. Il occuperait de 2,4 % à 13 % de la surface agricole utile. Les terres arables représentent 75 % de ce potentiel, les cultures permanentes 15 % et les pâturages 10 %. Les vergers, vignes et cultures de baies ont une forte valeur économique mais sont exposés à la dégradation des sols et à la sécheresse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Au regard des objectifs européens",
+        "text": "Selon le JRC, le solaire photovoltaïque a produit environ 13 % de l'électricité de l'UE en 2025, une part qui pourrait atteindre environ 25 % en 2030. La stratégie solaire européenne, qui fait partie du plan REPowerEU, vise 600 GW en courant alternatif, soit environ 720 GW en courant continu, d'ici 2030, ce qui suppose d'ajouter environ 300 GW entre 2025 et 2030. Le potentiel agrivoltaïque estimé dépasse donc de loin cet objectif."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un potentiel, pas un plan",
+        "text": "Ces chiffres décrivent ce que les terres permettraient techniquement, pas ce qui sera construit : le coût, l'accord des agriculteurs, le raccordement au réseau et les règles d'urbanisme pèseront sur les projets. Le JRC présente l'étude comme un outil pour aider les régions et les gouvernements à fixer des critères d'usage des terres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Centre commun de recherche (JRC), Commission européenne — Combining solar PV and farming can be a win-win for energy and food (1er décembre 2026)",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/combining-solar-pv-and-farming-can-be-win-win-energy-and-food-2026-12-01_en"
+      },
+      {
+        "label": "Sustainable Energy Research (Springer Nature) — Revealing the European Union's agrivoltaic potential using detailed geospatial analysis (30 novembre 2026)",
+        "url": "https://link.springer.com/article/10.1186/s40807-026-00261-8"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'agrivoltaïsme ?",
+        "answer": "L'installation de panneaux solaires photovoltaïques sur des parcelles qui restent cultivées ou pâturées."
+      },
+      {
+        "question": "Quel type de terre concentre l'essentiel du potentiel agrivoltaïque de l'UE selon le JRC ?",
+        "answer": "Les terres arables, avec 75 % du potentiel, devant les cultures permanentes (15 %) et les pâturages (10 %)."
+      }
+    ]
+  },
+  {
     "slug": "neodyme-fer-bore-1982-l-aimant-ne-d-une-penurie-de-cobalt-qui-fait-tourner-l",
     "title": "Néodyme-fer-bore, 1982 : l'aimant né d'une pénurie de cobalt qui fait tourner l'électrique",
     "summary": "Au début de 1982, deux chercheurs, Masato Sagawa au Japon et John Croat chez General Motors aux États-Unis, découvrent chacun de leur côté l'aimant néodyme-fer-bore, présenté à Pittsburgh en novembre 1983. Ce récit s'appuie sur l'IEEE (revue Spectrum et wiki d'histoire ETHW) et sur le gouvernement japonais. Il éclaire l'actualité des terres rares : cet aimant, devenu presque universel, dépend du néodyme dont la Chine domine le marché.",

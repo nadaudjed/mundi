@@ -1,5 +1,280 @@
 [
   {
+    "slug": "qu-est-ce-qu-un-reseau-electrique-intelligent",
+    "title": "Qu'est-ce qu'un réseau électrique intelligent ?",
+    "summary": "Un réseau électrique intelligent, ou « smart grid », ajoute des capteurs, des compteurs communicants et des outils numériques au réseau classique pour mieux mesurer et piloter la production et la consommation. En France, la CRE juge ces outils utiles pour raccorder plus vite et éviter des travaux, tandis que la CNIL encadre les données de consommation, dont la collecte fine suppose l'accord de l'usager.",
+    "topic": "energie",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un smart grid est un réseau d'énergie qui intègre des technologies de l'information et de la communication pour ajuster production, distribution et consommation.",
+      "Dans son rapport présenté le 6 janvier 2026, la CRE chiffre à 1,7 milliard d'euros les économies liées au compteur évolué entre 2017 et 2024.",
+      "Selon la CNIL, Linky collecte par défaut la consommation journalière ; les données horaires ou à la demi-heure ne sont collectées qu'avec l'accord de l'usager."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un réseau classique doublé d'informations",
+        "text": "Un smart grid, ou réseau d'énergie intelligent, est un réseau qui intègre des technologies de l'information et de la communication. Il recueille des informations sur l'état du réseau afin d'ajuster en permanence production, distribution et consommation. Le compteur communicant installé chez les particuliers, comme Linky en France, en est une première brique : il renseigne sur la demande et remonte des informations à distance au gestionnaire du réseau de distribution, Enedis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mesurer pour piloter",
+        "text": "La Commission de régulation de l'énergie (CRE) a publié le 6 janvier 2026 son deuxième rapport sur le développement des réseaux électriques intelligents par les gestionnaires de réseaux. Elle y présente ces réseaux comme un levier d'optimisation du système électrique et un atout pour l'électrification des usages. Le pilotage permet par exemple de détecter des pannes à distance ou de faire de la maintenance prédictive. Selon la CRE, la modulation de la production renouvelable, c'est-à-dire la limitation ponctuelle de la production de certains parcs, a permis d'accueillir 18 GW de capacité supplémentaire sans nouveaux travaux. Les offres de raccordement alternatives à modulation de puissance restent rares : 5 parcs renouvelables raccordés ainsi en 2023 et 15 en 2024. Côté consommation, la puissance cumulée des effacements participant au mécanisme NEBCO a doublé, passant de 5,7 GW en 2022 à 10,9 GW en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure le compteur, et qui décide",
+        "text": "Selon la CNIL, les compteurs communicants peuvent produire des données quotidiennes, horaires, voire à la demi-heure pour l'électricité. Il s'agit de la consommation globale du foyer, sans le détail de chaque appareil. Par défaut, seules les données journalières sont collectées. La collecte des données fines n'est pas automatique : elle suppose l'accord de l'usager, sauf usage ponctuel pour des missions de service public comme la maintenance du réseau. Leur transmission à un tiers, par exemple un fournisseur à des fins commerciales, exige aussi l'accord de l'abonné. La CRE indique que l'accès aux courbes de charge est activé pour 11 millions de points de livraison."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un bilan encore contrasté",
+        "text": "La CRE juge le bilan contrasté sur la gestion des congestions locales du réseau et regrette le nombre insuffisant d'offres de raccordement innovantes pour les consommateurs, comme les bornes de recharge ou les industriels. Elle recommande d'amplifier le recours aux flexibilités, comme le stockage et la modulation de la demande, plutôt que de compter seulement sur la réduction de production des installations renouvelables. L'intérêt du réseau intelligent dépend donc autant des règles de marché et de la confiance dans l'usage des données que de la technique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CRE, communiqué du 6 janvier 2026 sur le rapport réseaux intelligents",
+        "url": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260106_CP_CRE_Rapport_reseaux_intelligents.pdf"
+      },
+      {
+        "label": "CNIL, Linky, Gazpar : quelles données sont collectées et transmises",
+        "url": "https://www.cnil.fr/fr/linky-gazpar-quelles-donnees-sont-collectees-et-transmises-par-les-compteurs-communicants"
+      },
+      {
+        "label": "Connaissance des Énergies, fiche pédagogique réseau intelligent",
+        "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/reseau-intelligent-smart-grid"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un réseau électrique intelligent, ou smart grid ?",
+        "answer": "Un réseau d'énergie qui intègre des technologies de l'information et de la communication pour ajuster production, distribution et consommation."
+      },
+      {
+        "question": "Quelles données Linky collecte-t-il par défaut, selon la CNIL ?",
+        "answer": "La consommation journalière du foyer ; les données horaires ou à la demi-heure ne sont collectées qu'avec l'accord de l'usager."
+      },
+      {
+        "question": "Un compteur communicant connaît-il la consommation de chaque appareil ?",
+        "answer": "Non, selon la CNIL il mesure la consommation globale du foyer, sans le détail de chaque appareil."
+      },
+      {
+        "question": "Qu'a permis la modulation de la production renouvelable, selon la CRE ?",
+        "answer": "D'accueillir 18 GW de capacité supplémentaire sur le réseau sans nouveaux travaux, en limitant ponctuellement la production de certains parcs."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-un-puits-de-carbone-naturel-ou-technique",
+    "title": "Qu'est-ce qu'un puits de carbone, naturel ou technique ?",
+    "summary": "Un puits de carbone est un réservoir, naturel ou artificiel, qui capte et stocke du dioxyde de carbone de l'atmosphère. En France, forêts et terres absorbent plus qu'elles n'émettent, mais ce puits a nettement reculé depuis 2013. Les chiffres cités viennent de l'édition 2026 des Chiffres clés du climat, dont la série s'arrête en 2024 ; l'UE encadre depuis 2024 la certification des absorptions techniques.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un puits de carbone est un réservoir, naturel ou artificiel, qui capte et emmagasine le dioxyde de carbone de l'atmosphère : forêts, sols, océans ou sites de stockage.",
+      "En France, le puits net des terres et forêts est passé de 39,3 Mt CO2 éq en 1990 à 69,0 Mt en 2006, puis à 52,0 Mt en 2024 après une forte baisse à partir de 2013.",
+      "Le règlement européen du 27 novembre 2024 distingue les absorptions permanentes, sur plusieurs siècles, du stockage dans des produits, d'au moins trente-cinq ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Capter et garder le carbone",
+        "text": "Un puits de carbone est un réservoir, naturel ou artificiel, qui capte et emmagasine le dioxyde de carbone de l'atmosphère. Les forêts en croissance, les sols, les océans et la biomasse en général sont des puits naturels. Les puits artificiels sont des lieux où l'on stocke le dioxyde de carbone retiré de l'atmosphère. Un puits n'est utile au climat que s'il absorbe plus qu'il n'émet, et que si le carbone reste stocké longtemps."
+      },
+      {
+        "kind": "fait",
+        "heading": "La forêt française, un puits qui s'affaiblit",
+        "text": "En France, les terres et les forêts absorbent plus de carbone qu'elles n'en émettent, principalement grâce à la croissance des forêts. Selon les Chiffres clés du climat 2026, ce puits net est passé de 39,3 Mt CO2 éq en 1990 à 69,0 Mt en 2006, puis a fortement diminué à partir de 2013, avant de remonter à 52,0 Mt en 2024 sans retrouver ses niveaux d'avant. En cause : la hausse de la mortalité des arbres, notamment du fait des sécheresses, le ralentissement de la croissance des peuplements et la hausse des prélèvements. Selon l'Institut national de l'information géographique et forestière (IGN), la mortalité des arbres a doublé en métropole, de 7,4 millions de m3 par an sur 2005-2013 à 15,2 millions sur 2014-2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les puits techniques et leur durée",
+        "text": "Le règlement européen 2024/3012 du 27 novembre 2024 crée un cadre de certification pour les absorptions permanentes de carbone, l'agrostockage de carbone et le stockage de carbone dans des produits. Il considère que les absorptions permanentes, comme l'injection de carbone sous terre, offrent des garanties de stockage pendant plusieurs siècles, et prévoit une durée d'au moins trente-cinq ans pour le stockage dans des produits."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un appoint, pas un substitut",
+        "text": "Les puits, naturels comme techniques, restent un complément à la baisse des émissions, pas un substitut. Leur permanence dépend du climat lui-même : selon l'IGN, la hausse de la mortalité des arbres tient à la multiplication des crises sanitaires combinées à des épisodes de forte sécheresse et de canicule, et certains massifs présentent déjà des niveaux de mortalité et de prélèvement supérieurs à leur production biologique. Un puits forestier peut donc s'affaiblir, et le carbone stocké être relâché, si les forêts dépérissent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office québécois de la langue française, fiche puits de carbone",
+        "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26501138/puits-de-carbone"
+      },
+      {
+        "label": "SDES, Chiffres clés du climat 2026, émissions et absorptions des terres",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/16-emissions-de-ges-dues-a"
+      },
+      {
+        "label": "IGN, communiqué du mémento « La forêt française » 2024",
+        "url": "https://www.ign.fr/files/default/2024-10/CP-IGN-memento-forets-2024_0.pdf"
+      },
+      {
+        "label": "EUR-Lex, règlement (UE) 2024/3012",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32024R3012"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un puits de carbone ?",
+        "answer": "Un réservoir, naturel ou artificiel, qui capte et emmagasine le dioxyde de carbone de l'atmosphère."
+      },
+      {
+        "question": "Quels sont les principaux puits de carbone naturels ?",
+        "answer": "Les forêts en croissance, les sols, les océans et la biomasse en général."
+      },
+      {
+        "question": "Pourquoi le puits forestier français a-t-il reculé depuis 2013 ?",
+        "answer": "Hausse de la mortalité des arbres, notamment liée aux sécheresses, ralentissement de leur croissance et hausse des prélèvements."
+      },
+      {
+        "question": "Combien de temps le droit européen exige-t-il pour une absorption permanente de carbone ?",
+        "answer": "Un stockage pendant plusieurs siècles, contre au moins trente-cinq ans pour le stockage dans des produits."
+      }
+    ]
+  },
+  {
+    "slug": "pourquoi-les-marches-regionaux-comptent-ils-autant-pour-l-afrique",
+    "title": "Pourquoi les marchés régionaux comptent-ils autant pour l'Afrique ?",
+    "summary": "L'Union africaine reconnaît huit communautés économiques régionales, conçues dès le traité d'Abuja de 1991 comme les piliers d'un futur marché commun continental. Elles doivent lever des obstacles qui pèsent davantage que les droits de douane : normes, procédures, coûts de transport. Les parts de commerce citées varient selon les sources et les années ; nous retenons celles de la CEA pour 2018 et de la CNUCED en 2024.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Union africaine reconnaît officiellement huit communautés économiques régionales, dont la CEDEAO, la SADC, la CAE et le COMESA.",
+      "Le traité d'Abuja, adopté le 3 juin 1991 et entré en vigueur le 12 mai 1994, fait de ces communautés les principaux piliers de la Communauté économique africaine.",
+      "Selon la CNUCED, le commerce intra-africain ne représente que 16 % du commerce total du continent, et les barrières non tarifaires le freinent trois fois plus que les droits de douane."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Huit communautés, un projet continental",
+        "text": "L'Union africaine reconnaît officiellement huit communautés économiques régionales : le COMESA, la Communauté d'Afrique de l'Est (CAE), la CEEAC, la CEDEAO, la SADC, l'Union du Maghreb arabe, la Communauté des États sahélo-sahariens et l'IGAD. Le traité d'Abuja, adopté le 3 juin 1991 et entré en vigueur le 12 mai 1994, prévoit de bâtir une Communauté économique africaine en six étapes, dont la première est la création et le renforcement de ces communautés, présentées comme ses principaux piliers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un commerce encore tourné vers l'extérieur",
+        "text": "Selon la Commission économique pour l'Afrique des Nations unies, qui cite l'Afreximbank, le commerce intra-africain représentait 16,1 % du commerce total africain en 2018. La CNUCED, dans son rapport 2024 sur le développement économique en Afrique, retient un ordre de grandeur de 16 %. Les pays africains échangent donc surtout avec le reste du monde, souvent des matières premières, plutôt qu'entre voisins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des obstacles qui ne sont pas que des tarifs",
+        "text": "Selon la CNUCED, les exigences techniques, les procédures douanières inefficaces et les autres barrières non tarifaires restreignent le commerce africain trois fois plus que les droits de douane. Le transport routier représente environ 29 % du prix des marchandises échangées en Afrique, contre 7 % pour celles échangées avec le reste du monde. Une autre note de la CNUCED, de 2021, indique que régler un litige sur les règles d'origine prend en moyenne 536 jours. Harmoniser les normes, simplifier les passages de frontière et relier les réseaux de transport sont donc au cœur des marchés régionaux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des briques pour la ZLECAf",
+        "text": "La Zone de libre-échange continentale africaine, dont l'accord a été signé par 44 pays le 21 mars 2018 à Kigali, s'appuie sur ces communautés plutôt que de les remplacer. Leur limite tient à leurs chevauchements : de nombreux pays appartiennent à plusieurs communautés aux règles d'origine différentes, ce que l'Union africaine relève par exemple pour la SADC. La réussite des marchés régionaux dépend autant des routes, des normes communes et de la confiance entre administrations que des accords signés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission économique pour l'Afrique, document E/ECA/COE/39/7 sur l'intégration régionale",
+        "url": "https://papersmart.uneca.org/download/4368"
+      },
+      {
+        "label": "Commission de l'Union africaine, livret sur l'intégration africaine",
+        "url": "https://au.int/sites/default/files/documents/37231-doc-african_integration_booklet_frenchweb.pdf"
+      },
+      {
+        "label": "CNUCED, Economic Development in Africa Report 2024",
+        "url": "https://unctad.org/publication/economic-development-africa-report-2024"
+      },
+      {
+        "label": "CNUCED, Facts and figures, décembre 2021",
+        "url": "https://unctad.org/press-material/facts-and-figures-7"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "part-commerce-intra-africain",
+        "kind": "stat",
+        "headline": "Le commerce entre pays africains pesait 16,1 % du commerce total du continent en 2018",
+        "source": {
+          "label": "Commission économique pour l'Afrique",
+          "url": "https://papersmart.uneca.org/download/4368"
+        },
+        "asOf": "2018-12-31",
+        "note": "Chiffre de l'Afreximbank cité par la CEA ; d'autres sources donnent des parts différentes selon la méthode.",
+        "imageQuery": "container port cranes",
+        "measure": {
+          "value": 16.1,
+          "unit": "%",
+          "label": "Part du commerce intra-africain",
+          "scope": "Afrique",
+          "period": "2018",
+          "denominator": "commerce total africain",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "poids-transport-routier",
+        "kind": "comparaison",
+        "headline": "Le transport routier pèse bien plus dans le prix des biens échangés en Afrique",
+        "source": {
+          "label": "CNUCED, rapport 2024",
+          "url": "https://unctad.org/publication/economic-development-africa-report-2024"
+        },
+        "asOf": "2024-12-31",
+        "note": "Ordres de grandeur, environ, selon la CNUCED.",
+        "imageQuery": "truck border crossing",
+        "items": [
+          {
+            "value": 29,
+            "unit": "%",
+            "label": "Marchandises échangées en Afrique",
+            "scope": "Afrique",
+            "period": "2024",
+            "denominator": "prix des marchandises"
+          },
+          {
+            "value": 7,
+            "unit": "%",
+            "label": "Marchandises échangées hors du continent",
+            "scope": "Afrique",
+            "period": "2024",
+            "denominator": "prix des marchandises"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de communautés économiques régionales l'Union africaine reconnaît-elle ?",
+        "answer": "Huit, dont la CEDEAO, la SADC, la CAE et le COMESA."
+      },
+      {
+        "question": "Quel rôle le traité d'Abuja de 1991 donne-t-il aux communautés régionales ?",
+        "answer": "Il en fait les principaux piliers de la future Communauté économique africaine, leur renforcement étant la première de six étapes."
+      },
+      {
+        "question": "Quelle part du commerce africain se fait entre pays africains, selon la CNUCED ?",
+        "answer": "Environ 16 % du commerce total du continent."
+      },
+      {
+        "question": "Qu'est-ce qui freine le plus le commerce africain, selon la CNUCED ?",
+        "answer": "Les barrières non tarifaires, comme les exigences techniques et les procédures douanières, trois fois plus que les droits de douane."
+      }
+    ]
+  },
+  {
     "slug": "comment-fonctionne-le-dns-l-annuaire-qui-traduit-les-noms-de-sites-en-adresses",
     "title": "Comment fonctionne le DNS, l'annuaire qui traduit les noms de sites en adresses",
     "summary": "Le DNS traduit un nom de domaine lisible, comme afnic.fr, en adresse IP utilisable par les machines. Il repose sur une arborescence qui part de la racine, puis des extensions comme .fr, et sur des résolveurs qui interrogent ces serveurs et gardent les réponses en cache. Les chiffres sur la racine datent d'un document de l'ICANN de mai 2020, ceux du .fr de fin 2023.",

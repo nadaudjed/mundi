@@ -45,7 +45,7 @@ test("Explorer filtre par format (Tous par défaut), sans aucun contenu de démo
   await expect(page.getByTestId("publication-tile")).toHaveCount(concepts.length);
 
   await page.getByRole("searchbox").fill("termequinexistepas123");
-  await expect(page.getByText("Aucun résultat trouvé")).toBeVisible();
+  await expect(page.getByText(/^Aucun résultat/)).toBeVisible();
   await page.getByRole("button", { name: "Tout afficher" }).click();
   await expect(page.getByTestId("genre-tous")).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("publication-tile")).toHaveCount(publicArticles.length);

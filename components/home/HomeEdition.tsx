@@ -76,6 +76,10 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
           <Link href="/fil/" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-ink underline underline-offset-4 hover:text-accent" data-testid="home-immersive">
             Ouvrir le fil immersif <Icon name="chevron-right" className="size-4" />
           </Link>
+          <span aria-hidden="true">·</span>
+          <Link href="/carte/" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-ink underline underline-offset-4 hover:text-accent" data-testid="home-map">
+            Carte du monde <Icon name="chevron-right" className="size-4" />
+          </Link>
         </p>
       )}
 

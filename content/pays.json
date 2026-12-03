@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "statut": "Catalogage en cours : lot 1 audité le 3 décembre 2026 (publications dont le titre nomme explicitement le pays ou l'UE). Les résultats par pays sont partiels tant que le catalogue n'est pas complet.",
+  "regle": "Pays principal : le pays dont parle le sujet. Pays concernés : directement touchés par le fait. Juridiction : autorité dont le texte ou la décision s'applique. Jamais déduit de la langue, de l'adresse de la source ni d'une simple mention.",
+  "regions": {
+    "EU": {
+      "name": "Union européenne",
+      "members": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ]
+    }
+  },
+  "lots": [
+    {
+      "id": 1,
+      "date": "2026-12-03",
+      "note": "Titres explicites, relus un par un."
+    }
+  ],
+  "publications": {
+    "eramet-l-etat-francais-devient-premier-actionnaire-du-groupe-minier-avec-47-43": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "a-quoi-sert-une-reserve-strategique-de-metaux-l-exemple-du-stock-americain": {
+      "principal": [
+        "US"
+      ],
+      "lot": 1
+    },
+    "otan-les-ministres-des-affaires-etrangeres-veulent-preparer-l-ukraine-a-l-hiver": {
+      "principal": [
+        "UA"
+      ],
+      "lot": 1
+    },
+    "angleterre-moins-de-pollutions-graves-liees-aux-dechets-et-aux-fermes-en-2025": {
+      "principal": [
+        "GB"
+      ],
+      "juridiction": "GB",
+      "lot": 1
+    },
+    "gambie-sept-candidats-a-la-presidentielle-du-5-decembre-la-cedeao-appelle-au": {
+      "principal": [
+        "GM"
+      ],
+      "lot": 1
+    },
+    "allemagne-totalenergies-reprend-les-parcs-solaires-d-enerparc-en-faillite": {
+      "principal": [
+        "DE"
+      ],
+      "concernes": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "afrique-du-sud-la-croissance-repart-de-0-4-mais-les-mines-plongent": {
+      "principal": [
+        "ZA"
+      ],
+      "lot": 1
+    },
+    "soudan-sans-carburant-ni-electricite-les-hopitaux-peinent-a-soigner-alerte-l-oms": {
+      "principal": [
+        "SD"
+      ],
+      "lot": 1
+    },
+    "minitel-1978-2012-l-ascension-et-l-extinction-du-reseau-telematique-francais": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "allemagne-1923-l-hyperinflation-qui-a-mis-un-pain-a-201-milliards-de-marks": {
+      "principal": [
+        "DE"
+      ],
+      "lot": 1
+    },
+    "royaume-uni-la-banque-d-angleterre-allege-les-exigences-de-fonds-propres-des": {
+      "principal": [
+        "GB"
+      ],
+      "juridiction": "GB",
+      "lot": 1
+    },
+    "industrie-l-activite-des-usines-de-la-zone-euro-au-plus-haut-depuis-2022-sauf-en": {
+      "principal": [
+        "EU"
+      ],
+      "concernes": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "soudan-plus-de-257-000-deplaces-dans-le-nil-bleu-deux-fois-plus-qu-a-la-mi": {
+      "principal": [
+        "SD"
+      ],
+      "lot": 1
+    },
+    "cobalt-apres-l-arret-des-exportations-congolaises-les-prix-se-raffermissent-en": {
+      "principal": [
+        "CD"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    },
+    "tchequie-le-portail-citoyen-et-l-appli-d-identite-edoklady-coupes-apres-une": {
+      "principal": [
+        "CZ"
+      ],
+      "lot": 1
+    },
+    "ebola-en-rdc-plus-de-6-000-morts-depuis-mai-l-epidemie-continue-de-progresser": {
+      "principal": [
+        "CD"
+      ],
+      "lot": 1
+    },
+    "mountain-pass-la-mine-californienne-qui-dominait-les-terres-rares-avant-la-chine": {
+      "principal": [
+        "US"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    },
+    "cobalt-la-rd-congo-suspend-toutes-ses-exportations-a-partir-de-ce-lundi": {
+      "principal": [
+        "CD"
+      ],
+      "juridiction": "CD",
+      "lot": 1
+    },
+    "gaz-les-stocks-francais-tombent-a-67-1-contre-86-8-fin-octobre": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "soudan-du-sud-l-inscription-des-electeurs-prolongee-jusqu-au-5-decembre": {
+      "principal": [
+        "SS"
+      ],
+      "lot": 1
+    },
+    "minerais-critiques-la-bei-prete-jusqu-a-300-millions-d-euros-a-l-afrique-du-sud": {
+      "principal": [
+        "ZA"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "lot": 1
+    },
+    "comment-fonctionne-la-consigne-des-bouteilles-et-pourquoi-elle-divise-en-france": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "le-parc-naturel-regional-du-vexin-francais-reclasse-pour-quinze-ans": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "allemagne-12-juin-1991-le-decret-qui-a-fait-payer-les-emballages-a-leurs": {
+      "principal": [
+        "DE"
+      ],
+      "juridiction": "DE",
+      "lot": 1
+    },
+    "terres-rares-la-france-confie-a-la-caisse-des-depots-des-stocks-strategiques": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "soudan-plus-de-383-000-deplaces-au-kordofan-en-un-an-et-15-310-de-plus-en": {
+      "principal": [
+        "SD"
+      ],
+      "lot": 1
+    },
+    "dette-s-p-garde-la-note-a-de-la-france-mais-passe-sa-perspective-a-negative": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "soudan-des-drones-frappent-khartoum-et-endommagent-un-batiment-de-l-onu-occupe": {
+      "principal": [
+        "SD"
+      ],
+      "lot": 1
+    },
+    "plan-messmer-mars-1974-comment-le-choc-petrolier-a-fait-de-la-france-un-pays": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "afrique-du-sud-27-avril-1994-le-premier-vote-democratique-apres-l-apartheid": {
+      "principal": [
+        "ZA"
+      ],
+      "lot": 1
+    },
+    "chili-11-juillet-1971-le-jour-ou-le-congres-a-nationalise-le-cuivre-a-l": {
+      "principal": [
+        "CL"
+      ],
+      "juridiction": "CL",
+      "lot": 1
+    },
+    "algerie-france-alger-dement-tout-boycott-et-denonce-la-detention-d-un-agent": {
+      "principal": [
+        "DZ",
+        "FR"
+      ],
+      "lot": 1
+    },
+    "commerce-le-deficit-de-l-ue-avec-la-chine-se-creuse-la-balance-europeenne": {
+      "principal": [
+        "EU"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    },
+    "terres-rares-le-qatar-et-les-etats-unis-signent-un-protocole-sur-les-minerais": {
+      "principal": [
+        "QA",
+        "US"
+      ],
+      "lot": 1
+    },
+    "climat-des-affaires-la-france-decroche-en-novembre-l-union-europeenne-se-tient": {
+      "principal": [
+        "FR"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "lot": 1
+    },
+    "ebola-en-rdc-plus-de-12-000-cas-confirmes-pres-de-5-900-morts": {
+      "principal": [
+        "CD"
+      ],
+      "lot": 1
+    },
+    "allemagne-accord-salarial-pour-3-7-millions-de-salaries-de-la-metallurgie": {
+      "principal": [
+        "DE"
+      ],
+      "lot": 1
+    },
+    "terres-rares-un-prix-hors-chine-apparait-aux-etats-unis-jusqu-a-60-plus-cher": {
+      "principal": [
+        "US"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    },
+    "france-la-hausse-des-prix-de-l-energie-ralentit-a-19-2-sur-un-an-en-novembre": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "irlande-du-nord-la-mise-en-decharge-tombe-a-4-5-le-recyclage-plafonne": {
+      "principal": [
+        "GB"
+      ],
+      "juridiction": "GB",
+      "lot": 1
+    },
+    "centrafrique-la-cheffe-de-la-mission-de-l-onu-part-en-jugeant-la-paix-fragile": {
+      "principal": [
+        "CF"
+      ],
+      "lot": 1
+    },
+    "dayton-novembre-1995-l-accord-qui-a-mis-fin-a-la-guerre-de-bosnie": {
+      "principal": [
+        "BA"
+      ],
+      "concernes": [
+        "HR",
+        "RS",
+        "US"
+      ],
+      "lot": 1
+    },
+    "janvier-2009-la-coupure-du-gaz-russe-via-l-ukraine-qui-a-change-la-securite": {
+      "principal": [
+        "RU",
+        "UA"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "lot": 1
+    },
+    "terres-rares-cyclic-materials-choisit-l-allemagne-pour-recycler-des-aimants": {
+      "principal": [
+        "DE"
+      ],
+      "concernes": [
+        "CA"
+      ],
+      "lot": 1
+    },
+    "angleterre-la-tracabilite-numerique-des-dechets-fait-doubler-les-demandes-de": {
+      "principal": [
+        "GB"
+      ],
+      "juridiction": "GB",
+      "lot": 1
+    },
+    "somalie-le-risque-de-famine-ecarte-a-baidoa-mais-la-malnutrition-infantile": {
+      "principal": [
+        "SO"
+      ],
+      "lot": 1
+    },
+    "liberia-5-6-milliards-de-dollars-avec-bea-mountain-pour-tripler-la-capacite": {
+      "principal": [
+        "LR"
+      ],
+      "lot": 1
+    },
+    "paiements-la-suede-rejoindra-en-2030-la-plateforme-t2-de-la-bce-sans-adopter-l": {
+      "principal": [
+        "SE"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "lot": 1
+    },
+    "emballages-au-royaume-uni-packuk-fixe-les-ecocontributions-2026-2027-en-hausse": {
+      "principal": [
+        "GB"
+      ],
+      "juridiction": "GB",
+      "lot": 1
+    },
+    "rdc-en-ituri-pres-de-six-femmes-sur-dix-disent-subir-plus-de-violences-depuis": {
+      "principal": [
+        "CD"
+      ],
+      "lot": 1
+    },
+    "2017-le-jour-ou-la-chine-a-ferme-sa-porte-aux-dechets-plastiques-du-monde": {
+      "principal": [
+        "CN"
+      ],
+      "juridiction": "CN",
+      "lot": 1
+    },
+    "cobalt-la-rdc-suspend-de-nouveau-toutes-ses-exportations-a-partir-du-30-novembre": {
+      "principal": [
+        "CD"
+      ],
+      "juridiction": "CD",
+      "lot": 1
+    },
+    "gaza-la-commission-denonce-l-acces-bloque-a-l-aide-150-000-tentes-attendent": {
+      "principal": [
+        "PS"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "lot": 1
+    },
+    "cancer-du-sein-le-royaume-uni-lance-le-plus-grand-essai-de-depistage-assiste-par": {
+      "principal": [
+        "GB"
+      ],
+      "lot": 1
+    },
+    "libye-l-onu-reclame-une-enquete-apres-la-destruction-d-un-navire-russe-a": {
+      "principal": [
+        "LY"
+      ],
+      "concernes": [
+        "RU"
+      ],
+      "lot": 1
+    },
+    "hybrides-chinois-l-ue-impose-des-quotas-d-importation-provisoires-des-le-1er": {
+      "principal": [
+        "EU"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "juridiction": "EU",
+      "lot": 1
+    },
+    "semaine-europeenne-de-la-reduction-des-dechets-ou-en-est-le-recyclage-en-france": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "cryptoactifs-un-comite-consultatif-francais-veut-mieux-encadrer-staking-et": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "terres-rares-la-france-va-creer-des-stocks-strategiques-geres-par-la-caisse-des": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "gaz-les-stocks-francais-tombent-a-73-2-avant-le-prix-repere-record-de-decembre": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "soudan-les-drones-ont-cause-pres-de-75-des-morts-civiles-en-2026-selon-l-onu": {
+      "principal": [
+        "SD"
+      ],
+      "lot": 1
+    },
+    "russie-la-commission-propose-un-22e-paquet-de-sanctions-visant-60-banques-et-le": {
+      "principal": [
+        "RU"
+      ],
+      "concernes": [
+        "EU"
+      ],
+      "juridiction": "EU",
+      "lot": 1
+    },
+    "industrie-francaise-production-en-recul-au-3e-trimestre-2026-rebond-attendu": {
+      "principal": [
+        "FR"
+      ],
+      "lot": 1
+    },
+    "rdc-des-combats-pres-d-un-hopital-de-l-ituri-perturbent-la-riposte-contre-ebola": {
+      "principal": [
+        "CD"
+      ],
+      "lot": 1
+    },
+    "quand-un-produit-peut-il-etre-dit-recyclable-en-france": {
+      "principal": [
+        "FR"
+      ],
+      "juridiction": "FR",
+      "lot": 1
+    },
+    "dette-publique-la-tchequie-et-la-suede-en-tete-pour-la-part-detenue-par-les": {
+      "principal": [
+        "EU"
+      ],
+      "concernes": [
+        "CZ",
+        "SE"
+      ],
+      "lot": 1
+    }
+  },
+  "dossiers": {
+    "cobalt-congolais": {
+      "principal": [
+        "CD"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    }
+  },
+  "immersions": {
+    "cobalt-congolais": {
+      "principal": [
+        "CD"
+      ],
+      "concernes": [
+        "CN"
+      ],
+      "lot": 1
+    }
+  }
+}

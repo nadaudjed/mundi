@@ -86,7 +86,7 @@ for (const width of [320, 390]) {
     });
 
     test("texte agrandi à 200 % : aucune page ne déborde", async ({ page }) => {
-      for (const path of ["/", `/actualites/${article.slug}/`, "/enregistres/", "/reviser/", "/explorer/"]) {
+      for (const path of ["/", `/actualites/${article.slug}/`, "/enregistres/", "/reviser/", "/explorer/", "/carte/?pays=FR"]) {
         await page.goto(path);
         await page.addStyleTag({ content: "html { font-size: 200% !important; }" });
         expect(await overflow(page), path).toBeLessThanOrEqual(0);

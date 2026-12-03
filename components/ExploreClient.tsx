@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { publicationKind, type PublicationKind } from "@/lib/publication-kind";
@@ -32,12 +33,50 @@ const DOSSIERS = GENRES[4];
 const ALL = GENRES[0];
 const genreOf = (param: string | null) => GENRES.find((g) => g.param === param) ?? GENRES[0];
 
-export function ExploreClient({ publications, dossiers = [] }: { publications: FeedPublication[]; dossiers?: DossierIndexItem[] }) {
+/** Périodes de publication (#146) : par défaut, tout le catalogue. */
+const PERIODS = [
+  { param: "7j", name: "7 derniers jours", days: 7 },
+  { param: "30j", name: "30 derniers jours", days: 30 },
+  { param: "12m", name: "12 derniers mois", days: 365 },
+] as const;
+type Period = (typeof PERIODS)[number] | null;
+const periodOf = (param: string | null): Period => PERIODS.find((p) => p.param === param) ?? null;
+const countryOf = (param: string | null) => {
+  const c = String(param ?? "").trim().toUpperCase();
+  return /^[A-Z]{2}$/.test(c) ? c : null;
+};
+/** Jour de Paris (AAAA-MM-JJ) il y a n jours. */
+const parisDayAgo = (n: number) => new Date(Date.now() - n * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+
+type Props = {
+  publications: FeedPublication[];
+  dossiers?: DossierIndexItem[];
+  /** Pays rattachés (catalogue éditorial, content/pays.json) : slug → codes ; id de dossier → codes. */
+  countryIndex?: Record<string, string[]>;
+  dossierCountries?: Record<string, string[]>;
+  countryNames?: Record<string, string>;
+  /** Publications rattachées à un pays (le catalogage est en cours : résultats partiels). */
+  catalogued?: number;
+};
+
+export function ExploreClient({ publications: allPublications, dossiers: allDossiers = [], countryIndex = {}, dossierCountries = {}, countryNames = {}, catalogued = 0 }: Props) {
   const params = useSearchParams();
   const router = useRouter();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const [topic, setTopic] = useState<TopicSlug | null>(getTopic(params.get("sujet") ?? "")?.slug ?? null);
   const [genre, setGenre] = useState(() => genreOf(params.get("genre")));
+  const [country, setCountry] = useState(() => countryOf(params.get("pays")));
+  const [period, setPeriod] = useState<Period>(() => periodOf(params.get("periode")));
+  const [recent, setRecent] = useState(params.get("tri") === "recent");
+  // Pays et période s'appliquent avant tout le reste : compteurs, formats et rubriques en tiennent compte.
+  const publications = useMemo(() => {
+    const since = period ? parisDayAgo(period.days) : null;
+    return allPublications.filter((p) => (!country || countryIndex[p.slug]?.includes(country)) && (!since || p.publishedAt.slice(0, 10) >= since));
+  }, [allPublications, country, countryIndex, period]);
+  const dossiers = useMemo(
+    () => (country ? allDossiers.filter((d) => dossierCountries[d.id]?.includes(country)) : allDossiers),
+    [allDossiers, country, dossierCountries],
+  );
   const input = useRef<HTMLInputElement>(null);
   const resultsRef = useRef<HTMLElement>(null);
   const urlOfParams = params.size ? "/explorer/?" + params.toString() : "/explorer/";
@@ -45,11 +84,14 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
   const written = useRef(urlOfParams);
   const [announce, setAnnounce] = useState("");
 
-  const hrefOf = (q: string, g: Genre, t: TopicSlug | null) => {
+  const hrefOf = (q: string, g: Genre, t: TopicSlug | null, c = country, pe = period, r = recent) => {
     const next = new URLSearchParams();
     if (q.trim()) next.set("q", q.trim());
     if (g !== GENRES[0]) next.set("genre", g.param);
     if (t) next.set("sujet", t);
+    if (c) next.set("pays", c);
+    if (pe) next.set("periode", pe.param);
+    if (r && q.trim()) next.set("tri", "recent");
     return next.size ? "/explorer/?" + next.toString() : "/explorer/";
   };
   const writeUrl = (href: string) => {
@@ -66,6 +108,9 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
     setQuery(params.get("q") ?? "");
     setTopic(getTopic(params.get("sujet") ?? "")?.slug ?? null);
     setGenre(genreOf(params.get("genre")));
+    setCountry(countryOf(params.get("pays")));
+    setPeriod(periodOf(params.get("periode")));
+    setRecent(params.get("tri") === "recent");
   }, [urlOfParams, params]);
 
   // Page → URL : adresse partageable (recherche, format, rubrique), sans naviguer à chaque frappe.
@@ -75,14 +120,16 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
     const timer = window.setTimeout(() => writeUrl(href), 350);
     return () => window.clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [query, topic, genre]);
+  }, [query, topic, genre, country, period, recent]);
 
 
   /** Résultats de la recherche, par espace (avant le filtre de rubrique). */
   const found = useMemo(() => {
-    const all = searchPublications(publications, query);
+    const hits = searchPublications(publications, query);
+    // Tri : pertinence pendant une recherche (par défaut), ou les plus récentes d'abord.
+    const all = recent ? [...hits].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)) : hits;
     return Object.fromEntries(GENRES.filter((g) => g !== DOSSIERS).map((g) => [g.kind, g === ALL ? all : all.filter((p) => publicationKind(p) === g.kind)])) as Record<Genre["kind"], FeedPublication[]>;
-  }, [publications, query]);
+  }, [publications, query, recent]);
   const foundDossiers = useMemo(() => searchDossiers(dossiers, query), [dossiers, query]);
   /** Nombre de contenus trouvés par format : « Tous » compte aussi les dossiers. */
   const countOf = (g: Genre) => (g === DOSSIERS ? foundDossiers.length : g === ALL ? found.tous.length + foundDossiers.length : found[g.kind].length);
@@ -118,7 +165,7 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
   }
   /** Un format n'apparaît que s'il contient au moins un contenu. */
   const genres = GENRES.filter((g) => g === ALL || g === genre || (g === DOSSIERS ? dossiers.length > 0 : publications.some((p) => publicationKind(p) === g.kind)));
-  const filtered = searching || genre !== ALL || topic !== null;
+  const filtered = searching || genre !== ALL || topic !== null || country !== null || period !== null;
   const selectedTopic = topic ? getTopic(topic) : null;
   const [lead, ...others] = results;
   useEffect(() => {
@@ -131,7 +178,16 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
     const pool: { topic: string }[] = g === ALL ? [...publications, ...dossiers] : g === DOSSIERS ? dossiers : publications.filter((p) => publicationKind(p) === g.kind);
     if (!pool.some((p) => p.topic === topic)) setTopic(null);
   }
-  function clearFilters() { setQuery(""); setTopic(null); setGenre(ALL); }
+  function clearFilters() { setQuery(""); setTopic(null); setGenre(ALL); setCountry(null); setPeriod(null); setRecent(false); }
+  const countryName = (c: string) => countryNames[c] ?? c;
+  /** Filtres actifs, chacun avec son effacement (#146). */
+  const active: { key: string; label: string; clear: () => void }[] = [
+    ...(searching ? [{ key: "q", label: `« ${query.trim()} »`, clear: () => setQuery("") }] : []),
+    ...(genre !== ALL ? [{ key: "genre", label: genre.name, clear: () => chooseGenre(ALL) }] : []),
+    ...(selectedTopic ? [{ key: "sujet", label: selectedTopic.name, clear: () => setTopic(null) }] : []),
+    ...(country ? [{ key: "pays", label: countryName(country), clear: () => setCountry(null) }] : []),
+    ...(period ? [{ key: "periode", label: period.name, clear: () => setPeriod(null) }] : []),
+  ];
 
   return (
     <div className="mt-8">
@@ -191,6 +247,55 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
         ))}
       </div>
 
+      {/* Pays, période et tri (#146) : à côté des formats et rubriques, sans les remplacer. */}
+      <div className="mt-4 flex flex-wrap items-end gap-x-4 gap-y-3 text-sm" data-testid="explore-more-filters">
+        <label className="flex flex-col gap-1">
+          <span className="text-xs font-semibold text-muted">Pays ou région</span>
+          <select value={country ?? ""} onChange={(e) => setCountry(e.target.value || null)} className="h-10 min-w-40 rounded-sm border border-rule bg-page px-2 text-ink" data-testid="explore-country">
+            <option value="">Tous les pays</option>
+            {Object.entries(countryNames).sort((a, b) => a[1].localeCompare(b[1], "fr")).map(([c, n]) => (
+              <option key={c} value={c}>{n}</option>
+            ))}
+            {country && !(country in countryNames) && <option value={country}>{country}</option>}
+          </select>
+        </label>
+        <label className="flex flex-col gap-1">
+          <span className="text-xs font-semibold text-muted">Publication</span>
+          <select value={period?.param ?? ""} onChange={(e) => setPeriod(periodOf(e.target.value))} className="h-10 rounded-sm border border-rule bg-page px-2 text-ink" data-testid="explore-period">
+            <option value="">Toute période</option>
+            {PERIODS.map((p) => <option key={p.param} value={p.param}>{p.name}</option>)}
+          </select>
+        </label>
+        {searching && (
+          <label className="flex flex-col gap-1">
+            <span className="text-xs font-semibold text-muted">Trier</span>
+            <select value={recent ? "recent" : ""} onChange={(e) => setRecent(e.target.value === "recent")} className="h-10 rounded-sm border border-rule bg-page px-2 text-ink" data-testid="explore-sort">
+              <option value="">Pertinence</option>
+              <option value="recent">Plus récentes</option>
+            </select>
+          </label>
+        )}
+        <Link href={country ? `/carte/?pays=${country}` : "/carte/"} className="flex min-h-10 items-center gap-1.5 font-semibold text-accent underline-offset-4 hover:underline" data-testid="explore-map-link">
+          Carte du monde
+        </Link>
+      </div>
+      {active.length > 0 && (
+        <ul className="mt-4 flex flex-wrap gap-2" aria-label="Filtres actifs" data-testid="explore-active">
+          {active.map((f) => (
+            <li key={f.key}>
+              <button type="button" onClick={f.clear} className="press inline-flex min-h-9 items-center gap-1.5 rounded-full bg-ink px-3 py-1 text-sm font-semibold text-on-ink" aria-label={`Retirer le filtre ${f.label}`}>
+                {f.label} <Icon name="close" className="size-3" />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      {country && (
+        <p className="mt-3 text-xs leading-relaxed text-muted" data-testid="explore-country-partial">
+          Résultats partiels : {catalogued} publications sont rattachées à un pays pour l&apos;instant (catalogage par lots relus, en cours).
+        </p>
+      )}
+
       {genre === ALL && dossierResults.length > 0 && (
         <section aria-labelledby="dossiers" className="mt-8" data-testid="explore-dossiers">
           <h2 id="dossiers" className="border-b border-rule pb-2 font-display text-intertitre font-semibold text-ink">
@@ -243,13 +348,19 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
               {topic && (
                 <button type="button" onClick={() => setTopic(null)} className="btn btn-secondary" data-testid="explore-widen-topic">Toutes les rubriques</button>
               )}
+              {period && (
+                <button type="button" onClick={() => setPeriod(null)} className="btn btn-secondary" data-testid="explore-widen-period">Toute période</button>
+              )}
+              {country && (
+                <button type="button" onClick={() => setCountry(null)} className="btn btn-secondary" data-testid="explore-widen-country">Tous les pays</button>
+              )}
               {genre !== ALL && total > 0 && (
                 <button type="button" onClick={() => chooseGenre(ALL)} className="btn btn-secondary" data-testid="explore-widen-genre">Tous les formats</button>
               )}
               {searching && (
                 <button type="button" onClick={() => setQuery("")} className="btn btn-secondary">Effacer la recherche</button>
               )}
-              {(topic || genre !== ALL || searching) && (
+              {filtered && (
                 <button type="button" onClick={clearFilters} className="btn btn-secondary">Tout afficher</button>
               )}
             </div>

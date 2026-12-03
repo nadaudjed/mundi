@@ -33,3 +33,9 @@ test("a title with & or French spacing is matched as rendered (#143)",async()=>{
   const fetcher=async url=>({ok:true,status:200,url,text:async()=>html});
   assert.equal((await probe("https://mundi.nadaudjacques004.workers.dev",targets,fetcher)).ok,true);
 });
+
+test("un titre avec « & » ou une espace insécable est reconnu dans le HTML échappé", async () => {
+  const { readable } = await import("../scripts/check-live-site.mjs");
+  const html = "<h1>Dette : S&amp;P garde la note A+</h1>";
+  assert.ok(readable(html).includes(readable("Dette : S&P ")));
+});

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { InstallChip } from "./InstallButton";
 import { Icon } from "./Icon";
 import { Logo } from "./Logo";
+import { SearchButton } from "./SearchShortcut";
 import { ThemeToggle } from "./ThemeToggle";
 import { isActive, navItems } from "./navItems";
 
@@ -51,9 +52,7 @@ export function SiteHeader() {
             <InstallChip tone="dark" />
           </span>
           <ThemeToggle />
-          <Link href="/explorer/" aria-label="Rechercher (raccourci : / ou Ctrl+K)" data-testid="header-search" className="flex size-11 items-center justify-center rounded-sm text-ink hover:text-accent">
-            <Icon name="search" className="size-5" />
-          </Link>
+          <SearchButton className="flex size-11 items-center justify-center rounded-sm text-ink hover:text-accent" />
           {/* Mes sujets : rubriques préférées, thème et notifications (même URL qu'avant). */}
           <Link
             href="/mes-sujets/"

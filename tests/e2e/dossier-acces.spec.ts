@@ -55,7 +55,7 @@ test("Explorer : « cobalt » trouve le dossier dans Tous et dans Dossiers", asy
   // Un mot absent du dossier ne le montre pas.
   await page.getByRole("searchbox").fill("termequinexistepas123");
   await expect(page.getByTestId("dossier-tile")).toHaveCount(0);
-  await expect(page.getByText("Aucun résultat trouvé")).toBeVisible();
+  await expect(page.getByText(/^Aucun résultat/)).toBeVisible();
 });
 
 test("Explorer : les adresses de filtres existantes ne montrent pas de dossier", async ({ page }) => {

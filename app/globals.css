@@ -753,3 +753,16 @@ html[data-intro="wait"] .intro * {
 @media (prefers-reduced-motion: reduce) {
   .immersion-step { transition: none; }
 }
+
+/* Loupe de l'en-tête (#146) : le champ de recherche d'Explorer est signalé quand on y arrive. */
+[data-search-box][data-highlight] input {
+  border-color: var(--color-accent, currentColor);
+  animation: search-glow 1.4s ease-out;
+}
+@keyframes search-glow {
+  0% { box-shadow: 0 6px 0 -2px color-mix(in srgb, var(--color-accent, currentColor) 45%, transparent); }
+  100% { box-shadow: 0 6px 0 -2px transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-search-box][data-highlight] input { animation: none; }
+}

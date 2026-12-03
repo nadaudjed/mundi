@@ -11,6 +11,9 @@
  * 2. la similarité du fait : mots du titre et du résumé en commun, éléments du fait en commun
  *    (entités nommées, action, chiffres saillants comme 471,9 millions ou 252 363 000, date proche).
  *
+ * 3. sans source commune, le même fait rapporté le même jour (#146) : termes proches et éléments du
+ *    fait concordants (au moins deux entités, une action et un montant en commun).
+ *
  * Verdict :
  * - « doublon » (manifeste) : source primaire commune ET même fait → mis en attente, jamais publié ;
  * - « revue » : source primaire commune seule (les angles peuvent être distincts : un concept et une
@@ -93,7 +96,7 @@ export function entities(p) {
 /** Action principale du fait, par famille (une amende, un rachat, une élection…). */
 const ACTIONS = [
   ["sanction", /\b(amendes?|inflige|sanction\w*|condamn\w*|penalit\w*|fined?)\b/],
-  ["acquisition", /\b(rach[eè]t\w*|acqui\w*|fusion\w*|absorb\w*)\b/],
+  ["acquisition", /\b(rach[aeè]t\w*|acqui\w*|fusion\w*|absorb\w*)\b/],
   ["election", /\b(elu|elue|election\w*|scrutin|vote)\b/],
   ["accord", /\b(accords?|traite|signe\w*|ratifi\w*)\b/],
   ["interdiction", /\b(interdi\w*|bannit|suspend\w*)\b/],
@@ -164,6 +167,14 @@ export function duplicateCheck(candidate, catalogue) {
     if (primary && sameFact) {
       return { level: "doublon", slug: p.slug, ...c,
         reason: `doublon manifeste de « ${p.slug} » : même source primaire (${[...c.sharedIds, ...c.sharedUrls].slice(0, 2).join(", ")}) et même fait` };
+    }
+    // Même fait sans source commune (#146, 3/12/2026) : deux brouillons sur le même rachat d'actions
+    // Société Générale, l'un d'après Zonebourse et France Épargne, l'autre d'après GlobeNewswire et
+    // Boursorama, sont passés tous deux : adresses différentes, titres proches mais pas identiques.
+    // Même jour, même type, termes proches ET éléments du fait concordants (entités, action, montant).
+    if (c.sameDay && c.sameKind && c.similarity >= 0.4 && c.sharedEntities.length >= 2 && c.sharedActions.length >= 1 && c.sharedNumbers.length >= 1) {
+      return { level: "doublon", slug: p.slug, ...c,
+        reason: `doublon manifeste de « ${p.slug} » : même fait (${c.sharedEntities.slice(0, 2).join(", ")}, ${c.sharedNumbers.slice(0, 2).join(", ")}) le même jour, sources différentes` };
     }
     if (c.similarity >= 0.75 && c.sameDay) {
       return { level: "doublon", slug: p.slug, ...c, reason: `doublon manifeste de « ${p.slug} » : même fait, mêmes termes` };

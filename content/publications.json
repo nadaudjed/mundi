@@ -1624,40 +1624,11 @@
   {
     "slug": "societe-generale-lance-un-nouveau-rachat-d-actions-exceptionnel-de-1-25-milliard",
     "title": "Société Générale lance un nouveau rachat d'actions exceptionnel de 1,25 milliard d'euros",
-    "summary": "Société Générale a annoncé le 2 décembre 2026, après la clôture de la Bourse de Paris, un rachat de ses propres actions de 1,25 milliard d'euros, qui pourra commencer au plus tôt le 4 décembre. Les titres rachetés seront annulés. La banque dit avoir obtenu les autorisations nécessaires, dont celle de la Banque centrale européenne, et chiffre l'effet à environ 30 points de base sur son ratio de solvabilité CET1. Article fondé sur le communiqué de la banque repris par Zonebourse et sur France Épargne.",
-    "topic": "entreprises",
+    "status": "withdrawn",
+    "withdrawnAt": "2026-12-03",
+    "withdrawalReason": "Doublon de « societe-generale-lance-un-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros » : même rachat d’actions exceptionnel de 1,25 milliard d’euros annoncé par Société Générale le 2 décembre 2026, publié deux fois le 3/12/2026 (rubriques Entreprises et Finance). La publication de référence, fondée sur le communiqué de la banque, est conservée ; l’ancienne adresse redirige vers elle (ticket #146).",
+    "replacedBy": "societe-generale-lance-un-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros",
     "publishedAt": "2026-12-03",
-    "updatedAt": "2026-12-03",
-    "status": "published",
-    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
-    "aiVerified": true,
-    "keyPoints": [
-      "Société Générale va racheter pour 1,25 milliard d'euros de ses actions, au plus tôt à partir du 4 décembre 2026, en vue de les annuler.",
-      "La banque indique avoir reçu les autorisations nécessaires, dont celle de la BCE, et estime l'impact à environ -30 points de base sur son ratio CET1 au quatrième trimestre 2026.",
-      "Selon France Épargne, ce rachat suit un premier programme exceptionnel de 1,5 milliard d'euros lancé le 30 juillet 2026 et achevé le 30 septembre ; le CET1 était de 13,4 % fin septembre."
-    ],
-    "sections": [
-      {
-        "kind": "fait",
-        "heading": "Ce qui est annoncé",
-        "text": "Dans un communiqué daté du 2 décembre 2026 et publié après la clôture de la Bourse de Paris, Société Générale annonce un rachat d'actions qualifié d'exceptionnel, pour 1,25 milliard d'euros. Il pourra débuter au plus tôt le 4 décembre 2026. Les actions rachetées sont destinées à être annulées, ce qui réduit le nombre de titres en circulation. La banque précise avoir obtenu les autorisations nécessaires, dont celle de la Banque centrale européenne."
-      },
-      {
-        "kind": "fait",
-        "heading": "L'effet sur la solidité de la banque",
-        "text": "Société Générale estime que l'opération réduira d'environ 30 points de base son ratio CET1 au quatrième trimestre 2026. Ce ratio rapporte les fonds propres de meilleure qualité de la banque à ses actifs pondérés par les risques ; il était de 13,4 % à fin septembre 2026, selon France Épargne. Le conseil d'administration a validé ce rachat par exception au calendrier présenté au marché le 21 septembre 2026, qui prévoyait une communication annuelle sur la distribution du capital excédentaire."
-      },
-      {
-        "kind": "fait",
-        "heading": "Un deuxième rachat en quelques mois",
-        "text": "D'après France Épargne, la banque avait déjà mené un premier rachat exceptionnel de 1,5 milliard d'euros, lancé avec ses résultats semestriels le 30 juillet 2026 et achevé le 30 septembre 2026. Le programme s'appuie sur l'autorisation votée par l'assemblée générale de 2026, dont le descriptif a été publié le 27 mai 2026."
-      },
-      {
-        "kind": "analyse",
-        "heading": "Pourquoi racheter ses actions",
-        "text": "Un rachat suivi d'une annulation est une manière de rendre du capital aux actionnaires : chaque action restante représente une part un peu plus grande de l'entreprise. En contrepartie, la banque réduit son coussin de fonds propres. Le montant final et le rythme des achats dépendront des conditions de marché, que le communiqué ne détaille pas."
-      }
-    ],
     "sources": [
       {
         "label": "Zonebourse — Société Générale : rachat d'actions exceptionnel de 1,25 milliard d'euros (communiqué du 2 décembre 2026)",
@@ -1668,14 +1639,7 @@
         "url": "https://www.france-epargne.fr/news/societe-generale-lance-un-nouveau-rachat-dactions-exceptionnel-de-1-25-milliard-deuros"
       }
     ],
-    "kind": "actualite",
-    "eventDate": "2026-12-02",
-    "flashcards": [
-      {
-        "question": "Que mesure le ratio CET1 d'une banque ?",
-        "answer": "Il rapporte les fonds propres de meilleure qualité de la banque à ses actifs pondérés par les risques ; celui de Société Générale était de 13,4 % fin septembre 2026."
-      }
-    ]
+    "eventDate": "2026-12-02"
   },
   {
     "slug": "gambie-sept-candidats-a-la-presidentielle-du-5-decembre-la-cedeao-appelle-au",

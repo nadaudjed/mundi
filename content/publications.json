@@ -1,5 +1,633 @@
 [
   {
+    "slug": "heartbleed-avril-2014-la-faille-d-openssl-qui-a-laisse-fuir-les-secrets-du-web",
+    "title": "Heartbleed, avril 2014 : la faille d'OpenSSL qui a laissé fuir les secrets du Web",
+    "summary": "Le 7 avril 2014, une faille de la bibliothèque de chiffrement OpenSSL est rendue publique : baptisée Heartbleed, elle permettait de lire la mémoire de serveurs censés être protégés, clés secrètes et mots de passe compris. Présente depuis la version publiée le 14 mars 2012, elle a été découverte début avril 2014 par des ingénieurs de Codenomicon et de Google. Un récit qui éclaire les débats actuels sur la sécurité des logiciels libres dont dépend Internet.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Heartbleed est une erreur de programmation dans la mise en œuvre de l'extension « heartbeat » du protocole TLS par OpenSSL, pas un défaut de conception du protocole lui-même.",
+      "La faille, introduite en décembre 2011 et diffusée avec OpenSSL 1.0.1 le 14 mars 2012, touchait les versions 1.0.1 à 1.0.1f ; la version 1.0.1g, publiée le 7 avril 2014, la corrige.",
+      "Un attaquant pouvait lire la mémoire d'un serveur par blocs de 64 kilo-octets, sans laisser de trace dans les journaux, et y récupérer clés de chiffrement, identifiants et données d'utilisateurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un battement de cœur qui saigne",
+        "text": "OpenSSL est une bibliothèque logicielle libre très répandue, qui chiffre les échanges sur Internet avec les protocoles TLS et DTLS. L'extension « heartbeat » (battement de cœur) sert à vérifier qu'une connexion est toujours active. Selon le site heartbleed.com, publié par ses découvreurs, la manière dont OpenSSL l'a programmée contenait une erreur : en envoyant une requête piégée, un attaquant obtenait en retour un morceau de la mémoire du serveur. L'agence américaine de cybersécurité US-CERT précise que la mémoire pouvait être lue par blocs de 64 kilo-octets ; heartbleed.com ajoute que cette limite ne vaut que pour une requête, et que l'attaque pouvait être répétée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux ans sans que personne ne le voie",
+        "text": "Selon heartbleed.com, l'erreur a été introduite dans OpenSSL en décembre 2011 et circule depuis la publication de la version 1.0.1, le 14 mars 2012. Les versions 1.0.1 à 1.0.1f sont vulnérables ; les branches 1.0.0 et 0.9.8 ne le sont pas. La faille a été découverte indépendamment par une équipe d'ingénieurs de la société finlandaise Codenomicon, le 3 avril 2014, et par Neel Mehta, de l'équipe sécurité de Google, qui l'a signalée le premier à OpenSSL. Le centre finlandais de cybersécurité a coordonné l'alerte. La version corrigée 1.0.1g est publiée le 7 avril 2014, jour où la faille devient publique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui pouvait fuir",
+        "text": "Selon heartbleed.com et l'US-CERT, la mémoire lue pouvait contenir les clés secrètes des serveurs, qui permettent d'usurper un site et de déchiffrer ses échanges, des noms d'utilisateur et mots de passe, et les données elles-mêmes : courriels, messages, informations personnelles ou financières. L'exploitation ne laissait aucune trace anormale dans les journaux. L'US-CERT a demandé d'installer la version 1.0.1g, de considérer comme compromises toutes les clés créées avec une version vulnérable et de les régénérer, et d'envisager la confidentialité persistante (perfect forward secrecy) pour limiter les dégâts d'une future fuite de clés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Heartbleed éclaire l'actualité",
+        "text": "Heartbleed a montré qu'une petite erreur dans un logiciel libre, entretenu par peu de monde mais utilisé partout, peut exposer une grande partie du Web. heartbleed.com invitait d'ailleurs à faire des dons au projet OpenSSL. Cette fragilité des briques open source dont dépendent les services numériques reste au cœur des débats actuels sur la cybersécurité, la responsabilité des éditeurs et le financement des logiciels libres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "heartbleed.com (Codenomicon) – The Heartbleed Bug",
+        "url": "https://heartbleed.com/"
+      },
+      {
+        "label": "US-CERT (CISA) – Alerte TA14-098A, OpenSSL Heartbleed (CVE-2014-0160)",
+        "url": "https://us-cert.cisa.gov/ncas/alerts/TA14-098A"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la faille Heartbleed révélée en avril 2014 ?",
+        "answer": "Une erreur de programmation dans l'extension « heartbeat » du protocole TLS telle que programmée par OpenSSL, qui permettait de lire la mémoire d'un serveur."
+      },
+      {
+        "question": "Quelles versions d'OpenSSL étaient touchées par Heartbleed ?",
+        "answer": "Les versions 1.0.1 à 1.0.1f ; la version 1.0.1g, publiée le 7 avril 2014, corrige la faille."
+      },
+      {
+        "question": "Combien de temps la faille Heartbleed est-elle restée en circulation avant d'être corrigée ?",
+        "answer": "Environ deux ans : diffusée avec OpenSSL 1.0.1 le 14 mars 2012, elle est corrigée et rendue publique le 7 avril 2014."
+      },
+      {
+        "question": "Quelles données Heartbleed pouvait-elle faire fuir ?",
+        "answer": "Les clés secrètes des serveurs, des noms d'utilisateur et mots de passe, et les données échangées, sans laisser de trace dans les journaux."
+      }
+    ]
+  },
+  {
+    "slug": "wirecard-juin-2020-1-9-milliard-d-euros-introuvables-et-un-fleuron-du-dax-en",
+    "title": "Wirecard, juin 2020 : 1,9 milliard d'euros introuvables et un fleuron du DAX en faillite",
+    "summary": "En juin 2020, la société allemande de paiements Wirecard, entrée au DAX en 2018, reconnaît que 1,9 milliard d'euros censés dormir sur des comptes fiduciaires en Asie sont introuvables. Son patron démissionne le 19 juin, l'entreprise demande l'insolvabilité le 25 juin. Le régulateur BaFin, qui avait visé les journalistes lanceurs d'alerte, est ensuite épinglé par l'Autorité européenne des marchés financiers. Un récit qui éclaire les débats actuels sur l'audit et la supervision.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dès 2015, le Financial Times publie des enquêtes sur les activités asiatiques et les comptes de Wirecard ; en février 2019, la BaFin interdit pendant deux mois les ventes à découvert du titre, puis porte plainte en avril contre des journalistes.",
+      "En juin 2020, l'auditeur EY refuse de certifier les comptes faute de preuves pour 1,9 milliard d'euros sur des comptes fiduciaires en Asie ; Markus Braun démissionne le 19 juin, l'insolvabilité est demandée le 25 juin.",
+      "En novembre 2020, l'ESMA juge que la BaFin court un risque accru d'influence du ministère des Finances ; l'Allemagne adopte en 2021 une loi renforçant les pouvoirs du régulateur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une étoile de la fintech",
+        "text": "Wirecard, société allemande de services de paiement, entre en 2018 dans le DAX, l'indice des grandes valeurs de la Bourse de Francfort, selon l'Agence fédérale allemande pour l'éducation civique (bpb). Dès 2015, le journaliste Dan McCrum publie dans le Financial Times une série d'articles sur les activités asiatiques et les irrégularités comptables du groupe. En février 2019, la police perquisitionne les bureaux de Wirecard à Singapour après un article du quotidien selon lequel un cadre y aurait falsifié contrats et bilans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le régulateur vise les journalistes",
+        "text": "Selon la bpb, l'autorité allemande de surveillance financière, la BaFin, interdit en février 2019 pendant deux mois les ventes à découvert d'actions Wirecard, pour protéger le cours contre une manipulation, alors que la Bundesbank n'avait pas la même analyse. En avril 2019, elle dépose une plainte pénale visant notamment des journalistes, soupçonnés de manipulation de marché. Le parquet de Munich classe l'enquête sur les journalistes en septembre 2020."
+      },
+      {
+        "kind": "fait",
+        "heading": "Juin 2020 : l'effondrement",
+        "text": "Selon la bpb, l'auditeur EY ne trouve pas de preuves suffisantes de l'existence de 1,9 milliard d'euros sur des comptes fiduciaires en Asie et refuse, juste avant la présentation prévue des comptes le 18 juin 2020, de les certifier. Le président du directoire Markus Braun démissionne le 19 juin. Le 22 juin, selon l'Autorité européenne des marchés financiers (ESMA), Wirecard annonce que les 1,9 milliard d'euros sont manquants. Le 25 juin, l'entreprise demande l'ouverture d'une procédure d'insolvabilité, et son action ne vaut presque plus rien en quelques jours. Selon la bpb, l'argent et les comptes n'ont vraisemblablement jamais existé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le régulateur sur la sellette",
+        "text": "Saisie par la Commission européenne, l'ESMA publie le 3 novembre 2020 un examen accéléré de la supervision. Elle juge que la BaFin court un risque accru d'influence du ministère des Finances, qu'elle manque d'informations sur les participations boursières de ses agents, et que l'organisme de contrôle des comptes, le FREP, n'a pas repéré les signaux venus de la presse internationale. Selon la bpb, le Bundestag adopte en 2021 une loi pour renforcer l'intégrité des marchés financiers (FISG), qui accroît les pouvoirs de la BaFin et impose aux sociétés cotées des systèmes de contrôle interne et de gestion des risques ; un rapport de suivi de l'ESMA, en 2024, voit encore des marges de progrès."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Wirecard éclaire l'actualité",
+        "text": "L'affaire Wirecard est devenue en Europe un cas d'école des défaillances combinées de l'audit, de la gouvernance et de la supervision. Elle montre qu'un régulateur peut se tromper de cible en protégeant une entreprise nationale contre ses critiques. Elle nourrit les débats actuels sur la responsabilité des auditeurs et sur le partage de la surveillance des marchés entre autorités nationales et européennes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundeszentrale für politische Bildung (bpb) – Der Wirecard-Skandal und die BaFin",
+        "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/562462/der-wirecard-skandal-und-die-bafin/"
+      },
+      {
+        "label": "ESMA – Fast Track Peer Review on the application of the Guidelines on the Enforcement of Financial Information by BaFin and FREP in the context of Wirecard (3 novembre 2020)",
+        "url": "https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle somme manquait dans les comptes de Wirecard en juin 2020 ?",
+        "answer": "1,9 milliard d'euros, censés se trouver sur des comptes fiduciaires en Asie, que l'auditeur EY n'a pas pu confirmer."
+      },
+      {
+        "question": "Quand Wirecard a-t-il demandé l'ouverture d'une procédure d'insolvabilité ?",
+        "answer": "Le 25 juin 2020, quelques jours après la démission de son patron Markus Braun le 19 juin."
+      },
+      {
+        "question": "Quelle mesure la BaFin a-t-elle prise en février 2019 sur l'action Wirecard ?",
+        "answer": "Elle a interdit pendant deux mois les ventes à découvert du titre, pour le protéger d'une manipulation, avant de porter plainte contre des journalistes."
+      },
+      {
+        "question": "Quelle faiblesse de la BaFin l'ESMA a-t-elle relevée en novembre 2020 ?",
+        "answer": "Un risque accru d'influence du ministère des Finances, et un manque d'informations sur les participations boursières de ses agents."
+      }
+    ]
+  },
+  {
+    "slug": "gambie-2016-2017-quand-la-cedeao-a-force-yahya-jammeh-a-reconnaitre-sa-defaite",
+    "title": "Gambie, 2016-2017 : quand la CEDEAO a forcé Yahya Jammeh à reconnaître sa défaite",
+    "summary": "En décembre 2016, Adama Barrow bat le président sortant Yahya Jammeh. Celui-ci accepte d'abord le résultat, puis le rejette le 9 décembre. Après l'échec des médiations, Barrow prête serment à Dakar le 19 janvier 2017, le Conseil de sécurité de l'ONU le soutient à l'unanimité et des troupes de la CEDEAO entrent en Gambie ; Jammeh part en exil le 21 janvier. Un récit qui éclaire la présidentielle gambienne du 5 décembre 2026.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En décembre 2016, l'opposant Adama Barrow crée la surprise en battant Yahya Jammeh ; celui-ci accepte d'abord sa défaite, puis annonce le 9 décembre à la télévision qu'il rejette le résultat.",
+      "La CEDEAO envoie des chefs d'État en médiation, exige que Barrow prête serment, puis menace d'intervenir ; Barrow prête serment à l'ambassade de Gambie à Dakar le 19 janvier 2017.",
+      "Le même jour, le Conseil de sécurité adopte à l'unanimité la résolution 2337 et des troupes de la CEDEAO entrent sans résistance ; Jammeh part le 21 janvier en exil en Guinée équatoriale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une défaite acceptée, puis rejetée",
+        "text": "Lors de la présidentielle de décembre 2016, l'opposant Adama Barrow remporte une victoire inattendue face à Yahya Jammeh, au pouvoir depuis de longues années. Selon l'article de l'encyclopédie Wikipédia consacré à la crise, Jammeh accepte d'abord la victoire de Barrow, puis, le 9 décembre 2016, annonce à la télévision publique qu'il a décidé de rejeter le résultat de l'élection."
+      },
+      {
+        "kind": "fait",
+        "heading": "La médiation ouest-africaine",
+        "text": "Selon la même source, une délégation de quatre chefs d'État de la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) se rend à Banjul le 13 décembre pour convaincre Jammeh. Le 16 décembre, l'organisation déclare que Barrow doit prêter serment et désigne le président nigérian Muhammadu Buhari comme médiateur principal, avec le Ghanéen John Mahama. Le 23 décembre, elle annonce qu'elle enverra des troupes si Jammeh ne quitte pas le pouvoir. Les discussions s'achèvent sans accord le 14 janvier 2017."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le 19 janvier 2017",
+        "text": "Barrow prête serment comme président lors d'une cérémonie à l'ambassade de Gambie à Dakar, au Sénégal, le 19 janvier 2017. Le même jour, le Conseil de sécurité des Nations unies adopte la résolution 2337, qui soutient Barrow et les efforts de la CEDEAO, en privilégiant les moyens politiques sans approuver explicitement une action militaire. Le représentant britannique salue une adoption à l'unanimité et déclare que Jammeh doit respecter la décision des Gambiens et céder immédiatement le pouvoir. Des troupes sénégalaises, fer de lance de la réponse militaire de la CEDEAO, franchissent la frontière ce jour-là, sans rencontrer de résistance."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exil",
+        "text": "Aux premières heures du 21 janvier 2017, Jammeh annonce à la télévision publique qu'il quitte le pouvoir, et part le jour même en exil en Guinée équatoriale. Barrow rentre en Gambie le 26 janvier ; il demande à environ 2 500 soldats de la CEDEAO de rester pendant environ six mois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cet épisode éclaire l'actualité",
+        "text": "La crise de 2016-2017 est souvent citée comme l'un des rares cas où une organisation régionale africaine a fait respecter le résultat d'une élection, par la diplomatie appuyée d'une menace militaire et d'un soutien de l'ONU. Elle donne un repère pour lire la présidentielle gambienne du 5 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en anglais) – 2016–2017 Gambian constitutional crisis",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%932017_Gambian_constitutional_crisis"
+      },
+      {
+        "label": "Gouvernement britannique – Déclaration au Conseil de sécurité de l'ONU sur la Gambie, 19 janvier 2017",
+        "url": "https://www.gov.uk/government/speeches/the-people-of-the-gambia-spoke-clearly-at-the-elections-in-december-they-chose-adama-barrow-to-be-their-president"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui a battu Yahya Jammeh à la présidentielle gambienne de décembre 2016 ?",
+        "answer": "L'opposant Adama Barrow, au terme d'une victoire inattendue."
+      },
+      {
+        "question": "Où Adama Barrow a-t-il prêté serment le 19 janvier 2017 ?",
+        "answer": "À l'ambassade de Gambie à Dakar, au Sénégal, car Yahya Jammeh refusait de quitter le pouvoir."
+      },
+      {
+        "question": "Que prévoyait la résolution 2337 du Conseil de sécurité de l'ONU ?",
+        "answer": "Adoptée à l'unanimité le 19 janvier 2017, elle soutenait Barrow et les efforts de la CEDEAO, en privilégiant les moyens politiques."
+      },
+      {
+        "question": "Comment s'est terminée la crise gambienne de 2016-2017 ?",
+        "answer": "Après l'entrée des troupes de la CEDEAO, Yahya Jammeh a quitté le pouvoir et est parti en exil en Guinée équatoriale le 21 janvier 2017."
+      }
+    ]
+  },
+  {
+    "slug": "decembre-1993-la-mission-spatiale-qui-a-corrige-la-vue-floue-du-telescope-hubble",
+    "title": "Décembre 1993 : la mission spatiale qui a corrigé la vue floue du télescope Hubble",
+    "summary": "Lancé en avril 1990, le télescope spatial Hubble se révèle myope : son miroir principal a été poli avec une erreur d'environ 2 microns. Le 2 décembre 1993, la navette Endeavour part le réparer ; en cinq sorties dans l'espace, sept astronautes lui posent des lunettes correctrices. Un récit qui éclaire la façon dont on entretient, ou non, les grands observatoires spatiaux d'aujourd'hui.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lancé le 24 avril 1990, Hubble a un miroir principal trop plat sur ses bords d'environ 2,2 microns selon la NASA, une aberration sphérique qui rend ses images floues ; l'ESA situe la découverte en juin 1990.",
+      "Le 2 décembre 1993, la navette Endeavour décolle avec sept astronautes, dont l'Européen Claude Nicollier ; cinq sorties dans l'espace totalisent 35 heures et 28 minutes.",
+      "Les astronautes installent COSTAR, cinq paires de petits miroirs correcteurs, une nouvelle caméra WFPC2 dotée de sa propre optique correctrice et de nouveaux panneaux solaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un télescope myope",
+        "text": "Hubble est lancé le 24 avril 1990 par la navette Discovery, lors de la mission STS-31, selon la NASA. Peu après, les astronomes constatent que ses images sont floues. Selon la NASA, le bord du miroir principal a été aplati d'environ 2,2 microns, soit à peu près un cinquantième de l'épaisseur d'un cheveu, parce qu'il a été poli selon une mauvaise spécification par les industriels qui l'ont fabriqué : c'est une aberration sphérique. L'Agence spatiale européenne (ESA), partenaire du télescope, parle d'un miroir trop plat de 2 microns et situe la découverte en juin 1990. Les ordres de grandeur concordent, mais les sources arrondissent différemment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Endeavour, 2 décembre 1993",
+        "text": "Selon la NASA, la navette Endeavour décolle le 2 décembre 1993 à 4 h 27, heure de la côte est américaine, après un jour de retard dû à la météo. À bord, sept astronautes, dont l'Européen Claude Nicollier, qui manœuvre le bras robotique pour saisir le télescope. La mission, présentée par la NASA comme une mission de dix jours, compte cinq sorties dans l'espace consécutives, totalisant 35 heures et 28 minutes, un nombre alors inédit pour une seule mission de navette."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des lunettes pour Hubble",
+        "text": "Selon la NASA, les astronautes installent COSTAR, un instrument qui place cinq paires de miroirs correcteurs devant trois instruments de Hubble, à la place du photomètre rapide. Ils remplacent la caméra d'origine par la WFPC2, plus avancée, qui possède sa propre optique correctrice. Ils changent aussi les deux panneaux solaires, construits par l'ESA, ainsi que des gyroscopes, des magnétomètres et de l'électronique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette mission éclaire l'actualité",
+        "text": "La première mission d'entretien a transformé un échec embarrassant en succès scientifique durable : Hubble observe encore aujourd'hui. Elle rappelle qu'un défaut de fabrication sur un instrument de plusieurs milliards peut passer inaperçu jusqu'au lancement, et que la possibilité de réparer en orbite a été décisive. Les observatoires plus récents, placés bien plus loin de la Terre, ne peuvent pas être visités de cette façon, ce qui rend les contrôles au sol d'autant plus cruciaux."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA – Servicing Mission 1",
+        "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/"
+      },
+      {
+        "label": "NASA – 30 Years Ago: STS-61, the First Hubble Servicing Mission",
+        "url": "https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/"
+      },
+      {
+        "label": "ESA/Hubble – Servicing Mission 1",
+        "url": "https://esahubble.org/about/history/servicing_mission_1/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel défaut affectait le télescope Hubble après son lancement en 1990 ?",
+        "answer": "Son miroir principal était trop plat sur les bords d'environ 2 microns, une aberration sphérique qui rendait ses images floues."
+      },
+      {
+        "question": "Quand a décollé la première mission de réparation de Hubble ?",
+        "answer": "Le 2 décembre 1993, à bord de la navette Endeavour, avec sept astronautes."
+      },
+      {
+        "question": "Qu'est-ce que COSTAR, installé sur Hubble en 1993 ?",
+        "answer": "Un instrument qui place cinq paires de miroirs correcteurs devant trois instruments de Hubble pour compenser le défaut du miroir."
+      },
+      {
+        "question": "Combien de sorties dans l'espace a compté la mission de réparation de Hubble en 1993 ?",
+        "answer": "Cinq sorties consécutives, totalisant 35 heures et 28 minutes."
+      }
+    ]
+  },
+  {
+    "slug": "6-octobre-1979-le-samedi-ou-paul-volcker-a-declare-la-guerre-a-l-inflation",
+    "title": "6 octobre 1979 : le samedi où Paul Volcker a déclaré la guerre à l'inflation",
+    "summary": "Le 6 octobre 1979, deux mois après son arrivée à la tête de la Réserve fédérale, Paul Volcker annonce un virage brutal : la Fed contrôlera désormais la quantité de réserves bancaires plutôt que le taux au jour le jour. Les taux s'envolent, deux récessions suivent, le chômage approche 11 %, mais l'inflation retombe sous 4 % fin 1982. Un épisode souvent cité quand une banque centrale, comme la BCE aujourd'hui, débat d'une hausse de taux face à une inflation tenace.",
+    "topic": "economie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Paul Volcker devient président de la Réserve fédérale le 6 août 1979, alors que l'inflation américaine approche 12 % sur un an en août, selon la Fed de Saint-Louis.",
+      "Le samedi 6 octobre 1979, lors d'une réunion non annoncée, la Fed décide de piloter le volume des réserves bancaires et laisse les taux monter fortement.",
+      "Le prix est lourd : deux récessions et un chômage à 10,8 % fin 1982 ; mais l'inflation tombe sous 4 % fin 1982, et la Fed revient au pilotage des taux le 5 octobre 1982."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une inflation qui s'installe",
+        "text": "À la fin des années 1970, l'inflation américaine s'emballe. Selon la Réserve fédérale, les prix progressaient à un rythme annuel d'environ 9 % en juillet 1979 ; la Fed de Saint-Louis note une hausse des prix à la consommation de près de 12 % en août 1979. Le président Jimmy Carter nomme Paul Volcker à la tête de la banque centrale, poste qu'il occupe à partir du 6 août 1979, selon la Fed de San Francisco."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un samedi d'octobre",
+        "text": "Le samedi 6 octobre 1979, veille d'un long week-end, le comité de politique monétaire de la Fed tient une réunion spéciale non annoncée. Le soir même, Volcker explique en conférence de presse que la Fed va désormais gérer le volume des réserves bancaires, et non plus fixer au jour le jour le taux des fonds fédéraux. Selon la Fed de San Francisco, la masse monétaire M1 croissait de plus de 9 % au troisième trimestre, contre un objectif de 1,5 à 4,5 % ; la fourchette tolérée pour le taux des fonds fédéraux est élargie à 11,5 à 15,5 %, contre 11,25 à 11,75 % auparavant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux record et deux récessions",
+        "text": "Les taux s'envolent : selon la Réserve fédérale, le taux des fonds fédéraux atteint un record de 20 % fin 1980 ; la Fed de San Francisco indique qu'il a dépassé 19 % en moyenne en juin 1981. L'inflation culmine à 11,6 % en mars 1980, selon la Réserve fédérale. Une récession commence en janvier 1980, une autre en juillet 1981. Le chômage atteint 10,8 % fin 1982. L'inflation recule ensuite à 6,1 % début 1982, puis à 3,7 % l'année suivante. Le 5 octobre 1982, la Fed abandonne le ciblage des réserves et revient au pilotage des taux, selon la Fed de Minneapolis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une victoire au coût débattu",
+        "text": "Pour beaucoup d'économistes, l'épisode a montré qu'une banque centrale crédible peut casser des anticipations d'inflation, au prix d'un ralentissement sévère. Le débat reste ouvert sur la part de la méthode elle-même, le ciblage de la monnaie vite abandonné, et celle de la détermination affichée. C'est cette question de crédibilité qui revient chaque fois qu'une banque centrale, comme la BCE face à une inflation encore élevée, hésite à relever ses taux."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History – Volcker's Announcement of Anti-Inflation Measures",
+        "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+      },
+      {
+        "label": "Federal Reserve Bank of San Francisco – October 6, 1979",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2004/12/october-6-1979/"
+      },
+      {
+        "label": "Federal Reserve Bank of Minneapolis – Reflections on monetary policy 25 years after October 1979",
+        "url": "https://minneapolisfed.org/article/2005/reflections-on-monetary-policy-25-years-after-october-1979"
+      },
+      {
+        "label": "Federal Reserve Bank of St. Louis – Remembering Fed Chairman Paul Volcker",
+        "url": "https://www.stlouisfed.org/open-vault/2019/december/remembering-fed-chairman-paul-volcker"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "inflation-pic-1980",
+        "kind": "stat",
+        "headline": "L'inflation américaine culmine en mars 1980, cinq mois après le virage de la Fed",
+        "source": {
+          "label": "Federal Reserve History",
+          "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+        },
+        "asOf": "1980-03-31",
+        "imageQuery": "supermarket price tags",
+        "measure": {
+          "value": 11.6,
+          "unit": "%",
+          "label": "Inflation au plus haut",
+          "scope": "États-Unis",
+          "period": "mars 1980",
+          "denominator": "niveau des prix un an plus tôt",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "chomage-fin-1982",
+        "kind": "stat",
+        "headline": "Le coût de la désinflation : le chômage au plus haut fin 1982",
+        "source": {
+          "label": "Federal Reserve History",
+          "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+        },
+        "asOf": "1982-12-31",
+        "imageQuery": "unemployment office queue",
+        "measure": {
+          "value": 10.8,
+          "unit": "%",
+          "label": "Taux de chômage au plus haut",
+          "scope": "États-Unis",
+          "period": "fin 1982",
+          "denominator": "population active",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'a décidé la Réserve fédérale le 6 octobre 1979 ?",
+        "answer": "De piloter le volume des réserves bancaires au lieu de fixer au jour le jour le taux des fonds fédéraux, pour casser l'inflation."
+      },
+      {
+        "question": "Qui présidait la Réserve fédérale lors du virage d'octobre 1979 ?",
+        "answer": "Paul Volcker, en poste depuis le 6 août 1979 après sa nomination par Jimmy Carter."
+      },
+      {
+        "question": "Quel record a atteint le taux des fonds fédéraux après le virage de 1979 ?",
+        "answer": "20 % fin 1980, selon la Réserve fédérale."
+      },
+      {
+        "question": "Quel a été le coût économique de la désinflation de Volcker ?",
+        "answer": "Deux récessions, en 1980 puis à partir de juillet 1981, et un chômage à 10,8 % fin 1982."
+      },
+      {
+        "question": "Quand la Fed a-t-elle abandonné le ciblage des réserves bancaires ?",
+        "answer": "Le 5 octobre 1982, en revenant au pilotage des taux d'intérêt."
+      }
+    ]
+  },
+  {
+    "slug": "mercredi-noir-16-septembre-1992-le-jour-ou-la-livre-a-ete-chassee-du-sme",
+    "title": "Mercredi noir, 16 septembre 1992 : le jour où la livre a été chassée du SME",
+    "summary": "Le 16 septembre 1992, la Banque d'Angleterre relève ses taux de 10 % à 12 %, promet 15 %, achète massivement des livres, puis le gouvernement britannique renonce le soir même au mécanisme de change européen. Le Trésor a estimé le coût à 3,3 milliards de livres, et George Soros aurait gagné environ un milliard. Un récit qui éclaire la difficulté de défendre un taux de change fixe contre les marchés, et la naissance du ciblage d'inflation britannique.",
+    "topic": "finance",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Royaume-Uni entre dans le mécanisme de change européen en octobre 1990, à 2,95 marks pour une livre, avec une marge de fluctuation de 6 %.",
+      "Le 16 septembre 1992, les taux passent de 10 % à 12 %, une hausse à 15 % est annoncée, puis le chancelier Norman Lamont annonce dans la soirée la sortie du mécanisme.",
+      "Le Trésor britannique a estimé le coût à 3,3 milliards de livres ; dès octobre 1992, la Banque d'Angleterre se voit confier un objectif d'inflation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une livre arrimée au mark",
+        "text": "En octobre 1990, le gouvernement britannique fait entrer la livre dans le mécanisme de change européen, l'ancêtre de l'euro : la livre vaut 2,95 marks, avec une marge de fluctuation de 6 % de part et d'autre. Mais l'Allemagne réunifiée fait face à une poussée d'inflation, et la Bundesbank relève ses taux. Pour rester dans la marge, le Royaume-Uni, alors en récession avec un marché immobilier en chute, doit garder des taux élevés. Le rejet du traité de Maastricht par les électeurs danois en juin 1992 accroît la nervosité des marchés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une journée de défense perdue",
+        "text": "Le mercredi 16 septembre 1992, la Banque d'Angleterre achète massivement des livres et relève son taux de 10 % à 12 % dans la matinée. L'après-midi, une hausse à 15 % est annoncée. La livre reste pourtant sous son plancher. Dans la soirée, le chancelier de l'Échiquier Norman Lamont annonce que le Royaume-Uni quitte le mécanisme de change ; les sources situent l'annonce entre 19 h et 19 h 40. Le lendemain, les taux reviennent à 10 %. Dans les semaines suivantes, la livre passe de plus de 2 dollars à moins de 1,50 dollar. La lire italienne sort elle aussi de ses marges."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le coût et les gagnants",
+        "text": "Le Trésor britannique a estimé le coût de l'épisode à 3,3 milliards de livres, une estimation révisée en 2005 après la publication de documents officiels ; il avait d'abord avancé 3,14 milliards en 1997. Le financier George Soros, dont le fonds Quantum avait parié contre la livre, aurait gagné environ un milliard. Dans les sondages, le soutien aux conservateurs passe de 43 % à 29 % en octobre 1992 ; les travaillistes remportent les élections de 1997."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode a changé",
+        "text": "En octobre 1992, la Banque d'Angleterre se voit confier un objectif d'inflation, puis obtient son indépendance en 1997 sous Tony Blair. Pour de nombreux économistes, le Mercredi noir montre qu'un taux de change fixe devient intenable quand il impose une politique monétaire contraire à la situation du pays. Certains parlent même de « mercredi blanc », estimant que la sortie a permis ensuite une politique plus adaptée. Cette leçon pèse encore dans les débats sur l'union monétaire et la place de la livre face à l'euro."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia – Black Wednesday",
+        "url": "https://en.wikipedia.org/wiki/Black_Wednesday"
+      },
+      {
+        "label": "Université de Portsmouth – Why Black Wednesday still matters",
+        "url": "https://www.port.ac.uk/news-events-and-blogs/blogs/building-an-inclusive-and-growth-led-economy-and-society/why-black-wednesday-still-matters-it-was-the-start-of-markets-telling-politicians-what-to-do"
+      },
+      {
+        "label": "Econlib – Wednesday, Black and White",
+        "url": "https://www.econlib.org/wednesday-black-and-white/"
+      },
+      {
+        "label": "MoneyWeek – 16 September 1992: sterling crashes out of the ERM",
+        "url": "https://moneyweek.com/408262/16-september-1992-sterling-crashes-out-of-the-erm-on-black-wednesday"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé le 16 septembre 1992, le « Mercredi noir » ?",
+        "answer": "Le Royaume-Uni, incapable de défendre la livre malgré des hausses de taux, a quitté le mécanisme de change européen."
+      },
+      {
+        "question": "À quel cours la livre était-elle entrée dans le mécanisme de change européen en 1990 ?",
+        "answer": "À 2,95 marks pour une livre, avec une marge de fluctuation de 6 %."
+      },
+      {
+        "question": "Combien le Mercredi noir a-t-il coûté au Royaume-Uni selon le Trésor ?",
+        "answer": "3,3 milliards de livres, selon une estimation révisée en 2005."
+      },
+      {
+        "question": "Quel changement de politique monétaire a suivi le Mercredi noir ?",
+        "answer": "Dès octobre 1992, la Banque d'Angleterre s'est vu confier un objectif d'inflation, avant son indépendance en 1997."
+      }
+    ]
+  },
+  {
+    "slug": "guerre-du-pacifique-1879-quand-le-salpetre-a-prive-la-bolivie-de-la-mer",
+    "title": "Guerre du Pacifique, 1879 : quand le salpêtre a privé la Bolivie de la mer",
+    "summary": "En 1878, la Bolivie relève une taxe sur une compagnie chilienne qui exploite le salpêtre de l'Atacama. Le Chili occupe Antofagasta le 14 février 1879 : c'est le début de la guerre du Pacifique contre la Bolivie et le Pérou, achevée en 1883-1884. Le Chili gagne les régions minières du désert, la Bolivie perd son littoral. Un récit qui éclaire les tensions actuelles autour des taxes, des contrats et du contrôle des ressources minières.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le salpêtre, ou nitrate de sodium, servait d'engrais et d'explosif ; c'était l'un des produits les plus convoités du commerce mondial, selon l'université d'État de l'Ohio.",
+      "Un traité de 1874 interdisait à la Bolivie d'augmenter pendant 25 ans les taxes sur les entreprises chiliennes ; la taxe de 1878 sur la Compagnie des nitrates d'Antofagasta a déclenché la crise.",
+      "Par le traité d'Ancón de 1883 et la trêve de 1884, le Chili obtient Tarapacá et tout le littoral bolivien ; la Bolivie devient un pays sans accès à la mer."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un désert riche en nitrates",
+        "text": "Au XIXe siècle, le nitrate de sodium du désert d'Atacama est recherché comme engrais et pour fabriquer des explosifs. Exploité d'abord dans la province péruvienne de Tarapacá, il attire dans les années 1860 des compagnies chiliennes et britanniques sur le littoral alors bolivien. Un traité de 1874 accorde à la Bolivie les recettes fiscales de la zone, mais lui interdit d'augmenter pendant 25 ans les taxes sur les entreprises chiliennes. Le Pérou et la Bolivie ont signé en 1873 une alliance secrète."
+      },
+      {
+        "kind": "fait",
+        "heading": "La taxe des dix centimes",
+        "text": "En 1878, la Bolivie impose à la Compagnie des nitrates et du chemin de fer d'Antofagasta, une entreprise chilienne, une taxe de 10 centimes par quintal exporté ; selon l'université d'État de l'Ohio, elle devait aussi aider à reconstruire après le séisme et le tsunami de 1877. La compagnie refuse de payer en invoquant le traité de 1874. La Bolivie annule sa licence et prévoit de mettre ses biens aux enchères. Le 14 février 1879, jour prévu de la vente, des troupes chiliennes occupent le port d'Antofagasta. Le Chili déclare la guerre au Pérou et à la Bolivie le 5 avril 1879 ; certaines sources datent du 1er mars l'état de guerre entre la Bolivie et le Chili."
+      },
+      {
+        "kind": "fait",
+        "heading": "La guerre et ses traités",
+        "text": "Les victoires navales d'Iquique, le 21 mai 1879, et d'Angamos, le 8 octobre 1879, donnent au Chili la maîtrise de la mer. La Bolivie abandonne le combat après la bataille de Tacna, le 26 mai 1880, et les troupes chiliennes occupent Lima en janvier 1881. Le traité d'Ancón, signé en octobre 1883, cède Tarapacá au Chili. Une trêve signée en 1884 donne au Chili tout le littoral bolivien, avec ses industries du nitrate et du cuivre ; un traité de 1904 la rend définitive, le Chili s'engageant à construire une voie ferrée de La Paz à Arica et à garantir le transit bolivien."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un héritage encore vivant",
+        "text": "La guerre a fait de la Bolivie un pays enclavé, et la revendication d'un accès souverain à la mer est inscrite dans sa Constitution de 2009. En 2018, la Cour internationale de justice a jugé que le Chili n'était pas obligé de négocier un tel accès. Au-delà de cette frontière, l'épisode montre comment un différend sur une taxe minière, des contrats protégés par traité et une ressource convoitée peuvent dégénérer, une question qui revient aujourd'hui avec les métaux critiques, du lithium de ce même triangle andin au cobalt congolais."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Encyclopædia Britannica – War of the Pacific",
+        "url": "https://www.britannica.com/event/War-of-the-Pacific"
+      },
+      {
+        "label": "Ohio State University, Origins – The War of the Pacific and the Fate of South America",
+        "url": "https://origins.osu.edu/read/war-pacific-and-fate-south-america"
+      },
+      {
+        "label": "Wikipedia – War of the Pacific",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi le salpêtre de l'Atacama était-il si convoité au XIXe siècle ?",
+        "answer": "Ce nitrate de sodium servait d'engrais et à fabriquer des explosifs."
+      },
+      {
+        "question": "Quel différend a déclenché la guerre du Pacifique en 1879 ?",
+        "answer": "Une taxe de 10 centimes par quintal imposée par la Bolivie en 1878 à une compagnie de nitrates d'Antofagasta, contraire au traité de 1874."
+      },
+      {
+        "question": "Quel territoire la Bolivie a-t-elle perdu dans la guerre du Pacifique ?",
+        "answer": "Tout son littoral, cédé au Chili par la trêve de 1884 puis le traité de 1904 : la Bolivie est devenue un pays enclavé."
+      },
+      {
+        "question": "Qu'a décidé la Cour internationale de justice en 2018 sur l'accès bolivien à la mer ?",
+        "answer": "Que le Chili n'était pas obligé de négocier un accès souverain de la Bolivie à la mer."
+      }
+    ]
+  },
+  {
+    "slug": "chicago-2-decembre-1942-sous-un-stade-le-premier-reacteur-nucleaire-diverge",
+    "title": "Chicago, 2 décembre 1942 : sous un stade, le premier réacteur nucléaire diverge",
+    "summary": "Le 2 décembre 1942, sous les gradins d'un stade de l'université de Chicago, l'équipe d'Enrico Fermi obtient la première réaction en chaîne de fission entretenue. La pile CP-1, faite de graphite et d'uranium, fonctionne 28 minutes à environ un demi-watt. Ce montage de guerre, né du projet Manhattan, est l'ancêtre de tous les réacteurs qui produisent aujourd'hui de l'électricité, au moment où l'hiver rappelle le poids du nucléaire dans le réseau.",
+    "topic": "energie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 2 décembre 1942 à 15 h 25, la pile CP-1 devient la première à entretenir seule une réaction en chaîne de fission, selon le laboratoire américain Argonne et l'historique du département de l'Énergie.",
+      "Le montage associe environ 380 tonnes de graphite et 22 000 lingots d'uranium selon Argonne ; il fonctionne 28 minutes et produit environ un demi-watt.",
+      "L'expérience, menée dans le cadre du projet Manhattan, ouvre la voie aux réacteurs de production de plutonium, puis aux réacteurs civils."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un court de squash sous les gradins",
+        "text": "Pendant la Seconde Guerre mondiale, le projet Manhattan installe à l'université de Chicago son « Metallurgical Laboratory ». C'est là, sur un court de squash situé sous les gradins inutilisés du stade Stagg Field, que l'équipe dirigée par le physicien Enrico Fermi empile des briques de graphite et de l'uranium. Selon Argonne, la pile compte 22 000 lingots d'uranium et 380 tonnes de graphite ; l'historique du département de l'Énergie évoque plus de six tonnes d'uranium métal, 34 tonnes d'oxyde d'uranium et près de 400 tonnes de graphite. Des barres de contrôle recouvertes de cadmium permettent d'arrêter la réaction."
+      },
+      {
+        "kind": "fait",
+        "heading": "28 minutes à un demi-watt",
+        "text": "Le 2 décembre 1942, les barres sont retirées pas à pas. À 15 h 25, Fermi annonce que la réaction est devenue auto-entretenue : chaque fission provoque en moyenne un peu plus d'une autre fission, avec un facteur de multiplication de 1,0006 selon le département de l'Énergie. La pile produit environ un demi-watt, à peine de quoi allumer une petite ampoule, puis Fermi la fait arrêter au bout de 28 minutes. L'équipe comptait 48 hommes et une femme, la physicienne Leona Woods, selon Argonne. Arthur Compton annonce le succès par téléphone à James Conant avec une phrase devenue célèbre : « Le navigateur italien a touché le Nouveau Monde »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des réacteurs de guerre aux centrales",
+        "text": "La pile cesse de fonctionner en février 1943 ; elle est démontée et reconstruite hors de la ville, avec une protection contre les rayonnements, sous le nom de Chicago Pile-2, selon l'American Physical Society. Selon le service des parcs nationaux américain, son succès conduit quelques mois plus tard au réacteur X-10 d'Oak Ridge, qui sert de modèle aux réacteurs de production de plutonium de Hanford. Le laboratoire devient Argonne National Laboratory, officiellement créé en 1946 pour les usages pacifiques de l'énergie atomique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Tous les réacteurs électrogènes reposent sur le principe démontré en 1942 : contrôler une réaction en chaîne grâce à un modérateur et à des barres absorbantes. Quand l'hiver met le réseau sous tension et que l'Europe discute de l'avenir du nucléaire, de la fission comme de la fusion, cette expérience rappelle d'où vient cette technologie : un programme militaire, dont les usages civils ne sont venus qu'ensuite. Les sources divergent sur certains détails, comme la masse exacte de graphite ou l'heure retenue, 15 h 25 pour le démarrage et 15 h 53 pour l'arrêt."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Argonne National Laboratory – 7 things you might not know about the world's first nuclear reactor",
+        "url": "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor"
+      },
+      {
+        "label": "Département de l'Énergie des États-Unis (OSTI) – CP-1 goes critical",
+        "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm"
+      },
+      {
+        "label": "National Park Service – Chicago during the Manhattan Project",
+        "url": "https://www.nps.gov/articles/000/chicago-during-the-manhattan-project.htm"
+      },
+      {
+        "label": "American Physical Society – December 2, 1942: First nuclear chain reaction",
+        "url": "https://aps.org/publications/apsnews/201112/physicshistory.cfm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand et où la première réaction en chaîne de fission entretenue a-t-elle été obtenue ?",
+        "answer": "Le 2 décembre 1942, sur un court de squash sous les gradins du stade Stagg Field de l'université de Chicago, avec la pile CP-1."
+      },
+      {
+        "question": "Qui dirigeait l'équipe de la pile CP-1 ?",
+        "answer": "Le physicien Enrico Fermi, dans le cadre du projet Manhattan."
+      },
+      {
+        "question": "Combien de temps a fonctionné CP-1 le 2 décembre 1942, et à quelle puissance ?",
+        "answer": "28 minutes, à environ un demi-watt, à peine de quoi allumer une petite ampoule."
+      },
+      {
+        "question": "À quoi servaient les barres recouvertes de cadmium dans la pile CP-1 ?",
+        "answer": "À absorber les neutrons pour contrôler et arrêter la réaction en chaîne."
+      },
+      {
+        "question": "Quel réacteur a directement suivi le succès de CP-1 ?",
+        "answer": "Le réacteur X-10 d'Oak Ridge, modèle des réacteurs de production de plutonium de Hanford."
+      }
+    ]
+  },
+  {
     "slug": "osce-a-lugano-les-ministres-tentent-de-preserver-une-organisation-divisee-par-l",
     "title": "OSCE : à Lugano, les ministres tentent de préserver une organisation divisée par l'Ukraine",
     "summary": "Les ministres des Affaires étrangères de l'Organisation pour la sécurité et la coopération en Europe (OSCE) se réunissent les 3 et 4 décembre 2026 à Lugano, sous présidence suisse. Objectifs affichés par Berne : garder le dialogue ouvert, assurer la capacité d'agir de l'organisation, à commencer par la présidence de 2027 encore sans titulaire, et la préparer à un rôle en Ukraine. Plusieurs ministres, dont l'Américain Marco Rubio et le Russe Sergueï Lavrov, ne sont pas présents, selon Reuters cité par Radio Roumanie Internationale.",

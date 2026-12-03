@@ -114,3 +114,70 @@ test("Tâche planifiée : rien au premier passage, une notification quand une pu
   assert.equal(third.sent, 0, "même fil : pas de seconde notification");
   assert.equal((await runEdition({}, hub, { readFeed: async () => feed2 })).skipped, "notifications non configurées");
 });
+
+test("Alertes personnalisées (#146) : préférences à l'inscription, modification, refus sans thème", async () => {
+  const hub = memoryHub();
+  const d = device();
+  const sub = { endpoint: "https://fcm.googleapis.com/fcm/send/prefs", keys: d.keys };
+  const id = await subscriptionId(sub.endpoint);
+  assert.equal((await handlePush(req("POST", "/api/push", { subscription: sub, prefs: { mode: "cibles", topics: [] } }), env, hub)).status, 400);
+  assert.equal((await handlePush(req("POST", "/api/push", { subscription: sub, prefs: { mode: "cibles", topics: ["astrologie"] } }), env, hub)).status, 400);
+  assert.equal((await handlePush(req("POST", "/api/push", { subscription: sub }), env, hub)).status, 201);
+  assert.deepEqual(hub.subs.get(id).prefs, { mode: "edition" }, "sans préférence : toute l'édition");
+  const put = await handlePush(req("PUT", "/api/push", { endpoint: sub.endpoint, prefs: { mode: "cibles", topics: ["energie"], pays: ["fr"] } }), env, hub);
+  assert.equal(put.status, 200);
+  assert.deepEqual(hub.subs.get(id).prefs, { mode: "cibles", topics: ["energie"], pays: ["FR"] });
+  assert.equal(hub.subs.get(id).keys.auth, d.keys.auth, "les clés de l'abonnement sont conservées");
+  assert.equal((await handlePush(req("PUT", "/api/push", { endpoint: sub.endpoint, prefs: { mode: "cibles", topics: [] } }), env, hub)).status, 400);
+  assert.equal((await handlePush(req("PUT", "/api/push", { endpoint: "https://fcm.googleapis.com/inconnu", prefs: { mode: "edition" } }), env, hub)).status, 404);
+  assert.equal((await handlePush(req("PUT", "/api/push", { endpoint: sub.endpoint, prefs: { mode: "edition" } }, "https://evil.example"), env, hub)).status, 403);
+});
+
+test("Alertes personnalisées (#146) : deux abonnés aux thèmes différents, article commun, article d'un seul thème, aucun envoi hors thème", async () => {
+  const hub = memoryHub();
+  const energie = device(), finance = device(), edition = device(), ancien = device(), francais = device();
+  await hub.add("energie", { endpoint: "https://push.example/energie", keys: energie.keys, prefs: { mode: "cibles", topics: ["energie"] } });
+  await hub.add("finance", { endpoint: "https://push.example/finance", keys: finance.keys, prefs: { mode: "cibles", topics: ["finance", "entreprises"] } });
+  await hub.add("edition", { endpoint: "https://push.example/edition", keys: edition.keys, prefs: { mode: "edition" } });
+  await hub.add("ancien", { endpoint: "https://push.example/ancien", keys: ancien.keys });
+  await hub.add("francais", { endpoint: "https://push.example/francais", keys: francais.keys, prefs: { mode: "cibles", topics: ["energie"], pays: ["FR"] } });
+  const keys = { energie, finance, edition, ancien, francais };
+  let received = {};
+  const fetcher = async (url, init) => {
+    const who = url.split("/").pop();
+    const plain = ece.decrypt(Buffer.from(init.body), { version: "aes128gcm", privateKey: keys[who].ecdh, authSecret: keys[who].auth });
+    received[who] = JSON.parse(plain.toString());
+    return new Response(null, { status: 201 });
+  };
+  const old = { slug: "x", title: "Ancien", topic: "economie", pays: [] };
+  await runEdition(env, hub, { readFeed: async () => ({ items: [old] }), fetcher, now: new Date("2026-11-27T07:00:00Z") });
+
+  // Article commun : énergie + finance ; plus un article de finance seul.
+  const commun = { slug: "nucleaire-financement", title: "Le financement du nucléaire", topic: "energie", pays: ["DE"] };
+  const banque = { slug: "rachat-banque", title: "Une banque rachète ses actions", topic: "finance", pays: ["FR"] };
+  const commun2 = { slug: "obligations-vertes", title: "Obligations vertes pour l'éolien", topic: "finance", pays: [] };
+  const run1 = await runEdition(env, hub, { readFeed: async () => ({ items: [commun, banque, commun2, old] }), fetcher, now: new Date("2026-11-27T07:10:00Z") });
+  assert.equal(run1.sent, 4, "énergie, finance, édition et ancien abonnement");
+  assert.equal(run1.targeted, 2);
+  assert.equal(run1.skippedSubscribers, 1, "énergie limitée à la France : l'article allemand ne déclenche rien");
+  assert.equal(received.energie.url, "/actualites/nucleaire-financement/");
+  assert.equal(received.energie.body, "Le financement du nucléaire");
+  assert.match(received.finance.body, /^2 nouveaux articles dans vos thèmes/);
+  assert.equal(received.finance.url, "/explorer/?sujet=finance&periode=7j");
+  assert.match(received.edition.title, /édition du matin/);
+  assert.equal(received.ancien.url, "/", "abonnement sans préférence : notification d'édition");
+  assert.equal(received.francais, undefined);
+
+  // Édition suivante : seulement un article d'environnement → aucun abonné ciblé n'est prévenu.
+  received = {};
+  const climat = { slug: "climat", title: "Climat : nouveau record", topic: "environnement", pays: ["FR"] };
+  const run2 = await runEdition(env, hub, { readFeed: async () => ({ items: [climat, commun, banque, commun2, old] }), fetcher, now: new Date("2026-11-27T13:10:00Z") });
+  assert.deepEqual(Object.keys(received).sort(), ["ancien", "edition"]);
+  assert.equal(run2.skippedSubscribers, 3);
+
+  // Même fil : personne n'est prévenu deux fois.
+  received = {};
+  const run3 = await runEdition(env, hub, { readFeed: async () => ({ items: [climat, commun, banque, commun2, old] }), fetcher, now: new Date("2026-11-27T14:30:00Z") });
+  assert.equal(run3.sent, 0);
+  assert.deepEqual(received, {});
+});

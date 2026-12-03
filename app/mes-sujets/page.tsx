@@ -3,8 +3,18 @@ import { InterestsClient } from "@/components/InterestsClient";
 import { PageIntro } from "@/components/PageIntro";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { NotificationsToggle } from "@/components/NotificationsToggle";
+import { publicationCountryIndex } from "@/lib/geo";
+import { countryName } from "@/lib/atlas";
 
 export const metadata: Metadata = { title: "Mes sujets" };
+
+/** Pays proposés pour les alertes : ceux auxquels au moins une publication est rattachée, les plus présents d'abord. */
+function alertCountries() {
+  const counts = new Map<string, number>();
+  for (const codes of Object.values(publicationCountryIndex())) for (const c of codes) counts.set(c, (counts.get(c) ?? 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0]), "fr"))
+    .map(([code]) => ({ code, name: countryName(code) }));
+}
 
 export default function MyTopicsPage() {
   return (
@@ -16,9 +26,9 @@ export default function MyTopicsPage() {
       <section aria-labelledby="notifications" className="mt-14 border-t border-rule pt-6">
         <h2 id="notifications" className="font-display text-intertitre font-semibold text-ink">Notifications</h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
-          MUNDI peut vous prévenir quand l&apos;édition du matin et celle de l&apos;après-midi sont en ligne. Rien d&apos;autre : pas de publicité, et vous pouvez arrêter à tout moment.
+          MUNDI peut vous prévenir quand l&apos;édition du matin et celle de l&apos;après-midi sont en ligne, ou seulement quand une publication touche vos thèmes. Rien d&apos;autre : pas de publicité, et vous pouvez arrêter à tout moment.
         </p>
-        <NotificationsToggle />
+        <NotificationsToggle countries={alertCountries()} />
       </section>
       <section aria-labelledby="affichage" className="mt-14 border-t border-rule pt-6">
         <h2 id="affichage" className="font-display text-intertitre font-semibold text-ink">Affichage</h2>

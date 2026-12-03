@@ -8,6 +8,26 @@
 export type PushState = "loading" | "unsupported" | "ios-install" | "unavailable" | "denied" | "off" | "on";
 const API = "/api/push";
 
+/**
+ * Préférences d'alerte, séparées des préférences de lecture (« Mes sujets ») :
+ * « edition » = une notification par édition ; « cibles » = seulement les nouvelles publications
+ * des thèmes choisis (et des pays choisis, s'il y en a). Une copie reste sur cet appareil pour
+ * réafficher le choix ; l'original est gardé avec l'abonnement par le Worker.
+ */
+export type AlertPrefs = { mode: "edition" } | { mode: "cibles"; topics: string[]; pays?: string[] };
+const PREFS_KEY = "mundi:alerts:v1";
+
+export function savedAlertPrefs(): AlertPrefs {
+  try {
+    const p = JSON.parse(window.localStorage.getItem(PREFS_KEY) ?? "null") as AlertPrefs | null;
+    if (p?.mode === "cibles" && Array.isArray(p.topics) && p.topics.length) return p;
+  } catch { /* illisible : réglage de départ */ }
+  return { mode: "edition" };
+}
+function remember(prefs: AlertPrefs) {
+  try { window.localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch { /* navigation privée */ }
+}
+
 function isStandalone() {
   return window.matchMedia("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 }
@@ -46,7 +66,7 @@ export async function pushState(): Promise<PushState> {
 }
 
 /** À appeler depuis un geste (toucher le bouton) : demande l'accord puis s'abonne. */
-export async function enablePush(): Promise<PushState> {
+export async function enablePush(prefs: AlertPrefs = savedAlertPrefs()): Promise<PushState> {
   const key = await publicKey();
   if (!key) return "unavailable";
   const permission = await Notification.requestPermission();
@@ -54,9 +74,21 @@ export async function enablePush(): Promise<PushState> {
   const reg = await registration();
   await navigator.serviceWorker.ready;
   const sub = (await reg.pushManager.getSubscription()) ?? (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes(key) }));
-  const res = await fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ subscription: sub.toJSON() }) });
+  const res = await fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ subscription: sub.toJSON(), prefs }) });
   if (!res.ok) { await sub.unsubscribe(); return "unavailable"; }
+  remember(prefs);
   return "on";
+}
+
+/** Change les alertes d'un appareil déjà abonné. Renvoie false si le serveur refuse. */
+export async function updatePushPrefs(prefs: AlertPrefs): Promise<boolean> {
+  const reg = await navigator.serviceWorker.getRegistration("/");
+  const sub = await reg?.pushManager.getSubscription();
+  if (!sub) { remember(prefs); return true; }
+  const res = await fetch(API, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ endpoint: sub.endpoint, prefs }) }).catch(() => null);
+  if (!res?.ok) return false;
+  remember(prefs);
+  return true;
 }
 
 export async function disablePush(): Promise<PushState> {

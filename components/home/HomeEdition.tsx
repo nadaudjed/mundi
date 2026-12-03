@@ -13,6 +13,7 @@ import type { CSSProperties } from "react";
 import { MundiCover, type CoverTone } from "../MundiCover";
 import { coverOf, editionLooks, shortSource } from "@/lib/covers";
 import { Icon } from "../Icon";
+import { FirstVisitTopics } from "./FirstVisitTopics";
 import { LatestPublications } from "./LatestPublications";
 import { ImmersionCard } from "../immersion/ImmersionCard";
 import { currentImmersion } from "@/lib/immersions";
@@ -86,6 +87,8 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
       {latest.length > 0 && (
         <section aria-labelledby="home-latest-title" className="mt-10">
           <h2 id="home-latest-title" className="font-serif text-[1.75rem] leading-tight text-ink md:text-[2.1rem]">Dernières publications</h2>
+          {/* Après la une : le sujet principal reste visible sans défiler à l'arrivée. */}
+          <FirstVisitTopics />
           <LatestPublications initial={latest.slice(0, HOME_BATCH)} total={latest.length} exclude={picks.map((p) => p.slug)} />
         </section>
       )}

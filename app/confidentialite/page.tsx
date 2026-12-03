@@ -70,8 +70,9 @@ export default function PrivacyPage() {
           <li>
             <strong className="font-semibold text-ink">Notifications.</strong> Seulement si vous les activez dans « Mes sujets ». Votre
             navigateur fournit alors une adresse technique d&apos;abonnement, gardée chez Cloudflare pour envoyer l&apos;annonce des éditions
-            (via le service de notifications de votre appareil : Apple, Google ou Mozilla). Ni nom, ni e-mail, ni historique de lecture.
-            Désactiver l&apos;interrupteur supprime cette adresse.
+            (via le service de notifications de votre appareil : Apple, Google ou Mozilla). Si vous choisissez « Seulement mes thèmes »,
+            les thèmes et pays cochés pour les alertes sont gardés avec cette adresse, pour savoir quoi vous envoyer. Ni nom, ni e-mail,
+            ni historique de lecture. Désactiver l&apos;interrupteur supprime cette adresse et ces choix.
           </li>
           <li>
             <strong className="font-semibold text-ink">Liens vers les sources.</strong> Un lien vers une source ouvre le site d&apos;un autre

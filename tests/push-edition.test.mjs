@@ -43,3 +43,25 @@ test("abonnement : HTTPS et clés obligatoires", () => {
   assert.ok(!validSubscription({ endpoint: "https://push.example/abc" }));
   assert.ok(!validSubscription(null));
 });
+
+test("validPrefs : édition par défaut, thèmes obligatoires en mode « cibles », pays facultatifs", async () => {
+  const { validPrefs, matchingItems } = await import("../lib/push-edition.mjs");
+  assert.deepEqual(validPrefs(undefined), { mode: "edition" });
+  assert.deepEqual(validPrefs({ mode: "edition", topics: ["energie"] }), { mode: "edition" });
+  assert.equal(validPrefs({ mode: "cibles", topics: [] }), null);
+  assert.equal(validPrefs({ mode: "cibles" }), null);
+  assert.equal(validPrefs({ mode: "cibles", topics: ["energie", "inconnu"] }), null);
+  assert.equal(validPrefs({ mode: "autre" }), null);
+  assert.equal(validPrefs({ mode: "cibles", topics: ["energie"], pays: ["F R"] }), null);
+  assert.deepEqual(validPrefs({ mode: "cibles", topics: ["energie", "energie"], pays: ["fr", "FR"] }), { mode: "cibles", topics: ["energie"], pays: ["FR"] });
+  const items = [{ slug: "a", topic: "energie", pays: ["FR"] }, { slug: "b", topic: "energie", pays: [] }, { slug: "c", topic: "finance", pays: ["FR"] }];
+  assert.deepEqual(matchingItems({ mode: "cibles", topics: ["energie"] }, items).map((i) => i.slug), ["a", "b"]);
+  assert.deepEqual(matchingItems({ mode: "cibles", topics: ["energie"], pays: ["FR"] }, items).map((i) => i.slug), ["a"]);
+});
+
+test("TOPIC_SLUGS des alertes = rubriques du site (lib/topics.ts)", async () => {
+  const { TOPIC_SLUGS } = await import("../lib/push-edition.mjs");
+  const { readFileSync } = await import("node:fs");
+  const site = [...readFileSync(new URL("../lib/topics.ts", import.meta.url), "utf8").split("export const formats")[0].matchAll(/\{ slug: "([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual([...TOPIC_SLUGS].sort(), site.sort());
+});

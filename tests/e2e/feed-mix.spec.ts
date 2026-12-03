@@ -5,11 +5,25 @@ async function feedOrder(page: import("@playwright/test").Page) {
   await page.goto("/fil/");
   await expect(page.locator('[data-index="0"]')).toBeVisible();
   // Le mélange s'applique juste après le chargement : attendre qu'il soit stable.
+  // Au rechargement, le tirage est déjà en sessionStorage avant que le fil l'applique (#147) :
+  // attendre qu'il soit appliqué, puis que l'ordre ne bouge plus (préférences de lecture).
   await page.waitForFunction(() => sessionStorage.getItem("mundi:feed-seed") !== null);
-  await page.waitForTimeout(300);
-  return page.locator("[data-index]").evaluateAll((els) =>
+  // Le fil indique le tirage qu'il a réellement appliqué (data-feed-seed).
+  await page.waitForFunction(() => {
+    const el = document.querySelector("[data-feed]");
+    return !!el && el.getAttribute("data-feed-seed") === sessionStorage.getItem("mundi:feed-seed");
+  });
+  const read = () => page.locator("[data-index]").evaluateAll((els) =>
     els.map((e) => `${(e as HTMLElement).dataset.testid}:${(e as HTMLElement).dataset.publication}:${(e as HTMLElement).dataset.topic ?? ""}`),
   );
+  let last = await read();
+  for (let i = 0; i < 20; i++) {
+    await page.waitForTimeout(400);
+    const now = await read();
+    if (now.join("|") === last.join("|")) return now;
+    last = now;
+  }
+  return last;
 }
 
 test.describe("Fil un peu aléatoire", () => {

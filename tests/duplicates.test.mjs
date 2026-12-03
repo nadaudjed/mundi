@@ -35,6 +35,22 @@ test("le doublon des parfums du 26/11 aurait été mis en attente avant publicat
   assert.ok(reasons.some((r) => /en attente : doublon manifeste/.test(r)), reasons.join(" ; "));
 });
 
+test("le doublon Société Générale du 3/12 (sources différentes) aurait été mis en attente", () => {
+  const ref = catalogue.find((p) => p.slug === "societe-generale-lance-un-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros");
+  const old = catalogue.find((p) => p.slug === "societe-generale-lance-un-nouveau-rachat-d-actions-exceptionnel-de-1-25-milliard");
+  assert.equal(ref.status, "published");
+  assert.equal(old.status, "withdrawn");
+  assert.equal(old.replacedBy, ref.slug);
+  // Le brouillon tel qu'il a été publié par erreur (avant retrait).
+  const draft = JSON.parse(readFileSync("tests/fixtures/doublon-societe-generale-2026-12-03.json", "utf8"));
+  const v = duplicateCheck(draft, [ref]);
+  assert.equal(v?.level, "doublon");
+  assert.equal(v.sharedIds.length + v.sharedUrls.length, 0, "aucune source commune : c'est le fait qui rapproche les deux");
+  // Une autre opération de la même banque, un autre jour ou d'un autre montant, reste publiable.
+  const other = { ...ref, slug: "x", title: "Société Générale cède sa filiale marocaine pour 745 millions d'euros", summary: "La banque finalise la cession de sa filiale au Maroc.", keyPoints: [], eventDate: "2026-12-02", sources: [{ label: "Communiqué", url: "https://www.societegenerale.com/fr/x" }, { label: "Dépêche", url: "https://www.lesechos.fr/y" }] };
+  assert.equal(duplicateCheck(other, [ref])?.level ?? null, null);
+});
+
 test("une source commune seule déclenche une revue, sans bloquer un angle distinct", () => {
   const a = { slug: "a", title: "Bruxelles prolonge les aides d'État liées à la crise de l'énergie", summary: "La Commission prolonge jusqu'en juin 2027 l'encadrement temporaire des aides.", publishedAt: "2026-11-26", sources: [{ label: "Déclaration SPEECH/26/2589", url: "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2589" }] };
   const b = { slug: "b", title: "Parfums : amende record contre trois fournisseurs", summary: "Firmenich, Givaudan et IFF sanctionnés pour une entente sur les prix.", publishedAt: "2026-11-26", sources: [{ label: "Déclaration", url: "https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2589" }] };

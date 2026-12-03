@@ -313,7 +313,7 @@ export function Feed({ verified = [], mix = true, today }: Props) {
   );
 
   return (
-    <div ref={root} data-feed className="feed-h relative bg-night">
+    <div ref={root} data-feed data-feed-seed={seed ?? undefined} className="feed-h relative bg-night">
       {/* Barre du fil (téléphone) : marque, choix du sujet. Fond uni, sans flou.
           Tablette et ordinateur : les mêmes commandes rejoignent la barre du site (une seule barre). */}
       <div data-testid="feed-topbar" className="absolute inset-x-0 top-0 z-30 border-b border-ivory/10 bg-night md:hidden">

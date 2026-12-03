@@ -6,9 +6,10 @@
  * Interface du hub : add(id, sub), remove(id), get(id), all() → [[id, sub]], getState(), setState(s),
  * touchTest(id, nowMs) → true si un essai est permis (au plus un par minute et par appareil).
  *
- * Seule l'adresse technique fournie par le navigateur est gardée : ni nom, ni e-mail, ni sujet suivi.
+ * Seule l'adresse technique fournie par le navigateur est gardée, avec, si la personne le choisit,
+ * ses préférences d'alerte (thèmes et pays) : ni nom, ni e-mail, ni historique de lecture.
  */
-import { planEdition, validSubscription } from "../lib/push-edition.mjs";
+import { messageFor, planEdition, validPrefs, validSubscription } from "../lib/push-edition.mjs";
 import { sendPush } from "./webpush.mjs";
 
 const json = (body, status = 200) => Response.json(body, { status, headers: { "cache-control": "no-store" } });
@@ -27,7 +28,10 @@ export function pushConfig(env) {
 
 const TEST_MESSAGE = { title: "MUNDI · Notification d'essai", body: "Les notifications fonctionnent sur cet appareil.", url: "/mes-sujets/" };
 
-/** /api/push : GET clé publique ; POST { subscription } ; DELETE { endpoint } ; POST /api/push/test { endpoint }. */
+/**
+ * /api/push : GET clé publique ; POST { subscription, prefs? } ; PUT { endpoint, prefs } (changer les
+ * alertes d'un appareil déjà abonné) ; DELETE { endpoint } ; POST /api/push/test { endpoint }.
+ */
 export async function handlePush(request, env, hub, { fetcher = fetch, now = Date.now } = {}) {
   const url = new URL(request.url);
   const config = pushConfig(env);
@@ -54,8 +58,20 @@ export async function handlePush(request, env, hub, { fetcher = fetch, now = Dat
   if (request.method === "POST") {
     const sub = body?.subscription;
     if (!validSubscription(sub)) return json({ error: "Abonnement invalide" }, 400);
-    await hub.add(await subscriptionId(sub.endpoint), { endpoint: sub.endpoint, keys: { p256dh: sub.keys.p256dh, auth: sub.keys.auth } });
-    return json({ ok: true }, 201);
+    const prefs = validPrefs(body?.prefs);
+    if (!prefs) return json({ error: "Préférences d'alerte invalides : choisissez au moins un thème" }, 400);
+    await hub.add(await subscriptionId(sub.endpoint), { endpoint: sub.endpoint, keys: { p256dh: sub.keys.p256dh, auth: sub.keys.auth }, prefs });
+    return json({ ok: true, prefs }, 201);
+  }
+  if (request.method === "PUT") {
+    if (typeof body?.endpoint !== "string") return json({ error: "Adresse manquante" }, 400);
+    const prefs = validPrefs(body?.prefs);
+    if (!prefs) return json({ error: "Préférences d'alerte invalides : choisissez au moins un thème" }, 400);
+    const id = await subscriptionId(body.endpoint);
+    const sub = await hub.get(id);
+    if (!sub) return json({ error: "Appareil non abonné" }, 404);
+    await hub.add(id, { ...sub, prefs });
+    return json({ ok: true, prefs });
   }
   if (request.method === "DELETE") {
     if (typeof body?.endpoint !== "string") return json({ error: "Adresse manquante" }, 400);
@@ -69,25 +85,32 @@ export async function handlePush(request, env, hub, { fetcher = fetch, now = Dat
  * Tâche planifiée (toutes les 10 minutes) : lit /fil.json de la version en ligne. Si de nouvelles
  * publications y sont apparues depuis le dernier passage, une notification « L'édition du matin /
  * de l'après-midi est en ligne » part vers les abonnés (au plus une par heure). Le premier passage
- * mémorise l'existant sans rien envoyer.
+ * mémorise l'existant sans rien envoyer. En mode « cibles », un abonné ne reçoit qu'un message sur
+ * les nouvelles publications de ses thèmes (et pays), ou rien. L'état est enregistré avant l'envoi :
+ * un passage interrompu ne renvoie jamais deux fois la même édition.
  */
 export async function runEdition(env, hub, { readFeed, fetcher = fetch, now = new Date() }) {
   const config = pushConfig(env);
   if (!config) return { sent: 0, skipped: "notifications non configurées" };
   const feed = await readFeed();
-  const items = Array.isArray(feed?.items) ? feed.items.filter((i) => typeof i?.slug === "string" && typeof i?.title === "string") : [];
+  const items = Array.isArray(feed?.items)
+    ? feed.items.filter((i) => typeof i?.slug === "string" && typeof i?.title === "string")
+      .map((i) => ({ slug: i.slug, title: i.title, topic: typeof i.topic === "string" ? i.topic : null, pays: Array.isArray(i.pays) ? i.pays.filter((c) => typeof c === "string") : [] }))
+    : [];
   if (!items.length) return { sent: 0, skipped: "fil.json vide ou illisible" };
   const plan = planEdition(await hub.getState(), items, now);
   await hub.setState(plan.state);
   if (!plan.message) return { sent: 0, skipped: "rien de nouveau" };
-  const payload = JSON.stringify(plan.message);
-  let sent = 0, removed = 0;
+  let sent = 0, removed = 0, targeted = 0, skipped = 0;
   for (const [id, sub] of await hub.all()) {
+    const message = messageFor(validPrefs(sub.prefs) ?? { mode: "edition" }, plan);
+    if (!message) { skipped++; continue; }
+    if (message !== plan.message) targeted++;
     try {
-      const status = await sendPush(sub, payload, config, { topic: "edition", fetcher });
+      const status = await sendPush(sub, JSON.stringify(message), config, { topic: "edition", fetcher });
       if (status >= 200 && status < 300) sent++;
       else if (status === 404 || status === 410) { await hub.remove(id); removed++; }
     } catch { /* un appareil injoignable n'empêche pas les autres */ }
   }
-  return { sent, removed, message: plan.message.title };
+  return { sent, removed, targeted, skippedSubscribers: skipped, message: plan.message.title };
 }

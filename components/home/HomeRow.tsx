@@ -10,7 +10,7 @@ export function HomeRow({ item, testId = "home-latest-item", fresh = false }: { 
   // Date de publication, celle qui ordonne la liste (#139) ; la date du fait reste dans l'article.
   const date = item.publishedAt;
   return (
-    <li data-testid={testId} data-publication={item.slug} data-fresh={fresh || undefined} className={`border-b border-rule py-4 last:border-b-0 ${fresh ? "home-fresh" : ""}`}>
+    <li data-testid={testId} data-publication={item.slug} data-topic={item.topic} data-fresh={fresh || undefined} className={`border-b border-rule py-4 last:border-b-0 ${fresh ? "home-fresh" : ""}`}>
       <p className="text-[0.75rem] font-semibold text-accent">
         {item.format}
         {topic && <span className="font-normal text-muted"> · {topic.name}</span>}

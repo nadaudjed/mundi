@@ -1,8 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { HOME_BATCH, type HomeItem } from "@/lib/home";
+import { personalized, useInterests } from "@/lib/preferences";
+import { topics } from "@/lib/topics";
 import { HomeRow } from "./HomeRow";
+
+/** Onglet choisi (#146) : « Pour vous » ou « Toute l'actualité », gardé sur cet appareil. */
+const TAB_KEY = "mundi:home-tab";
+type Tab = "pour-vous" | "tout";
 
 type Saved = { count: number; y: number };
 /** Repère posé sur l'entrée d'historique de l'accueil : présent seulement quand on y revient. */
@@ -14,7 +21,23 @@ const STATE_KEY = "mundiHome";
  * Retour arrière : l'accueil retrouve le nombre de lots ouverts et la position.
  */
 export function LatestPublications({ initial, total, exclude }: { initial: HomeItem[]; total: number; exclude: string[] }) {
-  const [items, setItems] = useState(initial);
+  const { interests } = useInterests();
+  const [tab, setTab] = useState<Tab | null>(null);
+  useEffect(() => {
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(TAB_KEY); } catch { /* navigation privée */ }
+    const frame = requestAnimationFrame(() => setTab(saved === "tout" || saved === "pour-vous" ? saved : null));
+    return () => cancelAnimationFrame(frame);
+  }, []);
+  /** Sans rubrique choisie, « Pour vous » montre l'édition générale (rien ne disparaît). */
+  const personal = interests.length > 0 && (tab ?? "pour-vous") === "pour-vous";
+  const [count, setCount] = useState(initial.length);
+  const [allItems, setAllItems] = useState<HomeItem[] | null>(null);
+  const ordered = useMemo(() => {
+    const base = allItems ?? initial;
+    return personal ? personalized(base, interests) : base;
+  }, [allItems, initial, personal, interests]);
+  const items = ordered.slice(0, count);
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
   /** Début du dernier lot ajouté par le bouton : seules ces lignes apparaissent en fondu (#139). */
   const [freshFrom, setFreshFrom] = useState<number | null>(null);
@@ -22,15 +45,29 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   const all = useRef<HomeItem[] | null>(null);
   const list = useRef<HTMLUListElement>(null);
 
-  async function load(count: number) {
+  async function load(next: number) {
     if (!all.current) {
       const res = await fetch("/accueil.json");
       if (!res.ok) throw new Error(String(res.status));
       const skip = new Set(exclude);
       all.current = ((await res.json()) as { items: HomeItem[] }).items.filter((i) => !skip.has(i.slug));
+      setAllItems(all.current);
     }
-    setItems(all.current.slice(0, count));
+    setCount(next);
   }
+  // « Pour vous » remonte vos rubriques dans tout le catalogue : il faut la liste complète.
+  useEffect(() => {
+    if (!personal || all.current) return;
+    load(count).catch(() => setStatus("error"));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [personal]);
+  function chooseTab(next: Tab) {
+    setTab(next);
+    setFreshFrom(null);
+    setAdded(0);
+    try { localStorage.setItem(TAB_KEY, next); } catch { /* navigation privée */ }
+  }
+  const chosenNames = topics.filter((t) => interests.includes(t.slug)).map((t) => t.name);
 
   async function more() {
     setStatus("loading");
@@ -80,8 +117,26 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   }, []);
 
   const left = total - items.length;
+  const current: Tab = tab ?? "pour-vous";
   return (
     <>
+      <div role="group" aria-label="Choisir la sélection" className="mt-3 flex gap-1 border-b border-rule" data-testid="home-tabs">
+        {([["pour-vous", "Pour vous"], ["tout", "Toute l'actualité"]] as const).map(([id, label]) => (
+          <button key={id} type="button" aria-pressed={current === id} onClick={() => chooseTab(id)} data-testid={`home-tab-${id}`}
+            className={"-mb-px min-h-11 border-b-[3px] px-2 pb-2 text-base font-semibold transition-colors " + (current === id ? "border-accent text-ink" : "border-transparent text-muted hover:text-ink")}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {current === "pour-vous" && (
+        <p className="mt-2 text-sm leading-relaxed text-muted" data-testid="home-tab-note">
+          {interests.length ? (
+            <>Vos rubriques d&apos;abord ({chosenNames.join(", ")}), avec une autre rubrique sur trois. <Link href="/mes-sujets/" className="font-semibold text-accent underline-offset-4 hover:underline">Modifier</Link></>
+          ) : (
+            <>Aucune rubrique choisie : voici toute l&apos;actualité. <Link href="/mes-sujets/" className="font-semibold text-accent underline-offset-4 hover:underline">Choisir mes rubriques</Link></>
+          )}
+        </p>
+      )}
       <ul ref={list} data-testid="home-latest" className="mt-2">
         {items.map((item, i) => (
           <HomeRow key={item.slug} item={item} fresh={freshFrom !== null && i >= freshFrom} />

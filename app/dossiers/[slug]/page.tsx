@@ -10,6 +10,7 @@ import { shareDefaults } from "@/lib/site";
 import { getTopic } from "@/lib/topics";
 import { frenchSpacing } from "@/lib/typo";
 import { verifiedPublications } from "@/lib/verified";
+import { immersionOfDossier, immersionPath } from "@/lib/immersions";
 
 type Params = { slug: string };
 export const dynamicParams = false;
@@ -43,6 +44,7 @@ export default async function DossierPage({ params }: { params: Promise<Params> 
   const d = getDossier((await params).slug);
   if (!d) notFound();
   const topic = getTopic(d.topic);
+  const study = immersionOfDossier(d.id);
   const linked = d.publications.flatMap((link) => {
     const p = verifiedPublications.find((x) => x.slug === link.slug);
     return p ? [{ ...link, p }] : [];
@@ -70,6 +72,13 @@ export default async function DossierPage({ params }: { params: Promise<Params> 
         <span data-testid="dossier-verification">{d.verification}</span>
       </p>
       <FollowButton id={d.id} title={d.shortTitle} updateIds={updates.map((u) => u.id)} />
+      {study && (
+        <p className="mt-6 border-l-2 border-accent py-1 pl-3 text-sm text-ink" data-testid="dossier-immersion">
+          Pour tout comprendre en profondeur, lisez l&apos;étude{" "}
+          <Link href={immersionPath(study.id)} className="font-semibold text-accent underline underline-offset-4">Immersion « {study.shortTitle} »</Link>
+          , en {study.chapters.length} chapitres.
+        </p>
+      )}
 
       <nav aria-label="Sommaire du dossier" className="mt-8 border-l-2 border-rule pl-4" data-testid="dossier-toc">
         <p className="text-meta font-semibold text-muted">Sommaire</p>

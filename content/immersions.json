@@ -1,0 +1,118 @@
+{
+  "schedule": { "weekday": 0, "hour": 18, "timeZone": "Europe/Paris" },
+  "studies": [
+    {
+      "id": "cobalt-congolais",
+      "status": "publiee",
+      "edition": "2026-W48",
+      "publishedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "dossier": "cobalt-congolais",
+      "topic": "materiaux-critiques",
+      "situation": "en-cours",
+      "title": "Cobalt congolais : le pouvoir de fermer le robinet",
+      "shortTitle": "Cobalt congolais",
+      "question": "Que se passe-t-il quand le pays qui fournit l'essentiel d'un métal des batteries décide d'en suspendre les exportations ?",
+      "summary": "La république démocratique du Congo a annoncé le 23 novembre 2026 la suspension de toutes ses exportations de cobalt. Cette étude remonte à la guerre du Shaba, à la fin des années 1970, pour comprendre ce que pèse ce pays sur le marché, qui en tire les leviers et ce qu'il faut surveiller dans les mois qui viennent.",
+      "byline": "Rédaction MUNDI",
+      "verification": "Contrôle IA, sans relecture humaine. Chaque affirmation reprend une publication déjà vérifiée de MUNDI et en cite la source.",
+      "publications": [
+        "cobalt-la-rdc-suspend-de-nouveau-toutes-ses-exportations-a-partir-du-30-novembre",
+        "shaba-1977-1978-la-guerre-miniere-qui-a-fait-flamber-le-cobalt"
+      ],
+      "chapters": [
+        {
+          "id": "question",
+          "kind": "question",
+          "title": "La question de départ",
+          "blocks": [
+            { "type": "text", "kind": "fait", "text": "Le cobalt sert notamment aux batteries. Avant les restrictions de 2025, la république démocratique du Congo (RDC) produisait environ les trois quarts du cobalt extrait dans le monde.", "sources": ["mining-au", "ecofin"] },
+            { "type": "text", "kind": "fait", "text": "Le 23 novembre 2026, le régulateur congolais des minerais stratégiques, l'Arecoms, a annoncé la suspension de toutes les exportations de cobalt à partir du 30 novembre, sans date de reprise.", "sources": ["ecofin", "mining-au"] },
+            { "type": "text", "kind": "analyse", "text": "Un pays qui concentre une telle part de l'offre peut peser sur le marché mondial. Mais il s'expose aussi : les acheteurs cherchent d'autres fournisseurs ou des substituts. L'histoire du Shaba, à la fin des années 1970, montre les deux faces de ce pouvoir.", "sources": ["integrate"] }
+          ]
+        },
+        {
+          "id": "genese",
+          "kind": "genese",
+          "title": "Genèse et chronologie",
+          "blocks": [
+            { "type": "text", "kind": "fait", "text": "Dans les années 1970, l'essentiel du cobalt mondial est produit au Zaïre, l'actuelle RDC. Il est extrait comme sous-produit des mines de cuivre de la province du Shaba, l'ancien Katanga, exploitées par l'entreprise d'État Gécamines.", "sources": ["integrate"] },
+            { "type": "text", "kind": "fait", "text": "En 1977 puis en 1978, des combattants venus d'Angola envahissent le Shaba. L'interruption de l'extraction provoque le pic des prix mondiaux du cobalt de la fin des années 1970.", "sources": ["ebsco", "integrate"] },
+            { "type": "text", "kind": "fait", "text": "Près d'un demi-siècle plus tard, la RDC est redevenue le principal producteur mondial. Depuis février 2025, elle encadre elle-même ses exportations : interdiction totale, puis quotas, puis nouvelle suspension.", "sources": ["integrate", "ecofin"] },
+            { "type": "timeline" }
+          ]
+        },
+        {
+          "id": "geographie",
+          "kind": "geographie",
+          "title": "Géographie",
+          "blocks": [
+            { "type": "map" },
+            { "type": "text", "kind": "fait", "text": "Le cobalt congolais vient du sud-est du pays : l'ancienne province du Shaba, appelée Katanga avant et après le régime de Mobutu. Kolwezi, le centre minier visé en 1978, s'y trouve, comme Lubumbashi.", "sources": ["integrate", "ebsco"] },
+            { "type": "text", "kind": "fait", "text": "En 1977, les combattants du FNLC sont entrés au Shaba depuis l'Angola voisin, par Dilolo.", "sources": ["ebsco"] }
+          ]
+        },
+        {
+          "id": "acteurs",
+          "kind": "acteurs",
+          "title": "Acteurs et intérêts",
+          "blocks": [
+            { "type": "text", "kind": "fait", "text": "L'État congolais décide, par son régulateur, l'Arecoms (Autorité de régulation et de contrôle des marchés des substances minérales stratégiques). Il justifie la suspension par un déséquilibre persistant du marché : demande faible, stocks en hausse et excès d'offre.", "sources": ["ecofin", "mining-au"] },
+            { "type": "text", "kind": "fait", "text": "Les producteurs extraient le minerai sur place, notamment CMOC, Glencore et Eurasian Resources Group. La mesure vise toutes les productions : industrielles, semi-industrielles, artisanales et à petite échelle.", "sources": ["mining-au", "ecofin"] },
+            { "type": "text", "kind": "fait", "text": "En 1977 et 1978, d'autres États sont intervenus : des parachutistes marocains transportés par la France, puis des parachutistes belges et des légionnaires français à Kolwezi, où vivaient des Belges, des Français et quelques Américains. Le cobalt figurait aussi parmi les matières du stock de défense nationale des États-Unis.", "sources": ["ebsco", "integrate"] },
+            { "type": "text", "kind": "analyse", "text": "Les intérêts ne sont pas les mêmes : l'État cherche à soutenir un prix qui a fortement baissé, les producteurs doivent vendre, et les industriels qui achètent du cobalt ont besoin d'un approvisionnement régulier.", "sources": ["ecofin"] }
+          ]
+        },
+        {
+          "id": "leviers",
+          "kind": "leviers",
+          "title": "Les leviers",
+          "blocks": [
+            { "type": "figures" },
+            { "type": "text", "kind": "fait", "text": "Le premier levier est l'exportation elle-même. La RDC a interdit toutes ses exportations de cobalt en février 2025, puis l'a remplacée en octobre 2025 par des quotas : 96 600 tonnes pour 2026. Les volumes de quota non expédiés ne seront pas reportés.", "sources": ["ecofin"] },
+            { "type": "chart", "title": "Prix de référence du cobalt en 2026", "unit": "dollars la tonne", "period": "2026", "source": "ecofin", "points": [{ "label": "1er trimestre", "value": 58000 }, { "label": "1er juillet", "value": 56300 }, { "label": "20 novembre", "value": 33525 }], "note": "Valeurs approchées pour le 1er trimestre (« près de ») et le 1er juillet (« environ »). Ecofin, d'après Trading Economics." },
+            { "type": "text", "kind": "fait", "text": "De janvier à septembre 2026, la RDC a expédié 61 440 tonnes de cobalt, contre 44 338 tonnes sur toute l'année 2025. Le 20 novembre, le prix de référence était 30,98 % plus bas qu'un an plus tôt.", "sources": ["ecofin"] },
+            { "type": "text", "kind": "analyse", "text": "Le second levier, plus lent, appartient aux acheteurs : remplacer le métal. Après la crise du Shaba, les aimants samarium-cobalt sont devenus moins attractifs et General Motors et Sumitomo Special Metals ont mis au point les aimants au néodyme, fer et bore.", "sources": ["integrate"] }
+          ]
+        },
+        {
+          "id": "consequences",
+          "kind": "consequences",
+          "title": "Conséquences et signaux à suivre",
+          "blocks": [
+            { "type": "text", "kind": "fait", "text": "La suspension entre en vigueur le 30 novembre 2026. Les exportateurs avaient jusqu'au 29 novembre pour achever les expéditions déjà programmées. Une réévaluation est prévue quatre mois après l'entrée en vigueur, et le régulateur doit revoir pendant ce temps le système d'attribution des quotas.", "sources": ["ecofin", "mining-au"] },
+            { "type": "text", "kind": "incertitude", "text": "Aucune date de reprise n'est fixée. Le communiqué officiel de l'Arecoms n'a pas pu être consulté directement : les faits rapportés ici viennent de médias spécialisés qui le citent et concordent sur les dates et les chiffres.", "sources": ["ecofin", "mining-au", "miningwrap"] },
+            { "type": "text", "kind": "scenario", "text": "Si la suspension réduit durablement l'offre, l'épisode du Shaba suggère que les prix peuvent remonter et que les acheteurs accélèrent la recherche de substituts. Si elle reste courte ou si les quotas reviennent vite, son effet pourrait rester limité. Aucune de ces issues n'est acquise.", "sources": ["integrate", "ecofin"] },
+            { "type": "signals", "items": [
+              "La décision de l'Arecoms à l'issue de la réévaluation prévue quatre mois après le 30 novembre.",
+              "Le nouveau système d'attribution des quotas d'exportation.",
+              "Le prix de référence du cobalt, tombé à 33 525 dollars la tonne le 20 novembre 2026.",
+              "La publication du communiqué officiel du régulateur."
+            ] }
+          ]
+        },
+        {
+          "id": "conclusion",
+          "kind": "conclusion",
+          "title": "Conclusion",
+          "blocks": [
+            { "type": "text", "kind": "analyse", "text": "En 1978, la RDC subissait une crise qui coupait son offre. En 2026, c'est elle qui décide de la retenir. Dans les deux cas, la même leçon revient : une offre concentrée dans une seule région expose les acheteurs aux décisions et aux crises de cette région, et les pousse à chercher des solutions de rechange.", "sources": ["integrate", "ecofin"] },
+            { "type": "text", "kind": "analyse", "text": "Cette étude sera enrichie à la même adresse quand l'Arecoms annoncera la suite. Suivez le dossier pour retrouver les mises à jour dans Bibliothèque.", "sources": [] }
+          ]
+        }
+      ],
+      "sources": {
+        "ecofin": { "label": "Ecofin — DRC suspends cobalt exports again (24 novembre 2026)", "url": "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply" },
+        "mining-au": { "label": "Mining.com.au — DRC to reinstate cobalt export ban as prices slump (24 novembre 2026)", "url": "https://mining.com.au/drc-to-reinstate-cobalt-export-ban-as-prices-slump/" },
+        "miningwrap": { "label": "MiningWrap — DRC suspends cobalt exports again (24 novembre 2026)", "url": "https://miningwrap.co.za/articles/drc-suspends-cobalt-exports-again-as-prices-fall-and-oversupply-builds" },
+        "integrate": { "label": "InTeGrate (Carleton College) — Cobalt: How Disruptions in Supply Affect the Price of a Mineral Resource", "url": "https://serc.carleton.edu/integrate/teaching_materials/mineral_resources/student_materials/unit2cobaltexample.html" },
+        "ebsco": { "label": "EBSCO Research Starters — Angolan Rebels Invade Shaba Province", "url": "https://www.ebsco.com/research-starters/history/angolan-rebels-invade-shaba-province" }
+      },
+      "share": { "image": "/og/immersion-cobalt-congolais.png", "alt": "MUNDI Immersion — Cobalt congolais : le pouvoir de fermer le robinet." },
+      "news": [
+        { "slug": "cobalt-la-rdc-suspend-de-nouveau-toutes-ses-exportations-a-partir-du-30-novembre", "chapter": "leviers" },
+        { "slug": "shaba-1977-1978-la-guerre-miniere-qui-a-fait-flamber-le-cobalt", "chapter": "genese" }
+      ]
+    }
+  ]
+}

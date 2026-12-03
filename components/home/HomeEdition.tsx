@@ -14,6 +14,8 @@ import { MundiCover, type CoverTone } from "../MundiCover";
 import { coverOf, editionLooks, shortSource } from "@/lib/covers";
 import { Icon } from "../Icon";
 import { LatestPublications } from "./LatestPublications";
+import { ImmersionCard } from "../immersion/ImmersionCard";
+import { currentImmersion } from "@/lib/immersions";
 import { EditionHeading } from "./EditionHeading";
 
 const editionDate = (d: string) => {
@@ -66,7 +68,7 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
         <p className="mt-8 text-base text-muted">Les premières publications arrivent bientôt.</p>
       )}
 
-      <PilotDossier />
+      <WeeklyImmersion />
 
       {main && (
         <p className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1 border-y border-rule py-4 text-sm text-muted">
@@ -153,12 +155,28 @@ function Topic({ publication: p, rank, size, lead = false, look }: { publication
 const EFFECT_SCRIPT = `try{var e=new URLSearchParams(location.search).get("effet");if(e==="accent"||e==="mouvement")document.documentElement.setAttribute("data-effet",e)}catch(x){}`;
 
 /**
+ * « L'immersion de la semaine » (ticket #142) : distincte de la une quotidienne, avec sa vraie date.
+ * Sans immersion, l'encadré du dossier pilote reprend sa place.
+ */
+function WeeklyImmersion() {
+  const s = currentImmersion();
+  if (!s) return <PilotDossier />;
+  return (
+    <section aria-label="L'immersion de la semaine" className="mt-10" data-testid="home-immersion">
+      <ImmersionCard study={s} label="L'immersion de la semaine" />
+    </section>
+  );
+}
+
+/**
  * Pendant le pilote (ticket #120) : un lien visible vers le dossier suivi,
  * pour qu'un lecteur le trouve sans passer par un article ou par Explorer.
  */
 function PilotDossier() {
   const pilot = dossierIndex().find((d) => dossiers.find((x) => x.id === d.id)?.status === "pilote");
   if (!pilot) return null;
+  // L'immersion qui s'appuie sur ce dossier le présente déjà : un seul encadré sur l'accueil.
+  if (currentImmersion()?.dossier === pilot.id) return null;
   return (
     <section aria-labelledby="home-dossier-title" data-testid="home-dossier" className="relative mt-10 border-l-[3px] border-accent bg-surface px-4 py-4 md:px-6 md:py-5">
       <p className="text-[0.75rem] font-semibold tracking-[0.12em] text-accent uppercase">Nouveau · Dossier à suivre</p>

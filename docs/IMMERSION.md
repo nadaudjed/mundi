@@ -47,3 +47,39 @@ Le contrôle de forme `immersionErrors()` (`lib/immersion-core.ts`) est lancé p
 `/immersion/cobalt-congolais/` réutilise le dossier `/dossiers/cobalt-congolais/` (inchangé, mêmes liens, même
 suivi) et les deux publications vérifiées qu'il réunit. Toutes les affirmations reprennent ces publications et leurs
 sources ; aucun chiffre ni aucune attribution n'a été ajouté.
+
+## Sélection et publication chaque semaine, sans Jacques
+
+1. **Vendredi** : une tâche propose jusqu'à trois angles et leurs sources ; une autre, distincte, les classe
+   (pertinence, originalité, solidité et indépendance des sources, rapport de force, visuel sourçable), vérifie le
+   recouvrement avec les études existantes et journalise son choix, ses raisons, les rejets et les points à vérifier.
+2. **Samedi** : une tâche rédige l'angle retenu ; une vérification distincte confronte les affirmations clés aux
+   sources (dates, périmètres, droits, visuels, fait / analyse / scénario).
+3. **Dimanche 18 h (Paris)** : `immersion-weekly.yml` décide, dans cet ordre :
+   - l'étude de la semaine, si elle est validée sans réserve et passe le contrôle de forme ;
+   - sinon la première étude de réserve validée ;
+   - sinon rien : la précédente reste en tête, avec sa vraie date.
+   Il écrit `content/immersions.json` sur `main`, produit l'image de partage, puis attend que l'accueil, l'index et
+   l'étude soient visibles sur l'adresse officielle. L'étude n'est notée « publiée » qu'à ce moment.
+4. **Mercredi et jeudi** : deux tâches gardent au moins deux études pérennes prêtes en réserve (Suez, sécurité
+   énergétique européenne, pêche en Afrique de l'Ouest, selon la qualité des sources).
+
+Garde-fous : une immersion au plus par semaine ISO (heure de Paris). Les quatre déclenchements du dimanche couvrent
+l'heure d'hiver et l'heure d'été ; un déclenchement avant 18 h ne fait rien ; une relance ou un déclenchement
+concurrent le même dimanche ne republie pas (contrôle sur le `main` le plus récent, file d'attente unique).
+L'interrupteur `MUNDI_AUTOPUBLISH=off` bloque aussi l'immersion. Le pilote cobalt compte pour la semaine du
+28 novembre 2026 : la première parution automatique possible est le dimanche 6 décembre.
+
+Réglages facultatifs (GitHub → Settings → Secrets and variables → Actions → Variables) :
+`MUNDI_IMMERSION_DAY` (0 = dimanche … 6 = samedi), `MUNDI_IMMERSION_HOUR` (0 à 23), `MUNDI_IMMERSION_TZ`
+(défaut `Europe/Paris`). Si le jour change, déplacer aussi les déclenchements du workflow.
+
+### Consulter le bilan
+
+- Chaque dimanche : onglet **Actions** du dépôt → « MUNDI — immersion de la semaine » → le dernier passage. Le
+  résumé indique « Étude de la semaine publiée », « Étude de réserve publiée » ou « Aucune étude prête : la
+  précédente reste en tête », l'étude, la confirmation sur le site officiel, les raisons et les études écartées.
+- Historique complet : `editorial/immersion/journal.json` dans le stock privé (`mundi-stock`, branche
+  `editorial-stock`), avec le classement, les rejets et les points à vérifier ; les études écartées restent dans
+  `attente/`.
+- Le contrôle de production quotidien vérifie aussi `/immersion/` sur l'adresse officielle.

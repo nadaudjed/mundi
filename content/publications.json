@@ -1,5 +1,796 @@
 [
   {
+    "slug": "qu-est-ce-que-l-economie-circulaire-sept-piliers-bien-au-dela-du-recyclage",
+    "title": "Qu'est-ce que l'économie circulaire ? Sept piliers, bien au-delà du recyclage",
+    "summary": "L'économie circulaire veut rompre avec le modèle linéaire qui consiste à extraire, fabriquer, consommer et jeter. Les pouvoirs publics français la décrivent en sept piliers, répartis entre l'offre des entreprises, la demande des consommateurs et la gestion des déchets : le recyclage n'en est qu'un. Explication fondée sur les pages du service statistique du ministère de la Transition écologique (SDES) et sur un schéma de l'ADEME.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'économie circulaire vise à réduire la consommation de matières premières en sortant du modèle linéaire « extraire, fabriquer, consommer et jeter ».",
+      "Ses sept piliers vont de l'achat durable et de l'écoconception à l'allongement de la durée d'usage (réemploi, réparation, réutilisation) ; le recyclage est le dernier.",
+      "Selon le SDES, la consommation intérieure de matières en France était de 10,7 tonnes par habitant en 2023, et 19 filières de responsabilité élargie du producteur fonctionnaient cette année-là."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sortir du modèle « extraire, fabriquer, consommer, jeter »",
+        "text": "Le service des données et études statistiques (SDES) du ministère de la Transition écologique définit l'économie circulaire comme une démarche qui vise à réduire la consommation de matières premières. Elle consiste à passer d'un modèle linéaire, qui revient à extraire, fabriquer, consommer puis jeter, à un modèle circulaire, où les ressources sont gardées en usage le plus longtemps possible. Le schéma de l'ADEME résume l'objectif par la prévention et la gestion efficace des ressources."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sept piliers répartis en trois domaines",
+        "text": "Le schéma diffusé par l'ADEME range sept piliers en trois domaines. Du côté de l'offre des acteurs économiques : l'extraction, l'exploitation et les achats durables ; l'écoconception des produits et des procédés ; l'écologie industrielle et territoriale, où les entreprises d'un même territoire mutualisent ou échangent ressources et flux ; et l'économie de la fonctionnalité, qui vend un usage plutôt qu'un bien. Du côté de la demande et du comportement des consommateurs : la consommation responsable, qui couvre l'achat, la consommation collaborative et l'utilisation ; et l'allongement de la durée d'usage, par le réemploi, la réparation et la réutilisation. Enfin, la gestion des déchets compte un seul pilier : le recyclage, de la matière comme des déchets organiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le recyclage ne suffit pas",
+        "text": "Dans ce découpage, six piliers sur sept agissent avant qu'un objet ne devienne un déchet : en choisissant mieux les matières, en concevant des produits durables, en partageant leur usage ou en les faisant durer. Le recyclage intervient en dernier, une fois que l'objet n'a plus d'usage. Réduire une économie circulaire au seul tri des déchets revient donc à n'en regarder que la sortie, alors que l'essentiel de la démarche porte sur la conception et la consommation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quelques repères chiffrés en France",
+        "text": "Le SDES suit plusieurs indicateurs. La consommation intérieure de matières s'élevait à 10,7 tonnes par habitant en 2023. La même année, 19 filières de responsabilité élargie du producteur, qui font financer la fin de vie de certains produits par ceux qui les mettent sur le marché, étaient opérationnelles. La dépense de gestion des déchets atteignait 22 milliards d'euros en 2023."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que les indicateurs ne disent pas",
+        "text": "Une consommation de matières par habitant mesure une quantité globale ; elle ne dit pas, à elle seule, quelle part des produits a été réparée, réemployée ou partagée. Les piliers les plus en amont, comme l'écoconception ou l'économie de la fonctionnalité, sont aussi les plus difficiles à chiffrer, ce qui donne souvent plus de visibilité au recyclage qu'aux autres leviers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SDES, ministère de la Transition écologique, « Économie circulaire »",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/economie-circulaire"
+      },
+      {
+        "label": "ADEME, « Descriptif du schéma de l'économie circulaire »",
+        "url": "https://guadeloupe.ademe.fr/sites/default/files/descriptif-schema-economie-circulaire.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel modèle l'économie circulaire cherche-t-elle à remplacer ?",
+        "answer": "Le modèle linéaire, qui consiste à extraire, fabriquer, consommer puis jeter."
+      },
+      {
+        "question": "Combien de piliers compte l'économie circulaire selon les pouvoirs publics français ?",
+        "answer": "Sept piliers, répartis entre l'offre des entreprises, la demande des consommateurs et la gestion des déchets."
+      },
+      {
+        "question": "Quels gestes recouvre l'allongement de la durée d'usage ?",
+        "answer": "Le réemploi, la réparation et la réutilisation des produits."
+      },
+      {
+        "question": "Quelle place occupe le recyclage parmi les piliers de l'économie circulaire ?",
+        "answer": "C'est un seul des sept piliers, le seul du domaine de la gestion des déchets, qui intervient quand l'objet n'a plus d'usage."
+      }
+    ]
+  },
+  {
+    "slug": "comment-evaluer-l-impact-environnemental-d-un-produit-l-analyse-du-cycle-de-vie",
+    "title": "Comment évaluer l'impact environnemental d'un produit ? L'analyse du cycle de vie",
+    "summary": "Pour savoir si un produit pèse lourd sur l'environnement, la méthode de référence est l'analyse du cycle de vie (ACV), encadrée par les normes ISO 14040 et 14044. Elle suit le produit de l'extraction des matières à sa fin de vie et mesure plusieurs impacts à la fois, pas seulement le climat. Explication fondée sur les pages de l'ADEME et de Circular Wallonia.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'analyse du cycle de vie quantifie les impacts d'un produit ou d'un service depuis l'extraction des matières premières jusqu'à son élimination, en passant par la production, la distribution et l'utilisation.",
+      "Elle est multicritère : changement climatique, ressources en eau, énergétiques ou minérales, usage des terres, toxicité, alors que le bilan carbone ne compte que les gaz à effet de serre.",
+      "Ses résultats dépendent du périmètre, des données et des hypothèses retenus ; pour une communication publique, l'ADEME demande le respect des normes ISO 14040 et 14044 et une revue critique externe."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du berceau à la tombe",
+        "text": "Selon la fiche de Circular Wallonia, l'analyse du cycle de vie est une méthode d'évaluation environnementale qui quantifie les impacts d'un produit ou d'un service, depuis l'extraction des matières premières qui entrent dans sa composition jusqu'à son élimination. Entre les deux, elle couvre la production et la distribution, puis l'utilisation et la fin de vie. L'ADEME la présente comme la manière de mesurer et d'analyser les impacts liés à un produit, un procédé ou un service sur l'ensemble de son cycle de vie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plusieurs impacts à la fois",
+        "text": "L'ADEME parle d'ACV multicritère. Les indicateurs cités vont du changement climatique à l'épuisement des ressources en eau, énergétiques ou minérales, en passant par l'usage des terres, les radiations ionisantes, la toxicité humaine et l'écotoxicité. C'est ce qui la distingue du bilan carbone : selon Circular Wallonia, celui-ci se concentre uniquement sur les émissions de gaz à effet de serre, tandis que l'ACV couvre tous les types d'impacts environnementaux. Les deux outils sont présentés comme complémentaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une démarche en quatre temps",
+        "text": "Le rapport d'une ACV, tel que le décrit l'ADEME, comprend la définition des objectifs et du champ de l'étude, l'inventaire des données, les résultats d'évaluation pour chaque critère d'impact, puis une interprétation qui discute les limites des étapes précédentes. Les données d'inventaire s'appuient sur des bases comme Base Empreinte, Agribalyse ou INIES. Une ACV destinée à une communication publique doit respecter au minimum les normes ISO 14040 et 14044 et faire l'objet d'une revue critique par un expert externe et indépendant."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Éviter les transferts d'impacts",
+        "text": "Regarder tout le cycle de vie et plusieurs critères permet de repérer ce que l'ADEME appelle les transferts d'impacts : un changement qui réduit un impact à une étape, ou sur un critère, peut en augmenter un autre ailleurs. Un emballage plus léger peut par exemple émettre moins lors du transport mais être plus difficile à recycler. Seule une vue d'ensemble permet de juger si l'amélioration est réelle."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un résultat qui dépend de ses hypothèses",
+        "text": "Une ACV n'est pas une mesure directe : elle repose sur un périmètre, des données moyennes et des facteurs de conversion. Circular Wallonia rappelle qu'il faut interpréter les résultats en gardant en tête les hypothèses utilisées et les incertitudes associées. Deux études sur un même produit peuvent donc aboutir à des chiffres différents si leurs choix de départ diffèrent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADEME, « Évaluer la performance environnementale » (écoconception)",
+        "url": "https://agirpourlatransition.ademe.fr/entreprises/ecoconception/evaluer-performance"
+      },
+      {
+        "label": "Circular Wallonia, fiche « ACV et bilan carbone »",
+        "url": "https://economiecirculaire.wallonie.be/files/pdf/Fiche%20Circular%20Wallonia%20-%20ACV%20%26%20bilan%20carbone.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle période de la vie d'un produit l'analyse du cycle de vie couvre-t-elle ?",
+        "answer": "Toute sa vie, de l'extraction des matières premières à son élimination, en passant par la production, la distribution et l'utilisation."
+      },
+      {
+        "question": "Quelle différence entre une analyse du cycle de vie et un bilan carbone ?",
+        "answer": "Le bilan carbone ne compte que les gaz à effet de serre ; l'analyse du cycle de vie mesure plusieurs impacts, comme l'eau, les ressources, l'usage des terres ou la toxicité."
+      },
+      {
+        "question": "Quelles normes internationales encadrent l'analyse du cycle de vie ?",
+        "answer": "Les normes ISO 14040 et ISO 14044."
+      },
+      {
+        "question": "Qu'est-ce qu'un transfert d'impacts ?",
+        "answer": "Un changement qui réduit un impact à une étape ou sur un critère mais en augmente un autre ailleurs dans le cycle de vie."
+      }
+    ]
+  },
+  {
+    "slug": "comment-fonctionne-la-fibre-optique-de-l-armoire-de-rue-a-la-prise-du-salon",
+    "title": "Comment fonctionne la fibre optique, de l'armoire de rue à la prise du salon",
+    "summary": "La fibre optique transporte les données sous forme de lumière, dans un fil de verre de l'épaisseur d'un cheveu, sans perdre de débit avec la distance comme le fait l'ADSL sur le cuivre. Pour arriver jusqu'au logement, le réseau passe par des points de mutualisation et de branchement, puis par un raccordement final. Explication fondée sur les pages de l'Arcep, de Futura-Sciences et de l'université de Bordeaux ; chiffres de déploiement de l'Arcep à fin mars 2026.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une fibre optique est un fil de verre de l'épaisseur d'un cheveu dans lequel circule une lumière émise par laser ; il n'y a de l'électricité qu'aux extrémités.",
+      "Le cœur de la fibre a un indice de réfraction plus élevé que la gaine qui l'entoure, ce qui permet de guider la lumière par réflexions successives.",
+      "Fin mars 2026, selon l'Arcep, 42,8 millions de locaux sur 45,1 millions étaient raccordables à la fibre jusqu'à l'abonné, et 27,7 millions d'abonnements utilisaient cette technologie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De la lumière dans un fil de verre",
+        "text": "L'Arcep, régulateur français des télécommunications, décrit la fibre optique comme un fil en verre de l'épaisseur d'un cheveu, dans lequel circule de la lumière émise par un laser. La fibre elle-même ne transporte pas d'électricité : celle-ci n'est nécessaire qu'aux extrémités, pour produire et lire le signal lumineux. Selon l'Arcep, la perte de débit liée à la distance y est quasi nulle, contrairement à l'ADSL, qui passe par la paire de cuivre du téléphone."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cœur et une gaine",
+        "text": "Selon Futura-Sciences, la fibre est formée d'un cœur en silice très pure entouré d'une gaine en silice de moindre qualité, dotée d'un indice de réfraction plus faible. On ajoute par exemple du germanium et du phosphore dans le cœur pour augmenter son indice, du bore et du fluor dans la gaine pour le réduire. L'indice de réfraction mesure le ralentissement de la lumière dans un matériau : dans le verre, elle ne va plus qu'à 55 à 60 % de sa vitesse dans le vide. Une fiche pédagogique de l'université de Bordeaux résume le principe : la lumière peut être guidée par réflexions successives, et c'est ce qui permet de transmettre une grande quantité d'informations sous forme de signaux lumineux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du réseau jusqu'au logement",
+        "text": "La fibre jusqu'à l'abonné, ou FttH, est une fibre de bout en bout, du fournisseur d'accès jusqu'au domicile. L'Arcep distingue deux étapes. D'abord le déploiement, depuis les points de mutualisation, des armoires installées dans la rue ou en pied d'immeuble, jusqu'aux points de branchement optique, qui desservent chacun quelques logements : à ce stade, le logement est dit raccordable. Ensuite le raccordement, qui prolonge la fibre jusqu'à la prise installée chez l'abonné, le point de terminaison optique. Le point de mutualisation est partagé : plusieurs opérateurs peuvent y venir proposer leurs offres sur le même réseau."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est le déploiement",
+        "text": "Selon l'Arcep, 42,8 millions de locaux étaient raccordables à la fibre jusqu'à l'abonné fin mars 2026, sur 45,1 millions de locaux recensés, soit 94,9 %. Il en restait 2,3 millions à rendre raccordables. À la même date, 27,7 millions d'abonnements passaient par la fibre, soit 84 % du nombre total d'abonnements internet à usage fixe, tandis que les abonnements à haut débit, sur les anciennes technologies, étaient tombés à 3,6 millions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Raccordable ne veut pas dire raccordé",
+        "text": "Un logement compté comme raccordable n'a pas encore la fibre chez lui : il faut encore une intervention pour tirer la fibre depuis le point de branchement jusqu'à la prise. C'est souvent à cette dernière étape que se concentrent les délais et les difficultés pratiques. L'écart entre locaux raccordables et abonnements reflète aussi le choix des ménages de garder, ou non, une autre technologie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arcep, « La fibre optique : c'est quoi ? »",
+        "url": "https://www.arcep.fr/nos-sujets/la-fibre-optique.html"
+      },
+      {
+        "label": "Arcep, marché du haut et du très haut débit fixe, communiqué du 11 juin 2026 (données à fin mars 2026)",
+        "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-110626.html"
+      },
+      {
+        "label": "Futura-Sciences, « La fibre optique : description et fonctionnement », 18 décembre 2016",
+        "url": "https://www.futura-sciences.com/tech/questions-reponses/internet-fibre-optique-description-fonctionnement-1564/"
+      },
+      {
+        "label": "Université de Bordeaux, fiche « La communication par fibre optique »",
+        "url": "https://mission-sophie.u-bordeaux.fr/wp-content/uploads/2025/11/La-communication-par-fibre-optique.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "locaux-raccordables",
+        "kind": "stat",
+        "headline": "94,9 % des locaux recensés en France étaient raccordables à la fibre jusqu'à l'abonné fin mars 2026",
+        "source": {
+          "label": "Arcep, communiqué du 11 juin 2026",
+          "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-110626.html"
+        },
+        "asOf": "2026-03-31",
+        "imageQuery": "fiber optic street cabinet",
+        "measure": {
+          "value": 94.9,
+          "unit": "%",
+          "label": "Locaux raccordables à la fibre jusqu'à l'abonné",
+          "scope": "France",
+          "period": "fin mars 2026",
+          "denominator": "locaux recensés (45,1 millions)",
+          "decimals": 1
+        },
+        "context": "42,8 millions de locaux raccordables, 2,3 millions restant à rendre raccordables."
+      },
+      {
+        "id": "abonnements-fibre",
+        "kind": "stat",
+        "headline": "27,7 millions d'abonnements passaient par la fibre jusqu'à l'abonné fin mars 2026",
+        "source": {
+          "label": "Arcep, communiqué du 11 juin 2026",
+          "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-110626.html"
+        },
+        "asOf": "2026-03-31",
+        "imageQuery": "optical network terminal",
+        "measure": {
+          "value": 27.7,
+          "unit": "millions d'abonnements",
+          "label": "Abonnements à la fibre jusqu'à l'abonné",
+          "scope": "France",
+          "period": "fin mars 2026",
+          "decimals": 1
+        },
+        "context": "Soit 84 % du nombre total d'abonnements internet à usage fixe."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Sous quelle forme les données circulent-elles dans une fibre optique ?",
+        "answer": "Sous forme de lumière, émise par un laser, dans un fil de verre de l'épaisseur d'un cheveu."
+      },
+      {
+        "question": "Pourquoi la lumière reste-t-elle guidée dans le cœur d'une fibre optique ?",
+        "answer": "Parce que le cœur a un indice de réfraction plus élevé que la gaine qui l'entoure, ce qui guide la lumière par réflexions successives."
+      },
+      {
+        "question": "Quel avantage la fibre a-t-elle sur l'ADSL en matière de distance ?",
+        "answer": "Sa perte de débit liée à la distance est quasi nulle, contrairement à l'ADSL sur cuivre."
+      },
+      {
+        "question": "Que signifie qu'un logement est « raccordable » à la fibre ?",
+        "answer": "La fibre a été déployée jusqu'au point de branchement optique proche ; il reste à la tirer jusqu'à la prise du logement."
+      }
+    ]
+  },
+  {
+    "slug": "besoin-en-fonds-de-roulement-pourquoi-une-entreprise-rentable-peut-manquer-d",
+    "title": "Besoin en fonds de roulement : pourquoi une entreprise rentable peut manquer d'argent",
+    "summary": "Une entreprise paie souvent ses stocks et ses charges avant d'être payée par ses clients. Ce décalage crée un besoin de financement permanent, le besoin en fonds de roulement (BFR), qui peut mettre en difficulté une société pourtant bénéficiaire. Explication fondée sur les pages de Bpifrance Création, de l'Institut pour l'éducation financière du public (La finance pour tous) et de l'Office québécois de la langue française.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le besoin en fonds de roulement naît du décalage entre les décaissements de l'exploitation, comme l'achat des stocks, et les encaissements des ventes.",
+      "Il se calcule en additionnant les stocks et les créances clients, puis en retranchant les dettes à court terme, d'abord les dettes fournisseurs.",
+      "Un BFR négatif, comme dans la grande distribution, signifie que les clients paient avant que l'entreprise ne règle ses fournisseurs : l'exploitation dégage alors de la trésorerie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un décalage de trésorerie permanent",
+        "text": "Bpifrance Création définit le BFR comme un décalage permanent de trésorerie entre les dépenses et les recettes de l'entreprise. Il faut acheter le stock et avancer certaines charges avant d'encaisser le produit des ventes. Le Grand dictionnaire terminologique de l'Office québécois de la langue française le décrit de même comme un besoin de financement d'exploitation, fondé sur la différence entre les encaissements et les décaissements à prévoir du seul fait de l'exploitation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment le calculer",
+        "text": "Bpifrance Création donne la formule suivante : stocks moyens plus encours moyen des créances clients, moins encours moyen des dettes fournisseurs ; créances et dettes sont comptées toutes taxes comprises. Pour une activité de services, les travaux en cours remplacent le stock et les acomptes reçus des clients s'ajoutent aux ressources. La finance pour tous présente la même logique, actif circulant moins passif circulant, en incluant aussi les dettes sociales. Son exemple : 200 de stocks et 80 de créances clients, face à 50 de dettes fournisseurs et 40 de dettes sociales, donnent un BFR de 190."
+      },
+      {
+        "kind": "fait",
+        "heading": "Positif, nul ou négatif",
+        "text": "Selon La finance pour tous, un BFR positif est un besoin de financement, un BFR nul signifie que l'exploitation s'autofinance, et un BFR négatif dégage un surplus de trésorerie. La grande distribution est l'exemple classique de BFR négatif : peu de créances, des stocks qui tournent vite et des fournisseurs payés plus tard. À l'inverse, un boulanger paie sa farine avant de vendre son pain. On exprime souvent le BFR en jours de chiffre d'affaires, en divisant le BFR par le chiffre d'affaires puis en multipliant par 360."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la croissance peut coûter cher",
+        "text": "Quand l'activité augmente, les stocks et les créances clients augmentent aussi : le BFR grossit, et avec lui l'argent à avancer. Une entreprise qui vend plus, et qui gagne de l'argent sur chaque vente, peut ainsi voir sa trésorerie se tendre. C'est pourquoi le BFR doit être prévu dans le plan de financement d'une création, où, selon Bpifrance Création, le fonds de roulement sert à le couvrir."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les leviers pour le réduire",
+        "text": "Bpifrance Création cite trois leviers : faire tourner les stocks plus vite, réduire le crédit accordé aux clients, par exemple avec des acomptes et des relances, et allonger le crédit obtenu des fournisseurs, sans tomber dans les retards de paiement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bpifrance Création, « Le besoin en fonds de roulement (BFR) »",
+        "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement-bfr"
+      },
+      {
+        "label": "La finance pour tous (IEFP), « Besoin en fonds de roulement : définition et intérêts », mis à jour le 14 mai 2024",
+        "url": "https://www.lafinancepourtous.com/decryptages/entreprise/gestion-et-comptabilite/besoin-en-fonds-de-roulement-definition-et-interets/"
+      },
+      {
+        "label": "Office québécois de la langue française, Grand dictionnaire terminologique, « besoin en fonds de roulement »",
+        "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8368845/besoin-en-fonds-de-roulement"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "D'où vient le besoin en fonds de roulement d'une entreprise ?",
+        "answer": "Du décalage entre ce qu'elle doit payer pour son exploitation, comme ses stocks, et le moment où ses clients la paient."
+      },
+      {
+        "question": "Quelle est la formule simple du besoin en fonds de roulement ?",
+        "answer": "Stocks plus créances clients, moins dettes fournisseurs (et autres dettes à court terme de l'exploitation)."
+      },
+      {
+        "question": "Que signifie un besoin en fonds de roulement négatif ?",
+        "answer": "Les clients paient avant que l'entreprise ne règle ses fournisseurs : l'exploitation dégage de la trésorerie, comme dans la grande distribution."
+      },
+      {
+        "question": "Quels sont les trois leviers pour réduire un besoin en fonds de roulement ?",
+        "answer": "Faire tourner les stocks plus vite, réduire le crédit accordé aux clients et allonger le crédit obtenu des fournisseurs."
+      }
+    ]
+  },
+  {
+    "slug": "qui-compte-comme-chomeur-les-trois-conditions-de-la-definition-du-bit",
+    "title": "Qui compte comme chômeur ? Les trois conditions de la définition du BIT",
+    "summary": "Le taux de chômage publié par l'Insee et Eurostat repose sur une définition internationale, celle du Bureau international du travail (BIT) : être sans emploi, disponible et en recherche active. Une heure de travail rémunéré suffit à être compté en emploi, et des personnes qui souhaitent travailler restent hors du chômage officiel, dans un « halo ». Chiffres Eurostat désaisonnalisés d'octobre 2026.",
+    "topic": "economie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, un chômeur au sens du BIT a 15 ans ou plus, est sans emploi une semaine donnée, disponible sous deux semaines et a cherché activement un emploi au cours des quatre dernières semaines.",
+      "Il suffit d'avoir travaillé au moins une heure contre rémunération dans la semaine pour être compté en emploi, et non au chômage.",
+      "Selon Eurostat, le taux de chômage était de 8,3 % en France en octobre 2026, contre 6,2 % dans l'Union européenne et 4,1 % en Allemagne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois conditions à remplir en même temps",
+        "text": "Pour l'Insee, un chômeur au sens du Bureau international du travail (BIT) est une personne âgée de 15 ans ou plus qui remplit simultanément trois conditions. Elle est sans emploi durant une semaine donnée. Elle est disponible pour prendre un emploi dans les deux semaines. Elle a cherché activement un emploi au cours des quatre dernières semaines, ou en a trouvé un qui commence dans moins de trois mois. Les démarches actives retenues sont variées : lire des offres d'emploi, se rendre à un salon professionnel, mobiliser son réseau ou demander conseil à France Travail. Eurostat applique la même définition, qu'il présente comme la norme utilisée dans le monde entier, ce qui permet de comparer les pays européens."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une heure de travail suffit pour être en emploi",
+        "text": "La frontière avec l'emploi est très basse. Selon l'Insee, une personne est en emploi au sens du BIT dès qu'elle a effectué au moins une heure de travail rémunéré au cours d'une semaine donnée, que cet emploi soit déclaré ou non. Les personnes absentes de leur poste pour certains motifs, comme les congés payés, la maladie ou la maternité, restent aussi classées en emploi. Le taux de chômage rapporte ensuite le nombre de chômeurs à la population active, c'est-à-dire aux personnes en emploi et aux chômeurs réunis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le halo, ces personnes qui ne sont pas comptées",
+        "text": "Certaines personnes sans emploi souhaitent travailler sans remplir toutes les conditions. L'Insee les regroupe dans le « halo autour du chômage » : celles qui cherchent un emploi mais ne sont pas disponibles sous deux semaines, et celles qui souhaitent travailler sans avoir fait de démarche active le mois précédent. Elles sont classées inactives au sens du BIT, bien que proches du marché du travail. Eurostat publie de son côté des indicateurs de « sous-utilisation » du travail, qui ajoutent notamment les personnes à temps partiel souhaitant travailler davantage, pour compléter le taux de chômage."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le chiffre dit, et ce qu'il ne dit pas",
+        "text": "Mesuré de la même façon partout, le taux de chômage permet des comparaisons : en octobre 2026, selon les données désaisonnalisées d'Eurostat, il atteignait 8,3 % en France, 10,3 % en Espagne, 4,1 % en Allemagne et 6,2 % dans l'Union européenne. Mais il ne décrit qu'une partie de la situation. Un petit emploi de quelques heures sort une personne du chômage, et une personne découragée qui cesse de chercher en sort aussi. C'est pourquoi les statisticiens le lisent avec d'autres indicateurs, comme le halo ou le sous-emploi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du chômeur au sens du BIT",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1129"
+      },
+      {
+        "label": "Insee, définition de l'emploi au sens du BIT",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1159"
+      },
+      {
+        "label": "Insee, définition du halo autour du chômage",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1415"
+      },
+      {
+        "label": "Eurostat, Statistics Explained, statistiques du chômage",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Unemployment_statistics"
+      },
+      {
+        "label": "Eurostat, taux de chômage mensuel (une_rt_m), mise à jour du 2 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "chomage-europe-octobre-2026",
+        "kind": "comparaison",
+        "headline": "Taux de chômage en octobre 2026 : de 4,1 % en Allemagne à 10,3 % en Espagne",
+        "source": {
+          "label": "Eurostat, une_rt_m",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+        },
+        "asOf": "2026-10-31",
+        "note": "Données mensuelles désaisonnalisées, définition du BIT.",
+        "imageQuery": "job center waiting room",
+        "items": [
+          {
+            "value": 8.3,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 4.1,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 10.3,
+            "unit": "%",
+            "label": "Espagne",
+            "scope": "Espagne",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 6.2,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "UE à 27",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-conditions-bit",
+        "kind": "explication",
+        "headline": "Chômeur au sens du BIT : trois conditions à remplir en même temps",
+        "source": {
+          "label": "Insee, définition",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1129"
+        },
+        "asOf": "2024-03-05",
+        "imageQuery": "job advertisements notice board",
+        "steps": [
+          {
+            "label": "Sans emploi",
+            "text": "Ne pas avoir travaillé durant une semaine donnée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Disponible",
+            "text": "Pouvoir prendre un emploi dans les deux semaines.",
+            "nature": "fait"
+          },
+          {
+            "label": "En recherche",
+            "text": "Avoir cherché activement un emploi au cours des quatre dernières semaines, ou en avoir trouvé un qui commence dans moins de trois mois.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les trois conditions pour être chômeur au sens du BIT ?",
+        "answer": "Être sans emploi une semaine donnée, être disponible pour travailler dans les deux semaines, et avoir cherché activement un emploi au cours des quatre dernières semaines (ou en avoir trouvé un qui commence dans moins de trois mois)."
+      },
+      {
+        "question": "Combien d'heures de travail rémunéré suffisent pour être compté en emploi au sens du BIT ?",
+        "answer": "Une seule heure de travail rémunéré au cours d'une semaine donnée suffit à être classé en emploi."
+      },
+      {
+        "question": "Qu'est-ce que le halo autour du chômage ?",
+        "answer": "Ce sont des personnes sans emploi qui souhaitent travailler mais ne remplissent pas toutes les conditions du chômage BIT, par exemple faute d'être disponibles sous deux semaines ; elles sont comptées comme inactives."
+      },
+      {
+        "question": "Comment calcule-t-on le taux de chômage ?",
+        "answer": "On rapporte le nombre de chômeurs à la population active, c'est-à-dire à l'ensemble des personnes en emploi et des chômeurs."
+      }
+    ]
+  },
+  {
+    "slug": "a-quoi-sert-un-fonds-souverain-epargner-amortir-les-chocs-investir",
+    "title": "À quoi sert un fonds souverain ? Épargner, amortir les chocs, investir",
+    "summary": "Un fonds souverain est un fonds d'investissement détenu par l'État, souvent alimenté par des excédents ou des recettes de matières premières, qui place cet argent à l'étranger dans un but financier. Selon les cas, il sert à épargner pour les générations futures, à lisser le budget ou à financer le développement. Les Principes de Santiago de 2008 fixent des règles volontaires de gouvernance et de transparence.",
+    "topic": "finance",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le Forum international des fonds souverains (IFSWF), un fonds souverain appartient à l'administration publique, détient des actifs financiers étrangers et investit dans un objectif financier.",
+      "On distingue notamment les fonds d'épargne à horizon de plusieurs décennies, les fonds de stabilisation qui lissent le budget et les fonds de développement.",
+      "Adoptés à Santiago du Chili en octobre 2008, les 24 Principes de Santiago sont volontaires et portent sur les objectifs, la gouvernance et la gestion des risques."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un investisseur qui appartient à l'État",
+        "text": "Pour l'IFSWF, un fonds souverain répond à trois critères : il appartient à l'administration publique, il investit notamment dans des actifs financiers étrangers et il poursuit des objectifs financiers. Les fonds de pension publics et les réserves de change des banques centrales qui ne sont pas investies n'en font pas partie. Le texte des Principes de Santiago, publié en octobre 2008, cite leurs sources de financement : excédents de la balance des paiements, produit de privatisations, excédents budgétaires ou recettes tirées des exportations de produits de base."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois grands usages",
+        "text": "Les fonds d'épargne, ou fonds intergénérationnels, placent une partie de la richesse tirée des ressources naturelles avec un horizon de plusieurs décennies. Les fonds de stabilisation constituent une réserve dans laquelle l'État puise pour lisser son budget quand les recettes chutent. Les fonds stratégiques ou de développement s'inscrivent dans la politique économique nationale. Beaucoup de fonds combinent plusieurs objectifs ; l'IFSWF note que ces fonds hybrides sont fréquents en Afrique subsaharienne."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple norvégien",
+        "text": "La Norvège gère ses revenus pétroliers au moyen d'un Fonds de pension public mondial et d'une règle budgétaire. Selon le ministère norvégien des Finances, les dépenses financées par les revenus pétroliers et le fonds doivent, dans la durée, correspondre au rendement réel attendu du fonds. Ce rendement attendu a été fixé à 4 % lors de l'introduction de la règle en 2001, puis abaissé à 3 % en 2017. Le gouvernement présente ce cadre comme un moyen de protéger le budget et l'économie des fluctuations des revenus du pétrole et du fonds. Le projet de budget pour 2027 suppose une valeur du fonds de 22 400 milliards de couronnes au début de 2027 et indique que le fonds finance un peu plus d'une couronne sur quatre de dépenses du budget."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des règles volontaires depuis 2008",
+        "text": "Les Principes de Santiago ont été adoptés en octobre 2008 dans la capitale chilienne, par un groupe de 26 pays dotés de fonds souverains. Ils comptent 24 principes répartis en trois domaines : le cadre légal et les objectifs, le cadre institutionnel et la gouvernance, le cadre d'investissement et de gestion du risque. Ils demandent notamment que la finalité du fonds soit clairement définie et rendue publique, et que les décisions d'investissement visent à maximiser les rendements financiers corrigés des risques. L'adhésion à ces principes est volontaire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la gouvernance compte",
+        "text": "Un fonds souverain gère l'argent de tous les citoyens, parfois sur plusieurs générations. Le risque est qu'il serve des objectifs politiques plutôt que financiers, ou qu'il soit puisé trop vite. C'est ce que cherchent à limiter les règles de dépense comme celle de la Norvège et les principes de transparence : préciser à quoi sert le fonds, qui décide, et combien l'État peut en retirer chaque année."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IFSWF, qu'est-ce qu'un fonds souverain",
+        "url": "https://ifswf.org/what-is-a-sovereign-wealth-fund"
+      },
+      {
+        "label": "IFSWF, Principes de Santiago",
+        "url": "https://ifswf.org/santiago-principles"
+      },
+      {
+        "label": "IFSWF, objectifs des Principes de Santiago",
+        "url": "https://www.ifswf.org/santiago-principles-landing/santiago-principles"
+      },
+      {
+        "label": "Groupe de travail international des fonds souverains, Principes de Santiago, octobre 2008",
+        "url": "https://ecgi.global/sites/default/files/codes/documents/iwg_santiago_principles_oct2008_fr.pdf"
+      },
+      {
+        "label": "Ministère norvégien des Finances, communiqué du 16 février 2017",
+        "url": "https://www.regjeringen.no/en/aktuelt/increased-equity-share-in-the-government-pension-fund-global-and-adjustment-to-the-expected-rate-of-return-in-the-fiscal-policy-guidelines/id2539299"
+      },
+      {
+        "label": "Gouvernement norvégien, Meld. St. 1 (2026-2027), politique budgétaire 2027",
+        "url": "https://www.regjeringen.no/en/documents/meld.-st.-1-20262027/id3177186/?ch=3"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les trois critères d'un fonds souverain selon l'IFSWF ?",
+        "answer": "Il appartient à l'administration publique, investit notamment dans des actifs financiers étrangers et poursuit des objectifs financiers."
+      },
+      {
+        "question": "À quoi sert un fonds souverain de stabilisation ?",
+        "answer": "C'est une réserve dans laquelle l'État puise pour lisser son budget quand ses recettes chutent."
+      },
+      {
+        "question": "Quelle règle encadre les dépenses tirées du fonds pétrolier norvégien ?",
+        "answer": "Dans la durée, elles doivent correspondre au rendement réel attendu du fonds, fixé à 3 % depuis 2017 après 4 % à partir de 2001."
+      },
+      {
+        "question": "Que sont les Principes de Santiago ?",
+        "answer": "Un ensemble de 24 principes volontaires adoptés en octobre 2008 au Chili, sur les objectifs, la gouvernance et la gestion des risques des fonds souverains."
+      }
+    ]
+  },
+  {
+    "slug": "le-marquage-ce-ce-que-promet-vraiment-le-logo-appose-sur-un-produit",
+    "title": "Le marquage CE : ce que promet vraiment le logo apposé sur un produit",
+    "summary": "Les lettres CE indiquent que le fabricant déclare son produit conforme aux exigences européennes de sécurité, de santé et d'environnement qui s'y appliquent. Ce n'est ni un label de qualité, ni une indication d'origine, ni une approbation de l'Union. Selon le produit, le fabricant évalue lui-même la conformité ou fait appel à un organisme notifié.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le marquage CE n'est pas une marque de certification ni une indication de l'origine géographique du produit, rappelle la Direction générale des entreprises.",
+      "Il est obligatoire pour les seuls produits couverts par des textes européens qui le prévoient, comme les jouets, les machines ou le matériel électrique, et interdit pour les autres.",
+      "Le fabricant constitue un dossier technique et signe une déclaration de conformité ; un organisme notifié intervient pour certains produits plus risqués."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une déclaration du fabricant, pas un label",
+        "text": "Les lettres CE apparaissent sur de nombreux produits vendus dans l'Espace économique européen. Selon la Direction générale des entreprises, elles signifient que le produit a été évalué pour répondre aux exigences européennes en matière de sécurité, de santé et de protection de l'environnement. Le marquage CE n'est pas une marque de certification ni une indication de l'origine géographique du produit. Un dépliant de la Commission européenne destiné aux consommateurs précise qu'il ne s'agit pas d'un label accordé par l'Union ou par un État membre, et qu'il ne signifie pas que la sécurité du produit a été approuvée par l'Union européenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Seulement pour certains produits",
+        "text": "Le marquage est obligatoire pour les produits couverts par un ou plusieurs textes européens, directives ou règlements, qui le prévoient explicitement, et il est interdit pour les autres. La liste indicative publiée par l'administration française comprend notamment les jouets, les machines, le matériel électrique basse tension, les équipements radioélectriques, les ascenseurs, les équipements de protection individuelle, les appareils à gaz et les dispositifs médicaux. Quand un produit relève de plusieurs textes, un seul marquage atteste la conformité à tous."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dossier technique, déclaration et organismes notifiés",
+        "text": "C'est le fabricant, où qu'il soit dans le monde, ou son mandataire établi dans l'Espace économique européen, qui évalue la conformité et rédige une déclaration de conformité. Il constitue un dossier technique, qui n'accompagne pas le produit mais peut être exigé par les autorités de surveillance du marché. Huit types de procédures d'évaluation, appelées modules, existent selon les produits. Pour certains produits à risque plus élevé, comme des machines dangereuses, l'intervention d'un organisme notifié, un organisme de contrôle tiers, est nécessaire ; son numéro figure alors à côté du marquage. La brochure de la Commission ajoute que l'application des normes harmonisées, non obligatoires, donne une présomption de conformité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Contrôles et sanctions",
+        "text": "Les produits marqués CE peuvent être inspectés par les autorités de surveillance du marché, chez les fabricants, les importateurs et les distributeurs. Elles peuvent ordonner le rappel ou le retrait de produits dangereux, leur destruction, ou imposer des amendes. En France, l'absence de marquage ou un faux marquage peut entraîner des poursuites administratives et pénales. Apposer le marquage CE sur un produit qui n'y est pas soumis constitue aussi une infraction."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un système fondé sur la responsabilité",
+        "text": "Le marquage CE repose d'abord sur l'engagement du fabricant plutôt que sur un contrôle préalable systématique. Ce choix permet aux produits de circuler dans tout l'Espace économique européen avec un seul jeu de règles, mais il fait peser beaucoup sur la surveillance du marché, qui vérifie après coup. Pour le consommateur, les deux lettres indiquent un engagement de conformité, pas une garantie de qualité."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Direction générale des entreprises, le marquage CE",
+        "url": "https://www.entreprises.gouv.fr/fr/echanges-commerciaux-et-reglementation/libre-circulation-des-produits/marquage"
+      },
+      {
+        "label": "Commission européenne, brochure sur le marquage CE (diffusée par les douanes luxembourgeoises)",
+        "url": "https://douanes.public.lu/dam-assets/publications/brochures/ce-brochure-fr.pdf"
+      },
+      {
+        "label": "Commission européenne, dépliant consommateurs sur le marquage CE",
+        "url": "https://douanes.public.lu/dam-assets/publications/depliants/ce-leaflet-consumers-fr.pdf"
+      },
+      {
+        "label": "Commission européenne et AELE, communiqué IP/10/733 du 6 octobre 2010",
+        "url": "https://www.efta.int/sites/default/files/media/documents/eea/eea-news/CE%20Marking%20press%20release%20FR.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Le marquage CE indique-t-il qu'un produit a été fabriqué en Europe ?",
+        "answer": "Non. Le marquage CE n'indique pas l'origine géographique du produit ; il signale sa conformité aux exigences européennes applicables."
+      },
+      {
+        "question": "Qui appose le marquage CE sur un produit ?",
+        "answer": "Le fabricant, où qu'il soit dans le monde, ou son mandataire établi dans l'Espace économique européen, après avoir évalué la conformité du produit."
+      },
+      {
+        "question": "Qu'est-ce qu'un organisme notifié dans le marquage CE ?",
+        "answer": "Un organisme de contrôle tiers qui évalue la conformité de certains produits plus risqués ; son numéro figure alors à côté du marquage."
+      },
+      {
+        "question": "Tous les produits vendus en Europe doivent-ils porter le marquage CE ?",
+        "answer": "Non. Il est obligatoire seulement pour les produits couverts par des textes européens qui le prévoient, et interdit pour les autres."
+      }
+    ]
+  },
+  {
+    "slug": "a-quoi-sert-une-reserve-strategique-de-metaux-l-exemple-du-stock-americain",
+    "title": "À quoi sert une réserve stratégique de métaux ? L'exemple du stock américain",
+    "summary": "Une réserve stratégique de métaux est un stock public constitué pour ne pas manquer de matériaux essentiels en cas de crise ou de rupture d'approvisionnement. Le stock de défense américain, créé en 1939, montre l'intérêt d'une telle assurance mais aussi ses limites : coût, choix des métaux, données manquantes. Chiffres tirés du rapport du GAO de septembre 2024.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le stock de défense nationale des États-Unis, fondé sur une loi de 1939, doit éviter les pénuries pour la production militaire et les secteurs civils essentiels en cas d'urgence.",
+      "Il contient des métaux de base comme le zinc, le cobalt et le chrome, et des métaux précieux comme le platine, le palladium et l'iridium.",
+      "Selon le GAO, le Pentagone estimait en 2023 qu'il faudrait 18,5 milliards de dollars pour combler toutes les pénuries identifiées, alors que le Congrès a voté 218,5 millions de dollars entre 2019 et 2023."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une assurance contre la rupture",
+        "text": "Une réserve stratégique consiste à acheter et stocker à l'avance des matériaux dont l'économie ou la défense ne peuvent se passer. Aux États-Unis, le stock de défense nationale doit, selon la Cour des comptes américaine (GAO), prémunir contre les pénuries pour la production militaire et pour les secteurs civils essentiels. L'agence qui le gère, la DLA, lui assigne pour mission de réduire la dépendance envers des sources étrangères ou des fournisseurs uniques. Une juriste de l'agence le résumait en 2017 : « C'est une police d'assurance, en gros. »"
+      },
+      {
+        "kind": "fait",
+        "heading": "Né à la veille de la Seconde Guerre mondiale",
+        "text": "Le Congrès a adopté en 1939 la loi qui a créé ce stock, dont le nom actuel, Strategic and Critical Materials Stock Piling Act, date d'un amendement de 1946. Selon un article de la DLA publié en 2017, la réserve a atteint dans les années 1950 et 1960 plus de 3 milliards de dollars de matières premières. Dans les années 1990, elle a commencé à vendre activement des stocks hérités jugés inutiles. Depuis 1988, le secrétaire à la Défense est désigné gestionnaire du stock, dont la DLA assure la gestion courante. Elle détient aujourd'hui aussi bien du zinc, du cobalt ou du chrome que du platine, du palladium ou de l'iridium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'en dit le GAO",
+        "text": "Dans un rapport de septembre 2024, le GAO relève que le Congrès a voté 218,5 millions de dollars pour le stock entre les exercices 2019 et 2023, tandis que le ministère de la Défense estime à 18,5 milliards de dollars le coût pour combler toutes les pénuries identifiées pour l'exercice 2023. Le nombre de matériaux en pénurie est passé de 37 à 99, et plus de 90 % de ceux identifiés en 2023 n'avaient aucun ou un seul fournisseur national. Le ministère n'avait pas les données nécessaires pour modéliser 115 des 263 matériaux qu'il voulait étudier. Le GAO note aussi que les critères pour libérer les matériaux stockés au profit de l'industrie de défense n'étaient pas encore finalisés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que coûte la sécurité",
+        "text": "Une réserve stratégique pose trois questions : quels métaux stocker, en quelle quantité, et quand les libérer. Constituer le stock coûte cher, et les ventes de surplus ne couvrent plus, selon le GAO, que les frais administratifs. L'exemple américain montre qu'un stock ne vaut que par la qualité des prévisions de besoins qui le guident : sans données sur la consommation future, l'assurance risque d'être mal calibrée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense Logistics Agency, Strategic Materials, présentation",
+        "url": "https://www.dla.mil/Strategic-Materials/About/"
+      },
+      {
+        "label": "Defense Logistics Agency, More than just piles of rocks, 1er avril 2017",
+        "url": "https://www.dla.mil/About-DLA/News/Energy/Article/1155610/more-than-just-piles-of-rocks/"
+      },
+      {
+        "label": "GAO, National Defense Stockpile, GAO-24-106959, septembre 2024",
+        "url": "https://gao.gov/assets/gao-24-106959.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "besoin-vs-credits",
+        "kind": "comparaison",
+        "headline": "Stock américain : 18,5 milliards de besoins estimés, 218,5 millions votés",
+        "source": {
+          "label": "GAO-24-106959",
+          "url": "https://gao.gov/assets/gao-24-106959.pdf"
+        },
+        "asOf": "2024-09-10",
+        "imageQuery": "warehouse metal ingots",
+        "items": [
+          {
+            "value": 18.5,
+            "unit": "milliards de dollars",
+            "label": "Besoin estimé pour combler les pénuries",
+            "scope": "États-Unis, ministère de la Défense",
+            "period": "exercice 2023"
+          },
+          {
+            "value": 218.5,
+            "unit": "millions de dollars",
+            "label": "Crédits votés par le Congrès",
+            "scope": "États-Unis",
+            "period": "exercices 2019 à 2023"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "donnees-manquantes",
+        "kind": "stat",
+        "headline": "Le Pentagone manquait de données pour 115 des 263 matériaux à évaluer",
+        "source": {
+          "label": "GAO-24-106959",
+          "url": "https://gao.gov/assets/gao-24-106959.pdf"
+        },
+        "asOf": "2024-09-10",
+        "imageQuery": "industrial storage depot",
+        "measure": {
+          "value": 115,
+          "unit": "matériaux",
+          "label": "Matériaux sans données suffisantes",
+          "scope": "sur 263 à modéliser",
+          "period": "exercice 2023"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert une réserve stratégique de métaux ?",
+        "answer": "À disposer de matériaux essentiels en cas d'urgence ou de rupture d'approvisionnement, comme une assurance, et à réduire la dépendance envers des fournisseurs étrangers ou uniques."
+      },
+      {
+        "question": "Quand le stock de défense nationale américain a-t-il été créé ?",
+        "answer": "Par une loi adoptée par le Congrès en 1939, juste avant la Seconde Guerre mondiale."
+      },
+      {
+        "question": "Quels métaux contient le stock stratégique américain ?",
+        "answer": "Des métaux de base comme le zinc, le cobalt et le chrome, et des métaux précieux comme le platine, le palladium et l'iridium."
+      },
+      {
+        "question": "Quel écart le GAO relève-t-il entre les besoins et le financement du stock américain ?",
+        "answer": "Le Pentagone estime à 18,5 milliards de dollars le coût pour combler les pénuries de 2023, alors que le Congrès a voté 218,5 millions entre 2019 et 2023."
+      }
+    ]
+  },
+  {
     "slug": "otan-les-ministres-des-affaires-etrangeres-veulent-preparer-l-ukraine-a-l-hiver",
     "title": "OTAN : les ministres des Affaires étrangères veulent préparer l'Ukraine à l'hiver",
     "summary": "Le 2 décembre 2026, les ministres des Affaires étrangères des pays de l'OTAN se sont réunis à Bruxelles. Le ministre ukrainien Andriï Sybiha a présenté les besoins urgents de son pays lors d'un Conseil OTAN-Ukraine. Le secrétaire général Mark Rutte a appelé à davantage de soutien pour que l'Ukraine soit prête pour l'hiver, et affirmé que tous les Alliés jugent la Russie comme une menace de long terme. L'OTAN n'a annoncé ni décision chiffrée ni nouveau montant d'aide.",

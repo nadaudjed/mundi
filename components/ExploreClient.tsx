@@ -9,7 +9,7 @@ import { getTopic, topics } from "@/lib/topics";
 import type { TopicSlug } from "@/lib/types";
 import type { FeedPublication } from "@/lib/verified";
 import { Icon } from "./Icon";
-import { consumeSearchFocus } from "./SearchShortcut";
+import { consumeSearchFocus, focusSearchField } from "./SearchShortcut";
 import { PublicationTile } from "./PublicationTile";
 import { DossierTile } from "./dossier/DossierTile";
 
@@ -39,20 +39,44 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
   const [topic, setTopic] = useState<TopicSlug | null>(getTopic(params.get("sujet") ?? "")?.slug ?? null);
   const [genre, setGenre] = useState(() => genreOf(params.get("genre")));
   const input = useRef<HTMLInputElement>(null);
+  const resultsRef = useRef<HTMLElement>(null);
+  const urlOfParams = params.size ? "/explorer/?" + params.toString() : "/explorer/";
+  /** Dernière adresse écrite par cette page : tout autre changement vient de l'historique (retour, lien). */
+  const written = useRef(urlOfParams);
+  const [announce, setAnnounce] = useState("");
 
-  // Adresse partageable (recherche, espace, rubrique), sans naviguer à chaque frappe.
+  const hrefOf = (q: string, g: Genre, t: TopicSlug | null) => {
+    const next = new URLSearchParams();
+    if (q.trim()) next.set("q", q.trim());
+    if (g !== GENRES[0]) next.set("genre", g.param);
+    if (t) next.set("sujet", t);
+    return next.size ? "/explorer/?" + next.toString() : "/explorer/";
+  };
+  const writeUrl = (href: string) => {
+    if (href === urlOfParams) return;
+    written.current = href;
+    router.replace(href, { scroll: false });
+  };
+
+  // URL → page (#146) : un retour navigateur ou un lien filtré ouvert depuis la page met à jour
+  // la recherche et les filtres au lieu d'être aussitôt écrasé par l'état précédent.
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      const next = new URLSearchParams();
-      if (query.trim()) next.set("q", query.trim());
-      if (genre !== GENRES[0]) next.set("genre", genre.param);
-      if (topic) next.set("sujet", topic);
-      const href = next.size ? "/explorer/?" + next.toString() : "/explorer/";
-      const current = params.size ? "/explorer/?" + params.toString() : "/explorer/";
-      if (href !== current) router.replace(href, { scroll: false });
-    }, 350);
+    if (urlOfParams === written.current) return;
+    written.current = urlOfParams;
+    setQuery(params.get("q") ?? "");
+    setTopic(getTopic(params.get("sujet") ?? "")?.slug ?? null);
+    setGenre(genreOf(params.get("genre")));
+  }, [urlOfParams, params]);
+
+  // Page → URL : adresse partageable (recherche, format, rubrique), sans naviguer à chaque frappe.
+  useEffect(() => {
+    const href = hrefOf(query, genre, topic);
+    if (href === written.current) return;
+    const timer = window.setTimeout(() => writeUrl(href), 350);
     return () => window.clearTimeout(timer);
-  }, [query, topic, genre, params, router]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [query, topic, genre]);
+
 
   /** Résultats de la recherche, par espace (avant le filtre de rubrique). */
   const found = useMemo(() => {
@@ -81,32 +105,55 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
 
   const searching = query.trim().length > 0;
   const total = countOf(ALL);
+  /** Total affiché : après TOUS les filtres (format, rubrique, recherche), dossiers compris (#146). */
+  const shown = genre === DOSSIERS ? dossierResults.length : results.length + (genre === ALL ? dossierResults.length : 0);
+  /** Entrée ou « Rechercher » : adresse à jour tout de suite, clavier refermé, résultats à l'écran. */
+  function submit(e: React.FormEvent) {
+    e.preventDefault();
+    writeUrl(hrefOf(query, genre, topic));
+    input.current?.blur();
+    setAnnounce(`${shown} ${plural(shown, "résultat")}${query.trim() ? ` pour « ${query.trim()} »` : ""}`);
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    resultsRef.current?.scrollIntoView({ block: "start", behavior: reduce ? "auto" : "smooth" });
+  }
   /** Un format n'apparaît que s'il contient au moins un contenu. */
   const genres = GENRES.filter((g) => g === ALL || g === genre || (g === DOSSIERS ? dossiers.length > 0 : publications.some((p) => publicationKind(p) === g.kind)));
   const filtered = searching || genre !== ALL || topic !== null;
   const selectedTopic = topic ? getTopic(topic) : null;
   const [lead, ...others] = results;
   useEffect(() => {
-    if (consumeSearchFocus()) input.current?.focus();
+    if (consumeSearchFocus()) focusSearchField();
   }, []);
+  /** Changer de format garde la rubrique choisie si ce format en contient (pas de remise à zéro implicite). */
+  function chooseGenre(g: Genre) {
+    setGenre(g);
+    if (!topic) return;
+    const pool: { topic: string }[] = g === ALL ? [...publications, ...dossiers] : g === DOSSIERS ? dossiers : publications.filter((p) => publicationKind(p) === g.kind);
+    if (!pool.some((p) => p.topic === topic)) setTopic(null);
+  }
   function clearFilters() { setQuery(""); setTopic(null); setGenre(ALL); }
 
   return (
     <div className="mt-8">
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="relative">
+      <form role="search" onSubmit={submit} action="/explorer/" className="search-box relative flex items-center gap-2" data-search-box>
         <label htmlFor="search" className="sr-only">Rechercher une actualité, un récit, un concept ou un dossier</label>
         <Icon name="search" className="pointer-events-none absolute left-0 top-1/2 size-5 -translate-y-1/2 text-muted" />
-        <input id="search" ref={input} type="search" value={query} onChange={(e) => setQuery(e.target.value)}
-          placeholder="Matières critiques, inflation, énergie…" autoComplete="off" aria-keyshortcuts="/ Control+K Meta+K"
-          className="h-14 w-full border-0 border-b-2 border-ink bg-transparent pl-8 pr-12 font-display text-xl text-ink placeholder:text-muted focus:border-accent focus:outline-none" />
-        {query && (
-          <button type="button" onClick={() => setQuery("")} aria-label="Effacer la recherche"
-            className="absolute right-0 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-sm text-muted hover:text-ink">
-            <Icon name="close" className="size-4" />
-          </button>
-        )}
+        <span className="relative min-w-0 flex-1">
+          <input id="search" name="q" ref={input} type="search" value={query} onChange={(e) => setQuery(e.target.value)}
+            placeholder="Matières critiques, inflation, énergie…" autoComplete="off" enterKeyHint="search" aria-keyshortcuts="/ Control+K Meta+K"
+            className="h-14 w-full border-0 border-b-2 border-ink bg-transparent pl-8 pr-11 font-display text-xl text-ink placeholder:text-muted focus:border-accent focus:outline-none [&::-webkit-search-cancel-button]:hidden" />
+          {query && (
+            <button type="button" onClick={() => { setQuery(""); input.current?.focus(); }} aria-label="Effacer la recherche"
+              data-testid="explore-clear-query"
+              className="absolute right-0 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-sm text-muted hover:text-ink">
+              <Icon name="close" className="size-4" />
+            </button>
+          )}
+        </span>
+        <button type="submit" className="btn btn-primary h-11 shrink-0 px-4" data-testid="explore-submit">Rechercher</button>
       </form>
-      <p className="mt-2 text-meta text-muted" aria-live="polite" data-testid="explore-count">
+      <p className="sr-only" aria-live="polite" data-testid="explore-announce">{announce}</p>
+      <p className="mt-2 text-meta text-muted" data-testid="explore-count">
         <span className="font-mono">{total}</span> {searching ? plural(total, "résultat") : plural(total, "contenu")}
         {genres.filter((g) => g !== ALL).map((g) => (
           <span key={g.kind}>
@@ -121,7 +168,7 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
         {genres.map((g) => {
           const selected = g === genre;
           return (
-            <button key={g.kind} type="button" aria-pressed={selected} onClick={() => { setGenre(g); setTopic(null); }}
+            <button key={g.kind} type="button" aria-pressed={selected} onClick={() => chooseGenre(g)}
               data-testid={`genre-${g.param}`}
               className={"-mb-px min-h-11 shrink-0 border-b-[3px] pb-3 pt-1 text-left transition-colors " + (selected ? "border-accent" : "border-transparent hover:border-rule")}>
               <span className={"flex items-baseline gap-2 whitespace-nowrap font-display text-xl font-semibold leading-tight md:text-2xl " + (selected ? "text-ink" : "text-muted")}>
@@ -155,14 +202,14 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
         </section>
       )}
 
-      <section aria-labelledby="publications" className="mt-8">
+      <section ref={resultsRef} aria-labelledby="publications" className="mt-8 scroll-mt-24">
         <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-rule pb-2">
           <h2 id="publications" className="font-display text-intertitre font-semibold text-ink">
             {searching ? (genre === ALL ? "Résultats de votre recherche" : `${genre.name} correspondant à votre recherche`) : selectedTopic ? `${genre === ALL ? "Publications" : genre.name} · ${selectedTopic.name}` : genre.heading}
           </h2>
           <span className="flex items-baseline gap-3">
             <span key={`${genre.param}:${topic ?? ""}:${results.length}`} className="motion-pop font-mono text-meta text-muted" data-testid="explore-results-count">
-              {genre === DOSSIERS ? `${dossierResults.length} ${plural(dossierResults.length, "dossier")}` : `${results.length} ${plural(results.length, "article")}`}
+              {genre === DOSSIERS ? `${shown} ${plural(shown, "dossier")}` : genre === ALL && dossierResults.length ? `${shown} ${plural(shown, "résultat")}` : `${shown} ${plural(shown, "article")}`}
             </span>
             {filtered && (
               <button type="button" onClick={clearFilters} className="min-h-11 text-sm font-semibold text-accent underline-offset-4 hover:underline" data-testid="explore-clear">
@@ -186,21 +233,27 @@ export function ExploreClient({ publications, dossiers = [] }: { publications: F
               </div>
             )}
           </div>
-        ) : total === 0 ? (
-          <div role="status" className="mt-6">
-            <p className="font-display text-xl font-semibold text-ink">Aucun résultat trouvé</p>
-            <p className="mt-1 text-sm text-muted">Essayez une autre recherche ou une autre rubrique.</p>
-            <button type="button" onClick={clearFilters} className="btn btn-secondary mt-4">Tout afficher</button>
+        ) : genre === ALL && dossierResults.length > 0 ? null : (
+          <div role="status" className="mt-6" data-testid="explore-empty">
+            <p className="font-display text-xl font-semibold text-ink">Aucun résultat{searching ? ` pour « ${query.trim()} »` : ""}</p>
+            <p className="mt-1 text-sm text-muted">
+              {total === 0 ? "Essayez un autre mot, ou un mot plus court." : `Rien ${genre === ALL ? "" : "dans les " + genre.name.toLowerCase() + " "}${selectedTopic ? "en " + selectedTopic.name + " " : ""}pour ces filtres. Élargissez la recherche :`}
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {topic && (
+                <button type="button" onClick={() => setTopic(null)} className="btn btn-secondary" data-testid="explore-widen-topic">Toutes les rubriques</button>
+              )}
+              {genre !== ALL && total > 0 && (
+                <button type="button" onClick={() => chooseGenre(ALL)} className="btn btn-secondary" data-testid="explore-widen-genre">Tous les formats</button>
+              )}
+              {searching && (
+                <button type="button" onClick={() => setQuery("")} className="btn btn-secondary">Effacer la recherche</button>
+              )}
+              {(topic || genre !== ALL || searching) && (
+                <button type="button" onClick={clearFilters} className="btn btn-secondary">Tout afficher</button>
+              )}
+            </div>
           </div>
-        ) : (
-          <p className="mt-5 text-sm leading-relaxed text-muted">
-            Rien dans {genre === ALL ? "cette rubrique" : "les " + genre.name.toLowerCase()} pour ces filtres.{" "}
-            {genres.filter((g) => g !== genre && g !== ALL && countOf(g) > 0).map((g) => (
-              <button key={g.kind} type="button" onClick={() => setGenre(g)} className="mr-3 font-semibold text-accent underline-offset-4 hover:underline">
-                Voir les {countOf(g)} {g.name.toLowerCase()}
-              </button>
-            ))}
-          </p>
         )}
       </section>
     </div>

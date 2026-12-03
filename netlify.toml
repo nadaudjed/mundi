@@ -21,6 +21,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/actualites/societe-generale-lance-un-nouveau-rachat-d-actions-exceptionnel-de-1-25-milliard/*"
+  to = "/actualites/societe-generale-lance-un-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/actualites/societe-generale-lance-un-nouveau-rachat-d-actions-exceptionnel-de-1-25-milliard"
+  to = "/actualites/societe-generale-lance-un-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros/"
+  status = 301
+  force = true
+
 # Les récits de démonstration ont été retirés : leurs anciennes adresses mènent à Explorer.
 [[redirects]]
   from = "/recit/*"

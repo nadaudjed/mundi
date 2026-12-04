@@ -1,5 +1,867 @@
 [
   {
+    "slug": "double-authentification-pourquoi-un-mot-de-passe-seul-ne-suffit-plus",
+    "title": "Double authentification : pourquoi un mot de passe seul ne suffit plus",
+    "summary": "L'authentification à plusieurs facteurs ajoute au mot de passe une seconde preuve d'identité, un code, un objet ou une empreinte, pour qu'un mot de passe volé ne suffise pas à entrer dans un compte. Explication fondée sur les pages de la CNIL, dont sa recommandation adoptée en mars 2025, et sur celle de l'agence américaine de cybersécurité CISA.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'authentification multifacteur, aussi appelée 2FA ou MFA, renforce l'accès à un compte en ajoutant un ou plusieurs facteurs au mot de passe, explique la CNIL.",
+      "Les facteurs relèvent de trois familles : ce que l'on sait (mot de passe, code PIN), ce que l'on possède (téléphone, jeton USB) et ce que l'on est (empreinte, visage).",
+      "Toutes les méthodes ne se valent pas : la CNIL cite l'interception des SMS et l'hameçonnage en temps réel ; pour la CISA, seule FIDO/WebAuthn résiste largement à l'hameçonnage."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une seconde preuve d'identité",
+        "text": "La CNIL définit l'authentification multifacteur, également appelée 2FA ou MFA, comme le renforcement de l'accès à un compte par l'ajout d'un ou de plusieurs facteurs d'authentification au mot de passe. Son intérêt est simple : si un pirate obtient l'identifiant et le mot de passe d'un utilisateur, il ne pourra pas accéder au compte sans le second facteur. L'agence américaine de cybersécurité CISA la décrit comme une approche par couches de la protection des comptes en ligne et indique que les utilisateurs qui l'activent ont nettement moins de risques d'être piratés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Savoir, posséder, être",
+        "text": "La CISA classe les facteurs en trois familles. Ce que l'on sait, comme un code PIN ou un mot de passe. Ce que l'on possède, comme une application d'authentification ou une confirmation reçue sur son téléphone. Ce que l'on est, comme une empreinte digitale ou une reconnaissance du visage. La CNIL donne comme exemples de facteurs de possession un code reçu par SMS ou par courriel, en principe valable quelques minutes, un code produit par une application de validation installée sur un appareil, un jeton USB ou une carte à puce."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des failles qui demeurent",
+        "text": "La CNIL prévient que ce mécanisme reste vulnérable à certaines attaques sophistiquées, comme l'hameçonnage en temps réel, l'interception des SMS contenant les codes ou le détournement de la carte SIM, dit SIM swapping. Perdre son second facteur, ou le voir tomber en panne, peut aussi bloquer temporairement l'accès au compte. La CISA souligne que toutes les méthodes n'offrent pas le même niveau de protection et que la seule authentification résistante à l'hameçonnage largement disponible est FIDO/WebAuthn."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que demande la CNIL aux organismes",
+        "text": "La CNIL a adopté le 20 mars 2025 une recommandation sur l'authentification multifacteur, publiée le 1er avril 2025. Elle s'adresse aux organismes qui la mettent en place : quand elle est opportune, comment respecter le RGPD, et comment choisir entre facteurs de connaissance, de possession et d'inhérence. Elle signale des points d'attention sur l'usage de données biométriques, l'envoi de codes par SMS et l'utilisation de l'équipement personnel des salariés comme facteur de possession."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un compromis entre sécurité et confort",
+        "text": "Ajouter un facteur rend un compte plus difficile à prendre, sans le rendre imprenable. Le choix du facteur compte autant que son activation : un code par SMS protège mieux qu'un mot de passe seul, mais moins qu'une méthode conçue pour résister à l'hameçonnage. Prévoir un moyen de secours avant de perdre son téléphone évite de se retrouver soi-même bloqué."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNIL, « Sécurité : utilisez l'authentification multifacteur pour vos comptes en ligne », 1er décembre 2021",
+        "url": "https://www.cnil.fr/fr/securite-utilisez-lauthentification-multifacteur-pour-vos-comptes-en-ligne"
+      },
+      {
+        "label": "CNIL, « Authentification multifacteur : les recommandations de la CNIL pour mieux protéger les données », 1er avril 2025",
+        "url": "https://www.cnil.fr/fr/recommandation-mfa"
+      },
+      {
+        "label": "CISA, agence américaine de cybersécurité, « More than a Password »",
+        "url": "https://www.cisa.gov/MFA"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que signifie l'authentification multifacteur (MFA ou 2FA) ?",
+        "answer": "Ajouter au mot de passe un ou plusieurs autres facteurs d'authentification pour accéder à un compte."
+      },
+      {
+        "question": "Quelles sont les trois familles de facteurs d'authentification ?",
+        "answer": "Ce que l'on sait (mot de passe, code PIN), ce que l'on possède (téléphone, jeton) et ce que l'on est (empreinte, visage)."
+      },
+      {
+        "question": "Quelles attaques peuvent contourner une double authentification par SMS ?",
+        "answer": "L'hameçonnage en temps réel, l'interception des SMS contenant les codes et le détournement de carte SIM (SIM swapping)."
+      },
+      {
+        "question": "Quelle méthode la CISA juge-t-elle résistante à l'hameçonnage ?",
+        "answer": "FIDO/WebAuthn, la seule authentification de ce type largement disponible selon l'agence américaine."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-une-scop-l-entreprise-dont-les-salaries-sont-les-associes",
+    "title": "Qu'est-ce qu'une Scop, l'entreprise dont les salariés sont les associés ?",
+    "summary": "Une Scop est une société commerciale classique par sa forme, SARL, SAS ou SA, mais dont les salariés détiennent la majorité du capital et des voix, selon le principe « une personne, une voix ». Ses bénéfices sont partagés entre l'entreprise, les salariés et les associés selon des règles fixées par la loi. Explication fondée sur les fiches de Service-public.fr (vérifiée le 1er septembre 2026) et de Bpifrance Création.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans une Scop, les salariés associés détiennent au moins 51 % du capital et 65 % des droits de vote ; la société prend la forme d'une SARL, d'une SAS ou d'une SA.",
+      "Chaque salarié associé dispose d'une voix, quels que soient son statut, son ancienneté et le capital qu'il a investi.",
+      "Les bénéfices se partagent en trois parts : une réserve pour l'entreprise, une part travail d'au moins 25 % pour les salariés et, si les statuts le prévoient, des intérêts aux associés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une entreprise détenue par ceux qui y travaillent",
+        "text": "Service-public.fr définit la Scop comme une société dont les salariés sont les associés majoritaires. Bpifrance Création la présente comme une entreprise qui appartient à ses salariés et qui est contrôlée par eux. Elle n'est pas une forme juridique à part : elle prend la forme d'une SARL, d'une SAS ou d'une SA. Son cadre est fixé par la loi du 19 juillet 1978 portant statut des Scop et par la loi du 10 septembre 1947 portant statut de la coopération."
+      },
+      {
+        "kind": "fait",
+        "heading": "Capital, voix et investisseurs extérieurs",
+        "text": "Les salariés associés détiennent au moins 51 % du capital et 65 % des droits de vote. Selon Bpifrance Création, aucun associé ne peut détenir plus de la moitié du capital, et des associés extérieurs peuvent entrer au capital dans la limite de 49 % du capital et de 35 % des droits de vote. Le vote suit la règle « une personne = une voix » : chaque salarié associé dispose d'une voix, quels que soient son statut, son ancienneté et le montant du capital investi, précise Service-public.fr."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des dirigeants élus et révocables",
+        "text": "Les dirigeants sont nommés par l'assemblée des associés. Selon Service-public.fr, leur mandat est de 4 ans pour un gérant de SARL ou un dirigeant de SAS et de 6 ans dans une SA, renouvelable, et ils sont révocables à tout moment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un partage des bénéfices encadré",
+        "text": "Le bénéfice est réparti en trois parts. La part entreprise alimente les réserves, dont la réserve légale et un fonds de développement. La part travail, versée aux salariés, représente au moins 25 % des bénéfices. La part associés, sous forme d'intérêts aux parts sociales, n'est versée que si les statuts le prévoient et ne peut dépasser les deux autres parts. Selon Bpifrance Création, les Scop sont exonérées de contribution économique territoriale et, sous conditions, d'impôt sur les sociétés pour les sommes versées aux salariés au titre de la participation ou mises en réserve."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que change le modèle",
+        "text": "La Scop dissocie le pouvoir de l'argent investi : un salarié qui détient peu de parts pèse autant dans les votes qu'un associé qui en détient beaucoup. En contrepartie, une partie importante des bénéfices est laissée dans l'entreprise, ce qui renforce ses fonds propres mais limite la rémunération du capital. Ce modèle peut attirer moins facilement des investisseurs extérieurs, dont le poids est plafonné."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Service-public.fr, « Société coopérative de production (Scop) : ce qu'il faut savoir », vérifié le 1er septembre 2026",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31328"
+      },
+      {
+        "label": "Bpifrance Création, « Scop - Société coopérative et participative », mai 2025",
+        "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-less/scop-societe-cooperative-participative"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle part du capital et des droits de vote les salariés détiennent-ils au minimum dans une Scop ?",
+        "answer": "Au moins 51 % du capital et 65 % des droits de vote."
+      },
+      {
+        "question": "Sur quelle règle repose le vote dans une Scop ?",
+        "answer": "« Une personne, une voix » : chaque salarié associé a une voix, quel que soit le capital qu'il a investi."
+      },
+      {
+        "question": "Quelles formes juridiques une Scop peut-elle prendre ?",
+        "answer": "Celle d'une SARL, d'une SAS ou d'une SA."
+      },
+      {
+        "question": "Quelle part minimale des bénéfices revient aux salariés dans une Scop ?",
+        "answer": "La part travail, qui représente au moins 25 % des bénéfices."
+      }
+    ]
+  },
+  {
+    "slug": "la-grande-muraille-verte-ce-que-vise-le-chantier-de-restauration-des-terres-du",
+    "title": "La Grande Muraille verte : ce que vise le chantier de restauration des terres du Sahel",
+    "summary": "Lancée en 2007 par l'Union africaine, la Grande Muraille verte veut restaurer 100 millions d'hectares de terres dégradées d'ici à 2030, sur 8 000 km à travers l'Afrique. Le bilan d'étape publié en 2020 montrait un projet loin de ses objectifs et un financement jugé insuffisant. Explication fondée sur la Convention des Nations unies sur la lutte contre la désertification (CNULCD) et sur la FAO ; les chiffres d'avancement datent du rapport de 2020.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lancée en 2007 par l'Union africaine, la Grande Muraille verte s'étend sur 8 000 km et vise d'ici à 2030 100 millions d'hectares restaurés, 250 millions de tonnes de carbone stockées et 10 millions d'emplois verts.",
+      "Le rapport d'étape de 2020 comptait environ 4 millions d'hectares restaurés dans les zones d'intervention strictes, soit 4 % de l'objectif, et près de 17,8 millions en incluant une zone plus large.",
+      "Pour la FAO, atteindre l'objectif supposerait de restaurer 8,2 millions d'hectares par an, avec environ 4,3 milliards de dollars de financement annuel."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un projet panafricain lancé en 2007",
+        "text": "La Grande Muraille verte a été lancée en 2007 par l'Union africaine, rappelle la Convention des Nations unies sur la lutte contre la désertification (CNULCD). Elle est pilotée par la Commission de l'Union africaine et par l'Agence panafricaine de la Grande Muraille verte, et s'étend sur 8 000 km à travers le continent. La FAO décrit un corridor de restauration écologique traversant au départ onze pays autour du Sahel : Burkina Faso, Djibouti, Érythrée, Éthiopie, Mali, Mauritanie, Niger, Nigeria, Sénégal, Soudan et Tchad. La CNULCD indique aujourd'hui que l'initiative est mise en œuvre dans 22 pays africains."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois objectifs pour 2030",
+        "text": "D'ici à 2030, l'initiative vise à restaurer 100 millions d'hectares de terres aujourd'hui dégradées, à stocker 250 millions de tonnes de carbone et à créer 10 millions d'emplois verts, selon la CNULCD. Celle-ci indique que plus de 14 milliards de dollars ont été levés ou promis pour le projet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le bilan d'étape de 2020",
+        "text": "Le rapport d'étape présenté le 7 septembre 2020 indiquait qu'environ 4 millions d'hectares de terres dégradées avaient été réhabilités dans les zones d'intervention strictes de l'initiative, soit 4 % de l'objectif de 100 millions. En comptant une zone plus large, qui inclut des paysages relevant d'autres initiatives régionales, dont 12 millions d'hectares en restauration en Éthiopie, le total atteignait près de 17,8 millions d'hectares. Selon la FAO, qui reprend ce rapport, il faudrait restaurer 8,2 millions d'hectares par an et mobiliser environ 4,3 milliards de dollars par an pour atteindre l'objectif ; le rapport qualifiait la base de financement d'insuffisante, imprévisible et précaire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un bilan qui dépend de ce que l'on compte",
+        "text": "L'écart entre 4 % et près de 18 % montre que l'avancement dépend du périmètre retenu : zones d'intervention strictes ou ensemble des restaurations menées dans la région. Les chiffres disponibles les plus détaillés datent par ailleurs de 2020 ; ils ne disent pas où en est le projet aujourd'hui. Entre le passage de onze à 22 pays et des financements promis plus que versés, l'objectif de 2030 reste un repère plus qu'un résultat acquis."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNULCD, « What is the Great Green Wall? »",
+        "url": "https://www.unccd.int/our-work/ggwi"
+      },
+      {
+        "label": "CNULCD, « Africa's Great Green Wall is officially 4% – and unofficially 18% – complete », septembre 2020",
+        "url": "https://www.unccd.int/resources/unccd-library/africas-great-green-wall-officially-4-and-unofficially-18-complete"
+      },
+      {
+        "label": "FAO, « FAO renews commitment to Africa's Great Green Wall », 7 septembre 2020",
+        "url": "https://www.fao.org/director-general/news/details/FAO-renews-commitment-to-Africa-s-Great-Green-Wall/en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui a lancé la Grande Muraille verte, et en quelle année ?",
+        "answer": "L'Union africaine, en 2007."
+      },
+      {
+        "question": "Combien d'hectares la Grande Muraille verte veut-elle restaurer d'ici à 2030 ?",
+        "answer": "100 millions d'hectares de terres dégradées."
+      },
+      {
+        "question": "Quel avancement le rapport d'étape de 2020 indiquait-il dans les zones d'intervention strictes ?",
+        "answer": "Environ 4 millions d'hectares réhabilités, soit 4 % de l'objectif de 100 millions."
+      },
+      {
+        "question": "Pourquoi parle-t-on aussi de près de 18 % d'avancement en 2020 ?",
+        "answer": "Parce qu'en comptant une zone plus large, avec d'autres initiatives régionales, le total atteignait près de 17,8 millions d'hectares."
+      }
+    ]
+  },
+  {
+    "slug": "antibioresistance-comment-les-bacteries-apprennent-a-survivre-aux-antibiotiques",
+    "title": "Antibiorésistance : comment les bactéries apprennent à survivre aux antibiotiques",
+    "summary": "Quand une bactérie résiste à un antibiotique, le traitement ne fonctionne plus. Cette résistance naît de mutations ou d'échanges de gènes, puis se répand parce que chaque traitement élimine les bactéries sensibles et laisse les résistantes. Explication fondée sur l'aide-mémoire de l'OMS (16 juillet 2026) et sur Santé publique France (mise à jour du 17 novembre 2026) ; les chiffres mondiaux portent sur 2021 et 2023, les chiffres français sur 2020.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La résistance bactérienne est la capacité d'une bactérie à survivre et à se multiplier en présence d'un antibiotique, selon Santé publique France.",
+      "Elle vient d'une modification des gènes de la bactérie ou, le plus souvent, de plasmides échangés entre bactéries, puis elle est sélectionnée par l'usage des antibiotiques.",
+      "L'OMS associe la résistance bactérienne à plus de 4,7 millions de décès dans le monde en 2021 ; en France, Santé publique France compte 4480 décès liés en 2020."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quand les médicaments ne marchent plus",
+        "text": "Pour l'Organisation mondiale de la santé (OMS), la résistance aux antimicrobiens survient lorsque des bactéries, des virus, des champignons ou des parasites ne répondent plus aux médicaments antimicrobiens. L'antibiorésistance en est la forme la plus connue : Santé publique France la définit comme la capacité d'une bactérie à survivre et à se multiplier en présence d'un antibiotique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mutation ou échange de gènes",
+        "text": "Santé publique France distingue deux origines. La résistance chromosomique provient d'une modification des gènes déjà présents dans la bactérie. La résistance plasmidique est la plus répandue, avec 80 % des résistances acquises : elle passe par des plasmides, de petits éléments génétiques qui se transmettent entre bactéries, même d'espèces différentes."
+      },
+      {
+        "kind": "fait",
+        "heading": "La pression de sélection",
+        "text": "Lors d'un traitement, les bactéries sensibles meurent, mais les bactéries résistantes survivent : c'est ce que Santé publique France appelle la pression de sélection. Plus les antibiotiques sont employés, plus les bactéries résistantes sont favorisées. L'OMS souligne que le mauvais usage et la surconsommation des antimicrobiens alimentent l'apparition et la diffusion de pathogènes résistants, et appelle à une approche coordonnée dite « Une seule santé », qui associe santé humaine, animale et environnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un poids mesuré",
+        "text": "Selon l'OMS, la résistance bactérienne a été associée à plus de 4,7 millions de décès dans le monde en 2021. En 2023, environ une infection bactérienne confirmée en laboratoire sur six était résistante aux antibiotiques. L'OMS prévoit que le coût du traitement des seules infections bactériennes résistantes pourrait atteindre 412 milliards de dollars par an d'ici à 2035, auxquels s'ajouteraient 443 milliards de dollars par an de pertes de productivité. En France, Santé publique France estime à 77 320 le nombre d'infections à bactéries résistantes en 2020, et à 4480 les décès liés à ces infections."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un problème collectif",
+        "text": "Parce que les gènes de résistance circulent d'une bactérie à l'autre, chaque prise d'antibiotique inutile peut favoriser des résistances qui ne restent pas cantonnées au patient. C'est ce qui fait de l'antibiorésistance un enjeu de santé publique plus qu'individuel : préserver l'efficacité des antibiotiques suppose de les réserver aux cas où ils sont nécessaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMS, aide-mémoire « Antimicrobial resistance », 16 juillet 2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+      },
+      {
+        "label": "Santé publique France, « Résistance aux antibiotiques : la problématique », mise à jour du 17 novembre 2026",
+        "url": "https://www.santepubliquefrance.fr/resistance-aux-antibiotiques/la-problematique"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "deces-monde-2021",
+        "kind": "stat",
+        "headline": "Plus de 4,7 millions de décès associés à la résistance bactérienne dans le monde en 2021",
+        "source": {
+          "label": "OMS, aide-mémoire « Antimicrobial resistance »",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        },
+        "asOf": "2021-12-31",
+        "imageQuery": "hospital intensive care unit",
+        "measure": {
+          "value": 4.7,
+          "unit": "millions de décès",
+          "label": "Décès associés à la résistance bactérienne",
+          "scope": "Monde",
+          "period": "2021",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "france-2020",
+        "kind": "comparaison",
+        "headline": "En France en 2020 : 77 320 infections à bactéries résistantes et 4480 décès liés",
+        "source": {
+          "label": "Santé publique France, « Résistance aux antibiotiques »",
+          "url": "https://www.santepubliquefrance.fr/resistance-aux-antibiotiques/la-problematique"
+        },
+        "asOf": "2020-12-31",
+        "imageQuery": "bacteria petri dish",
+        "items": [
+          {
+            "value": 77320,
+            "unit": "infections",
+            "label": "Infections à bactéries résistantes",
+            "scope": "France",
+            "period": "2020"
+          },
+          {
+            "value": 4480,
+            "unit": "décès",
+            "label": "Décès liés à ces infections",
+            "scope": "France",
+            "period": "2020"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "pression-selection",
+        "kind": "explication",
+        "headline": "Comment un traitement favorise les bactéries résistantes",
+        "source": {
+          "label": "Santé publique France, « Résistance aux antibiotiques »",
+          "url": "https://www.santepubliquefrance.fr/resistance-aux-antibiotiques/la-problematique"
+        },
+        "asOf": "2026-11-17",
+        "imageQuery": "antibiotic pills blister",
+        "steps": [
+          {
+            "label": "Apparition",
+            "text": "Une bactérie devient résistante par modification de ses gènes ou en recevant un plasmide d'une autre bactérie.",
+            "nature": "fait"
+          },
+          {
+            "label": "Traitement",
+            "text": "L'antibiotique tue les bactéries sensibles.",
+            "nature": "fait"
+          },
+          {
+            "label": "Sélection",
+            "text": "Les bactéries résistantes survivent : c'est la pression de sélection.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la résistance d'une bactérie à un antibiotique ?",
+        "answer": "Sa capacité à survivre et à se multiplier en présence de cet antibiotique."
+      },
+      {
+        "question": "Quelle est la forme de résistance acquise la plus répandue ?",
+        "answer": "La résistance plasmidique, 80 % des résistances acquises, transmise par des plasmides échangés entre bactéries."
+      },
+      {
+        "question": "Qu'appelle-t-on la pression de sélection ?",
+        "answer": "Lors d'un traitement, les bactéries sensibles meurent et les résistantes survivent, ce qui les favorise."
+      },
+      {
+        "question": "À combien de décès l'OMS associe-t-elle la résistance bactérienne dans le monde en 2021 ?",
+        "answer": "À plus de 4,7 millions de décès."
+      }
+    ]
+  },
+  {
+    "slug": "mer-territoriale-zee-haute-mer-comment-le-droit-partage-les-oceans",
+    "title": "Mer territoriale, ZEE, haute mer : comment le droit partage les océans",
+    "summary": "Depuis la convention des Nations unies sur le droit de la mer, signée à Montego Bay en 1982, un État côtier exerce des droits qui diminuent à mesure qu'on s'éloigne de ses côtes : souveraineté sur 12 milles, droits sur les ressources jusqu'à 200 milles, liberté au-delà. Explication fondée sur la brochure de l'ONU consacrée aux 30 ans de la convention (2012) et sur le tableau des superficies maritimes françaises de limitesmaritimes.gouv.fr (mis à jour le 26 janvier 2023).",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La convention des Nations unies sur le droit de la mer a été ouverte à la signature le 10 décembre 1982 à Montego Bay et est entrée en vigueur le 16 novembre 1994.",
+      "Un État peut revendiquer une mer territoriale de 12 milles marins au plus et une zone économique exclusive allant jusqu'à 200 milles, où il a des droits souverains sur les ressources.",
+      "Au-delà s'étend la haute mer, ouverte à tous ; la France totalise 10 186 624 km² d'espaces maritimes hors extensions du plateau continental, dont 4 793 620 km² pour la Polynésie française."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une convention pour toutes les mers",
+        "text": "La convention des Nations unies sur le droit de la mer a été ouverte à la signature le 10 décembre 1982 à Montego Bay, en Jamaïque, et est entrée en vigueur le 16 novembre 1994. Selon la brochure publiée par l'ONU pour ses 30 ans, elle comptait 164 parties au 24 octobre 2012, dont l'Union européenne. Elle découpe l'espace marin en zones dont le statut dépend de la distance aux lignes de base, c'est-à-dire, en général, au tracé de la côte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Jusqu'à 12 milles : la mer territoriale",
+        "text": "Un État côtier peut revendiquer une mer territoriale d'une largeur ne dépassant pas 12 milles marins, mesurés à partir de ses lignes de base. C'est la zone où s'exerce sa souveraineté au plus près des côtes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Jusqu'à 200 milles : la zone économique exclusive",
+        "text": "La zone économique exclusive (ZEE) peut s'étendre jusqu'à 200 milles marins des lignes de base. L'État côtier y détient des droits souverains sur les ressources vivantes et non vivantes des eaux, des fonds marins et de leur sous-sol : pêche, hydrocarbures, minerais. Sur le plateau continental, il a des droits souverains sur l'exploration et l'exploitation des ressources non vivantes du sol et du sous-sol marins, droits qui ne dépendent ni d'une occupation ni d'une proclamation expresse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Au-delà : la haute mer et la Zone",
+        "text": "La haute mer comprend toutes les parties de la mer situées hors des ZEE, des mers territoriales et des eaux intérieures ou archipélagiques. Tous les États y jouissent de libertés, dont la navigation, le survol, la pêche et la recherche scientifique. Les fonds marins situés au-delà des juridictions nationales, appelés la Zone, relèvent de l'Autorité internationale des fonds marins, établie à Kingston en Jamaïque. Les différends peuvent être portés devant le Tribunal international du droit de la mer, à Hambourg, qui compte 21 membres."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple français",
+        "text": "Selon le tableau publié sur limitesmaritimes.gouv.fr, à partir de calculs du Shom, mis à jour le 26 janvier 2023, les espaces maritimes de souveraineté et de juridiction de la France couvrent 10 186 624 km² sans les extensions du plateau continental, et 10 911 921 km² avec elles. La France métropolitaine n'en représente que 371 096 km². L'essentiel se trouve outre-mer : 4 793 620 km² pour la Polynésie française, 2 163 558 km² pour les Terres australes et antarctiques françaises (hors îles Éparses et terre Adélie), 1 440 161 km² pour la Nouvelle-Calédonie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi une île peut peser lourd",
+        "text": "Parce que la ZEE se mesure à partir des côtes, une île éloignée peut ouvrir à elle seule une vaste étendue de droits sur les ressources. C'est ce qui explique le poids de l'outre-mer dans l'espace maritime français, et pourquoi la souveraineté sur de petites îles ou la délimitation entre voisins proches suscitent régulièrement des différends."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies, « The United Nations Convention on the Law of the Sea: A historical perspective / UNCLOS at 30 », 2012",
+        "url": "https://static.un.org/depts/los/convention_agreements/pamphlet_unclos_at_30.pdf"
+      },
+      {
+        "label": "limitesmaritimes.gouv.fr, « Superficies des espaces maritimes de souveraineté et de juridiction de la France », 26 janvier 2023",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "zones-maritimes",
+        "kind": "explication",
+        "headline": "De la côte au large, des droits qui diminuent",
+        "source": {
+          "label": "Nations unies, brochure sur la convention du droit de la mer",
+          "url": "https://static.un.org/depts/los/convention_agreements/pamphlet_unclos_at_30.pdf"
+        },
+        "asOf": "2012-10-24",
+        "imageQuery": "nautical chart compass",
+        "steps": [
+          {
+            "label": "Mer territoriale",
+            "text": "Jusqu'à 12 milles marins des lignes de base.",
+            "nature": "fait"
+          },
+          {
+            "label": "Zone économique exclusive",
+            "text": "Jusqu'à 200 milles marins : droits souverains sur les ressources des eaux, des fonds et du sous-sol.",
+            "nature": "fait"
+          },
+          {
+            "label": "Haute mer",
+            "text": "Au-delà : navigation, survol, pêche et recherche scientifique ouverts à tous les États.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "outre-mer-superficies",
+        "kind": "comparaison",
+        "headline": "L'outre-mer fait l'essentiel de l'espace maritime français",
+        "source": {
+          "label": "limitesmaritimes.gouv.fr, superficies des espaces maritimes",
+          "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf"
+        },
+        "asOf": "2023-01-26",
+        "imageQuery": "tropical lagoon coral atoll",
+        "items": [
+          {
+            "value": 4793620,
+            "unit": "km²",
+            "label": "Polynésie française",
+            "scope": "Espaces maritimes de souveraineté et de juridiction",
+            "period": "2023"
+          },
+          {
+            "value": 2163558,
+            "unit": "km²",
+            "label": "Terres australes et antarctiques françaises",
+            "scope": "Espaces maritimes de souveraineté et de juridiction",
+            "period": "2023"
+          },
+          {
+            "value": 1440161,
+            "unit": "km²",
+            "label": "Nouvelle-Calédonie",
+            "scope": "Espaces maritimes de souveraineté et de juridiction",
+            "period": "2023"
+          },
+          {
+            "value": 371096,
+            "unit": "km²",
+            "label": "France métropolitaine",
+            "scope": "Espaces maritimes de souveraineté et de juridiction",
+            "period": "2023"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "total-france",
+        "kind": "stat",
+        "headline": "10 186 624 km² d'espaces maritimes français, hors extensions du plateau continental",
+        "source": {
+          "label": "limitesmaritimes.gouv.fr, superficies des espaces maritimes",
+          "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf"
+        },
+        "asOf": "2023-01-26",
+        "note": "10 911 921 km² en incluant les extensions du plateau continental.",
+        "imageQuery": "navy patrol boat ocean",
+        "measure": {
+          "value": 10186624,
+          "unit": "km²",
+          "label": "Espaces maritimes de souveraineté et de juridiction de la France",
+          "scope": "France, métropole et outre-mer",
+          "period": "2023"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la largeur maximale de la mer territoriale d'un État ?",
+        "answer": "12 milles marins, mesurés à partir des lignes de base."
+      },
+      {
+        "question": "Jusqu'où peut s'étendre une zone économique exclusive ?",
+        "answer": "Jusqu'à 200 milles marins des lignes de base."
+      },
+      {
+        "question": "Quels droits un État a-t-il dans sa zone économique exclusive ?",
+        "answer": "Des droits souverains sur les ressources vivantes et non vivantes des eaux, des fonds marins et de leur sous-sol."
+      },
+      {
+        "question": "Quelles libertés tous les États ont-ils en haute mer ?",
+        "answer": "Notamment la navigation, le survol, la pêche et la recherche scientifique."
+      },
+      {
+        "question": "Quand la convention des Nations unies sur le droit de la mer est-elle entrée en vigueur ?",
+        "answer": "Le 16 novembre 1994, après son ouverture à la signature à Montego Bay le 10 décembre 1982."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-que-le-pib-une-meme-richesse-comptee-de-trois-facons",
+    "title": "Qu'est-ce que le PIB ? Une même richesse comptée de trois façons",
+    "summary": "Le produit intérieur brut mesure la richesse produite sur un territoire pendant une période donnée, un trimestre ou une année. L'Insee et Eurostat le calculent par la production, par les dépenses ou par les revenus, trois chemins qui doivent mener au même total. Le FMI rappelle aussi ce que le PIB laisse de côté : travail domestique, bénévolat, dégâts environnementaux, bien-être.",
+    "topic": "economie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, le PIB vise à mesurer la richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée.",
+      "Il se calcule par la somme des valeurs ajoutées, par celle des dépenses finales corrigées du commerce extérieur, ou par celle des revenus tirés de la production.",
+      "Le FMI souligne que le PIB n'est pas une mesure du niveau de vie ou du bien-être : il ignore notamment le travail non rémunéré et les dommages environnementaux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une mesure de la production",
+        "text": "Pour l'Insee, le produit intérieur brut aux prix du marché vise à mesurer la richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée. Eurostat le présente comme la mesure de base de la taille globale d'une économie et comme l'un des principaux indicateurs du système européen des comptes nationaux, le SEC 2010. Le FMI le définit comme la valeur monétaire des biens et services finaux produits dans un pays pendant une période donnée, par exemple un trimestre ou une année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Première approche : additionner les valeurs ajoutées",
+        "text": "La valeur ajoutée d'un producteur est la différence entre ce qu'il produit et ce qu'il consomme pour produire, les consommations intermédiaires. En additionnant les valeurs ajoutées de tous les producteurs, on évite de compter deux fois la farine vendue au boulanger puis le pain vendu au client. On ajoute ensuite les impôts sur les produits et on retire les subventions sur les produits, ce qui donne le PIB."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deuxième et troisième approches : dépenses et revenus",
+        "text": "On peut aussi partir des dépenses : l'Insee additionne les emplois finaux, c'est-à-dire la consommation et l'investissement, ajoute les exportations et retranche les importations de biens et services. On peut enfin partir des revenus : rémunération des salariés, excédent brut d'exploitation des entreprises et revenu mixte des indépendants, auxquels on ajoute les impôts sur la production et les importations, moins les subventions. Eurostat retient les mêmes équivalences : le PIB est égal à la somme des emplois finaux moins les importations, et à la somme des revenus primaires distribués par les producteurs résidents."
+      },
+      {
+        "kind": "fait",
+        "heading": "En valeur ou en volume",
+        "text": "Le PIB nominal est mesuré aux prix courants. Pour comparer deux périodes, le FMI explique qu'il faut corriger l'effet de l'inflation à l'aide d'un déflateur des prix, ce qui donne le PIB réel, exprimé à prix constants. C'est ce PIB réel qui sert à mesurer la croissance."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le PIB ne dit pas",
+        "text": "Le FMI rappelle que le PIB n'est pas une mesure du niveau de vie global ni du bien-être. Il laisse de côté le travail non rémunéré, comme les tâches domestiques ou le bénévolat, ainsi que les activités du marché noir, et il saisit mal les dommages environnementaux et d'autres coûts externes comme le bruit. D'autres indicateurs, comme l'indice de développement humain des Nations unies, combinent le PIB par habitant avec l'espérance de vie et l'éducation. Le PIB reste un outil central pour suivre l'activité, à condition de ne pas lui demander de tout mesurer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du produit intérieur brut",
+        "url": "https://insee.fr/fr/metadonnees/definition/c1365"
+      },
+      {
+        "label": "Eurostat, glossaire : produit intérieur brut (PIB)",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Gross_domestic_product_(GDP)"
+      },
+      {
+        "label": "FMI, Finance & Development, « Gross Domestic Product: An Economy's All »",
+        "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que cherche à mesurer le produit intérieur brut selon l'Insee ?",
+        "answer": "La richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée."
+      },
+      {
+        "question": "Comment calcule-t-on le PIB par l'approche de la production ?",
+        "answer": "On additionne les valeurs ajoutées de tous les producteurs, on ajoute les impôts sur les produits et on retire les subventions sur les produits."
+      },
+      {
+        "question": "Qu'est-ce que la valeur ajoutée d'un producteur ?",
+        "answer": "La différence entre ce qu'il produit et ce qu'il consomme pour produire, appelé consommations intermédiaires."
+      },
+      {
+        "question": "Quelle différence entre PIB nominal et PIB réel ?",
+        "answer": "Le PIB nominal est mesuré aux prix courants ; le PIB réel est corrigé de l'inflation grâce à un déflateur des prix, à prix constants."
+      },
+      {
+        "question": "Quelles choses le PIB laisse-t-il de côté selon le FMI ?",
+        "answer": "Le travail non rémunéré, comme les tâches domestiques ou le bénévolat, et les dommages environnementaux, qu'il saisit mal."
+      }
+    ]
+  },
+  {
+    "slug": "a-quoi-sert-une-norme-industrielle-une-regle-volontaire-ecrite-par-consensus",
+    "title": "À quoi sert une norme industrielle ? Une règle volontaire écrite par consensus",
+    "summary": "Une norme est un document de référence qui codifie les bonnes pratiques d'un domaine, élaboré collectivement par les acteurs d'un secteur et appliqué en principe de façon volontaire. En France, seul 1 % des normes est rendu obligatoire, selon l'AFNOR. Dans l'Union européenne, les normes harmonisées permettent aux industriels de démontrer qu'ils respectent la loi, sans être imposées.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'AFNOR, une norme est un document de référence qui codifie les bonnes pratiques d'un domaine ; l'ISO parle d'une formule décrivant la meilleure façon de faire quelque chose.",
+      "Les normes sont en principe volontaires et fondées sur le consensus des parties prenantes ; en France, 514 documents, soit 1 % des normes, étaient d'application obligatoire fin 2022.",
+      "Dans l'UE, une norme harmonisée est demandée par la Commission à un organisme européen ; son usage reste volontaire, mais sa publication au Journal officiel peut donner une présomption de conformité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un savoir-faire mis par écrit",
+        "text": "Selon l'AFNOR, l'organisme français de normalisation, une norme est un document de référence qui codifie les bonnes pratiques dans un domaine précis. L'Organisation internationale de normalisation (ISO) propose une image : une formule qui décrit la meilleure façon de faire quelque chose. Ses exemples vont du management de la qualité, pour améliorer l'efficacité et réduire les défauts des produits, à la sécurité au travail, à la gestion de l'énergie, à la sécurité des aliments ou à celle des systèmes informatiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Écrite par ceux qui l'appliquent",
+        "text": "Une norme n'est pas rédigée par l'administration. L'AFNOR la décrit comme un outil élaboré collectivement par des commissions de normalisation réunissant les acteurs d'un secteur, et fondé sur le consensus de toutes les parties prenantes. L'ISO indique que ses normes sont adoptées au niveau international par des experts : fabricants, acheteurs, associations professionnelles, utilisateurs et régulateurs. Selon l'AFNOR, l'élaboration d'une norme prend entre un et trois ans, et les normes volontaires sont réexaminées au moins tous les cinq ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Volontaire, sauf exception",
+        "text": "L'AFNOR rappelle que les normes répondent aux besoins du marché et sont en principe d'application volontaire, alors que la réglementation relève des pouvoirs publics. Seule une petite part est rendue obligatoire : 1 % des normes, soit 514 documents à la fin de 2022. Un décret du 16 juin 2009, modifié en 2021, prévoit que ces normes obligatoires soient consultables gratuitement en ligne. L'AFNOR ajoute que 90 % des normes appliquées en France sont d'origine internationale, et qu'elle représente la France au sein des organismes européens (CEN et Cenelec) et internationaux (ISO et CEI)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les normes harmonisées européennes",
+        "text": "La Commission européenne définit une norme harmonisée comme une norme européenne élaborée par l'un des organismes européens reconnus, le CEN, le Cenelec ou l'ETSI, à la suite d'une demande de la Commission. Ses références doivent être publiées au Journal officiel de l'Union européenne ; pour certaines législations, cette publication est la condition d'une présomption de conformité. Leur usage reste volontaire : un fabricant peut choisir une autre solution technique pour démontrer qu'il respecte les exigences obligatoires de la loi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les industriels y tiennent",
+        "text": "Une norme partagée permet à des fournisseurs et à des clients qui ne se connaissent pas de parler le même langage technique : dimensions, méthodes d'essai, niveaux de qualité. Elle évite à chaque entreprise de réinventer ses propres spécifications. Le mécanisme européen montre l'articulation entre les deux mondes : la loi fixe les exigences essentielles, la norme volontaire propose une manière reconnue de les atteindre. Participer à leur rédaction est donc aussi un enjeu d'influence, ce qui explique que l'AFNOR invite les entreprises à rejoindre les commissions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AFNOR, questions sur les normes et la normalisation",
+        "url": "https://www.afnor.org/en/standards/faq"
+      },
+      {
+        "label": "AFNOR, les normes en bref",
+        "url": "https://www.afnor.org/en/standards/standards-definition"
+      },
+      {
+        "label": "ISO, les normes",
+        "url": "https://www.iso.org/standards.html"
+      },
+      {
+        "label": "Commission européenne, normes harmonisées",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une norme selon l'AFNOR ?",
+        "answer": "Un document de référence qui codifie les bonnes pratiques dans un domaine précis, élaboré collectivement et appliqué en principe de façon volontaire."
+      },
+      {
+        "question": "Quelle part des normes est d'application obligatoire en France ?",
+        "answer": "1 % des normes, soit 514 documents à la fin de 2022, selon l'AFNOR."
+      },
+      {
+        "question": "Sur quoi repose l'adoption d'une norme volontaire ?",
+        "answer": "Sur le consensus de toutes les parties prenantes réunies dans des commissions de normalisation."
+      },
+      {
+        "question": "Quels organismes élaborent les normes harmonisées européennes ?",
+        "answer": "Le CEN, le Cenelec ou l'ETSI, à la suite d'une demande de la Commission européenne."
+      },
+      {
+        "question": "Un fabricant est-il obligé d'utiliser une norme harmonisée européenne ?",
+        "answer": "Non : leur usage reste volontaire, il peut choisir une autre solution technique pour prouver qu'il respecte la loi."
+      }
+    ]
+  },
+  {
+    "slug": "energie-primaire-energie-finale-pourquoi-deux-facons-de-compter-la-consommation",
+    "title": "Énergie primaire, énergie finale : pourquoi deux façons de compter la consommation",
+    "summary": "Les bilans énergétiques distinguent l'énergie primaire, tirée de la nature avant toute transformation, et l'énergie finale, celle qui arrive chez les ménages, les entreprises et les transports. L'écart entre les deux correspond surtout aux pertes de transformation et de distribution et à la consommation du secteur de l'énergie lui-même. Des conventions, comme le rendement de 33 % prêté au nucléaire, pèsent sur les chiffres.",
+    "topic": "energie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le service statistique du ministère de la Transition écologique (SDES), l'énergie primaire est l'énergie non transformée, tirée de la nature : soleil, fleuves, vent, combustibles fossiles ou bois.",
+      "Pour Eurostat, la consommation finale est l'énergie qui arrive chez l'utilisateur final, ménages, industrie ou agriculture, hors usage par le secteur de l'énergie lui-même.",
+      "Par convention, la chaleur des réacteurs nucléaires est comptée en énergie primaire avec un rendement supposé de 33 %, alors que l'hydraulique, l'éolien et le solaire sont comptés à hauteur de l'électricité produite."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'énergie telle qu'on la trouve",
+        "text": "Le service des données et études statistiques (SDES) du ministère de la Transition écologique définit l'énergie primaire comme l'énergie non transformée, tirée de la nature : soleil, fleuves ou vent, mais aussi produits énergétiques comme les combustibles fossiles ou le bois. Eurostat précise que la consommation d'énergie primaire mesure la demande totale d'énergie d'un pays. Elle comprend la consommation du secteur de l'énergie lui-même, les pertes lors de la transformation, par exemple du pétrole ou du gaz en électricité, et lors de la distribution, ainsi que la consommation finale des utilisateurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'énergie qui arrive à la porte",
+        "text": "La consommation d'énergie finale est, selon Eurostat, l'énergie totale consommée par les utilisateurs finals, comme les ménages, l'industrie et l'agriculture : celle qui atteint la porte du consommateur. Elle exclut l'énergie utilisée par le secteur de l'énergie pour ses livraisons et ses transformations. Eurostat la répartit entre plusieurs catégories d'utilisateurs : ménages, agriculture, industrie, transport routier, aérien et autres transports, services. Le SDES la définit de même comme la consommation à toutes fins autres que la transformation, le transport, la distribution et le stockage d'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui n'est pas de l'énergie brûlée",
+        "text": "Une partie des combustibles ne sert pas à produire de l'énergie. Le SDES appelle consommation non énergétique l'usage de combustibles comme matières premières, par exemple pour fabriquer du plastique, ou pour leurs propriétés physiques, comme les lubrifiants, le bitume ou les solvants. Eurostat exclut de la consommation d'énergie primaire ces usages non énergétiques, comme le pétrole transformé en plastique plutôt que brûlé."
+      },
+      {
+        "kind": "fait",
+        "heading": "La convention du nucléaire",
+        "text": "Pour l'électricité, tout dépend d'une convention. Le SDES explique que l'énergie produite par un réacteur nucléaire, dégagée sous forme de chaleur par la fission de l'uranium, est comptée comme énergie primaire, puis convertie en électricité avec un rendement supposé de 33 %. Pour l'hydraulique, l'éolien et le photovoltaïque, l'énergie primaire est comptée, par convention, à hauteur de la production d'électricité correspondante."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'écart compte",
+        "text": "Conséquence de ces conventions : une même quantité d'électricité pèse environ trois fois plus en énergie primaire si elle vient d'une centrale nucléaire que si elle vient d'éoliennes ou de barrages. Comparer les pays ou suivre la part des renouvelables donne donc des résultats différents selon que l'on raisonne en primaire ou en final. L'énergie primaire renseigne sur l'ensemble du système, pertes comprises ; l'énergie finale renseigne sur les besoins des consommateurs. Les deux mesures se complètent, à condition de toujours préciser laquelle on cite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, glossaire : consommation d'énergie primaire",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Primary_energy_consumption"
+      },
+      {
+        "label": "Eurostat, glossaire : consommation d'énergie finale",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Final_energy_consumption"
+      },
+      {
+        "label": "SDES, bilan énergétique de la France, annexes méthodologiques",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/bilan-energetique-2021/pdf/pages/annexes/34-annexes-methodologiques.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'énergie primaire ?",
+        "answer": "L'énergie non transformée, tirée de la nature, comme le soleil, les fleuves, le vent, les combustibles fossiles ou le bois."
+      },
+      {
+        "question": "Qu'est-ce que l'énergie finale ?",
+        "answer": "L'énergie qui arrive chez l'utilisateur final, ménages, industrie ou transports, hors usage par le secteur de l'énergie lui-même."
+      },
+      {
+        "question": "Qu'est-ce qui explique l'écart entre énergie primaire et énergie finale ?",
+        "answer": "La consommation du secteur de l'énergie lui-même et les pertes lors de la transformation et de la distribution de l'énergie."
+      },
+      {
+        "question": "Quel rendement la convention statistique prête-t-elle au nucléaire ?",
+        "answer": "33 % : la chaleur dégagée par la fission est comptée en énergie primaire, puis convertie en électricité avec ce rendement supposé."
+      },
+      {
+        "question": "Qu'appelle-t-on consommation non énergétique ?",
+        "answer": "L'usage de combustibles comme matières premières, par exemple pour le plastique, ou pour leurs propriétés, comme les lubrifiants ou le bitume."
+      }
+    ]
+  },
+  {
+    "slug": "biodechets-pourquoi-trier-ses-epluchures-et-ce-qu-elles-deviennent-ensuite",
+    "title": "Biodéchets : pourquoi trier ses épluchures, et ce qu'elles deviennent ensuite",
+    "summary": "Depuis le 1er janvier 2024, tous les particuliers, professionnels et collectivités doivent trier leurs biodéchets en France, en application de la directive européenne sur les déchets. Restes de repas et déchets verts peuvent être compostés près de chez soi ou collectés à part, puis transformés en compost ou en biogaz et digestat par méthanisation. Ils représentent encore un tiers de la poubelle résiduelle, selon le ministère.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les biodéchets regroupent les déchets alimentaires et de cuisine et les déchets verts de jardin, selon le code de l'environnement.",
+      "La directive européenne sur les déchets, modifiée en 2018, impose qu'au 31 décembre 2023 les biodéchets soient triés et recyclés à la source ou collectés séparément.",
+      "Le compostage produit un amendement pour les sols ; la méthanisation produit du biogaz et un digestat qui retourne au sol comme engrais organique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De quoi parle-t-on ?",
+        "text": "L'article L. 541-1-1 du code de l'environnement, cité par le ministère de la Transition écologique, définit les biodéchets comme les déchets non dangereux biodégradables de jardin ou de parc, les déchets alimentaires ou de cuisine des ménages, bureaux, restaurants, cantines, traiteurs et commerces, ainsi que les déchets comparables des usines agroalimentaires. Ils comprennent les restes de cuisine et les déchets verts : tontes, feuilles mortes, tailles et élagage. Selon le ministère, ils représentent encore un tiers de la poubelle résiduelle des Français."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une obligation européenne",
+        "text": "La directive-cadre européenne sur les déchets, dans la version issue de la directive 2018/851, prévoit qu'au plus tard le 31 décembre 2023 les biodéchets soient soit séparés et recyclés à la source, soit collectés séparément et non mélangés avec d'autres déchets. Elle demande aussi aux États d'encourager leur recyclage, notamment par compostage et digestion, d'une manière qui protège l'environnement et donne des produits de qualité."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle française depuis 2024",
+        "text": "En France, les gros producteurs de biodéchets devaient les trier depuis 2012, avec un seuil abaissé à 5 tonnes par an en 2023. Depuis le 1er janvier 2024, l'obligation s'applique sans seuil minimum à tous les particuliers et professionnels, ainsi qu'aux collectivités et administrations, en application de la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire. La loi prévoit que chaque particulier dispose d'une solution pratique de tri : compostage domestique ou lombricomposteur, composteur partagé en pied d'immeuble, ou collecte séparée par la collectivité avec des bacs ou des bornes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Compost ou biogaz",
+        "text": "Le ministère décrit deux voies de valorisation. Le compostage transforme les biodéchets en compost, utilisé pour amender les sols, et divise leur volume par trois. La méthanisation produit du biogaz, utilisable comme énergie, et un digestat qui retourne au sol comme engrais organique, en remplacement partiel des engrais de synthèse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les sortir de la poubelle",
+        "text": "Mélangés aux ordures ménagères, des déchets humides et fermentescibles finissent incinérés ou enfouis alors qu'ils pourraient retourner au sol. Les trier à part, c'est récupérer de la matière organique et parfois de l'énergie, et alléger la poubelle résiduelle. Le changement dépend toutefois du terrain : l'obligation légale n'a d'effet que si chaque habitant dispose réellement d'une solution de compostage ou de collecte proche de chez lui, ce que la loi confie aux collectivités."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique, les biodéchets",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/biodechets"
+      },
+      {
+        "label": "Directive 2008/98/CE, article 22 modifié par la directive (UE) 2018/851, texte publié par les Archives nationales britanniques",
+        "url": "https://www.legislation.gov.uk/eudr/2008/98/article/22"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que regroupe le terme biodéchets ?",
+        "answer": "Les déchets alimentaires et de cuisine et les déchets verts de jardin ou de parc, comme les tontes ou les feuilles mortes."
+      },
+      {
+        "question": "Depuis quand le tri des biodéchets est-il obligatoire pour tous en France ?",
+        "answer": "Depuis le 1er janvier 2024, pour tous les particuliers, professionnels, collectivités et administrations, sans seuil minimum."
+      },
+      {
+        "question": "Quelles solutions de tri des biodéchets existent pour un particulier ?",
+        "answer": "Le compostage domestique ou en lombricomposteur, le composteur partagé en pied d'immeuble, ou la collecte séparée organisée par la collectivité."
+      },
+      {
+        "question": "Que produit la méthanisation des biodéchets ?",
+        "answer": "Du biogaz, utilisable comme énergie, et un digestat qui retourne au sol comme engrais organique."
+      },
+      {
+        "question": "Quelle part de la poubelle résiduelle représentent les biodéchets en France ?",
+        "answer": "Encore un tiers, selon le ministère de la Transition écologique."
+      }
+    ]
+  },
+  {
     "slug": "unrwa-a-bruxelles-l-ue-presse-les-donateurs-de-sortir-l-agence-de-sa-crise",
     "title": "UNRWA : à Bruxelles, l'UE presse les donateurs de sortir l'agence de sa crise financière",
     "summary": "La Commission consultative de l'UNRWA, l'agence de l'ONU pour les réfugiés palestiniens, s'est réunie à Bruxelles début décembre 2026, sous présidence belge. En clôture, le 3 décembre, la commissaire européenne Hadja Lahbib a jugé les finances de l'agence « intenables » et appelé les autres membres à payer davantage et plus tôt. L'UNRWA décrit de son côté un grave déficit de trésorerie. Article fondé sur le discours publié par la Commission européenne et la déclaration du commissaire général par intérim de l'UNRWA.",

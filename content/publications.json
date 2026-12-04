@@ -1,5 +1,747 @@
 [
   {
+    "slug": "parmalat-decembre-2003-le-compte-bancaire-fictif-qui-a-fait-tomber-le-geant-du",
+    "title": "Parmalat, décembre 2003 : le compte bancaire fictif qui a fait tomber le géant du lait",
+    "summary": "Le 19 décembre 2003, le groupe laitier italien Parmalat reconnaît que 3,95 milliards d'euros censés dormir sur un compte de Bank of America au nom d'une filiale des îles Caïmans n'existent pas. Le groupe, qui employait 35 000 personnes, est déclaré insolvable, son fondateur Calisto Tanzi est arrêté et le gendarme boursier américain le poursuit. Un récit qui éclaire les débats actuels sur l'audit et la trésorerie des grands groupes.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 19 décembre 2003, Parmalat reconnaît que les actifs de ses comptes 2002 audités sont surévalués d'au moins 3,95 milliards d'euros, censés se trouver sur un compte de Bank of America au nom de sa filiale Bonlat, aux îles Caïmans.",
+      "Selon la SEC, le compte et les actifs n'existaient pas et la confirmation bancaire avait été falsifiée ; le directeur financier avait reconnu le 9 décembre une dette réelle de 10 milliards d'euros, bien plus que ce qu'affichait le bilan.",
+      "Fin décembre 2003, le fondateur Calisto Tanzi est en prison et admet avoir transféré 620 millions de dollars vers des sociétés de voyage familiales ; des auditeurs externes figurent parmi les personnes arrêtées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un emprunt américain qui échoue",
+        "text": "D'août à novembre 2003, Parmalat tente de placer auprès d'investisseurs américains 100 millions de dollars d'obligations non garanties, selon la Securities and Exchange Commission (SEC), le régulateur boursier des États-Unis. L'opération échoue après que ses auditeurs ont mis en doute certains comptes. De 1998 à 2002, le groupe et certains de ses dirigeants avaient déjà vendu près de 1,5 milliard de dollars d'obligations et de titres de dette à des investisseurs américains."
+      },
+      {
+        "kind": "fait",
+        "heading": "3,95 milliards d'euros qui n'existent pas",
+        "text": "Lors d'une réunion le 9 décembre 2003, le directeur financier indique que la dette de Parmalat s'élève en réalité à 10 milliards d'euros, bien plus que ce que montre le bilan, selon la SEC. Le groupe affirmait avoir racheté 2,9 milliards d'euros de sa dette grâce à des excédents de trésorerie qui, selon le régulateur, n'existaient pas. Le 19 décembre, un communiqué reconnaît que les actifs des comptes 2002 audités sont surévalués d'au moins 3,95 milliards d'euros. Cette somme était censée se trouver à New York, sur un compte de Bank of America ouvert au nom de Bonlat Financing Corporation, filiale établie aux îles Caïmans. Pour la SEC, le compte et les actifs n'existaient pas, et la confirmation bancaire avait été falsifiée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Arrestations en chaîne",
+        "text": "Parmalat est déclaré insolvable, rapporte la chaîne publique américaine PBS le 31 décembre 2003. Son fondateur Calisto Tanzi, qui avait fait du groupe une entreprise mondiale de 35 000 salariés, est arrêté et reconnaît devant les procureurs avoir transféré 620 millions de dollars de l'entreprise vers des sociétés de voyage contrôlées par sa famille. Huit autres personnes sont interpellées, dont l'ancien directeur financier Fausto Tonna et deux responsables du cabinet d'audit Grant Thornton. Un spécialiste du redressement, Enrico Bondi, prend la direction du groupe. La SEC poursuit Parmalat pour violation de la loi américaine sur les valeurs mobilières de 1933 et réclame une forte amende civile."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Parmalat éclaire l'actualité",
+        "text": "L'affaire Parmalat montre qu'un document bancaire falsifié peut tromper auditeurs et investisseurs pendant des années lorsque personne ne vérifie directement auprès de la banque. Elle reste une référence chaque fois qu'un groupe annonce des liquidités introuvables, comme Wirecard en 2020, et nourrit les débats actuels sur la confirmation directe des soldes de trésorerie par les commissaires aux comptes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC – Litigation Release 18527, SEC v. Parmalat Finanziaria S.p.A.",
+        "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+      },
+      {
+        "label": "PBS NewsHour – Parmalat (31 décembre 2003)",
+        "url": "https://www.pbs.org/newshour/politics/law-july-dec03-parmalat_12-31"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "actifs-fictifs",
+        "kind": "stat",
+        "headline": "Au moins 3,95 milliards d'euros d'actifs qui n'existaient pas dans les comptes 2002",
+        "source": {
+          "label": "SEC",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+        },
+        "asOf": "2003-12-19",
+        "imageQuery": "bank vault door",
+        "measure": {
+          "value": 3.95,
+          "unit": "milliards d'euros",
+          "label": "Surévaluation des actifs reconnue par Parmalat",
+          "scope": "Groupe Parmalat",
+          "period": "comptes 2002",
+          "decimals": 2
+        },
+        "context": "Somme censée se trouver sur un compte de Bank of America au nom de la filiale Bonlat, aux îles Caïmans."
+      },
+      {
+        "id": "dette-reelle",
+        "kind": "stat",
+        "headline": "Une dette réelle de 10 milliards d'euros, bien plus que ce qu'affichait le bilan",
+        "source": {
+          "label": "SEC",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+        },
+        "asOf": "2003-12-09",
+        "imageQuery": "milk processing plant",
+        "measure": {
+          "value": 10,
+          "unit": "milliards d'euros",
+          "label": "Dette de Parmalat selon son directeur financier",
+          "scope": "Groupe Parmalat",
+          "period": "décembre 2003"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'a reconnu Parmalat le 19 décembre 2003 ?",
+        "answer": "Que les actifs de ses comptes 2002 audités étaient surévalués d'au moins 3,95 milliards d'euros."
+      },
+      {
+        "question": "Où les 3,95 milliards d'euros de Parmalat étaient-ils censés se trouver ?",
+        "answer": "Sur un compte de Bank of America à New York, au nom de Bonlat, une filiale établie aux îles Caïmans ; selon la SEC, ce compte n'existait pas."
+      },
+      {
+        "question": "Quelle était la dette réelle de Parmalat selon son directeur financier en décembre 2003 ?",
+        "answer": "10 milliards d'euros, bien plus que ce que montrait le bilan."
+      },
+      {
+        "question": "Qu'a admis Calisto Tanzi, fondateur de Parmalat, après son arrestation ?",
+        "answer": "Avoir transféré 620 millions de dollars de l'entreprise vers des sociétés de voyage contrôlées par sa famille."
+      }
+    ]
+  },
+  {
+    "slug": "yambuku-1976-la-premiere-epidemie-connue-d-ebola-dans-l-actuelle-rdc",
+    "title": "Yambuku, 1976 : la première épidémie connue d'Ebola, dans l'actuelle RDC",
+    "summary": "Fin août 1976, un homme est hospitalisé à la mission de Yambuku, au Zaïre, l'actuelle République démocratique du Congo. En moins de onze semaines, une maladie inconnue fait 318 malades et 280 morts. Médecins zaïrois, belges, français et américains identifient un nouveau virus, baptisé du nom d'une rivière, l'Ebola. Un récit qui éclaire l'épidémie qui frappe de nouveau la RDC.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le premier patient connu, un homme adulte, est hospitalisé fin août 1976 à l'hôpital de la mission de Yambuku, au Zaïre ; des dizaines de malades meurent d'une fièvre hémorragique en une semaine environ.",
+      "L'épidémie fait 318 cas et 280 morts en moins de onze semaines, soit une létalité de 88 % ; l'hôpital est fermé et la zone placée en quarantaine.",
+      "L'Institut de médecine tropicale d'Anvers isole le virus, les CDC américains l'identifient comme nouveau ; il est nommé d'après la rivière Ebola pour ne pas stigmatiser le village."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fièvre inconnue à la mission de Yambuku",
+        "text": "Fin août 1976, un homme adulte est hospitalisé à l'hôpital de la mission de Yambuku, au Zaïre, l'actuelle République démocratique du Congo, rapporte le Fogarty International Center des Instituts nationaux de santé américains (NIH). Il est le premier patient connu. Plusieurs dizaines de malades présentent ensuite le même syndrome de fièvre hémorragique et meurent en une semaine environ. Des médecins et responsables sanitaires zaïrois, belges et français sont les premiers à examiner les patients."
+      },
+      {
+        "kind": "fait",
+        "heading": "318 cas, 280 morts",
+        "text": "Selon la London School of Hygiene and Tropical Medicine (LSHTM), l'épidémie compte 318 cas et 280 morts en moins de onze semaines, soit un taux de létalité de 88 %. Quelques jours après la mort d'une religieuse belge sage-femme, la zone est placée en quarantaine et l'hôpital de Yambuku fermé, sur avis des responsables zaïrois, belges et français, indique le Fogarty International Center."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un nouveau virus, baptisé du nom d'une rivière",
+        "text": "Les premiers prélèvements arrivent à l'Institut de médecine tropicale d'Anvers, où une équipe comprenant Peter Piot et Guido Van der Groen isole et observe le virus, selon la LSHTM. Le laboratoire de Karl Johnson aux Centres de contrôle et de prévention des maladies (CDC) des États-Unis le reconnaît comme un virus nouveau. Karl Johnson propose de le nommer d'après la rivière Ebola plutôt que d'après le village de Yambuku, pour ne pas stigmatiser la communauté. Le signalement international et le partage des échantillons interviennent dans les cinq semaines suivant le début de l'épidémie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Yambuku éclaire l'actualité",
+        "text": "En 2016, une étude dirigée par Joel Breman, publiée dans le Journal of Infectious Diseases, compare 1976 à l'épidémie d'Afrique de l'Ouest de 2013-2016 : malgré des moyens techniques plus limités, les échantillons de 1976 avaient atteint les laboratoires environ deux mois plus tôt. Les auteurs plaident pour une détection plus rapide, des modèles de prévision plus solides et une meilleure coordination internationale. Ces leçons restent au cœur de la riposte alors qu'Ebola frappe de nouveau la RDC, cinquante ans après Yambuku."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que l'on savait, et ce que l'on a appris depuis",
+        "text": "Les enquêteurs de 1976 avaient conclu que les chauves-souris n'étaient pas le vecteur de la maladie ; les chauves-souris frugivores sont depuis considérées comme de probables réservoirs des filovirus, selon le Fogarty International Center. L'origine exacte de l'épidémie de Yambuku reste ainsi une question de recherche plus qu'un fait établi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "London School of Hygiene & Tropical Medicine – Analysis of 1976 Ebola outbreak holds lessons relevant today",
+        "url": "https://www.lshtm.ac.uk/newsevents/news/2016/analysis_1976_ebola_outbreak_.html"
+      },
+      {
+        "label": "Fogarty International Center (NIH) – Analysis of 1976 Ebola outbreak holds lessons relevant today",
+        "url": "https://fic.nih.gov/News/Pages/2016-ebola-outbreak-1976-lessons-relevant.aspx"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où et quand la première épidémie connue d'Ebola a-t-elle commencé ?",
+        "answer": "Fin août 1976, à l'hôpital de la mission de Yambuku, au Zaïre, l'actuelle République démocratique du Congo."
+      },
+      {
+        "question": "Quel a été le bilan de l'épidémie d'Ebola de 1976 à Yambuku ?",
+        "answer": "318 cas et 280 morts en moins de onze semaines, soit une létalité de 88 %."
+      },
+      {
+        "question": "Pourquoi le virus Ebola porte-t-il le nom d'une rivière ?",
+        "answer": "Karl Johnson, des CDC américains, a proposé le nom de la rivière Ebola plutôt que celui du village de Yambuku, pour ne pas stigmatiser la communauté."
+      },
+      {
+        "question": "Quel institut a isolé le virus Ebola en 1976 ?",
+        "answer": "L'Institut de médecine tropicale d'Anvers, avec une équipe comprenant Peter Piot et Guido Van der Groen."
+      }
+    ]
+  },
+  {
+    "slug": "stockholm-11-decembre-1945-fleming-avertit-que-la-penicilline-peut-cesser-d-agir",
+    "title": "Stockholm, 11 décembre 1945 : Fleming avertit que la pénicilline peut cesser d'agir",
+    "summary": "Le 11 décembre 1945, Alexander Fleming prononce à Stockholm sa conférence Nobel, intitulée « Penicillin ». Dix-sept ans après avoir remarqué une moisissure tueuse de bactéries, il prévient qu'un usage mal dosé de l'antibiotique peut rendre les microbes résistants. Le premier cas de résistance à la pénicilline est observé dès 1947. Un récit qui éclaire les alertes actuelles sur l'antibiorésistance.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En septembre 1928, Fleming remarque qu'une moisissure qui a contaminé ses boîtes de staphylocoques crée une zone sans bactéries ; il nomme pénicilline la substance antibactérienne et publie sa découverte en 1929.",
+      "Howard Florey et Ernst Chain purifient la pénicilline vers 1940, puis développent des méthodes de production de masse ; les trois chercheurs reçoivent le prix Nobel de médecine 1945.",
+      "Dans sa conférence Nobel du 11 décembre 1945, Fleming avertit qu'un homme mal informé pourrait se sous-doser et rendre ses microbes résistants ; le premier cas de résistance est observé en 1947."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une moisissure dans une boîte de culture",
+        "text": "En 1928, Alexander Fleming constate qu'une moisissure a poussé dans une de ses cultures bactériennes et que les bactéries meurent autour d'elle, rappelle la Fondation Nobel. Selon le réseau ReAct, consacré à la résistance aux antibiotiques, la moisissure qui avait contaminé ses boîtes de staphylocoques dorés avait créé une zone exempte de germes ; Fleming en conclut qu'elle produit une substance antibactérienne, qu'il nomme pénicilline, et note la date du 28 septembre 1928. Il publie sa découverte en 1929, sans grand écho au départ."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la paillasse à l'usine",
+        "text": "Une dizaine d'années plus tard, Howard Florey et Ernst Chain reprennent le travail laissé par Fleming. Selon la Fondation Nobel, ils mettent au point en 1940 une méthode de purification de la pénicilline. D'après ReAct, ils développent ensuite des méthodes de production de masse, et à la fin de la Seconde Guerre mondiale, les laboratoires pharmaceutiques américains produisent 650 milliards d'unités par mois. Les trois hommes reçoivent le prix Nobel de physiologie ou médecine 1945 pour la découverte de la pénicilline et de son effet curatif dans diverses maladies infectieuses."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'avertissement de Stockholm",
+        "text": "Le 11 décembre 1945, Fleming prononce sa conférence Nobel, intitulée « Penicillin ». Il y explique, selon les passages cités par ReAct, qu'il n'est pas difficile de rendre des microbes résistants à la pénicilline en laboratoire. Il imagine que la pénicilline pourra un jour être achetée par n'importe qui en magasin, et prévient du danger qu'un homme mal informé se sous-dose et, en exposant ses microbes à des quantités non mortelles du médicament, les rende résistants. Le premier cas de résistance à la pénicilline est observé en 1947, selon ReAct."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'avertissement de Fleming éclaire l'actualité",
+        "text": "Fleming avait décrit, dès la consécration de son antibiotique, le mécanisme qui inquiète aujourd'hui les autorités sanitaires : des doses insuffisantes sélectionnent les bactéries capables de survivre. La période 1950-1960, souvent appelée âge d'or de la découverte des antibiotiques, a fourni environ la moitié des antibiotiques couramment utilisés aujourd'hui, selon ReAct, et la survie à la pneumonie bactérienne est passée de 20 % à 85 % entre 1937 et 1964. La montée des bactéries multirésistantes menace ces acquis, ce qui donne à l'avertissement de 1945 une portée très actuelle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fondation Nobel – Sir Alexander Fleming, Nobel Lecture « Penicillin » (11 décembre 1945)",
+        "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/lecture/"
+      },
+      {
+        "label": "Fondation Nobel – Fleming, Chain, Florey 1945, pénicilline",
+        "url": "https://www.nobelprize.org/uploads/sites/2/2025/05/Fleming-Chain-Florey-1945-Penicillin.pdf"
+      },
+      {
+        "label": "ReAct – The discovery of antibiotics",
+        "url": "https://reactgroup.org/antibiotic-resistance/course-antibiotic-resistance-the-silent-tsunami/part-1/the-discovery-of-antibiotics"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a observé Alexander Fleming en 1928 ?",
+        "answer": "Qu'une moisissure ayant poussé dans une culture de bactéries les tuait autour d'elle ; il a nommé pénicilline la substance produite."
+      },
+      {
+        "question": "Qui a mis au point la purification puis la production de masse de la pénicilline ?",
+        "answer": "Howard Florey et Ernst Chain, qui ont partagé le prix Nobel de médecine 1945 avec Fleming."
+      },
+      {
+        "question": "Contre quel danger Fleming a-t-il mis en garde dans sa conférence Nobel de 1945 ?",
+        "answer": "Qu'une personne mal informée se sous-dose et, en exposant ses microbes à des doses non mortelles, les rende résistants à la pénicilline."
+      },
+      {
+        "question": "En quelle année le premier cas de résistance à la pénicilline a-t-il été observé ?",
+        "answer": "En 1947, deux ans seulement après l'avertissement de Fleming."
+      }
+    ]
+  },
+  {
+    "slug": "budapest-5-decembre-1994-l-ukraine-renonce-a-l-arme-nucleaire-contre-des",
+    "title": "Budapest, 5 décembre 1994 : l'Ukraine renonce à l'arme nucléaire contre des assurances",
+    "summary": "Le 5 décembre 1994, en marge d'un sommet de la CSCE à Budapest, la Russie, les États-Unis et le Royaume-Uni s'engagent à respecter l'indépendance et les frontières de l'Ukraine, qui adhère le même jour au traité de non-prolifération et renonce au troisième arsenal nucléaire du monde. Le mémorandum ne prévoit aucune garantie militaire. Un récit qui éclaire les débats actuels sur les garanties de sécurité offertes à Kiev.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À l'indépendance, l'Ukraine détient le troisième arsenal nucléaire du monde, avec environ 1 900 têtes stratégiques, selon l'Arms Control Association ; elle a remis ses 2 500 têtes tactiques à Moscou dès mai 1992.",
+      "Le 5 décembre 1994, l'Ukraine adhère au TNP comme État non doté ; Russie, États-Unis et Royaume-Uni s'engagent à respecter sa souveraineté et ses frontières et à saisir le Conseil de sécurité en cas de menace nucléaire.",
+      "Le texte ne contient aucune garantie militaire explicite ; sa portée juridique est discutée, et l'annexion de la Crimée en 2014 puis l'invasion de 2022 sont décrites comme des violations."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un arsenal hérité de l'URSS",
+        "text": "En 1991, l'Ukraine indépendante détient le troisième arsenal nucléaire du monde, dont environ 1 900 têtes stratégiques, 176 missiles intercontinentaux et 44 bombardiers stratégiques, selon l'Arms Control Association, centre d'expertise américain sur le contrôle des armements. Selon l'Agence fédérale allemande pour l'éducation civique (bpb), Kiev remet dès mai 1992 à Moscou les 2 500 têtes nucléaires tactiques présentes sur son sol. Le 23 mai 1992, le protocole de Lisbonne prévoit le retour à la Russie des armes nucléaires stationnées en Biélorussie, au Kazakhstan et en Ukraine, et le 14 janvier 1994 une déclaration trilatérale avec la Russie et les États-Unis engage l'Ukraine au désarmement complet, contre une aide économique et des assurances de sécurité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les engagements de Budapest",
+        "text": "Le 5 décembre 1994, lors de la réunion de la CSCE à Budapest, la Russie, l'Ukraine, la Biélorussie, le Kazakhstan, les États-Unis et le Royaume-Uni signent des mémorandums qui conditionnent l'adhésion des anciennes républiques soviétiques au traité de non-prolifération (TNP), explique la bpb. L'Ukraine y adhère le même jour comme État non doté de l'arme nucléaire. La Russie, les États-Unis et le Royaume-Uni s'engagent à respecter son indépendance, sa souveraineté et ses frontières existantes, à s'abstenir de toute contrainte militaire et, si elle était menacée d'armes nucléaires, à saisir le Conseil de sécurité de l'ONU. Le texte ne prévoit pas de garantie explicite d'assistance militaire. L'Ukraine transfère sa dernière tête nucléaire à la Russie le 1er juin 1996, selon l'Arms Control Association."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la Crimée à l'invasion de 2022",
+        "text": "Fin février 2014, des soldats russes occupent la Crimée, dont la Russie proclame l'annexion le 18 mars. Les États-Unis, le Royaume-Uni et l'Ukraine dénoncent alors une violation flagrante des assurances de sécurité du mémorandum de Budapest, selon l'Arms Control Association. Les puissances garantes ne réagissent pas militairement, relève la bpb, qui décrit aussi l'invasion à grande échelle lancée le 24 février 2022 comme une nouvelle violation."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un texte à la portée discutée",
+        "text": "Le statut juridique du mémorandum fait débat. Le gouvernement américain y voit une déclaration d'intention entre États plutôt qu'un traité contraignant en droit international ; d'autres juristes le jugent contraignant mais dépourvu de moyens de le faire respecter, indique la bpb. Pour certains experts, l'échec du mémorandum alimente directement le débat sur une adhésion de l'Ukraine à l'OTAN. Ces lectures restent des interprétations, non des faits établis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Budapest éclaire l'actualité",
+        "text": "Alors que les alliés de Kiev discutent de garanties de sécurité pour l'Ukraine, l'expérience de 1994 sert de référence : des assurances politiques, sans mécanisme militaire automatique, n'ont pas empêché les atteintes à son territoire. Elle pèse aussi sur la non-prolifération, car elle interroge la valeur des promesses faites à un pays qui renonce à l'arme nucléaire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundeszentrale für politische Bildung (bpb) – 5. Dezember 1994: Budapester Memorandum",
+        "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/557151/5-dezember-1994-budapester-memorandum/"
+      },
+      {
+        "label": "Arms Control Association – Ukraine, Nuclear Weapons, and Security Assurances at a Glance",
+        "url": "https://www.armscontrol.org/factsheets/ukraine-nuclear-weapons"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a obtenu l'Ukraine par le mémorandum de Budapest du 5 décembre 1994 ?",
+        "answer": "L'engagement de la Russie, des États-Unis et du Royaume-Uni à respecter son indépendance et ses frontières et à saisir le Conseil de sécurité en cas de menace nucléaire."
+      },
+      {
+        "question": "Quelle était la taille de l'arsenal nucléaire de l'Ukraine en 1991 ?",
+        "answer": "Le troisième du monde, avec environ 1 900 têtes stratégiques, selon l'Arms Control Association."
+      },
+      {
+        "question": "Le mémorandum de Budapest contient-il une garantie militaire ?",
+        "answer": "Non, il ne prévoit aucune garantie explicite d'assistance militaire, seulement des assurances politiques."
+      },
+      {
+        "question": "Quand l'Ukraine a-t-elle transféré sa dernière tête nucléaire à la Russie ?",
+        "answer": "Le 1er juin 1996."
+      }
+    ]
+  },
+  {
+    "slug": "overend-gurney-mai-1866-la-faillite-qui-a-appris-aux-banques-centrales-a-preter",
+    "title": "Overend Gurney, mai 1866 : la faillite qui a appris aux banques centrales à prêter",
+    "summary": "Le 10 mai 1866, la première maison d'escompte de Londres cesse ses paiements. La Banque d'Angleterre refuse de la sauver mais prête massivement au reste du marché : un épisode que Walter Bagehot érigera en doctrine du prêteur en dernier ressort. Récit fondé sur deux analyses publiées par la Banque d'Angleterre en 2016 et sur une étude de l'université Yale.",
+    "topic": "finance",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Overend, Gurney & Company, maison d'escompte londonienne, détenait dans les années 1850 autant de dépôts que ses trois principaux concurrents réunis.",
+      "Jugée insolvable, elle se voit refuser l'aide de la Banque d'Angleterre le 9 mai 1866 et suspend ses paiements le lendemain, ce qui déclenche une panique.",
+      "La Banque prête alors plus de 4 millions de livres en un jour, à un taux porté à 10 % : l'épisode nourrit la règle de Bagehot, prêter largement à taux élevé contre de bonnes garanties."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une maison géante devenue société par actions",
+        "text": "Née en 1807 du rachat d'un courtier londonien par Samuel Gurney, Overend, Gurney & Company escomptait des effets de commerce à grande échelle. Dans les années 1850, ses dépôts égalaient ceux de ses trois principaux concurrents réunis. À partir de la fin de 1860, la maison perd en moyenne environ 500 000 livres par an ; elle sera ensuite jugée insolvable d'environ 4 à 5 millions de livres, pour un bilan d'environ 20 millions. En juillet 1865, elle se transforme en société à responsabilité limitée et place des actions dans le public, dont le cours tombera à 12,25 livres au moment de l'effondrement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le refus, puis le « vendredi noir »",
+        "text": "Le 9 mai 1866, Overend Gurney demande l'aide de la Banque d'Angleterre. Après examen des comptes, la Banque refuse : elle juge la maison insolvable, et non simplement à court de liquidités. Le 10 mai à 15 h 30, la société suspend ses paiements. Le lendemain, que The Times appelle le « vendredi noir », les déposants se ruent aux guichets des banques pour retirer leur argent."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Banque prête au marché plutôt qu'à la faillie",
+        "text": "Le 11 mai, la Banque d'Angleterre avance plus de 4 millions de livres en une seule journée contre des titres d'État et des effets de commerce. Ses réserves tombent d'environ 5,7 millions à 3 millions de livres ou moins. Son taux minimum d'escompte est relevé à 10 %. Le chancelier de l'Échiquier, William Gladstone, suspend la loi bancaire de 1844 pour lui permettre d'émettre des billets non couverts par l'or ; la Banque n'aura finalement pas besoin d'user de ce pouvoir. Plusieurs courtiers insolvables tombent, mais le système dans son ensemble tient. Selon l'étude de l'université Yale, environ 200 sociétés financières ont fait faillite pendant la panique, et le taux est resté à 10 % jusqu'au 16 août 1866."
+      },
+      {
+        "kind": "analyse",
+        "heading": "De Lombard Street aux banques centrales d'aujourd'hui",
+        "text": "En 1873, le journaliste Walter Bagehot tire de cette crise une leçon passée à la postérité dans Lombard Street : en cas de panique, la banque centrale doit prêter largement, à un taux élevé et contre de bonnes garanties, en ayant annoncé à l'avance qu'elle le ferait. Selon l'analyse publiée par la Banque d'Angleterre, le taux élevé sert à trier les emprunteurs et à limiter l'aléa moral. Le récit éclaire l'actualité : chaque fois que des banques centrales distinguent une banque à sauver d'un marché à soutenir en liquidité, elles reprennent la distinction faite en 1866 entre insolvabilité et manque de liquidités."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste débattu",
+        "text": "Les auteurs de la Banque d'Angleterre notent que les effets sur l'économie réelle sont restés limités, car Overend Gurney prêtait peu aux entreprises productives. Savoir si un sauvetage aurait coûté moins cher qu'une faillite reste une question d'interprétation, que les sources consultées ne tranchent pas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque d'Angleterre, Quarterly Bulletin 2016 T2 : The demise of Overend Gurney",
+        "url": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2016/the-demise-of-overend-gurney"
+      },
+      {
+        "label": "Bank Underground (blog des économistes de la Banque d'Angleterre), 21 décembre 2016",
+        "url": "https://bankunderground.co.uk/2016/12/21/unto-us-a-lender-of-last-resort-is-born-overend-gurney-goes-bust-in-1866/"
+      },
+      {
+        "label": "Yale Program on Financial Stability : Bank of England lending during the panic of 1866",
+        "url": "https://newbagehot.yale.edu/docs/united-kingdom-bank-england-lending-during-panic-1866"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi la Banque d'Angleterre a-t-elle refusé de sauver Overend Gurney en mai 1866 ?",
+        "answer": "Après examen de ses comptes, elle l'a jugée insolvable, et non simplement à court de liquidités."
+      },
+      {
+        "question": "Combien la Banque d'Angleterre a-t-elle prêté le 11 mai 1866, au lendemain de la faillite ?",
+        "answer": "Plus de 4 millions de livres en une seule journée, contre des titres d'État et des effets de commerce."
+      },
+      {
+        "question": "Quelle règle Walter Bagehot a-t-il tirée de la crise de 1866 dans Lombard Street ?",
+        "answer": "En cas de panique, la banque centrale doit prêter largement, à un taux élevé et contre de bonnes garanties, en l'ayant annoncé à l'avance."
+      },
+      {
+        "question": "À quel niveau la Banque d'Angleterre a-t-elle porté son taux minimum d'escompte en mai 1866 ?",
+        "answer": "À 10 %."
+      }
+    ]
+  },
+  {
+    "slug": "flixborough-1er-juin-1974-la-canalisation-provisoire-qui-a-rase-une-usine",
+    "title": "Flixborough, 1er juin 1974 : la canalisation provisoire qui a rasé une usine chimique",
+    "summary": "Un samedi après-midi de juin 1974, une conduite de dérivation installée à la hâte cède dans l'usine de caprolactame de Nypro, en Angleterre. Le nuage de cyclohexane explose et tue 28 salariés. Récit d'après l'autorité britannique de sécurité au travail (HSE) et les Archives nationales britanniques.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 1er juin 1974 vers 16 h 53, l'usine Nypro de Flixborough, qui fabriquait du caprolactame pour le nylon, est détruite par l'explosion d'un nuage de cyclohexane.",
+      "28 salariés meurent, dont 18 dans la salle de contrôle, et 36 sont blessés sur le site ; 53 blessés sont recensés à l'extérieur.",
+      "La cause : une conduite provisoire posée entre deux réacteurs pour éviter d'arrêter la production, sans évaluation complète ni essai sous pression."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un réacteur fissuré et une production à maintenir",
+        "text": "Le 27 mars 1974, une fissure verticale laissant fuir du cyclohexane est découverte sur le réacteur n° 5 de l'usine Nypro, au bord de la Trent. Plutôt que de le réparer, l'entreprise le retire et installe une conduite de dérivation reliant les réacteurs n° 4 et n° 6, afin que la production continue. Selon le HSE, cette modification est faite sans évaluation complète de ses conséquences, sans plan, et la tuyauterie n'est pas éprouvée sous pression."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le 1er juin à 16 h 53",
+        "text": "En fin d'après-midi du samedi 1er juin, la dérivation de 20 pouces se rompt. Le cyclohexane libéré forme un nuage inflammable qui trouve une source d'allumage et explose. Les Archives nationales britanniques rapportent une puissance estimée à 16 tonnes de TNT et une détonation entendue à plus de 30 miles, à Grimsby. Les incendies brûlent une dizaine de jours. Le bilan est de 28 morts parmi les salariés, dont 18 dans la salle de contrôle, dont les vitres ont volé en éclats et le toit s'est effondré ; personne n'est tué hors du site. Le HSE souligne que le bilan aurait sans doute été plus lourd un jour de semaine, les bureaux étant vides."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les leçons retenues",
+        "text": "Le rapport d'enquête officiel publié en 1975 conclut que la conduite, mal soutenue, a cédé sous des contraintes imprévues lors d'une surpression. Le HSE en tire des leçons qui structurent encore la sécurité des procédés : procédures de modification des installations, codes de conception des tuyauteries, implantation des bâtiments occupés et conception des salles de contrôle. Selon les Archives nationales, la catastrophe a ouvert un grand débat public et rendu les règles bien plus strictes ; la Royal Society of Chemistry note que les réglementations britanniques sur les procédés industriels dangereux ont été nettement durcies, et qu'environ 1 800 bâtiments voisins ont été endommagés. Ce récit éclaire l'actualité industrielle : chaque fois qu'une usine sous pression de production modifie une installation dangereuse, la question posée à Flixborough revient."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une cause encore discutée",
+        "text": "La thèse officielle de la rupture de la dérivation n'a pas fait l'unanimité. Selon les Archives nationales, l'ingénieur Ralph King et John Cox ont proposé d'autres scénarios, dont une réaction entre de l'eau et du cyclohexane chaud dans un réacteur ; le débat continue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "HSE : Flixborough (Nypro UK) Explosion 1st June 1974",
+        "url": "https://www.hse.gov.uk/Comah/sragtech/caseflixboroug74.htm"
+      },
+      {
+        "label": "The National Archives (Royaume-Uni) : Flixborough, 1 June 1974",
+        "url": "https://blog.nationalarchives.gov.uk/flixborough-1-june-1974/"
+      },
+      {
+        "label": "Royal Society of Chemistry, Education : On this day, Flixborough disaster",
+        "url": "https://edu.rsc.org/resources/on-this-day-jun-01--flixborough-disaster/10601.article"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle modification est à l'origine de la catastrophe de Flixborough en 1974 ?",
+        "answer": "Une conduite de dérivation provisoire posée entre deux réacteurs pour continuer la production, sans évaluation complète ni essai sous pression."
+      },
+      {
+        "question": "Combien de salariés sont morts à Flixborough le 1er juin 1974 ?",
+        "answer": "28 salariés, dont 18 dans la salle de contrôle."
+      },
+      {
+        "question": "Quel produit inflammable a formé le nuage qui a explosé à Flixborough ?",
+        "answer": "Du cyclohexane, libéré par la rupture de la conduite de dérivation."
+      },
+      {
+        "question": "Que fabriquait l'usine Nypro de Flixborough ?",
+        "answer": "Du caprolactame, utilisé pour fabriquer du nylon."
+      }
+    ]
+  },
+  {
+    "slug": "nickel-8-mars-2022-le-jour-ou-la-bourse-des-metaux-de-londres-a-arrete-ses",
+    "title": "Nickel, 8 mars 2022 : le jour où la Bourse des métaux de Londres a arrêté ses cotations",
+    "summary": "Dans la nuit du 8 mars 2022, le prix du nickel à trois mois dépasse 100 000 dollars sur le London Metal Exchange, plus du double de la veille. La Bourse suspend le marché pendant huit jours et annule toutes les transactions de la journée. Récit d'après les autorités britanniques, dont l'amende infligée en 2025.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 8 mars 2022, peu après l'invasion de l'Ukraine par la Russie, le contrat nickel à trois mois du LME dépasse 100 000 dollars, plus du double de sa clôture du 7 mars, l'essentiel en un peu plus d'une heure.",
+      "Le LME suspend le marché du nickel, annule toutes les transactions du 8 mars et ne reprend les cotations que le 16 mars 2022.",
+      "Le régulateur britannique, la FCA, a infligé au LME une amende de 9,2 millions de livres, sa première sanction contre une Bourse reconnue au Royaume-Uni."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une envolée en pleine nuit",
+        "text": "Entre le 4 et le 8 mars 2022, le contrat de nickel à trois mois du London Metal Exchange (LME) connaît une volatilité extrême, dans des marchés de matières premières secoués par l'invasion de l'Ukraine par la Russie. Aux premières heures du 8 mars, le prix franchit 100 000 dollars, plus du double de la clôture du 7 mars ; l'essentiel de la hausse se produit en un peu plus d'une heure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Suspension et annulation",
+        "text": "Le 8 mars, le LME conclut qu'un marché désordonné s'est formé et suspend les cotations du nickel. Il annule toutes les transactions conclues ce jour-là. Le marché rouvre le 16 mars 2022, après huit jours d'arrêt. Le 4 avril, la FCA, la Banque d'Angleterre et l'autorité prudentielle (PRA) annoncent des revues de la gestion de la crise par le LME et par sa chambre de compensation, LME Clear, ainsi qu'un examen des entreprises qui détenaient d'importantes positions sur le nickel."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une amende pour défaut de vigilance",
+        "text": "La FCA a ensuite infligé au LME une amende de 9,2 millions de livres, ramenée par une réduction de 30 % accordée pour un règlement rapide ; sans elle, l'amende aurait été de 13,2 millions. Le régulateur reproche à la Bourse de ne pas avoir disposé de contrôles adaptés à un marché sous forte tension : pendant les heures asiatiques, de 1 h à 7 h GMT, la surveillance reposait sur des agents peu formés à repérer un marché désordonné, la hausse n'a pas été signalée aux responsables seuls habilités à décider, et les limites automatiques de variation de prix ont même été désactivées au plus fort de la volatilité."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cet épisode éclaire l'actualité",
+        "text": "L'épisode de 2022 montre que le prix de référence d'un métal suivi de près par l'industrie peut se dérégler en quelques heures, au point que la Bourse annule elle-même les échanges. Il rappelle que la sécurité d'approvisionnement en métaux ne dépend pas seulement des mines et des usines, mais aussi du bon fonctionnement des marchés où se fixent les prix, sujet que les régulateurs britanniques ont placé au cœur de leurs revues."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que les sources ne tranchent pas",
+        "text": "Les documents officiels consultés décrivent les défaillances de contrôle du LME, mais ne détaillent pas les positions des intervenants à l'origine de la flambée. Juger si l'annulation des transactions était la meilleure réponse relève de l'interprétation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCA : First FCA enforcement action and fine against a Recognised Investment Exchange",
+        "url": "https://www.fca.org.uk/news/press-releases/first-fca-enforcement-action-and-fine-against-recognised-investment-exchange"
+      },
+      {
+        "label": "Banque d'Angleterre, FCA et PRA : déclaration conjointe sur le LME et LME Clear, 4 avril 2022",
+        "url": "https://www.bankofengland.co.uk/news/2022/april/joint-statement-from-uk-financial-regulation-authorities-on-london-metal-exchange-and-lme-clear"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel prix le nickel à trois mois a-t-il dépassé sur le LME le 8 mars 2022 ?",
+        "answer": "100 000 dollars, plus du double de sa clôture de la veille."
+      },
+      {
+        "question": "Qu'a fait le London Metal Exchange des transactions de nickel du 8 mars 2022 ?",
+        "answer": "Il les a toutes annulées et a suspendu le marché du nickel pendant huit jours."
+      },
+      {
+        "question": "Quelle amende la FCA a-t-elle infligée au LME pour la crise du nickel ?",
+        "answer": "9,2 millions de livres, sa première sanction contre une Bourse reconnue au Royaume-Uni."
+      },
+      {
+        "question": "Quand les cotations du nickel ont-elles repris sur le LME après la suspension de 2022 ?",
+        "answer": "Le 16 mars 2022."
+      }
+    ]
+  },
+  {
+    "slug": "groningue-du-gisement-geant-de-1959-aux-seismes-qui-ont-ferme-le-robinet-en-2024",
+    "title": "Groningue : du gisement géant de 1959 aux séismes qui ont fermé le robinet en 2024",
+    "summary": "Découvert en 1959 dans le nord des Pays-Bas, le gisement de Groningue a fourni pendant plus d'un demi-siècle une grande part du gaz du pays et des recettes de l'État. Les séismes liés à son exploitation ont conduit à sa fermeture définitive, entrée en vigueur le 19 avril 2024. Récit d'après le Center on Global Energy Policy de l'université Columbia et le gouvernement néerlandais.",
+    "topic": "energie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1959, le forage Slochteren-1 découvre le gisement de Groningue ; les premières estimations, environ 60 milliards de m³, se révèleront très prudentes.",
+      "Le gaz passe de 1,4 % de la consommation d'énergie néerlandaise en 1960 à 52 % en 1978, et sa part des recettes de l'État culmine à 19 % en 1982.",
+      "Après le séisme de magnitude 3,6 de Huizinge en 2012, la production est réduite, puis la loi de fermeture entre en vigueur le 19 avril 2024."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une découverte sous-estimée",
+        "text": "En 1959, le forage Slochteren-1 met au jour le gisement de Groningue, exploité par NAM, une association de Shell et d'Esso. La première estimation, environ 60 milliards de mètres cubes, est jugée ensuite trop prudente : en 1962, la note du ministre De Pous retient 150 milliards de m³ de réserves prouvées et 400 milliards de réserves possibles. Le Center on Global Energy Policy de Columbia évalue aujourd'hui le gaz initialement en place à près de 2 900 milliards de m³, dont environ 2 070 milliards produits fin 2017. L'exploitation à grande échelle commence en 1963."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays converti au gaz",
+        "text": "Le gaz naturel passe de 1,4 % de la consommation d'énergie des Pays-Bas en 1960 à 52 % en 1978. Sa part dans les recettes publiques passe de 1,5 % en 1969 à un sommet de 19 % en 1982. La production atteint 53,9 milliards de m³ en 2013."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les séismes et la fermeture",
+        "text": "Le lien entre l'extraction et des tremblements de terre est établi officiellement à la fin des années 1980. Le séisme de Huizinge, de magnitude 3,6 en 2012, retourne l'opinion. Le plafond de production tombe à 42,5 milliards de m³ en 2014, puis à 27 milliards en 2015-2016 et 21,6 milliards en 2017. Après le séisme de Zeerijp, de magnitude 3,4, début 2018, le gouvernement décide en mars 2018 de sortir de Groningue d'ici 2030. La fin est finalement avancée : la loi de fermeture est publiée le 18 avril 2024 et entre en vigueur le 19 avril. Ce jour-là, le secrétaire d'État Hans Vijlbrief la signe symboliquement à Kolham, là où le gaz avait été trouvé, en déclarant que le robinet est fermé et le restera."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Ce gisement a été fermé alors qu'il contenait encore du gaz, pour des raisons de sécurité locale. Son histoire éclaire les débats actuels sur l'approvisionnement gazier européen et les stocks : le gaz que les Pays-Bas tiraient de leur propre sous-sol doit désormais venir d'autres sources."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste incertain",
+        "text": "En 2018, Columbia estimait à environ 450 milliards de m³ le gaz qui resterait sous terre, pour une valeur d'environ 70 milliards d'euros aux prix de l'époque. Ces montants dépendent des hypothèses de prix et de récupération et ne sont qu'un ordre de grandeur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Center on Global Energy Policy, université Columbia : Termination of Groningen Gas Production",
+        "url": "https://www.energypolicy.columbia.edu/publications/termination-groningen-gas-production-background-and-next-steps"
+      },
+      {
+        "label": "Gouvernement des Pays-Bas (Rijksoverheid) : la loi de fermeture du Groningenveld entre en vigueur le 19 avril",
+        "url": "https://www.rijksoverheid.nl/onderwerpen/gaswinning-in-groningen/nieuws/2024/04/18/wet-sluiting-groningenveld-gaat-per-19-april-in"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "groningue-recettes-publiques",
+        "kind": "comparaison",
+        "headline": "Le gaz de Groningue a pesé jusqu'à 19 % des recettes de l'État néerlandais",
+        "source": {
+          "label": "Center on Global Energy Policy, université Columbia",
+          "url": "https://www.energypolicy.columbia.edu/publications/termination-groningen-gas-production-background-and-next-steps"
+        },
+        "asOf": "1982-12-31",
+        "note": "Part des revenus du gaz dans les recettes publiques.",
+        "imageQuery": "Dutch government building",
+        "items": [
+          {
+            "value": 1.5,
+            "unit": "%",
+            "label": "1969",
+            "scope": "Pays-Bas",
+            "period": "1969",
+            "denominator": "recettes de l'État",
+            "decimals": 1
+          },
+          {
+            "value": 19,
+            "unit": "%",
+            "label": "1982",
+            "scope": "Pays-Bas",
+            "period": "1982",
+            "denominator": "recettes de l'État"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "groningue-pic-production",
+        "kind": "stat",
+        "headline": "53,9 milliards de m³ extraits en 2013, avant les baisses de production",
+        "source": {
+          "label": "Center on Global Energy Policy, université Columbia",
+          "url": "https://www.energypolicy.columbia.edu/publications/termination-groningen-gas-production-background-and-next-steps"
+        },
+        "asOf": "2013-12-31",
+        "imageQuery": "natural gas wellhead",
+        "measure": {
+          "value": 53.9,
+          "unit": "milliards de m³",
+          "label": "Production du gisement de Groningue",
+          "scope": "Groningue",
+          "period": "2013",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "En quelle année le gisement de gaz de Groningue a-t-il été découvert ?",
+        "answer": "En 1959, par le forage Slochteren-1."
+      },
+      {
+        "question": "Quel séisme a retourné l'opinion contre l'exploitation du gaz de Groningue ?",
+        "answer": "Le séisme de Huizinge, de magnitude 3,6, en 2012."
+      },
+      {
+        "question": "Quand la loi de fermeture du gisement de Groningue est-elle entrée en vigueur ?",
+        "answer": "Le 19 avril 2024."
+      },
+      {
+        "question": "Quelle part de la consommation d'énergie néerlandaise le gaz représentait-il en 1978 ?",
+        "answer": "52 %, contre 1,4 % en 1960."
+      }
+    ]
+  },
+  {
+    "slug": "1997-un-skipper-decouvre-la-grande-zone-d-ordures-du-pacifique-nord",
+    "title": "1997 : un skipper découvre la « grande zone d'ordures » du Pacifique Nord",
+    "summary": "En 1997, Charles Moore traverse le gyre subtropical du Pacifique Nord et découvre une mer parsemée de fragments de plastique. L'expression « Great Pacific Garbage Patch » s'impose, souvent mal comprise. Récit d'après National Geographic, l'agence américaine NOAA et l'étude publiée en 2018 dans Scientific Reports.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1997, le capitaine Charles Moore, rentrant de Hawaï vers la Californie après une course, voit des millions de morceaux de plastique en traversant le gyre subtropical du Pacifique Nord.",
+      "Selon la NOAA, ces « zones d'ordures » ne sont pas des îles de déchets visibles par satellite : les débris sont dispersés, souvent petits, et leurs contours bougent sans cesse.",
+      "Une étude de 2018 estime la zone à environ 1,6 million de km² et 79 000 tonnes de plastique, dont au moins 46 % de filets de pêche en masse."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une découverte au retour d'une course",
+        "text": "En 1997, Charles Moore, capitaine de bateau de course et fondateur de l'Algalita Marine Research Foundation, rentre de Hawaï vers la Californie après une régate. En traversant le gyre subtropical du Pacifique Nord, un vaste système de courants dont le centre calme piège les débris, son équipage et lui aperçoivent des millions de morceaux de plastique autour du bateau. Selon National Geographic, des océanographes avaient déjà prédit l'existence d'une telle accumulation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas une île, plutôt une soupe",
+        "text": "L'agence américaine NOAA souligne que l'expression « Great Pacific Garbage Patch » vient surtout des médias et peut tromper : il ne s'agit pas d'une masse continue de déchets visibles sur des photos aériennes ou satellite. Les débris sont répartis sur de grandes surfaces et dans la couche supérieure de l'eau ; on peut traverser la zone sans rien voir en surface. Une grande partie est faite de petits morceaux de plastique flottants difficiles à voir à l'œil nu, et la taille de la zone change constamment avec les courants et les vents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la mesure de 2018 a montré",
+        "text": "En 2018, une équipe menée par Laurent Lebreton publie dans Scientific Reports une estimation fondée sur 652 traits de filet réalisés par 18 navires entre juillet et septembre 2015, puis sur des survols aériens en octobre 2016. La zone couvre environ 1,6 million de km² et contiendrait 79 000 tonnes de plastique, dans une fourchette de 45 000 à 129 000 tonnes, soit environ 1 800 milliards de morceaux. Les microplastiques représentent 94 % des morceaux mais seulement 8 % de la masse ; les filets de pêche pèsent au moins 46 % de la masse. Cette estimation est de quatre à seize fois supérieure aux évaluations précédentes, et les auteurs concluent que le plastique s'y accumule rapidement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La découverte de Moore a donné une image au plastique qui échappe à la collecte et au recyclage. Elle montre aussi pourquoi le nettoyage en mer ne suffit pas : selon National Geographic, la NOAA a estimé qu'il faudrait 67 navires pendant un an pour nettoyer moins de 1 % du Pacifique Nord, et des filets fins captureraient aussi la faune marine. D'où l'attention portée, dans les débats actuels sur les déchets, à ce qui se passe en amont : collecte, recyclage et engins de pêche perdus."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des chiffres à manier avec prudence",
+        "text": "La NOAA rappelle que ces zones sont difficiles à mesurer précisément. La fourchette de l'étude de 2018, de 45 000 à 129 000 tonnes, montre l'ampleur de l'incertitude ; les comparaisons de surface avec des pays, fréquentes dans les médias, ne disent rien de la densité réelle des débris."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Geographic Education : Great Pacific Garbage Patch",
+        "url": "https://education.nationalgeographic.org/resource/great-pacific-garbage-patch/"
+      },
+      {
+        "label": "NOAA National Ocean Service : How big is the Great Pacific Garbage Patch?",
+        "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html"
+      },
+      {
+        "label": "Lebreton et al., Scientific Reports, 2018 : Evidence that the Great Pacific Garbage Patch is rapidly accumulating plastic",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5864935"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui a découvert la grande zone d'ordures du Pacifique, et en quelle année ?",
+        "answer": "Le capitaine Charles Moore, en 1997, en rentrant de Hawaï vers la Californie."
+      },
+      {
+        "question": "La « grande zone d'ordures » du Pacifique est-elle une île de déchets visible par satellite ?",
+        "answer": "Non : selon la NOAA, les débris sont dispersés, souvent petits, et ne forment pas une masse continue visible d'en haut."
+      },
+      {
+        "question": "Quelle masse de plastique l'étude de 2018 attribue-t-elle à la zone d'ordures du Pacifique ?",
+        "answer": "Environ 79 000 tonnes, dans une fourchette de 45 000 à 129 000 tonnes."
+      },
+      {
+        "question": "Quelle catégorie de déchets pèse au moins 46 % de la masse de plastique de la zone ?",
+        "answer": "Les filets de pêche."
+      }
+    ]
+  },
+  {
     "slug": "italie-feu-vert-sous-conditions-au-rachat-de-monte-dei-paschi-par-intesa",
     "title": "Italie : feu vert sous conditions au rachat de Monte dei Paschi par Intesa Sanpaolo",
     "summary": "L'Autorité italienne de la concurrence (AGCM) a autorisé le 2 décembre 2026, avec des conditions, la prise de contrôle de la banque Monte dei Paschi di Siena (MPS) par Intesa Sanpaolo, au moyen d'une offre publique d'échange sur toutes les actions MPS. Intesa devra céder de nombreuses agences de MPS, en plus de celles déjà promises à l'assureur Unipol, et respecter des engagements sur sa participation indirecte dans l'assureur Generali. L'offre reste ouverte jusqu'au 22 janvier 2027, sauf prolongation. Article fondé sur le communiqué de l'AGCM, recoupé par Milano Finanza et Yahoo Finance Italia.",

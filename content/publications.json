@@ -1,5 +1,613 @@
 [
   {
+    "slug": "marins-dans-les-zones-de-guerre-l-omi-demande-l-aide-du-conseil-de-securite",
+    "title": "Marins dans les zones de guerre : l'OMI demande l'aide du Conseil de sécurité",
+    "summary": "Le 3 décembre 2026, le Conseil de sécurité de l'ONU, présidé ce mois-ci par le Liberia, a consacré un débat public à la protection des marins civils exposés aux conflits armés. Le secrétaire général de l'Organisation maritime internationale (OMI), Arsenio Dominguez, a demandé au Conseil de condamner les attaques contre les navires marchands et de soutenir la libération des marins détenus. Il a recensé 150 attaques cette année dans le golfe Persique et le détroit d'Ormuz. Article fondé sur la présentation du débat par ONU Info, sur la déclaration de M. Dominguez diffusée par l'OMI et reprise par Hellenic Shipping News, et sur la presse libérienne.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil de sécurité a tenu le 3 décembre 2026, sous présidence libérienne, un débat public consacré à la protection des marins civils touchés par les conflits armés.",
+      "Selon le secrétaire général de l'OMI, le golfe Persique et le détroit d'Ormuz ont connu 150 attaques cette année, qui ont fait 26 morts au 2 décembre 2026.",
+      "En mer Noire et en mer d'Azov, l'OMI compte plus de 170 attaques depuis juillet et au moins 53 marins tués ; en avril, la Chine et la Russie avaient bloqué par leur veto un projet de résolution sur Ormuz."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un débat voulu par la présidence libérienne",
+        "text": "Le Liberia, qui préside le Conseil de sécurité en décembre 2026, a ouvert son mandat par un débat public sur la sécurité maritime, le 3 décembre. Selon le quotidien libérien The New Dawn, le président Joseph Boakai devait le présider, avec parmi les intervenants attendus le secrétaire général de l'ONU, António Guterres, le directeur général de l'Organisation internationale du travail, Gilbert Houngbo, le secrétaire général de l'OMI, Arsenio Dominguez, et deux marins. ONU Info rappelle que l'OMI a confirmé 146 incidents de sécurité visant des navires au Moyen-Orient depuis le début, le 28 février, des frappes américaines et israéliennes contre l'Iran et des ripostes qui ont suivi, avec au moins 25 marins tués."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'OMI demande au Conseil",
+        "text": "Dans sa déclaration, Arsenio Dominguez a demandé au Conseil de soutenir le maintien de voies maritimes ouvertes et sûres, de condamner les attaques contre les navires marchands et leurs équipages, de promouvoir le respect du droit international et d'appuyer les efforts diplomatiques pour libérer les marins détenus ou pris en otage. Il a dressé un bilan par zone : 150 attaques et 26 morts dans le golfe Persique et le détroit d'Ormuz au 2 décembre, plus de 170 attaques depuis juillet en mer Noire et en mer d'Azov, avec au moins 53 marins tués, six attaques en mer Rouge en juillet et en août, qui ont fait quatre morts, et six navires détournés dans l'ouest de l'océan Indien, où 22 marins restent otages."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des chiffres qui ne se recoupent pas exactement",
+        "text": "Les bilans varient selon les sources et les dates d'arrêté. ONU Info cite 146 incidents et au moins 25 morts au Moyen-Orient, quand M. Dominguez parle de 150 attaques et de 26 morts au 2 décembre pour le golfe Persique et Ormuz. Pour la mer Noire, ONU Info cite la Fédération internationale des ouvriers du transport, qui compte au moins 40 marins tués cette année. Ces écarts tiennent aux périmètres et aux méthodes de recensement ; ils ne changent pas le constat d'une hausse des attaques contre la marine marchande."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un Conseil divisé sur la question",
+        "text": "Le débat n'avait pas pour objet d'adopter une résolution, et aucun texte n'a été signalé à son issue dans les sources consultées. ONU Info rappelle qu'en avril, la Chine et la Russie avaient opposé leur veto à un projet de résolution qui aurait encouragé des efforts coordonnés pour protéger la navigation dans le détroit d'Ormuz. Selon l'OMI, environ 2,6 millions de marins travaillent sur plus de 85 000 navires, qui transportent quelque 12,3 milliards de tonnes de marchandises par an."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Security Council LIVE: Protecting seafarers caught in the crossfire, 3 décembre 2026",
+        "url": "https://news.un.org/en/story/2026/12/1168924"
+      },
+      {
+        "label": "Organisation maritime internationale, déclaration du secrétaire général au Conseil de sécurité, reprise par Hellenic Shipping News, 4 décembre 2026",
+        "url": "https://www.hellenicshippingnews.com/imo-secretary-general-seeks-un-security-council-support-to-protect-seafarers-and-shipping-lanes/"
+      },
+      {
+        "label": "The New Dawn (Liberia) — Boakai Chairs UNSC Maritime Security Debate Today, 3 décembre 2026",
+        "url": "https://www.thenewdawnliberia.com/boakai-chairs-unsc-maritime-security-debate-today/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "dataCards": [
+      {
+        "id": "marins-tues-par-zone",
+        "kind": "comparaison",
+        "headline": "Marins tués en 2026 selon l'OMI : le golfe Persique et la mer Noire concentrent les pertes",
+        "source": {
+          "label": "OMI, via Hellenic Shipping News",
+          "url": "https://www.hellenicshippingnews.com/imo-secretary-general-seeks-un-security-council-support-to-protect-seafarers-and-shipping-lanes/"
+        },
+        "asOf": "2026-12-02",
+        "note": "Périodes différentes selon les zones : les chiffres ne s'additionnent pas.",
+        "imageQuery": "cargo ship crew deck",
+        "items": [
+          {
+            "value": 26,
+            "unit": "morts",
+            "label": "Golfe Persique et détroit d'Ormuz",
+            "scope": "Marins tués lors d'attaques",
+            "period": "2026, au 2 décembre"
+          },
+          {
+            "value": 53,
+            "unit": "morts",
+            "label": "Mer Noire et mer d'Azov",
+            "scope": "Marins tués, au moins",
+            "period": "Depuis juillet 2026"
+          },
+          {
+            "value": 4,
+            "unit": "morts",
+            "label": "Mer Rouge",
+            "scope": "Marins tués lors de six attaques",
+            "period": "Juillet et août 2026"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "flotte-mondiale-marins",
+        "kind": "stat",
+        "headline": "Environ 2,6 millions de marins font tourner la flotte marchande mondiale",
+        "source": {
+          "label": "OMI, via Hellenic Shipping News",
+          "url": "https://www.hellenicshippingnews.com/imo-secretary-general-seeks-un-security-council-support-to-protect-seafarers-and-shipping-lanes/"
+        },
+        "asOf": "2026-12-03",
+        "imageQuery": "container port cranes",
+        "measure": {
+          "value": 2.6,
+          "unit": "millions de marins",
+          "label": "Marins en activité",
+          "scope": "Flotte marchande mondiale, plus de 85 000 navires",
+          "period": "Estimation citée le 3 décembre 2026",
+          "decimals": 1
+        },
+        "context": "Ces navires transportent quelque 12,3 milliards de tonnes de marchandises par an."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel pays présidait le Conseil de sécurité lors du débat du 3 décembre 2026 sur la protection des marins ?",
+        "answer": "Le Liberia, qui préside le Conseil de sécurité en décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "commerce-de-detail-les-ventes-rebondissent-de-0-4-en-octobre-dans-la-zone-euro",
+    "title": "Commerce de détail : les ventes rebondissent de 0,4 % en octobre dans la zone euro",
+    "summary": "Le volume des ventes du commerce de détail a progressé de 0,4 % en octobre 2026 par rapport à septembre dans la zone euro, et de 0,3 % dans l'Union européenne, selon des données publiées par Eurostat le 4 décembre 2026. Ce rebond suit un recul de 0,7 % en septembre. Les chiffres sont corrigés des variations saisonnières et des effets de calendrier, et ceux des pays restent provisoires. En France, l'Insee, qui mesure la consommation des ménages en biens et non les ventes des commerces, faisait état d'une stabilité en octobre.",
+    "topic": "economie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la zone euro, le volume des ventes au détail a augmenté de 0,4 % en octobre 2026 sur un mois, après une baisse de 0,7 % en septembre ; dans l'UE, +0,3 % après -0,5 %.",
+      "Le non-alimentaire hors carburants tire la hausse (+0,7 % sur un mois dans la zone euro), l'alimentaire progresse de 0,1 % et les carburants reculent de 1,2 %.",
+      "Sur un an, les ventes sont quasi stables dans la zone euro (+0,1 %) et en hausse de 0,7 % dans l'UE ; la France (+0,8 % sur un mois) et l'Allemagne (+0,5 %) affichent des données provisoires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rebond après un mois de septembre en repli",
+        "text": "Eurostat, l'office statistique de l'Union européenne, a mis à jour le 4 décembre 2026 ses données mensuelles sur le commerce de détail, hors automobiles et motocycles. En octobre 2026, le volume des ventes a progressé de 0,4 % par rapport à septembre dans la zone euro et de 0,3 % dans l'ensemble de l'Union. En septembre, il avait reculé de 0,7 % dans la zone euro et de 0,5 % dans l'UE. Ces variations mensuelles sont corrigées des variations saisonnières et des effets de calendrier. Comparé à octobre 2025, le volume des ventes est en hausse de 0,1 % dans la zone euro et de 0,7 % dans l'UE, en données corrigées des seuls effets de calendrier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les achats non alimentaires en tête, les carburants en baisse",
+        "text": "Dans la zone euro, la hausse d'octobre vient d'abord du commerce non alimentaire hors carburants, dont le volume des ventes augmente de 0,7 % sur un mois. Le commerce alimentaire progresse de 0,1 %. Les ventes de carburants en magasin spécialisé reculent de 1,2 % sur un mois et de 6,1 % sur un an. Sur un an, le non-alimentaire hors carburants progresse de 1,0 % et l'alimentaire de 0,4 %. Parmi les grands pays, les données, encore provisoires, montrent une hausse de 0,8 % en France et de 0,5 % en Allemagne en octobre, après des baisses respectives de 0,8 % et de 1,8 % en septembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux mesures françaises qui ne se recouvrent pas",
+        "text": "Pour la France, l'Insee publiait le 27 novembre 2026 une estimation de la consommation des ménages en biens, stable en octobre (0,0 %) après un recul de 0,9 % en septembre. Les achats de biens fabriqués y progressent de 1,3 %, l'alimentaire recule de 0,1 % et l'énergie de 2,9 %. Ce chiffre ne se compare pas directement à celui d'Eurostat : l'Insee mesure ce que les ménages achètent, toutes les sources d'achat confondues et énergie comprise, tandis qu'Eurostat suit les ventes réalisées par les commerces de détail. Les deux sources racontent toutefois la même tendance : un rebond des achats de biens fabriqués en octobre et un recul de l'énergie."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un signal à confirmer",
+        "text": "Un mois de hausse ne suffit pas à dessiner une tendance, d'autant que les données nationales sont provisoires et peuvent être révisées lors des prochaines publications. Les chiffres de novembre et de décembre, qui couvrent la période des achats de fin d'année, diront si la reprise d'octobre se prolonge."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Commerce de détail, données mensuelles (sts_trtu_m), mise à jour du 4 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table"
+      },
+      {
+        "label": "Insee — La consommation des ménages en biens est stable en octobre 2026, Informations rapides n° 293, 27 novembre 2026",
+        "url": "https://insee.fr/fr/statistiques/9164347"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "flashcards": [
+      {
+        "question": "Quelle différence entre le chiffre de l'Insee sur la consommation en biens et celui d'Eurostat sur le commerce de détail ?",
+        "answer": "L'Insee mesure ce que les ménages achètent, toutes sources d'achat confondues et énergie comprise, tandis qu'Eurostat suit les ventes réalisées par les commerces de détail."
+      }
+    ]
+  },
+  {
+    "slug": "prix-industriels-13-1-sur-un-an-en-octobre-dans-la-zone-euro-l-energie-flambe",
+    "title": "Prix industriels : +13,1 % sur un an en octobre dans la zone euro, l'énergie flambe",
+    "summary": "Les prix à la production de l'industrie sur le marché intérieur ont augmenté de 1,7 % en octobre 2026 par rapport à septembre dans la zone euro comme dans l'Union européenne, selon les données d'Eurostat publiées début décembre 2026. Sur un an, la hausse atteint 13,1 % dans la zone euro, portée par l'énergie (+36,7 %). En France, l'Insee mesure une hausse de 8,2 % sur un an des prix de production pour le marché français. Les chiffres sont bruts, ni désaisonnalisés ni corrigés des jours ouvrables ; ceux de la France sont provisoires.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la zone euro, les prix à la production industrielle ont progressé de 1,7 % en octobre 2026 sur un mois et de 13,1 % sur un an, après +11,2 % sur un an en septembre.",
+      "L'énergie est le moteur principal : +4,6 % sur un mois et +36,7 % sur un an dans la zone euro ; les biens intermédiaires augmentent de 7,4 % sur un an, les biens de consommation de 0,6 %.",
+      "En France, l'Insee relève +1,3 % sur un mois et +8,2 % sur un an pour le marché français, avec des produits pétroliers raffinés en hausse de 99,0 % sur un an."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une accélération en octobre",
+        "text": "Selon la base de données d'Eurostat, l'office statistique de l'Union européenne, les prix à la production de l'industrie vendue sur le marché intérieur ont augmenté de 1,7 % en octobre 2026 par rapport à septembre, aussi bien dans la zone euro que dans l'ensemble de l'Union. Sur un an, la hausse atteint 13,1 % dans la zone euro et 12,7 % dans l'UE, contre respectivement 11,2 % et 10,9 % en septembre. Ces prix sont ceux que facturent les industriels, avant les marges des distributeurs et les taxes : ils précèdent souvent l'évolution des prix payés par les consommateurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'énergie loin devant les autres produits",
+        "text": "Dans la zone euro, les prix de l'énergie à la production ont progressé de 4,6 % en un mois et de 36,7 % en un an. Les biens intermédiaires augmentent de 0,5 % sur un mois et de 7,4 % sur un an. Les hausses sont nettement plus modérées pour les biens de consommation durables (+3,1 % sur un an) et les biens d'investissement (+2,8 %), tandis que les biens de consommation non durables reculent de 0,4 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La France en dessous de la moyenne",
+        "text": "Pour la France, Eurostat affiche une hausse provisoire de 8,2 % sur un an en octobre, et l'Allemagne 8,1 %, nettement moins que la moyenne de la zone euro. L'Insee, qui publie l'indice français, donnait le 26 novembre 2026 le même chiffre de 8,2 % sur un an pour le marché français, et +1,3 % sur un mois. Le détail français montre la même concentration : +15,6 % sur un an pour les industries extractives, l'énergie et l'eau, et +99,0 % pour la cokéfaction et le raffinage, contre +6,0 % pour l'ensemble des produits manufacturés."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une pression qui pourrait se transmettre",
+        "text": "Une hausse durable des prix de production peut finir par se répercuter sur les prix à la consommation, mais pas forcément en totalité : cela dépend des marges des entreprises et de la durée du choc énergétique. Les prochaines publications diront si l'accélération d'octobre se poursuit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Prix à la production dans l'industrie, marché intérieur, données mensuelles (sts_inppd_m)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table"
+      },
+      {
+        "label": "Insee — Prix de production de l'industrie française, octobre 2026, Informations rapides n° 287, 26 novembre 2026",
+        "url": "https://insee.fr/fr/statistiques/9164695"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "dataCards": [
+      {
+        "id": "prix-production-par-type-de-bien",
+        "kind": "comparaison",
+        "headline": "Dans la zone euro, l'énergie tire les prix industriels : +36,7 % sur un an en octobre 2026",
+        "source": {
+          "label": "Eurostat, sts_inppd_m",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table"
+        },
+        "asOf": "2026-10-31",
+        "imageQuery": "oil refinery towers",
+        "items": [
+          {
+            "value": 36.7,
+            "unit": "%",
+            "label": "Énergie",
+            "scope": "Zone euro à 21 pays, prix à la production, marché intérieur",
+            "period": "Octobre 2026",
+            "denominator": "Niveau d'octobre 2025",
+            "decimals": 1
+          },
+          {
+            "value": 7.4,
+            "unit": "%",
+            "label": "Biens intermédiaires",
+            "scope": "Zone euro à 21 pays, prix à la production, marché intérieur",
+            "period": "Octobre 2026",
+            "denominator": "Niveau d'octobre 2025",
+            "decimals": 1
+          },
+          {
+            "value": 2.8,
+            "unit": "%",
+            "label": "Biens d'investissement",
+            "scope": "Zone euro à 21 pays, prix à la production, marché intérieur",
+            "period": "Octobre 2026",
+            "denominator": "Niveau d'octobre 2025",
+            "decimals": 1
+          },
+          {
+            "value": 3.1,
+            "unit": "%",
+            "label": "Biens de consommation durables",
+            "scope": "Zone euro à 21 pays, prix à la production, marché intérieur",
+            "period": "Octobre 2026",
+            "denominator": "Niveau d'octobre 2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "france-raffinage",
+        "kind": "stat",
+        "headline": "En France, les prix de production du raffinage ont presque doublé en un an",
+        "source": {
+          "label": "Insee, Informations rapides n° 287",
+          "url": "https://insee.fr/fr/statistiques/9164695"
+        },
+        "asOf": "2026-10-31",
+        "imageQuery": "fuel tanker truck",
+        "measure": {
+          "value": 99,
+          "unit": "%",
+          "label": "Hausse des prix de production, cokéfaction et raffinage",
+          "scope": "France, marché français",
+          "period": "Octobre 2026",
+          "denominator": "Niveau d'octobre 2025",
+          "decimals": 1
+        },
+        "context": "Pour l'ensemble de l'industrie, la hausse est de 8,2 % sur un an."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesurent les prix à la production dans l'industrie ?",
+        "answer": "Les prix que facturent les industriels, avant les marges des distributeurs et les taxes ; ils précèdent souvent l'évolution des prix payés par les consommateurs."
+      }
+    ]
+  },
+  {
+    "slug": "carpates-l-ukraine-prend-la-presidence-de-la-convention-de-protection-du-massif",
+    "title": "Carpates : l'Ukraine prend la présidence de la convention de protection du massif",
+    "summary": "Du 1er au 3 décembre 2026, les pays de la Convention des Carpates se sont réunis à Vienne pour leur huitième conférence des Parties (COP8). L'Ukraine en prend la présidence jusqu'en 2029, avec quatre priorités, dont la biodiversité et l'adaptation au changement climatique. Article fondé sur les communiqués du gouvernement et du ministère ukrainien de l'Économie et de l'Environnement, recoupés par le média UA.News.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La huitième Conférence des Parties à la Convention des Carpates s'est tenue du 1er au 3 décembre 2026 au Centre international de Vienne, pour coordonner le travail commun des sept pays de la région des Carpates.",
+      "L'Ukraine prend la présidence de la convention pour trois ans, jusqu'en 2029 ; une responsable du ministère ukrainien de l'Économie et de l'Environnement a été élue présidente de la conférence.",
+      "Kyiv fixe quatre priorités : poids des Carpates dans les politiques de l'UE, équilibre entre économie et protection, biodiversité, adaptation au climat et réduction des risques de catastrophe."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une conférence à Vienne",
+        "text": "La huitième réunion de la Conférence des Parties à la Convention des Carpates (COP8) s'est tenue du 1er au 3 décembre 2026 au Centre international de Vienne. Selon le ministère ukrainien de l'Économie et de l'Environnement, elle doit coordonner le travail commun des sept pays de la région des Carpates ; pendant trois jours, les délégués abordent la biodiversité, le tourisme durable, l'adaptation au changement climatique, le développement des communautés de montagne et la coopération internationale. Selon le gouvernement ukrainien, elle a été ouverte par le vice-ministre ukrainien de l'Économie et de l'Environnement, Oleksandr Krasnolutskyi, et par Harald Egerer, chef du bureau du PNUE à Vienne et du secrétariat de la convention."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les priorités de la présidence ukrainienne",
+        "text": "L'Ukraine assure la présidence de la convention pour trois ans, jusqu'en 2029, et Olha Yushkevych, directrice de la coopération internationale au ministère ukrainien, a été élue présidente de la conférence. Kyiv annonce quatre priorités : renforcer la place de la région des Carpates dans les politiques de l'UE ; concilier développement économique, dont le tourisme et l'énergie, et protection de l'environnement ; préserver la biodiversité et l'intégrité des écosystèmes, notamment par le programme-cadre carpatique pour la biodiversité ; s'adapter au changement climatique et réduire les risques de catastrophe, par une gestion durable de l'eau et des sols."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Protéger un massif en temps de guerre",
+        "text": "Le vice-ministre ukrainien a remercié les Parties pour leur soutien depuis l'invasion à grande échelle de la Russie et assuré que l'Ukraine restait engagée à protéger les Carpates malgré la guerre. Les sources consultées ne détaillent pas encore les décisions adoptées à l'issue de la conférence ; leur portée se mesurera aux projets communs financés pendant la présidence ukrainienne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement de l'Ukraine — L'Ukraine prend la présidence de la Convention des Carpates pour 2026-2029",
+        "url": "https://www.kmu.gov.ua/news/ukraina-pereimaie-holovuvannia-v-karpatskii-konventsii-na-20262029-roky-u-vidni-rozpochalasia-cop8"
+      },
+      {
+        "label": "Ministère ukrainien de l'Économie et de l'Environnement — Ouverture de la COP8 de la Convention des Carpates à Vienne",
+        "url": "https://me.gov.ua/News/Print/57e7b483-3b58-401f-9220-e7ab41a596cb?lang=uk-UA"
+      },
+      {
+        "label": "UA.News — L’Ukraine présidera la Convention des Carpates jusqu’en 2029",
+        "url": "https://ua.news/en/ukraine/ukrayina-ocholit-karpatsku-konventsiiu-do-2029-roku"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Quel pays préside la Convention des Carpates de 2026 à 2029 ?",
+        "answer": "L'Ukraine, qui a pris la présidence lors de la huitième conférence des Parties, à Vienne, en décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "gambie-en-appel-la-suisse-condamne-l-ex-ministre-ousman-sonko-a-la-prison-a-vie",
+    "title": "Gambie : en appel, la Suisse condamne l'ex-ministre Ousman Sonko à la prison à vie",
+    "summary": "Le 1er décembre 2026, la justice pénale fédérale suisse, à Bellinzone, a porté en appel à la prison à vie la peine d'Ousman Sonko, ancien ministre gambien de l'Intérieur sous Yahya Jammeh, condamné en mai 2024 à 20 ans pour crimes contre l'humanité. Il peut encore saisir le Tribunal fédéral dans un délai de 30 jours. Article fondé sur Swissinfo et une dépêche Reuters.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ousman Sonko, ministre gambien de l'Intérieur jusqu'à son limogeage par Yahya Jammeh en 2016, a vu sa peine portée de 20 ans à la prison à vie en appel, le 1er décembre 2026.",
+      "Selon Reuters, la cour retient deux homicides intentionnels qualifiés de crimes contre l'humanité particulièrement graves, dont l'étouffement d'un détenu en 2011 et la mort d'un organisateur d'une marche d'avril 2016.",
+      "Selon Swissinfo, la cour a aussi ordonné son expulsion de Suisse pour 15 ans ; Ousman Sonko, qui nie toute responsabilité, peut faire appel devant le Tribunal fédéral sous 30 jours."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De 20 ans à la perpétuité",
+        "text": "Arrêté début 2017 dans un centre pour demandeurs d'asile à Berne, Ousman Sonko avait été condamné en mai 2024 par le Tribunal pénal fédéral à 20 ans de prison pour crimes contre l'humanité. Il avait fait appel. Le procès en appel s'était ouvert le 30 mars 2026. Le 1er décembre 2026, la juridiction d'appel, à Bellinzone, l'a condamné à la prison à vie et a ordonné son expulsion de Suisse pour 15 ans, rapporte Swissinfo. Selon Reuters, près de dix ans de détention seront déduits de la peine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que retient la cour",
+        "text": "Selon Reuters, la cour retient deux homicides intentionnels, qualifiés de crimes contre l'humanité particulièrement graves. Le premier remonte à 2011 : des membres des forces spéciales ont étouffé un détenu présenté comme un opposant au régime, Ousman Sonko leur ayant facilité l'accès à la victime. Le second concerne la torture de participants à une marche de protestation en avril 2016, qui a entraîné la mort d'un de ses organisateurs. La cour a estimé que tous ces actes s'inscrivaient dans une attaque généralisée et systématique contre la population civile gambienne. Ousman Sonko a toujours nié toute implication."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une décision pas encore définitive",
+        "text": "La condamnation n'est pas définitive : selon Reuters, l'ancien ministre dispose de 30 jours pour saisir le Tribunal fédéral, à Lausanne. Le dossier, jugé en Suisse au titre de la compétence universelle, rappelle que des faits commis sous le régime de Yahya Jammeh, qui a gouverné la Gambie jusqu'en 2017, restent poursuivis hors du pays, alors que la Gambie vote le 5 décembre pour sa présidentielle, à la date annoncée par le président de la commission électorale indépendante, Joseph Colley."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Swissinfo — Swiss court jails former Gambian minister for life",
+        "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-court-jails-former-gambian-minister-for-life-over-crimes-against-humanity/92468841"
+      },
+      {
+        "label": "Reuters, via Internazionale — Former Gambian minister jailed for life by Swiss court",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity"
+      },
+      {
+        "label": "The Point (Gambie) — Présidentielle 2026 fixée au 5 décembre, selon le président de l’IEC",
+        "url": "https://thepoint.gm/africa/gambia/headlines/2026-presidential-election-set-for-dec-5-iec-chairman"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-01",
+    "flashcards": [
+      {
+        "question": "Quelle peine la justice suisse a-t-elle prononcée en appel contre Ousman Sonko le 1er décembre 2026 ?",
+        "answer": "La prison à vie, au lieu des 20 ans prononcés en mai 2024, pour crimes contre l'humanité."
+      }
+    ]
+  },
+  {
+    "slug": "attirer-les-chercheurs-l-ue-porte-choose-europe-for-science-a-1-85-milliard-d",
+    "title": "Attirer les chercheurs : l'UE porte « Choose Europe for Science » à 1,85 milliard d'euros",
+    "summary": "Le 3 décembre 2026, à Munich, la présidente de la Commission européenne, Ursula von der Leyen, a annoncé 700 millions d'euros supplémentaires pour le Conseil européen de la recherche dans le cadre de l'initiative « Choose Europe for Science ». Son financement européen passe de 500 millions d'euros au lancement, en mai 2025, à 1,85 milliard. Article fondé sur la Commission européenne et Brussels Times.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ursula von der Leyen a annoncé 700 millions d'euros supplémentaires pour le Conseil européen de la recherche, portant le financement européen de « Choose Europe for Science » à 1,85 milliard d'euros.",
+      "Lancée en mai 2025 avec 500 millions d'euros, l'initiative a vu son budget européen plus que tripler ; elle comprend aussi plus de 210 millions d'euros pour les actions Marie Skłodowska-Curie.",
+      "Selon Brussels Times, les candidatures aux bourses postdoctorales Marie Skłodowska-Curie ont doublé en deux ans, à 21 627 en 2026, et celles aux bourses de démarrage du Conseil européen de la recherche ont augmenté de 60 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "700 millions d'euros de plus",
+        "text": "Le 3 décembre 2026, lors de la conférence « Choose Europe » à Munich, la présidente de la Commission européenne, Ursula von der Leyen, a annoncé 700 millions d'euros supplémentaires pour le Conseil européen de la recherche (ERC), dans le cadre de l'initiative « Choose Europe for Science », destinée à attirer et retenir des chercheurs en Europe. Selon la Commission, le financement européen de l'initiative a plus que triplé depuis son lancement en mai 2025, passant de 500 millions d'euros à 1,85 milliard. Selon Brussels Times, la somme financera notamment de nouvelles bourses ERC Plus, une aide à la relocalisation des chercheurs et des bourses supplémentaires pour les chercheurs en début de carrière ; le total inclut aussi plus de 210 millions d'euros pour les actions Marie Skłodowska-Curie, annoncés en octobre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une demande en forte hausse",
+        "text": "Selon Brussels Times, les candidatures aux bourses postdoctorales Marie Skłodowska-Curie ont doublé en deux ans pour atteindre un record de 21 627 en 2026, et celles aux bourses de démarrage de l'ERC ont progressé de 60 %, à 7 710. Pour ces seules bourses Marie Skłodowska-Curie, les candidatures venues de l'extérieur de l'écosystème européen de la recherche ont augmenté de 149 % entre 2024 et 2026 et représentent plus de 40 % du total. Les États membres ont lancé plus de 110 initiatives nationales et régionales, représentant au moins 1 milliard d'euros de possibilités supplémentaires ; une trentaine d'entre elles ont déjà sélectionné plus de 1 500 chercheurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Plus de candidats que de bourses",
+        "text": "La hausse des candidatures montre l'intérêt des chercheurs, notamment étrangers, pour l'Europe, mais elle rend aussi la sélection plus difficile : sans hausse équivalente des budgets, le taux de réussite baisse mécaniquement. Les sources consultées ne précisent pas combien de bourses supplémentaires les 700 millions d'euros permettront de financer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Choose Europe for Science: funding rises to €1.85 billion",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2675"
+      },
+      {
+        "label": "Brussels Times — EU triples research funding to €1.85b as global scientists flock to EU",
+        "url": "https://www.brusselstimes.com/eu-affairs/2435221/eu-triples-research-funding-to-e1-85b-as-global-scientists-flock-to-eu/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "flashcards": [
+      {
+        "question": "À combien s'élève le financement européen de l'initiative « Choose Europe for Science » fin 2026 ?",
+        "answer": "1,85 milliard d'euros, contre 500 millions d'euros à son lancement en mai 2025."
+      }
+    ]
+  },
+  {
+    "slug": "kyoto-11-decembre-1997-le-protocole-qui-a-chiffre-la-baisse-des-emissions",
+    "title": "Kyoto, 11 décembre 1997 : le protocole qui a chiffré la baisse des émissions",
+    "summary": "Le 11 décembre 1997, à Kyoto, la troisième conférence des parties à la convention de l'ONU sur le climat adopte un protocole qui fixe, pour la première fois, des objectifs chiffrés de réduction des émissions aux pays industrialisés. Entré en vigueur en 2005 seulement, il a inventé le marché du carbone et l'idée de périodes d'engagement. Un récit utile alors que la COP31 s'est achevée sans accord sur les énergies fossiles.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Adopté le 11 décembre 1997 par la décision 1/CP.3 de la conférence de Kyoto, le protocole engage les pays industrialisés de l'annexe I à réduire leurs émissions d'au moins 5 % sous le niveau de 1990 sur la période 2008-2012.",
+      "Il n'entre en vigueur que le 16 février 2005 : il fallait au moins 55 parties, dont des pays de l'annexe I représentant au moins 55 % des émissions de CO2 de ce groupe en 1990.",
+      "Le protocole crée trois mécanismes de marché (échange de droits d'émission, mécanisme pour un développement propre, mise en œuvre conjointe) ; l'amendement de Doha de 2012 ouvre une seconde période 2013-2020."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Kyoto, décembre 1997 : des objectifs enfin chiffrés",
+        "text": "La convention-cadre des Nations unies sur les changements climatiques demandait aux pays industrialisés de stabiliser leurs émissions au niveau de 1990, sans objectif contraignant. Le 11 décembre 1997, par sa décision 1/CP.3, la troisième session de la conférence des parties, réunie à Kyoto, adopte un protocole qui va plus loin, selon le service juridique de l'ONU. Les pays industrialisés de l'annexe I s'engagent à ramener leurs émissions globales d'au moins 5 % sous le niveau de 1990 pendant la période 2008-2012, appelée première période d'engagement. Le protocole n'impose aucun engagement nouveau aux pays en développement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un double seuil et sept ans d'attente",
+        "text": "Selon l'article 25 du protocole, rappelé par le service juridique de l'ONU, le texte n'entre en vigueur que 90 jours après le dépôt des instruments de ratification d'au moins 55 parties à la convention, parmi lesquelles des pays de l'annexe I représentant au moins 55 % des émissions de dioxyde de carbone de ce groupe en 1990. Ce double seuil rend chaque grand émetteur décisif. Les États-Unis avaient accepté en principe l'objectif de stabilisation mais s'opposaient à toute réduction ; selon la même source, après la quasi-rupture des négociations sur les règles d'application en décembre 2000, le plus grand émetteur annonce son retrait du processus. Le protocole entre finalement en vigueur le 16 février 2005."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le marché du carbone, invention de Kyoto",
+        "text": "Selon le secrétariat de la convention (CCNUCC), le protocole crée trois mécanismes fondés sur le marché : l'échange international de droits d'émission, le mécanisme pour un développement propre, qui permet de financer des projets de réduction dans les pays en développement, et la mise en œuvre conjointe entre pays industrialisés. À Doha, au Qatar, le 8 décembre 2012, les parties adoptent un amendement qui ouvre une seconde période d'engagement, de 2013 à 2020, avec une réduction d'au moins 18 % sous le niveau de 1990 ; cet amendement n'entre en vigueur que le 31 décembre 2020. Le protocole compte aujourd'hui 192 parties."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Kyoto éclaire l'actualité",
+        "text": "Kyoto reposait sur une logique descendante : des objectifs chiffrés négociés pour un groupe de pays, avec de longues procédures de ratification. Les difficultés rencontrées, retrait d'un grand émetteur, entrée en vigueur tardive, seconde période appliquée seulement au dernier jour, expliquent en partie pourquoi l'accord de Paris de 2015 a choisi des contributions fixées par chaque pays. Les mécanismes de marché nés à Kyoto restent, eux, au cœur des discussions climatiques, alors que la COP31 d'Antalya s'est achevée sans accord sur les énergies fossiles."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un bilan qui reste discuté",
+        "text": "L'efficacité du protocole fait débat : il a créé des outils et des règles de comptabilité des émissions durables, mais ne couvrait pas les grands pays émergents et a perdu en portée avec le retrait d'acteurs majeurs. Ces jugements relèvent de l'interprétation ; les dates et les objectifs, eux, sont fixés par les textes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CCNUCC – The Kyoto Protocol",
+        "url": "https://unfccc.int/kyoto_protocol"
+      },
+      {
+        "label": "Nations unies, Bibliothèque audiovisuelle de droit international – Protocole de Kyoto, note historique",
+        "url": "https://legal.un.org/avl/ha/kpccc/kpccc.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le protocole de Kyoto a-t-il été adopté, et quand est-il entré en vigueur ?",
+        "answer": "Il a été adopté le 11 décembre 1997 à Kyoto et n'est entré en vigueur que le 16 février 2005."
+      },
+      {
+        "question": "Quel objectif le protocole de Kyoto fixait-il aux pays industrialisés pour 2008-2012 ?",
+        "answer": "Réduire leurs émissions globales de gaz à effet de serre d'au moins 5 % sous le niveau de 1990."
+      },
+      {
+        "question": "Quelle double condition fallait-il remplir pour que le protocole de Kyoto entre en vigueur ?",
+        "answer": "Au moins 55 parties devaient le ratifier, dont des pays industrialisés représentant au moins 55 % des émissions de CO2 de ce groupe en 1990."
+      },
+      {
+        "question": "Quels mécanismes de marché le protocole de Kyoto a-t-il créés ?",
+        "answer": "L'échange international de droits d'émission, le mécanisme pour un développement propre et la mise en œuvre conjointe."
+      }
+    ]
+  },
+  {
+    "slug": "2-novembre-1988-le-ver-morris-premiere-grande-attaque-informatique-d-internet",
+    "title": "2 novembre 1988 : le ver Morris, première grande attaque informatique d'Internet",
+    "summary": "Le 2 novembre 1988, un programme lancé par un étudiant de Cornell se propage sur le jeune Internet et paralyse environ 6 000 des quelque 60 000 ordinateurs connectés. Son auteur devient le premier condamné en vertu de la loi fédérale américaine de 1986 sur la fraude informatique. Un épisode fondateur qui éclaire les cyberattaques actuelles contre les services publics et les éditeurs de logiciels.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la soirée du 2 novembre 1988, un ver informatique est lâché sur Internet depuis un ordinateur du MIT ; son auteur, Robert Tappan Morris, étudiant de troisième cycle à Cornell, l'a lancé à distance.",
+      "Selon le laboratoire Lawrence Livermore, environ 6 000 des quelque 60 000 ordinateurs connectés sont touchés ; certaines organisations restent hors ligne jusqu'à une semaine et les dégâts sont estimés à plusieurs millions de dollars.",
+      "Morris est le premier condamné en vertu de la loi fédérale de 1986 sur la fraude et les abus informatiques : trois ans de mise à l'épreuve, 400 heures de travaux d'intérêt général et plus de 10 000 dollars d'amende."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un mercredi soir de novembre 1988",
+        "text": "Dans la soirée du mercredi 2 novembre 1988, un programme capable de se recopier tout seul d'une machine à l'autre est lâché sur Internet depuis un ordinateur du Massachusetts Institute of Technology (MIT), raconte le laboratoire national Lawrence Livermore (LLNL). Son auteur, un étudiant de troisième cycle en informatique de l'université Cornell, l'a lancé à distance depuis son terminal. Le ver exploite des failles de sécurité connues de son auteur et d'une partie des programmeurs chevronnés de l'époque."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un Internet encore petit, mis à genoux",
+        "text": "Selon le LLNL, environ 6 000 des quelque 60 000 ordinateurs alors connectés sont touchés. Les systèmes ralentissent, certaines organisations effacent leurs machines ou restent hors ligne jusqu'à une semaine, et les dégâts sont estimés à plusieurs millions de dollars, chiffre que le magazine des anciens élèves de Cornell juge difficile à établir. Le laboratoire Lawrence Livermore coupe ses connexions à Internet et à son propre réseau : seuls six de ses ordinateurs sont infectés, et ses équipes aident d'autres institutions à réagir."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le premier condamné de la loi de 1986",
+        "text": "Une enquête du FBI identifie Robert Tappan Morris comme l'auteur du ver, rapporte la publication des anciens élèves de Cornell. Il devient le premier condamné en vertu de la loi fédérale américaine de 1986 sur la fraude et les abus informatiques (Computer Fraud and Abuse Act), selon le LLNL. Il échappe à la prison : il est condamné à trois ans de mise à l'épreuve, 400 heures de travaux d'intérêt général et à plus de 10 000 dollars d'amende. Il fonde plus tard, en 1995, la société Viaweb, rachetée par Yahoo! trois ans après, et enseigne au MIT depuis le milieu des années 2000."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des cellules de crise permanentes",
+        "text": "L'attaque montre qu'il faut des équipes prêtes à coordonner la riposte. Le 1er février 1989, le département américain de l'Énergie crée ainsi au LLNL une cellule d'alerte et de réponse aux incidents informatiques, la Computer Incident Advisory Capability (CIAC), selon le laboratoire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le ver Morris éclaire l'actualité",
+        "text": "Le ver Morris a posé des questions qui restent celles des cyberattaques actuelles contre des portails publics ou des éditeurs de logiciels : une seule faille partagée par des milliers de machines suffit à une propagation rapide, le coût réel d'une attaque est difficile à chiffrer, et la riposte dépend d'équipes capables d'alerter et de coordonner. L'idée que des cellules permanentes de réponse aux incidents sont nécessaires, aujourd'hui banale, est née de cet épisode."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lawrence Livermore National Laboratory – 1988: Morris worm, internet's first cyberattack",
+        "url": "https://st.llnl.gov/news/look-back/1988-morris-worm-internets-first-cyberattack"
+      },
+      {
+        "label": "Cornell University, Cornellians – The Morris Worm",
+        "url": "https://alumni.cornell.edu/cornellians/morris-worm/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le ver Morris s'est-il propagé sur Internet ?",
+        "answer": "Le 2 novembre 1988, à partir d'un ordinateur du MIT, lancé à distance par un étudiant de Cornell."
+      },
+      {
+        "question": "Combien d'ordinateurs le ver Morris a-t-il touchés ?",
+        "answer": "Environ 6 000 sur les quelque 60 000 ordinateurs alors connectés à Internet, selon le laboratoire Lawrence Livermore."
+      },
+      {
+        "question": "Quelle loi a servi à condamner l'auteur du ver Morris ?",
+        "answer": "La loi fédérale américaine de 1986 sur la fraude et les abus informatiques ; il a été le premier condamné en vertu de ce texte."
+      },
+      {
+        "question": "Quelle peine Robert Tappan Morris a-t-il reçue ?",
+        "answer": "Pas de prison, mais trois ans de mise à l'épreuve, 400 heures de travaux d'intérêt général et plus de 10 000 dollars d'amende."
+      }
+    ]
+  },
+  {
     "slug": "parmalat-decembre-2003-le-compte-bancaire-fictif-qui-a-fait-tomber-le-geant-du",
     "title": "Parmalat, décembre 2003 : le compte bancaire fictif qui a fait tomber le géant du lait",
     "summary": "Le 19 décembre 2003, le groupe laitier italien Parmalat reconnaît que 3,95 milliards d'euros censés dormir sur un compte de Bank of America au nom d'une filiale des îles Caïmans n'existent pas. Le groupe, qui employait 35 000 personnes, est déclaré insolvable, son fondateur Calisto Tanzi est arrêté et le gendarme boursier américain le poursuit. Un récit qui éclaire les débats actuels sur l'audit et la trésorerie des grands groupes.",

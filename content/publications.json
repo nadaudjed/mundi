@@ -1,5 +1,762 @@
 [
   {
+    "slug": "9-decembre-1968-engelbart-montre-la-souris-l-hypertexte-et-la-visioconference",
+    "title": "9 décembre 1968 : Engelbart montre la souris, l'hypertexte et la visioconférence",
+    "summary": "Le 9 décembre 1968, à San Francisco, l'ingénieur Douglas Engelbart présente en quatre-vingt-dix minutes le système NLS conçu par son laboratoire du Stanford Research Institute : souris, fenêtres, liens hypertexte, édition partagée et visioconférence. Surnommée « la mère de toutes les démos », cette séance éclaire les outils de travail collaboratif d'aujourd'hui, dont beaucoup reprennent des idées montrées ce jour-là.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 9 décembre 1968, lors de la Fall Joint Computer Conference à San Francisco, Douglas Engelbart fait une démonstration d'environ 90 minutes devant plus de 1 000 professionnels de l'informatique.",
+      "Son système NLS (oNLine System), développé au Stanford Research Institute, montre la souris, les fenêtres, le traitement de texte, les liens hypertexte, l'édition collaborative et la visioconférence en direct.",
+      "Le laboratoire d'Engelbart devient en 1969 le deuxième nœud d'Arpanet ; plusieurs de ses membres rejoignent ensuite Xerox PARC, mais une partie de ses idées, comme la collaboration, se perd en route."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un laboratoire pour « augmenter » l'intelligence",
+        "text": "Douglas Engelbart fonde au Stanford Research Institute (SRI) un laboratoire baptisé Augmented Human Intellect Research Center, abrégé ensuite en Augmentation Research Center (ARC), selon le Computer History Museum. À son apogée, une cinquantaine de personnes y travaillent. Le projet est financé par Bob Taylor, d'abord à la NASA puis à l'ARPA, l'agence de recherche du Pentagone. L'équipe y construit NLS, pour oNLine System, un système pensé pour l'interaction simple avec la machine et le travail à plusieurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre-vingt-dix minutes à San Francisco",
+        "text": "Le 9 décembre 1968, à l'auditorium du Civic Center de San Francisco, pendant la Fall Joint Computer Conference, Engelbart fait une démonstration d'environ 90 minutes, selon le musée Henry Ford. Le Computer History Museum évoque un public de plus de 1 000 professionnels de l'informatique. Ils voient une souris, des fenêtres redimensionnables, du traitement de texte, des liens hypertexte reliant des éléments entre eux, des graphiques, un logiciel de travail collaboratif et de la visioconférence en direct. Le prototype de souris est un boîtier en bois ; le spécialiste du matériel Bill English l'a mis au point à partir de l'idée d'Engelbart. La salle se lève pour applaudir, et la séance reçoit le surnom de « mère de toutes les démos »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Arpanet, puis Xerox PARC",
+        "text": "Bob Taylor demande à l'ARC d'héberger le Network Information Center, l'un des trois centres d'Arpanet, l'ancêtre d'Internet. Fin 1969, le programmeur Bill Duvall, de l'ARC, est l'un des deux premiers utilisateurs du réseau, dont le laboratoire est le deuxième nœud. Taylor quitte l'ARPA en 1969 et les crédits se tarissent. Devenu responsable d'un laboratoire de Xerox PARC, il recrute des anciens de l'ARC, dont Bill English. En 1977, SRI vend le projet à l'entreprise Tymshare."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une influence immense, mais partielle",
+        "text": "Le musée Henry Ford présente la démonstration comme le « plan » de l'informatique moderne. Le Computer History Museum nuance : à Xerox PARC, le projet POLOS, censé reprendre NLS, échoue, et l'accent mis sur les liens hypertexte et la collaboration se perd ; plus tard, HyperCard, d'Apple, popularise l'hypertexte, mais pour un seul utilisateur. Selon le musée, les fonctions de NLS annoncent pourtant une bonne part du Web, du traitement de texte, des wikis et du courriel. Ce récit rappelle que les outils de travail partagé d'aujourd'hui reprennent des idées montrées dès 1968."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum – Net@50: Did Engelbart's Mother of All Demos Launch the Connected World?",
+        "url": "https://www.computerhistory.org/atchm/net-50-did-engelbart-s-mother-of-all-demos-launch-the-connected-world/"
+      },
+      {
+        "label": "The Henry Ford – The Click Heard Around the World",
+        "url": "https://www.thehenryford.org/collections/explore/articles/the-click-heard-around-the-world"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel jour Douglas Engelbart a-t-il présenté la « mère de toutes les démos » ?",
+        "answer": "Le 9 décembre 1968, à San Francisco, lors de la Fall Joint Computer Conference."
+      },
+      {
+        "question": "Comment s'appelait le système présenté par Engelbart en 1968 ?",
+        "answer": "NLS, pour oNLine System, développé par son laboratoire du Stanford Research Institute."
+      },
+      {
+        "question": "En quelle matière était fait le prototype de souris montré en 1968 ?",
+        "answer": "En bois ; il avait été mis au point par Bill English à partir de l'idée d'Engelbart."
+      },
+      {
+        "question": "Quel rôle le laboratoire d'Engelbart a-t-il joué dans Arpanet ?",
+        "answer": "Il en est devenu le deuxième nœud fin 1969 et a hébergé le Network Information Center."
+      }
+    ]
+  },
+  {
+    "slug": "enron-2-decembre-2001-la-faillite-qui-a-emporte-son-auditeur-et-change-la-loi",
+    "title": "Enron, 2 décembre 2001 : la faillite qui a emporté son auditeur et changé la loi",
+    "summary": "Le 2 décembre 2001, le groupe américain d'énergie Enron, qui affichait plus de 150 milliards de dollars de chiffre d'affaires annuel, se place sous la protection du chapitre 11 de la loi sur les faillites. Des partenariats montés par sa direction financière avaient servi à gonfler les profits et cacher la dette. Son auditeur Arthur Andersen disparaît, et la loi Sarbanes-Oxley de 2002 durcit les règles d'audit, un débat toujours vif après chaque grande fraude comptable.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En octobre 2001, Enron annonce une perte de 638 millions de dollars au troisième trimestre et une baisse de 1,2 milliard de ses fonds propres ; en novembre, le rachat par Dynegy échoue et l'action passe sous 1 dollar, contre 90 dollars à la mi-2000.",
+      "Le 2 décembre 2001, Enron se déclare en faillite ; selon le FBI, des partenariats servaient à créer de faux profits et à cacher la dette, et 22 personnes seront condamnées.",
+      "Arthur Andersen est reconnu coupable en juin 2002 d'avoir détruit des preuves et perd sa licence ; la Cour suprême annule ce verdict vers 2005, et la loi Sarbanes-Oxley de 2002 durcit les règles d'audit."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un géant qui s'effondre en deux mois",
+        "text": "Enron a déclaré un chiffre d'affaires annuel de plus de 150 milliards de dollars, selon le FBI. Son action culmine à 90 dollars à la mi-2000, rapporte l'encyclopédie Britannica. En octobre 2001, le groupe annonce une perte de 638 millions de dollars pour le troisième trimestre et une réduction de 1,2 milliard de dollars de ses fonds propres, liée en partie aux partenariats de son directeur financier, Andrew Fastow. Début novembre, l'action est tombée sous 12 dollars. Le concurrent Dynegy accepte de racheter Enron, puis se retire quelques semaines plus tard : l'action passe sous 1 dollar. Le 2 décembre 2001, Enron se place sous la protection du chapitre 11 de la loi américaine sur les faillites."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq ans d'enquête",
+        "text": "Selon le FBI, deux agents sont affectés au dossier au départ, puis 45 agents et personnels de soutien en quelques semaines. En janvier 2002, une perquisition de neuf jours au siège de Houston permet de saisir plus de 400 cartons. En février 2002, le rapport Powers, publié par le conseil d'administration, décrit des dirigeants utilisant des partenariats pour créer de faux profits et cacher la dette. Au total, l'enquête compte plus de 1 800 auditions, plus de 3 000 cartons de pièces et plus de 4 téraoctets de données. Vingt-deux personnes sont condamnées, dont presque toute l'équipe de direction. Plus de 168 millions de dollars d'actifs sont saisis et plus de 105 millions confisqués pour indemniser les victimes."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'auditeur emporté, la loi changée",
+        "text": "En mars 2002, le ministère américain de la Justice inculpe le cabinet d'audit Arthur Andersen pour entrave à la justice. Le 15 juin 2002, Andersen est reconnu coupable d'avoir détruit des preuves et perd sa licence d'expert-comptable, selon Britannica. Vers 2005, la Cour suprême annule ce verdict à l'unanimité pour des instructions erronées données au jury ; il ne reste alors qu'environ 200 salariés chez Andersen. Les salariés d'Enron, dont l'épargne retraite était surtout placée en actions de l'entreprise, perdent l'essentiel de sa valeur. La loi Sarbanes-Oxley de 2002 alourdit les peines pour la destruction ou la falsification de documents financiers et interdit aux auditeurs de vendre en même temps du conseil aux mêmes clients."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le dossier reste une référence",
+        "text": "Le FBI présente Enron comme son enquête de criminalité financière la plus complexe. Le cas a fixé deux réflexes encore discutés après chaque scandale comptable : la séparation entre l'audit et le conseil, et la méfiance envers l'épargne salariale concentrée sur les actions de l'employeur. Les bilans financiers globaux pour les salariés et les actionnaires ne sont pas chiffrés dans les sources consultées ici."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FBI – Enron (affaires célèbres)",
+        "url": "https://www.fbi.gov/history/famous-cases/enron"
+      },
+      {
+        "label": "Encyclopaedia Britannica – Enron scandal : Downfall and bankruptcy",
+        "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel jour Enron s'est-il placé sous la protection de la loi américaine sur les faillites ?",
+        "answer": "Le 2 décembre 2001, sous le chapitre 11 de la loi américaine sur les faillites."
+      },
+      {
+        "question": "À quoi servaient les partenariats décrits par le rapport Powers chez Enron ?",
+        "answer": "À créer de faux profits et à cacher la dette du groupe."
+      },
+      {
+        "question": "Qu'est-il arrivé au cabinet d'audit Arthur Andersen après l'affaire Enron ?",
+        "answer": "Reconnu coupable en juin 2002 d'avoir détruit des preuves, il a perdu sa licence ; la Cour suprême a annulé le verdict vers 2005."
+      },
+      {
+        "question": "Qu'interdit la loi Sarbanes-Oxley de 2002 aux auditeurs ?",
+        "answer": "Vendre en même temps du conseil aux clients dont ils auditent les comptes."
+      }
+    ]
+  },
+  {
+    "slug": "kenya-12-decembre-1963-l-independance-apres-l-etat-d-urgence-contre-les-mau-mau",
+    "title": "Kenya, 12 décembre 1963 : l'indépendance après l'état d'urgence contre les Mau Mau",
+    "summary": "Le 12 décembre 1963, le Kenya devient pleinement indépendant du Royaume-Uni, onze ans après l'état d'urgence déclaré contre le soulèvement Mau Mau. Jomo Kenyatta, emprisonné par les Britanniques, en devient le Premier ministre, puis le premier président en 1964. En 2013, Londres a reconnu des actes de torture de l'administration coloniale et indemnisé 5 228 plaignants : un récit qui éclaire les débats actuels sur la mémoire coloniale.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En octobre 1952, l'administration coloniale déclare l'état d'urgence face au soulèvement Mau Mau ; il dure jusqu'en 1960, et plusieurs centaines de milliers de Kenyans sont placés dans des camps.",
+      "Condamné en 1953 à sept ans de prison pour avoir prétendument dirigé les Mau Mau, Jomo Kenyatta est libéré en 1961, devient Premier ministre le 1er juin 1963, puis président de la république proclamée en 1964.",
+      "Le 6 juin 2013, le gouvernement britannique reconnaît que des Kenyans ont subi la torture de l'administration coloniale et annonce un règlement de 19,9 millions de livres pour 5 228 plaignants."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'état d'urgence",
+        "text": "En octobre 1952, après des actions du mouvement Mau Mau, le gouvernement colonial du Kenya déclare l'état d'urgence, qui reste en vigueur jusqu'en 1960, selon l'encyclopédie Britannica. Le site History.com indique que les Britanniques ont placé plusieurs centaines de milliers de Kenyans dans des camps et estime à 55 millions de livres le coût de la répression. Le gouvernement britannique a lui-même écrit en 2013 que plusieurs milliers de membres des Mau Mau avaient été tués et que les Mau Mau étaient responsables de la mort de plus de 2 000 personnes. Le bilan humain total reste débattu par les historiens et n'est pas chiffré dans ces sources."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la prison au pouvoir",
+        "text": "En 1953, Jomo Kenyatta et d'autres Africains sont accusés d'avoir dirigé le mouvement Mau Mau et condamnés à sept ans de prison, rapporte Britannica. Libéré en 1959 mais assigné à résidence, il est libéré en août 1961. En février 1961, son parti, la KANU, remporte plus de sièges que la KADU ; les deux partis forment un gouvernement de coalition en 1962. Après les élections de mai 1963, Kenyatta prête serment comme Premier ministre le 1er juin 1963, selon History.com. Le 12 décembre 1963, le Kenya devient pleinement indépendant. En 1964, il devient une république dont Kenyatta est le premier président ; il gouverne ensuite avec un parti unique jusqu'à sa mort en 1978."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une reconnaissance cinquante ans plus tard",
+        "text": "Le 6 juin 2013, le ministre britannique des Affaires étrangères William Hague annonce au Parlement un règlement amiable pour 5 228 plaignants, d'une valeur totale de 19,9 millions de livres, frais compris. Le gouvernement « reconnaît que des Kenyans ont été soumis à la torture et à d'autres formes de mauvais traitements » par l'administration coloniale et « regrette sincèrement » ces abus, tout en continuant de nier sa responsabilité juridique. Il annonce aussi son soutien à la construction d'un mémorial à Nairobi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'indépendance du Kenya s'est jouée à la fois dans la répression d'une insurrection et dans des négociations politiques à Londres. La reconnaissance de 2013, obtenue par voie judiciaire et non par un geste spontané, sert souvent de référence dans les débats actuels sur les réparations et la mémoire de la colonisation. Les sources consultées divergent sur certains détails : History.com mentionne par ailleurs une « indépendance en 1964 », alors que Britannica et la même page fixent l'indépendance au 12 décembre 1963 et la république à 1964."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Encyclopaedia Britannica – Kenya : World War II to independence",
+        "url": "https://www.britannica.com/place/Kenya/World-War-II-to-independence"
+      },
+      {
+        "label": "History.com – Kenya declares independence from Britain",
+        "url": "https://www.history.com/this-day-in-history/december-12/kenya-declares-independence-from-britain"
+      },
+      {
+        "label": "Gouvernement britannique – Statement to Parliament on settlement of Mau Mau claims (6 juin 2013)",
+        "url": "https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le Kenya est-il devenu pleinement indépendant du Royaume-Uni ?",
+        "answer": "Le 12 décembre 1963."
+      },
+      {
+        "question": "Combien de temps a duré l'état d'urgence décrété contre le soulèvement Mau Mau ?",
+        "answer": "D'octobre 1952 à 1960."
+      },
+      {
+        "question": "Quel parcours a suivi Jomo Kenyatta entre 1953 et 1964 ?",
+        "answer": "Condamné en 1953 à sept ans de prison, libéré en 1961, il devient Premier ministre en 1963 puis premier président de la république en 1964."
+      },
+      {
+        "question": "Qu'a reconnu le gouvernement britannique le 6 juin 2013 au sujet du Kenya ?",
+        "answer": "Que des Kenyans ont subi la torture et des mauvais traitements de l'administration coloniale ; il a annoncé un règlement de 19,9 millions de livres pour 5 228 plaignants."
+      }
+    ]
+  },
+  {
+    "slug": "apollo-17-decembre-1972-la-derniere-mission-humaine-sur-la-lune-et-un-geologue",
+    "title": "Apollo 17, décembre 1972 : la dernière mission humaine sur la Lune, et un géologue",
+    "summary": "Lancée de nuit le 7 décembre 1972, Apollo 17 est la dernière mission Apollo. Elle emmène Harrison Schmitt, le seul scientifique de métier à avoir marché sur la Lune, explorer la vallée de Taurus-Littrow pendant 75 heures, et l'équipage photographie la Terre entière, cliché devenu « la Bille bleue ». Depuis le 14 décembre 1972, plus personne n'est retourné sur la Lune, un repère utile alors que les programmes de retour habité se préparent.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Apollo 17 décolle le 7 décembre 1972, seule fusée Saturn V lancée de nuit ; le même jour, l'équipage photographie la Terre entière, une image connue sous le nom de « Bille bleue ».",
+      "Eugene Cernan et Harrison Schmitt, géologue docteur, se posent le 11 décembre à Taurus-Littrow, y restent 75 heures, font trois sorties de plus de 22 heures au total et s'éloignent jusqu'à 7,4 km du module lunaire.",
+      "Cernan remonte dans le module le 14 décembre 1972 et la capsule amerrit dans le Pacifique le 19 décembre ; aucun humain n'est retourné sur la Lune depuis."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un lancement de nuit",
+        "text": "Apollo 17 décolle le 7 décembre 1972 à 0 h 33, heure de l'Est des États-Unis, sur une fusée Saturn V, la seule de ces fusées lancée de nuit, selon la Planetary Society. L'équipage compte trois hommes, d'après la NASA : le commandant Eugene Cernan, Ronald Evans, pilote du module de commande resté en orbite lunaire, et Harrison Schmitt, pilote du module lunaire. Le même 7 décembre, l'équipage photographie la Terre entièrement éclairée, une image devenue célèbre sous le nom de « Blue Marble », la Bille bleue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un scientifique sur la Lune",
+        "text": "Le 11 décembre 1972, Cernan et Schmitt se posent dans les monts Taurus, près du cratère Littrow, sur le site baptisé Taurus-Littrow. Harrison Schmitt, docteur en géologie, est le premier et le seul scientifique de métier à avoir marché sur la Lune, souligne la Planetary Society. Les deux astronautes restent 75 heures à la surface, un record à l'époque, et font trois sorties qui totalisent un peu plus de 22 heures. Avec leur véhicule, ils s'éloignent jusqu'à 7,4 km du module lunaire, plus loin qu'aucun autre équipage Apollo. Parmi les échantillons rapportés figure une roche baptisée troctolite 76535."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le dernier départ",
+        "text": "Le 14 décembre 1972, Cernan remonte dans le module lunaire pour le retour. La capsule amerrit dans l'océan Pacifique le 19 décembre 1972. La NASA présente Apollo 17 comme la dernière mission Apollo, et, selon la Planetary Society, aucun être humain n'est retourné sur la Lune depuis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit compte encore",
+        "text": "Apollo 17 marque à la fois l'apogée scientifique du programme, avec un géologue sur le terrain, et sa fin. Plus d'un demi-siècle plus tard, tout retour humain sur la Lune se mesurera à ses repères : durée de séjour, distance parcourue, science de terrain. La photographie de la Bille bleue reste, elle, l'une des images les plus connues de la Terre vue de l'espace."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA – Apollo 17 astronauts capture iconic Blue Marble 50 years ago",
+        "url": "https://www.nasa.gov/image-feature/apollo-17-astronauts-capture-iconic-blue-marble-50-years-ago"
+      },
+      {
+        "label": "The Planetary Society – Apollo 17",
+        "url": "https://planetary.org/space-missions/apollo-17"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle particularité a eu le lancement d'Apollo 17 le 7 décembre 1972 ?",
+        "answer": "C'est la seule fusée Saturn V à avoir été lancée de nuit."
+      },
+      {
+        "question": "Qui est le seul scientifique de métier à avoir marché sur la Lune ?",
+        "answer": "Harrison Schmitt, docteur en géologie, pilote du module lunaire d'Apollo 17."
+      },
+      {
+        "question": "Combien de temps les astronautes d'Apollo 17 sont-ils restés à la surface de la Lune ?",
+        "answer": "75 heures, un record à l'époque, avec trois sorties totalisant un peu plus de 22 heures."
+      },
+      {
+        "question": "Quelle photographie célèbre a été prise par l'équipage d'Apollo 17 ?",
+        "answer": "La « Bille bleue » (Blue Marble), la Terre entièrement éclairée, prise le 7 décembre 1972."
+      }
+    ]
+  },
+  {
+    "slug": "10-decembre-1948-l-onu-adopte-la-declaration-universelle-des-droits-de-l-homme",
+    "title": "10 décembre 1948 : l'ONU adopte la Déclaration universelle des droits de l'homme",
+    "summary": "Le 10 décembre 1948, à Paris, l'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme par 48 voix, sans opposition, avec 8 abstentions. Préparé sous la présidence d'Eleanor Roosevelt, avec notamment René Cassin, le texte reste la référence invoquée dans les crises actuelles. La date est devenue la Journée des droits de l'homme.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission des droits de l'homme, 18 membres, se réunit pour la première fois en 1947 ; son comité de rédaction est présidé par Eleanor Roosevelt, avec René Cassin, Peng Chung Chang, Charles Malik et John Humphrey.",
+      "Le 10 décembre 1948, à Paris, l'Assemblée générale adopte la résolution 217 (III) par 48 voix pour et 8 abstentions, aucun pays ne votant contre.",
+      "Le même jour, des amendements soviétiques sont rejetés par 45 voix contre 6, tandis qu'un amendement britannique à l'article 3 est adopté par 29 voix contre 17."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un texte écrit par une commission de 18 membres",
+        "text": "Selon les Nations unies, la Commission des droits de l'homme compte 18 membres d'horizons politiques, culturels et religieux variés. Elle se réunit pour la première fois en 1947 et charge ses membres de rédiger une charte internationale des droits. Le comité de rédaction est présidé par l'Américaine Eleanor Roosevelt, considérée comme la force motrice du texte. Le Français René Cassin rédige le premier projet, le Libanais Charles Malik est rapporteur, le Chinois Peng Chung Chang vice-président, et le Canadien John Humphrey, directeur de la division des droits de l'homme de l'ONU, prépare l'ébauche. Plus de 50 États membres participent à la rédaction finale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le vote de Paris",
+        "text": "La troisième session de l'Assemblée générale s'ouvre le 21 septembre 1948 au palais de Chaillot, à Paris, indique la bibliothèque des Nations unies. Le 10 décembre 1948, l'Assemblée adopte la Déclaration universelle des droits de l'homme par la résolution 217 (III) : 48 voix pour et 8 abstentions, aucun pays ne s'y opposant, précise l'ONU. Avant le vote final, l'Assemblée rejette des amendements de l'Union soviétique par 45 voix contre 6, avec 3 abstentions, et adopte un amendement britannique à l'article 3 par 29 voix contre 17, avec 10 abstentions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une déclaration, pas un traité",
+        "text": "Adoptée par une résolution de l'Assemblée générale, la Déclaration n'a pas la forme d'un traité ratifié. Son poids tient à l'absence de vote contre en 1948. Selon un dossier de l'université Columbia sur sa rédaction, le vote intervient juste avant minuit, et les délégations abstentionnistes avaient participé à la rédaction : l'URSS, les républiques socialistes soviétiques d'Ukraine et de Biélorussie, la Yougoslavie, la Pologne, l'Arabie saoudite et l'Afrique du Sud, le huitième pays n'étant pas nommé dans cette source. Les délégations communistes s'abstiennent après l'échec de leur demande de condamner explicitement le fascisme et le nazisme ; l'Arabie saoudite, surtout à cause des articles sur l'égalité dans le mariage et sur la liberté de changer de religion. Le texte reste invoqué dans les crises actuelles, ce qui fait de chaque 10 décembre l'occasion de bilans."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies – History of the Declaration",
+        "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+      },
+      {
+        "label": "Bibliothèque Dag Hammarskjöld (ONU) – UDHR Drafting History : General Assembly plenary",
+        "url": "https://research.un.org/en/undhr/ga/plenary"
+      },
+      {
+        "label": "Université Columbia – UDHR, drafting history : plenary session of the third General Assembly",
+        "url": "https://ccnmtl.columbia.edu/projects/mmt/udhr/udhr_general/drafting_history_overview_plenary_session_of_the_third_general_assembly_session_10.html"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "vote-du-10-decembre",
+        "kind": "comparaison",
+        "headline": "48 voix pour, 8 abstentions : le vote de la Déclaration universelle à l'Assemblée générale",
+        "source": {
+          "label": "Bibliothèque des Nations unies",
+          "url": "https://research.un.org/en/undhr/ga/plenary"
+        },
+        "asOf": "1948-12-10",
+        "note": "Aucun pays n'a voté contre, selon les Nations unies.",
+        "imageQuery": "assembly hall voting",
+        "items": [
+          {
+            "value": 48,
+            "unit": "États",
+            "label": "Voix pour",
+            "scope": "Assemblée générale des Nations unies",
+            "period": "10 décembre 1948"
+          },
+          {
+            "value": 8,
+            "unit": "États",
+            "label": "Abstentions",
+            "scope": "Assemblée générale des Nations unies",
+            "period": "10 décembre 1948"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "de-la-commission-au-vote",
+        "kind": "explication",
+        "headline": "De la Commission des droits de l'homme au vote de Paris",
+        "source": {
+          "label": "Nations unies",
+          "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+        },
+        "asOf": "1948-12-10",
+        "imageQuery": "typewriter manuscript draft",
+        "steps": [
+          {
+            "label": "1947",
+            "text": "La Commission des droits de l'homme, 18 membres, se réunit pour la première fois.",
+            "nature": "fait"
+          },
+          {
+            "label": "Septembre 1948",
+            "text": "Le premier projet de Déclaration est proposé.",
+            "nature": "fait"
+          },
+          {
+            "label": "10 décembre 1948",
+            "text": "L'Assemblée générale adopte la Déclaration à Paris, par la résolution 217 A (III).",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand et où la Déclaration universelle des droits de l'homme a-t-elle été adoptée ?",
+        "answer": "Le 10 décembre 1948, à Paris, par l'Assemblée générale des Nations unies."
+      },
+      {
+        "question": "Quel a été le résultat du vote sur la Déclaration universelle en 1948 ?",
+        "answer": "48 voix pour, 8 abstentions et aucune voix contre."
+      },
+      {
+        "question": "Qui présidait le comité de rédaction de la Déclaration universelle ?",
+        "answer": "L'Américaine Eleanor Roosevelt."
+      },
+      {
+        "question": "Quel rôle René Cassin a-t-il joué dans la Déclaration universelle ?",
+        "answer": "Il en a rédigé le premier projet."
+      }
+    ]
+  },
+  {
+    "slug": "bretton-woods-juillet-1944-44-pays-inventent-l-ordre-monetaire-de-l-apres-guerre",
+    "title": "Bretton Woods, juillet 1944 : 44 pays inventent l'ordre monétaire de l'après-guerre",
+    "summary": "En juillet 1944, 730 délégués de 44 pays réunis dans un hôtel du New Hampshire créent le Fonds monétaire international et la future Banque mondiale, et arriment les monnaies au dollar, lui-même fixé à l'or à 35 dollars l'once. Le système, conçu par Harry Dexter White et John Maynard Keynes, prend fin en 1971. Un récit qui éclaire les débats actuels sur le rôle du dollar et des institutions de Washington.",
+    "topic": "economie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En juillet 1944, la conférence monétaire et financière des Nations unies réunit à l'hôtel Mount Washington de Bretton Woods 730 délégués de 44 pays et crée le FMI et la Banque internationale pour la reconstruction et le développement.",
+      "Les monnaies sont fixes mais ajustables dans une bande de 1 % autour du dollar, lui-même convertible en or à 35 dollars l'once ; le système ne fonctionne pleinement qu'en 1958, avec la convertibilité des monnaies.",
+      "En août 1971, Richard Nixon suspend la convertibilité du dollar en or ; les changes flottants deviennent la norme en février-mars 1973."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux plans pour un monde d'après-guerre",
+        "text": "Selon le service historique du département d'État américain, les plans des futures institutions sont rédigés par Harry Dexter White, du Trésor américain, et par John Maynard Keynes, conseiller du Trésor britannique. D'après la Réserve fédérale, Keynes propose une « union de compensation » mondiale émettant une monnaie nouvelle, le « bancor » ; White défend un « fonds de stabilisation » plus limité, alimenté en monnaies nationales et en or. C'est la logique de White qui l'emporte, avec une clause permettant au fonds de rationner une monnaie excédentaire devenue rare."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois semaines dans le New Hampshire",
+        "text": "En juillet 1944, la conférence monétaire et financière des Nations unies se tient à l'hôtel Mount Washington de Bretton Woods, dans le New Hampshire, avec 730 délégués de 44 pays, rapporte la Réserve fédérale. Les délégués créent le Fonds monétaire international, chargé de surveiller les changes et de prêter des devises de réserve, et la Banque internationale pour la reconstruction et le développement, devenue le groupe Banque mondiale. Le Congrès américain adopte la loi sur les accords de Bretton Woods en juillet 1945, et les deux institutions voient le jour cinq mois plus tard, selon le département d'État ; le FMI démarre formellement en décembre 1945."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le dollar comme pivot, jusqu'en 1971",
+        "text": "Les monnaies sont fixées mais ajustables, dans une bande de 1 % autour du dollar, lui-même rattaché à l'or au prix de 35 dollars l'once, explique la Réserve fédérale. Le système ne devient pleinement opérationnel qu'en 1958, quand les monnaies deviennent convertibles. En août 1971, le président Richard Nixon suspend la convertibilité du dollar en or ; selon le département d'État, les changes flottants deviennent la norme en février-mars 1973."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste de Bretton Woods",
+        "text": "Les changes fixes ont disparu, mais les deux institutions créées en 1944 existent toujours et le dollar est resté au centre du système monétaire. Les débats actuels sur la place du dollar, la gouvernance du FMI ou la stabilité des changes renvoient souvent à ce compromis entre le plan ambitieux de Keynes et celui, plus limité, de White."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Département d'État des États-Unis, Office of the Historian – Bretton Woods-GATT, 1941–1947",
+        "url": "https://history.state.gov/milestones/1937-1945/bretton-woods"
+      },
+      {
+        "label": "Federal Reserve History – Creation of the Bretton Woods System",
+        "url": "https://www.federalreservehistory.org/essays/bretton_woods_created"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelles institutions ont été créées à la conférence de Bretton Woods en 1944 ?",
+        "answer": "Le Fonds monétaire international et la Banque internationale pour la reconstruction et le développement, devenue le groupe Banque mondiale."
+      },
+      {
+        "question": "À quel prix le dollar était-il rattaché à l'or dans le système de Bretton Woods ?",
+        "answer": "À 35 dollars l'once."
+      },
+      {
+        "question": "Quelle monnaie Keynes proposait-il de créer à Bretton Woods ?",
+        "answer": "Le « bancor », émis par une union de compensation mondiale."
+      },
+      {
+        "question": "Quel événement a mis fin au rattachement du dollar à l'or ?",
+        "answer": "La suspension de la convertibilité du dollar en or par le président Richard Nixon en août 1971."
+      }
+    ]
+  },
+  {
+    "slug": "terres-rares-2012-2015-quand-l-omc-a-condamne-les-quotas-d-exportation-chinois",
+    "title": "Terres rares, 2012-2015 : quand l'OMC a condamné les quotas d'exportation chinois",
+    "summary": "En 2012, les États-Unis, l'Union européenne et le Japon attaquent devant l'OMC les droits et quotas que la Chine impose à ses exportations de terres rares, de tungstène et de molybdène. Ils gagnent en 2014 et Pékin annonce en 2015 avoir levé les mesures. Récit d'après l'OMC et la Commission européenne.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 13 mars 2012, les États-Unis demandent des consultations à l'OMC ; l'Union européenne et le Japon déposent des plaintes parallèles, examinées par un groupe spécial unique.",
+      "Le groupe spécial, en mars 2014, puis l'Organe d'appel, en août 2014, jugent que les droits et quotas chinois ne se justifient pas par la protection des ressources.",
+      "Le 20 mai 2015, la Chine annonce avoir supprimé les mesures ; les États-Unis contestent qu'elle se soit entièrement conformée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois plaignants contre Pékin",
+        "text": "Les mesures visées sont des droits d'exportation et des quotas sur diverses formes de terres rares, de tungstène et de molybdène, ainsi que les procédures liées à la gestion de ces quotas. Les États-Unis demandent des consultations le 13 mars 2012 (affaire DS431), l'Union européenne (DS432) et le Japon (DS433) font de même. Les consultations, tenues fin avril 2012, échouent. Un groupe spécial unique est établi le 23 juillet 2012 pour les trois affaires et composé le 24 septembre 2012."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le verdict",
+        "text": "Le 26 mars 2014, le groupe spécial juge, à la majorité, que la Chine ne peut invoquer l'article XX du GATT pour justifier des droits d'exportation qu'elle s'était engagée à supprimer lors de son adhésion, et qu'ils ne seraient de toute façon pas « nécessaires ». Il estime que les quotas visent une politique industrielle plutôt que la conservation des ressources. La Chine fait appel le 25 avril 2014 ; l'Organe d'appel confirme l'essentiel le 7 août 2014, et les rapports sont adoptés le 29 août 2014."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mise en conformité",
+        "text": "La Chine dispose d'un délai de huit mois et trois jours, jusqu'au 2 mai 2015. Le 20 mai 2015, elle informe l'Organe de règlement des différends qu'elle a supprimé les mesures en cause. Les États-Unis ne partagent pas l'avis selon lequel la mise en conformité est complète, et des procédures dites « de séquence » sont convenues le 21 mai 2015."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Les restrictions chinoises sur les terres rares sont revenues au premier plan, au point qu'un prix « hors Chine » apparaît aux États-Unis. L'affaire de 2012-2015 montre à la fois ce que le droit commercial peut obtenir, la levée de quotas et de droits, et ses limites : plusieurs années de procédure pendant lesquelles les acheteurs restent dépendants."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que ce récit ne dit pas",
+        "text": "Les pages de l'OMC et de la Commission consultées ne donnent pas de chiffres sur la part de la Chine dans la production mondiale de ces métaux, ni sur l'effet des mesures sur les prix : ces points ne sont donc pas traités ici."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMC : différend DS431, Chine, exportations de terres rares, de tungstène et de molybdène",
+        "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds431_e.htm"
+      },
+      {
+        "label": "Commission européenne : différend WT/DS432 sur les exportations chinoises de terres rares",
+        "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds432-china-measures-related-exportation-rare-earths-tungsten-and-molybdenum_en"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quels métaux étaient visés par le différend porté à l'OMC contre la Chine en 2012 ?",
+        "answer": "Les terres rares, le tungstène et le molybdène, soumis à des droits et quotas d'exportation."
+      },
+      {
+        "question": "Quels pays ont porté plainte contre la Chine dans l'affaire des terres rares ?",
+        "answer": "Les États-Unis, l'Union européenne et le Japon, en mars 2012."
+      },
+      {
+        "question": "Pourquoi l'OMC a-t-elle jugé les quotas chinois injustifiés ?",
+        "answer": "Parce qu'ils visaient une politique industrielle plutôt que la conservation des ressources."
+      },
+      {
+        "question": "Quand la Chine a-t-elle annoncé avoir supprimé les mesures condamnées ?",
+        "answer": "Le 20 mai 2015, ce que les États-Unis ont jugé insuffisant."
+      }
+    ]
+  },
+  {
+    "slug": "pearl-street-4-septembre-1882-la-premiere-centrale-d-edison-allume-manhattan",
+    "title": "Pearl Street, 4 septembre 1882 : la première centrale d'Edison allume Manhattan",
+    "summary": "Le 4 septembre 1882, la centrale de Pearl Street, construite par la compagnie d'Edison au sud de Manhattan, commence à vendre de l'électricité à un quartier entier. C'est la naissance du réseau électrique moderne. Récit d'après l'IEEE et les archives Thomas A. Edison Papers de l'université Rutgers.",
+    "topic": "energie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 4 septembre 1882, la centrale de Pearl Street alimente environ 85 clients et 400 lampes dans un quartier d'un quart de mile carré.",
+      "Six ensembles moteur-dynamo d'environ trente tonnes chacun, prévus pour 1 200 lampes, produisent du courant continu à 110 volts.",
+      "En un an, la centrale dessert 513 clients et environ 10 000 lampes ; un incendie la ravage le 2 janvier 1890."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un quartier pour laboratoire",
+        "text": "La centrale est bâtie par l'Edison Electric Illuminating Company au sud de Manhattan pour desservir le « First District », un quart de mile carré, soit 0,65 km². Le réseau compte environ 80 000 pieds de conducteurs souterrains reliant 946 bâtiments. La compagnie paie environ 300 000 dollars pour les terrains, la centrale et la distribution ; avec les frais annexes et les licences de brevets, le coût du premier district dépasse un demi-million de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les machines",
+        "text": "Six ensembles moteur-dynamo, pesant chacun une trentaine de tonnes et prévus pour 1 200 lampes, sont alimentés par quatre chaudières Babcock & Wilcox de 240 chevaux. Le premier ensemble est testé le 5 juillet 1882. Le système fonctionne en courant continu à 110 volts, puis passe à un montage à trois fils en 220 volts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le 4 septembre 1882 et après",
+        "text": "L'exploitation commerciale démarre l'après-midi du 4 septembre 1882 avec environ 85 clients et 400 lampes, pour une capacité de 7 200 lampes. Un an plus tard, la centrale dessert 513 clients et environ 10 000 lampes. La compagnie ne facture pas le courant avant le début de 1883. Un incendie détruit partiellement la centrale le 2 janvier 1890 ; reconstruite, elle fonctionne jusqu'en 1894, et ses bâtiments n'existent plus. L'IEEE l'a inscrite en 2011 parmi ses jalons historiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Pearl Street a posé le modèle encore en vigueur : produire de façon centralisée et distribuer par un réseau à de nombreux clients, qui doit à chaque instant équilibrer offre et demande. Les tensions actuelles sur les réseaux par grand froid ramènent à cette architecture née à Manhattan."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des sources qui ne disent pas tout",
+        "text": "La notice de Rutgers ne donne pas de nombre de clients et ne traite pas de la rentabilité de la centrale ; les chiffres de clients et de lampes viennent de l'IEEE. L'équilibre économique de l'exploitation n'est donc pas abordé ici."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE, Engineering and Technology History Wiki : Pearl Street Station, 1882",
+        "url": "https://ethw.org/Milestones:Pearl_Street_Station,_1882"
+      },
+      {
+        "label": "Thomas A. Edison Papers, université Rutgers : notice sur la centrale de Pearl Street",
+        "url": "https://edison.sas.rutgers.edu/images/archive/innovations/EL/PearlStreetHeadnote.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand la centrale de Pearl Street a-t-elle commencé à vendre de l'électricité ?",
+        "answer": "Le 4 septembre 1882, au sud de Manhattan."
+      },
+      {
+        "question": "Quel type de courant produisait la centrale de Pearl Street ?",
+        "answer": "Du courant continu, d'abord à 110 volts."
+      },
+      {
+        "question": "Combien de clients la centrale de Pearl Street desservait-elle au bout d'un an ?",
+        "answer": "513 clients et environ 10 000 lampes."
+      },
+      {
+        "question": "Quel modèle la centrale de Pearl Street a-t-elle inauguré ?",
+        "answer": "Une production centralisée distribuée par un réseau à de nombreux clients."
+      }
+    ]
+  },
+  {
+    "slug": "koko-1988-les-futs-toxiques-italiens-qui-ont-mene-aux-conventions-de-bale-et",
+    "title": "Koko, 1988 : les fûts toxiques italiens qui ont mené aux conventions de Bâle et Bamako",
+    "summary": "En mai 1988, les autorités nigérianes découvrent plus de deux mille fûts de déchets toxiques venus d'Italie dans le village de Koko, dans le delta du Niger. Le scandale pèse sur l'adoption de la convention de Bâle en 1989 et de la convention africaine de Bamako en 1991. Récit d'après le Rachel Carson Center et le Programme des Nations unies pour l'environnement.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En mai 1988, plus de 2 000 fûts contenant notamment des PCB et de l'amiante sont découverts dans la cour d'un agriculteur de Koko, au Nigeria.",
+      "Le Nigeria retient un navire italien et rappelle son ambassadeur ; les déchets repartent vers l'Italie à bord du Karin B, arrivé à Livourne le 20 septembre 1988.",
+      "L'affaire est citée parmi celles qui ont conduit à la convention de Bâle en 1989 et à la convention de Bamako, négociée en 1991 et entrée en vigueur en 1998."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La découverte",
+        "text": "En mai 1988, les autorités nigérianes trouvent plus de deux mille fûts de déchets toxiques à Koko, village de pêcheurs du delta du Niger. Ils appartiennent, selon le Rachel Carson Center, aux sociétés italiennes Jelly Wax, de Milan, et Ecomar, de Vérone, et ont été acheminés par une entreprise italienne. Ils contiennent des polychlorobiphényles (PCB), du diméthylformaldéhyde et des fibres d'amiante. Stockés dans la cour d'un agriculteur qui ignorait leur nature, ils fuient, contaminent le sol et la nappe, et plusieurs habitants tombent gravement malades."
+      },
+      {
+        "kind": "fait",
+        "heading": "La riposte et les « navires poisons »",
+        "text": "Le Nigeria retient un navire italien et rappelle son ambassadeur. Les déchets repartent vers l'Italie sur le Karin B et le Deep Sea Carrier, surnommés « navires poisons ». Le Karin B entre dans le port de Livourne le 20 septembre 1988, environ trois mois après avoir quitté le Nigeria. En Italie, le décret n° 397 du 9 septembre 1988 crée un registre officiel des déchets spéciaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux conventions",
+        "text": "L'affaire de Koko est citée parmi celles qui ont influencé la convention de Bâle sur les mouvements transfrontières de déchets dangereux, établie en 1989. Pour le PNUE, des scandales comme celui de Koko ont aussi poussé douze pays de l'Organisation de l'unité africaine à négocier en janvier 1991, à Bamako, une convention qui interdit l'importation en Afrique de tous les déchets dangereux et radioactifs, ainsi que leur rejet ou leur incinération en mer et dans les eaux intérieures. Elle entre en vigueur en 1998."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'Union européenne vient de repousser à 2027 l'obligation de dématérialiser les transferts de déchets. Ces règles de traçabilité descendent directement des conventions nées après Koko : savoir qui expédie quoi, vers où, et avec l'accord de qui."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des chiffres imprécis",
+        "text": "Les sources parlent de « plus de 2 000 » fûts, sacs et conteneurs, ou de « milliers de barils », sans tonnage. Le bilan sanitaire précis pour les habitants n'est pas chiffré dans les sources consultées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rachel Carson Center, Environment & Society Portal : l'affaire de Koko",
+        "url": "https://www.environmentandsociety.org/node/9152"
+      },
+      {
+        "label": "PNUE : la convention de Bamako, empêcher que l'Afrique devienne une décharge de déchets toxiques",
+        "url": "https://www.unep.org/news-and-stories/press-release/bamako-convention-preventing-africa-becoming-dumping-ground-toxic"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a-t-on découvert à Koko, au Nigeria, en mai 1988 ?",
+        "answer": "Plus de deux mille fûts de déchets toxiques venus d'Italie, contenant notamment des PCB et de l'amiante."
+      },
+      {
+        "question": "Que sont les « navires poisons » de l'affaire de Koko ?",
+        "answer": "Le Karin B et le Deep Sea Carrier, qui ont ramené les déchets de Koko vers l'Italie."
+      },
+      {
+        "question": "Qu'interdit la convention de Bamako ?",
+        "answer": "L'importation en Afrique de tous les déchets dangereux et radioactifs, et leur rejet ou incinération en mer et dans les eaux intérieures."
+      },
+      {
+        "question": "Quand la convention de Bamako est-elle entrée en vigueur ?",
+        "answer": "En 1998, après sa négociation à Bamako en janvier 1991."
+      }
+    ]
+  },
+  {
+    "slug": "trou-dans-l-ozone-1985-la-mesure-britannique-qui-a-mene-au-protocole-de-montreal",
+    "title": "Trou dans l'ozone, 1985 : la mesure britannique qui a mené au protocole de Montréal",
+    "summary": "En mai 1985, trois chercheurs du British Antarctic Survey publient dans Nature des mesures montrant l'effondrement printanier de l'ozone au-dessus de l'Antarctique. Deux ans plus tard, le protocole de Montréal organise l'abandon des CFC. Récit d'après UKRI, le PNUE et le gouvernement du Canada.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À la station Halley, où l'ozone est mesuré depuis 1956, la couche n'a plus en 1984 qu'environ les deux tiers de son épaisseur des décennies précédentes.",
+      "Le protocole de Montréal, signé le 16 septembre 1987 et entré en vigueur le 1er janvier 1989, a été ratifié par tous les pays du monde.",
+      "Les CFC ont été éliminés en 2010 ; la couche d'ozone devrait retrouver son niveau d'avant 1980 entre 2050 et 2075."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des mesures à la station Halley",
+        "text": "Le British Antarctic Survey mesure l'ozone à la station Halley, en Antarctique, depuis 1956, avec un spectrophotomètre Dobson qui évalue le rayonnement ultraviolet parvenant au sol. Jonathan Shanklin, jeune physicien, analyse les données et constate un déclin systématique de l'ozone au printemps depuis la fin des années 1970 : en 1984, la couche n'est plus épaisse que d'environ deux tiers de ce qu'elle était auparavant. Son chef, Joe Farman, juge que le résultat doit paraître dans Nature ; l'article, cosigné notamment par Gardiner, troisième découvreur, est publié en mai 1985."
+      },
+      {
+        "kind": "fait",
+        "heading": "De Vienne à Montréal",
+        "text": "La convention de Vienne pour la protection de la couche d'ozone, adoptée en 1985, est un cadre sans objectif contraignant de réduction. Le protocole de Montréal, signé le 16 septembre 1987, fige d'abord production et consommation des substances qui appauvrissent l'ozone à leur niveau du moment. Entré en vigueur le 1er janvier 1989, il est ratifié par 197 pays, selon le PNUE, une participation universelle. Il couvre près de 100 substances, dont les CFC, les halons et les HCFC, avec un délai de 10 à 15 ans pour les pays en développement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un traité qui produit des effets",
+        "text": "La production et la consommation mondiales de CFC ont été arrêtées en 2010. Le PNUE estime que les contrôles ont réduit de plus de 98 % la production et la consommation des substances visées, et que le protocole a évité environ 19 millions de cancers de la peau non mélanomes, 1,5 million de mélanomes et 130 millions de cataractes. La couche d'ozone devrait retrouver son niveau d'avant 1980 entre 2050 et 2075."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La COP31 d'Antalya s'est achevée sans accord sur les énergies fossiles. L'histoire de l'ozone est souvent citée comme le contre-exemple d'un accord environnemental qui a fonctionné : une mesure scientifique nette, un nombre limité de substances et un calendrier de sortie accepté par tous."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste estimé",
+        "text": "Les bénéfices sanitaires du protocole et la date de guérison de la couche sont des projections de modèles, pas des mesures. Les sources ne donnent pas non plus exactement le même pourcentage d'élimination : plus de 98 % pour le PNUE, 95 % pour le gouvernement du Canada."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UKRI : l'histoire de la découverte du trou dans la couche d'ozone",
+        "url": "https://www.ukri.org/news-and-events/responding-to-climate-change/topical-stories/the-story-behind-the-discovery-of-the-ozone-hole"
+      },
+      {
+        "label": "PNUE : le traité le plus ratifié de l'histoire de l'ONU fête ses 25 ans",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/most-widely-ratified-treaty-un-history-marks-25th-anniversary"
+      },
+      {
+        "label": "Gouvernement du Canada : convention de Vienne et protocole de Montréal",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/air-pollution/issues/ozone-layer/measures-protect/vienna-convention-montreal-protocol.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où le British Antarctic Survey a-t-il mesuré la baisse de l'ozone publiée en 1985 ?",
+        "answer": "À la station Halley, en Antarctique, où l'ozone est mesuré depuis 1956."
+      },
+      {
+        "question": "Quand le protocole de Montréal a-t-il été signé ?",
+        "answer": "Le 16 septembre 1987 ; il est entré en vigueur le 1er janvier 1989."
+      },
+      {
+        "question": "Quelle est la différence entre la convention de Vienne de 1985 et le protocole de Montréal ?",
+        "answer": "La convention de Vienne est un cadre sans objectif contraignant ; le protocole de Montréal fixe des contrôles sur les substances."
+      },
+      {
+        "question": "Quand la couche d'ozone devrait-elle retrouver son niveau d'avant 1980 ?",
+        "answer": "Entre 2050 et 2075."
+      }
+    ]
+  },
+  {
     "slug": "ukraine-bruxelles-verse-1-79-milliard-d-euros-pour-les-drones-et-la-defense",
     "title": "Ukraine : Bruxelles verse 1,79 milliard d'euros pour les drones et la défense aérienne",
     "summary": "Le 4 décembre 2026, la Commission européenne a versé 1,79 milliard d'euros à l'Ukraine au titre du prêt de soutien à l'Ukraine, doté de 90 milliards d'euros. C'est le neuvième versement du volet défense de ce prêt, qui atteint désormais 19,9 milliards d'euros. Les fonds doivent financer des drones, des munitions et des systèmes européens de défense aérienne, dont le SAMP/T NG et le Piorun. Article fondé sur le communiqué de la Commission, recoupé par le ministère ukrainien de la Défense et l'agence Ukrinform.",

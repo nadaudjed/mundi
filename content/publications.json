@@ -1,5 +1,756 @@
 [
   {
+    "slug": "penurie-d-adresses-ipv4-pourquoi-internet-doit-passer-a-ipv6",
+    "title": "Pénurie d'adresses IPv4 : pourquoi Internet doit passer à IPv6",
+    "summary": "Chaque appareil connecté à Internet a besoin d'une adresse. L'ancien système, IPv4, n'en compte qu'environ 4,3 milliards, et le registre européen a distribué ses dernières le 25 novembre 2019. Son successeur, IPv6, offre un stock pratiquement illimité, mais la transition est lente et inégale. Chiffres de l'Arcep pour fin 2025 et début 2026, dates du registre RIPE NCC.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "IPv4, le système d'adresses historique d'Internet, ne compte qu'environ 4,3 milliards d'adresses (2 puissance 32), trop peu pour tous les appareils connectés.",
+      "Le RIPE NCC, registre qui distribue les adresses en Europe et au Moyen-Orient, a attribué son dernier bloc IPv4 disponible le 25 novembre 2019 et appelle à déployer IPv6.",
+      "En France, selon l'Arcep, IPv6 était activé fin 2025 pour 94 % des clients fixes grand public et 83 % des clients mobiles, mais seulement 38 % des sites web étaient accessibles en IPv6."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une adresse pour chaque appareil",
+        "text": "Pour échanger des données sur Internet, un ordinateur, un téléphone ou un serveur doit être repérable par une adresse IP, un peu comme une adresse postale. Le protocole historique, IPv4, code ces adresses sur 32 bits : selon l'Arcep, cela donne environ 4,3 milliards (2 puissance 32) d'adresses possibles. Ce stock paraissait immense lors de la conception du réseau ; il est devenu insuffisant avec la multiplication des ordinateurs, des smartphones et des objets connectés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le jour où l'Europe a manqué d'adresses",
+        "text": "Les adresses sont distribuées par cinq registres régionaux. Celui de l'Europe et du Moyen-Orient, le RIPE NCC, a commencé en 2012 à puiser dans son dernier grand bloc d'adresses IPv4. Le 25 novembre 2019, il a annoncé avoir effectué sa dernière attribution, un petit bloc de 1 024 adresses : « Nous n'avons désormais plus d'adresses IPv4 ». Le registre continue de récupérer des adresses rendues ou abandonnées, mais il ne peut plus en attribuer qu'au compte-gouttes, sous la forme d'un seul petit bloc (un « /24 ») par membre n'en ayant jamais reçu. Selon l'Arcep, les cinq registres régionaux sont aujourd'hui en pénurie."
+      },
+      {
+        "kind": "fait",
+        "heading": "IPv6, un stock pratiquement inépuisable",
+        "text": "La réponse prévue de longue date est IPv6, une nouvelle version du protocole aux adresses beaucoup plus longues. L'Arcep l'illustre ainsi : IPv6 offre 667 millions de milliards d'adresses pour chaque millimètre carré de la surface de la Terre. Mais les deux versions ne sont pas directement compatibles : un réseau, un service ou un site doit être configuré pour IPv6, et la plupart doivent continuer à fonctionner aussi en IPv4 pendant la transition."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Partager les adresses, une solution de fortune",
+        "text": "En attendant, les opérateurs font partager une même adresse IPv4 publique par plusieurs clients, grâce à des techniques de traduction d'adresses comme le CGNAT. L'Arcep souligne que ce partage, y compris sur la fibre, peut provoquer des dysfonctionnements de certains services, compliquer l'identification des utilisateurs et poser des problèmes de sécurité. La rareté a aussi créé un marché : le RIPE NCC indique que des réseaux se procurent des adresses auprès d'autres via un marché des transferts d'IPv4, et l'Arcep relève que certains opérateurs facturent 5 euros par mois une adresse IPv4 fixe dédiée sur certaines offres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est la France",
+        "text": "Selon le baromètre 2026 de l'Arcep, IPv6 était activé fin 2025 pour 94 % des clients fixes grand public et 83 % des clients mobiles grand public, avec de fortes différences entre opérateurs. En mars 2026, 75,6 % des clients français, particuliers et entreprises, disposaient d'IPv6, ce qui plaçait la France au premier rang parmi les 100 premiers pays. Le retard est surtout du côté des services : fin 2025, seuls 38 % des sites web et 25 % des serveurs de courrier électronique étaient accessibles en IPv6, et 8 % des sites en .gouv.fr."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la transition traîne",
+        "text": "Tant que la majorité des sites reste joignable en IPv4, chaque acteur peut repousser son passage à IPv6 : c'est un investissement dont le bénéfice dépend de ce que font les autres. Ces chiffres mesurent la part de clients pour lesquels IPv6 est activé, pas la part du trafic qui l'utilise réellement. La fin d'IPv4 n'aura donc pas de date précise : les deux systèmes devraient cohabiter encore longtemps."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RIPE NCC, « The RIPE NCC has run out of IPv4 Addresses », 25 novembre 2019",
+        "url": "https://www.ripe.net/ripe/mail/archives/ripe-list/2019-November/001712.html"
+      },
+      {
+        "label": "RIPE NCC, « What is IPv4 Run Out? »",
+        "url": "https://www.ripe.net/manage-ips-and-asns/ipv4/ipv4-run-out/"
+      },
+      {
+        "label": "Arcep, Baromètre annuel de la transition vers IPv6, 2026",
+        "url": "https://www.arcep.fr/fileadmin/reprise/observatoire/ipv6/Arcep_Barometre_2026_de_la_transition_vers_IPv6.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "clients-ipv6-france",
+        "kind": "stat",
+        "headline": "75,6 % des clients français disposaient d'IPv6 en mars 2026, premier rang parmi les 100 premiers pays",
+        "source": {
+          "label": "Arcep, Baromètre de la transition vers IPv6, 2026",
+          "url": "https://www.arcep.fr/fileadmin/reprise/observatoire/ipv6/Arcep_Barometre_2026_de_la_transition_vers_IPv6.pdf"
+        },
+        "asOf": "2026-03-31",
+        "imageQuery": "fiber optic router",
+        "measure": {
+          "value": 75.6,
+          "unit": "%",
+          "label": "Clients avec IPv6 activé",
+          "scope": "France, clients grand public et entreprises",
+          "period": "mars 2026",
+          "denominator": "ensemble des clients grand public et entreprises",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "fixe-mobile-ipv6",
+        "kind": "comparaison",
+        "headline": "IPv6 plus répandu sur le fixe que sur le mobile chez les particuliers fin 2025",
+        "source": {
+          "label": "Arcep, Baromètre de la transition vers IPv6, 2026",
+          "url": "https://www.arcep.fr/fileadmin/reprise/observatoire/ipv6/Arcep_Barometre_2026_de_la_transition_vers_IPv6.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "mobile phone antenna",
+        "items": [
+          {
+            "value": 94,
+            "unit": "%",
+            "label": "Clients fixes grand public",
+            "scope": "France",
+            "period": "fin 2025",
+            "denominator": "clients fixes grand public"
+          },
+          {
+            "value": 83,
+            "unit": "%",
+            "label": "Clients mobiles grand public",
+            "scope": "France",
+            "period": "fin 2025",
+            "denominator": "clients mobiles grand public"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "sites-web-ipv6",
+        "kind": "stat",
+        "headline": "Seuls 38 % des sites web étaient accessibles en IPv6 fin 2025",
+        "source": {
+          "label": "Arcep, Baromètre de la transition vers IPv6, 2026",
+          "url": "https://www.arcep.fr/fileadmin/reprise/observatoire/ipv6/Arcep_Barometre_2026_de_la_transition_vers_IPv6.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "data center server racks",
+        "measure": {
+          "value": 38,
+          "unit": "%",
+          "label": "Sites web accessibles en IPv6",
+          "scope": "France",
+          "period": "fin 2025",
+          "denominator": "sites web étudiés par l'Arcep"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien d'adresses le protocole IPv4 permet-il environ ?",
+        "answer": "Environ 4,3 milliards d'adresses, soit 2 puissance 32."
+      },
+      {
+        "question": "Quand le registre européen RIPE NCC a-t-il distribué ses dernières adresses IPv4 ?",
+        "answer": "Le 25 novembre 2019, avec un dernier bloc de 1 024 adresses."
+      },
+      {
+        "question": "Qu'est-ce que le CGNAT utilisé par les opérateurs ?",
+        "answer": "Une technique qui fait partager une même adresse IPv4 publique par plusieurs clients, faute d'adresses suffisantes."
+      },
+      {
+        "question": "Quelle part des sites web était accessible en IPv6 en France fin 2025, selon l'Arcep ?",
+        "answer": "38 % des sites web."
+      },
+      {
+        "question": "Pourquoi IPv4 et IPv6 doivent-ils cohabiter pendant la transition ?",
+        "answer": "Les deux versions ne sont pas directement compatibles : réseaux et services doivent être configurés pour IPv6 tout en restant joignables en IPv4."
+      }
+    ]
+  },
+  {
+    "slug": "comment-lire-le-bilan-d-une-entreprise-ce-qu-elle-possede-et-comment-elle-le",
+    "title": "Comment lire le bilan d'une entreprise : ce qu'elle possède, et comment elle le finance",
+    "summary": "Le bilan est la photographie du patrimoine d'une entreprise à une date donnée, en général la clôture de son exercice comptable. À gauche, l'actif : ce qu'elle possède. À droite, le passif : la façon dont elle finance ces biens, par ses propres ressources ou par des dettes. Les deux colonnes sont toujours égales. Article fondé sur les fiches de Service-Public.fr (Entreprendre) et de Bpifrance Création.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le bilan décrit la situation d'une entreprise à un instant donné, par exemple à la clôture de son exercice comptable, qui dure en général 12 mois.",
+      "L'actif, à gauche, recense ce que l'entreprise possède (immobilisations, stocks, créances, disponibilités) ; le passif, à droite, montre comment elle le finance (capitaux propres, provisions, dettes).",
+      "Dans un bilan, l'actif est toujours égal au passif ; les capitaux propres réunissent notamment le capital social, les réserves, le report à nouveau et le résultat de l'exercice."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une photographie à une date donnée",
+        "text": "Selon la fiche Entreprendre de Service-Public.fr, le bilan présente la situation d'une entreprise à un instant donné, par exemple à la clôture de son exercice comptable. L'exercice est la période pendant laquelle les données chiffrées de l'entreprise, son activité et son patrimoine, sont enregistrées ; il dure en général 12 mois, calés ou non sur l'année civile. Le bilan ne raconte donc pas l'activité de l'année, qui relève du compte de résultat : il dit ce que l'entreprise possède et doit à une date précise."
+      },
+      {
+        "kind": "fait",
+        "heading": "À gauche, l'actif : ce que l'entreprise possède",
+        "text": "L'actif correspond à l'ensemble du patrimoine que possède l'entreprise. Il se divise en deux grandes parties. L'actif immobilisé regroupe les biens destinés à rester durablement : immobilisations corporelles (des biens physiques utilisés pendant plus d'un exercice), incorporelles (des actifs non physiques et non financiers) et financières (participations, dépôts, prêts). L'actif circulant regroupe ce qui tourne avec l'activité : les stocks et en-cours, les créances que des tiers doivent à l'entreprise, les valeurs mobilières de placement et les disponibilités, c'est-à-dire l'argent présent sur les comptes bancaires et en caisse."
+      },
+      {
+        "kind": "fait",
+        "heading": "À droite, le passif : comment tout cela est financé",
+        "text": "Le passif correspond aux moyens dont dispose l'entreprise pour financer ses actifs. On y trouve d'abord les capitaux propres, qui, selon Bpifrance Création, représentent les ressources financières appartenant à l'entreprise : apports en capital social, réserves, report à nouveau et résultat de l'exercice. Viennent ensuite les provisions pour risques et charges, des engagements dont le montant ou l'échéance ne sont pas encore connus, puis les dettes, dont le montant et la date de remboursement sont connus : emprunts, dettes fiscales et sociales."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle d'or : deux colonnes égales",
+        "text": "Dans un bilan comptable, l'actif est toujours égal au passif. Ce n'est pas une coïncidence : tout ce que possède l'entreprise a forcément été financé soit par ses propres ressources, soit par de l'argent qu'elle doit à d'autres. Le résultat de l'exercice, bénéfice ou perte, vient augmenter ou diminuer les capitaux propres, ce qui maintient l'équilibre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le lecteur peut en tirer",
+        "text": "Le bilan permet de juger la solidité d'une entreprise. Bpifrance Création souligne que les capitaux propres servent au financement de long terme et sont un signe de solidité financière pour les banques et les investisseurs. À l'inverse, des pertes répétées les font fondre : lorsque les capitaux propres deviennent inférieurs à la moitié du capital social, Service-Public.fr indique que la société doit suivre une procédure spécifique. Le bilan ne dit cependant pas tout : il ne montre ni la rentabilité de l'année, ni les flux de trésorerie, qu'il faut chercher dans les autres documents comptables."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Service-Public.fr (Entreprendre), « Quelle est la différence entre l'actif et le passif d'une entreprise ? »",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31439?profil=tout"
+      },
+      {
+        "label": "Service-Public.fr (Entreprendre), « Capitaux propres de la société »",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F24024?profil=tout"
+      },
+      {
+        "label": "Bpifrance Création, « Capitaux propres »",
+        "url": "https://bpifrance-creation.fr/capitaux-propres"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que montre le bilan d'une entreprise ?",
+        "answer": "La situation de son patrimoine à une date donnée, par exemple à la clôture de son exercice comptable."
+      },
+      {
+        "question": "Que regroupe l'actif d'un bilan ?",
+        "answer": "Tout ce que possède l'entreprise : immobilisations, stocks, créances et disponibilités."
+      },
+      {
+        "question": "Que montre le passif d'un bilan ?",
+        "answer": "Comment l'entreprise finance ses actifs : capitaux propres, provisions et dettes."
+      },
+      {
+        "question": "Quelle règle relie l'actif et le passif d'un bilan ?",
+        "answer": "L'actif est toujours égal au passif."
+      },
+      {
+        "question": "Que contiennent les capitaux propres d'une entreprise ?",
+        "answer": "Le capital social apporté, les réserves, le report à nouveau et le résultat de l'exercice."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-que-l-union-africaine-l-organisation-qui-reunit-les-55-pays-du",
+    "title": "Qu'est-ce que l'Union africaine, l'organisation qui réunit les 55 pays du continent ?",
+    "summary": "Créée en 2002 à Durban pour succéder à l'Organisation de l'unité africaine (OUA), née en 1963, l'Union africaine rassemble les 55 États du continent. Son siège est à Addis-Abeba. Ce qui la distingue de l'OUA : un droit d'intervenir dans un État membre en cas de génocide, de crimes de guerre ou de crimes contre l'humanité. Article fondé sur les documents de l'UA et sur un rapport d'Amnesty International de 2002.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Organisation de l'unité africaine (OUA) a été fondée à Addis-Abeba en 1963 par 32 États indépendants, avec pour priorités la fin du colonialisme et la défense de la souveraineté des pays.",
+      "Décidée à Syrte en septembre 1999, dotée d'un Acte constitutif adopté à Lomé le 11 juillet 2000, l'Union africaine a été officiellement lancée à Durban en juillet 2002.",
+      "L'UA compte 55 États membres ; son Acte constitutif lui reconnaît le droit d'intervenir dans un État membre, sur décision de la Conférence, en cas de crimes de guerre, de génocide ou de crimes contre l'humanité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De l'OUA à l'Union africaine",
+        "text": "En 1963, 32 chefs d'État réunis à Addis-Abeba, en Éthiopie, signent la Charte de l'Organisation de l'unité africaine. Ses objectifs, selon l'Union africaine : débarrasser le continent des derniers vestiges de la colonisation et de l'apartheid, promouvoir l'unité et la solidarité entre États africains, coordonner la coopération pour le développement et protéger la souveraineté et l'intégrité territoriale des États membres. Le 9 septembre 1999, les chefs d'État de l'OUA signent à Syrte, en Libye, une déclaration appelant à créer une Union africaine. L'Acte constitutif est adopté à Lomé, au Togo, le 11 juillet 2000 et entre en vigueur le 26 mai 2001. L'Union est officiellement lancée en juillet 2002, au sommet de Durban, en Afrique du Sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "55 membres et un siège à Addis-Abeba",
+        "text": "Selon le guide officiel de l'organisation, tous les pays africains, au nombre de 55, en sont membres. Le Maroc, qui avait quitté l'OUA en 1984, a été admis par la Conférence de l'UA le 30 janvier 2017. Le siège de l'organisation et de sa Commission, son administration permanente, se trouve à Addis-Abeba."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment l'UA est organisée",
+        "text": "L'organe suprême est la Conférence, qui réunit les chefs d'État et de gouvernement des 55 membres ; depuis 2019, elle se réunit en session ordinaire une fois par an. Le Conseil exécutif rassemble les ministres, la Commission met en œuvre les décisions, et le Conseil de paix et de sécurité réunit 15 États membres élus. L'organisation compte aussi un Parlement panafricain, un Conseil économique, social et culturel et des organes consacrés aux droits de l'homme. Son cadre stratégique de long terme, l'Agenda 2063, vise une Afrique intégrée, prospère et pacifique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "De la non-ingérence à la « non-indifférence »",
+        "text": "L'OUA reposait sur la défense de la souveraineté et de l'intégrité territoriale de ses membres. L'Acte constitutif de l'UA maintient le principe de non-ingérence d'un État membre dans les affaires d'un autre, mais il y ajoute, à son article 4 (h), le droit de l'Union d'intervenir dans un État membre, sur décision de la Conférence, en cas de crimes de guerre, de génocide ou de crimes contre l'humanité. Amnesty International y voyait en 2002 l'affirmation d'un principe de « non-indifférence ». Ce droit dépend toutefois d'une décision collective des chefs d'État : son existence dans le texte ne dit pas à elle seule comment ni quand il est appliqué."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Union africaine, « Aperçu »",
+        "url": "https://au.int/fr/appercu"
+      },
+      {
+        "label": "Commission de l'Union africaine, Guide de l'Union africaine 2023",
+        "url": "https://au.int/sites/default/files/documents/31829-doc-Union_Africaine_Guide_2023_FRENCH.pdf"
+      },
+      {
+        "label": "Amnesty International, rapport sur l'Union africaine et les droits humains, 2002",
+        "url": "https://www.amnesty.org/es/wp-content/uploads/sites/8/2021/09/ior630022002fr.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "membres-oua-ua",
+        "kind": "comparaison",
+        "headline": "De 32 États fondateurs de l'OUA en 1963 à 55 membres de l'Union africaine",
+        "source": {
+          "label": "Commission de l'Union africaine, Guide 2023",
+          "url": "https://au.int/sites/default/files/documents/31829-doc-Union_Africaine_Guide_2023_FRENCH.pdf"
+        },
+        "asOf": "2023-01-01",
+        "imageQuery": "african union headquarters",
+        "items": [
+          {
+            "value": 32,
+            "unit": "États",
+            "label": "Fondateurs de l'OUA",
+            "scope": "Afrique",
+            "period": "1963"
+          },
+          {
+            "value": 55,
+            "unit": "États",
+            "label": "Membres de l'Union africaine",
+            "scope": "Afrique",
+            "period": "2023"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "conseil-paix-securite",
+        "kind": "stat",
+        "headline": "15 États membres élus siègent au Conseil de paix et de sécurité de l'UA",
+        "source": {
+          "label": "Commission de l'Union africaine, Guide 2023",
+          "url": "https://au.int/sites/default/files/documents/31829-doc-Union_Africaine_Guide_2023_FRENCH.pdf"
+        },
+        "asOf": "2023-01-01",
+        "imageQuery": "conference room flags",
+        "measure": {
+          "value": 15,
+          "unit": "États",
+          "label": "Membres du Conseil de paix et de sécurité",
+          "scope": "Union africaine",
+          "period": "2023"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle organisation l'Union africaine a-t-elle remplacée ?",
+        "answer": "L'Organisation de l'unité africaine (OUA), fondée à Addis-Abeba en 1963 par 32 États."
+      },
+      {
+        "question": "Où et quand l'Union africaine a-t-elle été officiellement lancée ?",
+        "answer": "À Durban, en Afrique du Sud, en juillet 2002."
+      },
+      {
+        "question": "Combien d'États membres compte l'Union africaine ?",
+        "answer": "55 États, soit tous les pays africains."
+      },
+      {
+        "question": "Que permet l'article 4 (h) de l'Acte constitutif de l'Union africaine ?",
+        "answer": "Il donne à l'Union le droit d'intervenir dans un État membre, sur décision de la Conférence, en cas de crimes de guerre, de génocide ou de crimes contre l'humanité."
+      },
+      {
+        "question": "Combien d'États siègent au Conseil de paix et de sécurité de l'Union africaine ?",
+        "answer": "15 États membres élus."
+      }
+    ]
+  },
+  {
+    "slug": "immunite-collective-comment-les-vaccines-protegent-ceux-qui-ne-peuvent-pas-l",
+    "title": "Immunité collective : comment les vaccinés protègent ceux qui ne peuvent pas l'être",
+    "summary": "Quand une part suffisante d'une population est immunisée, une maladie infectieuse ne parvient plus à circuler, ce qui protège aussi les personnes non immunisées. Ce seuil dépend de la contagiosité de la maladie : environ 95 % de vaccinés pour la rougeole, environ 80 % pour la poliomyélite, selon l'Organisation mondiale de la santé. Article fondé sur l'OMS et la Royal Society britannique.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'immunité collective, ou immunité de la population, est la protection indirecte contre une maladie infectieuse qui apparaît quand assez de personnes sont immunisées, par la vaccination ou par une infection antérieure.",
+      "Le seuil à atteindre dépend de la facilité avec laquelle la maladie se transmet : selon l'OMS, environ 95 % de la population doit être vaccinée contre la rougeole, et environ 80 % pour la poliomyélite.",
+      "Elle protège indirectement ceux qui ne peuvent pas être vaccinés, comme les très jeunes bébés ou les personnes au système immunitaire affaibli ; l'OMS juge contraire à l'éthique de chercher à l'atteindre en laissant circuler un virus."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une protection qui dépasse l'individu",
+        "text": "Selon l'Organisation mondiale de la santé (OMS), l'immunité collective, aussi appelée immunité de la population, est la protection indirecte contre une maladie infectieuse qui se produit lorsqu'une population est immunisée, soit par la vaccination, soit par une infection antérieure. La Royal Society, l'académie des sciences britannique, la décrit comme ce qui se passe lorsqu'une maladie infectieuse ne peut plus se propager dans une communauté parce que suffisamment de personnes sont immunisées. Le microbe rencontre alors trop peu de personnes réceptives pour passer de l'une à l'autre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un seuil qui dépend de la contagiosité",
+        "text": "La part de la population à immuniser n'est pas la même pour toutes les maladies : selon la Royal Society, elle dépend de la capacité de la maladie à se propager. Plus un microbe est contagieux, plus le seuil est élevé. L'OMS indique ainsi que l'immunité collective contre la rougeole, une maladie très transmissible, nécessite qu'environ 95 % de la population soit vaccinée, alors que pour la poliomyélite le seuil est d'environ 80 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ceux qui en ont le plus besoin",
+        "text": "Le premier intérêt de l'immunité collective est de protéger les personnes qui ne peuvent pas être vaccinées. La Royal Society cite les personnes dont le système immunitaire est affaibli, celles qui sont trop malades pour recevoir un vaccin et les très jeunes bébés. L'OMS rappelle que l'un des objectifs est de mettre à l'abri ces groupes vulnérables. Leur protection dépend donc du comportement vaccinal de l'ensemble de la population."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas par l'infection, selon l'OMS",
+        "text": "Pendant la pandémie de Covid-19, certains ont proposé de laisser circuler le virus pour atteindre l'immunité collective. L'OMS a rejeté cette idée : selon elle, tenter d'atteindre l'immunité collective en exposant les gens à un virus est scientifiquement problématique et contraire à l'éthique, et cette immunité doit être obtenue en protégeant les personnes par la vaccination, non en les exposant à l'agent pathogène."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un équilibre fragile",
+        "text": "Comme le seuil est un pourcentage de toute la population, une baisse de la couverture vaccinale peut suffire à faire repasser une maladie sous la barre. Plus le seuil est élevé, comme pour la rougeole, plus la marge est étroite : quelques points de couverture en moins peuvent permettre à la maladie de circuler de nouveau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Organisation mondiale de la santé, « Coronavirus disease (COVID-19): Herd immunity, lockdowns and COVID-19 »",
+        "url": "https://www.who.int/news-room/q-A-detail/herd-immunity-lockdowns-and-covid-19"
+      },
+      {
+        "label": "Royal Society, « What is herd immunity? »",
+        "url": "https://royalsociety.org/current-topics/health/vaccines-q-a/what-is-herd-immunity/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'immunité collective ?",
+        "answer": "La protection indirecte contre une maladie infectieuse qui apparaît quand assez de personnes sont immunisées pour que la maladie ne circule plus."
+      },
+      {
+        "question": "Quelle part de la population doit être vaccinée contre la rougeole pour atteindre l'immunité collective, selon l'OMS ?",
+        "answer": "Environ 95 %."
+      },
+      {
+        "question": "Quel est le seuil d'immunité collective pour la poliomyélite, selon l'OMS ?",
+        "answer": "Environ 80 % de la population vaccinée."
+      },
+      {
+        "question": "De quoi dépend le seuil d'immunité collective d'une maladie ?",
+        "answer": "De la facilité avec laquelle la maladie se transmet : plus elle est contagieuse, plus le seuil est élevé."
+      },
+      {
+        "question": "Qui l'immunité collective protège-t-elle en particulier ?",
+        "answer": "Les personnes qui ne peuvent pas être vaccinées, comme les très jeunes bébés ou les personnes au système immunitaire affaibli."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-une-obligation-un-pret-en-titres-avec-coupon-echeance-et-risques",
+    "title": "Qu'est-ce qu'une obligation ? Un prêt en titres, avec coupon, échéance et risques",
+    "summary": "Une obligation est une part d'un emprunt émis par un État, une collectivité locale ou une entreprise. Son détenteur reçoit des intérêts, les coupons, puis récupère sa mise à l'échéance, sauf faillite de l'émetteur. Avant l'échéance, son prix varie en sens inverse des taux d'intérêt. Explication à partir des documents pédagogiques de l'Autorité des marchés financiers et de la Banque de France.",
+    "topic": "finance",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Autorité des marchés financiers (AMF), une obligation est une part d'un emprunt émis par un État, une collectivité locale ou une entreprise ; la Banque de France la définit comme un titre de créance négociable représentatif d'un emprunt.",
+      "Le porteur reçoit des intérêts, les coupons, calculés sur la valeur nominale du titre ; à l'échéance, l'obligation est remboursée, sauf en cas de faillite de l'émetteur.",
+      "Avant l'échéance, la valeur d'une obligation varie en sens inverse des taux d'intérêt : quand les taux montent, les nouvelles obligations offrent des coupons plus élevés et les anciennes perdent de la valeur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un emprunt découpé en titres",
+        "text": "Quand un État, une collectivité locale ou une entreprise a besoin d'emprunter, il peut s'adresser aux marchés financiers plutôt qu'à une banque. L'Autorité des marchés financiers (AMF) définit l'obligation comme une part d'un emprunt émis par l'un de ces acteurs. La Banque de France, dans sa fiche consacrée au financement obligataire des entreprises, parle d'un titre de créance négociable représentatif d'un emprunt. Celui qui achète une obligation devient donc prêteur : il ne possède pas une part de l'entreprise, contrairement à l'actionnaire, mais une créance sur elle. Une obligation peut s'acheter au moment de son émission ou plus tard, sur le marché secondaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Coupon, nominal et échéance",
+        "text": "En échange de son prêt, le porteur reçoit des intérêts périodiques, appelés coupons. Selon l'AMF, le coupon est calculé en fonction de la valeur nominale du titre et du nombre de titres achetés. La Banque de France décrit le taux nominal, ou facial, comme le taux d'intérêt de l'emprunt fixé au moment de l'émission, et le prix d'émission comme celui effectivement payé par le souscripteur. Dans le cas le plus courant qu'elle décrit, le remboursement de l'emprunt intervient en une seule fois, à la date d'échéance. L'AMF résume : à l'échéance, l'obligation est remboursée et l'investisseur récupère sa mise de départ, sauf en cas de faillite de l'émetteur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le prix baisse quand les taux montent",
+        "text": "L'AMF explique que, avant son échéance, la valeur d'une obligation varie en sens inverse des taux d'intérêt. Le mécanisme est simple : quand les taux d'intérêt montent, de nouvelles obligations sont émises avec des coupons supérieurs à ceux des anciennes. Ces dernières, moins attractives, voient leur valeur baisser. Inversement, quand les taux baissent, le prix des obligations à taux fixe déjà en circulation monte. L'AMF ajoute que plus la durée restant à courir est longue, plus cette sensibilité est forte, et qu'une perte est possible si l'on revend avant l'échéance après une hausse des taux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les risques à connaître",
+        "text": "Le premier risque est celui de défaut : l'AMF le décrit comme le risque lié à la solvabilité de l'entité qui a émis les titres, et la Banque de France comme le risque qu'un émetteur d'obligations manque à ses engagements. Pour l'évaluer, l'AMF recommande de consulter la note de crédit, avis délivré par une agence de notation sur le niveau de risque. S'y ajoutent le risque de taux, décrit plus haut, et un risque de liquidité : l'AMF qualifie le marché obligataire de relativement peu liquide, ce qui peut compliquer une revente."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un placement moins sûr qu'il n'y paraît",
+        "text": "L'obligation est souvent présentée comme un placement prudent, parce que son revenu est connu d'avance et que le capital est en principe rendu à l'échéance. Mais ces deux promesses ont des conditions : que l'émetteur reste solvable, et que l'investisseur puisse attendre l'échéance. Celui qui doit vendre avant, au mauvais moment, subit les variations de prix liées aux taux. Comprendre ce lien entre prix et taux aide aussi à lire l'actualité : quand on dit que les taux d'un État montent, cela signifie que ses obligations se négocient moins cher et que ses nouveaux emprunts lui coûtent plus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, Comprendre les obligations avant d'investir",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir"
+      },
+      {
+        "label": "AMF, Pourquoi le prix des obligations baisse lorsque les taux montent",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent"
+      },
+      {
+        "label": "Banque de France, Référentiel des financements des entreprises, fiche 321 : le financement obligataire",
+        "url": "https://www.banque-france.fr/system/files/2024-04/823415%20Fiche-321.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une obligation, selon l'Autorité des marchés financiers ?",
+        "answer": "Une part d'un emprunt émis par un État, une collectivité locale ou une entreprise : celui qui l'achète devient prêteur de l'émetteur."
+      },
+      {
+        "question": "Comment s'appellent les intérêts versés au porteur d'une obligation ?",
+        "answer": "Les coupons. Ils sont calculés en fonction de la valeur nominale du titre et du nombre de titres détenus."
+      },
+      {
+        "question": "Que récupère le porteur d'une obligation à son échéance ?",
+        "answer": "Sa mise de départ : l'obligation est remboursée, sauf en cas de faillite de l'émetteur."
+      },
+      {
+        "question": "Pourquoi le prix d'une obligation déjà émise baisse-t-il quand les taux d'intérêt montent ?",
+        "answer": "Parce que de nouvelles obligations sont alors émises avec des coupons plus élevés, ce qui rend les anciennes moins attractives."
+      },
+      {
+        "question": "Qu'est-ce que le risque de défaut d'une obligation ?",
+        "answer": "Le risque que l'émetteur manque à ses engagements, lié à sa solvabilité ; une agence de notation l'évalue par une note de crédit."
+      }
+    ]
+  },
+  {
+    "slug": "fabrication-additive-produire-couche-par-couche-ses-atouts-et-ses-limites-a-l",
+    "title": "Fabrication additive : produire couche par couche, ses atouts et ses limites à l'usine",
+    "summary": "La fabrication additive, dont l'impression 3D est une forme, construit une pièce en superposant de fines couches de matière à partir d'un modèle numérique, au lieu d'enlever ou de mouler la matière. Elle permet des formes complexes et des pièces personnalisées, avec moins de gaspillage, mais se heurte au coût et à la qualification des pièces critiques. Explication à partir de l'institut américain des normes NIST, de l'Académie des technologies et de l'INRS.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le NIST, la fabrication additive utilise des plans numériques pour fabriquer des objets en trois dimensions construits couche par couche ; l'impression 3D en est l'une des approches.",
+      "La fabrication traditionnelle enlève ou moule la matière en produisant des chutes ; la fabrication additive permet des formes complexes avec moins de matière et moins de déchets, selon le NIST.",
+      "L'Académie des technologies cite des verrous importants pour la production de pièces critiques impliquées dans la sécurité, et l'INRS signale des risques pour les travailleurs liés aux poudres, dont certaines sont inflammables."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ajouter plutôt qu'enlever",
+        "text": "Pour fabriquer une pièce, l'industrie a longtemps procédé de deux façons : enlever de la matière, en usinant un bloc, ou la mettre en forme dans un moule. L'institut américain des normes et de la technologie (NIST) résume : la fabrication traditionnelle découpe ou moule la matière et produit des chutes. La fabrication additive fait l'inverse. Selon le NIST, elle utilise des plans numériques pour fabriquer des objets en trois dimensions construits couche par couche. L'Institut national de recherche et de sécurité (INRS) la définit comme une technique consistant à fabriquer des objets par addition de matière en couches successives. L'impression 3D, terme le plus connu du grand public, n'est que l'une de ces approches, précise le NIST."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plastiques, métaux, céramiques",
+        "text": "D'après l'INRS, les principaux matériaux utilisés sont les plastiques, les métaux et les céramiques, qui peuvent se présenter sous forme de poudres, de fils ou de liquides. Le NIST explique que ces matériaux sont généralement déposés une fine couche à la fois, et que les matières premières sont souvent des poudres ou des fils qu'un laser peut faire fondre et mettre en forme. Ses programmes de recherche distinguent plusieurs familles de procédés, parmi lesquelles la fusion sur lit de poudre, le dépôt de matière sous énergie concentrée, l'extrusion de matière et la photopolymérisation en cuve."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la méthode permet",
+        "text": "L'Académie des technologies, dans un rapport adopté en juillet 2025, met en avant une plus grande liberté de conception, une réduction du gaspillage de matériaux et une personnalisation accrue des pièces. Dans l'aéronautique et le spatial, la technologie permet selon elle une optimisation des structures et une réduction de masse ; en médecine et en dentisterie, des prothèses personnalisées, des implants et des outils chirurgicaux sont déjà sur le marché. Elle cite aussi la réparation de pièces. Le NIST mentionne des applications allant de l'allègement de structures aéronautiques aux implants biomédicaux sur mesure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les obstacles qui demeurent",
+        "text": "La méthode ne remplace pas pour autant les usines classiques. L'Académie des technologies relève des verrous importants pour la production de pièces critiques impliquées dans la sécurité, note que certains implants maxillo-faciaux fabriqués ainsi restent souvent trop chers, et que l'absence de logiciels accessibles limite l'adoption de la technologie. L'INRS signale de son côté des risques pour les travailleurs : la manipulation des poudres peut présenter des risques d'incendie et d'explosion, certaines poudres comme le titane étant inflammables, et il cite aussi les rayonnements optiques parmi les dangers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil de plus, pas une usine de remplacement",
+        "text": "La fabrication additive est surtout intéressante là où la forme est complexe, la série courte ou la pièce unique : un implant adapté à un patient, une pièce allégée pour un avion, une pièce de rechange à réparer. Pour produire des millions d'objets identiques et simples, le moulage ou l'usinage gardent l'avantage de la cadence et du coût. Son essor dépend donc moins de la machine elle-même que de la capacité à prouver qu'une pièce imprimée est aussi fiable qu'une pièce classique, et à protéger les opérateurs qui manipulent les poudres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST, What is additive manufacturing?",
+        "url": "https://www.nist.gov/additive-manufacturing/what-additive-manufacturing"
+      },
+      {
+        "label": "INRS, Fabrication additive",
+        "url": "https://www.inrs.fr/risques/fabrication-additive/.quickSearch_keywords"
+      },
+      {
+        "label": "Académie des technologies, La fabrication additive, juillet 2025",
+        "url": "https://www.academie-technologies.fr/wp-content/uploads/2025/10/072025_fabrication_additive.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la fabrication additive ?",
+        "answer": "Une technique qui fabrique des objets en superposant des couches successives de matière à partir d'un modèle numérique."
+      },
+      {
+        "question": "En quoi la fabrication additive diffère-t-elle de la fabrication traditionnelle ?",
+        "answer": "La fabrication traditionnelle découpe ou moule la matière en produisant des chutes ; la fabrication additive ajoute la matière couche par couche."
+      },
+      {
+        "question": "Quels sont les principaux matériaux de la fabrication additive ?",
+        "answer": "Les plastiques, les métaux et les céramiques, sous forme de poudres, de fils ou de liquides."
+      },
+      {
+        "question": "Quel risque l'INRS associe-t-il à la manipulation des poudres en fabrication additive ?",
+        "answer": "Un risque d'incendie et d'explosion, certaines poudres comme le titane étant inflammables."
+      }
+    ]
+  },
+  {
+    "slug": "gallium-germanium-indium-ces-metaux-critiques-qu-on-n-extrait-jamais-pour-eux",
+    "title": "Gallium, germanium, indium : ces métaux critiques qu'on n'extrait jamais pour eux-mêmes",
+    "summary": "Plusieurs métaux critiques ne sont jamais exploités dans une mine qui leur est propre : on les récupère comme sous-produits du traitement d'autres minerais, la bauxite pour le gallium, le zinc pour l'indium et le germanium. Leur offre dépend donc d'une autre industrie, ce qui la rend rigide et concentrée. Explication à partir des travaux du Service géologique des États-Unis (USGS) et du BRGM.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le BRGM, le gallium est toujours un sous-produit, dont la grande majorité est issue du raffinage de la bauxite en alumine ; il n'y a pas de production minière de gallium proprement dite.",
+      "L'USGS indique que l'indium est le plus souvent récupéré à partir de la sphalérite, un minerai de sulfure de zinc, et que les ressources de germanium sont associées à certains minerais de zinc et à des gisements de lignite.",
+      "Pour l'USGS, l'offre de ces éléments dépend de la récupération d'un autre produit minéral principal et ne peut pas être augmentée par la découverte de nouveaux gisements."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des métaux sans mine à eux",
+        "text": "La plupart des métaux sont extraits pour eux-mêmes : une mine de cuivre est ouverte pour le cuivre. Mais certains éléments n'existent dans les gisements qu'en très faibles quantités, mêlés à un métal principal. Le Service géologique des États-Unis (USGS) consacre un programme de recherche à ces éléments critiques, le tellure, l'indium, le gallium et le germanium, qu'il décrit comme produits exclusivement en tant que sous-produits d'autres matières premières. Le BRGM, service géologique national français, résume la situation du gallium d'une phrase : il n'y a pas de production minière, puisque le gallium est exclusivement un sous-produit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui accompagne qui",
+        "text": "Pour le gallium, le BRGM indique que la grande majorité provient du raffinage de la bauxite en alumine, la matière première de l'aluminium, et qu'une part plus négligeable vient de résidus de la purification du zinc. L'USGS confirme que le gallium primaire est récupéré principalement lors du traitement de la bauxite, et accessoirement lors de celui des minerais de zinc. L'indium, lui, est le plus souvent récupéré à partir de la sphalérite, un minerai de sulfure de zinc, selon l'USGS. Quant au germanium, ses ressources sont associées à certains minerais sulfurés de zinc et de plomb-zinc-cuivre et à des gisements de lignite ; il est aussi recyclé à partir de certains déchets de fabrication des fibres optiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une offre qui ne suit pas la demande",
+        "text": "Cette dépendance a une conséquence directe. L'USGS souligne que l'offre de ces éléments dépend de la récupération d'un autre produit minéral principal, et qu'elle ne peut pas être augmentée par la découverte de nouveaux gisements. Le taux de récupération peut en outre être faible : selon l'USGS, il peut rester inférieur à 5 % de la quantité contenue dans le minerai. Autrement dit, une hausse de la demande de gallium ne suffit pas à faire produire davantage d'alumine ; il faut plutôt équiper davantage d'usines existantes pour capter le métal qui, sinon, part dans les résidus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une production très concentrée",
+        "text": "Parce que le sous-produit suit l'usine qui traite le métal principal, sa production se concentre là où se trouvent ces usines et où leurs exploitants ont investi dans la récupération. Le BRGM relève que la part de la Chine dans la production de gallium est passée de 45 % à 97 % entre 2011 et 2021. Dans son édition 2026, l'USGS indique que la Chine a assuré 99 % de la production mondiale de gallium primaire de faible pureté. La Chine a mis en place en août 2023 des contrôles à l'exportation sur le gallium et un régime de licences pour le germanium, selon l'USGS."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est un enjeu de souveraineté",
+        "text": "Ces métaux sont discrets mais utiles : le BRGM décrit le gallium comme principalement employé comme semi-conducteur, sous forme d'arséniure et de nitrure de gallium, et l'USGS indique que l'oxyde d'indium-étain, principal débouché de l'indium, sert surtout de couche conductrice dans les écrans plats. Pour un pays qui veut sécuriser ces approvisionnements, ouvrir une mine ne suffit pas. Il faut disposer d'une raffinerie d'alumine ou d'une fonderie de zinc et y ajouter une unité de récupération, ou développer le recyclage. C'est ce qui rend ces marchés à la fois petits, rigides et sensibles aux décisions de quelques producteurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, Life cycles of byproduct critical minerals",
+        "url": "https://www.usgs.gov/centers/gemsc/science/life-cycles-byproduct-critical-minerals"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026 : gallium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026 : germanium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026 : indium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf"
+      },
+      {
+        "label": "BRGM pour l'OFREMI, fiche substance gallium, décembre 2023",
+        "url": "https://www.mineralinfo.fr/sites/default/files/2025-06/Fiche_Ga_2023_publique_TA.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on un métal sous-produit ?",
+        "answer": "Un métal qu'on n'extrait pas pour lui-même : il est récupéré lors du traitement du minerai d'un autre métal, dit principal."
+      },
+      {
+        "question": "De quel traitement provient la grande majorité du gallium ?",
+        "answer": "Du raffinage de la bauxite en alumine, la matière première de l'aluminium ; une petite part vient de résidus de purification du zinc."
+      },
+      {
+        "question": "À partir de quel minerai l'indium est-il le plus souvent récupéré ?",
+        "answer": "À partir de la sphalérite, un minerai de sulfure de zinc."
+      },
+      {
+        "question": "Pourquoi découvrir de nouveaux gisements ne suffit-il pas à augmenter l'offre de gallium ou d'indium ?",
+        "answer": "Parce que leur production dépend de la récupération d'un autre métal principal : elle suit l'activité des usines qui traitent ce métal."
+      }
+    ]
+  },
+  {
+    "slug": "responsabilite-elargie-du-producteur-quand-le-fabricant-paie-pour-ses-dechets",
+    "title": "Responsabilité élargie du producteur : quand le fabricant paie pour ses déchets",
+    "summary": "La responsabilité élargie du producteur (REP) charge ceux qui mettent des produits sur le marché de financer ou d'organiser la gestion de leurs déchets. L'OCDE y voit un moyen de soulager les collectivités et d'inciter à mieux concevoir les produits ; elle recensait environ 400 systèmes dans le monde dans sa synthèse de 2016. Selon le ministère de la Transition écologique, la France est l'un des pays qui y recourent le plus, avec 11 filières antérieures à la loi AGEC et 7 créées par celle-ci.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'OCDE, la REP étend la responsabilité du producteur jusqu'au stade où le produit est devenu un déchet, afin d'alléger la charge des collectivités et des contribuables.",
+      "En France, les producteurs adhèrent le plus souvent à un éco-organisme à but non lucratif, auquel ils versent une écocontribution, ou mettent en place un système individuel agréé.",
+      "Les contributions peuvent être modulées selon la performance environnementale du produit : une prime s'il remplit les critères, une pénalité dans le cas contraire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Faire payer le déchet à celui qui fabrique le produit",
+        "text": "Longtemps, la gestion des déchets a reposé sur les communes et donc sur les contribuables. L'Organisation de coopération et de développement économiques (OCDE) décrit la responsabilité élargie du producteur comme une approche dans laquelle la responsabilité du producteur pour un produit est étendue au stade post-consommation, c'est-à-dire après son usage. Elle la présente comme une politique conçue pour transférer la responsabilité des produits des municipalités et des consommateurs vers les producteurs. Le ministère français de la Transition écologique rattache ces filières à la directive-cadre européenne sur les déchets : ceux qui mettent des produits sur le marché peuvent être rendus responsables du financement ou de l'organisation de la prévention et de la gestion des déchets qui en sont issus. Il y voit une application du principe pollueur-payeur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un outil répandu dans le monde",
+        "text": "Dans sa synthèse publiée en 2016, l'OCDE faisait état d'environ 400 systèmes de REP en fonctionnement dans le monde, dont près des trois quarts avaient été créés après 2001. Les petits appareils électroniques en représentaient la plus grande part, plus d'un tiers des systèmes, devant les emballages et les pneus. Les véhicules hors d'usage et les batteries au plomb figuraient aussi parmi les produits couverts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le modèle français des éco-organismes",
+        "text": "Selon le ministère de la Transition écologique, la France est l'un des pays qui recourent le plus à ce dispositif. Il recense 11 filières antérieures à la loi relative à la lutte contre le gaspillage et à l'économie circulaire, dite AGEC, et 7 créées par celle-ci. Les producteurs peuvent adhérer à une structure collective à but non lucratif, l'éco-organisme, ou mettre en place un système individuel ; le choix collectif est le plus courant. Depuis le 31 décembre 2021, ils doivent soit adhérer à un éco-organisme agréé, soit disposer d'un système individuel agréé. L'adhérent verse une écocontribution. Deux modèles coexistent : dans le modèle contributif, l'éco-organisme redistribue les fonds aux collectivités ou aux opérateurs ; dans le modèle opérationnel, il passe lui-même les contrats de collecte et de traitement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bonus, un malus",
+        "text": "La REP ne sert pas seulement à financer la collecte. L'OCDE estime que des systèmes bien conçus doivent inciter les producteurs à modifier la conception de leurs produits. En France, le ministère indique que les contributions peuvent être modulées selon des critères de performance environnementale : une prime est accordée lorsque le produit remplit les critères, une pénalité est due dans le cas contraire. Ces primes et pénalités peuvent dépasser le montant nécessaire à la gestion des déchets."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la REP change, et ce qu'elle ne garantit pas",
+        "text": "Le dispositif fait entrer le coût de la fin de vie dans le prix du produit, au lieu de le laisser à la charge de l'impôt local. En théorie, un fabricant qui paie pour les déchets de ses produits a intérêt à les rendre plus légers, plus réparables ou plus faciles à recycler. En pratique, l'efficacité dépend du niveau des contributions, de l'écart entre bonus et malus et du contrôle exercé sur les éco-organismes. Une écocontribution trop faible pour peser sur les choix de conception ne fait que financer la collecte, ce qui est déjà utile mais ne réduit pas, à elle seule, la quantité de déchets."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique, cadre général des filières à responsabilité élargie des producteurs",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/cadre-general-filieres-responsabilite-elargie-producteurs"
+      },
+      {
+        "label": "OCDE, Extended producer responsibility and economic instruments",
+        "url": "https://www.oecd.org/en/topics/extended-producer-responsibility-and-economic-instruments"
+      },
+      {
+        "label": "OCDE, Extended producer responsibility, Policy Highlights, 2016",
+        "url": "https://oecd.org/content/dam/oecd/en/topics/policy-sub-issues/extended-producer-responsibility-and-economic-instruments/Extended-producer-responsibility-Policy-Highlights-2016-web.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que signifie la responsabilité élargie du producteur (REP) ?",
+        "answer": "Que la responsabilité de celui qui met un produit sur le marché s'étend jusqu'à sa fin de vie : il finance ou organise la gestion des déchets qui en sont issus."
+      },
+      {
+        "question": "Qu'est-ce qu'un éco-organisme ?",
+        "answer": "Une structure collective à but non lucratif à laquelle les producteurs adhèrent et versent une écocontribution pour prendre en charge la fin de vie de leurs produits."
+      },
+      {
+        "question": "Qu'est-ce que la modulation des écocontributions ?",
+        "answer": "Un système de prime et de pénalité : le producteur paie moins si son produit remplit des critères de performance environnementale, davantage dans le cas contraire."
+      },
+      {
+        "question": "De quel principe la REP est-elle une application, selon le ministère de la Transition écologique ?",
+        "answer": "Du principe pollueur-payeur."
+      }
+    ]
+  },
+  {
     "slug": "alimentation-animale-bruxelles-prend-au-serieux-le-risque-d-un-choc-proteique",
     "title": "Alimentation animale : Bruxelles prend au sérieux le risque d'un « choc protéique »",
     "summary": "Le commissaire européen à l'Agriculture, Christophe Hansen, a réuni le 4 décembre 2026 le mécanisme européen de préparation aux crises de sécurité alimentaire pour examiner la situation du marché de l'alimentation animale. Il a cité la sécheresse de l'été, la guerre au Moyen-Orient, les ports d'Odessa à l'arrêt et une offre de tourteau de soja limitée pour début 2027. Il a évoqué une lettre d'anciens généraux et commissaires européens qui alerte sur la dépendance de l'Europe aux protéines importées. Article fondé sur le discours publié par la Commission et sur la presse spécialisée.",

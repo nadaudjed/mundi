@@ -1,5 +1,755 @@
 [
   {
+    "slug": "ukraine-bruxelles-verse-1-79-milliard-d-euros-pour-les-drones-et-la-defense",
+    "title": "Ukraine : Bruxelles verse 1,79 milliard d'euros pour les drones et la défense aérienne",
+    "summary": "Le 4 décembre 2026, la Commission européenne a versé 1,79 milliard d'euros à l'Ukraine au titre du prêt de soutien à l'Ukraine, doté de 90 milliards d'euros. C'est le neuvième versement du volet défense de ce prêt, qui atteint désormais 19,9 milliards d'euros. Les fonds doivent financer des drones, des munitions et des systèmes européens de défense aérienne, dont le SAMP/T NG et le Piorun. Article fondé sur le communiqué de la Commission, recoupé par le ministère ukrainien de la Défense et l'agence Ukrinform.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission a versé 1,79 milliard d'euros le 4 décembre 2026, neuvième paiement du volet défense du prêt de soutien à l'Ukraine, qui totalise désormais 19,9 milliards d'euros.",
+      "L'argent doit financer des drones, des munitions, le système de défense aérienne et antimissile SAMP/T NG et le lance-missiles portable Piorun, achetés à des industriels ukrainiens et européens.",
+      "Selon la Commission, 13,9 milliards d'euros d'aide européenne restent disponibles pour l'Ukraine d'ici fin 2026, sous réserve du respect des conditions prévues."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un neuvième versement pour la défense",
+        "text": "La Commission européenne a annoncé le 4 décembre 2026 avoir versé 1,79 milliard d'euros à l'Ukraine dans le cadre du prêt de soutien à l'Ukraine (Ukraine Support Loan), qui prévoit jusqu'à 90 milliards d'euros. Il s'agit du neuvième paiement effectué au titre du volet défense de ce prêt. Les fonds doivent couvrir des besoins militaires jugés urgents : drones, munitions et systèmes de défense aérienne de fabrication européenne, dont le système de défense aérienne et antibalistique SAMP/T NG et le système portable Piorun. Le matériel sera acheté auprès de fabricants ukrainiens et européens. Selon la Commission, les contrats portant sur des produits fabriqués dans l'Union représentent environ 70 % du versement ; le ministère ukrainien de la Défense évoque pour sa part environ 65 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le prêt de 90 milliards et ce qu'il reste à verser",
+        "text": "Le prêt a été créé par le règlement (UE) 2026/467, adopté en février 2026 par le Parlement européen et le Conseil. Il a deux volets : renforcer les capacités de défense et l'industrie de défense ukrainiennes, et soutenir le budget de l'État. Pour 2026, une décision du Conseil du 23 avril prévoit jusqu'à 45 milliards d'euros : 28,3 milliards pour l'industrie de défense et 16,7 milliards d'aide budgétaire. Avec ce versement, la Commission a déboursé 19,9 milliards d'euros au titre de la défense. Il reste 13,9 milliards d'euros disponibles d'ici la fin de l'année, dont environ 12,2 milliards au titre du prêt et près de 1,6 milliard d'aide budgétaire au titre de la facilité pour l'Ukraine. Le précédent versement, de 1,71 milliard d'euros, datait du 16 novembre, selon le ministère ukrainien de la Défense."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La défense aérienne au premier plan",
+        "text": "La présidente de la Commission, Ursula von der Leyen, a relié ce versement aux frappes russes sur Kiev de la semaine, évoquant des « images horribles de destruction » au cœur de la capitale. Le 1er décembre, des attaques russes ont tué au moins six personnes dans la région de Kiev, dont cinq dans la capitale, selon Al Jazeera, qui rapporte que le président Volodymyr Zelensky accuse Moscou d'exploiter un manque de défense aérienne. Selon la Commission, l'Union et ses États membres ont fourni au total 253 milliards d'euros d'aide à l'Ukraine depuis le début de la guerre, dont 3,8 milliards tirés des revenus des avoirs russes immobilisés. Le 18 novembre, elle a proposé jusqu'à 45 milliards d'euros supplémentaires pour 2027, face à un besoin de financement ukrainien estimé à 70 milliards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, « Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems », 4 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+      },
+      {
+        "label": "Ministère de la Défense de l'Ukraine, « Ukraine receives €1.79 billion from the EU for SAMP/T NG, Piorun, drones, and ammunition », 4 décembre 2026",
+        "url": "https://mod.gov.ua/en/news/ukraine-support-loan-tranche-1-79-billion-defence"
+      },
+      {
+        "label": "Ukrinform, « Ukraine receives new EUR 1.8 bln tranche from EU », 4 décembre 2026",
+        "url": "https://www.ukrinform.net/rubric-economy/4191739-ukraine-receives-new-eur-18-bln-tranche-from-eu.html"
+      },
+      {
+        "label": "Al Jazeera, « Russian attacks kill six in Ukraine's Kyiv region, one in Zaporizhia », 1er décembre 2026",
+        "url": "https://aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "flashcards": [
+      {
+        "question": "Quel est le montant maximal du prêt de soutien à l'Ukraine adopté par l'UE en 2026 ?",
+        "answer": "Le prêt de soutien à l'Ukraine prévoit jusqu'à 90 milliards d'euros, avec un volet défense et un volet d'aide budgétaire."
+      }
+    ]
+  },
+  {
+    "slug": "handicap-28-8-des-europeens-concernes-menaces-de-pauvrete-ou-d-exclusion",
+    "title": "Handicap : 28,8 % des Européens concernés menacés de pauvreté ou d'exclusion",
+    "summary": "En 2025, 28,8 % des personnes de 16 ans ou plus ayant un handicap étaient en risque de pauvreté ou d'exclusion sociale dans l'Union européenne, contre 17,7 % des personnes sans handicap, selon Eurostat, qui a publié ces chiffres le 3 décembre 2026. L'écart existe dans tous les pays de l'UE. En France, le taux est de 27,7 % contre 16,5 %. Le handicap y est mesuré par une limitation durable dans les activités habituelles, déclarée par la personne. La DREES trouve un écart du même ordre avec un autre indicateur, le taux de pauvreté monétaire.",
+    "topic": "economie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans l'UE, 28,8 % des personnes de 16 ans ou plus ayant un handicap étaient en risque de pauvreté ou d'exclusion sociale en 2025, contre 17,7 % des personnes sans handicap.",
+      "L'écart le plus fort est en Lituanie (50,5 % contre 21,9 %), les plus faibles en Slovaquie, en Autriche et en Finlande, avec 5,9, 6,3 et 7,3 points.",
+      "En France, le taux atteint 27,7 % pour les personnes ayant un handicap et 33,5 % pour celles dont la limitation est grave, contre 16,5 % sans handicap."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un risque nettement plus élevé partout dans l'Union",
+        "text": "Selon Eurostat, 28,8 % des personnes de 16 ans ou plus ayant un handicap vivaient en 2025 en risque de pauvreté ou d'exclusion sociale dans l'Union européenne, contre 17,7 % des personnes sans handicap. L'office statistique européen souligne que la part est plus élevée chez les personnes handicapées dans chacun des pays de l'UE. L'écart atteint 28,6 points en Lituanie, où 50,5 % des personnes ayant un handicap sont concernées contre 21,9 % des autres. Suivent la Lettonie (24,5 points) et la Croatie (24,2 points). Les écarts les plus faibles sont observés en Slovaquie (5,9 points), en Autriche (6,3 points) et en Finlande (7,3 points). Pour les personnes dont la limitation est grave, le taux européen monte à 36,5 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que mesurent ces chiffres",
+        "text": "Le risque de pauvreté ou d'exclusion sociale est l'indicateur de référence de l'Union : il compte les personnes qui ont un revenu inférieur au seuil de pauvreté, ou qui subissent des privations matérielles et sociales graves, ou qui vivent dans un ménage à très faible intensité de travail. Le handicap est repéré dans l'enquête européenne sur les revenus et les conditions de vie par une question : la personne se dit-elle limitée, depuis au moins six mois, dans les activités que les gens font habituellement, en raison d'un problème de santé ? Il s'agit donc d'une déclaration, qui distingue une limitation « grave » d'une limitation « quelconque ». Les données de 2025 ont été mises à jour par Eurostat le 20 octobre 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France proche de la moyenne européenne",
+        "text": "En France, 27,7 % des personnes de 16 ans ou plus ayant un handicap étaient en risque de pauvreté ou d'exclusion sociale en 2025, contre 28,4 % en 2024, et 33,5 % de celles dont la limitation est grave. Le taux est de 16,5 % pour les personnes sans handicap. Avec un indicateur différent, la DREES, service statistique du ministère des Solidarités, aboutit à un écart du même ordre : en 2022, 25,8 % des personnes handicapées de 15 à 59 ans étaient pauvres au sens monétaire, contre 13,9 % des personnes non handicapées du même âge, d'après l'enquête Revenus fiscaux et sociaux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des comparaisons à manier avec prudence",
+        "text": "Les chiffres d'Eurostat et de la DREES ne se comparent pas directement : périmètres d'âge, années, définitions du handicap et de la pauvreté diffèrent. Les écarts entre pays reflètent aussi des différences de déclaration de la limitation d'activité et de systèmes de prestations. Eurostat a publié le même jour, pour la première fois, des données sur l'emploi du temps quotidien selon le handicap, qui ne couvrent pour l'instant que onze pays."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, « Are people with disabilities at greater risk of poverty? », 3 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=edn-20261203-1"
+      },
+      {
+        "label": "Eurostat, base de données, personnes en risque de pauvreté ou d'exclusion sociale par niveau de handicap (hlth_dpe010), mise à jour du 20 octobre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_dpe010/default/table"
+      },
+      {
+        "label": "DREES, « Les ressources et les conditions de vie des personnes handicapées », fiche 12, L'aide sociale aux personnes âgées ou handicapées, édition 2025",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/PAPH%20-%20Fiche%2012%20-%20Les%20ressources%20et%20les%20conditions%20de%20vie%20des%20personnes%20handicap%C3%A9es_1.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "flashcards": [
+      {
+        "question": "Comment l'enquête européenne repère-t-elle le handicap pour ces statistiques ?",
+        "answer": "Par une déclaration : la personne se dit limitée, depuis au moins six mois, dans les activités habituelles en raison d'un problème de santé."
+      }
+    ]
+  },
+  {
+    "slug": "arnaques-aux-virements-la-banque-centrale-d-irlande-exige-plus-des-banques",
+    "title": "Arnaques aux virements : la Banque centrale d'Irlande exige plus des banques",
+    "summary": "Le 4 décembre 2026, la Banque centrale d'Irlande a publié les conclusions d'un examen thématique sur la fraude au virement autorisé, quand un escroc pousse un client à ordonner lui-même un paiement. Cette fraude représente 45 % de la valeur de la fraude aux paiements en Irlande, soit 74,8 millions d'euros en 2025, contre 35 % en 2024. Le superviseur juge que les banques et les établissements de paiement enquêtent de façon inégale et leur demande d'indemniser les clients quand leurs propres contrôles ont failli. Article fondé sur le communiqué de la Banque centrale d'Irlande, recoupé par The Irish Times et EuropaWire.",
+    "topic": "finance",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La fraude au virement autorisé pèse 45 % de la valeur de la fraude aux paiements en Irlande, soit 74,8 millions d'euros en 2025, contre 35 % en 2024.",
+      "L'examen a porté sur les principales banques de détail irlandaises et un échantillon d'établissements de paiement, qui concentrent 43 % des paiements frauduleux enregistrés en 2025.",
+      "La Banque centrale demande d'enquêter sur chaque cas sans attendre une réclamation et d'indemniser le client lorsque les systèmes ou contrôles de l'établissement ont contribué à la perte."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fraude qui passe par le client lui-même",
+        "text": "La fraude au virement autorisé (authorised push payment fraud) consiste, pour un escroc, à amener un client par manipulation ou usurpation d'identité à autoriser lui-même un paiement. Selon la Banque centrale d'Irlande, elle représente 45 % de la valeur totale de la fraude aux paiements, soit 74,8 millions d'euros, contre 35 % en 2024. Plus de 10 % de la population irlandaise a déclaré avoir été victime d'une fraude en 2025, contre 3,9 % en 2019. Le superviseur a mené un examen auprès des principales banques de détail et d'un échantillon d'établissements de paiement, qui représentent ensemble 43 % des paiements frauduleux enregistrés en 2025 par les prestataires de services de paiement établis en Irlande."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des enquêtes et des remboursements inégaux",
+        "text": "L'examen reconnaît que les établissements ont investi dans la prévention. Mais la profondeur des enquêtes varie : certaines n'ont été menées à fond qu'après une réclamation du client. Les décisions de remboursement ou d'indemnisation manquaient parfois de transparence et de cohérence, sans évaluer correctement l'efficacité des contrôles de l'établissement ni la situation du client. La Banque centrale demande d'enquêter rapidement sur chaque cas signalé ou suspecté, de tenter de retrouver les fonds, d'informer le client des délais, et de l'indemniser lorsque les systèmes et contrôles de l'établissement ont contribué à la perte. Elle cite des cas anonymisés : une fausse urgence familiale de plus de 9 000 euros, une arnaque sentimentale de plus de 100 000 euros remboursée par la banque en raison de sa propre erreur, et une escroquerie à l'investissement de plus de 200 000 euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une fraude totale en forte hausse",
+        "text": "Ces conclusions s'inscrivent dans une hausse générale. Selon les chiffres de la Banque centrale rapportés en septembre par The Irish Times, la fraude aux paiements a atteint plus de 179 millions d'euros en 2025, en hausse de 27,2 % par rapport aux 141 millions d'euros de 2024. Les paiements transfrontaliers représentaient 69,8 % de la valeur frauduleuse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pas de remboursement automatique",
+        "text": "La Banque centrale n'impose pas le remboursement de toutes les victimes : l'indemnisation est attendue lorsque l'établissement a une part de responsabilité. Son vice-gouverneur chargé de la protection des consommateurs, Colm Kincaid, juge nécessaire une réponse de l'ensemble du système, y compris des plateformes technologiques, d'où partent la plupart de ces fraudes. Le superviseur salue le futur règlement européen sur les services de paiement, qui doit renforcer la protection des consommateurs, mais demande aux établissements d'agir dès maintenant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale d'Irlande, « Firms must do more to protect customers as payment fraud continues to rise », 4 décembre 2026",
+        "url": "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026"
+      },
+      {
+        "label": "The Irish Times, « Almost €180m stolen in financial fraud in Ireland in 2025, new Central Bank figures show », 4 septembre 2026",
+        "url": "https://www.irishtimes.com/your-money/2026/09/04/central-bank-records-sharp-jump-in-fraudulent-payments-to-180m/"
+      },
+      {
+        "label": "EuropaWire, « Irish central bank demands better scam investigations as authorised payment fraud reaches €74.8m », 5 décembre 2026",
+        "url": "https://news.europawire.eu/irish-central-bank-demands-better-scam-investigations-as-authorised-payment-fraud-reaches-e74-8m/2026/12/05/12/32/04/192204/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "dataCards": [
+      {
+        "id": "part-fraude-virement-autorise",
+        "kind": "comparaison",
+        "headline": "Part de la fraude au virement autorisé dans la valeur de la fraude aux paiements en Irlande",
+        "source": {
+          "label": "Banque centrale d'Irlande",
+          "url": "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "smartphone banking app",
+        "items": [
+          {
+            "value": 35,
+            "unit": "%",
+            "label": "2024",
+            "scope": "Irlande",
+            "period": "2024",
+            "denominator": "valeur totale de la fraude aux paiements",
+            "decimals": 0
+          },
+          {
+            "value": 45,
+            "unit": "%",
+            "label": "2025",
+            "scope": "Irlande",
+            "period": "2025",
+            "denominator": "valeur totale de la fraude aux paiements",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "hausse-fraude-paiements-2025",
+        "kind": "stat",
+        "headline": "La valeur de la fraude aux paiements en Irlande a augmenté de 27,2 % en 2025",
+        "source": {
+          "label": "The Irish Times, d'après la Banque centrale d'Irlande",
+          "url": "https://www.irishtimes.com/your-money/2026/09/04/central-bank-records-sharp-jump-in-fraudulent-payments-to-180m/"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "bank card terminal",
+        "measure": {
+          "value": 27.2,
+          "unit": "%",
+          "label": "Hausse de la valeur de la fraude aux paiements",
+          "scope": "Irlande",
+          "period": "2025 par rapport à 2024",
+          "denominator": "valeur de la fraude aux paiements en 2024",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la fraude au virement autorisé ?",
+        "answer": "Une fraude où un escroc, par manipulation ou usurpation d'identité, amène le client à autoriser lui-même un paiement."
+      }
+    ]
+  },
+  {
+    "slug": "finlande-bruxelles-propose-800-000-euros-pour-200-salaries-licencies-du-bois",
+    "title": "Finlande : Bruxelles propose 800 000 euros pour 200 salariés licenciés du bois",
+    "summary": "Le 4 décembre 2026, la Commission européenne a proposé de mobiliser 800 000 euros du Fonds européen d'ajustement à la mondialisation pour 200 salariés licenciés par six fabricants de produits en bois du centre de la Finlande, dont Metsä Wood et Honkarakenne. La Commission cite le long repli de la construction en Europe et la fermeture de la frontière avec la Russie, qui a stoppé les importations de bois. Le Parlement européen et le Conseil doivent encore approuver l'aide. Article fondé sur le communiqué de la Commission, recoupé par l'observatoire des restructurations d'Eurofound et par Metsä Group.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission propose 800 000 euros du Fonds européen d'ajustement à la mondialisation pour 200 salariés licenciés par six entreprises finlandaises du bois.",
+      "Le programme d'aide coûte 1,331 million d'euros au total : 60 % à la charge du budget européen et 40 % à celle des services publics de l'emploi finlandais.",
+      "Depuis 2007, ce fonds a été mobilisé dans 196 cas, pour 745 millions d'euros versés à plus de 187 000 personnes dans 20 États membres."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Six entreprises du bois concernées",
+        "text": "La Commission européenne a proposé le 4 décembre 2026 d'accorder 800 000 euros du Fonds européen d'ajustement à la mondialisation en faveur des travailleurs licenciés (FEM) à 200 salariés de six fabricants de produits en bois de Finlande : Metsä Wood, Kurikka Timber, Kaskipuu, Honkarakenne, Fin-Terpuu et Kumpuniemen Voima. L'aide doit financer de l'aide à la recherche d'emploi, de l'orientation professionnelle, des salons de recrutement, des primes à l'embauche, des formations et un soutien à la création d'entreprise. Le coût total est estimé à 1,331 million d'euros, dont 60 % pour le budget de l'Union et 40 %, soit 530 000 euros, pour les services publics de l'emploi locaux. La Finlande accompagne ces salariés depuis septembre 2026 et le fonds peut rembourser ces dépenses rétroactivement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une filière touchée par la construction et la frontière russe",
+        "text": "Selon la Commission, l'industrie des produits en bois du nord de la Finlande centrale connaît des difficultés structurelles : le repli prolongé de la construction en Europe a réduit les besoins en bois sur presque tous les marchés d'exportation importants pour la Finlande, et la fermeture de la frontière avec la Russie a mis fin aux importations de bois après l'invasion de l'Ukraine. Chez Metsä Wood, l'un des six employeurs, l'observatoire européen des restructurations d'Eurofound recense 100 suppressions de postes annoncées en juin 2026 en Finlande et en Estonie, dont 7 à Äänekoski, en Finlande centrale, en raison d'une demande plus faible dans la construction, surtout en Finlande. Metsä Group a confirmé 100 suppressions de postes à l'issue de ses négociations avec le personnel."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une aide modeste, encore à approuver",
+        "text": "La proposition doit être approuvée par le Parlement européen, à la majorité simple, et par le Conseil, à la majorité qualifiée. Le fonds ne verse pas d'argent aux entreprises : il cofinance des mesures pour les salariés. Depuis mai 2026, il peut aussi aider des travailleurs menacés de licenciement imminent, pour qu'ils se forment et restent dans leur entreprise ou trouvent un autre emploi. Le montant reste faible au regard des 745 millions d'euros alloués depuis 2007 dans 196 dossiers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, « Commission proposes €800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland », 4 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695"
+      },
+      {
+        "label": "Eurofound, base européenne des restructurations, fiche Metsä Wood, 2026",
+        "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/300695"
+      },
+      {
+        "label": "Metsä Group, « Metsä Wood's statutory negotiations completed », 2026",
+        "url": "https://www.metsagroup.com/metsawood/news-and-publications/news/2026/metsa-woods-statutory-negotiations-completed/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "flashcards": [
+      {
+        "question": "À quoi sert le Fonds européen d'ajustement à la mondialisation ?",
+        "answer": "Il cofinance des mesures pour des salariés licenciés, comme la formation, l'orientation et l'aide à la recherche d'emploi ou à la création d'entreprise."
+      }
+    ]
+  },
+  {
+    "slug": "vosges-le-brgm-repere-13-secteurs-prometteurs-en-metaux-critiques-sans-gisement",
+    "title": "Vosges : le BRGM repère 13 secteurs prometteurs en métaux critiques, sans gisement prouvé",
+    "summary": "Le 4 décembre 2026, le Bureau de recherches géologiques et minières (BRGM) a présenté au ministre délégué à l'Industrie, Sébastien Martin, les premiers résultats du nouvel inventaire des ressources minérales de la France, consacrés au massif des Vosges. Sur 8 587 km², il identifie 13 secteurs d'intérêt, avec un potentiel notamment en lithium, tungstène, antimoine, cuivre et or. Le ministre le reconnaît : ce ne sont pas encore des gisements exploitables. Article fondé sur le dossier de presse du BRGM, recoupé par Boursorama et le média L'Appel.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le BRGM a analysé 3 793 échantillons de sédiments de cours d'eau et réalisé 15 550 km de levés géophysiques aéroportés sur 8 587 km² du massif des Vosges.",
+      "Il identifie 13 secteurs d'intérêt, de Schirmeck et du mont Sainte-Odile au nord jusqu'à Belfort au sud, et 78 anomalies géochimiques.",
+      "Ces résultats ne prouvent aucun gisement : il faudra des permis exclusifs de recherche et des forages avant toute décision d'exploitation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le premier chantier d'un inventaire national",
+        "text": "Lancé en février 2025 et piloté par le BRGM, l'inventaire des ressources minérales couvre 62 éléments, contre 22 lors du précédent inventaire (1970-1995), dont 55 sont jugés critiques ou stratégiques. Il porte sur cinq zones : l'ouest du Massif central, le Morvan-Brévenne, les Vosges, les Pyrénées-Cévennes et le Sillon Nord de la Guyane. Les Vosges sont la première zone achevée. Sur 8 587 km², le BRGM a analysé 3 793 échantillons de sédiments de cours d'eau, réalisé 15 550 km de levés géophysiques aéroportés et 1 008 mesures de gravimétrie au sol. Ces méthodes, à partir d'instruments embarqués sur un avion ou suspendus sous un hélicoptère, n'imposent ni forage ni défrichement. Selon L'Appel, l'inventaire est financé à hauteur de 53 millions d'euros sur cinq ans par France 2030."
+      },
+      {
+        "kind": "fait",
+        "heading": "Treize secteurs d'intérêt",
+        "text": "Le BRGM recense 13 secteurs d'intérêt et 78 anomalies géochimiques. Selon Boursorama, le potentiel concerne le molybdène, le cuivre et le tungstène au nord, et le lithium, l'antimoine, le tungstène et l'or entre Ronchamp et Giromagny, au sud. Le dossier de presse du BRGM cite de nouvelles zones prospectives pour le lithium, le tantale, le tungstène et l'antimoine. Le rapport souligne que le massif, « malgré son histoire minière ancienne, recèle encore un potentiel minéral significatif ». Les données de l'ancien inventaire dataient surtout de 1950 à 1990 et ne couvraient qu'une partie du massif."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Explorer n'est pas exploiter",
+        "text": "Sébastien Martin a lui-même tempéré l'annonce : « À ce stade, ce ne sont pas encore des gisements exploitables », a-t-il déclaré, selon L'Appel. Ces secteurs devront être explorés, dans le cadre de permis exclusifs de recherche que l'État peut accorder à des entreprises minières. L'Appel rappelle que, selon l'Agence internationale de l'énergie, plus de 16 ans séparent en moyenne la découverte et la première production des grandes mines mises en service entre 2010 et 2019, et estime qu'une mine vosgienne ne pourrait pas produire avant les années 2040."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BRGM, « Inventaire des ressources minérales : présentation des premiers résultats », dossier de presse, 4 décembre 2026",
+        "url": "https://www.brgm.fr/fr/actualite/dossier-presse/inventaire-ressources-minerales-presentation-premiers-resultats"
+      },
+      {
+        "label": "Boursorama, « Tungstène, cuivre, lithium, or... : le massif des Vosges présente un \"potentiel minéral significatif\" », 4 décembre 2026",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/tungstene-cuivre-lithium-or-le-massif-des-vosges-presente-un-potentiel-mineral-significatif-estime-le-bureau-de-recherches-geologiques-et-minieres-f45925d8234329f4f21c2d8026a832c4"
+      },
+      {
+        "label": "L'Appel, « Métaux stratégiques : la France rêve de mines, mais n'a encore rien trouvé », 4 décembre 2026",
+        "url": "https://www.lappelfrance.fr/2026/12/04/metaux-strategiques-la-france-reve-de-mines-mais-na-encore-rien-trouve/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "dataCards": [
+      {
+        "id": "elements-inventaire-minier",
+        "kind": "comparaison",
+        "headline": "Nombre d'éléments étudiés par les inventaires miniers français",
+        "source": {
+          "label": "BRGM",
+          "url": "https://www.brgm.fr/fr/actualite/dossier-presse/inventaire-ressources-minerales-presentation-premiers-resultats"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "geological rock samples",
+        "items": [
+          {
+            "value": 22,
+            "unit": "éléments",
+            "label": "Ancien inventaire",
+            "scope": "France",
+            "period": "1970-1995",
+            "decimals": 0
+          },
+          {
+            "value": 62,
+            "unit": "éléments",
+            "label": "Nouvel inventaire",
+            "scope": "France",
+            "period": "lancé en 2025",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "echantillons-sediments-vosges",
+        "kind": "stat",
+        "headline": "3 793 échantillons de sédiments de cours d'eau analysés dans le massif des Vosges",
+        "source": {
+          "label": "BRGM",
+          "url": "https://www.brgm.fr/fr/actualite/dossier-presse/inventaire-ressources-minerales-presentation-premiers-resultats"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "forest stream sediment",
+        "measure": {
+          "value": 3793,
+          "unit": "échantillons",
+          "label": "Échantillons de sédiments de cours d'eau analysés",
+          "scope": "Massif des Vosges, 8 587 km²",
+          "period": "chantier achevé en 2026",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "leves-aeroportes-vosges",
+        "kind": "stat",
+        "headline": "15 550 km de levés géophysiques aéroportés pour sonder le sous-sol sans forer",
+        "source": {
+          "label": "BRGM",
+          "url": "https://www.brgm.fr/fr/actualite/dossier-presse/inventaire-ressources-minerales-presentation-premiers-resultats"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "helicopter geophysical survey",
+        "measure": {
+          "value": 15550,
+          "unit": "km",
+          "label": "Levés géophysiques aéroportés",
+          "scope": "Massif des Vosges",
+          "period": "chantier achevé en 2026",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi les 13 secteurs repérés dans les Vosges ne sont-ils pas encore des mines ?",
+        "answer": "Ce sont des secteurs d'intérêt, pas des gisements prouvés : ils doivent encore être explorés, sous permis exclusif de recherche, avant toute décision d'exploitation."
+      },
+      {
+        "question": "Combien d'éléments le nouvel inventaire minier français étudie-t-il ?",
+        "answer": "62 éléments, contre 22 lors du précédent inventaire (1970-1995), dont 55 jugés critiques ou stratégiques."
+      }
+    ]
+  },
+  {
+    "slug": "nucleaire-londres-soutient-un-projet-de-12-petits-reacteurs-a-hartlepool",
+    "title": "Nucléaire : Londres soutient un projet de 12 petits réacteurs à Hartlepool",
+    "summary": "Le 3 décembre 2026, le ministère britannique de l'Énergie a accordé une approbation de principe au projet de Centrica et de l'américain X-energy : jusqu'à 12 réacteurs modulaires avancés à Hartlepool, dans le nord-est de l'Angleterre, pour une puissance possible de 960 mégawatts. C'est le premier projet admis dans le « pipeline » britannique du nucléaire avancé. Ce feu vert ouvre des négociations sur le financement, mais ne vaut ni autorisation réglementaire ni engagement financier de l'État. Article fondé sur le communiqué du gouvernement britannique, recoupé par World Nuclear News et POWER Magazine.",
+    "topic": "energie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le projet prévoit jusqu'à 12 réacteurs Xe-100 refroidis au gaz à haute température, de 80 mégawatts électriques chacun, à côté de la centrale actuelle de Hartlepool.",
+      "C'est le premier projet admis dans le pipeline du nucléaire avancé : cela ouvre des discussions sur le financement, dont avec le Fonds national de richesse.",
+      "Les promoteurs annoncent jusqu'à 2 500 emplois et de quoi alimenter 1,5 million de foyers, mais aucun coût ni date de début de chantier n'a été annoncé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un premier projet admis",
+        "text": "Le ministère britannique de la Sécurité énergétique et de la Neutralité carbone (DESNZ) a annoncé le 3 décembre 2026 son soutien de principe au projet de l'énergéticien Centrica et du concepteur américain de réacteurs X-energy : construire jusqu'à 12 réacteurs modulaires avancés à Hartlepool. C'est le premier projet à entrer dans le pipeline britannique du nucléaire avancé, un registre public des projets privés jugés assez mûrs, en Angleterre et au pays de Galles. Selon le gouvernement, le projet pourrait alimenter 1,5 million de foyers et soutenir jusqu'à 2 500 emplois. Le ministre de l'Énergie Michael Shanks affirme que le Royaume-Uni est « à l'avant-garde d'une nouvelle vague de technologie nucléaire avancée »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des réacteurs refroidis au gaz",
+        "text": "Le réacteur choisi, le Xe-100, est un réacteur à haute température refroidi au gaz. Selon World Nuclear News, chaque unité produit 80 mégawatts d'électricité ou 200 mégawatts de chaleur, soit une puissance possible de 960 mégawatts pour 12 unités. Il utilise un combustible en particules enrobées, dit TRISO, et peut fournir de la chaleur à l'industrie lourde. Le site jouxte la centrale de Hartlepool, à réacteurs avancés refroidis au gaz, dont la fermeture est prévue en 2030. Le Xe-100 a été admis en 2026 dans l'évaluation générique de conception des autorités de sûreté britanniques ; selon POWER Magazine, X-energy en attend la conclusion d'ici fin 2029."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'approbation ne garantit pas",
+        "text": "Le soutien de principe permet d'ouvrir des négociations sur un cadre de financement, mêlant investissements publics et privés et mécanismes de soutien aux revenus, ainsi que des discussions avec le Fonds national de richesse (National Wealth Fund), doté de 27,8 milliards de livres. Mais le ministère précise que le pipeline « n'est ni un mécanisme de financement dédié ni un outil d'achat public », rapporte POWER Magazine. L'approbation ne vaut ni autorisation de construire ni engagement financier. Aucun coût ni calendrier de chantier n'a été annoncé ; les deux entreprises visaient, lors de leur accord de septembre 2025, une première électricité vers le milieu des années 2030, sous réserve des autorisations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement britannique (DESNZ), « Next generation nuclear project endorsed », 3 décembre 2026",
+        "url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed"
+      },
+      {
+        "label": "World Nuclear News, « UK endorses X-energy/Centrica 12-unit HTGR project », 3 décembre 2026",
+        "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project"
+      },
+      {
+        "label": "POWER Magazine, « X-energy and Centrica Secure First UK Advanced Nuclear Pipeline Endorsement for 960-MW Hartlepool Project », 3 décembre 2026",
+        "url": "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le pipeline britannique du nucléaire avancé ?",
+        "answer": "Un registre public des projets privés de nucléaire avancé jugés assez mûrs ; y entrer ouvre des discussions de financement, sans valoir autorisation ni engagement financier."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-lithium-ion-le-pretraitement-etape-decisive-mais-negligee-du-recyclage",
+    "title": "Batteries lithium-ion : le prétraitement, étape décisive mais négligée du recyclage",
+    "summary": "Une étude parue dans Nature Sustainability, mise en avant le 2 décembre 2026 par la Commission européenne, compare trois façons de préparer les batteries usagées avant d'en extraire les métaux. La voie chimique récupère 74 % des matériaux, contre 58 % pour les voies mécanique et thermique. Résultats issus d'une modélisation, pas d'un essai en usine.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le prétraitement, qui transforme les batteries usagées en « masse noire », est selon les chercheurs un facteur décisif pour la quantité de matériaux récupérés et pour l'impact environnemental du recyclage.",
+      "Dans l'usine modélisée, le prétraitement chimique suivi de l'extraction des métaux récupère 74 % des matériaux, contre 58 % pour les méthodes mécanique et thermique.",
+      "Le travail repose sur une modélisation : une seule configuration a été étudiée pour chaque méthode, sans essai à l'échelle pilote."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que compare l'étude",
+        "text": "Des chercheurs de l'université Monash, en Australie, dont Ben Liu et Victor Chang, ont publié dans Nature Sustainability une étude intitulée « Impacts of pretreatment routes on spent lithium-ion batteries recycling ». Ils comparent trois méthodes de prétraitement des batteries lithium-ion usagées : mécanique, thermique et chimique. Cette première étape réduit les batteries en « masse noire », la poudre dont on extrait ensuite les métaux. La Commission européenne a présenté ces résultats le 2 décembre 2026 dans sa revue Science for Environment Policy."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les résultats",
+        "text": "Les chercheurs ont modélisé une usine de deux lignes de production traitant 1,5 tonne de batteries usagées par heure. Le prétraitement chimique suivi de l'extraction des métaux récupère 74 % des matériaux, contre 58 % pour les méthodes mécanique et thermique. Il produit une masse noire plus pure et permet de récupérer l'électrolyte. Pris isolément, il a l'impact environnemental le plus élevé, mais son meilleur taux de récupération laisse penser qu'il a probablement l'impact net le plus faible. Selon Monash, l'étape de prétraitement représente environ 16 à 38 % de l'impact environnemental du recyclage, et des améliorations comme une meilleure captation des émissions et la récupération des solvants pourraient réduire cet impact jusqu'à moitié."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu pour les objectifs européens",
+        "text": "Selon la Commission, la demande mondiale de batteries devrait être multipliée par 14 d'ici 2030, l'UE représentant environ 17 % de ce marché. Le règlement européen sur les batteries vise un taux de recyclage de 70 % pour les matériaux des batteries au lithium en 2030. La voie chimique est toutefois la plus complexe, et sa rentabilité dépend fortement de la composition des batteries traitées."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Les limites du travail",
+        "text": "Les résultats viennent d'une modélisation, avec ses hypothèses et ses limites de système, et non d'un essai à l'échelle pilote. Une seule configuration a été modélisée pour chaque méthode de prétraitement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Science for Environment Policy (2 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/pretreatment-methods-pivotal-maximise-impact-lithium-ion-battery-recycling-2026-12-02_en"
+      },
+      {
+        "label": "Université Monash — New research reshapes how we think about EV battery recycling",
+        "url": "https://www.monash.edu/engineering/about/news/articles/2026/new-research-reshapes-how-we-think-about-ev-battery-recycling"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-02",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on la « masse noire » dans le recyclage des batteries ?",
+        "answer": "La poudre obtenue après le prétraitement des batteries usagées, dont on extrait ensuite les métaux."
+      }
+    ]
+  },
+  {
+    "slug": "telecoms-emmanuel-macron-propose-le-depute-eric-bothorel-pour-presider-l-arcep",
+    "title": "Télécoms : Emmanuel Macron propose le député Eric Bothorel pour présider l'Arcep",
+    "summary": "Le 30 novembre 2026, l'Élysée a annoncé que le président de la République envisage de nommer Eric Bothorel, député des Côtes-d'Armor spécialiste du numérique, à la tête de l'Arcep, le régulateur des télécoms. Les commissions compétentes de l'Assemblée nationale et du Sénat doivent d'abord se prononcer ; le calendrier des auditions n'était pas publié.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Élysée a saisi le 30 novembre 2026 les présidents de l'Assemblée nationale et du Sénat pour que leurs commissions compétentes se prononcent sur la nomination d'Eric Bothorel à la présidence de l'Arcep.",
+      "Eric Bothorel, député des Côtes-d'Armor depuis 2017, apparenté Ensemble pour la République, a été rapporteur du projet de loi sur la résilience des infrastructures critiques et la cybersécurité.",
+      "Selon LCP, la candidature n'est pas validée si les membres des deux commissions expriment plus des trois cinquièmes de votes négatifs ; le calendrier des auditions n'était pas annoncé au 1er décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une proposition soumise au Parlement",
+        "text": "Dans un communiqué daté du 30 novembre 2026, l'Élysée indique que le président de la République envisage, sur proposition du Premier ministre, de nommer Eric Bothorel président de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep). Conformément au cinquième alinéa de l'article 13 de la Constitution, la présidente de l'Assemblée nationale et le président du Sénat ont été saisis afin que la commission compétente de chaque assemblée se prononce."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un profil tourné vers le numérique",
+        "text": "Selon LCP, la chaîne parlementaire, Eric Bothorel est député des Côtes-d'Armor depuis le 6 mai 2017 et apparenté au groupe Ensemble pour la République. Il copréside les groupes d'études « Cybersécurité et souveraineté numérique » et « Économie numérique de la donnée, de la connaissance et de l'intelligence artificielle ». Il a été rapporteur du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité. L'Arcep est présidée depuis 2021 par Laure de La Raudière, elle aussi ancienne députée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui reste à franchir",
+        "text": "Selon LCP, la candidature n'est pas validée si les membres des deux commissions réunies expriment plus des trois cinquièmes de votes négatifs. Au 1er décembre, la chaîne parlementaire ne mentionnait pas de date pour les auditions ni pour les votes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Élysée — Proposition de nomination d'Eric Bothorel comme président de l'Arcep (30 novembre 2026)",
+        "url": "https://www.elysee.fr/emmanuel-macron/2026/11/30/proposition-de-nomination-deric-bothorel-comme-president-de-larcep"
+      },
+      {
+        "label": "LCP — Le député Eric Bothorel proposé à la tête de l'Arcep (1er décembre 2026)",
+        "url": "https://lcp.fr/actualites/le-depute-eric-bothorel-propose-a-la-tete-de-l-arcep-par-emmanuel-macron-446149"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "Quelle procédure s'applique à la nomination du président de l'Arcep ?",
+        "answer": "Celle de l'article 13 de la Constitution : les commissions compétentes de l'Assemblée nationale et du Sénat se prononcent avant la nomination."
+      }
+    ]
+  },
+  {
+    "slug": "innovation-les-vingt-sept-fixent-des-principes-communs-pour-les-sas",
+    "title": "Innovation : les Vingt-Sept fixent des principes communs pour les « sas réglementaires »",
+    "summary": "Le Conseil de l'UE a adopté le 4 décembre 2026 une recommandation qui encadre les sas réglementaires, ces dispositifs où des entreprises testent une innovation pour une durée limitée sous le contrôle d'une autorité. Le texte n'est pas contraignant et n'autorise aucune dérogation sans base juridique explicite. Publication au Journal officiel encore attendue au 5 décembre.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un sas réglementaire permet à des participants de tester une solution innovante pendant une durée limitée, sous la supervision d'autorités compétentes, en environnement contrôlé ou en conditions réelles.",
+      "Les dérogations aux règles doivent reposer sur une base juridique explicite, être justifiées, proportionnées et limitées dans le temps, sans abaisser les normes de protection.",
+      "La recommandation n'est pas contraignante : les États membres sont invités à l'appliquer « dès que possible » et gardent la main sur la conception de leurs dispositifs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été adopté",
+        "text": "Le Conseil de l'Union européenne a adopté le vendredi 4 décembre 2026 une recommandation sur des principes communs applicables aux sas réglementaires, selon le site juridique Juriguide, qui s'appuie sur le communiqué du Conseil. Le texte, préparé pour le Conseil « Compétitivité » des 3 et 4 décembre (document 15569/26 ADD 1), repose sur une proposition de la Commission inscrite dans le cadre de sa stratégie pour les start-up et les scale-up, selon la DIHK, la fédération des chambres de commerce allemandes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les principales règles",
+        "text": "Le texte définit le sas réglementaire comme un cadre structuré où des participants testent des solutions innovantes pendant une durée limitée, sous la supervision d'autorités compétentes. Les dérogations au droit de l'Union ne sont envisageables que si l'acte concerné le prévoit. Les critères de sélection doivent être transparents, objectifs et proportionnés, et ne pas créer d'obstacles injustifiés, notamment financiers, pour les PME et les start-up. Chaque sas doit prévoir une stratégie de sortie et une procédure d'arrêt des essais infructueux ou potentiellement préjudiciables. Les États membres sont encouragés à développer des sas transfrontières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la recommandation ne change pas",
+        "text": "Une recommandation n'est pas un règlement : elle ne crée pas de procédure d'admission unique dans l'Union. Participer à un sas ne dispense pas une entreprise de ses obligations sur les données personnelles, et la sortie du sas ne remplace pas les autorisations nécessaires pour mettre un produit sur le marché. Selon la DIHK, les dispositions déjà prévues dans des textes comme le règlement sur l'intelligence artificielle ne sont pas affectées. La DIHK présente le problème visé comme le coût de règles nationales très différentes, qui compliquent les essais d'un pays à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Conseil de l'UE — Recommandation sur les sas réglementaires, document 15569/26 ADD 1",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-15569-2026-ADD-1/fr/pdf"
+      },
+      {
+        "label": "Juriguide — Sas réglementaires : la recommandation du 4 décembre 2026",
+        "url": "https://www.juriguide.com/2026/12/05/sas-reglementaires-ue-recommandation-4-decembre-2026/"
+      },
+      {
+        "label": "DIHK — Reallabore : l'UE recommande un cadre commun pour les sas réglementaires",
+        "url": "https://www.dihk.de/de/newsroom/newsletter/bericht-aus-bruessel/reallabore-eu-empfiehlt-gemeinsamen-rahmen-fuer-regulatory-sandboxes--186762"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un sas réglementaire ?",
+        "answer": "Un cadre où des participants testent une solution innovante pendant une durée limitée, sous la supervision d'autorités compétentes."
+      }
+    ]
+  },
+  {
+    "slug": "vih-en-afrique-la-prevention-recule-alors-que-l-injection-semestrielle-arrive",
+    "title": "VIH : en Afrique, la prévention recule alors que l'injection semestrielle arrive",
+    "summary": "À la veille de la Journée mondiale de lutte contre le sida du 1er décembre, l'ONU fait le point : le lénacapavir, injectable deux fois par an, atteint plus de 50 000 personnes dans neuf pays d'Afrique subsaharienne, mais la baisse des financements internationaux fait reculer l'accès à la prévention. Chiffres mondiaux de l'ONUSIDA pour 2025.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Fin juin 2026, plus de 50 000 personnes avaient reçu le lénacapavir, un antirétroviral injectable à action prolongée, dans neuf pays d'Afrique subsaharienne ; des génériques sont attendus à partir de 2027.",
+      "Les financements internationaux de la lutte contre le VIH ont baissé de 18 % en 2025 ; au Cameroun, au Nigeria et en Zambie, le nombre de bénéficiaires de la PrEP a diminué de plus de moitié.",
+      "Selon l'ONUSIDA, le monde comptait 41 millions de personnes vivant avec le VIH en 2025, 1,2 million de nouvelles infections et 570 000 décès liés au sida."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une avancée médicale déjà déployée",
+        "text": "Le 30 novembre 2026, à la veille de la Journée mondiale de lutte contre le sida, ONU Info a présenté un bilan contrasté. Deux injections par an pourraient protéger les personnes exposées au VIH : c'est la promesse du lénacapavir, un antirétroviral injectable à action prolongée. Fin juin 2026, plus de 50 000 personnes l'avaient reçu dans neuf pays d'Afrique subsaharienne. Des versions génériques sont attendues à partir de 2027, à environ 40 dollars par personne et par an dans les pays à faible revenu éligibles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des financements en forte baisse",
+        "text": "En 2025, les financements internationaux de la lutte contre le VIH ont chuté de 18 %, leur plus fort recul depuis près de vingt ans, notamment à cause des coupes américaines. Au Cameroun, au Nigeria et en Zambie, le nombre de personnes qui prennent la PrEP, le traitement préventif pris avant une exposition au virus, a diminué de plus de moitié. En Afrique occidentale et centrale, près de 90 % des dépenses de traitement dépendent de financements extérieurs. En un an, la distribution mondiale de préservatifs a baissé de 300 millions d'unités."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le bilan mondial de l'ONUSIDA",
+        "text": "Selon la fiche d'information de l'ONUSIDA publiée le 24 novembre 2026, 41,0 millions de personnes vivaient avec le VIH en 2025, et 32,1 millions recevaient un traitement à la fin de décembre 2025. Il y a eu 1,2 million de nouvelles infections et 570 000 décès liés au sida en 2025. Depuis 2010, les nouvelles infections ont baissé de 42 % et les décès liés au sida de 57 %. Seuls 55 % des enfants de 0 à 14 ans vivant avec le VIH reçoivent un traitement. En Afrique subsaharienne, environ 3 000 adolescentes et jeunes femmes contractent le virus chaque semaine, selon ONU Info."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un écart entre la science et l'accès",
+        "text": "L'ONUSIDA estime à 21,9 milliards de dollars par an les besoins d'ici 2030, contre 17,6 milliards disponibles fin 2025. Selon l'agence, respecter les engagements de la déclaration politique adoptée en juin 2026 par 149 pays éviterait 3,2 millions de nouvelles infections et 1,3 million de décès d'ici 2030. Ces chiffres sont des estimations, assorties de marges d'incertitude dans la fiche de l'ONUSIDA."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — VIH/sida : la science avance, la prévention recule (30 novembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/11/1159924"
+      },
+      {
+        "label": "ONUSIDA — Fiche d'information mondiale sur le VIH (24 novembre 2026)",
+        "url": "https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le lénacapavir ?",
+        "answer": "Un antirétroviral injectable à action prolongée : deux injections par an pourraient protéger les personnes exposées au VIH."
+      },
+      {
+        "question": "Qu'est-ce que la PrEP dans la lutte contre le VIH ?",
+        "answer": "Un traitement préventif pris avant une exposition au virus."
+      }
+    ]
+  },
+  {
+    "slug": "moteur-d-avion-hybride-la-nasa-boucle-la-premiere-phase-de-son-projet-hytec",
+    "title": "Moteur d'avion hybride : la NASA boucle la première phase de son projet HyTEC",
+    "summary": "La NASA a annoncé le 3 décembre 2026 avoir atteint les objectifs de la première phase de HyTEC, un projet de cœur de moteur d'avion hybride plus sobre mené avec GE Aerospace et Pratt and Whitney. Une simulation fondée sur les essais prédit 6,23 % de carburant brûlé en moins qu'avec les systèmes actuels. Il s'agit d'une estimation par modèle, pas d'un essai en vol.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le projet Hybrid Thermally Efficient Core (HyTEC), lancé il y a environ cinq ans, a atteint les objectifs de sa phase 1 et se trouve à mi-parcours, selon la NASA.",
+      "Une simulation de la NASA utilisant les données d'essais prédit que le futur moteur brûlerait 6,23 % de carburant en moins que les systèmes actuels ; l'objectif global est une baisse de 5 à 10 %.",
+      "La phase 2 doit tester un cœur de moteur hybride électrique intégrant ces innovations ; GE Aerospace avait obtenu en décembre 2023 un contrat de la NASA pour cette étape."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que la NASA a annoncé",
+        "text": "Le 3 décembre 2026, la NASA a indiqué que la première phase de son projet Hybrid Thermally Efficient Core (HyTEC) était achevée et ses objectifs atteints. Lancé il y a environ cinq ans, ce projet vise un moteur d'avion plus économe en carburant. Les équipes ont testé des technologies dans des laboratoires industriels et universitaires et dans des installations de la NASA : matériaux avancés pour des températures extrêmes, compresseurs et turbines, composants hybrides électriques. Pratt and Whitney et GE Aerospace sont partenaires du projet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un gain estimé par simulation",
+        "text": "Une simulation de la NASA, nourrie des données d'essais, a estimé le fonctionnement combiné de ces technologies dans un futur moteur. Elle prédit une consommation de carburant inférieure de 6,23 % à celle des systèmes actuels. L'objectif global de la NASA est une réduction de 5 à 10 % de la consommation à l'issue de la démonstration du cœur de moteur. La recherche se poursuit au sein du projet Subsonic Vehicle Technologies, au centre de recherche Glenn de la NASA, à Cleveland."
+      },
+      {
+        "kind": "fait",
+        "heading": "La deuxième phase",
+        "text": "La phase 2 doit tester un cœur de moteur hybride électrique intégrant ces innovations. En décembre 2023, GE Aerospace annonçait avoir obtenu un contrat de la NASA pour cette deuxième phase, destinée à préparer un test de démonstrateur de cœur de moteur, à évaluer la combustion avec 100 % de carburant d'aviation durable et à intégrer des systèmes hybrides électriques. Le montant du contrat n'avait pas été rendu public."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les limites du résultat",
+        "text": "Le chiffre de 6,23 % provient d'un modèle, et non d'un moteur complet testé au sol ou en vol. Il reste à confirmer lors de la démonstration prévue en phase 2."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — First Portion of NASA Hybrid Jet Engine Project Yields Successes (3 décembre 2026)",
+        "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+      },
+      {
+        "label": "GE Aerospace — GE Aerospace awarded NASA contract for next phase of advanced engine (15 décembre 2023)",
+        "url": "https://geaerospace.com/press-release/other-news-information/ge-aerospace-awarded-nasa-contract-next-phase-advanced-engine"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "flashcards": [
+      {
+        "question": "Que vise le projet HyTEC de la NASA ?",
+        "answer": "Développer un cœur de moteur d'avion hybride plus économe en carburant, avec une baisse de consommation visée de 5 à 10 %."
+      }
+    ]
+  },
+  {
     "slug": "l-article-5-de-l-otan-ce-que-promet-vraiment-la-defense-collective",
     "title": "L'article 5 de l'OTAN : ce que promet vraiment la défense collective",
     "summary": "« Une attaque contre l'un est une attaque contre tous » : l'article 5 du traité de l'Atlantique Nord, signé en 1949, est le cœur de l'OTAN. Il n'oblige pourtant pas automatiquement les Alliés à faire la guerre : chacun choisit l'aide qu'il juge nécessaire. Il n'a été invoqué qu'une fois, après les attentats du 11 septembre 2001. Article fondé sur les pages de l'OTAN et de l'historien du département d'État américain.",

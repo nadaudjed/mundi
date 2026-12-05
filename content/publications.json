@@ -1,5 +1,157 @@
 [
   {
+    "slug": "15-aout-1971-le-soir-ou-nixon-a-coupe-le-lien-entre-le-dollar-et-l-or",
+    "title": "15 août 1971 : le soir où Nixon a coupé le lien entre le dollar et l'or",
+    "summary": "Le 15 août 1971, Richard Nixon suspend la convertibilité du dollar en or, pilier du système de Bretton Woods. Les tentatives de sauvetage échouent et, en mars 1973, les grandes monnaies se mettent à flotter. Récit d'après Federal Reserve History et l'Office of the Historian du Département d'État américain.",
+    "topic": "finance",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Sous Bretton Woods, le dollar était convertible en or au prix fixe de 35 dollars l'once, et les autres monnaies étaient arrimées au dollar.",
+      "Le 15 août 1971, après deux jours de réunion à Camp David, Nixon ferme le « guichet de l'or », gèle prix et salaires pendant 90 jours et impose une surtaxe de 10 % sur les importations.",
+      "L'accord du Smithsonian, en décembre 1971, ne fait que retarder la fin : en mars 1973, six pays de la Communauté européenne flottent ensemble face au dollar."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un dollar adossé à l'or",
+        "text": "Dans le système de Bretton Woods, opérationnel à partir de 1958 selon Federal Reserve History, le dollar était convertible en or au prix de 35 dollars l'once et les autres monnaies s'y rattachaient. Les États-Unis détenaient au début de l'après-guerre environ les trois quarts des réserves officielles d'or du monde. Mais les dollars détenus à l'étranger ont fini par dépasser le stock d'or américain : la promesse de convertir ne pouvait plus être tenue pour tous."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le week-end de Camp David",
+        "text": "Du 13 au 15 août 1971, Nixon réunit une quinzaine de conseillers à Camp David, dont le secrétaire au Trésor John Connally, le président de la Fed Arthur Burns et Paul Volcker. Le secrétaire d'État William Rogers et Henry Kissinger n'y sont pas. Le soir du 15 août, Nixon annonce sa « nouvelle politique économique » : fermeture du guichet de l'or, qui interdit aux gouvernements étrangers d'échanger leurs dollars contre du métal, gel des prix et des salaires pendant 90 jours, une première hors temps de guerre, et surtaxe de 10 % sur les importations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un sursis, puis le flottement",
+        "text": "En décembre 1971, les pays du Groupe des Dix concluent l'accord du Smithsonian : de nouveaux taux fixes autour d'un dollar dévalué. Environ quinze mois plus tard, en février 1973, la spéculation impose une nouvelle dévaluation. En mars 1973, six membres de la Communauté européenne lient leurs monnaies entre elles et les laissent flotter ensemble face au dollar, ce qui marque, selon le Département d'État, l'abandon de fait des changes fixes de Bretton Woods."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que 1971 a changé",
+        "text": "Depuis 1971, le dollar n'est plus rattaché à aucun métal et les grandes monnaies flottent. Sans parité fixe à défendre, les gouvernements qui veulent peser sur le change de leur monnaie n'ont plus que la concertation et l'intervention."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste débattu",
+        "text": "Federal Reserve History décrit le système qui suit comme un système « fiduciaire ». Le jugement porté sur la décision de 1971, nécessité devant un engagement intenable ou choix unilatéral aux effets inflationnistes, reste discuté ; le Département d'État note que la manière de négocier de John Connally a nourri à l'étranger la crainte de l'unilatéralisme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History : Nixon met fin à la convertibilité du dollar en or",
+        "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+      },
+      {
+        "label": "Office of the Historian, Département d'État américain : Nixon et la fin de Bretton Woods, 1971-1973",
+        "url": "https://history.state.gov/milestones/1969-1976/nixon-shock"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "À quel prix le dollar était-il convertible en or sous Bretton Woods ?",
+        "answer": "À 35 dollars l'once d'or."
+      },
+      {
+        "question": "Que signifie la fermeture du « guichet de l'or » décidée le 15 août 1971 ?",
+        "answer": "Les gouvernements étrangers ne pouvaient plus échanger leurs dollars contre de l'or auprès des États-Unis."
+      },
+      {
+        "question": "Quelles autres mesures Nixon annonce-t-il le 15 août 1971 ?",
+        "answer": "Un gel des prix et des salaires pendant 90 jours et une surtaxe de 10 % sur les importations."
+      },
+      {
+        "question": "Qu'est-ce que l'accord du Smithsonian de décembre 1971 ?",
+        "answer": "Un accord du Groupe des Dix fixant de nouveaux taux de change autour d'un dollar dévalué."
+      },
+      {
+        "question": "Quand le système de changes fixes de Bretton Woods est-il abandonné de fait ?",
+        "answer": "En mars 1973, quand six pays de la Communauté européenne laissent flotter ensemble leurs monnaies face au dollar."
+      }
+    ]
+  },
+  {
+    "slug": "highland-park-1913-la-chaine-mobile-de-ford-qui-a-mis-l-automobile-a-la-portee",
+    "title": "Highland Park, 1913 : la chaîne mobile de Ford qui a mis l'automobile à la portée de tous",
+    "summary": "En 1913, dans son usine de Highland Park près de Detroit, Ford fait défiler la Ford T devant les ouvriers au lieu de l'inverse. Le temps d'assemblage s'effondre, le prix de la voiture aussi. Récit d'après Ford, History.com et DocsTeach, site éducatif des Archives nationales américaines.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dès 1913, l'assemblage d'un magnéto est découpé en 29 opérations faites par 29 hommes le long d'une courroie : le temps moyen passe de 20 minutes à 13, puis à environ cinq.",
+      "Le 7 octobre 1913, le châssis de la Ford T rejoint à son tour la chaîne mobile de Highland Park, usine dessinée par l'architecte Albert Kahn.",
+      "La Ford T, vendue 850 dollars à ses débuts en 1908, tombe à 260 dollars ; plus de 15 millions d'exemplaires sont construits jusqu'en 1927."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine de verre et d'acier",
+        "text": "Ford achète en septembre 1907 un terrain de 130 acres à Highland Park, dans le Michigan. L'usine, conçue par l'architecte Albert Kahn et surnommée le « Crystal Palace », se construit à partir de 1908 ; la production de véhicules y est transférée en 1910 depuis l'usine de Piquette Street, à Detroit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Faire venir le travail à l'ouvrier",
+        "text": "Henry Ford n'a pas inventé la chaîne d'assemblage mobile, rappelle DocsTeach, site éducatif adossé aux Archives nationales américaines : il l'a améliorée en apportant le travail en continu aux ouvriers et en découpant les tâches en leurs plus petites étapes. Le premier essai porte sur le magnéto du volant : son assemblage est réparti en 29 opérations faites par 29 hommes le long d'une courroie mobile, et le temps moyen tombe de 20 minutes à 13, puis à environ cinq. Le 7 octobre 1913, selon History.com, le châssis rejoint à son tour la chaîne. En un an, les améliorations ramènent le travail à 93 « minutes-homme »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Production de masse, prix en chute",
+        "text": "La production de Ford T passe de quelques centaines à plusieurs milliers par jour. Le prix, 850 dollars à ses débuts en 1908, descend à 360 dollars en 1916 puis à 260 dollars. Plus de 15 millions de Ford T sont construites jusqu'en 1927. Ford instaure en 1914 la journée à 5 dollars. L'usine compte près de 70 000 salariés en 1925 ; Ford la vend en octobre 1981."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Ford a annoncé l'arrêt de l'assemblage de voitures à Cologne. La logique née à Highland Park, des volumes très élevés pour abaisser le coût de chaque voiture, reste celle qui décide encore du sort des usines : quand les volumes manquent, c'est le site entier qui est remis en cause."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un récit en partie raconté par Ford",
+        "text": "Une partie de ce récit vient de Ford lui-même, à travers son site historique. History.com et DocsTeach le recoupent sur les étapes principales, mais les sources ne donnent pas toutes les mêmes chiffres : History.com indique que le prix est passé sous les 300 dollars, Ford donne 260 dollars."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ford, From the Road : Highland Park, berceau de la chaîne mobile",
+        "url": "https://www.fromtheroad.ford.com/us/en/articles/2021/highland-park--birthplace-of-moving-assembly-line"
+      },
+      {
+        "label": "History.com : la chaîne d'assemblage mobile chez Ford, 7 octobre 1913",
+        "url": "https://www.history.com/this-day-in-history/october-7/moving-assembly-line-at-ford"
+      },
+      {
+        "label": "DocsTeach (Archives nationales américaines) : ouvriers de la première chaîne mobile, 1913",
+        "url": "https://www.docsteach.org/documents/document/photograph-of-workers-on-the-first-moving-assembly-line"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Dans quelle usine Ford lance-t-il sa chaîne d'assemblage mobile en 1913 ?",
+        "answer": "À Highland Park, dans le Michigan, usine conçue par l'architecte Albert Kahn."
+      },
+      {
+        "question": "Quel est le principe de la chaîne mobile améliorée par Ford ?",
+        "answer": "Apporter le travail en continu aux ouvriers et découper l'assemblage en petites tâches successives."
+      },
+      {
+        "question": "Comment évolue le prix de la Ford T après la chaîne mobile ?",
+        "answer": "Vendue 850 dollars à ses débuts en 1908, elle tombe à 360 dollars en 1916 puis à 260 dollars."
+      },
+      {
+        "question": "En quelle année Ford instaure-t-il la journée à 5 dollars ?",
+        "answer": "En 1914, dans son usine de Highland Park, qui comptera près de 70 000 salariés en 1925."
+      }
+    ]
+  },
+  {
     "slug": "9-decembre-1968-engelbart-montre-la-souris-l-hypertexte-et-la-visioconference",
     "title": "9 décembre 1968 : Engelbart montre la souris, l'hypertexte et la visioconférence",
     "summary": "Le 9 décembre 1968, à San Francisco, l'ingénieur Douglas Engelbart présente en quatre-vingt-dix minutes le système NLS conçu par son laboratoire du Stanford Research Institute : souris, fenêtres, liens hypertexte, édition partagée et visioconférence. Surnommée « la mère de toutes les démos », cette séance éclaire les outils de travail collaboratif d'aujourd'hui, dont beaucoup reprennent des idées montrées ce jour-là.",

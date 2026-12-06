@@ -1,5 +1,327 @@
 [
   {
+    "slug": "fonds-d-innovation-bruxelles-ouvre-5-2-milliards-d-euros-l-enchere-hydrogene",
+    "title": "Fonds d'innovation : Bruxelles ouvre 5,2 milliards d'euros, l'enchère hydrogène réduite",
+    "summary": "Le 4 décembre 2026, la Commission européenne a ouvert cinq appels du Fonds pour l'innovation, financé par les recettes du marché européen du carbone, pour un total de 5,2 milliards d'euros. Les technologies « zéro net » reçoivent 3,3 milliards, la chaleur industrielle 1 milliard et l'enchère de la Banque européenne de l'hydrogène 500 millions, contre 1,3 milliard lors de l'appel précédent. Deux appels nouveaux visent les PME et le secteur maritime. Article fondé sur le communiqué de la Commission, complété par la page de la Commission consacrée à la troisième enchère hydrogène et recoupé par CASRAI.",
+    "topic": "energie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 4 décembre 2026, la Commission a ouvert cinq appels du Fonds pour l'innovation dotés au total de 5,2 milliards d'euros issus des recettes du système d'échange de quotas d'émission (SEQE-UE).",
+      "La répartition : 3,3 milliards pour les technologies zéro net, 1 milliard pour l'enchère sur la chaleur industrielle, 500 millions pour l'enchère hydrogène, 200 millions pour les PME et 200 millions pour le maritime.",
+      "L'enchère hydrogène recule nettement : la troisième enchère de la Banque européenne de l'hydrogène, lancée en décembre 2025, disposait de 1,3 milliard d'euros, selon la Commission."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq appels pour 5,2 milliards d'euros",
+        "text": "Le 4 décembre 2026, la Commission européenne a ouvert cinq nouveaux appels du Fonds pour l'innovation, l'un des plus grands programmes mondiaux de soutien aux technologies bas carbone, financé par les recettes du système européen d'échange de quotas d'émission. Le budget total atteint 5,2 milliards d'euros, comme lors de la série précédente. L'appel « technologies zéro net » dispose de 3,3 milliards d'euros pour des projets dans les renouvelables, le stockage d'énergie, la production d'hydrogène ou le captage et le stockage du carbone. Les projets de fabrication de technologies propres devront s'approvisionner en matières premières critiques auprès de producteurs européens ou de pays partenaires fiables."
+      },
+      {
+        "kind": "fait",
+        "heading": "Chaleur industrielle et hydrogène aux enchères",
+        "text": "La deuxième enchère sur la chaleur industrielle, dotée d'un milliard d'euros, doit aider l'industrie à remplacer les combustibles fossiles par des pompes à chaleur, des chaudières électriques ou de la chaleur renouvelable directe. La première enchère avait abouti à 44 conventions de subvention pour près de 272 millions d'euros. La quatrième enchère de la Banque européenne de l'hydrogène dispose de 500 millions d'euros pour l'hydrogène renouvelable et l'hydrogène électrolytique bas carbone. Selon la Commission, la troisième enchère, lancée en décembre 2025, disposait de 1,3 milliard d'euros. L'Autriche abondera de nouveau le dispositif, avec jusqu'à 200 millions d'euros pour des projets de production d'hydrogène."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux appels nouveaux et un calendrier",
+        "text": "Pour la première fois, un appel de 200 millions d'euros vise les petites et moyennes entreprises, avec une procédure simplifiée, et un autre de 200 millions le transport maritime : efficacité énergétique, carburants alternatifs, électrification des navires. Selon le calendrier prévisionnel publié par CASRAI, les appels « technologies zéro net » et maritime doivent se clore en avril 2027 et l'appel PME compte deux dates limites, fin mars et fin septembre 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une priorité qui se déplace",
+        "text": "À budget total identique, la répartition change : davantage pour les technologies zéro net, moins pour l'hydrogène. La Commission ne justifie pas, dans son communiqué, la baisse de l'enveloppe hydrogène. Les montants ouverts ne sont pas des dépenses engagées : ils seront attribués après sélection des projets, dans les appels, ou aux offres les moins chères, dans les enchères."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments, 4 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
+      },
+      {
+        "label": "Commission européenne — Innovation Fund, IF25 Hydrogen Auction (troisième enchère de la Banque européenne de l'hydrogène)",
+        "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if25-hydrogen-auction_en"
+      },
+      {
+        "label": "CASRAI — EU Innovation Fund 2026: five calls, €5.2bn",
+        "url": "https://casrai.org/news/eu-innovation-fund-2026-calls-december"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "dataCards": [
+      {
+        "id": "fonds-innovation-deux-plus-gros-appels",
+        "kind": "comparaison",
+        "headline": "Les technologies zéro net reçoivent 3,3 milliards d'euros, la chaleur industrielle 1 milliard",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "industrial heat pump",
+        "items": [
+          {
+            "value": 3.3,
+            "unit": "milliards d'euros",
+            "label": "Appel technologies zéro net",
+            "scope": "Union européenne",
+            "period": "Appels 2026",
+            "decimals": 1
+          },
+          {
+            "value": 1,
+            "unit": "milliards d'euros",
+            "label": "Enchère chaleur industrielle",
+            "scope": "Union européenne",
+            "period": "Appels 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "fonds-innovation-appel-ou-enchere",
+        "kind": "explication",
+        "headline": "Du dépôt du projet au financement : le parcours prévu par le Fonds pour l'innovation",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "auction paddle bidding",
+        "steps": [
+          {
+            "label": "Ouverture",
+            "text": "La Commission ouvre les appels et les enchères, financés par les recettes du marché du carbone.",
+            "nature": "fait"
+          },
+          {
+            "label": "Sélection",
+            "text": "Dans un appel, les projets les mieux classés selon des critères fixés à l'avance l'emportent ; dans une enchère, ce sont les offres les plus compétitives sur le prix.",
+            "nature": "fait"
+          },
+          {
+            "label": "Label",
+            "text": "Les projets qui remplissent tous les critères reçoivent le label STEP, même s'ils ne sont pas financés faute de budget.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment est financé le Fonds européen pour l'innovation ?",
+        "answer": "Par les recettes du système européen d'échange de quotas d'émission (SEQE-UE), le marché du carbone."
+      }
+    ]
+  },
+  {
+    "slug": "kerosene-de-synthese-bruxelles-valide-2-1-milliards-d-euros-d-aides-par-encheres",
+    "title": "Kérosène de synthèse : Bruxelles valide 2,1 milliards d'euros d'aides par enchères",
+    "summary": "La Commission européenne a autorisé le 3 décembre 2026 un dispositif allemand, luxembourgeois et autrichien de 2,1 milliards d'euros pour soutenir la production de carburant d'aviation de synthèse (eSAF) dans l'Espace économique européen. Une enchère à double sens mettra en relation producteurs et acheteurs, les États payant l'écart de prix. Les contrats seront attribués par appel d'offres, à conclure en 2027. Article fondé sur le communiqué de la Commission, recoupé par le gouvernement luxembourgeois et le média spécialisé gasworld.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 3 décembre 2026, la Commission a autorisé au titre des aides d'État un dispositif de 2,1 milliards d'euros porté par l'Allemagne, le Luxembourg et l'Autriche pour produire du carburant d'aviation de synthèse.",
+      "Le mécanisme d'enchère à double sens associe les producteurs qui vendent le moins cher et les acheteurs qui paient le plus cher ; les États financent l'écart entre les deux prix.",
+      "Selon le gouvernement luxembourgeois, l'Allemagne apporte jusqu'à 2 milliards d'euros, l'Autriche et le Luxembourg jusqu'à 60 millions chacun ; l'appel d'offres doit se conclure en 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un feu vert au titre des aides d'État",
+        "text": "La Commission européenne a approuvé le 3 décembre 2026 un dispositif commun de 2,1 milliards d'euros de l'Allemagne, du Luxembourg et de l'Autriche pour soutenir la production de carburant d'aviation de synthèse, ou eSAF, dans l'Espace économique européen. Ce carburant est fabriqué à partir d'hydrogène renouvelable et de carbone capté ; selon la Commission, il permet au moins 70 % d'économies d'émissions de gaz à effet de serre et peut être mélangé jusqu'à 50 % au carburant d'aviation classique. Les trois pays font partie de la coalition des pionniers de l'eSAF, qui réunit des États décidés à développer sa production et son usage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une enchère à double sens",
+        "text": "Le dispositif réunit d'un côté des producteurs installés dans l'Espace économique européen, de l'autre des acheteurs. Les producteurs qui proposent le prix de vente le plus bas et les entreprises prêtes à payer le prix d'achat le plus élevé seront liés par contrat dans les pays organisateurs, et les États financent l'écart entre les deux prix. Le système doit aussi concilier des durées de contrat différentes : selon le gouvernement luxembourgeois, les producteurs ont besoin d'engagements d'achat de long terme pour investir, alors que les acheteurs signent en général des contrats de carburant plus courts. L'aide sera attribuée par un appel d'offres concurrentiel à conclure en 2027, ce qui doit permettre aux producteurs de prendre leurs décisions finales d'investissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui paie quoi",
+        "text": "Selon un communiqué du gouvernement luxembourgeois du 22 septembre 2026, l'Allemagne apporte jusqu'à 2 milliards d'euros, l'Autriche et le Luxembourg jusqu'à 60 millions d'euros chacun, et les volumes subventionnés seront vendus dans chaque pays en proportion de sa part du financement. Le ministre allemand des Transports, Steffen Bilger, y estime que l'Europe a besoin, au-delà d'objectifs ambitieux, d'investissements dans la production industrielle d'eSAF. Le dispositif s'inspire du mécanisme allemand H2Global, conçu pour l'hydrogène renouvelable."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les conditions posées par Bruxelles",
+        "text": "La Commission a jugé l'aide nécessaire et appropriée, avec un effet incitatif : sans elle, les bénéficiaires n'investiraient pas autant. Elle relève que les bénéficiaires seront choisis par une procédure ouverte, transparente et non discriminatoire, que l'aide sera limitée au minimum nécessaire, qu'il n'y a pas de restriction de vente dans l'UE et que des garde-fous empêchent un producteur de cumuler plus d'aides que ce à quoi il a droit. Les États attendent du dispositif qu'il aide à respecter les parts minimales de carburant de synthèse imposées par le règlement européen ReFuelEU Aviation. Le prix réel de l'eSAF et les volumes produits ne seront connus qu'après l'appel d'offres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, 3 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2644"
+      },
+      {
+        "label": "Gouvernement luxembourgeois, communiqué du 22 septembre 2026",
+        "url": "https://gouvernement.lu/de/actualites/toutes_actualites/communiques/2026/09-septembre/22-meco-mmtp-esaf.html"
+      },
+      {
+        "label": "gasworld",
+        "url": "https://www.gasworld.com/story/european-commission-approves-e2-1bn-germany-led-e-saf-auction-scheme/2265202.article/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-03",
+    "dataCards": [
+      {
+        "id": "esaf-financement-pays",
+        "kind": "comparaison",
+        "headline": "Financement du dispositif eSAF : jusqu'à 2 milliards d'euros pour l'Allemagne, 60 millions pour l'Autriche et le Luxembourg",
+        "source": {
+          "label": "Gouvernement luxembourgeois",
+          "url": "https://gouvernement.lu/de/actualites/toutes_actualites/communiques/2026/09-septembre/22-meco-mmtp-esaf.html"
+        },
+        "asOf": "2026-09-22",
+        "imageQuery": "aircraft refuelling truck",
+        "items": [
+          {
+            "value": 2,
+            "unit": "milliards d'euros",
+            "label": "Allemagne",
+            "scope": "plafond de contribution",
+            "period": "dispositif eSAF",
+            "decimals": 0
+          },
+          {
+            "value": 60,
+            "unit": "millions d'euros",
+            "label": "Autriche",
+            "scope": "plafond de contribution",
+            "period": "dispositif eSAF",
+            "decimals": 0
+          },
+          {
+            "value": 60,
+            "unit": "millions d'euros",
+            "label": "Luxembourg",
+            "scope": "plafond de contribution",
+            "period": "dispositif eSAF",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "esaf-enchere-etapes",
+        "kind": "explication",
+        "headline": "Comment l'enchère à double sens doit combler l'écart de prix du kérosène de synthèse",
+        "source": {
+          "label": "Commission européenne, 3 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2644"
+        },
+        "asOf": "2026-12-03",
+        "imageQuery": "hydrogen electrolyser plant",
+        "steps": [
+          {
+            "label": "Offres des producteurs",
+            "text": "Les producteurs d'eSAF de l'Espace économique européen proposent un prix de vente ; les moins chers sont retenus.",
+            "nature": "fait"
+          },
+          {
+            "label": "Offres des acheteurs",
+            "text": "Les acheteurs proposent un prix d'achat ; ceux qui paient le plus cher sont retenus.",
+            "nature": "fait"
+          },
+          {
+            "label": "Contrat et subvention",
+            "text": "Producteurs et acheteurs retenus sont liés par contrat dans les pays organisateurs, qui financent l'écart entre les deux prix.",
+            "nature": "fait"
+          },
+          {
+            "label": "Investissement",
+            "text": "L'appel d'offres, à conclure en 2027, doit permettre aux producteurs de prendre leurs décisions finales d'investissement.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment fonctionne l'enchère à double sens validée pour le kérosène de synthèse ?",
+        "answer": "Elle associe les producteurs qui vendent au prix le plus bas et les acheteurs prêts à payer le plus cher ; les États financent l'écart entre les deux prix."
+      }
+    ]
+  },
+  {
+    "slug": "sanctions-internationales-qui-les-decide-comment-elles-fonctionnent-ce-qu-elles",
+    "title": "Sanctions internationales : qui les décide, comment elles fonctionnent, ce qu'elles visent",
+    "summary": "Gels d'avoirs, interdictions de voyager, embargos sur les armes : les sanctions sont l'un des principaux outils de pression entre États sans recours à la force. Elles peuvent être décidées par le Conseil de sécurité de l'ONU, qui s'impose à tous ses membres, ou par l'Union européenne de sa propre initiative. Explication à partir des pages officielles du Conseil de sécurité et du Conseil de l'UE.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les sanctions de l'ONU reposent sur l'article 41 de la Charte, qui prévoit des mesures coercitives sans recours à la force armée ; selon l'ONU, le Conseil de sécurité a créé 31 régimes de sanctions depuis 1966, dont 14 en cours.",
+      "Les mesures vont de sanctions économiques et commerciales générales à des outils ciblés : embargos sur les armes, interdictions de voyager, restrictions financières ou sur certains produits.",
+      "Dans l'Union européenne, les sanctions sont adoptées à l'unanimité par le Conseil ; les mesures propres à l'UE durent en général 12 mois et sont réexaminées avant d'être prolongées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "À l'ONU, une base dans la Charte",
+        "text": "Selon la page du Conseil de sécurité consacrée aux sanctions, celles-ci relèvent du chapitre VII de la Charte des Nations unies. L'article 41 ouvre un large éventail de mesures coercitives qui ne vont pas jusqu'à l'emploi de la force armée. L'ONU indique que le Conseil a établi 31 régimes de sanctions depuis 1966, parmi lesquels ceux visant la Rhodésie du Sud et l'Afrique du Sud, et que 14 sont en cours. Ils portent sur le règlement de conflits, la non-prolifération nucléaire et la lutte contre le terrorisme."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des embargos généraux aux mesures ciblées",
+        "text": "L'ONU décrit des mesures allant de sanctions économiques et commerciales générales à des outils plus ciblés : embargos sur les armes, interdictions de voyager, restrictions financières ou portant sur certains produits. Chaque régime est suivi par un comité des sanctions, présidé par un membre non permanent du Conseil. L'organisation souligne aussi que le Conseil tient de plus en plus compte des droits des personnes visées ; elle cite notamment un point focal pour les demandes de radiation et un médiateur auprès du comité des sanctions contre l'État islamique et Al-Qaida."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dans l'Union européenne, l'unanimité",
+        "text": "L'Union européenne applique les sanctions de l'ONU et peut aussi adopter les siennes. Selon le Conseil de l'UE, les décisions sont proposées par le haut représentant pour les affaires étrangères et la politique de sécurité, et les règlements par le haut représentant et la Commission ensemble. Le Conseil les adopte à l'unanimité. Le gel des avoirs et les autres mesures économiques ou financières passent par un règlement, contraignant pour toute personne dans l'Union. Les sanctions propres à l'UE sont en général décidées pour 12 mois et réexaminées avant d'être prolongées ; celles qui transposent une décision de l'ONU n'ont pas de date de fin et sont levées quand l'ONU le décide. Les personnes et entités inscrites peuvent contester leur inscription devant le Tribunal de l'Union européenne. La mise en œuvre revient d'abord aux États membres, sous la surveillance de la Commission."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil de pression, pas une solution automatique",
+        "text": "Les sanctions occupent un espace entre la diplomatie et la force : elles font peser un coût sur un État, un groupe ou des individus pour les pousser à changer de comportement. Leur légitimité dépend de qui les adopte. Une sanction de l'ONU engage tous les États membres, mais elle suppose l'accord du Conseil de sécurité, où un membre permanent peut bloquer une décision. Les sanctions européennes peuvent aller plus loin ou plus vite, mais exigent l'accord de chacun des États membres, ce qui explique les négociations parfois longues à chaque renouvellement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies, Conseil de sécurité, informations sur les régimes de sanctions",
+        "url": "https://www.un.org/sc/suborg/en/sanctions/information"
+      },
+      {
+        "label": "Conseil de l'UE, procédure d'adoption et de réexamen des sanctions",
+        "url": "https://www.consilium.europa.eu/en/policies/sanctions-adoption-review-procedure"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Sur quel article de la Charte des Nations unies reposent les sanctions de l'ONU ?",
+        "answer": "L'article 41, au chapitre VII, qui permet des mesures coercitives sans recours à la force armée."
+      },
+      {
+        "question": "Combien de régimes de sanctions le Conseil de sécurité a-t-il créés depuis 1966 ?",
+        "answer": "31 régimes, dont 14 en cours selon l'ONU."
+      },
+      {
+        "question": "Comment l'Union européenne adopte-t-elle ses sanctions ?",
+        "answer": "Le Conseil de l'UE les adopte à l'unanimité, sur proposition du haut représentant, avec la Commission pour les règlements."
+      },
+      {
+        "question": "Combien de temps durent en général les sanctions propres à l'Union européenne ?",
+        "answer": "12 mois, après quoi le Conseil les réexamine avant de les prolonger."
+      }
+    ]
+  },
+  {
     "slug": "artemis-ii-des-benevoles-ont-suivi-orion-autour-de-la-lune-la-nasa-y-voit-un",
     "title": "Artemis II : des bénévoles ont suivi Orion autour de la Lune, la NASA y voit un renfort",
     "summary": "La NASA a publié le 4 décembre 2026 le bilan de la campagne de suivi bénévole de la mission habitée Artemis II, en avril 2026. Sur 34 organisations retenues, 18 ont capté le vaisseau Orion au moins une fois et 12 l'ont suivi de façon régulière. L'agence étudie si de tels réseaux pourraient appuyer les missions lunaires suivantes, à partir d'Artemis IV. Article fondé sur les publications de la NASA, recoupées par l'association AMSAT-DL et le centre aérospatial allemand DLR, deux participants.",

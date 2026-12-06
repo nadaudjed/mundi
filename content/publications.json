@@ -1,5 +1,377 @@
 [
   {
+    "slug": "12-avril-1955-le-vaccin-de-salk-contre-la-polio-declare-sur-efficace-et-puissant",
+    "title": "12 avril 1955 : le vaccin de Salk contre la polio déclaré « sûr, efficace et puissant »",
+    "summary": "Le 12 avril 1955, à l'université du Michigan, l'épidémiologiste Thomas Francis Jr. présente les résultats d'un essai mené sur plus de 1,8 million d'enfants américains : le vaccin de Jonas Salk protège contre la poliomyélite paralytique. Le vaccin est homologué le jour même. Un récit qui éclaire les débats actuels sur les essais cliniques et la confiance dans la vaccination.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au XXe siècle, les États-Unis comptaient environ 16 000 cas de polio paralytique par an ; Jonas Salk et ses collègues développent un vaccin entre 1952 et 1955.",
+      "L'essai, lancé le 26 avril 1954 et financé par la Fondation nationale contre la paralysie infantile, porte sur 1 829 916 enfants, avec une partie des zones en double aveugle contre placebo.",
+      "Le 12 avril 1955, Thomas Francis Jr. annonce un vaccin « sûr, efficace et puissant », efficace de 80 à 90 % contre la forme paralytique ; il est homologué le jour même."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une maladie qui paralysait l'Amérique",
+        "text": "Au XXe siècle, la poliomyélite provoquait aux États-Unis environ 16 000 cas de paralysie par an, selon la Mayo Clinic, et plusieurs épidémies frappent le pays entre 1948 et 1955. De 1952 à 1955, Jonas Salk et ses collègues, à l'université de Pittsburgh, mettent au point un vaccin. La Fondation nationale contre la paralysie infantile finance l'essai grâce aux collectes du « March of Dimes » : 7,5 millions de dollars de subventions, selon l'école de santé publique de l'université du Michigan."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plus grand essai de son temps",
+        "text": "La première injection est faite le 26 avril 1954 à Randy Kerr, six ans, à McLean, en Virginie, rapporte PBS. L'épidémiologiste Thomas Francis Jr., ancien professeur de Salk, dirige l'évaluation depuis l'université du Michigan ; il exige deux groupes d'étude, un protocole en double aveugle et aucune ingérence de la fondation. L'essai mobilise environ 150 000 bénévoles, 15 000 écoles et 44 services de santé d'États. Au total, 1 829 916 enfants sont suivis : 749 236 dans des zones où des enfants reçoivent soit le vaccin soit un placebo, et 1 080 680 dans des zones dites d'observation."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'annonce de Rackham Auditorium",
+        "text": "Le 12 avril 1955, devant plus de 500 scientifiques et médecins réunis à Ann Arbor, Thomas Francis Jr. déclare le vaccin « sûr, efficace et puissant ». L'université du Michigan rapporte une efficacité de 80 à 90 % contre la polio paralytique. Dans les zones avec placebo, 33 enfants ayant reçu la série complète de vaccin sont paralysés, contre 115 enfants du groupe placebo. Selon le rapport d'évaluation de Thomas Francis Jr., les deux groupes avaient presque la même taille : 200 745 enfants vaccinés et 201 229 sous placebo. Selon PBS, l'efficacité est de 60 à 70 % contre le virus de type 1 et d'au moins 90 % contre les types 2 et 3. Le vaccin est homologué le jour même ; la Mayo Clinic reçoit sa première livraison le 13 avril."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'essai a changé",
+        "text": "L'essai de 1954 a fixé des standards qui structurent encore la recherche médicale : groupe témoin, placebo, double aveugle et évaluation indépendante du promoteur. D'autres vaccins suivent, celui d'Albert Sabin homologué en 1961 puis un troisième en 1963, et la polio est considérée comme éliminée des Amériques en 1994, selon la Mayo Clinic. L'épisode est souvent rappelé quand on débat de la vitesse d'homologation d'un vaccin ou de la confiance qu'il inspire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Michigan School of Public Health – 1955 Polio Vaccine Trial Announcement",
+        "url": "https://sph.umich.edu/polio"
+      },
+      {
+        "label": "PBS NewsHour – The day polio began losing its grip on America",
+        "url": "https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america"
+      },
+      {
+        "label": "Mayo Clinic – History of polio: outbreaks and vaccine timeline",
+        "url": "https://www.mayoclinic.org/diseases-conditions/history-disease-outbreaks-vaccine-timeline/polio"
+      },
+      {
+        "label": "Thomas Francis Jr. – Evaluation of the 1954 Poliomyelitis Vaccine Field Trial (1955)",
+        "url": "https://unl-statistics.github.io/stat349/instructions/methods-papers/1954FieldTrial.html"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "enfants-suivis-essai-1954",
+        "kind": "stat",
+        "headline": "Plus de 1,8 million d'enfants suivis dans l'essai du vaccin de Salk",
+        "source": {
+          "label": "University of Michigan School of Public Health – 1955 Polio Vaccine Trial Announcement",
+          "url": "https://sph.umich.edu/polio"
+        },
+        "asOf": "1955-04-12",
+        "imageQuery": "school children classroom vintage",
+        "measure": {
+          "value": 1829916,
+          "unit": "enfants",
+          "label": "Enfants suivis dans l'essai",
+          "scope": "États-Unis, essai de terrain du vaccin de Salk",
+          "period": "1954-1955"
+        }
+      },
+      {
+        "id": "paralysies-zones-placebo",
+        "kind": "comparaison",
+        "headline": "Dans les zones avec placebo : 33 enfants vaccinés paralysés, contre 115 sous placebo",
+        "source": {
+          "label": "Thomas Francis Jr. – Evaluation of the 1954 Poliomyelitis Vaccine Field Trial (1955)",
+          "url": "https://unl-statistics.github.io/stat349/instructions/methods-papers/1954FieldTrial.html"
+        },
+        "asOf": "1955-04-12",
+        "note": "Les deux groupes avaient presque la même taille : 200 745 enfants vaccinés et 201 229 sous placebo.",
+        "imageQuery": "vaccine syringe vial",
+        "items": [
+          {
+            "value": 33,
+            "unit": "enfants",
+            "label": "Vaccinés (série complète) paralysés",
+            "scope": "zones avec placebo de l'essai",
+            "period": "1954"
+          },
+          {
+            "value": 115,
+            "unit": "enfants",
+            "label": "Groupe placebo paralysés",
+            "scope": "zones avec placebo de l'essai",
+            "period": "1954"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "polio-avant-vaccin",
+        "kind": "stat",
+        "headline": "Environ 16 000 cas de polio paralytique par an aux États-Unis avant le vaccin",
+        "source": {
+          "label": "Mayo Clinic – History of polio: outbreaks and vaccine timeline",
+          "url": "https://www.mayoclinic.org/diseases-conditions/history-disease-outbreaks-vaccine-timeline/polio"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "iron lung hospital",
+        "measure": {
+          "value": 16000,
+          "unit": "cas par an",
+          "label": "Cas de polio paralytique",
+          "scope": "États-Unis",
+          "period": "XXe siècle, avant la vaccination"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien d'enfants ont été suivis dans l'essai du vaccin de Salk en 1954 ?",
+        "answer": "1 829 916 enfants américains."
+      },
+      {
+        "question": "Qui a annoncé les résultats de l'essai du vaccin de Salk le 12 avril 1955 ?",
+        "answer": "L'épidémiologiste Thomas Francis Jr., de l'université du Michigan, qui a déclaré le vaccin « sûr, efficace et puissant »."
+      },
+      {
+        "question": "Quelle efficacité l'université du Michigan rapporte-t-elle pour le vaccin de Salk contre la polio paralytique ?",
+        "answer": "Une efficacité de 80 à 90 % contre la forme paralytique de la maladie."
+      },
+      {
+        "question": "Pourquoi l'essai de 1954 sur la polio est-il considéré comme un modèle ?",
+        "answer": "Il combinait groupe témoin, placebo, double aveugle et évaluation indépendante de la fondation qui le finançait."
+      }
+    ]
+  },
+  {
+    "slug": "19-decembre-1978-le-matin-ou-presque-toute-la-france-s-est-retrouvee-sans",
+    "title": "19 décembre 1978 : le matin où presque toute la France s'est retrouvée sans courant",
+    "summary": "Le 19 décembre 1978 à 8 h 27, une ligne à 400 000 volts surchargée par la demande d'un matin froid décroche en Lorraine. Par effet domino, le réseau national s'effondre et presque toute la France est privée d'électricité jusqu'en fin de matinée. Récit d'après Public Sénat et les archives du Journal de l'année Larousse.",
+    "topic": "energie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À 8 h 27, le dispatching national d'EDF constate une chute générale de tension sur le réseau à très haute tension.",
+      "La ligne à 400 000 volts entre Bézaumont, en Meurthe-et-Moselle, et Creney, dans l'Aube, qui alimente la région parisienne, décroche par échauffement sous une demande excessive ; le réseau tombe comme une rangée de dominos.",
+      "Le courant revient secteur par secteur vers midi ; la panne relance le débat sur le « tout électrique » sans arrêter le programme nucléaire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un matin de grand froid",
+        "text": "Le froid fait fortement grimper la demande d'électricité ; ce matin-là, les techniciens chargés du réseau importent de l'électricité depuis l'Allemagne, rapporte Public Sénat. Le 19 décembre 1978 à 8 h 27, selon le Journal de l'année Larousse, le dispatching central d'EDF relève une chute générale de tension sur le réseau à très haute tension. La ligne à 400 000 volts reliant Bézaumont, en Meurthe-et-Moselle, à Creney, dans l'Aube, qui achemine du courant vers la région parisienne, se déclenche par échauffement."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'effet domino",
+        "text": "Avant que les ingénieurs puissent isoler les régions disposant d'assez de production, tout le réseau interconnecté national s'effondre « comme une rangée de dominos », écrit Larousse. La coupure touche presque toute la France ; selon Public Sénat, seules quelques régions du Sud-Est et des frontières nord et est y échappent. Même les hôpitaux sont coupés, sauf ceux qui ont leur propre groupe électrogène."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays à l'arrêt",
+        "text": "Métros, trains, feux tricolores, ascenseurs et escaliers mécaniques s'arrêtent, raconte Public Sénat. Des personnes restent bloquées dans les ascenseurs, les casernes de pompiers sont submergées d'appels, des opérations sont interrompues dans des hôpitaux sans secours électrique. Le courant revient progressivement, secteur par secteur, la région parisienne et le Nord en fin de matinée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le débat qui suit",
+        "text": "La panne relance la discussion sur la diversification des sources d'énergie et sur la politique du « tout électrique ». Le ministre de l'Industrie, André Giraud, défend les centrales nucléaires, et le programme nucléaire se poursuit malgré la contestation, rappelle Public Sénat."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Chaque hiver, les jours de grand froid mettent le réseau sous tension, et les gestionnaires appellent à réduire la consommation lors des pointes. La panne de 1978 montre ce qui arrive quand l'équilibre entre production et consommation se rompt sur une ligne clé et que la défaillance se propage."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que les sources ne précisent pas",
+        "text": "Les deux sources consultées ne chiffrent ni la puissance perdue, ni la consommation de ce matin-là, ni la durée exacte de la coupure pour chaque région. Elles ne donnent pas non plus le nombre de foyers touchés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Sénat – « La France est en panne » : retour sur le black-out de 1978",
+        "url": "https://www.publicsenat.fr/actualites/societe/la-france-est-en-panne-retour-sur-le-black-out-de-1978-231450"
+      },
+      {
+        "label": "Larousse – Journal de l'année 1979, sciences",
+        "url": "https://www.larousse.fr/archives/journaux_annee/1979/301/sciences"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand a eu lieu la grande panne d'électricité française de 1978 ?",
+        "answer": "Le 19 décembre 1978, à partir de 8 h 27."
+      },
+      {
+        "question": "Quelle ligne a déclenché la panne générale du 19 décembre 1978 ?",
+        "answer": "La ligne à 400 000 volts entre Bézaumont, en Meurthe-et-Moselle, et Creney, dans l'Aube, surchargée par une demande excessive."
+      },
+      {
+        "question": "Pourquoi une seule ligne a-t-elle pu priver presque toute la France de courant en 1978 ?",
+        "answer": "Le réseau interconnecté national s'est effondré par effet domino avant que les ingénieurs puissent isoler les régions qui avaient assez de production."
+      }
+    ]
+  },
+  {
+    "slug": "wannacry-12-mai-2017-le-rancongiciel-qui-a-desorganise-les-hopitaux-anglais",
+    "title": "WannaCry, 12 mai 2017 : le rançongiciel qui a désorganisé les hôpitaux anglais",
+    "summary": "Le 12 mai 2017, le rançongiciel WannaCry se répand dans le monde et touche le service de santé anglais : au moins 81 des 236 trusts, 595 cabinets de médecins, plus de 19 000 rendez-vous annulés selon l'estimation de NHS England. Récit d'après la Cour des comptes britannique (NAO), l'autorité de protection des données (ICO) et CORDIS, service de la Commission européenne.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le vendredi 12 mai 2017, WannaCry bloque des ordinateurs dans le monde entier et réclame une rançon pour les déverrouiller.",
+      "En Angleterre, au moins 81 des 236 trusts du NHS sont touchés, ainsi que 603 organisations de soins primaires et autres, dont 595 cabinets de médecins généralistes.",
+      "Le NAO estime que l'attaque aurait pu être évitée par des règles de base de sécurité informatique ; aucune organisation du NHS n'a payé la rançon."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un vendredi de mai",
+        "text": "Le vendredi 12 mai 2017, le logiciel WannaCry est lancé à travers le monde. Il bloque l'accès des utilisateurs à leurs ordinateurs et exige une rançon pour les débloquer, rappelle l'ICO, l'autorité britannique de protection des données. Le jour même, 45 organisations du NHS, dont 37 trusts, sont identifiées comme infectées, selon l'enquête du National Audit Office (NAO)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une faille Windows déjà corrigée",
+        "text": "Selon CORDIS, le service d'information de la Commission européenne, 200 000 ordinateurs sont touchés et les pirates réclament 300 dollars en bitcoins par victime. La faille exploitée, EternalBlue, vise Windows ; l'outil proviendrait de la NSA et a été récupéré par le groupe Shadow Brokers. Microsoft avait publié un correctif en mars 2017, qui ne couvrait pas les systèmes antérieurs comme Windows XP ; un correctif d'urgence suit pour ces anciennes versions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des soins désorganisés",
+        "text": "Au total, au moins 81 des 236 trusts d'Angleterre, soit au moins 34 % d'entre eux, sont touchés. 603 organisations de soins primaires et autres sont infectées, dont 595 cabinets de médecins généralistes. Le NAO identifie 6 912 rendez-vous annulés entre le 12 et le 18 mai ; NHS England estime le total à plus de 19 000. Cinq services d'urgences, à Londres, dans l'Essex, le Hertfordshire, le Hampshire et la Cumbria, redirigent des patients vers d'autres hôpitaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un interrupteur d'arrêt",
+        "text": "Un chercheur en cybersécurité de 22 ans, connu sous le nom de MalwareTech selon CORDIS, active un « kill switch » qui empêche WannaCry de verrouiller les appareils. Entre le 15 mai et la mi-septembre, 92 autres organisations, dont 21 trusts, contactent encore le domaine de WannaCry. Le ministère, NHS England et la National Crime Agency indiquent qu'aucune organisation du NHS n'a payé la rançon."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des alertes restées sans suite",
+        "text": "Le ministère de la Santé avait été averti des risques un an avant l'attaque. En 2014, il avait écrit aux trusts avec le Cabinet Office pour qu'ils préparent l'abandon de logiciels anciens comme Windows XP d'ici avril 2015. NHS Digital avait émis des alertes critiques en mars et avril 2017. Les organisations infectées avaient des systèmes Windows non mis à jour ou plus pris en charge. Pour Amyas Morse, alors à la tête du NAO, l'attaque aurait pu être évitée par de bonnes pratiques de base."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Face aux cyberattaques contre les services publics, WannaCry reste un cas d'école : la faille n'était pas exotique, elle tenait à des mises à jour non faites et à des logiciels trop anciens."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un coût inconnu",
+        "text": "Le NAO précise que le ministère ne sait pas combien la perturbation a coûté au NHS, ni combien de rendez-vous de médecins généralistes ont été annulés, ni combien d'ambulances ont été détournées. Le chiffre de 19 000 rendez-vous est une estimation de NHS England, pas un décompte."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Audit Office – Investigation: WannaCry cyber attack and the NHS",
+        "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+      },
+      {
+        "label": "ICO – NHS cyber attack",
+        "url": "https://ico.org.uk/for-the-public/ico-40/nhs-cyber-attack/"
+      },
+      {
+        "label": "CORDIS, Commission européenne – Une cyberattaque bloque plus de 200 000 ordinateurs",
+        "url": "https://cordis.europa.eu/article/id/122286-trending-science-cyber-attack-locks-up-more-than-200-000-computers-across-150-countries/fr"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "wannacry-trusts",
+        "kind": "stat",
+        "headline": "Au moins 81 des 236 trusts du NHS anglais touchés par WannaCry",
+        "source": {
+          "label": "National Audit Office",
+          "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+        },
+        "asOf": "2017-10-27",
+        "imageQuery": "hospital corridor",
+        "measure": {
+          "value": 81,
+          "unit": "trusts",
+          "label": "Trusts du NHS touchés",
+          "scope": "Angleterre, sur 236 trusts",
+          "period": "mai 2017"
+        }
+      },
+      {
+        "id": "wannacry-cabinets",
+        "kind": "stat",
+        "headline": "595 cabinets de médecins généralistes infectés",
+        "source": {
+          "label": "National Audit Office",
+          "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+        },
+        "asOf": "2017-10-27",
+        "imageQuery": "doctor office computer",
+        "measure": {
+          "value": 595,
+          "unit": "cabinets",
+          "label": "Cabinets de généralistes infectés",
+          "scope": "Angleterre",
+          "period": "mai 2017"
+        }
+      },
+      {
+        "id": "wannacry-rendez-vous",
+        "kind": "comparaison",
+        "headline": "Rendez-vous annulés : 6 912 comptés, plus de 19 000 estimés",
+        "source": {
+          "label": "National Audit Office",
+          "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+        },
+        "asOf": "2017-10-27",
+        "note": "Le second chiffre est une estimation (« plus de 19 000 »).",
+        "imageQuery": "appointment calendar",
+        "items": [
+          {
+            "value": 6912,
+            "unit": "rendez-vous",
+            "label": "Annulations identifiées du 12 au 18 mai",
+            "scope": "Angleterre",
+            "period": "12-18 mai 2017"
+          },
+          {
+            "value": 19000,
+            "unit": "rendez-vous",
+            "label": "Estimation totale de NHS England",
+            "scope": "Angleterre",
+            "period": "2017"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand le rançongiciel WannaCry a-t-il frappé ?",
+        "answer": "Le vendredi 12 mai 2017, dans le monde entier."
+      },
+      {
+        "question": "Que fait un rançongiciel comme WannaCry ?",
+        "answer": "Il bloque l'accès des utilisateurs à leurs ordinateurs et réclame une rançon pour les débloquer."
+      },
+      {
+        "question": "Combien de trusts du NHS anglais WannaCry a-t-il touchés ?",
+        "answer": "Au moins 81 des 236 trusts d'Angleterre."
+      },
+      {
+        "question": "Selon le NAO, comment l'attaque WannaCry contre le NHS aurait-elle pu être évitée ?",
+        "answer": "En appliquant des règles de base de sécurité informatique : les organisations touchées avaient des systèmes Windows non mis à jour ou plus pris en charge."
+      },
+      {
+        "question": "Quelle faille Windows WannaCry exploitait-il ?",
+        "answer": "EternalBlue, une faille de Windows pour laquelle Microsoft avait publié un correctif en mars 2017, qui ne couvrait pas d'abord les anciens systèmes comme Windows XP."
+      }
+    ]
+  },
+  {
     "slug": "standard-oil-15-mai-1911-la-cour-supreme-demantele-l-empire-petrolier-de",
     "title": "Standard Oil, 15 mai 1911 : la Cour suprême démantèle l'empire pétrolier de Rockefeller",
     "summary": "En 1911, la Cour suprême des États-Unis ordonne la dissolution de Standard Oil, la société fondée par John D. Rockefeller qui contrôlait l'essentiel du pétrole américain. Le jugement, rendu à l'unanimité, invente la « règle de raison » qui guide encore le droit de la concurrence. Un récit qui éclaire les débats actuels sur le contrôle des fusions et la taille des géants économiques. Le nombre exact de sociétés issues du démantèlement varie selon les sources, de 34 à 37.",

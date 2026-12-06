@@ -1,5 +1,1095 @@
 [
   {
+    "slug": "artemis-ii-des-benevoles-ont-suivi-orion-autour-de-la-lune-la-nasa-y-voit-un",
+    "title": "Artemis II : des bénévoles ont suivi Orion autour de la Lune, la NASA y voit un renfort",
+    "summary": "La NASA a publié le 4 décembre 2026 le bilan de la campagne de suivi bénévole de la mission habitée Artemis II, en avril 2026. Sur 34 organisations retenues, 18 ont capté le vaisseau Orion au moins une fois et 12 l'ont suivi de façon régulière. L'agence étudie si de tels réseaux pourraient appuyer les missions lunaires suivantes, à partir d'Artemis IV. Article fondé sur les publications de la NASA, recoupées par l'association AMSAT-DL et le centre aérospatial allemand DLR, deux participants.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Avant le lancement d'Artemis II en avril 2026, la NASA avait retenu 34 organisations bénévoles pour suivre passivement le vaisseau Orion avec leur propre matériel, sans échange d'argent.",
+      "Selon la NASA, 18 groupes ont capté Orion au moins une fois et 12 l'ont suivi régulièrement, fournissant plus de 500 heures de données ; des antennes d'environ 6 mètres ont suffi.",
+      "Aucune campagne de ce type n'est prévue pour Artemis III, qui restera en orbite basse ; les leçons pourraient servir aux missions vers la surface lunaire, à partir d'Artemis IV."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un suivi ouvert à des volontaires",
+        "text": "En janvier 2026, la NASA a retenu 34 organisations volontaires pour suivre passivement les ondes radio émises par le vaisseau Orion pendant son voyage d'une dizaine de jours autour de la Lune. Parmi elles figuraient deux agences publiques, l'Agence spatiale canadienne et le centre aérospatial allemand DLR, des entreprises, des universités, quatre particuliers et des associations de radioamateurs, dont AMSAT Deutschland et une station française de Pleumeur-Bodou. Chacun utilisait son propre matériel et transmettait ses données à la NASA après la mission ; aucun financement n'était prévu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'a montré la campagne",
+        "text": "Selon le bilan publié le 4 décembre 2026, 18 groupes bénévoles ont capté Orion au moins une fois et 12 l'ont suivi de façon régulière, c'est-à-dire qu'au moins 80 % de leurs données correspondaient à la trajectoire réelle du vaisseau. Ils ont fourni plus de 500 heures de données exactes, et des antennes d'environ 6 mètres de diamètre ont suffi, au-delà des attentes de l'agence. En 2022, 10 organisations avaient suivi l'Orion inhabité d'Artemis I ; plusieurs sont revenues et ont progressé. Le centre de dynamique de vol de la NASA, au centre Goddard, a remis à chaque participant un rapport comparant ses résultats aux données officielles. L'association allemande AMSAT-DL indique de son côté avoir suivi Orion pendant toute la mission avec l'observatoire de Bochum et reçu un certificat de reconnaissance de la NASA."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un renfort possible pour les missions lunaires",
+        "text": "Artemis II s'est appuyée surtout sur les réseaux de la NASA, le Near Space Network et le Deep Space Network. L'agence étudie désormais si des réseaux de suivi bénévoles pourraient appuyer les futures missions Artemis et son projet de base lunaire, Moon Base. Aucune campagne de ce type n'est prévue pour Artemis III, une mission en orbite basse où la NASA dispose déjà de moyens de suivi ; les enseignements pourraient servir à définir les besoins pour Artemis IV et les missions suivantes vers la surface de la Lune."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste à préciser",
+        "text": "La NASA présente ces résultats comme une étude de capacités : elle ne dit pas que des bénévoles remplaceront ses propres réseaux, ni quel rôle exact ils pourraient tenir lors des prochaines missions habitées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, 4 décembre 2026",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+      },
+      {
+        "label": "NASA, sélection des participants, janvier 2026",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-selects-participants-to-track-artemis-ii-mission/"
+      },
+      {
+        "label": "AMSAT-DL, juin 2026",
+        "url": "https://amsat-dl.org/en/?p=4463243"
+      },
+      {
+        "label": "DLR, 2 avril 2026",
+        "url": "https://www.dlr.de/en/rb/latest/news/2026/julie-artemis-ii-in-focus-tracking-a-historic-journey-to-the-moon"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-04",
+    "dataCards": [
+      {
+        "id": "artemis-suivi-benevoles",
+        "kind": "comparaison",
+        "headline": "Organisations bénévoles ayant suivi Orion : 10 pour Artemis I, 18 pour Artemis II",
+        "source": {
+          "label": "NASA, 4 décembre 2026",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "radio telescope dish night",
+        "items": [
+          {
+            "value": 10,
+            "unit": "organisations",
+            "label": "Artemis I",
+            "scope": "Orion sans équipage",
+            "period": "2022",
+            "decimals": 0
+          },
+          {
+            "value": 18,
+            "unit": "organisations",
+            "label": "Artemis II",
+            "scope": "Orion avec équipage, captage au moins une fois",
+            "period": "avril 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "artemis-heures-donnees",
+        "kind": "stat",
+        "headline": "Plus de 500 heures de données de suivi exactes fournies par les bénévoles",
+        "source": {
+          "label": "NASA, 4 décembre 2026",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+        },
+        "asOf": "2026-12-04",
+        "note": "Plus de 500 heures, selon la NASA.",
+        "imageQuery": "amateur radio station equipment",
+        "measure": {
+          "value": 500,
+          "unit": "heures",
+          "label": "Données de suivi exactes",
+          "scope": "bénévoles, mission Artemis II",
+          "period": "avril 2026",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de groupes bénévoles ont suivi régulièrement le vaisseau Orion pendant Artemis II ?",
+        "answer": "Douze, sur 34 organisations retenues par la NASA ; 18 l'ont capté au moins une fois."
+      }
+    ]
+  },
+  {
+    "slug": "controle-des-fusions-pourquoi-une-autorite-peut-bloquer-le-rachat-d-une",
+    "title": "Contrôle des fusions : pourquoi une autorité peut bloquer le rachat d'une entreprise",
+    "summary": "Quand deux entreprises fusionnent ou qu'une société prend le contrôle d'une autre, l'opération peut devoir être autorisée avant d'être réalisée. En Europe, la Commission européenne examine les opérations de « dimension communautaire » et l'Autorité de la concurrence les opérations françaises. Explication à partir des pages de la Commission et d'une fiche pédagogique de l'Autorité de la concurrence.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Autorité de la concurrence, il y a concentration quand deux entreprises auparavant indépendantes fusionnent, créent une entreprise commune, ou quand l'une prend le contrôle d'une ou plusieurs autres.",
+      "Dans l'Union européenne, la notification à la Commission est obligatoire pour toute concentration de dimension communautaire, et l'opération ne peut pas être réalisée avant d'avoir été déclarée compatible.",
+      "La Commission dispose de 25 jours ouvrables pour une première phase d'examen, puis de 90 jours ouvrables si elle ouvre une phase approfondie ; elle peut autoriser, autoriser sous conditions ou interdire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qu'est une concentration",
+        "text": "Le mot désigne plus que la fusion au sens strict. Dans sa fiche pédagogique sur le contrôle des concentrations, l'Autorité de la concurrence explique qu'une opération de concentration est réalisée lorsque deux entreprises antérieurement indépendantes fusionnent, lorsqu'elles créent une entreprise commune, ou lorsqu'une entreprise prend le contrôle d'une ou plusieurs autres. Ce qui compte n'est donc pas la forme juridique de l'opération mais le changement de contrôle : après l'opération, des activités qui étaient décidées séparément le sont par un même acteur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui contrôle quoi",
+        "text": "Les grandes opérations relèvent de la Commission européenne. Sa page consacrée aux procédures indique que la notification est obligatoire pour toutes les concentrations de dimension communautaire, définie par des seuils de chiffre d'affaires. Le premier test retenu exige un chiffre d'affaires mondial cumulé de plus de 5 000 millions d'euros et un chiffre d'affaires dans l'Union de plus de 250 millions d'euros pour chacune d'au moins deux entreprises. Les opérations plus petites, sans dimension européenne, peuvent relever des autorités nationales. En France, c'est l'Autorité de la concurrence, qui applique les seuils fixés par l'article L. 430-2 du Code de commerce."
+      },
+      {
+        "kind": "fait",
+        "heading": "Attendre le feu vert",
+        "text": "Le contrôle intervient avant l'opération, pas après. La Commission précise qu'une concentration de dimension communautaire ne peut être mise en œuvre ni avant sa notification ni avant d'avoir été déclarée compatible avec le marché commun. L'Autorité de la concurrence décrit le même principe en France : le contrôle a un effet suspensif, et les entreprises doivent attendre l'autorisation avant de réaliser l'opération."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux phases et trois issues",
+        "text": "À Bruxelles, après la notification, la Commission dispose de 25 jours ouvrables pour une première phase d'analyse. Selon sa page, plus de 90 % des dossiers sont réglés à ce stade, en général sans mesures correctives. Si elle a des doutes, elle ouvre une seconde phase et dispose alors de 90 jours ouvrables pour décider, avec des prolongations possibles de 15 ou 20 jours ouvrables. Les entreprises peuvent proposer des mesures correctives, par exemple céder une activité, en première comme en seconde phase. La Commission peut autoriser sans condition, autoriser sous réserve de ces mesures, ou interdire l'opération si aucune mesure suffisante n'a été proposée. L'Autorité de la concurrence décrit les mêmes trois types de décisions : autorisation, autorisation sous conditions, interdiction."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce contrôle existe",
+        "text": "Une fusion peut rendre une entreprise plus efficace, mais elle peut aussi réduire le nombre de concurrents sur un marché, et donc la pression qui pousse à baisser les prix ou à innover. Le contrôle des concentrations sert à examiner ce risque avant qu'il ne se réalise, parce qu'il est difficile de séparer deux entreprises une fois qu'elles ont été réunies. Le fait que la grande majorité des dossiers européens soient réglés en première phase montre que l'interdiction reste l'exception : l'enjeu le plus fréquent est d'autoriser l'opération, parfois en échange de cessions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, procédures de contrôle des concentrations",
+        "url": "https://competition-policy.ec.europa.eu/mergers/procedures_en"
+      },
+      {
+        "label": "Autorité de la concurrence, fiche pédagogique sur le contrôle des concentrations",
+        "url": "https://www.autoritedelaconcurrence.fr/sites/default/files/fiche_concentrations_8nov16.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on une concentration en droit de la concurrence ?",
+        "answer": "Une fusion de deux entreprises auparavant indépendantes, la création d'une entreprise commune, ou la prise de contrôle d'une ou plusieurs entreprises par une autre."
+      },
+      {
+        "question": "Peut-on réaliser une concentration soumise à contrôle avant d'avoir reçu l'autorisation ?",
+        "answer": "Non : le contrôle a un effet suspensif, l'opération doit attendre la notification et la décision d'autorisation."
+      },
+      {
+        "question": "Combien de temps dure la première phase d'examen d'une fusion par la Commission européenne ?",
+        "answer": "25 jours ouvrables après la notification ; plus de 90 % des dossiers sont réglés à ce stade."
+      },
+      {
+        "question": "Quelles sont les trois issues possibles du contrôle d'une concentration ?",
+        "answer": "L'autorisation sans condition, l'autorisation sous conditions, par exemple la cession d'une activité, ou l'interdiction."
+      }
+    ]
+  },
+  {
+    "slug": "mobile-money-comment-le-telephone-est-devenu-le-compte-bancaire-de-l-afrique",
+    "title": "Mobile money : comment le téléphone est devenu le compte bancaire de l'Afrique",
+    "summary": "Le mobile money permet de détenir de l'argent, de payer et d'envoyer des fonds depuis un simple téléphone, sans agence bancaire. L'Afrique subsaharienne est la région du monde où ces comptes sont le plus utilisés. Explication à partir de l'enquête Global Findex 2025 de la Banque mondiale, qui porte sur 2024, et du rapport annuel de la GSMA, l'association mondiale des opérateurs mobiles, publié en mars 2026.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Banque mondiale, 40 % des adultes d'Afrique subsaharienne avaient un compte de mobile money en 2024, contre 27 % en 2021 ; ces comptes sont accessibles sur des téléphones simples.",
+      "Dans la région, la détention d'un compte, bancaire ou mobile, est passée de 49 % des adultes en 2021 à 58 %, et l'épargne sur un compte a progressé de 12 points, à 35 % des adultes.",
+      "La GSMA compte 2,3 milliards de comptes de mobile money enregistrés dans le monde et plus de 2 000 milliards de dollars de transactions en 2025 ; la plupart des nouveaux comptes viennent d'Afrique subsaharienne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un compte dans le téléphone",
+        "text": "Un compte de mobile money est un compte détenu auprès d'un fournisseur de mobile money plutôt qu'auprès d'une banque. La Banque mondiale souligne qu'il est accessible sur des téléphones simples, pas seulement sur des smartphones. L'argent circule alors d'un téléphone à l'autre : envoi de fonds à un proche, paiement, ou épargne, sans passer par une agence bancaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Afrique subsaharienne en tête",
+        "text": "Dans l'enquête Global Findex 2025, la Banque mondiale indique que l'usage des comptes de mobile money en Afrique subsaharienne est au plus haut niveau mondial. La part des adultes qui en possèdent un est passée de 27 % en 2021 à 40 % en 2024. Sur la même période, la détention d'un compte, tous types confondus, a atteint 58 % des adultes de la région, contre 49 % en 2021. L'épargne formelle a progressé de 12 points, à 35 % des adultes. Dans l'ensemble des économies en développement, 10 % des adultes utilisaient un compte de mobile money pour épargner, 5 points de plus qu'en 2021."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché mondial en expansion",
+        "text": "La GSMA, qui regroupe les opérateurs de téléphonie mobile, publie chaque année un état du secteur. Dans son communiqué du 24 mars 2026, elle indique que plus de 2 000 milliards de dollars sont passés par des portefeuilles de mobile money dans le monde en 2025. Elle recense 2,3 milliards de comptes enregistrés, dont 268 millions ouverts en 2025, et 593 millions de comptes actifs sur 30 jours, en hausse de 15 %. Selon elle, la plupart des nouveaux comptes enregistrés et actifs viennent d'Afrique subsaharienne."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le mobile money change, et ses limites",
+        "text": "Le mobile money a contourné un obstacle ancien : le faible nombre d'agences bancaires, surtout hors des villes. Un téléphone simple suffit pour recevoir un salaire, envoyer de l'argent à sa famille ou mettre de côté. Les chiffres montrent cependant qu'une part importante des adultes de la région n'a toujours aucun compte, et qu'il y a un écart entre comptes enregistrés et comptes réellement utilisés chaque mois. Le développement de l'épargne, du crédit ou de l'assurance par ce canal reste un enjeu distinct de la simple ouverture de comptes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque mondiale, communiqué Global Findex 2025 (16 juillet 2025)",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies"
+      },
+      {
+        "label": "Banque mondiale, blog All About Finance sur le Global Findex 2025",
+        "url": "https://blogs.worldbank.org/en/allaboutfinance/digital-technology-is-unlocking-financial-inclusion"
+      },
+      {
+        "label": "GSMA, communiqué sur le rapport 2026 sur le mobile money (24 mars 2026)",
+        "url": "https://www.gsma.com/newsroom/press-release/mobile-money-accounted-for-2-trillion-in-transactions-in-2025-doubling-since-2021-as-active-accounts-continue-to-grow/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un compte de mobile money ?",
+        "answer": "Un compte détenu auprès d'un fournisseur de mobile money, accessible sur un simple téléphone, qui permet d'envoyer, de payer et d'épargner sans agence bancaire."
+      },
+      {
+        "question": "Quelle part des adultes d'Afrique subsaharienne avait un compte de mobile money en 2024 ?",
+        "answer": "40 %, contre 27 % en 2021, selon l'enquête Global Findex 2025 de la Banque mondiale."
+      },
+      {
+        "question": "Combien de comptes de mobile money la GSMA recensait-elle dans le monde en 2025 ?",
+        "answer": "2,3 milliards de comptes enregistrés, dont 593 millions actifs sur 30 jours."
+      }
+    ]
+  },
+  {
+    "slug": "effet-placebo-effet-nocebo-quand-l-attente-d-un-traitement-agit-sur-le-corps",
+    "title": "Effet placebo, effet nocebo : quand l'attente d'un traitement agit sur le corps",
+    "summary": "Un comprimé sans principe actif peut soulager une douleur, et une substance inerte peut aussi provoquer des effets indésirables. Ces effets placebo et nocebo sont réels, mesurables, et expliquent pourquoi les essais cliniques comparent un traitement à un placebo. Explication à partir d'une fiche de l'Inserm publiée sur Santé.fr et de la page du NCCIH, un centre des Instituts nationaux de la santé américains.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le NCCIH définit le placebo comme une substance inactive qui ressemble au médicament ou au traitement testé, et l'effet placebo comme un bénéfice de santé lié à l'attente qu'une intervention aidera.",
+      "Selon l'Inserm, l'effet placebo est produit par le cerveau : l'imagerie montre une baisse d'activité dans des régions liées à la douleur, avec une hausse de la sécrétion d'endorphines et de dopamine.",
+      "L'effet nocebo est l'inverse : une substance inerte produit des effets délétères, le plus souvent non spécifiques, comme des maux de tête ou des troubles digestifs ; il est moins étudié que l'effet placebo."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une substance inerte, un effet réel",
+        "text": "Le National Center for Complementary and Integrative Health (NCCIH), qui fait partie des Instituts nationaux de la santé américains, définit le placebo comme une substance inactive qui ressemble au médicament ou au traitement testé. L'effet placebo est, selon lui, un bénéfice de santé qui résulte de l'attente, chez la personne, qu'une intervention va l'aider. Le centre ajoute que l'interaction avec un soignant peut aussi produire une réponse positive, indépendante de tout traitement spécifique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui se passe dans le cerveau",
+        "text": "Dans une fiche publiée sur Santé.fr, l'Inserm explique que l'effet placebo est un phénomène produit par le cerveau. Des examens d'imagerie montrent une baisse d'activité dans des régions liées à la douleur, et l'effet s'accompagne d'une hausse de la sécrétion d'endorphines et de dopamine. La plupart des études portent sur la douleur, mais des données plus récentes évoquent aussi un intérêt dans la maladie de Parkinson et la dépression. La réponse varie selon le contexte, la relation entre soignant et patient et le vécu de chacun ; le rôle de facteurs génétiques est étudié, sans consensus à ce stade."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le revers : l'effet nocebo",
+        "text": "L'Inserm décrit l'effet nocebo comme l'effet psychologique ou physiologique lié à la prise d'une substance inerte qui produit des effets délétères pour l'individu. Ces effets sont le plus souvent non spécifiques, comme des maux de tête ou des troubles digestifs, et sont associés à une opposition ou un rejet du médicament. L'institut cite une analyse parue en janvier 2022 dans la revue JAMA : dans les groupes placebo de 12 essais de vaccins contre le Covid-19, réunissant plus de 45 000 participants, 35 % ont signalé des effets systémiques après la première dose. Il précise que l'effet nocebo reste moins étudié que l'effet placebo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi les essais comparent à un placebo",
+        "text": "Le NCCIH présente l'essai randomisé contrôlé par placebo comme la référence pour évaluer une intervention : les volontaires sont répartis au hasard entre un groupe qui reçoit le traitement et un groupe qui reçoit le placebo, et la comparaison indique si les changements viennent du traitement ou du hasard. Selon l'Inserm, le groupe placebo est devenu systématique après les travaux du médecin Henry Beecher, qui pendant la Seconde Guerre mondiale avait administré une solution saline à des blessés en la présentant comme de la morphine, faute de morphine disponible."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'effet placebo ne dit pas",
+        "text": "L'existence de l'effet placebo ne signifie pas qu'un traitement inerte guérit une maladie, ni qu'un médicament efficace n'agit que par suggestion. Elle signifie que tout soin s'accompagne d'une part de réponse liée aux attentes, qu'il faut mesurer pour savoir ce que le traitement apporte vraiment. Le NCCIH signale des travaux suggérant que des placebos peuvent aider même quand le patient sait qu'il en reçoit un, et l'Inserm évoque des résultats allant dans le même sens : ces pistes restent des sujets de recherche."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Santé.fr, avec l'Inserm, « Effet placebo, effet nocebo, aucun effet, vraiment ? »",
+        "url": "https://www.sante.fr/node/5019211"
+      },
+      {
+        "label": "NCCIH (NIH), Placebo Effect",
+        "url": "https://www.nccih.nih.gov/health/placebo-effect?nav=govd"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'effet placebo ?",
+        "answer": "Un bénéfice de santé qui résulte de l'attente qu'un traitement va aider, même quand la substance donnée est inactive."
+      },
+      {
+        "question": "Qu'est-ce que l'effet nocebo ?",
+        "answer": "L'effet inverse du placebo : une substance inerte produit des effets délétères, souvent non spécifiques comme des maux de tête ou des troubles digestifs."
+      },
+      {
+        "question": "Que montre l'imagerie cérébrale lors d'un effet placebo contre la douleur ?",
+        "answer": "Une baisse d'activité dans des régions liées à la douleur, avec une hausse de la sécrétion d'endorphines et de dopamine."
+      },
+      {
+        "question": "Pourquoi les essais cliniques comparent-ils un traitement à un placebo ?",
+        "answer": "Pour savoir si les changements observés viennent du traitement lui-même ou du hasard et des attentes, en répartissant les volontaires au hasard entre les deux groupes."
+      }
+    ]
+  },
+  {
+    "slug": "productivite-du-travail-ce-que-mesure-le-chiffre-et-pourquoi-il-dit-apparente",
+    "title": "Productivité du travail : ce que mesure le chiffre, et pourquoi il dit « apparente »",
+    "summary": "La productivité du travail rapporte la richesse produite au travail utilisé pour la produire, par heure ou par personne en emploi. L'Insee la qualifie d'« apparente », car elle dépend aussi des machines, des technologies et de l'organisation. Explication à partir des définitions de l'Insee, illustrée par les données d'Eurostat mises à jour le 2 décembre 2026, dont celles de 2024 et 2025 sont provisoires pour la France.",
+    "topic": "economie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Insee définit la productivité comme le rapport, en volume, entre une production et les ressources mises en œuvre pour l'obtenir ; la productivité du travail ne retient que le facteur travail.",
+      "Elle se mesure en rapportant la valeur ajoutée en volume soit aux heures travaillées, la productivité horaire, soit au nombre de personnes en emploi, la productivité par tête.",
+      "Selon Eurostat, la productivité réelle par heure travaillée a progressé de 1,5 % en France en 2025, après 0 % en 2024, et de 1,3 % dans l'Union européenne en 2025, données encore provisoires pour la France."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport entre production et ressources",
+        "text": "Pour l'Insee, la productivité est, en économie, le rapport, en volume, entre une production et les ressources mises en œuvre pour l'obtenir. La productivité du travail est la forme la plus citée : elle ne tient compte que du seul facteur travail comme ressource. On la calcule en rapportant la richesse créée, mesurée par la valeur ajoutée en volume, c'est-à-dire corrigée de la hausse des prix, à la quantité de travail utilisée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Par heure ou par personne",
+        "text": "La quantité de travail peut être comptée de deux façons, précise l'Insee. En heures travaillées, on obtient la productivité horaire apparente du travail. En nombre de personnes en emploi, on obtient la productivité par tête. Les deux ne racontent pas toujours la même histoire : si la durée moyenne du travail baisse, par exemple avec davantage de temps partiel, la production par personne peut stagner alors que la production par heure progresse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi « apparente »",
+        "text": "L'Insee explique que le terme « apparente » rappelle que la productivité dépend de l'ensemble des facteurs de production et de la façon dont ils sont combinés. Un salarié produit davantage par heure s'il dispose de meilleures machines, de logiciels plus performants ou d'une organisation plus efficace, sans travailler plus intensément. Le chiffre attribue au travail une performance qui revient en partie au capital et à la technologie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les derniers chiffres",
+        "text": "Eurostat publie la productivité réelle du travail par heure travaillée pour les pays européens. Dans sa mise à jour du 2 décembre 2026, elle a reculé de 1,5 % en France en 2022, puis progressé de 0,4 % en 2023, de 0 % en 2024 et de 1,5 % en 2025, ces deux dernières valeurs étant provisoires. Dans l'Union européenne à 27, elle a progressé de 0,4 % en 2022, reculé de 0,8 % en 2023, puis progressé de 0,4 % en 2024 et de 1,3 % en 2025. En Allemagne, elle a reculé de 1,2 % en 2023 et de 0,3 % en 2024, avant de progresser de 1,1 % en 2025, selon des données provisoires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce chiffre compte",
+        "text": "À long terme, produire davantage avec la même quantité de travail est ce qui permet d'augmenter les revenus sans travailler plus. C'est pourquoi la productivité est suivie de près par les économistes et les gouvernements. Mais l'indicateur doit être lu avec prudence : il varie avec la conjoncture, il dépend de la mesure des heures travaillées, et les années récentes sont souvent révisées. Une hausse d'une année ne suffit pas à conclure à une tendance."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la productivité",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1452"
+      },
+      {
+        "label": "Insee, définition de la productivité apparente du travail",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1977"
+      },
+      {
+        "label": "Eurostat, productivité du travail et coûts salariaux unitaires, données annuelles (nama_10_lp_ulc)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment l'Insee définit-il la productivité ?",
+        "answer": "Comme le rapport, en volume, entre une production et les ressources mises en œuvre pour l'obtenir."
+      },
+      {
+        "question": "Quelle différence entre productivité horaire et productivité par tête ?",
+        "answer": "La productivité horaire rapporte la valeur ajoutée en volume aux heures travaillées ; la productivité par tête la rapporte au nombre de personnes en emploi."
+      },
+      {
+        "question": "Pourquoi parle-t-on de productivité « apparente » du travail ?",
+        "answer": "Parce qu'elle dépend de l'ensemble des facteurs de production, comme les machines ou l'organisation, et de leur combinaison, pas du seul travail."
+      },
+      {
+        "question": "De combien a progressé la productivité horaire réelle en France en 2025 selon Eurostat ?",
+        "answer": "De 1,5 %, selon une donnée provisoire d'Eurostat, après 0 % en 2024."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qu-un-etf-un-fonds-qui-suit-un-indice-et-s-echange-en-bourse",
+    "title": "Qu'est-ce qu'un ETF ? Un fonds qui suit un indice et s'échange en Bourse",
+    "summary": "Un ETF, ou tracker, est un fonds coté en Bourse qui cherche le plus souvent à reproduire l'évolution d'un indice. Il s'achète et se vend toute la journée, avec des frais souvent faibles, mais il n'est ni garanti ni sans risque. Explication à partir des pages pédagogiques de l'Autorité des marchés financiers et du gendarme boursier américain, la SEC.",
+    "topic": "finance",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Autorité des marchés financiers (AMF), un ETF, ou tracker, est un placement qui cherche à suivre le plus fidèlement possible l'évolution d'un indice boursier ; il est coté en continu et s'échange tout au long de la journée.",
+      "La réplication peut être physique, l'ETF détenant les actions ou obligations de l'indice, ou synthétique, l'ETF passant un contrat d'échange, ou swap, avec un établissement financier, généralement une banque.",
+      "Ses frais sont souvent inférieurs à 0,5 % par an selon l'AMF, mais l'investisseur peut perdre tout ou partie de son capital : comme les fonds communs, les ETF ne sont pas garantis, rappelle la SEC."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un fonds qui suit un indice",
+        "text": "L'AMF définit l'ETF, ou tracker, comme un placement cherchant à suivre l'évolution d'un indice boursier, le plus fidèlement possible. Comme tout fonds, il réunit l'argent de nombreux investisseurs : la SEC, le régulateur boursier américain, explique qu'un ETF achète avec cet argent des actions, des obligations ou d'autres actifs, et que chaque part représente une fraction de ce portefeuille. Beaucoup d'ETF sont des fonds indiciels, à l'approche passive : ils visent à obtenir à peu près le même rendement qu'un indice donné, avant frais. La SEC signale qu'il existe aussi des ETF à gestion active, qui ne reposent pas sur un indice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Coté comme une action",
+        "text": "La particularité de l'ETF est sa cotation. L'AMF souligne qu'il est coté en continu et peut être acheté ou vendu tout au long de la journée. La SEC précise que les parts s'échangent sur les marchés boursiers au prix du marché, à tout moment pendant les heures d'ouverture, et que ce prix peut s'écarter de la valeur liquidative du fonds, avec une prime ou une décote."
+      },
+      {
+        "kind": "fait",
+        "heading": "Réplication physique ou synthétique",
+        "text": "Pour suivre son indice, un ETF peut procéder de deux façons, explique l'AMF. Avec la réplication physique, il investit directement dans les actions ou les obligations qui composent l'indice. Avec la réplication synthétique, il ne détient pas directement ces titres : il conclut un contrat d'échange, appelé swap, avec un établissement financier, généralement une banque."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des frais faibles, des risques réels",
+        "text": "Selon l'AMF, les frais de gestion d'un ETF sont souvent inférieurs à 0,5 % par an ; ils sont déduits de sa performance, et s'y ajoutent des frais de courtage et des droits de garde. La SEC observe que de petites différences de coûts peuvent peser nettement sur le rendement à long terme. Les risques restent ceux du marché : si l'indice baisse, l'ETF baisse aussi, et l'investisseur peut perdre tout ou partie du capital investi. L'AMF cite aussi le risque de change pour les ETF exposés à une devise étrangère, l'écart de suivi entre l'ETF et son indice, et des coûts élevés pour certains ETF « exotiques » dont les titres sont peu liquides. La SEC rappelle que les ETF ne sont garantis ni assurés par aucune agence publique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Simple ne veut pas dire sans risque",
+        "text": "L'ETF a rendu accessible, pour un coût modeste, l'achat d'un large panier de titres en une seule opération. C'est ce qui explique son succès auprès des épargnants. Mais suivre un indice, c'est en épouser les baisses autant que les hausses, et la facilité de négociation peut pousser à acheter et vendre trop souvent. Avant d'investir, l'essentiel est de savoir quel indice l'ETF suit, comment il le réplique et ce qu'il coûte au total."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, Trackers (ETF)",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf"
+      },
+      {
+        "label": "SEC, Investor.gov, Exchange-Traded Funds (ETFs)",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un ETF, ou tracker ?",
+        "answer": "Un fonds coté en Bourse qui cherche à suivre le plus fidèlement possible l'évolution d'un indice boursier."
+      },
+      {
+        "question": "Qu'est-ce que la réplication synthétique d'un ETF ?",
+        "answer": "L'ETF ne détient pas les titres de l'indice : il passe un contrat d'échange, ou swap, avec un établissement financier, généralement une banque."
+      },
+      {
+        "question": "Quand peut-on acheter ou vendre un ETF ?",
+        "answer": "Tout au long de la journée de Bourse, car il est coté en continu, au prix du marché."
+      },
+      {
+        "question": "Un ETF protège-t-il le capital investi ?",
+        "answer": "Non : si l'indice baisse, l'ETF baisse aussi, et l'investisseur peut perdre tout ou partie de son capital ; il n'est pas garanti."
+      }
+    ]
+  },
+  {
+    "slug": "taux-d-utilisation-des-capacites-l-indicateur-qui-dit-si-les-usines-tournent-a",
+    "title": "Taux d'utilisation des capacités : l'indicateur qui dit si les usines tournent à plein",
+    "summary": "Chaque trimestre, des milliers d'industriels européens indiquent à quel pourcentage de leur pleine capacité tourne leur usine. Ce taux d'utilisation des capacités renseigne sur les tensions de production, l'investissement et l'inflation. Explication à partir des enquêtes harmonisées de la Commission européenne, des données d'Eurostat (quatrième trimestre 2026, données non désaisonnalisées) et de l'enquête trimestrielle de l'Insee d'octobre 2026.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux d'utilisation des capacités répond à une question posée chaque trimestre aux industriels dans les enquêtes harmonisées de la Commission européenne : à quel pourcentage de sa pleine capacité l'entreprise fonctionne-t-elle actuellement ?",
+      "Selon Eurostat, il atteignait 78,3 % dans l'Union européenne au quatrième trimestre 2026, contre 82,1 % en France et 78,8 % en Allemagne.",
+      "Un taux élevé signale des usines proches de leurs limites : en octobre 2026, 42 % des industriels interrogés par l'Insee estimaient ne pas pouvoir produire davantage avec leurs moyens actuels s'ils recevaient plus de commandes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une question simple posée aux chefs d'entreprise",
+        "text": "Le taux d'utilisation des capacités ne se mesure pas avec des compteurs installés dans les usines : il est déclaré par les entreprises elles-mêmes. Dans le guide de ses enquêtes de conjoncture, la Commission européenne reproduit la question posée en janvier, avril, juillet et octobre aux industriels : à quelle capacité votre entreprise fonctionne-t-elle actuellement, en pourcentage de sa pleine capacité ? Le chef d'entreprise répond par un chiffre. Ces enquêtes, conduites dans chaque pays par des instituts partenaires pour le compte de la direction générale des affaires économiques et financières de la Commission, interrogent selon Eurostat environ 134 000 entreprises et 32 000 consommateurs chaque mois dans l'Union. En France, c'est l'Insee qui mène l'enquête de conjoncture dans l'industrie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment on obtient un chiffre européen",
+        "text": "Les réponses nationales sont ensuite agrégées. D'après le guide de la Commission, le résultat européen est une moyenne pondérée des résultats des pays, chaque État membre pesant selon sa part dans la valeur ajoutée brute de l'industrie hors construction, lissée sur deux ans. Eurostat publie ces séries trimestrielles : au quatrième trimestre 2026, le taux d'utilisation des capacités dans l'industrie manufacturière s'établissait à 78,3 % pour l'Union européenne, 82,1 % pour la France et 78,8 % pour l'Allemagne. Ces données ne sont ni désaisonnalisées ni corrigées des effets de calendrier. L'Insee, qui publie sa propre mesure, indiquait en octobre 2026 un taux stable à 82 %, un point sous sa moyenne de long terme de 83 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi on ne vise pas 100 %",
+        "text": "Une usine ne fonctionne presque jamais à 100 % de sa capacité théorique : il faut des arrêts pour la maintenance, des changements de série et une marge pour absorber les commandes imprévues. C'est pourquoi l'indicateur se lit surtout par rapport à sa moyenne historique. Au-dessus, les équipements sont sollicités et les entreprises peuvent buter sur des goulots de production : selon l'Insee, en octobre 2026, 42 % des industriels estimaient ne pas pouvoir accroître leur production avec leurs moyens actuels s'ils recevaient davantage de commandes, contre une moyenne de long terme de 25 %. Le même mois, les chefs d'entreprise ont revu à la hausse leur jugement sur l'évolution de leurs investissements pour 2026."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que l'indicateur peut annoncer, et ses limites",
+        "text": "Les économistes suivent ce taux parce qu'une capacité saturée pousse en général à investir dans de nouvelles machines, et qu'une demande qui dépasse durablement l'offre peut se traduire par des hausses de prix. À l'inverse, un taux bas suggère des capacités inemployées. Mais il faut le lire avec prudence : c'est une estimation déclarative, chaque entreprise juge elle-même ce qu'est sa pleine capacité, et la moyenne masque de grands écarts entre secteurs. D'autres questions des mêmes enquêtes aident à interpréter le chiffre, par exemple celle sur les facteurs qui limitent la production : demande insuffisante, manque de main-d'œuvre, pénurie de matériel ou contraintes financières."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, niveau actuel d'utilisation des capacités dans l'industrie manufacturière (teibs070)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/teibs070/default/table"
+      },
+      {
+        "label": "Commission européenne, guide des enquêtes de conjoncture harmonisées",
+        "url": "https://economy-finance.ec.europa.eu/system/files/2023-02/bcs_user_guide.pdf"
+      },
+      {
+        "label": "Eurostat, métadonnées des enquêtes auprès des entreprises et des consommateurs",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/ei_bcs_esms.htm"
+      },
+      {
+        "label": "Insee, enquête trimestrielle de conjoncture dans l'industrie, octobre 2026",
+        "url": "https://www.insee.fr/en/statistiques/9099353"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "utilisation-capacites-ue",
+        "kind": "stat",
+        "headline": "Les usines de l'UE tournaient à 78,3 % de leur pleine capacité au quatrième trimestre 2026",
+        "source": {
+          "label": "Eurostat, teibs070",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/teibs070/default/table"
+        },
+        "asOf": "2026-10-01",
+        "note": "Données non désaisonnalisées.",
+        "imageQuery": "factory assembly line",
+        "measure": {
+          "value": 78.3,
+          "unit": "%",
+          "label": "Taux d'utilisation des capacités",
+          "scope": "Union européenne à 27, industrie manufacturière",
+          "period": "4e trimestre 2026",
+          "denominator": "pleine capacité de production déclarée par les entreprises",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "utilisation-capacites-pays",
+        "kind": "comparaison",
+        "headline": "La France au-dessus de l'Allemagne et de la moyenne européenne au quatrième trimestre 2026",
+        "source": {
+          "label": "Eurostat, teibs070",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/teibs070/default/table"
+        },
+        "asOf": "2026-10-01",
+        "imageQuery": "industrial machine workshop",
+        "items": [
+          {
+            "value": 82.1,
+            "unit": "%",
+            "label": "France",
+            "scope": "industrie manufacturière",
+            "period": "4e trimestre 2026",
+            "denominator": "pleine capacité de production déclarée",
+            "decimals": 1
+          },
+          {
+            "value": 78.8,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "industrie manufacturière",
+            "period": "4e trimestre 2026",
+            "denominator": "pleine capacité de production déclarée",
+            "decimals": 1
+          },
+          {
+            "value": 78.3,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "industrie manufacturière",
+            "period": "4e trimestre 2026",
+            "denominator": "pleine capacité de production déclarée",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "goulots-production-france",
+        "kind": "stat",
+        "headline": "42 % des industriels français ne pourraient pas produire plus avec leurs moyens actuels",
+        "source": {
+          "label": "Insee, enquête trimestrielle de conjoncture dans l'industrie, octobre 2026",
+          "url": "https://www.insee.fr/en/statistiques/9099353"
+        },
+        "asOf": "2026-10-22",
+        "imageQuery": "warehouse loading dock",
+        "measure": {
+          "value": 42,
+          "unit": "%",
+          "label": "Entreprises déclarant des goulots de production",
+          "scope": "France, industrie",
+          "period": "octobre 2026",
+          "denominator": "entreprises industrielles interrogées"
+        },
+        "context": "Moyenne de long terme : 25 %."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment mesure-t-on le taux d'utilisation des capacités dans l'industrie ?",
+        "answer": "Par une enquête : chaque trimestre, les industriels indiquent à quel pourcentage de leur pleine capacité leur entreprise fonctionne actuellement."
+      },
+      {
+        "question": "Quel était le taux d'utilisation des capacités dans l'industrie manufacturière de l'UE au quatrième trimestre 2026 ?",
+        "answer": "78,3 % selon Eurostat, contre 82,1 % en France et 78,8 % en Allemagne."
+      },
+      {
+        "question": "Que sont les goulots de production dans l'enquête de l'Insee ?",
+        "answer": "La part des industriels qui estiment ne pas pouvoir produire davantage avec leurs moyens actuels s'ils recevaient plus de commandes : 42 % en octobre 2026, pour une moyenne de long terme de 25 %."
+      },
+      {
+        "question": "Pourquoi lit-on le taux d'utilisation des capacités par rapport à sa moyenne historique ?",
+        "answer": "Parce qu'une usine ne tourne presque jamais à 100 % : maintenance, changements de série et marge pour les commandes imprévues l'en empêchent."
+      }
+    ]
+  },
+  {
+    "slug": "reglement-europeen-sur-les-matieres-premieres-critiques-quatre-seuils-pour-2030",
+    "title": "Règlement européen sur les matières premières critiques : quatre seuils pour 2030",
+    "summary": "Adopté le 11 avril 2024 et entré en vigueur en mai 2024, le règlement européen sur les matières premières critiques fixe à l'Union des repères chiffrés pour 2030 : extraire, transformer et recycler davantage sur son sol, et ne dépendre d'aucun pays tiers pour plus de 65 % d'une matière stratégique. Explication à partir du texte publié au Journal officiel de l'UE, de la page de la Commission européenne et de la fiche de l'Agence internationale de l'énergie.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le règlement (UE) 2024/1252 vise à ce qu'en 2030 l'Union extraie au moins 10 %, transforme au moins 40 % et recycle au moins 25 % de sa consommation annuelle de matières premières stratégiques.",
+      "Il prévoit aussi qu'en 2030 l'Union ne dépende pas d'un seul pays tiers pour plus de 65 % de son approvisionnement en une matière stratégique, à n'importe quelle étape de transformation.",
+      "Selon la Commission, la liste compte 34 matières premières critiques, dont 17 stratégiques ; les projets dits stratégiques bénéficient de délais d'autorisation plafonnés à 27 mois avec extraction et 15 mois sinon."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un texte né de la dépendance",
+        "text": "Le gallium utilisé en Europe vient à 77 % de Chine, le magnésium à 97 %, les borates à 98 % de Turquie et le lithium à 79 % du Chili, selon la Commission européenne. Pour réduire ce risque, le Parlement européen et le Conseil ont adopté le 11 avril 2024 le règlement (UE) 2024/1252, entré en vigueur en mai 2024. Son considérant le dit sans détour : pour certaines matières premières, l'Union dépend presque entièrement d'un seul pays, ce qui crée un risque élevé de ruptures d'approvisionnement. Le texte distingue deux listes, revues au moins tous les trois ans selon la Commission : 34 matières premières critiques, importantes pour l'économie et exposées à un risque de pénurie, dont 17 jugées stratégiques, car indispensables aux technologies de la transition énergétique, du numérique, de la défense ou de l'aérospatial."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre repères pour 2030",
+        "text": "Le règlement fixe à l'horizon 2030 des repères pour les matières stratégiques. D'abord, l'extraction : l'Union doit pouvoir extraire de quoi produire au moins 10 % de sa consommation, un objectif que le texte reconnaît dépendant de ses ressources géologiques. Ensuite, la transformation : produire au moins 40 % de sa consommation annuelle, afin d'éviter les goulots d'étranglement aux étapes intermédiaires. Puis le recyclage : couvrir au moins 25 % de la consommation annuelle avec des matières premières secondaires. Enfin, la diversification : l'Union ne doit pas dépendre d'un seul pays tiers pour plus de 65 % de son approvisionnement en une matière stratégique, brute ou à n'importe quelle étape de transformation, avec une attention particulière aux pays liés à l'UE par un partenariat stratégique ou un accord de libre-échange."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des projets accélérés et une surveillance",
+        "text": "Pour atteindre ces repères, des entreprises peuvent demander à la Commission la reconnaissance de leur projet comme projet stratégique. Les États membres doivent alors garantir des procédures d'autorisation plus courtes : 27 mois au plus pour un projet comprenant de l'extraction, 15 mois pour un projet limité à la transformation ou au recyclage, hors préparation de l'étude d'impact environnemental par le porteur de projet. Selon la Commission, 46 nouveaux projets stratégiques ont été sélectionnés en octobre 2026, et l'Union a conclu des partenariats stratégiques avec 16 pays. Le règlement prévoit aussi des tests de résistance des chaînes d'approvisionnement et une collecte d'informations sur les stocks stratégiques des États membres."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des repères, pas des quotas",
+        "text": "Ces pourcentages ne sont ni des quotas ni des interdictions d'importer : ce sont des repères à l'échelle de l'Union, que la Commission doit suivre avec l'aide d'un comité européen. Le texte prévoit que, si les progrès sont globalement insuffisants, la Commission évalue la faisabilité et la proportionnalité de mesures supplémentaires, mais qu'un retard sur une seule matière ou un petit groupe de matières ne devrait pas, en principe, déclencher d'efforts européens supplémentaires. Leur atteinte dépendra donc de l'ouverture de mines, d'usines de raffinage et de filières de recyclage, des projets qui prennent souvent des années."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Règlement (UE) 2024/1252 du 11 avril 2024, EUR-Lex",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj/eng"
+      },
+      {
+        "label": "Commission européenne, matières premières critiques",
+        "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en"
+      },
+      {
+        "label": "Agence internationale de l'énergie, fiche sur le règlement européen sur les matières premières critiques",
+        "url": "https://www.iea.org/policies/17662-european-critical-raw-materials-act"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "reperes-chaine-valeur-2030",
+        "kind": "comparaison",
+        "headline": "Extraire, transformer, recycler : les trois repères européens pour 2030",
+        "source": {
+          "label": "Règlement (UE) 2024/1252, EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj/eng"
+        },
+        "asOf": "2024-04-11",
+        "imageQuery": "open pit mine",
+        "items": [
+          {
+            "value": 10,
+            "unit": "%",
+            "label": "Extraction",
+            "scope": "Union européenne, matières premières stratégiques",
+            "period": "objectif 2030",
+            "denominator": "consommation annuelle de l'UE de matières premières stratégiques"
+          },
+          {
+            "value": 40,
+            "unit": "%",
+            "label": "Transformation",
+            "scope": "Union européenne, matières premières stratégiques",
+            "period": "objectif 2030",
+            "denominator": "consommation annuelle de l'UE de matières premières stratégiques"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Recyclage",
+            "scope": "Union européenne, matières premières stratégiques",
+            "period": "objectif 2030",
+            "denominator": "consommation annuelle de l'UE de matières premières stratégiques"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "plafond-dependance-65",
+        "kind": "stat",
+        "headline": "Pas plus de 65 % d'une matière stratégique venant d'un seul pays tiers en 2030",
+        "source": {
+          "label": "Règlement (UE) 2024/1252, EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj/eng"
+        },
+        "asOf": "2024-04-11",
+        "imageQuery": "cargo ship container port",
+        "measure": {
+          "value": 65,
+          "unit": "%",
+          "label": "Part maximale d'un seul pays tiers",
+          "scope": "Union européenne, chaque matière première stratégique",
+          "period": "objectif 2030",
+          "denominator": "approvisionnement de l'UE en la matière stratégique concernée"
+        }
+      },
+      {
+        "id": "dependances-actuelles",
+        "kind": "comparaison",
+        "headline": "Gallium, magnésium, borates, lithium : des approvisionnements très concentrés",
+        "source": {
+          "label": "Commission européenne, matières premières critiques",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en"
+        },
+        "asOf": "2026-11-08",
+        "imageQuery": "magnesium metal ingots",
+        "items": [
+          {
+            "value": 77,
+            "unit": "%",
+            "label": "Gallium venant de Chine",
+            "scope": "Union européenne",
+            "period": "selon la Commission",
+            "denominator": "approvisionnement de l'UE en gallium"
+          },
+          {
+            "value": 97,
+            "unit": "%",
+            "label": "Magnésium venant de Chine",
+            "scope": "Union européenne",
+            "period": "selon la Commission",
+            "denominator": "approvisionnement de l'UE en magnésium"
+          },
+          {
+            "value": 98,
+            "unit": "%",
+            "label": "Borates venant de Turquie",
+            "scope": "Union européenne",
+            "period": "selon la Commission",
+            "denominator": "approvisionnement de l'UE en borates"
+          },
+          {
+            "value": 79,
+            "unit": "%",
+            "label": "Lithium venant du Chili",
+            "scope": "Union européenne",
+            "period": "selon la Commission",
+            "denominator": "approvisionnement de l'UE en lithium"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels sont les repères d'extraction, de transformation et de recyclage fixés par l'UE pour 2030 ?",
+        "answer": "Extraire au moins 10 %, transformer au moins 40 % et recycler au moins 25 % de la consommation annuelle de matières premières stratégiques de l'Union."
+      },
+      {
+        "question": "Quel plafond de dépendance envers un seul pays tiers le règlement européen fixe-t-il pour 2030 ?",
+        "answer": "L'Union ne doit pas dépendre d'un seul pays tiers pour plus de 65 % de son approvisionnement en une matière stratégique, à n'importe quelle étape de transformation."
+      },
+      {
+        "question": "Combien de matières premières critiques et stratégiques compte la liste européenne ?",
+        "answer": "34 matières premières critiques, dont 17 sont aussi jugées stratégiques."
+      },
+      {
+        "question": "Quel délai maximal d'autorisation le règlement prévoit-il pour un projet stratégique ?",
+        "answer": "27 mois pour un projet comprenant de l'extraction, 15 mois pour un projet limité à la transformation ou au recyclage."
+      }
+    ]
+  },
+  {
+    "slug": "step-comment-deux-lacs-et-des-pompes-stockent-l-electricite-a-grande-echelle",
+    "title": "STEP : comment deux lacs et des pompes stockent l'électricité à grande échelle",
+    "summary": "Une station de transfert d'énergie par pompage, ou STEP, remonte de l'eau vers un bassin haut quand l'électricité est abondante, puis la turbine quand la demande grimpe. C'est aujourd'hui le principal moyen de stocker l'électricité en grande quantité. Explication à partir des données d'EDF, du département américain de l'Énergie et de l'Agence américaine d'information sur l'énergie, dont le rendement cité porte sur l'année 2019.",
+    "topic": "energie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une STEP fonctionne avec deux retenues d'eau à des altitudes différentes : l'eau descend dans des turbines pour produire de l'électricité, puis elle est pompée vers le haut quand il y a un surplus d'électricité.",
+      "La France compte 6 STEP pour une puissance installée d'environ 5 GW selon EDF ; la plus puissante, Grand'Maison en Isère, atteint 1 800 MW et sa pleine puissance en trois minutes environ.",
+      "Le stockage n'est pas gratuit : aux États-Unis, les STEP ont restitué en moyenne 79 % de l'électricité consommée pour pomper en 2019, selon l'Agence américaine d'information sur l'énergie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux bassins et une machine réversible",
+        "text": "Le principe tient en une phrase : une STEP fonctionne sur une double retenue d'eau, explique EDF. Quand la consommation est forte, l'eau du bassin supérieur descend dans des conduites et fait tourner des turbines, puis elle est recueillie dans le bassin inférieur. Quand il y a un surplus d'électricité sur le réseau, le mouvement s'inverse : la machine pompe l'eau du bassin inférieur vers le bassin supérieur. Le département américain de l'Énergie décrit le même cycle : les turbines sont inversées pour remonter l'eau lorsque la demande baisse, afin de pouvoir la réutiliser. La puissance d'une STEP dépend de la hauteur de chute entre les deux bassins et du débit d'eau. Le bassin supérieur joue ainsi le rôle d'une réserve d'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six installations en France",
+        "text": "Selon EDF, la France compte 6 STEP, pour une puissance installée globale d'environ 5 GW. La plus importante, Grand'Maison, en Isère, est présentée par l'entreprise comme la première centrale d'Europe avec 1 800 MW de puissance installée. Ces installations démarrent vite : Grand'Maison atteint sa pleine puissance en environ trois minutes, et celle de Montézic en moins de deux minutes, selon EDF. Aux États-Unis, le département de l'Énergie recense environ 22 GW de capacité de production et 550 GWh de capacité de stockage dans les STEP, réparties dans toutes les régions du pays."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une batterie qui perd un peu d'énergie",
+        "text": "Remonter l'eau consomme plus d'électricité que sa descente n'en restitue ensuite. L'Agence américaine d'information sur l'énergie mesure ce rendement aller-retour, c'est-à-dire la part de l'électricité stockée qui est ensuite récupérée : 79 % en moyenne pour les STEP américaines en 2019, contre 82 % pour les batteries raccordées au réseau. L'intérêt économique vient donc du décalage dans le temps : pomper quand l'électricité est abondante, produire quand elle manque. Pour EDF, les STEP contribuent à l'équilibre entre production et consommation à toute heure et sont jugées indispensables pour intégrer les énergies renouvelables, dont la production varie avec le vent et le soleil."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des contraintes de géographie",
+        "text": "Une STEP n'est possible que là où le relief permet d'aménager deux bassins séparés par un dénivelé important, avec de l'eau disponible, ce qui limite le nombre de sites. Les batteries raccordées au réseau affichent un rendement proche, mais les STEP sont des ouvrages d'une tout autre échelle, comme le montrent les 550 GWh de stockage recensés aux États-Unis par le département de l'Énergie. Les deux techniques peuvent donc apparaître plus complémentaires que concurrentes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDF, les stations de transfert d'énergie par pompage",
+        "url": "https://www.edf.fr/groupe-edf/comprendre/production/hydraulique/stations-de-transfert-d-energie-par-pompage"
+      },
+      {
+        "label": "Département américain de l'Énergie, fonctionnement des STEP",
+        "url": "https://www.energy.gov/eere/water/how-pumped-storage-hydropower-works"
+      },
+      {
+        "label": "Agence américaine d'information sur l'énergie (EIA), rendement des batteries et des STEP, 12 février 2021",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment une STEP stocke-t-elle de l'électricité ?",
+        "answer": "Elle pompe de l'eau d'un bassin bas vers un bassin haut quand l'électricité est en surplus, puis la fait redescendre dans des turbines quand la consommation est forte."
+      },
+      {
+        "question": "Combien de STEP compte la France, et pour quelle puissance ?",
+        "answer": "6 STEP, pour une puissance installée globale d'environ 5 GW selon EDF."
+      },
+      {
+        "question": "Quelle est la plus puissante STEP de France ?",
+        "answer": "Grand'Maison, en Isère, avec 1 800 MW de puissance installée ; elle atteint sa pleine puissance en environ trois minutes."
+      },
+      {
+        "question": "Qu'est-ce que le rendement aller-retour d'une STEP ?",
+        "answer": "La part de l'électricité utilisée pour pomper qui est ensuite récupérée : 79 % en moyenne pour les STEP américaines en 2019."
+      }
+    ]
+  },
+  {
+    "slug": "dechets-electroniques-pourquoi-moins-d-un-quart-sont-recycles-dans-le-monde",
+    "title": "Déchets électroniques : pourquoi moins d'un quart sont recyclés dans le monde",
+    "summary": "Tout objet jeté muni d'une prise ou d'une pile est un déchet électronique. Le monde en a produit un record de 62 millions de tonnes en 2022, dont 22,3 % seulement ont été collectés et recyclés de façon documentée. Explication à partir du rapport mondial 2024 de l'Union internationale des télécommunications et de l'Unitar, qui porte sur l'année 2022, et de la Commission européenne.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le rapport mondial de l'UIT et de l'Unitar définit un déchet électronique comme tout produit jeté muni d'une prise ou d'une batterie ; 62 millions de tonnes ont été produites en 2022.",
+      "Seuls 22,3 % de ces déchets ont été collectés et recyclés de façon documentée en 2022 ; leur production augmente cinq fois plus vite que ce recyclage et pourrait atteindre 82 millions de tonnes en 2030.",
+      "Ces déchets mêlent substances dangereuses et ressources précieuses : ils contenaient pour 91 milliards de dollars de métaux en 2022, mais le recyclage ne couvre qu'environ 1 % de la demande de terres rares."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Tout ce qui a une prise ou une pile",
+        "text": "Téléphone, bouilloire, jouet à piles, écran, réfrigérateur : le rapport mondial sur les déchets électroniques publié en mars 2024 par l'Union internationale des télécommunications (UIT) et l'Institut des Nations unies pour la formation et la recherche (Unitar) retient une définition très large, celle de tout produit jeté muni d'une prise ou d'une batterie. En 2022, le monde en a produit un record de 62 millions de tonnes. Leur volume a augmenté de 82 % depuis 2010 et progresse d'environ 2,6 millions de tonnes par an. Le rapport prévoit environ 82 millions de tonnes en 2030."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un recyclage qui ne suit pas",
+        "text": "Selon l'UIT et l'Unitar, moins d'un quart de ces déchets, 22,3 %, ont été collectés et recyclés de façon documentée en 2022, et ce taux pourrait tomber à 20 % en 2030, car la production de déchets électroniques augmente cinq fois plus vite que leur recyclage documenté. Les écarts entre régions sont considérables. L'Europe produit 17,6 kg de déchets électroniques par habitant et en documente 7,5 kg collectés et recyclés, soit un taux de 42,8 %, le plus élevé. En Afrique, moins de 1 % est recyclé dans les filières formelles. L'Asie produit environ la moitié du total mondial, 30 millions de tonnes, et relativement peu de pays y ont adopté une législation ou des objectifs de collecte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des métaux précieux et des substances dangereuses",
+        "text": "Ces déchets ne sont pas de simples encombrants. La Commission européenne souligne qu'ils contiennent un mélange complexe de matériaux, dont certains sont dangereux et peuvent nuire à l'environnement et à la santé s'ils sont mal traités, mais aussi des ressources précieuses, dont des matières premières critiques. Le rapport de l'UIT et de l'Unitar chiffre à 91 milliards de dollars la valeur des métaux contenus dans les déchets électroniques de 2022, dont 19 milliards de cuivre, 15 milliards d'or et 16 milliards de fer. Pourtant, le recyclage des déchets électroniques ne couvre qu'environ 1 % de la demande de terres rares."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment les pays organisent la collecte",
+        "text": "Pour améliorer la collecte, les États s'appuient sur des lois spécifiques. Selon l'UIT, 81 pays avaient adopté une législation sur les déchets électroniques en 2023, contre 78 en 2019 ; 67 d'entre eux prévoient une responsabilité élargie du producteur, qui fait contribuer les fabricants à la gestion de leurs produits en fin de vie, et 46 ont fixé des objectifs de taux de collecte. Dans l'Union européenne, une directive impose depuis 2003 la collecte séparée et le traitement approprié de ces déchets, avec des objectifs de collecte, de valorisation et de recyclage ; elle a été refondue en 2012. Le rapport estime qu'atteindre un taux de collecte et de recyclage de 60 % en 2030 apporterait un bénéfice net de plus de 38 milliards de dollars."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UIT, communiqué sur le rapport mondial sur les déchets électroniques 2024, 20 mars 2024",
+        "url": "https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx"
+      },
+      {
+        "label": "Unitar, Global E-waste Monitor 2024",
+        "url": "https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling"
+      },
+      {
+        "label": "Commission européenne, déchets d'équipements électriques et électroniques",
+        "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment le rapport mondial de l'UIT et de l'Unitar définit-il un déchet électronique ?",
+        "answer": "Comme tout produit jeté muni d'une prise ou d'une batterie."
+      },
+      {
+        "question": "Quelle part des déchets électroniques mondiaux a été recyclée de façon documentée en 2022 ?",
+        "answer": "22,3 % des 62 millions de tonnes produites en 2022, soit moins d'un quart."
+      },
+      {
+        "question": "Quelle région affiche le taux de collecte et de recyclage documenté le plus élevé ?",
+        "answer": "L'Europe, avec 42,8 % : 7,5 kg recyclés de façon documentée sur 17,6 kg de déchets électroniques par habitant."
+      },
+      {
+        "question": "Quelle part de la demande de terres rares le recyclage des déchets électroniques couvre-t-il ?",
+        "answer": "Environ 1 % seulement."
+      }
+    ]
+  },
+  {
+    "slug": "eutrophisation-quand-trop-d-azote-et-de-phosphore-asphyxient-rivieres-et-mers",
+    "title": "Eutrophisation : quand trop d'azote et de phosphore asphyxient rivières et mers",
+    "summary": "Engrais, effluents d'élevage et eaux usées enrichissent les eaux en nutriments. Les algues prolifèrent, puis leur décomposition consomme l'oxygène et peut créer des zones mortes. Explication à partir de l'Agence européenne pour l'environnement, dont les chiffres sur les eaux européennes portent sur 2016-2019, et de l'Agence américaine d'observation océanique et atmosphérique.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'eutrophisation survient quand un milieu aquatique est enrichi en nutriments, surtout azote et phosphore : les algues prolifèrent, puis leur décomposition fait chuter l'oxygène de l'eau.",
+      "Selon l'agence américaine NOAA, une eau est considérée comme hypoxique à partir de 2 milligrammes d'oxygène par litre ou moins ; les zones mortes qui en résultent peuvent tuer poissons, coquillages et plantes aquatiques.",
+      "D'après l'Agence européenne pour l'environnement, 31 % des eaux côtières et 81 % des eaux marines européennes évaluées étaient touchées par l'eutrophisation sur 2016-2019, la mer Baltique étant la plus concernée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un excès d'engrais dans l'eau",
+        "text": "L'eutrophisation désigne l'enrichissement d'un milieu aquatique en nutriments, explique l'Agence américaine d'observation océanique et atmosphérique (NOAA) : les plantes et les algues y poussent alors de façon excessive. Les deux nutriments en cause sont l'azote et le phosphore, indispensables à la vie mais nuisibles en excès. Selon la NOAA, la pollution par les nutriments provient du ruissellement agricole, de la combustion des combustibles fossiles et des rejets des stations d'épuration. En Europe, l'Agence européenne pour l'environnement (AEE) attribue le principal déséquilibre des cycles de l'azote et du phosphore à la pollution diffuse d'origine agricole : seulement 60 % environ de l'azote épandu sur les terres agricoles est absorbé par les cultures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des algues aux zones mortes",
+        "text": "L'enchaînement est connu. Les nutriments en excès provoquent des proliférations d'algues ; quand ces algues meurent et se décomposent, elles consomment l'oxygène de l'eau. La NOAA parle d'hypoxie lorsque l'eau du fond contient 2 milligrammes d'oxygène par litre ou moins. Les zones les plus touchées deviennent des zones mortes, des régions où la vie ne peut plus se maintenir, avec des mortalités de poissons, de coquillages, de coraux et de plantes aquatiques. Un phénomène naturel peut aggraver la situation : la stratification, quand l'eau douce moins dense d'un estuaire reste au-dessus de l'eau de mer plus lourde et limite l'arrivée d'oxygène vers le fond. La plus grande zone morte des États-Unis se forme dans le nord du golfe du Mexique : elle couvrait 4 402 miles carrés de fond marin en 2025, mais seulement 1 332 en 2026, la deuxième plus petite superficie mesurée en quarante ans, selon la NOAA."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Europe largement concernée",
+        "text": "Selon l'AEE, sur la période 2016-2019, 31 % des eaux côtières et 81 % des eaux marines européennes étaient touchées par l'eutrophisation, et près de 36 % des stations de surveillance des rivières montraient des signes d'eutrophisation. La mer Baltique présente la plus forte proportion de zones à problème, même si les données manquent souvent pour d'autres mers. L'agriculture, notamment le fumier et les déjections animales, est aussi responsable de 94 % des émissions d'ammoniac de l'Union."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les leviers pour inverser la tendance",
+        "text": "Pour la NOAA, la protection des eaux passe par de bonnes pratiques agricoles et une meilleure gestion des déchets, y compris l'amélioration du traitement des eaux usées. Dans l'Union, la directive nitrates vise à protéger la qualité de l'eau contre la pollution agricole par les nitrates, mais l'AEE juge sa mise en œuvre et son application encore insuffisantes. Les objectifs européens prévoient de réduire de 50 % les pertes de nutriments et de 20 % l'utilisation d'engrais. La difficulté tient au caractère diffus de cette pollution : elle provient de milliers de parcelles plutôt que de quelques tuyaux d'usine, ce qui la rend plus difficile à contrôler."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA, qu'est-ce que l'eutrophisation ?",
+        "url": "https://oceanservice.noaa.gov/facts/eutrophication.html"
+      },
+      {
+        "label": "NOAA, hypoxie",
+        "url": "https://oceanservice.noaa.gov/hazards/hypoxia/"
+      },
+      {
+        "label": "Agence européenne pour l'environnement, pollution par les nutriments",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/zero-pollution/cross-cutting-stories/cross-cutting-story-4-nutrients"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'eutrophisation ?",
+        "answer": "L'enrichissement d'un milieu aquatique en nutriments, surtout azote et phosphore, qui fait proliférer les algues puis chuter l'oxygène de l'eau quand elles se décomposent."
+      },
+      {
+        "question": "À partir de quel seuil d'oxygène une eau est-elle considérée comme hypoxique selon la NOAA ?",
+        "answer": "À 2 milligrammes d'oxygène par litre ou moins, mesurés au fond."
+      },
+      {
+        "question": "Quelle part des eaux côtières et marines européennes était touchée par l'eutrophisation sur 2016-2019 ?",
+        "answer": "31 % des eaux côtières et 81 % des eaux marines, selon l'Agence européenne pour l'environnement."
+      },
+      {
+        "question": "Quelle mer européenne est la plus concernée par l'eutrophisation ?",
+        "answer": "La mer Baltique, qui présente la plus forte proportion de zones à problème."
+      }
+    ]
+  },
+  {
+    "slug": "loi-de-moore-la-prevision-de-1965-qui-a-rythme-soixante-ans-d-electronique",
+    "title": "Loi de Moore : la prévision de 1965 qui a rythmé soixante ans d'électronique",
+    "summary": "En 1965, l'ingénieur Gordon Moore prédit que le nombre de composants sur une puce va doubler chaque année ; il ramène ce rythme à un doublement tous les deux ans en 1975. Cette observation, qui n'est pas une loi physique, est devenue l'objectif de toute l'industrie des semi-conducteurs. Explication à partir du Computer History Museum et d'Intel, l'entreprise cofondée par Moore.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 19 avril 1965, Gordon Moore, directeur de la recherche de Fairchild Semiconductor, publie dans le magazine Electronics un article prévoyant un doublement chaque année du nombre de composants sur un circuit intégré, jusqu'à 65 000 composants par puce en 1975.",
+      "En 1975, Moore, alors chez Intel, révise sa prévision : le doublement interviendrait tous les deux ans. Le nom de « loi de Moore » a été inventé par l'ingénieur Carver Mead.",
+      "Intel rappelle que la loi de Moore n'est pas une loi scientifique mais une projection ; selon le Computer History Museum, elle est devenue une prophétie autoréalisatrice qui a guidé l'industrie des semi-conducteurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un article de 1965",
+        "text": "Le 19 avril 1965, le magazine Electronics publie un article intitulé « Cramming more components onto integrated circuits », que l'on peut traduire par « Entasser davantage de composants sur les circuits intégrés ». Son auteur, Gordon Moore, dirige alors la recherche et développement de Fairchild Semiconductor, rappelle le Computer History Museum. Moore y prolonge une tendance observée sur les premières années des circuits intégrés et prévoit qu'en 1975 une puce pourrait réunir 65 000 composants, soit un doublement tous les douze mois. Il avait déjà développé cette idée dans un document interne en 1964."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une révision en 1975",
+        "text": "Dix ans plus tard, en 1975, lors d'une conférence de l'IEEE, l'organisation internationale des ingénieurs en électronique, Moore, devenu entre-temps l'un des fondateurs d'Intel, revoit son rythme : le doublement interviendrait tous les deux ans plutôt que tous les ans. C'est cette version qu'Intel retient aujourd'hui : le nombre de transistors sur un circuit intégré double tous les deux ans, avec une hausse minimale du coût. L'expression « loi de Moore » n'est pas de lui : elle a été forgée par l'ingénieur Carver Mead, précise le Computer History Museum."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une prophétie autoréalisatrice",
+        "text": "Malgré son nom, la loi de Moore ne décrit pas un phénomène naturel. Intel le dit explicitement : ce n'est pas une loi scientifique, mais une projection. Sa force est ailleurs. Selon le Computer History Museum, la prévision est devenue une prophétie autoréalisatrice et un principe directeur pour l'industrie des semi-conducteurs : pour tenir le rythme annoncé, les ingénieurs ont été poussés à produire des avancées chaque année."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Jusqu'où peut-elle tenir ?",
+        "text": "La question de la fin de la loi de Moore revient régulièrement. Intel affirme que le rythme se poursuit grâce aux technologies d'assemblage avancées et aux nouveaux matériaux, dont un matériau épais de seulement trois atomes, et vise à terme 1 000 milliards de transistors dans un même boîtier. Ces annonces sont celles d'un fabricant directement intéressé à la poursuite de la loi : elles décrivent un objectif industriel, pas une certitude."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum, 1965 : la loi de Moore prédit l'avenir des circuits intégrés",
+        "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+      },
+      {
+        "label": "Intel, la loi de Moore",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que prévoyait Gordon Moore dans son article de 1965 ?",
+        "answer": "Un doublement chaque année du nombre de composants sur un circuit intégré, jusqu'à 65 000 composants par puce en 1975."
+      },
+      {
+        "question": "Quel rythme de doublement Moore a-t-il retenu en 1975 ?",
+        "answer": "Un doublement du nombre de transistors tous les deux ans, au lieu de tous les ans."
+      },
+      {
+        "question": "Qui a inventé l'expression « loi de Moore » ?",
+        "answer": "L'ingénieur Carver Mead."
+      },
+      {
+        "question": "La loi de Moore est-elle une loi physique ?",
+        "answer": "Non : c'est une projection, pas une loi scientifique, devenue une prophétie autoréalisatrice qui a guidé l'industrie des semi-conducteurs."
+      }
+    ]
+  },
+  {
     "slug": "ukraine-europeens-americains-et-ukrainiens-se-disent-prets-a-negocier-avec-la",
     "title": "Ukraine : Européens, Américains et Ukrainiens se disent prêts à négocier avec la Russie",
     "summary": "Le 4 décembre 2026, l'Union européenne, les conseillers à la sécurité nationale de cinq pays européens, l'OTAN et les négociateurs ukrainiens ont tenu une réunion virtuelle avec les envoyés américains Steve Witkoff et Jared Kushner. Leur déclaration commune se dit « pleinement prête » à des pourparlers de paix et demande à la Russie de fixer une date. Aucune date n'est arrêtée pour le prochain cycle de négociations. Article fondé sur la déclaration publiée par la Commission européenne, recoupée par la déclaration franco-britannique du même jour et par The Kyiv Independent.",

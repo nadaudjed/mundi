@@ -1,5 +1,298 @@
 [
   {
+    "slug": "gnl-l-argentine-lance-un-projet-d-exportation-de-12-millions-de-tonnes-par-an",
+    "title": "GNL : l'Argentine lance un projet d'exportation de 12 millions de tonnes par an",
+    "summary": "Le 30 novembre 2026 à Buenos Aires, la compagnie argentine YPF, l'italien Eni et XRG, filiale d'investissement du groupe émirien ADNOC, ont pris la décision finale d'investissement du projet Argentina LNG. Deux usines flottantes de liquéfaction de 6 millions de tonnes par an chacune doivent exporter le gaz du gisement de Vaca Muerta, avec un premier gaz visé en 2030. Le 3 décembre, YPF a annoncé un prêt de 1,7 milliard de dollars présenté comme le plus important jamais accordé à une entreprise argentine. Article fondé sur le communiqué d'Eni, recoupé par la presse spécialisée ; les montants d'investissement sont ceux annoncés par les entreprises.",
+    "topic": "energie",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "YPF détient 36 % du projet Argentina LNG, Eni 32 % et XRG 32 % ; le projet sera mené par deux sociétés dédiées.",
+      "La capacité initiale est de 12 millions de tonnes par an, avec deux unités flottantes de 6 millions de tonnes chacune ; une extension à 18 millions de tonnes est à l'étude.",
+      "Selon Eni, l'investissement dépasse 50 milliards de dollars sur toute la durée de vie du projet, et le premier gaz est visé pour 2030."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une décision signée à Buenos Aires",
+        "text": "Le 30 novembre 2026, lors d'une cérémonie à Buenos Aires en présence du président Javier Milei et des gouverneurs des provinces de Neuquén et de Río Negro, YPF, Eni et XRG ont annoncé la décision finale d'investissement du projet Argentina LNG. Cette étape fait passer le projet en phase d'exécution. YPF, compagnie pétrolière et gazière contrôlée par l'État argentin, détient 36 % du projet, Eni 32 % et XRG, la branche d'investissement international du groupe émirien ADNOC, 32 %. Le projet sera réalisé et exploité par deux sociétés dédiées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du gaz de schiste liquéfié en mer",
+        "text": "Le gaz proviendra de plusieurs blocs du gisement de Vaca Muerta, dans la province de Neuquén, dont Meseta Buena Esperanza, Aguada Villanueva et Las Tacanas. Plus de 520 kilomètres de gazoducs dédiés doivent l'acheminer jusqu'à des installations de traitement sur la côte. Deux unités flottantes de liquéfaction, d'une capacité de 6 millions de tonnes par an chacune, seront installées dans le golfe de San Matías, soit une capacité initiale de 12 millions de tonnes par an. Une extension à 18 millions de tonnes par an est à l'étude. Le premier gaz est visé pour 2030."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un financement de grande taille",
+        "text": "Selon le communiqué d'Eni, l'investissement dépassera 50 milliards de dollars sur toute la durée de vie du projet. Le site Offshore Technology indique qu'environ 29 milliards de dollars doivent être engagés avant la mise en service des deux unités flottantes. Le 3 décembre, YPF a annoncé un prêt de 1,7 milliard de dollars, à échéance 2032, arrangé par Santander avec onze autres banques, destiné à accélérer le développement de Vaca Muerta. YPF le présente comme le plus important prêt jamais accordé à une entreprise argentine. En novembre, le gouvernement argentin avait admis le projet au régime d'incitation aux grands investissements, le RIGI, qui accorde des avantages fiscaux, douaniers et de change."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "Les montants d'investissement et le calendrier sont ceux annoncés par les entreprises ; ils peuvent évoluer pendant la construction, et le premier gaz n'est pas attendu avant 2030. Les communiqués ne précisent pas les acheteurs du gaz argentin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eni — Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG, 30 novembre 2026",
+        "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+      },
+      {
+        "label": "Offshore Technology — Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development, 1er décembre 2026",
+        "url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/"
+      },
+      {
+        "label": "LatinFinance — YPF nails first loan for Argentina LNG, 3 décembre 2026",
+        "url": "https://latinfinance.com/daily-brief/2026/12/03/ypf-nails-first-loan-for-argentina-lng"
+      },
+      {
+        "label": "LNG Prime — YPF, Eni, and XRG take FID on Argentina LNG project",
+        "url": "https://lngprime.com/americas/ypf-eni-and-xrg-take-fid-on-argentina-lng-project/200802/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-30",
+    "dataCards": [
+      {
+        "id": "argentina-lng-actionnaires",
+        "kind": "comparaison",
+        "headline": "YPF reste le premier actionnaire d'Argentina LNG, devant Eni et XRG à parts égales",
+        "source": {
+          "label": "Eni — communiqué du 30 novembre 2026",
+          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "oil company headquarters building",
+        "items": [
+          {
+            "value": 36,
+            "unit": "%",
+            "label": "YPF",
+            "scope": "Projet Argentina LNG",
+            "period": "2026",
+            "denominator": "participation dans le projet"
+          },
+          {
+            "value": 32,
+            "unit": "%",
+            "label": "Eni",
+            "scope": "Projet Argentina LNG",
+            "period": "2026",
+            "denominator": "participation dans le projet"
+          },
+          {
+            "value": 32,
+            "unit": "%",
+            "label": "XRG (ADNOC)",
+            "scope": "Projet Argentina LNG",
+            "period": "2026",
+            "denominator": "participation dans le projet"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "argentina-lng-chaine",
+        "kind": "explication",
+        "headline": "Du gisement de Vaca Muerta aux méthaniers : les étapes prévues",
+        "source": {
+          "label": "Eni — communiqué du 30 novembre 2026",
+          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "gas pipeline construction",
+        "steps": [
+          {
+            "label": "Extraction",
+            "text": "Le gaz est produit dans plusieurs blocs de Vaca Muerta, dans la province de Neuquén.",
+            "nature": "fait"
+          },
+          {
+            "label": "Transport",
+            "text": "Plus de 520 km de gazoducs dédiés l'acheminent vers des installations de traitement sur la côte.",
+            "nature": "fait"
+          },
+          {
+            "label": "Liquéfaction",
+            "text": "Deux unités flottantes de 6 millions de tonnes par an chacune le transforment en gaz naturel liquéfié.",
+            "nature": "fait"
+          },
+          {
+            "label": "Mise en service",
+            "text": "Le premier gaz est visé pour 2030 ; une extension à 18 millions de tonnes par an est à l'étude.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle capacité initiale vise le projet Argentina LNG ?",
+        "answer": "12 millions de tonnes de gaz naturel liquéfié par an, grâce à deux unités flottantes de 6 millions de tonnes chacune."
+      },
+      {
+        "question": "De quel gisement argentin viendra le gaz du projet Argentina LNG ?",
+        "answer": "Du gisement de Vaca Muerta, dans la province de Neuquén, relié à la côte par plus de 520 km de gazoducs dédiés."
+      }
+    ]
+  },
+  {
+    "slug": "garantie-des-depots-ce-qui-est-protege-si-votre-banque-fait-faillite",
+    "title": "Garantie des dépôts : ce qui est protégé si votre banque fait faillite",
+    "summary": "En France, si une banque fait défaut, le Fonds de garantie des dépôts et de résolution rembourse jusqu'à 100 000 euros par client et par établissement, en 7 jours ouvrables. Explication des plafonds, des produits couverts et exclus, et de l'origine européenne du dispositif, à partir de la direction générale du Trésor, du FGDR, de la Commission européenne et de la BCE.",
+    "topic": "finance",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le FGDR indemnise jusqu'à 100 000 euros par client et par établissement, dans un délai de 7 jours ouvrables à partir de l'indisponibilité des dépôts, sauf cas particuliers.",
+      "Les livrets A, LDDS et LEP sont couverts séparément, dans une autre limite de 100 000 euros ; certaines sommes exceptionnelles, comme le produit de la vente d'un logement ou un héritage, bénéficient pendant 3 mois de 500 000 euros supplémentaires ; les titres sont garantis à 70 000 euros.",
+      "Assurance-vie, coffres, crypto-actifs ou monnaie électronique sont exclus ; le dispositif est financé par les banques et découle d'une directive européenne adoptée le 16 avril 2014."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "100 000 euros par client et par banque",
+        "text": "Toute banque agréée en France doit adhérer au Fonds de garantie des dépôts et de résolution (FGDR), rappelle la direction générale du Trésor. Si l'établissement fait défaut, le fonds rembourse les dépôts à hauteur de 100 000 euros par client et par établissement, en 7 jours ouvrables. Selon le FGDR, ce délai court à partir de la date d'indisponibilité des dépôts, sauf cas particuliers ou complexes. Le plafond s'applique par établissement : des dépôts répartis entre plusieurs banques distinctes sont couverts séparément dans chacune."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des plafonds particuliers",
+        "text": "Certaines sommes obéissent à des règles propres, précise le FGDR. Les livrets réglementés, livret A, livret de développement durable et solidaire (LDDS) et livret d'épargne populaire (LEP), sont additionnés entre eux et couverts séparément des autres dépôts, dans la limite de 100 000 euros. Un compte joint est réparti à parts égales entre ses cotitulaires, sauf clause contraire. Les dépôts exceptionnels temporaires font aussi l'objet d'une règle propre : il s'agit de sommes encaissées moins de 3 mois avant la défaillance et issues d'événements précis, comme la vente d'un logement d'habitation, la réparation en capital d'un dommage, le versement en capital d'une retraite, une succession, un legs, une donation, ou une prestation compensatoire ou une indemnité liée à la rupture d'un contrat de travail. Pour ces sommes, la limite est relevée de 500 000 euros supplémentaires pour chaque événement, et la réparation d'un dommage corporel est couverte sans limite de montant. Un gros dépôt récent qui ne relève pas de ces cas reste soumis au plafond ordinaire. Les titres relèvent d'une garantie distincte de 70 000 euros par client et par établissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui n'est pas couvert",
+        "text": "La garantie ne protège pas tout ce qu'un client détient. Le FGDR exclut notamment l'assurance-vie et les plans d'épargne retraite souscrits auprès d'un assureur, l'épargne salariale comme le PEE ou le PERCO, le contenu des coffres, la monnaie électronique, les parts sociales, les bons de caisse et les crypto-actifs. Pour être indemnisé, le client doit disposer d'un compte dans une autre banque ou choisir un règlement par lettre-chèque."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cadre européen financé par les banques",
+        "text": "Le dispositif découle d'une directive européenne adoptée le 16 avril 2014, qui impose à chaque pays de l'Union de créer au moins un système de garantie auquel toutes les banques doivent adhérer, explique la Commission européenne. Ces systèmes sont entièrement financés par les banques, sans argent des contribuables. En France, la garantie du FGDR est financée par les contributions des banques adhérentes, indique la direction générale du Trésor."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une protection contre la panique",
+        "text": "La garantie ne sert pas seulement à indemniser après coup. Selon la Banque centrale européenne, elle est importante pour maintenir la confiance dans le système bancaire et vise à dissuader les déposants de retirer tous en même temps leur épargne en période de tensions. Savoir ses dépôts protégés réduit le risque de panique bancaire, ce mouvement de retraits massifs qui peut faire tomber une banque pourtant solvable. Les systèmes restent organisés pays par pays, même si des normes minimales communes ont été fixées à l'échelle de l'Union."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Direction générale du Trésor, garantie des dépôts et des titres",
+        "url": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/garantie-des-depots-et-des-titres"
+      },
+      {
+        "label": "Fonds de garantie des dépôts et de résolution, plaquette explicative 2025",
+        "url": "https://www.garantiedesdepots.fr/sites/default/files/2026-01/06-FGDR-Plaquette_Explicative-2025_FR_WEB.pdf"
+      },
+      {
+        "label": "Commission européenne, systèmes de garantie des dépôts",
+        "url": "https://finance.ec.europa.eu/banking-and-banking-union/banking-regulation/deposit-guarantee-schemes_en"
+      },
+      {
+        "label": "Banque centrale européenne, qu'est-ce qu'un système de garantie des dépôts ?",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/deposit_guarantee.fr.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel montant le FGDR garantit-il en cas de faillite d'une banque ?",
+        "answer": "Jusqu'à 100 000 euros par client et par établissement, remboursés en 7 jours ouvrables."
+      },
+      {
+        "question": "Comment sont couverts le livret A, le LDDS et le LEP ?",
+        "answer": "Ils sont additionnés entre eux et couverts séparément des autres dépôts, dans une limite distincte de 100 000 euros."
+      },
+      {
+        "question": "Qu'est-ce qu'un dépôt exceptionnel temporaire pour la garantie des dépôts ?",
+        "answer": "Une somme encaissée moins de 3 mois avant la défaillance et issue d'un événement précis, comme la vente d'un logement ou une succession : la limite est relevée de 500 000 euros par événement."
+      },
+      {
+        "question": "Quels placements sont exclus de la garantie des dépôts ?",
+        "answer": "L'assurance-vie souscrite auprès d'un assureur, le contenu des coffres, la monnaie électronique, les parts sociales et les crypto-actifs."
+      },
+      {
+        "question": "Qui finance la garantie des dépôts en France ?",
+        "answer": "Les banques adhérentes au FGDR, par leurs contributions, sans argent des contribuables."
+      }
+    ]
+  },
+  {
+    "slug": "calcin-pourquoi-le-verre-recycle-fait-baisser-la-consommation-d-energie-des",
+    "title": "Calcin : pourquoi le verre recyclé fait baisser la consommation d'énergie des fours",
+    "summary": "Le verre usagé, refondu sous forme de calcin, remplace une partie du sable, des carbonates et du calcaire dans les fours verriers. Il permet d'économiser de l'énergie et d'éviter des émissions de CO2. Explication à partir de la feuille de route de décarbonation de la filière verre (juin 2023), publiée sur le site du ministère de l'Économie, et des chiffres européens de collecte 2024 de la plateforme Close the Glass Loop.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le calcin est le verre recyclé utilisé comme matière première : il remplace une partie du sable, des carbonates de sodium et du calcaire fondus dans des fours à environ 1 300 à 1 500 °C.",
+      "Selon la feuille de route de la filière, 10 % de calcin réduit de 2,5 à 3 % la consommation d'énergie du four, et une tonne de calcin évite plus de 300 kg de CO2 sur le site verrier.",
+      "Le verre d'emballage contient près de 65 % de calcin contre 20 % pour le verre plat, dont moins de 5 % est collecté ; dans l'Union européenne, 82,2 % du verre d'emballage était collecté en 2024."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du sable au calcin",
+        "text": "Le verre courant, dit sodocalcique, est fabriqué par fusion du sable, de carbonates de sodium et de calcaire dans des fours, à une température de l'ordre de 1 300 à 1 500 °C, rappelle la feuille de route de décarbonation de la filière verre publiée en juin 2023. Le calcin y est décrit comme la matière première recyclée du verre. Réintroduit dans le four, il prend la place d'une partie des matières premières vierges."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins d'énergie, moins de CO2",
+        "text": "D'après ce document, 10 % de calcin permet de réduire la consommation d'énergie du four de 2,5 à 3 % et de 10 % les émissions de CO2 dites de procédé. Une tonne de calcin évite plus de 300 kg de CO2 sur le site verrier. Le gain vient de deux sources : le four consomme moins, et l'on recourt moins à des matières carbonatées. Le calcin évite aussi des émissions en amont, liées à la fabrication du carbonate de sodium et à l'extraction des matières premières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bouteilles et vitres, deux mondes",
+        "text": "Le verre d'emballage, ou verre creux, intègre près de 65 % de calcin selon la feuille de route, contre seulement 20 % pour le verre plat utilisé dans les vitrages. La collecte suit le même écart : environ 80 % des emballages en verre sont collectés en France, contre moins de 5 % pour le verre plat. Dans l'Union européenne, la plateforme Close the Glass Loop, qui réunit la chaîne de collecte et de recyclage du verre, indique un taux de collecte pour recyclage des emballages en verre de 82,2 % en 2024. Selon la fédération européenne des recycleurs de verre citée par la plateforme, 85 % du verre d'emballage collecté est effectivement recyclé en boucle fermée."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui limite encore le recyclage",
+        "text": "Pour aller plus loin, la filière estime que l'incorporation de davantage de calcin impose de poursuivre les efforts de démélange, c'est-à-dire le tri des verres, notamment selon leur couleur. Close the Glass Loop vise un taux de collecte de 90 % en 2030. Atteindre cet objectif augmenterait la quantité de calcin disponible, mais le gain réel dépendra de sa qualité et de la capacité des fours à l'absorber."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Feuille de route de décarbonation de la filière verre, juin 2023 (site du ministère de l'Économie)",
+        "url": "https://www.entreprises.gouv.fr/files/files/Priorites-et-actions/Transition-ecologique/feuille-de-route-verre.pdf"
+      },
+      {
+        "label": "Close the Glass Loop, taux de collecte du verre pour recyclage en 2024, 30 juin 2026",
+        "url": "https://closetheglassloop.eu/glass-collection-for-recycling-rate-in-2024/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le calcin ?",
+        "answer": "Le verre recyclé utilisé comme matière première dans les fours verriers, à la place d'une partie du sable, des carbonates et du calcaire."
+      },
+      {
+        "question": "Combien d'énergie économise un four verrier avec 10 % de calcin ?",
+        "answer": "Sa consommation d'énergie baisse de 2,5 à 3 %, selon la feuille de route de la filière verre."
+      },
+      {
+        "question": "Combien de CO2 évite une tonne de calcin sur le site verrier ?",
+        "answer": "Plus de 300 kg de CO2, selon la feuille de route de décarbonation de la filière verre."
+      },
+      {
+        "question": "Pourquoi le verre plat est-il moins recyclé que le verre d'emballage ?",
+        "answer": "Moins de 5 % du verre plat est collecté et il contient 20 % de calcin, contre environ 80 % de collecte et près de 65 % de calcin pour les emballages."
+      }
+    ]
+  },
+  {
     "slug": "franc-cfa-comment-fonctionnent-la-parite-fixe-avec-l-euro-et-la-garantie",
     "title": "Franc CFA : comment fonctionnent la parité fixe avec l'euro et la garantie française",
     "summary": "Quatorze pays d'Afrique de l'Ouest et d'Afrique centrale, ainsi que les Comores, utilisent des monnaies liées à l'euro par une parité fixe, avec une convertibilité garantie par le Trésor français. Explication du mécanisme et de ce qu'a changé, pour l'Afrique de l'Ouest, l'accord signé le 21 décembre 2019, à partir des pages de la direction générale du Trésor, de la Banque de France et du FMI.",

@@ -1,5 +1,1005 @@
 [
   {
+    "slug": "esperance-de-vie-une-photographie-d-une-annee-pas-une-prediction",
+    "title": "Espérance de vie : une photographie d'une année, pas une prédiction",
+    "summary": "L'espérance de vie à la naissance publiée chaque année ne dit pas combien de temps vivront les bébés nés cette année-là : elle résume la mortalité d'une seule année. Explication de la différence entre espérance de vie « du moment » et « par génération », avec les données d'Eurostat pour 2024 (provisoires pour la France, estimées pour l'UE, mises à jour le 26 novembre 2026) et l'étude de l'Insee de novembre 2022.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'espérance de vie à la naissance « du moment » est la durée de vie moyenne d'une génération fictive qui connaîtrait toute sa vie les taux de mortalité par âge d'une seule année, explique l'Insee.",
+      "Selon Eurostat, elle atteignait 83 ans en France et 81,5 ans dans l'Union européenne en 2024, avec 85,8 ans pour les femmes et 80,2 ans pour les hommes en France ; ces chiffres sont provisoires ou estimés.",
+      "L'espérance de vie par génération suit des personnes réellement nées une année donnée : selon l'Insee, les femmes nées en 1970 pourraient vivre 86 ans en moyenne, 10 ans de plus que l'espérance de vie du moment de 1970."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une génération imaginaire",
+        "text": "Chaque année, les instituts statistiques publient l'espérance de vie à la naissance. L'Insee la définit comme la durée de vie moyenne d'une génération fictive soumise tout au long de sa vie aux conditions de mortalité par âge de l'année considérée. Autrement dit, le calcul imagine des enfants qui auraient, à chaque âge, le risque de mourir observé cette année-là chez les personnes de cet âge. Le résultat reflète donc les conditions d'une seule année, y compris ses épidémies ou ses canicules."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les derniers chiffres",
+        "text": "Selon Eurostat, l'espérance de vie à la naissance s'établissait en 2024 à 83 ans en France et à 81,5 ans dans l'Union européenne à 27. En France, elle était de 85,8 ans pour les femmes et de 80,2 ans pour les hommes ; dans l'Union, de 84,1 ans et 78,9 ans. Ces valeurs, mises à jour par Eurostat le 26 novembre 2026, sont marquées comme provisoires pour la France et estimées pour l'Union. Un an plus tôt, en 2023, elles étaient de 82,9 ans en France et de 81,2 ans dans l'Union."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'autre mesure : suivre une vraie génération",
+        "text": "L'espérance de vie par génération suit au contraire des personnes réellement nées la même année, dans les conditions de mortalité qu'elles ont effectivement connues, complétées par des projections pour les âges qu'elles n'ont pas encore atteints. Dans une étude publiée en novembre 2022, l'Insee estime ainsi que les femmes nées en 1970 pourraient vivre 86 ans en moyenne, soit 10 ans de plus que l'espérance de vie à la naissance du moment calculée en 1970, qui était de 76 ans. Selon le même scénario, les filles nées en 2022 vivraient en moyenne 93 ans et les garçons 90 ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les deux chiffres diffèrent",
+        "text": "L'écart vient de ce que l'espérance de vie du moment fige la mortalité d'une année, alors que la mortalité baisse en général au fil du temps : une personne née aujourd'hui vieillira dans des conditions sanitaires différentes de celles de ses aînés. L'espérance de vie par génération tient compte de cette évolution, mais au prix d'hypothèses sur l'avenir, que l'Insee présente sous forme de scénarios. Le chiffre annuel sert surtout à comparer des pays ou des années entre eux ; il ne constitue pas une prévision de l'âge de décès d'une personne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, espérance de vie par âge et sexe (demo_mlexpec)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+      },
+      {
+        "label": "Insee Première n° 1927, « Les filles nées en 2022 pourraient vivre en moyenne 93 ans, les garçons 90 ans », novembre 2022",
+        "url": "https://www.insee.fr/fr/statistiques/6655536"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "france-union-2024",
+        "kind": "comparaison",
+        "headline": "En 2024, l'espérance de vie à la naissance était plus élevée en France que dans l'ensemble de l'Union européenne",
+        "source": {
+          "label": "Eurostat, demo_mlexpec, mise à jour du 26 novembre 2026",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+        },
+        "asOf": "2024-12-31",
+        "note": "Valeur provisoire pour la France, estimée pour l'UE.",
+        "imageQuery": "maternity ward newborn cot",
+        "items": [
+          {
+            "value": 83,
+            "unit": "ans",
+            "label": "France",
+            "scope": "Femmes et hommes, à la naissance",
+            "period": "2024"
+          },
+          {
+            "value": 81.5,
+            "unit": "ans",
+            "label": "Union européenne à 27",
+            "scope": "Femmes et hommes, à la naissance",
+            "period": "2024"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "femmes-hommes-france-2024",
+        "kind": "comparaison",
+        "headline": "En France, l'espérance de vie à la naissance des femmes dépassait celle des hommes en 2024",
+        "source": {
+          "label": "Eurostat, demo_mlexpec, mise à jour du 26 novembre 2026",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+        },
+        "asOf": "2024-12-31",
+        "note": "Valeurs provisoires.",
+        "imageQuery": "elderly couple park bench",
+        "items": [
+          {
+            "value": 85.8,
+            "unit": "ans",
+            "label": "Femmes",
+            "scope": "France, à la naissance",
+            "period": "2024"
+          },
+          {
+            "value": 80.2,
+            "unit": "ans",
+            "label": "Hommes",
+            "scope": "France, à la naissance",
+            "period": "2024"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "generation-1970",
+        "kind": "comparaison",
+        "headline": "Pour les femmes nées en 1970, l'Insee projette 86 ans de vie moyenne, contre 76 ans pour la mesure du moment de 1970",
+        "source": {
+          "label": "Insee Première n° 1927, novembre 2022",
+          "url": "https://www.insee.fr/fr/statistiques/6655536"
+        },
+        "asOf": "2022-11-30",
+        "note": "La mesure par génération repose sur des projections de mortalité.",
+        "imageQuery": "birthday cake candles",
+        "items": [
+          {
+            "value": 76,
+            "unit": "ans",
+            "label": "Espérance de vie du moment",
+            "scope": "France, à la naissance",
+            "period": "1970"
+          },
+          {
+            "value": 86,
+            "unit": "ans",
+            "label": "Espérance de vie par génération, scénario central",
+            "scope": "Femmes nées en France",
+            "period": "génération 1970"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure l'espérance de vie à la naissance « du moment » ?",
+        "answer": "La durée de vie moyenne d'une génération fictive qui connaîtrait toute sa vie les taux de mortalité par âge d'une seule année."
+      },
+      {
+        "question": "L'espérance de vie annuelle prédit-elle l'âge de décès des bébés nés cette année ?",
+        "answer": "Non. Elle fige la mortalité d'une année, alors que les conditions de mortalité évoluent au cours de la vie."
+      },
+      {
+        "question": "Qu'est-ce que l'espérance de vie par génération ?",
+        "answer": "La durée de vie moyenne de personnes réellement nées la même année, selon la mortalité qu'elles ont connue, complétée par des projections."
+      },
+      {
+        "question": "Quelle était l'espérance de vie à la naissance en France en 2024 selon Eurostat ?",
+        "answer": "83 ans, valeur provisoire, contre 81,5 ans en moyenne dans l'Union européenne."
+      }
+    ]
+  },
+  {
+    "slug": "parite-de-pouvoir-d-achat-comparer-les-pays-sans-se-laisser-tromper-par-les-prix",
+    "title": "Parité de pouvoir d'achat : comparer les pays sans se laisser tromper par les prix",
+    "summary": "Convertir le PIB ou les revenus de deux pays au taux de change du marché fausse la comparaison, car les prix ne sont pas les mêmes partout. Les parités de pouvoir d'achat corrigent cet écart. Explication à partir d'Eurostat et de la Banque mondiale, avec les indices de niveau des prix de la consommation des ménages publiés par Eurostat pour 2024 (mise à jour du 10 juillet 2025).",
+    "topic": "economie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Eurostat, les parités de pouvoir d'achat sont des indicateurs des écarts de niveau des prix entre pays ; elles servent de taux de conversion qui gomment ces écarts, ce que les taux de change du marché ne font pas.",
+      "Dans l'Union européenne, elles convertissent les montants en standard de pouvoir d'achat, une monnaie artificielle ; la Banque mondiale les calcule pour 176 économies dans son cycle de comparaison de 2021.",
+      "En 2024, pour la consommation individuelle réelle, l'indice de niveau des prix valait 107,9 en France, 109,1 en Allemagne, 142,8 au Danemark et 56,9 en Bulgarie, sur une base 100 pour l'UE à 27."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le problème des taux de change",
+        "text": "Pour comparer la richesse produite dans deux pays, il faut exprimer leurs chiffres dans une même monnaie. Le réflexe consiste à utiliser le taux de change du marché. Mais, rappelle Eurostat, les taux de change monétaires ne permettent pas de comparer les volumes de revenu ou de dépense. La Banque mondiale explique pourquoi : convertir le PIB au taux de change ne fait aucune différence entre les produits échangés à l'international et ceux qui ne le sont pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que sont les parités de pouvoir d'achat",
+        "text": "Eurostat définit les parités de pouvoir d'achat (PPA) comme des indicateurs des écarts de niveau des prix entre pays. La Banque mondiale les décrit à la fois comme des facteurs de conversion monétaire et comme des indices de prix dans l'espace. Une fois les dépenses converties avec ces parités, l'effet des différences de prix disparaît : on compare alors des quantités de biens et de services. Dans l'Union européenne, la monnaie commune utilisée pour cela s'appelle le standard de pouvoir d'achat (SPA), une unité monétaire artificielle ; selon Eurostat, les PPA peuvent se lire comme le taux de change du SPA contre l'euro."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un indice pour lire les niveaux de prix",
+        "text": "Le rapport entre la parité de pouvoir d'achat d'un pays et son taux de change donne l'indice de niveau des prix, précise la Banque mondiale. Eurostat le publie avec une base 100 pour l'Union européenne à 27. Pour la consommation individuelle réelle en 2024, il valait 107,9 en France et 109,1 en Allemagne, soit des prix un peu supérieurs à la moyenne européenne, 142,8 au Danemark et 56,9 en Bulgarie. Au niveau mondial, le Programme de comparaison internationale piloté par la Banque mondiale a couvert 176 économies lors de son cycle de référence 2021."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des usages précis, des limites réelles",
+        "text": "Les PPA servent d'abord à convertir les comptes nationaux, comme le PIB, dans une monnaie commune, indique la Banque mondiale ; elles entrent aussi dans le calcul de la pauvreté dans le monde. Elles ne remplacent pas pour autant le taux de change : la Banque mondiale souligne qu'elles ne doivent pas être interprétées comme des taux de change d'équilibre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, Statistics Explained, glossaire « Purchasing power parities (PPPs) »",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2395.pdf"
+      },
+      {
+        "label": "Eurostat, Statistics Explained, glossaire « Purchasing power standard (PPS) »",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1368.pdf"
+      },
+      {
+        "label": "Banque mondiale, Programme de comparaison internationale, questions fréquentes",
+        "url": "https://www.worldbank.org/en/programs/icp/faq"
+      },
+      {
+        "label": "Eurostat, parités de pouvoir d'achat et indices de niveau des prix (prc_ppp_ind)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi le taux de change du marché fausse-t-il la comparaison du PIB entre pays ?",
+        "answer": "Il ne tient pas compte des écarts de prix, notamment pour les biens et services qui ne s'échangent pas entre pays."
+      },
+      {
+        "question": "Que mesurent les parités de pouvoir d'achat ?",
+        "answer": "Les écarts de niveau des prix entre pays ; elles servent de taux de conversion qui gomment ces écarts."
+      },
+      {
+        "question": "Qu'est-ce que le standard de pouvoir d'achat utilisé par Eurostat ?",
+        "answer": "Une monnaie artificielle qui permet de comparer les pays de l'UE une fois éliminées les différences de prix."
+      },
+      {
+        "question": "Comment obtient-on l'indice de niveau des prix d'un pays ?",
+        "answer": "En rapportant la parité de pouvoir d'achat du pays à son taux de change de marché."
+      },
+      {
+        "question": "Les parités de pouvoir d'achat sont-elles des taux de change d'équilibre ?",
+        "answer": "Non, la Banque mondiale souligne qu'elles ne doivent pas être interprétées ainsi."
+      }
+    ]
+  },
+  {
+    "slug": "courbe-des-taux-ce-que-dit-l-ecart-entre-emprunts-courts-et-longs",
+    "title": "Courbe des taux : ce que dit l'écart entre emprunts courts et longs",
+    "summary": "La courbe des taux relie le rendement des emprunts d'État à leur durée restant à courir. D'ordinaire, elle monte : prêter plus longtemps rapporte davantage. Quand elle s'inverse, les marchés y voient souvent un signal de ralentissement. Explication à partir de la Banque centrale européenne, qui publie chaque jour ouvré la courbe de la zone euro, et de la Réserve fédérale de Saint-Louis ; chiffres BCE au 4 décembre 2026.",
+    "topic": "finance",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La courbe des taux décrit la relation entre la rémunération offerte par le marché et la durée restant à courir des titres de dette ; la BCE la calcule chaque jour ouvré pour la zone euro, de 3 mois à 30 ans.",
+      "Normalement, elle est croissante : les prêteurs veulent être rémunérés pour attendre plus longtemps. Au 4 décembre 2026, le taux à 2 ans des emprunts d'État notés AAA de la zone euro était d'environ 3,01 % et celui à 10 ans d'environ 3,27 %.",
+      "Une courbe inversée, où le long terme rapporte moins que le court terme, a précédé chaque récession américaine depuis 1955 selon la Fed de Saint-Louis, mais elle ne cause pas la récession et n'en annonce pas forcément une."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un graphique des rendements selon la durée",
+        "text": "Un État emprunte sur des durées très variées, de quelques mois à plusieurs décennies. La courbe des taux place sur un même graphique le rendement de ces emprunts en fonction de leur durée restant à courir. La Banque centrale européenne la définit comme la relation entre la rémunération offerte par le marché et la durée résiduelle des titres de dette. Pour la zone euro, elle en estime deux versions : l'une à partir des seuls emprunts d'État notés AAA, l'autre à partir de tous les emprunts d'administrations centrales de la zone, notés AAA ou non. Ces courbes couvrent des durées de 3 mois à 30 ans et sont mises à jour chaque jour ouvré du système de paiement TARGET, à midi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Taux au comptant, taux à terme",
+        "text": "La BCE publie plusieurs lectures de la même courbe. La courbe « au comptant » donne le rendement d'obligations théoriques sans coupon, qui ne versent qu'un seul paiement à l'échéance. La courbe « à terme » montre le taux à court terme que les prix de marché laissent entrevoir pour des périodes futures. Au 4 décembre 2026, selon les données de la BCE, le taux au comptant à 2 ans des emprunts d'État notés AAA de la zone euro s'établissait à 3,013650838 % et celui à 10 ans à 3,2650067122 % : la courbe montait légèrement entre ces deux durées."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi elle monte d'habitude",
+        "text": "Selon la Réserve fédérale de Saint-Louis, les acheteurs d'obligations veulent être compensés pour le temps pendant lequel ils devront attendre avant de disposer de leur argent, et un emprunt plus long laisse plus de temps à un défaut de paiement. C'est pourquoi, d'ordinaire, les titres de longue durée offrent des rendements plus élevés que les titres courts. L'écart entre un taux long et un taux court, souvent 10 ans contre 2 ans, résume donc la pente de la courbe."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'inversion, un signal à manier avec prudence",
+        "text": "Il arrive que la courbe s'inverse : les emprunts longs rapportent alors moins que les courts. Aux États-Unis, une courbe inversée a précédé chaque récession depuis 1955 et, historiquement, la récession est arrivée environ un an après, rappelle la Fed de Saint-Louis. La même institution prévient cependant que l'inversion ne provoque pas la récession et qu'une récession ne suit pas forcément chaque inversion. La courbe reflète les anticipations des investisseurs ; elle ne les rend pas exactes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale européenne, courbes des taux de la zone euro",
+        "url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html"
+      },
+      {
+        "label": "BCE, portail de données, taux au comptant à 2 ans, emprunts d'État AAA de la zone euro",
+        "url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y"
+      },
+      {
+        "label": "BCE, portail de données, taux au comptant à 10 ans, emprunts d'État AAA de la zone euro",
+        "url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y"
+      },
+      {
+        "label": "Réserve fédérale de Saint-Louis, Page One Economics, « Should We Fear the Inverted Yield Curve? », 29 novembre 2019",
+        "url": "https://www.stlouisfed.org/publications/page-one-economics/2019/11/29/should-we-fear-the-inverted-yield-curve"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "taux-deux-ans-zone-euro",
+        "kind": "stat",
+        "headline": "Le 4 décembre 2026, un emprunt d'État AAA de la zone euro à 2 ans rapportait environ 3 % par an",
+        "source": {
+          "label": "BCE, portail de données, courbe des taux AAA, taux au comptant à 2 ans",
+          "url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "euro coins stack",
+        "measure": {
+          "value": 3.013650838,
+          "unit": "%",
+          "label": "Taux au comptant à 2 ans",
+          "scope": "Emprunts d'État notés AAA de la zone euro",
+          "period": "4 décembre 2026",
+          "denominator": "rendement annuel du capital prêté",
+          "decimals": 2
+        }
+      },
+      {
+        "id": "taux-dix-ans-zone-euro",
+        "kind": "stat",
+        "headline": "Le même jour, prêter à 10 ans rapportait un peu plus : la courbe montait entre 2 et 10 ans",
+        "source": {
+          "label": "BCE, portail de données, courbe des taux AAA, taux au comptant à 10 ans",
+          "url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "Eurotower Frankfurt building",
+        "measure": {
+          "value": 3.2650067122,
+          "unit": "%",
+          "label": "Taux au comptant à 10 ans",
+          "scope": "Emprunts d'État notés AAA de la zone euro",
+          "period": "4 décembre 2026",
+          "denominator": "rendement annuel du capital prêté",
+          "decimals": 2
+        }
+      },
+      {
+        "id": "lire-la-pente",
+        "kind": "explication",
+        "headline": "Courbe montante ou inversée : ce que la pente signale, selon la Fed de Saint-Louis",
+        "source": {
+          "label": "Réserve fédérale de Saint-Louis, Page One Economics, 29 novembre 2019",
+          "url": "https://www.stlouisfed.org/publications/page-one-economics/2019/11/29/should-we-fear-the-inverted-yield-curve"
+        },
+        "asOf": "2019-11-29",
+        "imageQuery": "bond certificate paper",
+        "steps": [
+          {
+            "label": "Courbe montante",
+            "text": "D'ordinaire, les titres longs rapportent plus que les courts, pour compenser l'attente et le risque de défaut.",
+            "nature": "fait"
+          },
+          {
+            "label": "Courbe inversée",
+            "text": "Les titres longs rapportent moins que les courts ; aux États-Unis, cela a précédé chaque récession depuis 1955.",
+            "nature": "fait"
+          },
+          {
+            "label": "Pas une fatalité",
+            "text": "L'inversion ne cause pas la récession et n'est pas toujours suivie d'une récession.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que représente la courbe des taux ?",
+        "answer": "La relation entre le rendement des emprunts, par exemple d'État, et la durée restant à courir avant leur remboursement."
+      },
+      {
+        "question": "Pourquoi la courbe des taux est-elle d'ordinaire croissante ?",
+        "answer": "Les prêteurs veulent être compensés pour attendre plus longtemps leur argent et pour un risque de défaut plus durable."
+      },
+      {
+        "question": "Qu'appelle-t-on une courbe des taux inversée ?",
+        "answer": "Une situation où les emprunts de longue durée rapportent moins que ceux de courte durée."
+      },
+      {
+        "question": "Une courbe des taux inversée provoque-t-elle une récession ?",
+        "answer": "Non. Aux États-Unis, elle a précédé chaque récession depuis 1955, mais elle ne la cause pas et n'est pas toujours suivie d'une récession."
+      }
+    ]
+  },
+  {
+    "slug": "indice-de-la-production-industrielle-ce-que-mesure-le-barometre-mensuel-des",
+    "title": "Indice de la production industrielle : ce que mesure le baromètre mensuel des usines",
+    "summary": "Chaque mois, l'Insee en France et Eurostat pour l'Union européenne publient un indice de la production industrielle, très suivi pour repérer les retournements de conjoncture. Malgré son nom, il ne compte pas des quantités produites : il suit l'évolution en volume de la valeur ajoutée de l'industrie. Explication de sa construction et de ses limites, à partir des documents méthodologiques des deux organismes ; base 2021 = 100.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indice de la production industrielle suit chaque mois l'évolution de l'activité industrielle ; selon l'Insee, il mesure l'évolution de la production, au sens de la valeur ajoutée, en volume.",
+      "En France, il couvre les sections B à D de la nomenclature d'activités européenne, soit les industries extractives, l'industrie manufacturière et la production d'électricité et de gaz ; il est calculé surtout à partir d'enquêtes de branche, avec l'année 2021 pour base.",
+      "Eurostat le classe parmi les indicateurs de court terme les plus importants, utile pour repérer tôt les tournants de l'économie, tout en rappelant que, malgré son nom, il n'est pas conçu pour mesurer la production elle-même."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indicateur mensuel de l'activité des usines",
+        "text": "L'Insee présente l'indice de la production industrielle comme un instrument statistique qui permet de suivre l'évolution mensuelle de l'activité industrielle de la France. C'est un indice de Laspeyres à pondérations fixes, publié chaque mois et corrigé des variations saisonnières et des effets des jours ouvrables. À l'échelle de l'Union européenne, Eurostat publie lui aussi chaque mois un indice de la production industrielle, qu'il décrit comme un indicateur de cycle conjoncturel mesurant les variations mensuelles de la production de l'industrie corrigée des prix. Les données d'Eurostat sont présentées corrigées des jours ouvrables et corrigées des variations saisonnières."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une valeur ajoutée en volume, pas un nombre de pièces",
+        "text": "L'indice ne compte pas des voitures ou des tonnes d'acier. Selon l'Insee, il mesure l'évolution de la production, entendue comme la valeur ajoutée, en volume, c'est-à-dire hors effet des prix. Eurostat précise qu'en théorie, il devrait refléter l'évolution de la valeur ajoutée des différentes branches de l'industrie, et souligne que, malgré son nom, il n'est pas destiné à mesurer la production au sens strict. Les deux organismes utilisent l'année 2021 comme base : l'indice vaut 100 en moyenne cette année-là, et un indice de 105 signifie une activité supérieure de 5 % à celle de 2021."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quelles activités, quelles sources",
+        "text": "En France, l'indice couvre les sections B à D de la nomenclature d'activités européenne NACE révision 2 : industries extractives, industrie manufacturière et production et distribution d'électricité, de gaz, de vapeur et d'air conditionné. Il est calculé grâce aux enquêtes de branche réalisées par l'Insee et par d'autres services statistiques publics ou organismes professionnels ; pour certaines activités, il s'appuie aussi sur des indices de prix. L'Insee publie un indice d'ensemble, mais aussi une série d'indices par secteur, sous-secteur et famille de produits."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un signal précoce, à lire avec précaution",
+        "text": "Pour Eurostat, l'indice de la production industrielle est l'un des indicateurs de court terme les plus importants, utilisé pour identifier tôt les points de retournement de l'économie. Sa publication mensuelle en fait un signal rapide, mais aussi volatil : une forte hausse ou baisse sur un mois peut tenir à un seul secteur, comme l'aéronautique ou l'énergie. C'est pourquoi les détails par branche et les évolutions sur plusieurs mois éclairent davantage qu'un chiffre isolé. L'indice ne couvre pas non plus les services, une part importante de l'économie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de l'indice de la production industrielle",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1040"
+      },
+      {
+        "label": "Insee, présentation de l'indicateur « Indice de la production industrielle »",
+        "url": "https://www.insee.fr/fr/metadonnees/source/indicateur/p1646/presentation"
+      },
+      {
+        "label": "Eurostat, Statistics Explained, « Industrial production (volume) index overview »",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/10583.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'indice de la production industrielle ?",
+        "answer": "L'évolution mensuelle, en volume, de la valeur ajoutée de l'industrie, et non un nombre de produits fabriqués."
+      },
+      {
+        "question": "Quelles activités couvre l'indice de la production industrielle en France ?",
+        "answer": "Les sections B à D de la NACE : industries extractives, industrie manufacturière, électricité et gaz."
+      },
+      {
+        "question": "Que signifie un indice de la production industrielle de 105 en base 2021 ?",
+        "answer": "Une activité industrielle supérieure de 5 % à la moyenne de l'année 2021."
+      },
+      {
+        "question": "Pourquoi Eurostat juge-t-il l'indice de la production industrielle si important ?",
+        "answer": "Parce qu'il permet d'identifier tôt les points de retournement de l'économie."
+      }
+    ]
+  },
+  {
+    "slug": "dependance-energetique-comment-on-mesure-la-part-d-energie-qu-un-pays-doit",
+    "title": "Dépendance énergétique : comment on mesure la part d'énergie qu'un pays doit importer",
+    "summary": "L'Union européenne couvre près de 60 % de ses besoins en énergie par des importations nettes, selon Eurostat. Explication de cet indicateur, de son calcul et de ce qu'il ne dit pas, avec les données d'Eurostat (2024) et le bilan énergétique de la France publié par le service statistique du ministère de la Transition écologique (SDES).",
+    "topic": "energie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Eurostat définit la dépendance énergétique comme le rapport entre les importations nettes d'énergie (importations moins exportations) et l'énergie brute disponible d'un pays ou d'une région.",
+      "En 2024, le taux de l'Union européenne est de 57 % : près de 60 % de ses besoins énergétiques sont couverts par des importations nettes, surtout de pétrole et de gaz.",
+      "En France, le SDES suit l'indicateur inverse, le taux d'indépendance énergétique, qui compare production et consommation primaires : il atteint 61,0 % en 2024, en hausse de 4,6 points."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport entre ce qu'on importe et ce qu'on consomme",
+        "text": "La dépendance énergétique mesure la part de l'énergie consommée par un pays qui doit venir de l'étranger. Eurostat, l'office statistique de l'Union européenne, la calcule en rapportant les importations nettes d'énergie, c'est-à-dire les importations moins les exportations, à l'énergie brute disponible, soit l'ensemble de l'énergie dont dispose le pays pour ses besoins. Un taux de 0 % signifie que le pays produit autant qu'il consomme ; un taux proche de 100 % signifie que presque toute son énergie est importée. Un taux négatif est possible pour un exportateur net."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Europe importe surtout du pétrole et du gaz",
+        "text": "Selon Eurostat, le taux de dépendance de l'Union européenne est de 57 % : près de 60 % de ses besoins énergétiques sont couverts par des importations nettes. Les écarts entre pays sont considérables : Malte (98 %), le Luxembourg (91 %) et Chypre (88 %) sont les plus dépendants, l'Estonie (5 %), la Suède (27 %) et la Lettonie (29 %) les moins dépendants. En 2024, le pétrole et les produits pétroliers représentaient 67 % des importations d'énergie de l'Union, le gaz naturel 24 %, les combustibles fossiles solides 4 %. La Norvège fournissait 30 % du gaz importé, les États-Unis 16 % du pétrole."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France vue par deux indicateurs",
+        "text": "Dans la base de données d'Eurostat, le taux de dépendance de la France passe de 51,819 % en 2022 à 41,672 % en 2024, contre 66,812 % pour l'Allemagne et 73,884 % pour l'Italie la même année. Le service statistique du ministère de la Transition écologique (SDES) publie de son côté un taux d'indépendance énergétique, défini comme le ratio entre production et consommation primaires. Il s'établit à 61,0 % en 2024, en hausse de 4,6 points sur un an. Dans la production primaire française, le nucléaire pèse 73 %. La facture énergétique du pays, toutes énergies confondues, s'élève à 58 milliards d'euros en 2024."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'indicateur ne dit pas",
+        "text": "Les deux indicateurs ne s'additionnent pas pour faire 100 %, car ils n'utilisent ni le même numérateur ni le même dénominateur : l'un part des échanges extérieurs, l'autre de la production nationale. Surtout, un taux moyen ne dit rien de la diversité des fournisseurs ni de la nature des produits importés : deux pays également dépendants peuvent être très inégalement exposés si l'un achète auprès de nombreux pays et l'autre auprès d'un seul. C'est pourquoi Eurostat publie aussi la provenance des importations, par produit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, Energy in Europe: imports dependency",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1"
+      },
+      {
+        "label": "Eurostat, dépendance aux importations énergétiques (nrg_ind_id), mise à jour du 16 juillet 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table"
+      },
+      {
+        "label": "SDES, Bilan énergétique de la France pour 2024",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/bilan-energetique-de-la-france-pour-2024"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "dependance-ue-et-voisins-2024",
+        "kind": "comparaison",
+        "headline": "En 2024, l'Italie et l'Allemagne importent une plus grande part de leur énergie que la moyenne européenne",
+        "source": {
+          "label": "Eurostat, nrg_ind_id",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "oil tanker port terminal",
+        "items": [
+          {
+            "value": 57.286,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "UE à 27",
+            "period": "2024",
+            "denominator": "énergie brute disponible"
+          },
+          {
+            "value": 41.672,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2024",
+            "denominator": "énergie brute disponible"
+          },
+          {
+            "value": 66.812,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2024",
+            "denominator": "énergie brute disponible"
+          },
+          {
+            "value": 73.884,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Italie",
+            "period": "2024",
+            "denominator": "énergie brute disponible"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "importations-ue-par-produit-2024",
+        "kind": "comparaison",
+        "headline": "Pétrole et gaz font plus de neuf dixièmes des importations d'énergie de l'Union européenne",
+        "source": {
+          "label": "Eurostat, Energy in Europe: imports dependency",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "natural gas pipeline valves",
+        "items": [
+          {
+            "value": 67,
+            "unit": "%",
+            "label": "Pétrole et produits pétroliers",
+            "scope": "UE",
+            "period": "2024",
+            "denominator": "importations d'énergie de l'UE"
+          },
+          {
+            "value": 24,
+            "unit": "%",
+            "label": "Gaz naturel",
+            "scope": "UE",
+            "period": "2024",
+            "denominator": "importations d'énergie de l'UE"
+          },
+          {
+            "value": 4,
+            "unit": "%",
+            "label": "Combustibles fossiles solides",
+            "scope": "UE",
+            "period": "2024",
+            "denominator": "importations d'énergie de l'UE"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "independance-france-2024",
+        "kind": "stat",
+        "headline": "La France produit l'équivalent de 61 % de sa consommation d'énergie primaire",
+        "source": {
+          "label": "SDES, Bilan énergétique de la France pour 2024",
+          "url": "https://www.statistiques.developpement-durable.gouv.fr/bilan-energetique-de-la-france-pour-2024"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "nuclear power plant cooling towers",
+        "measure": {
+          "value": 61,
+          "unit": "%",
+          "label": "Taux d'indépendance énergétique",
+          "scope": "France",
+          "period": "2024",
+          "denominator": "consommation d'énergie primaire",
+          "decimals": 1
+        },
+        "context": "En hausse de 4,6 points sur un an."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment Eurostat calcule-t-il la dépendance énergétique d'un pays ?",
+        "answer": "En rapportant les importations nettes d'énergie (importations moins exportations) à l'énergie brute disponible du pays."
+      },
+      {
+        "question": "Quelle part de ses besoins énergétiques l'Union européenne couvre-t-elle par des importations nettes ?",
+        "answer": "Près de 60 % : son taux de dépendance énergétique est de 57 % selon Eurostat."
+      },
+      {
+        "question": "Quel produit représente la plus grande part des importations d'énergie de l'UE en 2024 ?",
+        "answer": "Le pétrole et les produits pétroliers, avec 67 % des importations, devant le gaz naturel (24 %)."
+      },
+      {
+        "question": "Quel était le taux d'indépendance énergétique de la France en 2024 selon le SDES ?",
+        "answer": "61,0 %, en hausse de 4,6 points sur un an ; il compare la production et la consommation primaires."
+      }
+    ]
+  },
+  {
+    "slug": "hierarchie-des-dechets-pourquoi-eviter-un-dechet-passe-avant-le-recycler",
+    "title": "Hiérarchie des déchets : pourquoi éviter un déchet passe avant le recycler",
+    "summary": "Le droit européen classe les façons de gérer un déchet dans un ordre de priorité : prévenir, préparer au réemploi, recycler, valoriser autrement, puis éliminer. Explication de ce principe, fixé par la directive-cadre de 2008 et repris dans le code de l'environnement, d'après la synthèse d'EUR-Lex et le ministère de la Transition écologique.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La directive-cadre européenne sur les déchets 2008/98/CE fixe un ordre de priorité en cinq étapes : prévention, préparation au réemploi, recyclage, autres valorisations, notamment énergétique, et élimination.",
+      "En France, le II de l'article L. 541-1 du code de l'environnement place la prévention des déchets au sommet de cette hiérarchie des modes de traitement.",
+      "La directive modificative 2018/851 demande de recycler au moins 55 % en poids des déchets municipaux en 2025, puis 60 % en 2030 et 65 % en 2035."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq étapes, dans un ordre précis",
+        "text": "Adoptée le 19 novembre 2008, la directive-cadre européenne sur les déchets 2008/98/CE organise la gestion des déchets selon une hiérarchie. Au premier rang vient la prévention, c'est-à-dire éviter de produire le déchet. Viennent ensuite la préparation au réemploi, qui permet à un objet de resservir, puis le recyclage, qui transforme le déchet en nouvelle matière. Les autres formes de valorisation, notamment énergétique comme l'incinération avec récupération d'énergie, arrivent en quatrième position. L'élimination, par exemple la mise en décharge, ferme la marche. Les États membres devaient transposer ce texte au plus tard le 12 décembre 2010."
+      },
+      {
+        "kind": "fait",
+        "heading": "La prévention au sommet, en droit français",
+        "text": "En France, le ministère de la Transition écologique rappelle que la loi, au II de l'article L. 541-1 du code de l'environnement, inscrit la prévention des déchets au sommet de la hiérarchie des modes de traitement. L'idée n'est pas nouvelle : la loi du 13 juillet 1992 avait déjà introduit le concept de prévention, et un premier plan national de prévention a été adopté en 2004. Selon le ministère, la France produisait environ 309 millions de tonnes de déchets en 2020, soit 4,6 tonnes par habitant, dont 33,5 millions de tonnes pour les ménages."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des objectifs chiffrés et un payeur désigné",
+        "text": "La directive a été modifiée en 2018 par la directive (UE) 2018/851, à transposer au plus tard le 5 juillet 2020. Elle impose qu'au moins 55 % en poids des déchets municipaux soient recyclés en 2025, puis 60 % en 2030 et 65 % en 2035. Le texte applique aussi le principe pollueur-payeur : le producteur initial des déchets doit supporter les coûts de leur gestion. En France, le ministère indique que le coût de gestion d'une tonne de déchets municipaux est passé de 199 euros en 2009 à 269 euros en 2021."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi recycler n'est pas la meilleure option",
+        "text": "Le recyclage n'arrive qu'en troisième position. La logique de la hiérarchie est que le déchet le moins coûteux pour l'environnement et pour la collectivité est celui qui n'existe pas : un objet réparé ou réutilisé évite la collecte, le tri et la transformation qu'exige le recyclage. Des mesures récentes vont dans ce sens, comme l'obligation, issue de la loi Climat et résilience d'août 2021, pour les supermarchés de plus de 400 m² de consacrer 20 % de leur surface à la vente en vrac, ou l'objectif de la loi anti-gaspillage de 2020 de mettre fin aux emballages en plastique à usage unique à l'horizon 2040."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EUR-Lex, synthèse de la législation européenne sur la gestion des déchets",
+        "url": "https://eur-lex.europa.eu/FR/legal-content/summary/eu-waste-management-law.html"
+      },
+      {
+        "label": "Ministère de la Transition écologique, cadre général de la prévention des déchets",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/cadre-general-prevention-dechets"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont, dans l'ordre, les cinq étapes de la hiérarchie européenne des déchets ?",
+        "answer": "Prévention, préparation au réemploi, recyclage, autres valorisations (notamment énergétique), puis élimination."
+      },
+      {
+        "question": "Quel texte européen a fixé la hiérarchie des déchets ?",
+        "answer": "La directive-cadre sur les déchets 2008/98/CE, adoptée le 19 novembre 2008."
+      },
+      {
+        "question": "Quel objectif de recyclage des déchets municipaux l'UE fixe-t-elle pour 2035 ?",
+        "answer": "Recycler au moins 65 % en poids des déchets municipaux, après 55 % en 2025 et 60 % en 2030."
+      },
+      {
+        "question": "Que prévoit le principe pollueur-payeur appliqué aux déchets ?",
+        "answer": "Le producteur initial des déchets doit supporter les coûts de leur gestion."
+      }
+    ]
+  },
+  {
+    "slug": "especes-exotiques-envahissantes-quand-une-espece-introduite-menace-la-nature",
+    "title": "Espèces exotiques envahissantes : quand une espèce introduite menace la nature",
+    "summary": "Plus de 37 000 espèces ont été introduites hors de leur aire d'origine par les activités humaines, et plus de 3 500 sont devenues envahissantes et nuisibles. Explication de cette notion et de son poids dans l'érosion de la biodiversité, d'après l'évaluation mondiale de l'IPBES approuvée en septembre 2023 et l'analyse qu'en a faite l'UICN.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une espèce exotique est introduite par l'homme hors de son aire d'origine ; elle est dite envahissante lorsqu'elle s'établit, se répand et cause des dommages à la nature, et souvent aux humains.",
+      "Selon l'IPBES, plus de 37 000 espèces exotiques ont été introduites dans le monde, dont plus de 3 500 envahissantes et nuisibles, et environ 200 nouvelles sont recensées chaque année.",
+      "Les espèces envahissantes sont un facteur majeur dans 60 % des extinctions animales et végétales recensées par le rapport, et le seul facteur dans 16 % ; leur coût dépassait 423 milliards de dollars par an en 2019."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Exotique ne veut pas dire envahissante",
+        "text": "Une espèce exotique est une plante, un animal ou un micro-organisme transporté par les activités humaines hors de la région où il vit naturellement. Toutes ne posent pas problème. La Plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) réserve le terme d'espèces exotiques envahissantes au sous-ensemble de celles qui se sont établies, se sont répandues et ont des effets négatifs sur la nature, et souvent sur les populations humaines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une évaluation mondiale en 2023",
+        "text": "L'IPBES a consacré à ce sujet une évaluation mondiale rédigée par 86 experts de 49 pays et approuvée à Bonn, en Allemagne, par les représentants de ses 143 États membres, avant sa présentation le 4 septembre 2023. Elle recense plus de 37 000 espèces exotiques introduites par les activités humaines, dont plus de 3 500 sont des espèces envahissantes nuisibles. Environ 200 nouvelles espèces exotiques sont enregistrées chaque année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Extinctions et coûts",
+        "text": "Selon l'IPBES, les espèces exotiques envahissantes sont un facteur majeur dans 60 % des extinctions animales et végétales recensées par le rapport, et le seul facteur dans 16 % d'entre elles. Leur coût économique mondial dépassait 423 milliards de dollars par an en 2019, et il a au moins quadruplé à chaque décennie depuis 1970. L'Union internationale pour la conservation de la nature (UICN) souligne qu'elles touchent 68 des 241 sites naturels inscrits au patrimoine mondial, et son scientifique en chef, Thomas Brooks, les décrit comme l'une des principales menaces pour la biodiversité mondiale."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une menace appelée à grandir",
+        "text": "L'UICN cite une projection de Piero Genovesi, l'un des experts associés à l'évaluation, selon laquelle le nombre d'espèces exotiques envahissantes pourrait augmenter de 36 % d'ici 2050. Cette estimation dépend de l'évolution des échanges commerciaux, des voyages et des politiques de prévention, ce qui en fait un ordre de grandeur plutôt qu'une prévision ferme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IPBES, communiqué sur l'évaluation des espèces exotiques envahissantes, 4 septembre 2023",
+        "url": "https://IPBES.net/zh/node/59066"
+      },
+      {
+        "label": "UICN, communiqué du 4 septembre 2023 sur l'évaluation de l'IPBES",
+        "url": "https://www.iucn.org/press-release/202309/iucn-welcomes-intergovernmental-platforms-assessment-risk-3500-invasive-alien"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quand une espèce exotique est-elle qualifiée d'envahissante ?",
+        "answer": "Lorsqu'elle s'est établie, s'est répandue et a des effets négatifs sur la nature, et souvent sur les populations humaines."
+      },
+      {
+        "question": "Combien d'espèces exotiques ont été introduites dans le monde selon l'IPBES en 2023 ?",
+        "answer": "Plus de 37 000, dont plus de 3 500 sont des espèces envahissantes nuisibles."
+      },
+      {
+        "question": "Quel rôle jouent les espèces envahissantes dans les extinctions recensées par l'IPBES ?",
+        "answer": "Elles sont un facteur majeur dans 60 % des extinctions animales et végétales recensées, et le seul facteur dans 16 %."
+      },
+      {
+        "question": "Quel était le coût économique mondial des espèces envahissantes en 2019 ?",
+        "answer": "Plus de 423 milliards de dollars par an, un coût qui a au moins quadruplé chaque décennie depuis 1970."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-que-le-cloud-l-informatique-louee-a-la-demande-du-serveur-au-logiciel",
+    "title": "Qu'est-ce que le cloud ? L'informatique louée à la demande, du serveur au logiciel",
+    "summary": "Le « cloud », ou informatique en nuage, consiste à utiliser par le réseau des ressources informatiques mutualisées plutôt que de posséder ses propres machines. Explication de la définition de référence publiée en 2011 par l'institut américain des normes (NIST), des trois modèles IaaS, PaaS et SaaS, et du label de confiance SecNumCloud de l'Agence nationale de la sécurité des systèmes d'information (ANSSI).",
+    "topic": "technologie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le NIST définit le cloud comme un modèle d'accès par le réseau, à la demande, à un ensemble partagé de ressources informatiques configurables, fournies et libérées rapidement.",
+      "On distingue trois modèles de service, selon ce qui est loué : l'infrastructure (IaaS), la plateforme (PaaS) ou directement le logiciel (SaaS), et quatre modes de déploiement : privé, communautaire, public et hybride.",
+      "En France, l'ANSSI a créé en 2016 le référentiel SecNumCloud, qui qualifie des offres de confiance, notamment protégées contre l'application de lois extraterritoriales."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition de référence, en 2011",
+        "text": "Le 25 octobre 2011, le National Institute of Standards and Technology (NIST), l'institut américain des normes, a publié la version finale de sa définition du cloud computing, la seizième après quinze projets successifs. Selon ce texte, le cloud est un modèle permettant un accès par le réseau, pratique et à la demande, à un ensemble partagé de ressources informatiques configurables, comme des serveurs, du stockage ou des applications, qui peuvent être fournies et libérées rapidement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq caractéristiques essentielles",
+        "text": "Le NIST retient cinq caractéristiques : le libre-service à la demande, l'utilisateur obtenant des ressources sans intervention du fournisseur ; un large accès par le réseau ; la mutualisation des ressources entre clients ; l'élasticité rapide, qui permet d'augmenter ou de réduire la capacité ; et un service mesuré, l'usage des ressources étant suivi et rapporté au fournisseur comme au client. La définition distingue aussi quatre modes de déploiement : le cloud privé, réservé à une organisation, le cloud communautaire, le cloud public et le cloud hybride, qui combine plusieurs de ces modes."
+      },
+      {
+        "kind": "fait",
+        "heading": "IaaS, PaaS, SaaS : ce que l'on loue",
+        "text": "Les trois modèles de service se distinguent par ce que le fournisseur prend en charge. Avec l'infrastructure à la demande (IaaS, infrastructure as a service), le client loue des capacités de calcul, de stockage et de réseau et y installe ce qu'il veut. Avec la plateforme (PaaS, platform as a service), il dispose d'un environnement prêt pour déployer ses propres applications. Avec le logiciel à la demande (SaaS, software as a service), il utilise directement une application hébergée, comme une messagerie en ligne. L'ANSSI reprend ces trois catégories, et cite aussi les conteneurs (CaaS)."
+      },
+      {
+        "kind": "fait",
+        "heading": "SecNumCloud, le label de confiance français",
+        "text": "L'ANSSI a élaboré en 2016 le référentiel SecNumCloud, ouvert à tous les prestataires d'informatique en nuage, qu'ils proposent de l'IaaS, du PaaS ou du SaaS. Cette qualification vise à protéger les données et traitements sensibles, notamment contre l'application de lois extraterritoriales : elle repose sur l'assurance que le prestataire est soumis exclusivement aux lois de l'Union européenne, avec des exigences sur son siège, son capital et ses sous-traitants. L'agence précise qu'elle ne préjuge pas du niveau de sécurité des services numériques que les clients y installent."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Externaliser ne veut pas dire tout déléguer",
+        "text": "Le cloud transforme un achat de matériel en abonnement à un service, ce qui permet d'ajuster rapidement la capacité. Mais plus on monte de l'IaaS vers le SaaS, plus on dépend du fournisseur pour la sécurité et la localisation des données. C'est la raison d'être de qualifications comme SecNumCloud, qui ne couvrent toutefois que la partie fournie par le prestataire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST, SP 800-145, The NIST Definition of Cloud Computing",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+      },
+      {
+        "label": "NIST, publication de la version finale de la définition du cloud computing, 25 octobre 2011",
+        "url": "https://nist.gov/news-events/news/2011/10/final-version-nist-cloud-computing-definition-published"
+      },
+      {
+        "label": "ANSSI, FAQ de la qualification SecNumCloud",
+        "url": "https://cyber.gouv.fr/enjeux-technologiques/cloud/faq-qualification-secnumcloud/"
+      },
+      {
+        "label": "ANSSI, enjeux technologiques du cloud",
+        "url": "https://cyber.gouv.fr/enjeux-technologiques/cloud/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment le NIST définit-il le cloud computing ?",
+        "answer": "Comme un modèle d'accès par le réseau, à la demande, à un ensemble partagé de ressources informatiques configurables, fournies et libérées rapidement."
+      },
+      {
+        "question": "Quels sont les trois modèles de service du cloud ?",
+        "answer": "L'infrastructure à la demande (IaaS), la plateforme (PaaS) et le logiciel à la demande (SaaS)."
+      },
+      {
+        "question": "Quels sont les quatre modes de déploiement du cloud selon le NIST ?",
+        "answer": "Le cloud privé, communautaire, public et hybride."
+      },
+      {
+        "question": "Que vise la qualification SecNumCloud de l'ANSSI ?",
+        "answer": "À protéger données et traitements sensibles, notamment contre l'application de lois extraterritoriales, avec un prestataire soumis aux seules lois de l'UE."
+      }
+    ]
+  },
+  {
+    "slug": "introduction-en-bourse-comment-une-entreprise-ouvre-son-capital-au-public",
+    "title": "Introduction en bourse : comment une entreprise ouvre son capital au public",
+    "summary": "Une introduction en bourse permet à une entreprise de faire coter ses actions sur un marché et de lever des fonds auprès d'investisseurs. Explication des étapes, du prospectus approuvé par le régulateur à la fixation du prix, et des précautions conseillées aux particuliers, d'après l'Autorité des marchés financiers (AMF) et l'opérateur boursier Euronext.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'AMF, une introduction en bourse est l'opération par laquelle une entreprise décide d'être cotée sur un marché boursier, pour financer ses projets, accélérer sa croissance ou développer sa notoriété.",
+      "Le prospectus, qui décrit la société et l'offre, doit être approuvé par l'AMF avant publication ; ce visa n'est en aucun cas une recommandation d'investissement.",
+      "Le prix final est fixé selon la demande : les banques réunissent les ordres des investisseurs dans un carnet d'ordres, à l'intérieur d'une fourchette de prix annoncée à l'avance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Pourquoi entrer en bourse",
+        "text": "L'Autorité des marchés financiers (AMF) définit l'introduction en bourse comme l'opération financière par laquelle une entreprise, de grande ou de petite taille, décide d'être cotée sur un marché boursier. En ouvrant son capital au public, elle cherche à financer ses projets, à accélérer sa croissance ou à développer sa notoriété. En amont, le conseil d'administration et la direction décident, avec leurs conseils, de la part du capital qui sera mise sur le marché, explique l'opérateur boursier Euronext."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du prospectus au visa",
+        "text": "Selon Euronext, l'opération commence par la désignation des conseils et une réunion de lancement qui fixe le calendrier. Vient ensuite la rédaction du prospectus, en deux parties : l'une décrit la société, l'autre l'offre. Des vérifications approfondies, dites due diligence, contrôlent que ces informations sont exactes et sincères, l'opération restant confidentielle à ce stade. Le régulateur, l'AMF en France, examine alors le document. Pour que le prospectus soit publié, l'AMF doit donner son approbation, mais elle souligne que ce visa n'est en aucun cas une recommandation d'investissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Roadshow, carnet d'ordres et prix",
+        "text": "Une fois le visa obtenu, la société publie un communiqué et Euronext un avis de marché. Le président et le directeur financier présentent l'entreprise aux investisseurs lors d'un roadshow. Les banques regroupent les offres dans un carnet d'ordres, le « book », à l'intérieur d'une fourchette de prix, et le prix final est fixé selon la demande. Si l'offre est sursouscrite, sa taille peut être augmentée par des actions nouvelles ou cédées par des actionnaires existants."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'AMF conseille aux particuliers",
+        "text": "Pour les épargnants, le cas le plus courant est l'offre à prix ouvert : le prix n'est pas connu à l'avance, seule une fourchette est communiquée, et l'AMF conseille de raisonner sur le haut de cette fourchette. Les ordres passés sur Internet peuvent être annulés jusqu'à la clôture de l'offre. L'AMF rappelle que toute participation à une introduction en bourse comporte des risques et recommande de n'y consacrer qu'une petite partie de ses avoirs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un financement contre une transparence durable",
+        "text": "L'introduction en bourse donne accès à une large base d'investisseurs, mais elle engage l'entreprise dans la durée : son cours dépendra désormais de ses résultats et des aléas qu'elle traversera, et elle devra informer régulièrement le marché. Pour l'investisseur, l'absence d'historique de cotation rend l'évaluation plus incertaine que pour une société déjà cotée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, participer à une introduction en bourse : quelles précautions prendre",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-introduction-en-bourse/participer-une-introduction-en-bourse-quelles-precautions-prendre"
+      },
+      {
+        "label": "Euronext, le processus d'introduction en bourse",
+        "url": "https://www.euronext.com/fr/cotation-en-bourse/financement/modalites-introduction-en-bourse/processus-ipo"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une introduction en bourse selon l'AMF ?",
+        "answer": "L'opération financière par laquelle une entreprise, grande ou petite, décide d'être cotée sur un marché boursier."
+      },
+      {
+        "question": "Le visa de l'AMF sur un prospectus est-il une recommandation d'achat ?",
+        "answer": "Non : l'AMF doit approuver le prospectus pour qu'il soit publié, mais ce visa n'est en aucun cas une recommandation d'investissement."
+      },
+      {
+        "question": "Comment le prix d'une action est-il fixé lors d'une introduction en bourse ?",
+        "answer": "Les banques réunissent les ordres dans un carnet d'ordres à l'intérieur d'une fourchette de prix, et le prix final est fixé selon la demande."
+      },
+      {
+        "question": "Qu'est-ce qu'une offre à prix ouvert ?",
+        "answer": "Une offre où le prix n'est pas connu à l'avance : seule une fourchette est communiquée aux épargnants."
+      }
+    ]
+  },
+  {
+    "slug": "transferts-des-diasporas-l-argent-que-les-migrants-envoient-a-leur-famille-en",
+    "title": "Transferts des diasporas : l'argent que les migrants envoient à leur famille en Afrique",
+    "summary": "Les sommes envoyées par les travailleurs émigrés à leur famille ont atteint 54 milliards de dollars en Afrique subsaharienne en 2023, selon la Banque mondiale. Explication de ces transferts, de leur poids dans certaines économies du continent et de leur coût, à partir des données de la Banque mondiale et de l'Organisation des Nations unies.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les transferts de fonds désignent l'argent qu'un travailleur émigré envoie depuis son pays de travail vers son pays d'origine, le plus souvent à sa famille.",
+      "Selon la Banque mondiale, ils ont atteint 54 milliards de dollars en Afrique subsaharienne en 2023 ; ils représentaient environ 23,8 % du PIB de la Gambie en 2025.",
+      "Envoyer 200 dollars vers l'Afrique subsaharienne coûtait en moyenne 7,9 % du montant fin 2023, bien au-dessus de l'objectif de développement durable de 3 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De quoi parle-t-on",
+        "text": "La Banque mondiale appelle transferts de fonds, ou « remittances », les sommes qu'un travailleur envoie depuis le pays où il travaille vers son pays d'origine. Selon l'ONU, plus de 200 millions de migrants soutiennent ainsi quelque 800 millions de membres de leur famille restés au pays. L'organisation indique que 75 % de ces flux servent à couvrir des besoins immédiats, et que plus d'un tiers parvient dans des zones rurales. L'Assemblée générale des Nations unies a fait du 16 juin la Journée internationale des envois de fonds à la famille."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un flux supérieur à l'aide et aux investissements",
+        "text": "En 2023, les transferts vers les pays à revenu faible et intermédiaire ont atteint environ 656 milliards de dollars, selon la Banque mondiale, qui note qu'ils ont dépassé cette année-là les investissements directs étrangers et l'aide publique au développement. Vers l'Afrique subsaharienne, ils se sont élevés à 54 milliards de dollars, en léger recul de 0,3 %. Dans les données de la Banque mondiale, le Nigeria a reçu 22 789 097 830 dollars de transferts personnels en 2025, soit près de 23 milliards."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des économies très dépendantes",
+        "text": "La Banque mondiale cite la Gambie, le Lesotho, les Comores, le Liberia et le Cap-Vert parmi les pays de la région fortement dépendants de ces envois. En Gambie, les transferts personnels reçus représentaient 21,999 % du PIB en 2024 et 23,788 % en 2025, selon ses données. Dans plus de 60 pays du monde, ils dépassent 3 % du PIB."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un coût élevé pour envoyer de l'argent",
+        "text": "Envoyer de l'argent coûte cher. Au quatrième trimestre 2023, le coût moyen mondial pour envoyer 200 dollars représentait 6,4 % du montant, contre 6,2 % un an plus tôt, selon la Banque mondiale. Vers l'Afrique subsaharienne, il atteignait en moyenne 7,9 %, presque inchangé sur un an. L'objectif de développement durable fixé par les Nations unies est de ramener ce coût à 3 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une ressource privée, pas un budget public",
+        "text": "Ces sommes vont directement aux ménages et non aux États : elles soutiennent la consommation, la santé ou l'éducation des familles, mais ne remplacent pas l'investissement public. Leur coût d'envoi pèse d'autant plus que les montants sont faibles, ce qui explique l'attention portée à la baisse des frais."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque mondiale, communiqué du 26 juin 2024 sur les transferts de fonds",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/remittances-slowed-in-2023-expected-to-grow-faster-in-2024"
+      },
+      {
+        "label": "Banque mondiale, Remittances and KNOMAD",
+        "url": "https://www.worldbank.org/en/topic/migration/brief/remittances-knomad"
+      },
+      {
+        "label": "ONU, Journée internationale des envois de fonds à la famille",
+        "url": "https://www.un.org/en/node/77503"
+      },
+      {
+        "label": "Banque mondiale, transferts personnels reçus, Nigeria",
+        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=NG"
+      },
+      {
+        "label": "Banque mondiale, transferts personnels reçus en % du PIB, Gambie",
+        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=GM"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que désigne-t-on par transferts de fonds des migrants ?",
+        "answer": "L'argent qu'un travailleur émigré envoie depuis son pays de travail vers son pays d'origine, le plus souvent à sa famille."
+      },
+      {
+        "question": "Combien l'Afrique subsaharienne a-t-elle reçu de transferts de fonds en 2023 ?",
+        "answer": "54 milliards de dollars, selon la Banque mondiale, en léger recul de 0,3 %."
+      },
+      {
+        "question": "Combien coûtait en moyenne l'envoi de 200 dollars vers l'Afrique subsaharienne fin 2023 ?",
+        "answer": "7,9 % du montant envoyé, contre un objectif de développement durable de 3 %."
+      },
+      {
+        "question": "Quelle part des transferts de fonds sert à couvrir des besoins immédiats selon l'ONU ?",
+        "answer": "75 % des flux servent à couvrir des besoins immédiats des familles."
+      }
+    ]
+  },
+  {
     "slug": "droit-de-la-guerre-133-etats-adoptent-en-jordanie-une-declaration-commune",
     "title": "Droit de la guerre : 133 États adoptent en Jordanie une déclaration commune",
     "summary": "Le 7 décembre 2026, au bord de la mer Morte, la conférence de haut niveau « Humanity in War » organisée par la Jordanie a adopté une déclaration au nom des 133 États de l'initiative mondiale pour le droit international humanitaire, lancée en 2024 avec le Comité international de la Croix-Rouge (CICR). Les signataires s'engagent notamment à revoir leur soutien aux parties en guerre selon leur respect de ce droit. Il s'agit d'engagements politiques, sans mécanisme contraignant nouveau. Article fondé sur le texte publié par le CICR, la déclaration de l'UE et le compte rendu d'Al Jazeera.",

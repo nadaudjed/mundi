@@ -1,5 +1,344 @@
 [
   {
+    "slug": "telecoms-verizon-rachete-la-fibre-de-fidium-et-des-frequences-d-array",
+    "title": "Télécoms : Verizon rachète la fibre de Fidium et des fréquences d'Array",
+    "summary": "L'opérateur américain Verizon a annoncé le 7 décembre 2026 le rachat de Fidium, un fournisseur d'accès par fibre optique présent dans 13 États, pour environ 6,5 milliards de dollars, et de 255 licences de fréquences d'Array Digital Infrastructure pour 1,5 milliard. Les deux opérations doivent encore obtenir les autorisations réglementaires ; celle de Fidium serait conclue début 2028. D'après le communiqué de Verizon, recoupé par Light Reading et StockAnalysis.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Verizon a annoncé le 7 décembre 2026 l'achat de Fidium pour environ 6,5 milliards de dollars, soit environ 9,5 fois l'excédent brut d'exploitation estimé de 2027, après synergies et effets fiscaux.",
+      "Fidium apporte environ 2,5 millions de logements et locaux raccordables, dont environ 2 millions en fibre, dans 13 États ; la finalisation est attendue début 2028, sous réserve des autorisations.",
+      "Verizon achète aussi pour 1,5 milliard de dollars 255 licences de fréquences de la bande C inférieure, dans 98 marchés couvrant près de 32 millions de personnes, à Array Digital Infrastructure, l'ancien UScellular."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux rachats annoncés le même jour",
+        "text": "L'opérateur américain Verizon a annoncé le lundi 7 décembre 2026 deux acquisitions. La première porte sur Fidium, un fournisseur d'accès à Internet par fibre optique, pour environ 6,5 milliards de dollars. Le prix représente environ 9,5 fois l'excédent brut d'exploitation (Ebitda) estimé de Fidium pour 2027, en tenant compte des synergies attendues et des effets fiscaux. Fidium appartient aux fonds Searchlight Capital Partners et British Columbia Investment Management Corporation, qui avaient accepté en 2023 de racheter son prédécesseur, Consolidated Communications, pour le retirer de la Bourse."
+      },
+      {
+        "kind": "fait",
+        "heading": "La fibre dans 39 États",
+        "text": "Selon le communiqué de Verizon, Fidium apporte environ 2,5 millions de logements et locaux raccordables, dont environ 2 millions en fibre optique, dans 13 États, dont le Maine, le New Hampshire, le Vermont, le Texas et la Californie. La fibre de Verizon serait alors disponible dans 39 États. L'opérateur vise à moyen terme 40 à 50 millions de logements et locaux raccordables en fibre. La finalisation de l'opération est attendue au début de 2028."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des fréquences pour le mobile",
+        "text": "La seconde opération, de 1,5 milliard de dollars, porte sur 255 licences de fréquences de la bande C inférieure, une bande moyenne utilisée pour la 5G, détenues par Array Digital Infrastructure, l'ancien UScellular. Ces licences couvrent 98 marchés et près de 32 millions de personnes, dont Milwaukee, Oklahoma City, Tulsa et Omaha. Selon StockAnalysis, qui cite un document déposé par Array auprès du régulateur boursier, la vente ne peut pas être conclue avant le 1er avril 2027 sans l'accord de Verizon, et elle doit être approuvée par le régulateur des télécommunications, la FCC."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le pari de la convergence",
+        "text": "Verizon présente ces rachats comme une réponse à la demande de clients qui veulent une connexion fixe et mobile réunies, ce que le secteur appelle la convergence. Les deux opérations restent soumises aux autorisations réglementaires et aux conditions habituelles. Verizon n'a pas précisé comment il financera l'achat de Fidium ; selon StockAnalysis, son directeur général, Dan Schulman, prévoit un retour de l'endettement à son niveau cible au tout début de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Verizon, communiqué du 7 décembre 2026 (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416360/0/en/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum.html"
+      },
+      {
+        "label": "Light Reading, 7 décembre 2026",
+        "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+      },
+      {
+        "label": "StockAnalysis, 7 décembre 2026",
+        "url": "https://stockanalysis.com/news/verizon-buys-fidium-array-spectrum-8b/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "dataCards": [
+      {
+        "id": "verizon-deux-rachats",
+        "kind": "comparaison",
+        "headline": "Les deux rachats de Verizon : 6,5 milliards de dollars pour Fidium, 1,5 milliard pour les fréquences d'Array",
+        "source": {
+          "label": "Verizon, communiqué du 7 décembre 2026",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416360/0/en/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum.html"
+        },
+        "asOf": "2026-12-07",
+        "imageQuery": "fiber optic cable spool",
+        "items": [
+          {
+            "value": 6.5,
+            "unit": "milliards de dollars",
+            "label": "Fidium (fibre optique)",
+            "scope": "Prix annoncé, environ",
+            "period": "Décembre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 1.5,
+            "unit": "milliards de dollars",
+            "label": "Fréquences d'Array",
+            "scope": "Prix annoncé",
+            "period": "Décembre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "verizon-licences-array",
+        "kind": "stat",
+        "headline": "255 licences de bande C inférieure, couvrant près de 32 millions de personnes dans 98 marchés",
+        "source": {
+          "label": "Verizon, communiqué du 7 décembre 2026",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416360/0/en/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum.html"
+        },
+        "asOf": "2026-12-07",
+        "imageQuery": "cell tower antennas",
+        "measure": {
+          "value": 255,
+          "unit": "licences",
+          "label": "Licences de fréquences achetées à Array",
+          "scope": "Bande C inférieure, 98 marchés américains",
+          "period": "Décembre 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que signifie la convergence pour un opérateur de télécommunications ?",
+        "answer": "Proposer à ses clients une connexion fixe et mobile réunies."
+      }
+    ]
+  },
+  {
+    "slug": "le-traite-de-non-proliferation-nucleaire-un-marche-passe-entre-deux-categories-d",
+    "title": "Le traité de non-prolifération nucléaire : un marché passé entre deux catégories d'États",
+    "summary": "Entré en vigueur en 1970 et prorogé sans limite en 1995, le traité sur la non-prolifération des armes nucléaires (TNP) réunit 191 États. Il distingue les États dotés de l'arme et les autres, et lie renoncement, contrôle international, usage pacifique et désarmement. Explication à partir du texte du traité publié par les Nations unies, de la présentation du Bureau des affaires de désarmement de l'ONU et des informations de l'Agence internationale de l'énergie atomique (AIEA).",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ouvert à la signature en 1968 et entré en vigueur en 1970, le TNP compte 191 États parties, dont les cinq États dotés d'armes nucléaires ; il a été prorogé pour une durée indéfinie le 11 mai 1995.",
+      "Le traité définit comme État doté d'armes nucléaires celui qui a fabriqué et fait exploser une arme ou un engin nucléaire avant le 1er janvier 1967 ; les autres s'engagent à ne pas en recevoir ni en fabriquer et acceptent les contrôles de l'AIEA.",
+      "En échange, le texte reconnaît le droit inaliénable de toutes les parties à l'usage pacifique de l'énergie nucléaire et engage chacune à négocier de bonne foi le désarmement ; un État peut se retirer avec un préavis de trois mois."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un traité presque universel",
+        "text": "Le traité sur la non-prolifération des armes nucléaires a été ouvert à la signature en 1968 et est entré en vigueur en 1970, rappelle le Bureau des affaires de désarmement des Nations unies. Au total, 191 États y ont adhéré, dont les cinq États dotés d'armes nucléaires. Le 11 mai 1995, ses parties l'ont prorogé pour une durée indéfinie. Le texte prévoit un examen de son fonctionnement tous les cinq ans, lors de conférences d'examen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux catégories d'États",
+        "text": "Le TNP repose sur une distinction fixée par une date. Selon son article IX, un État doté d'armes nucléaires est un État qui a fabriqué et fait exploser une arme nucléaire ou un autre dispositif explosif nucléaire avant le 1er janvier 1967. Les États dotés s'engagent à ne transférer à quiconque ni armes nucléaires ni contrôle sur ces armes, et à n'aider aucun État non doté à en acquérir (article I). Les États non dotés s'engagent à n'en recevoir de personne et à ne pas en fabriquer (article II)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le contrôle de l'AIEA",
+        "text": "L'article III oblige chaque État non doté à accepter des garanties, définies dans un accord avec l'Agence internationale de l'énergie atomique. D'après l'AIEA, la plupart de ces accords sont des accords de garanties généralisées : ils donnent à l'agence le droit et l'obligation de s'assurer que les garanties s'appliquent à toutes les matières nucléaires de l'État, dans le seul but de vérifier qu'elles ne sont pas détournées vers des armes. Les cinq États dotés parties au traité ont conclu des accords de soumission volontaire, qui ne portent que sur les installations qu'ils proposent et que l'agence retient. L'AIEA applique aussi des garanties limitées à certains équipements dans trois États non parties au TNP : l'Inde, le Pakistan et Israël."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les contreparties : usage pacifique et désarmement",
+        "text": "En échange de leur renoncement, les États non dotés obtiennent deux engagements. L'article IV affirme qu'aucune disposition du traité ne porte atteinte au droit inaliénable de toutes les parties de développer la recherche, la production et l'utilisation de l'énergie nucléaire à des fins pacifiques. L'article VI engage chaque partie à poursuivre de bonne foi des négociations sur des mesures efficaces de cessation de la course aux armements nucléaires et de désarmement nucléaire. Enfin, l'article X permet à un État de se retirer du traité s'il estime que ses intérêts suprêmes sont compromis, en le notifiant trois mois à l'avance aux autres parties et au Conseil de sécurité."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un équilibre souvent discuté",
+        "text": "Ce marché explique les tensions récurrentes autour du traité. Les États non dotés ont accepté des contrôles précis et vérifiés, alors que l'engagement de désarmement de l'article VI ne fixe ni calendrier ni résultat chiffré. Les conférences d'examen quinquennales sont le lieu où ces attentes se confrontent. Le traité ne lie pas non plus les États qui n'y ont pas adhéré, ce qui limite sa portée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau des affaires de désarmement de l'ONU (UNODA), traité sur la non-prolifération des armes nucléaires",
+        "url": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+      },
+      {
+        "label": "Nations unies, texte du traité sur la non-prolifération des armes nucléaires",
+        "url": "https://www.un.org/en/conf/npt/2005/npttreaty.htm"
+      },
+      {
+        "label": "Agence internationale de l'énergie atomique, accords de garanties",
+        "url": "https://iaea.org/node/16941"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Selon le TNP, qu'est-ce qu'un État doté d'armes nucléaires ?",
+        "answer": "Un État qui a fabriqué et fait exploser une arme ou un dispositif explosif nucléaire avant le 1er janvier 1967."
+      },
+      {
+        "question": "Quel organisme vérifie que les États non dotés respectent le TNP ?",
+        "answer": "L'Agence internationale de l'énergie atomique, grâce aux accords de garanties conclus avec ces États."
+      },
+      {
+        "question": "Qu'obtiennent les États non dotés en échange de leur renoncement à l'arme nucléaire ?",
+        "answer": "La reconnaissance de leur droit à l'usage pacifique de l'énergie nucléaire et l'engagement de toutes les parties à négocier de bonne foi le désarmement."
+      },
+      {
+        "question": "Depuis quand le TNP est-il prorogé pour une durée indéfinie ?",
+        "answer": "Depuis le 11 mai 1995."
+      },
+      {
+        "question": "Un État peut-il quitter le TNP ?",
+        "answer": "Oui, s'il estime ses intérêts suprêmes compromis, avec un préavis de trois mois aux autres parties et au Conseil de sécurité."
+      }
+    ]
+  },
+  {
+    "slug": "reserves-ou-ressources-ce-que-veulent-vraiment-dire-les-chiffres-miniers",
+    "title": "Réserves ou ressources : ce que veulent vraiment dire les chiffres miniers",
+    "summary": "Quand un pays annonce des « réserves » de lithium ou de terres rares, le mot a un sens précis : la part d'un gisement exploitable de façon rentable au moment de l'estimation. Les « ressources » sont beaucoup plus larges. Explication à partir des définitions de l'Institut d'études géologiques des États-Unis (USGS) et du Service géologique britannique (BGS), illustrée par les chiffres mondiaux du lithium publiés par l'USGS en février 2026.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une ressource est une concentration naturelle de matière dont l'extraction économique est faisable aujourd'hui ou pourrait l'être ; les réserves sont la partie qui pourrait être extraite de façon rentable au moment de l'estimation.",
+      "Pour le lithium, l'USGS estimait en février 2026 les réserves mondiales à 37 millions de tonnes de lithium contenu et les ressources mesurées et indiquées à environ 150 millions de tonnes, pour une production minière d'environ 290 000 tonnes en 2025.",
+      "Les réserves ne sont pas un stock fixe : selon l'USGS, elles baissent à mesure que l'on exploite et peuvent augmenter avec de nouveaux gisements, de nouvelles techniques ou des conditions économiques plus favorables."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La ressource, un potentiel géologique",
+        "text": "Pour l'Institut d'études géologiques des États-Unis (USGS), une ressource est une concentration de matière solide, liquide ou gazeuse présente naturellement dans ou sur l'écorce terrestre, sous une forme et en quantité telles que son extraction économique est faisable actuellement ou potentiellement. Parmi elles, les ressources identifiées sont celles dont l'emplacement, la teneur, la qualité et la quantité sont connues ou estimées à partir d'indices géologiques précis. Les ressources non découvertes, elles, sont seulement supposées exister. Le Service géologique britannique (BGS) parle de concentration ou de présence naturelle d'une matière d'intérêt économique dans ou sur l'écorce terrestre, avec des perspectives raisonnables d'extraction économique à terme."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réserve, la part rentable aujourd'hui",
+        "text": "Les réserves sont, selon l'USGS, la partie de la base de réserves qui pourrait être extraite ou produite de façon économique au moment où l'estimation est faite. La base de réserves correspond elle-même à la ressource démontrée en place, mesurée et indiquée, à partir de laquelle on estime les réserves. Le Service géologique britannique appelle réserve la part d'une ressource qui a été entièrement évaluée et qu'il est commercialement viable d'exploiter."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple du lithium",
+        "text": "Les chiffres de l'USGS publiés en février 2026 illustrent l'écart. Les réserves mondiales de lithium y sont estimées à 37 millions de tonnes de lithium contenu. Les ressources mesurées et indiquées, qui ont fortement augmenté grâce à l'exploration, atteignent au total environ 150 millions de tonnes. La production minière mondiale de 2025 est estimée à environ 290 000 tonnes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un chiffre qui bouge avec les prix et les techniques",
+        "text": "Les réserves ne mesurent donc pas ce qui reste dans le sol, mais ce qu'il est rentable d'en tirer à un moment donné. L'USGS précise que les données de réserves sont dynamiques : elles peuvent diminuer à mesure que le minerai est extrait ou que la faisabilité de l'extraction se dégrade, et augmenter quand de nouveaux gisements sont mis en valeur ou quand de nouvelles techniques ou variables économiques améliorent cette faisabilité. Le prix du métal et la demande comptent parmi ces facteurs. C'est pourquoi une hausse des réserves annoncées ne signifie pas forcément une découverte, et qu'un rapport entre réserves et production annuelle ne dit pas en combien d'années une ressource serait épuisée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, Mineral Commodity Summaries 2025, annexes (définitions des ressources et réserves)",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-appendixes.pdf"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries, lithium, février 2026",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf"
+      },
+      {
+        "label": "British Geological Survey, rapport OR/13/013, « What is a mineral resource » (Earthwise)",
+        "url": "https://earthwise.bgs.ac.uk/index.php/OR/13/013_What_is_a_mineral_resource"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "lithium-reserves-ressources",
+        "kind": "comparaison",
+        "headline": "Lithium : environ 150 millions de tonnes de ressources mesurées et indiquées, mais 37 millions de tonnes de réserves",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries, lithium, février 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf"
+        },
+        "asOf": "2026-02-01",
+        "note": "Le chiffre des ressources est donné « environ » par l'USGS.",
+        "imageQuery": "salt flat evaporation ponds",
+        "items": [
+          {
+            "value": 37000000,
+            "unit": "tonnes",
+            "label": "Réserves mondiales",
+            "scope": "Lithium contenu, monde",
+            "period": "estimation publiée en février 2026"
+          },
+          {
+            "value": 150000000,
+            "unit": "tonnes",
+            "label": "Ressources mesurées et indiquées",
+            "scope": "Lithium, monde",
+            "period": "estimation publiée en février 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "lithium-production-2025",
+        "kind": "stat",
+        "headline": "La production minière mondiale de lithium est estimée à environ 290 000 tonnes en 2025",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries, lithium, février 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "spodumene ore rocks",
+        "measure": {
+          "value": 290000,
+          "unit": "tonnes",
+          "label": "Production minière mondiale de lithium",
+          "scope": "Monde, lithium contenu",
+          "period": "2025, estimation"
+        }
+      },
+      {
+        "id": "de-la-ressource-a-la-reserve",
+        "kind": "explication",
+        "headline": "De la ressource supposée à la réserve exploitable, selon les définitions de l'USGS",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2025, annexes",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-appendixes.pdf"
+        },
+        "asOf": "2025-01-31",
+        "imageQuery": "core drilling rig",
+        "steps": [
+          {
+            "label": "Ressource non découverte",
+            "text": "Gisements dont l'existence est seulement supposée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Ressource identifiée",
+            "text": "Emplacement, teneur, qualité et quantité connus ou estimés à partir d'indices géologiques précis.",
+            "nature": "fait"
+          },
+          {
+            "label": "Réserve",
+            "text": "Partie qui pourrait être extraite de façon économique au moment de l'estimation.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre une ressource et une réserve minière ?",
+        "answer": "La ressource est une concentration naturelle de matière potentiellement exploitable ; la réserve est la part extractible de façon rentable au moment de l'estimation."
+      },
+      {
+        "question": "Qu'est-ce qu'une ressource identifiée selon l'USGS ?",
+        "answer": "Une ressource dont l'emplacement, la teneur, la qualité et la quantité sont connues ou estimées à partir d'indices géologiques précis."
+      },
+      {
+        "question": "Pourquoi les réserves d'un métal peuvent-elles augmenter sans nouvelle découverte ?",
+        "answer": "Parce que de nouvelles techniques ou des conditions économiques plus favorables, comme un prix plus élevé, peuvent rendre rentable l'extraction de ressources déjà connues."
+      },
+      {
+        "question": "À combien l'USGS estimait-il en février 2026 les réserves mondiales de lithium ?",
+        "answer": "À 37 millions de tonnes de lithium contenu, contre environ 150 millions de tonnes de ressources mesurées et indiquées."
+      }
+    ]
+  },
+  {
     "slug": "esperance-de-vie-une-photographie-d-une-annee-pas-une-prediction",
     "title": "Espérance de vie : une photographie d'une année, pas une prédiction",
     "summary": "L'espérance de vie à la naissance publiée chaque année ne dit pas combien de temps vivront les bébés nés cette année-là : elle résume la mortalité d'une seule année. Explication de la différence entre espérance de vie « du moment » et « par génération », avec les données d'Eurostat pour 2024 (provisoires pour la France, estimées pour l'UE, mises à jour le 26 novembre 2026) et l'étude de l'Insee de novembre 2022.",

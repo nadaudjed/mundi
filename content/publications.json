@@ -1,5 +1,262 @@
 [
   {
+    "slug": "fusions-bruxelles-reecrit-ses-regles-pour-laisser-grandir-les-entreprises",
+    "title": "Fusions : Bruxelles réécrit ses règles pour laisser grandir les entreprises européennes",
+    "summary": "La Commission européenne a adopté le 7 décembre 2026 de nouvelles lignes directrices sur les fusions, qui remplacent celles de 2004 et de 2008. Elles expliquent quand un rapprochement qui donne de la taille peut être jugé favorable à la concurrence, intègrent l'innovation et l'investissement, et créent un « bouclier innovation » pour les rachats de jeunes pousses sans risque. Elles s'appliqueront aux opérations notifiées après le 1er janvier 2027. Article fondé sur le communiqué de la Commission, recoupé par le site d'information européen Eunews.",
+    "topic": "economie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les nouvelles lignes directrices remplacent celles de 2004 sur les fusions entre concurrents et de 2008 sur les autres fusions, et s'appliqueront aux opérations notifiées après le 1er janvier 2027.",
+      "Elles traitent pour la première fois des « acquisitions prédatrices » (killer acquisitions), ces rachats de jeunes pousses destinés à étouffer un futur concurrent, et créent un « bouclier innovation » pour les rachats jugés sans problème.",
+      "Selon la Commission, au cours des dix dernières années, plus de 99 % des fusions examinées ont été autorisées, dont 95 % sans aucune condition."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une réforme attendue depuis 2025",
+        "text": "La Commission européenne a adopté le 7 décembre 2026 ses nouvelles lignes directrices sur les fusions, qu'elle qualifie de réforme « d'une génération ». Ce texte explique comment Bruxelles évalue l'effet d'un rapprochement d'entreprises sur la concurrence. Il remplace les lignes directrices de 2004 sur les fusions horizontales, entre concurrents, et celles de 2008 sur les fusions non horizontales. La vice-présidente exécutive Teresa Ribera avait lancé leur révision le 5 mars 2025. Un projet publié le 30 avril 2026 a été soumis à consultation jusqu'au 26 juin 2026 et a suscité plus de 200 réponses, selon la Commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "La taille, l'innovation et la résilience prises en compte",
+        "text": "Le texte donne des indications pratiques sur les cas où une fusion qui augmente la taille des entreprises peut être jugée favorable à la concurrence, et sur la manière de la distinguer d'une fusion qui crée un pouvoir de marché nuisible. Il intègre les effets sur l'innovation et l'investissement, y compris, pour la première fois, les acquisitions dites prédatrices, et reconnaît la durabilité et la résilience comme des facteurs de concurrence. Un « bouclier innovation » doit rassurer les jeunes pousses et leurs investisseurs : selon Eunews, un rachat peut en bénéficier si l'acheteur n'est ni la plus grande entreprise du marché ni un contrôleur d'accès numérique, et s'il n'a pas de projets de recherche concurrents de ceux de la jeune pousse. Les gains d'efficacité attendus d'une fusion, y compris à long terme, seront aussi examinés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit Bruxelles",
+        "text": "« Nos nouvelles lignes directrices sur les fusions offrent un cadre moderne et prévisible », a déclaré la présidente de la Commission, Ursula von der Leyen, selon le communiqué, pour permettre aux entreprises européennes d'atteindre la taille nécessaire pour devenir des champions mondiaux. Selon Eunews, Teresa Ribera a estimé que les effets de long terme devaient aussi compter, et pas seulement ceux de court terme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui change vraiment",
+        "text": "La Commission autorisait déjà la quasi-totalité des fusions : plus de 99 % en dix ans, dont 95 % sans condition, selon ses propres chiffres. La réforme vise donc surtout la minorité d'opérations sensibles, où l'argument de la taille face à la concurrence mondiale pourra désormais être examiné de façon explicite. Le règlement européen sur les concentrations, qui fixe le cadre légal, ne change pas ; la portée réelle de la réforme se mesurera aux premières décisions prises à partir de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Commission adopts new EU Merger Guidelines (7 décembre 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673"
+      },
+      {
+        "label": "Commission européenne — The New Merger Guidelines",
+        "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
+      },
+      {
+        "label": "Eunews — New EU guidelines on business mergers (7 décembre 2026)",
+        "url": "https://www.eunews.it/en/2026/12/07/eu-commission-gives-the-green-light-to-corporate-mergers-to-create-european-champions/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "flashcards": [
+      {
+        "question": "À quelles conditions un rachat de jeune pousse bénéficie-t-il du « bouclier innovation » européen ?",
+        "answer": "Selon Eunews, si l'acheteur n'est ni la plus grande entreprise du marché ni un contrôleur d'accès numérique, et s'il n'a pas de projets de recherche concurrents de ceux de la jeune pousse."
+      }
+    ]
+  },
+  {
+    "slug": "chiffrement-neuf-geants-du-numerique-pressent-le-passage-au-post-quantique",
+    "title": "Chiffrement : neuf géants du numérique pressent le passage au post-quantique",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle ont publié le 2 décembre 2026 une déclaration commune appelant à adopter « dès que possible » les algorithmes de cryptographie post-quantique normalisés par l'institut américain NIST. Elle soutient des recommandations de la NSA, de la CISA et du bureau du directeur national de la cybersécurité, publiées après des découvertes signalées par des entreprises d'IA. D'après la déclaration publiée par OpenAI, MacRumors et IBTimes UK.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Neuf entreprises, dont Apple, Google, Microsoft, OpenAI et Anthropic, ont publié le 2 décembre 2026 une déclaration commune en faveur d'une migration accélérée vers la cryptographie post-quantique.",
+      "Elles soutiennent les recommandations du gouvernement américain invitant les organisations à passer aux algorithmes des normes post-quantiques de l'institut NIST, sans fixer d'échéance précise.",
+      "Selon IBTimes UK, les agences américaines jugent que les découvertes signalées par des entreprises d'IA ne constituent pas une menace « immédiate et généralisée », mais préviennent que des adversaires collectent déjà des données chiffrées pour les déchiffrer plus tard."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une déclaration commune rare",
+        "text": "Le 2 décembre 2026, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle ont publié une déclaration commune sur la transition vers la cryptographie post-quantique, c'est-à-dire des méthodes de chiffrement conçues pour résister à de futurs ordinateurs quantiques. Les signataires disent soutenir fermement les recommandations du gouvernement américain, qui invitent les organisations à passer aux algorithmes normalisés par le NIST, l'institut américain des normes, et demandent d'accélérer cette migration « dès que possible »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des avis des agences américaines",
+        "text": "Selon IBTimes UK, ces recommandations viennent de la NSA, de l'agence de cybersécurité CISA et du bureau du directeur national de la cybersécurité. Elles font suite à des découvertes signalées par des entreprises américaines d'IA, qui touchent la sécurité de certaines méthodes de chiffrement en usage. Après consultation des entreprises, les agences estiment que ces avancées ne constituent pas une menace immédiate et généralisée. La NSA demande toutefois aux responsables de systèmes de sécurité nationale d'accélérer la transition, et prévient que des adversaires collectent déjà des données chiffrées pour les déchiffrer plus tard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste flou",
+        "text": "MacRumors relève qu'un premier communiqué de la NSA évoquait une menace importante pour les systèmes cryptographiques, tandis qu'un second, cosigné par la CISA, parlait d'absence de menace immédiate : deux messages difficiles à concilier. La nature exacte de ce qui est vulnérable n'a pas été divulguée. Selon MacRumors, le patron de Cloudflare, Matthew Prince, estime que tout ce qui repose sur RSA ou sur les courbes elliptiques est concerné, mais qu'il reste du temps avant d'éventuelles attaques. Aucune échéance américaine n'est fixée ; IBTimes UK rappelle que le centre britannique de cybersécurité vise 2031 pour les mises à niveau les plus urgentes et 2035 pour une migration complète."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Déclaration commune du 2 décembre 2026 (publiée par OpenAI)",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+      },
+      {
+        "label": "MacRumors, 3 décembre 2026",
+        "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+      },
+      {
+        "label": "IBTimes UK, 4 décembre 2026",
+        "url": "https://www.ibtimes.co.uk/big-tech-backs-post-quantum-cryptography-shift-1836698"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-02",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la cryptographie post-quantique ?",
+        "answer": "Des méthodes de chiffrement conçues pour résister à de futurs ordinateurs quantiques, dont les algorithmes sont normalisés aux États-Unis par l'institut NIST."
+      }
+    ]
+  },
+  {
+    "slug": "londres-1854-john-snow-la-pompe-de-broad-street-et-l-eau-qui-transmettait-le",
+    "title": "Londres, 1854 : John Snow, la pompe de Broad Street et l'eau qui transmettait le choléra",
+    "summary": "Fin août 1854, une épidémie de choléra tue 500 personnes en dix jours dans le quartier de Soho, à Londres. En reportant les décès sur une carte, le médecin John Snow désigne une pompe à eau de Broad Street, contre l'idée alors dominante d'une maladie transmise par l'air vicié. Ce récit éclaire une actualité toujours présente : selon l'OMS, 47 pays ont signalé du choléra en 2025, avec le plus grand nombre de décès déclarés depuis 1999.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au milieu du XIXe siècle, la plupart des médecins pensent que le choléra se transmet par un air vicié, le « miasme » ; John Snow soutient dès 1849 que le poison est avalé.",
+      "L'épidémie de Soho commence le 31 août 1854 et fait 500 morts en dix jours ; Snow cartographie les décès autour de la pompe de Broad Street, dont les autorités retirent la poignée.",
+      "La même année, Snow compare deux compagnies des eaux du sud de Londres et trouve une mortalité six fois plus forte chez les abonnés de celle qui puise l'eau en aval des égouts."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un médecin contre la théorie du mauvais air",
+        "text": "Né en 1813, John Snow commence un apprentissage médical à 14 ans à Newcastle et obtient sa licence de médecine en 1837, selon le Science History Institute. En 1832, à Killingworth, il observe que le choléra frappe d'abord l'intestin et en déduit que le poison est ingéré. Cette idée contredit la théorie du miasme, alors dominante, selon laquelle la maladie se propage par un air vicié. En 1849, il publie « On the Mode of Communication of Cholera » ; selon le London Museum, il y relie des décès du sud de Londres à deux compagnies des eaux, mais il est largement ignoré."
+      },
+      {
+        "kind": "fait",
+        "heading": "Soho, fin de l'été 1854",
+        "text": "L'épidémie éclate à Soho le 31 août 1854. En dix jours, 500 personnes meurent, indique le London Museum. Snow reporte les cas sur un plan du quartier à partir des adresses des victimes : chaque barre noire marque un décès, et la pompe de Broad Street apparaît au centre. Les autorités retirent la poignée de la pompe pour en empêcher l'usage ; on comprend plus tard qu'elle était contaminée par un égout qui fuyait. D'après le Science History Institute, la poignée est ensuite remise en place et les idées de Snow restent un temps sans suite."
+      },
+      {
+        "kind": "fait",
+        "heading": "La preuve par deux compagnies des eaux",
+        "text": "En 1854 également, Snow compare les abonnés de deux compagnies du sud de Londres. La Lambeth a déplacé sa prise d'eau en amont, à Thames Ditton ; la Southwark and Vauxhall puise toujours à Battersea Fields, en aval des rejets d'égouts. Sur une population d'environ 300 000 personnes, Snow trouve une mortalité six fois plus élevée dans les maisons desservies par la Southwark and Vauxhall. Snow meurt en 1858. Selon le London Museum, c'est la dernière épidémie de choléra de Londres, en 1866, qui apporte la preuve finale de sa théorie : elle frappe les quartiers de l'est alimentés par le réservoir d'Old Ford, qui n'étaient pas encore raccordés au nouveau réseau d'égouts de Bazalgette."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le choléra est une infection diarrhéique causée par l'ingestion d'eau ou d'aliments contaminés par la bactérie Vibrio cholerae, rappelle l'Organisation mondiale de la santé. Elle estime qu'il provoque chaque année de 1,3 à 4 millions de cas et de 21 000 à 143 000 décès dans le monde ; en 2025, 47 pays ont déclaré 451 499 cas et 7 870 décès, le plus haut nombre de décès signalés depuis 1999. La méthode de Snow, observer où tombent les malades et chercher ce qu'ils ont en commun, reste au cœur de l'épidémiologie ; sa conclusion, que l'eau potable et l'assainissement protègent, reste la première mesure de prévention citée par l'OMS, avec l'hygiène."
+      }
+    ],
+    "sources": [
+      {
+        "label": "London Museum, John Snow: Cholera & the Broad Street pump",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+      },
+      {
+        "label": "Science History Institute, John Snow Hunts the Blue Death (8 mars 2022)",
+        "url": "https://www.sciencehistory.org/stories/magazine/john-snow-hunts-the-blue-death/"
+      },
+      {
+        "label": "Organisation mondiale de la santé, Choléra, aide-mémoire (29 septembre 2026)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que disait la théorie du miasme sur la transmission du choléra ?",
+        "answer": "Qu'il se propageait par un air vicié que l'on respirait, idée que John Snow contestait en affirmant que le poison était avalé."
+      },
+      {
+        "question": "Comment John Snow a-t-il désigné la pompe de Broad Street en 1854 ?",
+        "answer": "En reportant sur un plan de Soho les décès à l'adresse des victimes : ils se regroupaient autour de la pompe de Broad Street."
+      },
+      {
+        "question": "Qu'a montré la comparaison des deux compagnies des eaux du sud de Londres ?",
+        "answer": "Les maisons servies par la compagnie qui puisait en aval des égouts avaient une mortalité six fois plus forte que celles servies par la compagnie qui puisait en amont."
+      },
+      {
+        "question": "Quelle est, selon l'OMS, la base de la prévention du choléra ?",
+        "answer": "L'accès à une eau sûre et à l'assainissement."
+      }
+    ]
+  },
+  {
+    "slug": "corn-laws-1846-quand-le-royaume-uni-a-supprime-ses-droits-de-douane-sur-le-ble",
+    "title": "Corn Laws, 1846 : quand le Royaume-Uni a supprimé ses droits de douane sur le blé",
+    "summary": "En 1815, à la fin des guerres contre la France, le Royaume-Uni ferme son marché au blé étranger tant que le prix du blé national reste en dessous d'un seuil élevé. Trente ans plus tard, sous la pression d'une ligue libre-échangiste et de la famine irlandaise, le Premier ministre conservateur Robert Peel fait abroger ces lois en 1846, au prix de la division de son parti. Ce récit éclaire les débats actuels sur les accords commerciaux et la protection agricole : abaisser une barrière douanière crée des gagnants et des perdants, et la bataille se joue autant au Parlement que dans l'opinion.",
+    "topic": "economie",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Votée en 1815, à la fin des guerres contre la France, la Corn Law interdit d'importer du blé étranger tant que le blé national ne coûte pas 80 shillings le « quarter », une unité de mesure du grain.",
+      "La Ligue contre les Corn Laws, basée à Manchester et dont Richard Cobden et John Bright sont les députés, fait campagne pour le libre-échange ; la famine irlandaise, à partir de 1845, pousse Peel à proposer l'abrogation début 1846.",
+      "Les Communes adoptent l'abrogation le 15 mai 1846 avec seulement 112 conservateurs pour et 241 contre ; les Corn Laws sont abrogées en juin 1846 et Peel, battu le 26 juin sur un autre texte, démissionne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "1815 : protéger la terre",
+        "text": "Selon l'historienne Marjie Bloy, sur le site Victorian Web, la Corn Law est votée en 1815, à la fin des guerres contre la France. Aucun blé étranger ne peut alors entrer au Royaume-Uni tant que le blé national ne coûte pas 80 shillings le « quarter », une unité de mesure du grain. La loi vise à préserver les profits exceptionnels des années de guerre, à une époque où la grande majorité des électeurs et des députés sont des propriétaires terriens."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une ligue et une famine",
+        "text": "Selon Victorian Web, une association contre les Corn Laws naît à Londres en 1836 ; refondée à Manchester en 1838, elle prend en 1839 le nom de Ligue contre les Corn Laws et installe à Manchester un siège très actif. En 1841, elle compte deux députés, Richard Cobden et John Bright, partisans du libre-échange. En 1845 commence la famine de la pomme de terre en Irlande. D'après le site du gouvernement britannique, Peel, incapable d'envoyer assez de nourriture en Irlande, juge que les Corn Laws doivent être abrogées ; début 1846, il présente son projet, mais une grande partie de son Parti conservateur refuse de le suivre."
+      },
+      {
+        "kind": "fait",
+        "heading": "1846 : l'abrogation et la chute de Peel",
+        "text": "D'après l'historienne Marjie Bloy, sur Victorian Web, la Chambre des communes adopte l'abrogation le 15 mai 1846 : seuls 112 conservateurs votent pour, 241 votent contre. Le texte prévoit une baisse progressive des droits sur trois ans. Selon le site du gouvernement britannique, les Corn Laws sont abrogées en juin 1846 par l'Importation Act, qui supprime les barrières aux importations de grain. Le 26 juin 1846, Peel est battu sur un projet de loi de coercition pour l'Irlande et démissionne aussitôt, sans demander de dissolution, indique Victorian Web."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire les débats commerciaux actuels",
+        "text": "Les négociations commerciales d'aujourd'hui, comme celles entre l'Union européenne et le Mercosur, opposent elles aussi consommateurs, exportateurs et agriculteurs exposés à la concurrence. L'épisode de 1846 montre qu'un choix douanier est d'abord un arbitrage entre groupes sociaux, et qu'un chef de gouvernement peut le payer de sa majorité. Les historiens discutent encore du poids respectif de la famine irlandaise, de la campagne de la Ligue et des convictions de Peel dans sa décision ; les sources consultées ici décrivent ces trois facteurs sans les hiérarchiser."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Victorian Web, M. Bloy, The Corn Laws",
+        "url": "https://victorianweb.org/history/cornlaws1.html"
+      },
+      {
+        "label": "Victorian Web, M. Bloy, The Repeal of the Corn Laws",
+        "url": "https://www.victorianweb.org/history/cornlaws2.html"
+      },
+      {
+        "label": "GOV.UK, History of Government, Sir Robert Peel",
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-peel-2nd-baronet"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que prévoyaient les Corn Laws adoptées au Royaume-Uni en 1815 ?",
+        "answer": "L'interdiction d'importer du blé étranger tant que le blé national ne coûtait pas 80 shillings le quarter, afin de préserver les profits des années de guerre."
+      },
+      {
+        "question": "Qui a mené la campagne contre les Corn Laws ?",
+        "answer": "La Ligue contre les Corn Laws, basée à Manchester, qui militait pour le libre-échange et dont Richard Cobden et John Bright étaient les députés."
+      },
+      {
+        "question": "Quand les Corn Laws ont-elles été abrogées ?",
+        "answer": "En juin 1846, par l'Importation Act, après un vote des Communes le 15 mai 1846."
+      },
+      {
+        "question": "Quel prix politique Robert Peel a-t-il payé pour l'abrogation des Corn Laws ?",
+        "answer": "Une grande partie de son parti a refusé de le suivre, seuls 112 conservateurs votant pour contre 241, et il a démissionné après avoir été battu le 26 juin 1846."
+      }
+    ]
+  },
+  {
     "slug": "8-decembre-1953-atomes-pour-la-paix-le-discours-d-eisenhower-qui-a-inspire-l",
     "title": "8 décembre 1953 : « Atomes pour la paix », le discours d'Eisenhower qui a inspiré l'AIEA",
     "summary": "Le 8 décembre 1953, devant l'Assemblée générale de l'ONU à New York, le président américain Dwight Eisenhower propose de mettre en commun de l'uranium et des matières fissiles dans une agence internationale chargée de leurs usages pacifiques. Le discours mène, en 1957, à la création de l'Agence internationale de l'énergie atomique, installée à Vienne. Ce récit éclaire le double rôle, encore débattu aujourd'hui, d'une agence née pour diffuser le nucléaire civil dans un monde qui craint la bombe.",

@@ -1,5 +1,785 @@
 [
   {
+    "slug": "30-octobre-1947-a-geneve-23-pays-signent-le-gatt-pour-baisser-les-droits-de",
+    "title": "30 octobre 1947 : à Genève, 23 pays signent le GATT pour baisser les droits de douane",
+    "summary": "Le 30 octobre 1947, 23 pays signent à Genève l'Accord général sur les tarifs douaniers et le commerce, le GATT. Conçu comme provisoire, en attendant une Organisation internationale du commerce qui ne verra jamais le jour, il encadre le commerce mondial jusqu'à la création de l'OMC en 1995. Ce récit éclaire les tensions commerciales actuelles : la règle de non-discrimination qu'il a installée est celle que remettent en cause les hausses de droits ciblées.",
+    "topic": "economie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 30 octobre 1947, 23 pays signent le GATT à Genève ; la première négociation aboutit à environ 45 000 concessions tarifaires portant sur 10 milliards de dollars d'échanges, soit environ un cinquième du commerce mondial, selon l'OMC.",
+      "Le GATT devait être provisoire : la charte de La Havane, qui créait une Organisation internationale du commerce, a été conclue en mars 1948 mais n'a pas été ratifiée, et les États-Unis y ont renoncé en 1950.",
+      "Huit cycles de négociations se succèdent jusqu'au cycle d'Uruguay (1986-1994) ; selon l'encyclopédie Britannica, les droits moyens sur les produits industriels passent d'environ 40 % en 1947 à moins de 5 % en 1993, et l'OMC remplace le GATT en 1995."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Genève, 1947 : un accord d'attente",
+        "text": "Selon l'Organisation mondiale du commerce, les négociations commencent en décembre 1945 entre 15 pays. Le 30 octobre 1947, le groupe compte 23 pays, qui signent l'Accord général sur les tarifs douaniers et le commerce, le GATT. Ces « parties contractantes » échangent environ 45 000 concessions tarifaires, qui touchent 10 milliards de dollars d'échanges, soit environ un cinquième du commerce mondial de l'époque. Les concessions s'appliquent dès 1948 par un protocole d'application provisoire."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'organisation qui n'a jamais existé",
+        "text": "Le GATT ne devait être qu'une étape. Une charte créant une Organisation internationale du commerce est conclue à La Havane en mars 1948, mais les ratifications nationales échouent. En 1950, le gouvernement américain annonce qu'il ne demandera pas au Congrès de la ratifier, ce qui enterre le projet. Le GATT, accord provisoire, reste alors pendant près d'un demi-siècle le seul cadre multilatéral du commerce des marchandises, de 1948 à 1994."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux principes et huit cycles",
+        "text": "D'après l'encyclopédie Britannica, le GATT repose sur la clause de la nation la plus favorisée : une baisse de droits accordée à un membre s'étend automatiquement à tous les autres. Il privilégie aussi les droits de douane plutôt que les quotas d'importation, qu'il cherche à supprimer. Huit cycles se succèdent, de Genève en 1947 au cycle d'Uruguay de 1986 à 1994. Le nombre de participants passe de 23 en 1947 à 62 pour le Kennedy Round (1964-1967), 102 pour le Tokyo Round (1973-1979) et 123 pour le cycle d'Uruguay, selon l'OMC. Britannica indique que les droits moyens sur les produits industriels sont passés d'environ 40 % de la valeur en 1947 à moins de 5 % en 1993."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire compte aujourd'hui",
+        "text": "Le cycle d'Uruguay débouche sur la création de l'OMC le 1er janvier 1995, qui reprend les principes du GATT. Quand un pays relève ses droits de douane pour certains partenaires seulement, c'est ce principe de non-discrimination, posé en 1947, qui est en jeu. L'histoire du GATT rappelle aussi qu'un accord présenté comme provisoire peut durer très longtemps, faute d'accord sur une institution plus ambitieuse. Le lien entre ces baisses de droits et la croissance du commerce d'après-guerre fait consensus dans ses grandes lignes, mais son ampleur exacte reste débattue par les économistes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Organisation mondiale du commerce, Understanding the WTO: The GATT years, from Havana to Marrakesh",
+        "url": "https://www.wto.org/english/theWTo_e/whatis_e/tif_e/fact4_e.htm"
+      },
+      {
+        "label": "Encyclopædia Britannica, General Agreement on Tariffs and Trade",
+        "url": "https://britannica.com/topic/General-Agreement-on-Tariffs-and-Trade"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "participants-cycles-gatt",
+        "kind": "comparaison",
+        "headline": "De 23 à 123 pays : les cycles du GATT ont attiré de plus en plus de participants",
+        "source": {
+          "label": "Organisation mondiale du commerce",
+          "url": "https://www.wto.org/english/theWTo_e/whatis_e/tif_e/fact4_e.htm"
+        },
+        "asOf": "1994-04-15",
+        "imageQuery": "conference hall flags",
+        "items": [
+          {
+            "value": 23,
+            "unit": "pays",
+            "label": "Genève",
+            "scope": "Participants",
+            "period": "1947"
+          },
+          {
+            "value": 62,
+            "unit": "pays",
+            "label": "Kennedy Round",
+            "scope": "Participants",
+            "period": "1964-1967"
+          },
+          {
+            "value": 102,
+            "unit": "pays",
+            "label": "Tokyo Round",
+            "scope": "Participants",
+            "period": "1973-1979"
+          },
+          {
+            "value": 123,
+            "unit": "pays",
+            "label": "Cycle d'Uruguay",
+            "scope": "Participants",
+            "period": "1986-1994"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "premier-cycle-concessions",
+        "kind": "stat",
+        "headline": "En 1947, environ 45 000 concessions tarifaires touchant 10 milliards de dollars d'échanges",
+        "source": {
+          "label": "Organisation mondiale du commerce",
+          "url": "https://www.wto.org/english/theWTo_e/whatis_e/tif_e/fact4_e.htm"
+        },
+        "asOf": "1947-10-30",
+        "imageQuery": "cargo ship port cranes",
+        "measure": {
+          "value": 45000,
+          "unit": "concessions tarifaires",
+          "label": "Premier cycle de Genève",
+          "scope": "23 pays signataires",
+          "period": "1947"
+        },
+        "context": "Environ un cinquième du commerce mondial de l'époque était concerné."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand et où le GATT a-t-il été signé ?",
+        "answer": "Le 30 octobre 1947, à Genève, par 23 pays."
+      },
+      {
+        "question": "Pourquoi le GATT devait-il être provisoire ?",
+        "answer": "Il devait précéder une Organisation internationale du commerce, prévue par la charte de La Havane de 1948, qui n'a jamais été ratifiée."
+      },
+      {
+        "question": "Que prévoit la clause de la nation la plus favorisée du GATT ?",
+        "answer": "Une baisse de droits de douane accordée à un membre s'étend automatiquement à tous les autres membres."
+      },
+      {
+        "question": "Quelle organisation a remplacé le GATT, et quand ?",
+        "answer": "L'Organisation mondiale du commerce, créée le 1er janvier 1995 à l'issue du cycle d'Uruguay."
+      }
+    ]
+  },
+  {
+    "slug": "18-janvier-1800-des-banquiers-prives-et-bonaparte-fondent-la-banque-de-france",
+    "title": "18 janvier 1800 : des banquiers privés et Bonaparte fondent la Banque de France",
+    "summary": "Le 18 janvier 1800, à l'instigation du Premier consul Bonaparte, un groupe de banquiers fonde la Banque de France, société privée au capital prévu de 30 millions de francs. Il lui faudra un siècle et demi, de 1803 à 1945, pour devenir la banque centrale publique que l'on connaît, puis 1993 pour être indépendante. Ce récit éclaire les débats actuels sur l'indépendance des banques centrales et leurs relations avec les États endettés.",
+    "topic": "finance",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque de France est fondée le 18 janvier 1800 par des banquiers, à l'instigation de Bonaparte ; c'est une société privée, avec un capital prévu de 30 millions de francs en 30 000 actions de 1 000 francs, que l'on met deux ans et demi à placer.",
+      "En 1803, elle obtient le privilège exclusif d'émettre des billets à Paris ; après la crise de 1805, liée aux besoins de la guerre, la loi de 1806 place à sa tête un gouverneur nommé et révocable par le chef de l'État.",
+      "Le monopole d'émission s'étend à toute la France en 1848 ; la Banque est nationalisée le 2 décembre 1945, devient indépendante pour la politique monétaire par la loi du 4 août 1993 et rejoint l'Eurosystème le 1er janvier 1999."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une banque privée voulue par le Premier consul",
+        "text": "Au lendemain du coup d'État de Brumaire, des banquiers parisiens, parmi lesquels Perregaux, Le Couteulx, Mallet et Perier, lancent le projet par une lettre du 6 janvier 1800, rapporte la Fondation Napoléon. La Banque de France est fondée le 18 janvier 1800 « à l'instigation » du Premier consul, selon la Banque de France elle-même : une société privée qui est aussi une « banque publique ». Le capital prévu est de 30 millions de francs, divisé en 30 000 actions de 1 000 francs ; il faut deux ans et demi pour les placer. Bonaparte en souscrit lui-même 30."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le privilège des billets et la crise de 1805",
+        "text": "Par une loi promulguée le 14 avril 1803, la Banque obtient pour quinze ans le monopole de l'émission des billets à Paris, et son capital est porté à 45 millions. À l'été et à l'automne 1805, les besoins de la guerre et la pénurie du Trésor provoquent une crise : la circulation des billets double alors que l'encaisse métallique fond, d'après la Fondation Napoléon. La crise se dénoue avec la nouvelle de la victoire d'Austerlitz. La loi du 22 avril 1806 place alors à la tête de la Banque un gouverneur nommé et révocable par le chef de l'État, sans la signature duquel aucune décision du Conseil général ne s'exécute."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'une banque d'actionnaires à une banque centrale indépendante",
+        "text": "La Banque de France retrace ensuite les étapes : monopole d'émission étendu à toute la France en 1848, les banques départementales devenant ses succursales ; nouveaux statuts plaçant son Conseil général sous contrôle de l'État en 1936 ; nationalisation le 2 décembre 1945. La loi du 4 août 1993 lui donne l'indépendance dans la définition et la conduite de la politique monétaire, avant son entrée dans l'Eurosystème avec la naissance de l'euro, le 1er janvier 1999."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cette histoire dit des débats actuels",
+        "text": "La crise de 1805 montre une tension qui traverse toute l'histoire des banques centrales : un État pressé par ses dépenses peut être tenté de s'appuyer sur l'institution qui émet la monnaie. La réponse de 1806 a été un contrôle accru du pouvoir politique ; celle de 1993, à l'inverse, l'indépendance. Ces deux solutions opposées éclairent les discussions d'aujourd'hui sur le rôle de la BCE face aux dettes publiques. Le jugement sur l'action personnelle de Napoléon varie selon les historiens : la Fondation Napoléon insiste sur son intervention constante, la Banque parle plus sobrement de son « instigation »."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, The Banque de France in a few dates",
+        "url": "https://www.banque-france.fr/en/banque-de-france/institution-rooted-history/founding-history-banque-de-france"
+      },
+      {
+        "label": "Fondation Napoléon, La Banque de France, fille du coup d'État de Brumaire et institution majeure des « masses de granit » napoléoniennes",
+        "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-banque-de-france-une-des-grandes-institutions-napoleoniennes/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand la Banque de France a-t-elle été fondée ?",
+        "answer": "Le 18 janvier 1800, par des banquiers, à l'instigation du Premier consul Bonaparte."
+      },
+      {
+        "question": "Quel était le statut de la Banque de France à sa création ?",
+        "answer": "Une société privée, au capital prévu de 30 millions de francs en 30 000 actions de 1 000 francs."
+      },
+      {
+        "question": "Quel privilège la Banque de France obtient-elle en 1803 ?",
+        "answer": "Le monopole de l'émission des billets à Paris, étendu à toute la France en 1848."
+      },
+      {
+        "question": "Quand la Banque de France a-t-elle été nationalisée ?",
+        "answer": "Le 2 décembre 1945."
+      },
+      {
+        "question": "Depuis quand la Banque de France est-elle indépendante pour la politique monétaire ?",
+        "answer": "Depuis la loi du 4 août 1993, avant son entrée dans l'Eurosystème le 1er janvier 1999."
+      }
+    ]
+  },
+  {
+    "slug": "26-avril-1956-l-ideal-x-embarque-58-conteneurs-et-change-la-logistique-des",
+    "title": "26 avril 1956 : l'Ideal X embarque 58 conteneurs et change la logistique des usines",
+    "summary": "Le 26 avril 1956, un ancien pétrolier rebaptisé Ideal X quitte Port Newark, près de New York, pour Houston avec 58 conteneurs sur son pont. Derrière ce voyage, un transporteur routier, Malcom McLean, qui veut charger des boîtes plutôt que des sacs et des caisses. Ce récit éclaire l'actualité des chaînes d'approvisionnement : la production mondialisée des usines repose sur cette boîte standard.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 26 avril 1956, l'Ideal X, un pétrolier T2 converti, quitte Port Newark pour Houston avec 58 conteneurs sur le pont, en plus d'une cargaison de pétrole ; il arrive cinq jours plus tard.",
+      "Selon l'autorité portuaire de New York et du New Jersey, une grue pose un conteneur toutes les sept minutes et le chargement prend moins de huit heures, bien moins que la manutention classique.",
+      "D'après la référence universitaire The Geography of Transport Systems, charger un navire coûtait 5,83 dollars la tonne en manutention classique, contre moins de 0,16 dollar avec la méthode de l'Ideal X."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un transporteur routier lassé d'attendre",
+        "text": "Malcom McLean, propriétaire d'une entreprise de camionnage, a raconté avoir attendu plusieurs jours, en 1937, que des dockers chargent ses balles de coton, rapporte l'ouvrage de référence The Geography of Transport Systems. En 1955, selon l'autorité portuaire de New York et du New Jersey, il vend son entreprise de camions 25 millions de dollars et achète la compagnie maritime Pan-Atlantic, future Sea-Land. Son idée : charger directement des caisses de camion sur un navire, sans décharger leur contenu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le voyage du 26 avril 1956",
+        "text": "Le 26 avril 1956, l'Ideal X, un ancien pétrolier T2 de 524 pieds converti pour l'occasion, quitte le poste 24 de Port Newark pour Houston, au Texas. Il transporte 58 conteneurs de 35 pieds de long sur son pont, en plus d'une cargaison de 15 000 tonnes de produits pétroliers, et arrive cinq jours plus tard. Une grue pose un conteneur toutes les sept minutes ; le chargement prend moins de huit heures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des navires de plus en plus grands",
+        "text": "Le 4 octobre 1957, le Gateway City quitte à son tour Port Newark, avec une capacité de 226 conteneurs, selon l'autorité portuaire. En 1972, les navires de Sea-Land peuvent en transporter plus de 1 000. Sea-Land est fondée en 1960 et rachetée par Maersk en 1999 ; l'Ideal X, lui, transporte des conteneurs jusqu'en 1964, année où il est démoli. L'écart de coût cité par The Geography of Transport Systems est spectaculaire : 5,83 dollars la tonne pour charger un navire de taille moyenne de façon classique en 1956, contre moins de 0,16 dollar avec la méthode de l'Ideal X."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce voyage concerne les usines d'aujourd'hui",
+        "text": "En rendant le transport par mer moins cher et plus rapide, le conteneur a permis de répartir la fabrication d'un produit entre plusieurs pays, puis de faire voyager les pièces d'une usine à l'autre. C'est ce modèle que les entreprises réexaminent aujourd'hui quand elles parlent de chaînes d'approvisionnement résilientes ou de relocalisation. Attribuer à ce seul voyage la mondialisation industrielle serait toutefois excessif : l'essor du conteneur a pris des années et a reposé aussi sur la normalisation des boîtes et l'équipement des ports, qui ne sont pas détaillés ici."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Geography of Transport Systems (J.-P. Rodrigue, Hofstra University), First Containership, Ideal-X, 1956",
+        "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
+      },
+      {
+        "label": "Port Authority of New York and New Jersey, Port Newark: How Malcom McLean's box changes the world",
+        "url": "https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé le 26 avril 1956 à Port Newark ?",
+        "answer": "L'Ideal X, un ancien pétrolier converti, est parti pour Houston avec 58 conteneurs sur son pont."
+      },
+      {
+        "question": "Qui a lancé le transport maritime par conteneurs avec l'Ideal X ?",
+        "answer": "Malcom McLean, un transporteur routier devenu armateur, fondateur de Sea-Land."
+      },
+      {
+        "question": "Combien de temps a pris le chargement de l'Ideal X ?",
+        "answer": "Moins de huit heures, une grue posant un conteneur toutes les sept minutes."
+      },
+      {
+        "question": "Quel écart de coût le conteneur a-t-il permis selon les chiffres de 1956 ?",
+        "answer": "5,83 dollars la tonne en manutention classique, contre moins de 0,16 dollar avec la méthode de l'Ideal X."
+      }
+    ]
+  },
+  {
+    "slug": "aout-2012-washington-oblige-les-industriels-a-dire-si-leur-etain-vient-du-congo",
+    "title": "Août 2012 : Washington oblige les industriels à dire si leur étain vient du Congo",
+    "summary": "Le 22 août 2012, le gendarme boursier américain, la SEC, adopte la règle d'application de l'article 1502 de la loi Dodd-Frank : les sociétés cotées aux États-Unis doivent dire si l'étain, le tantale, le tungstène ou l'or de leurs produits viennent de la République démocratique du Congo ou de ses voisins. L'Union européenne a suivi avec son propre règlement, appliqué depuis 2021. Ce récit éclaire l'actualité des minerais congolais, du cobalt aux restrictions d'exportation.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 22 août 2012, la SEC adopte la règle tirée de l'article 1502 de la loi Dodd-Frank : les émetteurs qui utilisent étain, tantale, tungstène ou or doivent enquêter sur leur origine et le déclarer chaque année.",
+      "Le Congrès voulait couper une source de financement des groupes armés de la région de la RD Congo, dont l'exploitation et le commerce de ces minerais contribuaient selon lui à une grave crise humanitaire.",
+      "Les premiers rapports étaient dus le 31 mai 2014 ; la règle a ensuite été contestée en justice. L'Union européenne applique depuis le 1er janvier 2021 son propre règlement, à toutes les zones de conflit ou à haut risque du monde."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une loi financière qui parle de mines",
+        "text": "Après la crise de 2008, la loi américaine Dodd-Frank réforme Wall Street. Son article 1502 traite pourtant d'un tout autre sujet : les minerais extraits en République démocratique du Congo et dans les pays voisins. Selon la SEC, le Congrès craignait que l'exploitation et le commerce de ces « minerais de conflit » par des groupes armés financent le conflit dans la région et contribuent à une situation d'urgence humanitaire. Quatre minerais sont visés : l'étain, le tantale, le tungstène et l'or."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle du 22 août 2012",
+        "text": "Le 22 août 2012, la SEC adopte la règle d'application, en vigueur le 13 novembre 2012. Les sociétés qui lui déclarent leurs comptes et utilisent ces minerais dans leurs produits doivent mener une enquête de bonne foi sur le pays d'origine. Si les minerais peuvent venir de la RD Congo ou d'un pays voisin, et ne proviennent pas du recyclage, elles doivent conduire une diligence raisonnable et publier un rapport, soumis à un audit indépendant, en annexe d'un formulaire appelé Form SD. Les obligations portent sur l'année civile 2013 ; les premiers rapports sont dus le 31 mai 2014."
+      },
+      {
+        "kind": "fait",
+        "heading": "Recours en justice et relais européen",
+        "text": "La règle est attaquée devant les tribunaux : la SEC publie la décision d'un tribunal de district qui la confirme, puis une décision d'appel avec renvoi et, en 2014, une ordonnance de suspension partielle, dont sa page ne détaille pas la portée. L'Union européenne adopte de son côté le règlement 2017/821, qui couvre les mêmes quatre minerais. Depuis le 1er janvier 2021, entre 600 et 1 000 importateurs européens doivent exercer une diligence raisonnable sur ces minerais, quelle que soit leur origine, et environ 500 fonderies et affineries sont concernées indirectement, selon la Commission européenne, qui s'appuie sur le guide de l'OCDE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce tournant dit de l'actualité",
+        "text": "Avec l'article 1502, la provenance d'un métal est devenue une information que les industriels doivent publier, et non plus seulement un sujet de diplomatie. Les débats actuels sur la traçabilité du cobalt ou sur les exportations congolaises reprennent cette logique. Les effets réels de la règle américaine sur les groupes armés et sur les mineurs artisanaux restent discutés : cet article ne tranche pas ce débat, faute de bilan officiel consulté."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC, Conflict Minerals, Final Rule (release 34-67716)",
+        "url": "https://www.sec.gov/rules/2012/08/conflict-minerals"
+      },
+      {
+        "label": "SEC, Fact Sheet: Disclosing the Use of Conflict Minerals",
+        "url": "https://www.sec.gov/News/Article/Detail/Article/1365171562058"
+      },
+      {
+        "label": "Commission européenne, Conflict Minerals Regulation: the regulation explained",
+        "url": "https://policy.trade.ec.europa.eu/development-and-sustainability/conflict-minerals-regulation/regulation-explained_en"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quels minerais sont visés par l'article 1502 de la loi Dodd-Frank ?",
+        "answer": "L'étain, le tantale, le tungstène et l'or."
+      },
+      {
+        "question": "Quand la SEC a-t-elle adopté sa règle sur les minerais de conflit ?",
+        "answer": "Le 22 août 2012."
+      },
+      {
+        "question": "Pourquoi le Congrès américain a-t-il voulu tracer ces minerais ?",
+        "answer": "Il craignait que leur exploitation et leur commerce par des groupes armés financent le conflit dans la région de la RD Congo."
+      },
+      {
+        "question": "Depuis quand le règlement européen sur les minerais de conflit s'applique-t-il ?",
+        "answer": "Depuis le 1er janvier 2021, à toutes les origines, pas seulement la RD Congo."
+      }
+    ]
+  },
+  {
+    "slug": "novembre-1974-apres-l-embargo-petrolier-nait-l-agence-internationale-de-l",
+    "title": "Novembre 1974 : après l'embargo pétrolier, naît l'Agence internationale de l'énergie",
+    "summary": "Le 15 novembre 1974, en réponse au choc pétrolier de 1973-1974, les pays de l'OCDE créent l'Agence internationale de l'énergie et signent l'accord qui oblige ses membres à garder des stocks de pétrole d'urgence. La France n'y entre qu'en 1992. Ce récit éclaire l'actualité : ce mécanisme de stocks a été activé six fois, la dernière le 11 mars 2026.",
+    "topic": "energie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 15 novembre 1974, le Conseil de l'OCDE crée l'Agence internationale de l'énergie et l'accord sur un programme international de l'énergie est signé, selon le département d'État américain ; l'AIE date la signature au 18 novembre.",
+      "Chaque membre doit détenir des stocks de pétrole équivalant à au moins 90 jours de ses importations nettes ; ces stocks servent aux actions collectives en cas de rupture d'approvisionnement.",
+      "La France, qui craignait de froisser les pays producteurs, ne rejoint l'agence qu'en 1992 ; les actions collectives ont eu lieu en 1991, 2005, 2011, deux fois en 2022, et le 11 mars 2026."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Naître d'un embargo",
+        "text": "L'Agence internationale de l'énergie est née, selon ses propres termes, en réponse à la crise pétrolière de 1973-1974, quand un embargo décidé par de grands producteurs a porté les prix à des niveaux historiques. D'après les archives diplomatiques du département d'État américain, elle est formellement créée lors de la réunion du Conseil de l'OCDE du 15 novembre 1974, le jour même où est signé l'accord relatif à un programme international de l'énergie. L'AIE, elle, date la signature de son accord fondateur au 18 novembre 1974 : les deux sources ne concordent pas sur le jour exact."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des membres fondateurs, et une absente",
+        "text": "Les archives américaines énumèrent 16 membres d'origine : l'Autriche, la Belgique, le Canada, le Danemark, l'Allemagne de l'Ouest, l'Irlande, l'Italie, le Japon, le Luxembourg, les Pays-Bas, l'Espagne, la Suède, la Suisse, la Turquie, le Royaume-Uni et les États-Unis. L'AIE compte aujourd'hui 17 pays fondateurs en ajoutant la Norvège. La France reste à l'écart : elle craint de s'aliéner les pays producteurs et propose plutôt une conférence tripartite sur le pétrole. Elle ne devient membre qu'en 1992, en même temps que la Finlande."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre-vingt-dix jours de réserve",
+        "text": "Le cœur du dispositif est une obligation de stockage : chaque pays membre doit détenir des stocks de pétrole équivalant à au moins 90 jours de ses importations nettes. En cas de rupture grave, l'agence peut coordonner une mise sur le marché collective. Elle l'a fait en 1991 avant la guerre du Golfe, en 2005 après les ouragans Katrina et Rita, en 2011 pendant la guerre civile libyenne, deux fois en 2022 après l'invasion de l'Ukraine par la Russie, et une sixième fois, la plus importante, annoncée le 11 mars 2026 en réponse au conflit au Moyen-Orient."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "La logique de 1974 reste celle d'aujourd'hui : des pays importateurs mettent en commun leurs réserves pour ne pas se disputer le pétrole en pleine crise. L'élargissement de l'agence, qui associe désormais de grands pays émergents, traduit un déplacement de la demande mondiale. Mesurer l'effet exact de ces mises sur le marché sur les prix reste difficile, car elles interviennent en même temps que d'autres facteurs : les sources consultées n'en donnent pas d'estimation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence internationale de l'énergie, History of the IEA",
+        "url": "https://www.iea.org/about/history"
+      },
+      {
+        "label": "Agence internationale de l'énergie, Oil security and emergency response",
+        "url": "https://www.iea.org/about/oil-security-and-emergency-response"
+      },
+      {
+        "label": "Office of the Historian, U.S. Department of State, FRUS 1969-1976, vol. XXXVII, Editorial Note 20",
+        "url": "https://history.state.gov/historicaldocuments/frus1969-76v37/d20"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'Agence internationale de l'énergie a-t-elle été créée ?",
+        "answer": "En réponse à la crise pétrolière de 1973-1974 et à l'embargo qui avait porté les prix à des niveaux historiques."
+      },
+      {
+        "question": "Quel stock de pétrole chaque membre de l'AIE doit-il détenir ?",
+        "answer": "Des stocks équivalant à au moins 90 jours de ses importations nettes de pétrole."
+      },
+      {
+        "question": "Quand la France a-t-elle rejoint l'AIE ?",
+        "answer": "En 1992, après être restée à l'écart par crainte de s'aliéner les pays producteurs."
+      },
+      {
+        "question": "Combien d'actions collectives de stocks l'AIE a-t-elle menées ?",
+        "answer": "Six : en 1991, 2005, 2011, deux fois en 2022, et la plus importante annoncée le 11 mars 2026."
+      }
+    ]
+  },
+  {
+    "slug": "love-canal-1978-le-quartier-bati-sur-21-000-tonnes-de-dechets-chimiques",
+    "title": "Love Canal, 1978 : le quartier bâti sur 21 000 tonnes de déchets chimiques",
+    "summary": "À Niagara Falls, dans l'État de New York, un ancien canal rempli de déchets chimiques par Hooker entre 1942 et 1953 devient en 1978 un quartier évacué. Récit de la crise qui a conduit à la loi américaine « Superfund » de 1980, d'après l'Agence américaine de protection de l'environnement (EPA) et les archives de l'université de Buffalo.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "De 1942 à 1953 environ, la société Hooker déverse dans un ancien canal de Niagara Falls quelque 21 000 tonnes de produits chimiques et de déchets dangereux, selon l'EPA.",
+      "Le 7 mai 1953, Hooker cède le terrain au conseil scolaire pour 1 dollar, avec un acte qui l'exonère de toute responsabilité future ; une école et des maisons y sont construites.",
+      "Après deux déclarations d'urgence, en août 1978 et en mai 1980, environ 950 familles sont évacuées ; le Congrès adopte la loi Superfund le 11 décembre 1980."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un canal abandonné devenu décharge",
+        "text": "Dans les années 1890, William T. Love fait creuser un canal près des chutes du Niagara pour une centrale hydroélectrique, puis abandonne le projet. De 1942 à 1953 environ, la société Hooker Chemicals & Plastics y enfouit, selon l'EPA, environ 21 000 tonnes de produits chimiques et de déchets dangereux. Le 7 mai 1953, d'après la chronologie conservée par les archives de l'université de Buffalo, Hooker vend le terrain au conseil scolaire de Niagara Falls pour 1 dollar ; l'acte de vente écarte toute responsabilité future de l'entreprise. Une école est construite sur le site et des terrains voisins sont vendus pour des maisons."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les odeurs, puis l'urgence",
+        "text": "Selon l'EPA, des habitants signalent dès les années 1960 des odeurs et des résidus. Dans les années 1970, une eau souterraine chargée de plus de 80 produits chimiques industriels gagne les égouts, les ruisseaux et les jardins. Le 2 août 1978, l'État de New York déclare l'urgence, ferme l'école de la 99e Rue et ordonne l'évacuation des femmes enceintes et des enfants de moins de deux ans. Le 7 août, le président Jimmy Carter approuve une aide d'urgence qui permet à l'État de racheter les maisons de 236 familles."
+      },
+      {
+        "kind": "fait",
+        "heading": "La colère des habitants et l'évacuation",
+        "text": "Le 20 décembre 1979, l'EPA annonce poursuivre Hooker en justice. Le 17 mai 1980, l'agence fait état de lésions chromosomiques chez 11 des 36 habitants testés, selon la chronologie de Buffalo ; deux jours plus tard, des habitants en colère retiennent deux de ses agents pendant environ six heures. Le 21 mai 1980, une seconde déclaration d'urgence ouvre la voie au relogement de 710 autres familles. Au total, l'EPA indique qu'environ 950 familles ont été évacuées d'une zone de dix pâtés de maisons autour de la décharge."
+      },
+      {
+        "kind": "fait",
+        "heading": "La loi Superfund et la suite",
+        "text": "Le 11 décembre 1980, le Congrès adopte la loi CERCLA, dite Superfund, qui organise le nettoyage des sites contaminés aux États-Unis. L'EPA présente Love Canal comme la crise qui a révélé un problème national. Le site est retiré de la liste nationale des sites prioritaires du Superfund en 2004 ; selon l'agence, plus de 260 maisons autrefois évacuées ont été rénovées et revendues, et plus de 100 puits surveillent toujours les eaux souterraines."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Love Canal reste la référence chaque fois que se pose la question de savoir qui doit payer le nettoyage de déchets enfouis des décennies plus tôt : le producteur, l'acheteur du terrain ou la collectivité. La réponse américaine de 1980, faire peser la charge sur les responsables quand on peut les identifier, rejoint l'idée du « pollueur-payeur » qui structure aujourd'hui encore les politiques de déchets. Le lien précis entre la décharge et l'état de santé des habitants a, lui, longtemps été débattu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA – Love Canal Revealed National Problem, Superfund Provided Solution",
+        "url": "https://www.epa.gov/archive/epa/newsreleases/love-canal-revealed-national-problem-superfund-provided-solution.html"
+      },
+      {
+        "label": "University at Buffalo Libraries – Love Canal Chronologies",
+        "url": "https://library.buffalo.edu/archives/lovecanal/about/chronologies.html"
+      },
+      {
+        "label": "EPA – EPA History: Love Canal",
+        "url": "https://epa.gov/history/epa-history-love-canal"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien de tonnes de déchets chimiques Hooker a-t-elle enfouies à Love Canal, selon l'EPA ?",
+        "answer": "Environ 21 000 tonnes de produits chimiques et de déchets dangereux, entre 1942 et 1953 environ."
+      },
+      {
+        "question": "Pour quel prix Hooker a-t-elle cédé le terrain de Love Canal au conseil scolaire en 1953 ?",
+        "answer": "Pour 1 dollar, avec un acte qui écartait toute responsabilité future de l'entreprise."
+      },
+      {
+        "question": "Combien de familles ont été évacuées à Love Canal ?",
+        "answer": "Environ 950 familles, selon l'EPA, d'une zone de dix pâtés de maisons autour de la décharge."
+      },
+      {
+        "question": "Quelle loi américaine a été adoptée le 11 décembre 1980 après Love Canal ?",
+        "answer": "La loi CERCLA, dite Superfund, qui organise le nettoyage des sites contaminés aux États-Unis."
+      }
+    ]
+  },
+  {
+    "slug": "14-juin-1972-apres-printemps-silencieux-les-etats-unis-interdisent-le-ddt",
+    "title": "14 juin 1972 : après « Printemps silencieux », les États-Unis interdisent le DDT",
+    "summary": "Dix ans après le livre de Rachel Carson, l'Agence américaine de protection de l'environnement annule presque tous les usages du DDT, l'insecticide vedette de l'après-guerre. Récit de ce tournant, d'après les archives de l'EPA et le Rachel Carson Center de Munich.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Mis au point au début de la Seconde Guerre mondiale, le DDT est le premier insecticide moderne ; environ 675 000 tonnes sont épandues aux États-Unis en trente ans, selon l'EPA.",
+      "En 1962, le livre de Rachel Carson « Printemps silencieux » alerte l'opinion ; Kennedy en parle dès le 29 août 1962 et un rapport de ses conseillers scientifiques paraît le 15 mai 1963.",
+      "Le 14 juin 1972, l'administrateur de l'EPA William Ruckelshaus annule presque tous les usages du DDT ; l'interdiction générale prend effet le 31 décembre 1972."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'insecticide de l'après-guerre",
+        "text": "Selon l'EPA, le DDT est mis au point au début de la Seconde Guerre mondiale comme premier insecticide moderne et sert d'abord contre le paludisme, le typhus et d'autres maladies transmises par les insectes. Son usage agricole et commercial se généralise à la fin des années 1940. L'agence estime qu'environ 675 000 tonnes ont été épandues aux États-Unis en trente ans ; le pic est atteint en 1959, avec près de 80 millions de livres, avant une chute à environ 13 millions de livres en 1971, surtout sur le coton."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un livre qui alerte l'opinion",
+        "text": "En 1962, « Printemps silencieux » (Silent Spring), de la biologiste Rachel Carson, éveille l'inquiétude du public sur les dangers des pesticides, rappelle l'EPA. Selon le Rachel Carson Center, le président John F. Kennedy évoque le livre lors d'une conférence de presse le 29 août 1962 et charge un groupe de son comité consultatif scientifique d'enquêter ; son rapport paraît le 15 mai 1963. Rachel Carson témoigne devant le Sénat le 4 juin 1963."
+      },
+      {
+        "kind": "fait",
+        "heading": "La décision de 1972",
+        "text": "L'EPA est créée en 1970 et reprend la réglementation des pesticides. Après trois ans d’enquêtes gouvernementales, son administrateur William D. Ruckelshaus signe le 14 juin 1972 une décision qui annule presque toutes les autorisations restantes du DDT, sauf pour la santé publique, la quarantaine, quelques usages mineurs et l'exportation. L'interdiction générale prend effet le 31 décembre 1972, pour laisser aux agriculteurs le temps de passer à des produits de substitution. Les fabricants contestent alors la décision en justice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les raisons invoquées",
+        "text": "L'EPA a fondé sa décision sur les effets du DDT sur l'environnement, notamment sur la faune, et sur des risques possibles pour la santé humaine. L'agence souligne que le produit est très persistant, s'accumule dans les graisses et peut voyager loin dans l'atmosphère ; il est classé cancérogène probable pour l'être humain. La convention de Stockholm sur les polluants organiques persistants interdit aujourd'hui ses usages, à l'exception d'une dérogation limitée contre les moustiques vecteurs du paludisme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Chaque débat actuel sur l'interdiction ou la prolongation d'un pesticide rejoue en partie celui du DDT : un produit efficace et bon marché, des effets sur la faune qui apparaissent avec le temps, et une décision publique prise au nom de la précaution. Le cas reste aussi discuté pour la lutte contre le paludisme, où le DDT conserve une place limitée en pulvérisation à l'intérieur des maisons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA – DDT Ban Takes Effect (communiqué de 1972, archives)",
+        "url": "https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html"
+      },
+      {
+        "label": "EPA – DDT, A Brief History and Status",
+        "url": "https://www.epa.gov/ingredients-used-pesticide-products/ddt-brief-history-and-status"
+      },
+      {
+        "label": "Rachel Carson Center – The US Federal Government Responds",
+        "url": "https://www.environmentandsociety.org/exhibitions/silent-spring/us-federal-government-responds"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel livre de Rachel Carson a alerté l'opinion sur les pesticides en 1962 ?",
+        "answer": "« Printemps silencieux » (Silent Spring), qui a éveillé l'inquiétude du public sur les dangers des pesticides."
+      },
+      {
+        "question": "Quand l'EPA a-t-elle annulé presque tous les usages du DDT aux États-Unis ?",
+        "answer": "Le 14 juin 1972, par une décision de son administrateur William Ruckelshaus ; l'interdiction générale a pris effet le 31 décembre 1972."
+      },
+      {
+        "question": "Pourquoi le DDT pose-t-il problème pour l'environnement ?",
+        "answer": "Il est très persistant, s'accumule dans les graisses des êtres vivants et peut voyager loin dans l'atmosphère."
+      },
+      {
+        "question": "Quel usage du DDT la convention de Stockholm autorise-t-elle encore ?",
+        "answer": "Une dérogation limitée pour lutter contre les moustiques qui transmettent le paludisme."
+      }
+    ]
+  },
+  {
+    "slug": "30-avril-1993-le-cern-offre-le-web-au-monde-sans-licence-ni-redevance",
+    "title": "30 avril 1993 : le CERN offre le Web au monde, sans licence ni redevance",
+    "summary": "Le 30 avril 1993, le laboratoire européen de physique des particules verse dans le domaine public les logiciels du World Wide Web inventé par Tim Berners-Lee. Récit de cette décision et de ses suites, d'après le CERN et le World Wide Web Consortium (W3C).",
+    "topic": "technologie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 30 avril 1993, le CERN place dans le domaine public les trois composants du Web : un navigateur simple en mode texte, un serveur de base et une bibliothèque de code commune.",
+      "Tim Berners-Lee, l'inventeur du Web, défend cette ouverture ; il avait présenté le Web en août 1991 dans un courriel qui disait simplement : « Essayez-le ».",
+      "En 1994, Berners-Lee fonde le W3C ; en 2003, celui-ci adopte une politique des brevets visant des standards utilisables sans redevance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un document d'une page",
+        "text": "Le 30 avril 1993, le CERN déclare dans le domaine public les trois éléments logiciels du World Wide Web : un navigateur élémentaire en mode texte, un serveur de base et une bibliothèque de code commune. Chacun peut désormais les utiliser, les modifier et les diffuser, gratuitement. Selon le W3C, Tim Berners-Lee, qui avait inventé le Web au laboratoire, a plaidé pour cette décision. Le Web existait alors depuis environ deux ans : en août 1991, Berners-Lee l'avait présenté par courriel avec ces mots, « Try it »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du domaine public à la licence ouverte",
+        "text": "Le CERN raconte que la suite a été moins simple qu'il n'y paraît. À l'été 1994, Tim Berners-Lee quitte le laboratoire pour fonder le World Wide Web Consortium au MIT. François Flückiger reprend son équipe, qui prépare la version 3 du serveur du CERN. Le 15 novembre 1994, il annonce que les nouvelles versions resteront gratuites, le CERN gardant le droit d'auteur : la version 3.0 devient la première publication du CERN sous licence ouverte, et sa dernière publication de logiciel Web. En juillet 1995, le MIT publie une version 3.1 sous une licence très proche."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des standards sans redevance",
+        "text": "Le W3C, fondé en 1994, rassemble entreprises, personnel permanent et public pour écrire des standards ouverts du Web. En mai 2003, presque dix ans après la décision du CERN, il adopte une politique des brevets dont le but est que ses recommandations puissent être mises en œuvre sans redevance. En 2023, le consortium indiquait avoir publié plus de 11 000 documents, dont 470 standards du Web."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le choix de 1993 est souvent cité pour expliquer pourquoi le Web, contrairement à d'autres réseaux de l'époque, s'est imposé partout : personne ne devait payer pour s'en servir ou bâtir dessus. Le même débat revient aujourd'hui pour les modèles d'intelligence artificielle ou les protocoles de messagerie, entre ouverture totale, licences contrôlées et technologies fermées. Le CERN lui-même note qu'il préférerait désormais des licences libres standard plutôt qu'un simple domaine public."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CERN – Licensing the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+      },
+      {
+        "label": "W3C – 30th anniversary of licensing the Web for general use and at no cost",
+        "url": "https://w3.org/blog/2023/30th-anniversary-of-licensing-the-web-for-general-use-and-at-no-cost"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que décide le CERN le 30 avril 1993 ?",
+        "answer": "Il place dans le domaine public les logiciels du Web : un navigateur en mode texte, un serveur de base et une bibliothèque de code commune."
+      },
+      {
+        "question": "Qui a inventé le Web au CERN ?",
+        "answer": "Tim Berners-Lee, qui a plaidé pour que ses logiciels soient offerts à tous gratuitement."
+      },
+      {
+        "question": "Quelle organisation Tim Berners-Lee fonde-t-il en 1994 ?",
+        "answer": "Le World Wide Web Consortium (W3C), installé au MIT, qui écrit des standards ouverts du Web."
+      },
+      {
+        "question": "Que vise la politique des brevets adoptée par le W3C en 2003 ?",
+        "answer": "Que ses recommandations puissent être mises en œuvre sans payer de redevance."
+      }
+    ]
+  },
+  {
+    "slug": "addis-abeba-25-mai-1963-32-pays-africains-fondent-l-organisation-de-l-unite",
+    "title": "Addis-Abeba, 25 mai 1963 : 32 pays africains fondent l'Organisation de l'unité africaine",
+    "summary": "Réunis à Addis-Abeba du 22 au 25 mai 1963, les dirigeants de 32 pays indépendants signent la charte de l'Organisation de l'unité africaine (OUA), compromis entre partisans d'une union rapide et tenants d'une coopération prudente. Récit d'après la charte publiée par l'Union africaine et South African History Online.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Du 22 au 25 mai 1963, des délégués de 32 pays africains se réunissent à Addis-Abeba ; la charte de l'OUA y est adoptée le 25 mai 1963.",
+      "Le texte tranche entre le groupe de Casablanca, favorable à une intégration continentale rapide, et le groupe de Monrovia, partisan d'une union progressive.",
+      "La charte consacre la non-ingérence et l'intégrité territoriale des États, et vise l'élimination du colonialisme ; l'OUA est remplacée par l'Union africaine en 2002."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux visions de l'unité",
+        "text": "Au début des années 1960, les nouveaux États africains sont divisés, selon South African History Online. Le groupe de Casablanca, avec le Ghana, la Guinée, le Mali, la Libye, l'Égypte, le Maroc et l'Algérie, défend une intégration continentale complète ; le Ghanéen Kwame Nkrumah plaide pour des États-Unis d'Afrique. Le groupe de Monrovia, avec notamment le Nigeria, la Tunisie, l'Éthiopie, le Liberia, le Soudan, le Togo et la Somalie, préfère une unification progressive. Un groupe de Brazzaville réunit des pays francophones menés par le Sénégal et la Côte d'Ivoire."
+      },
+      {
+        "kind": "fait",
+        "heading": "La charte du 25 mai 1963",
+        "text": "Du 22 au 25 mai 1963, les délégués de 32 pays africains se retrouvent à Addis-Abeba, en Éthiopie. La charte de l'Organisation de l'unité africaine y est signée le 25 mai 1963. Elle se fixe pour buts de renforcer l'unité et la solidarité des États africains, de défendre leur souveraineté, leur intégrité territoriale et leur indépendance, et d'éliminer toutes les formes de colonialisme en Afrique. Parmi ses principes figurent l'égalité souveraine des États, la non-ingérence dans leurs affaires intérieures, le règlement pacifique des différends et le non-alignement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une organisation d'États",
+        "text": "L'OUA est ouverte aux seuls États africains indépendants. Elle se dote d'une Assemblée annuelle des chefs d'État et de gouvernement, d'un Conseil des ministres, d'un secrétariat et d'une commission de médiation ; ses résolutions exigent une majorité des deux tiers. Vingt et un États la rejoignent ensuite, l'Afrique du Sud étant le 53e et dernier membre. L'OUA adopte notamment la Convention africaine sur les réfugiés en 1969 et la Charte africaine des droits de l'homme et des peuples en 1981, avant d'être dissoute en 2002 et remplacée par l'Union africaine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le compromis de 1963 pèse encore sur les crises actuelles : le principe de non-ingérence a longtemps limité la capacité de l'organisation continentale à intervenir dans les affaires d'un État membre, et l'Union africaine comme les communautés régionales cherchent toujours l'équilibre entre souveraineté et action collective. Les critiques de l'OUA, décrite par certains comme un club de dirigeants coupé des peuples, ont nourri sa transformation en Union africaine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Union africaine – Charte de l'Organisation de l'unité africaine (1963)",
+        "url": "https://au.int/sites/default/files/treaties//7759-file-oau_charter_1963.pdf"
+      },
+      {
+        "label": "South African History Online – Organisation of African Unity (OAU)",
+        "url": "https://sahistory.org.za/topic/organisation-african-unity-oau"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où et quand la charte de l'Organisation de l'unité africaine a-t-elle été adoptée ?",
+        "answer": "À Addis-Abeba, en Éthiopie, le 25 mai 1963, par des délégués de 32 pays africains."
+      },
+      {
+        "question": "Qu'opposait le groupe de Casablanca au groupe de Monrovia avant 1963 ?",
+        "answer": "Casablanca voulait une intégration continentale complète et rapide ; Monrovia préférait une unification progressive."
+      },
+      {
+        "question": "Quel principe de la charte de l'OUA limitait l'action dans les affaires d'un État membre ?",
+        "answer": "La non-ingérence dans les affaires intérieures des États."
+      },
+      {
+        "question": "Quelle organisation a remplacé l'OUA en 2002 ?",
+        "answer": "L'Union africaine."
+      }
+    ]
+  },
+  {
+    "slug": "9-decembre-1979-a-geneve-des-experts-certifient-que-la-variole-a-disparu",
+    "title": "9 décembre 1979 : à Genève, des experts certifient que la variole a disparu",
+    "summary": "Il y a 47 ans jour pour jour, la Commission mondiale pour la certification de l'éradication de la variole confirmait la fin d'une maladie qui avait tué quelque 300 millions de personnes au XXe siècle. Récit d'après l'Organisation mondiale de la santé (OMS) et les Centres américains de contrôle des maladies (CDC).",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 9 décembre 1979, les 19 membres de la Commission mondiale réunis au siège de l'OMS à Genève certifient l'éradication de la variole ; l'Assemblée mondiale de la santé la proclame le 8 mai 1980.",
+      "La campagne intensifiée lancée en 1967 vient à bout de la maladie : le dernier cas naturel, Ali Maow Maalin, cuisinier d'hôpital à Merca, en Somalie, est diagnostiqué le 30 octobre 1977.",
+      "La variole, mortelle dans jusqu'à 30 % des cas, a tué environ 300 millions de personnes au XXe siècle ; seuls deux laboratoires, aux États-Unis et en Russie, en gardent des échantillons."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une maladie vieille de 3 000 ans",
+        "text": "La variole est due au virus variolique. Selon l'OMS, elle frappe l'humanité depuis au moins 3 000 ans, tue jusqu'à 30 % des malades et a fait environ 300 millions de morts au seul XXe siècle. Le premier vaccin de l'histoire est mis au point contre elle : en 1796, Edward Jenner constate que les trayeuses ayant contracté la vaccine, maladie bovine, échappent à la variole, et inocule le jeune James Phipps, rappellent les CDC."
+      },
+      {
+        "kind": "fait",
+        "heading": "La campagne de 1967",
+        "text": "Un premier plan de l'OMS, lancé en 1959, s'enlise, selon les CDC. En 1967 commence un programme d'éradication intensifié. L'OMS indique que l'Amérique latine est libérée en quatre ans, puis le dernier bastion asiatique quatre ans plus tard. Le dernier cas naturel de la forme grave, Rahima Banu, est recensé au Bangladesh fin 1975 ; une vaccination maison par maison est alors menée dans un rayon de 1,5 mile autour de chez elle. Le dernier cas naturel tout court est Ali Maow Maalin, cuisinier d'hôpital à Merca, en Somalie, diagnostiqué le 30 octobre 1977 ; il guérit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un dernier décès en laboratoire",
+        "text": "En 1978, la photographe médicale Janet Parker, qui travaille à l'école de médecine de l'université de Birmingham, en Angleterre, meurt de la variole le 11 septembre, probablement contaminée par le virus étudié dans le bâtiment, selon les CDC."
+      },
+      {
+        "kind": "fait",
+        "heading": "La certification",
+        "text": "Le 9 décembre 1979, les 19 membres de la Commission mondiale pour la certification de l'éradication de la variole, réunis au siège de l'OMS à Genève, confirment que la maladie a disparu. Le 8 mai 1980, la 33e Assemblée mondiale de la santé déclare que « le monde et tous ses peuples » sont libérés de la variole. C'est la seule maladie infectieuse humaine éradiquée à ce jour, selon l'OMS. Des échantillons du virus restent conservés dans deux laboratoires sécurisés, l'un aux États-Unis, l'autre en Russie, inspectés tous les deux ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'éradication de la variole sert de modèle à toutes les campagnes en cours contre d'autres maladies, et l'OMS l'a présentée en 2020 comme un « héritage d'espoir » face au Covid-19. Elle montre aussi ce qu'il a fallu réunir : un vaccin efficace, une surveillance des cas et une vaccination ciblée autour de chaque foyer. Le sort des derniers stocks de virus, conservés pour la recherche, reste discuté au sein de l'OMS."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMS – WHO commemorates the 40th anniversary of smallpox eradication",
+        "url": "https://www.who.int/news/item/13-12-2019-who-commemorates-the-40th-anniversary-of-smallpox-eradication"
+      },
+      {
+        "label": "OMS – Smallpox (page thématique)",
+        "url": "https://www.who.int/health-topics/smallpox"
+      },
+      {
+        "label": "CDC – History of Smallpox",
+        "url": "https://www.cdc.gov/smallpox/about/history.html"
+      },
+      {
+        "label": "OMS – Commemorating smallpox eradication, a legacy of hope for COVID-19",
+        "url": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé à Genève le 9 décembre 1979 ?",
+        "answer": "Les 19 membres de la Commission mondiale ont certifié, au siège de l'OMS, que la variole était éradiquée."
+      },
+      {
+        "question": "Qui est le dernier cas naturel de variole connu ?",
+        "answer": "Ali Maow Maalin, cuisinier d'hôpital à Merca, en Somalie, diagnostiqué le 30 octobre 1977, qui a guéri."
+      },
+      {
+        "question": "Combien de personnes la variole a-t-elle tuées au XXe siècle, selon l'OMS ?",
+        "answer": "Environ 300 millions de personnes."
+      },
+      {
+        "question": "Qui a mis au point le premier vaccin, contre la variole, et en quelle année ?",
+        "answer": "Edward Jenner, en 1796, en s'appuyant sur la vaccine, une maladie bovine."
+      },
+      {
+        "question": "Où sont encore conservés des échantillons du virus de la variole ?",
+        "answer": "Dans deux laboratoires sécurisés, l'un aux États-Unis, l'autre en Russie."
+      }
+    ]
+  },
+  {
     "slug": "tesla-et-spacex-renoncent-a-fusionner-faute-d-accord-sur-la-valorisation",
     "title": "Tesla et SpaceX renoncent à fusionner, faute d'accord sur la valorisation",
     "summary": "Le 7 décembre 2026, Tesla et SpaceX ont annoncé dans des documents déposés auprès du gendarme boursier américain, la SEC, l'abandon de leurs discussions de fusion : les comités spéciaux des deux sociétés ne sont pas parvenus à s'entendre, notamment sur la valorisation. L'action Tesla a reculé d'environ 11 % en séance. L'opération aurait été la plus grande fusion d'entreprises de l'histoire.",

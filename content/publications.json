@@ -1,5 +1,557 @@
 [
   {
+    "slug": "ukraine-reunie-en-finlande-la-coalition-des-abris-accueille-neuf-nouveaux",
+    "title": "Ukraine : réunie en Finlande, la coalition des abris accueille neuf nouveaux membres",
+    "summary": "Le 8 décembre 2026, un sommet de la coalition pour les abris de protection civile en Ukraine, coprésidée par l'Ukraine et la Finlande, s'est tenu en Finlande en présence de Volodymyr Zelensky. La Banque européenne d'investissement et la Commission y ont annoncé 25 millions d'euros de subventions pour construire des abris dans des écoles et des hôpitaux, et la Commission 12 millions d'aide humanitaire pour l'hiver. Neuf nouveaux membres ont rejoint la coalition ce jour-là, portant son effectif à 25 pays et organisations internationales selon les médias ukrainiens hromadske et United24 Media.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La BEI gérera 25 millions d'euros de subventions de l'UE pour bâtir jusqu'à dix abris dans des écoles, hôpitaux et bâtiments publics ukrainiens, avec de premiers investissements attendus en 2027.",
+      "La Commission a annoncé 12 millions d'euros d'aide humanitaire pour l'hiver, dont 5 millions pour remettre en état des abris scolaires.",
+      "Neuf membres ont rejoint la coalition le 8 décembre, dont l'Estonie, portant son effectif à 25 pays et organisations internationales ; selon ERR, Kiev vise plus de 10 000 nouveaux abris d'ici à 2034."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un sommet consacré à la protection des civils",
+        "text": "Le 8 décembre 2026, les dirigeants de la coalition pour les abris de protection civile en Ukraine se sont réunis en Finlande, à l'invitation du Premier ministre finlandais Petteri Orpo et du président ukrainien Volodymyr Zelensky. Cette coalition, coprésidée par l'Ukraine et la Finlande, réunit l'Union européenne, des pays européens et des partenaires internationaux pour construire et moderniser des abris dans le pays. Neuf nouveaux membres l'ont rejointe ce jour-là, portant son effectif à 25 pays et organisations internationales, selon les médias ukrainiens hromadske et United24 Media. Parmi eux figure l'Estonie, qui a déjà mené quatre projets d'abris en Ukraine, selon la radiotélévision publique estonienne ERR. D'après ERR, Kiev vise plus de 10 000 nouveaux abris d'ici à 2034."
+      },
+      {
+        "kind": "fait",
+        "heading": "25 millions d'euros pour des abris dans les écoles et les hôpitaux",
+        "text": "La Banque européenne d'investissement (BEI) a annoncé qu'elle gérerait 25 millions d'euros de subventions de la Commission, issues du cadre d'investissement pour l'Ukraine. L'argent doit financer jusqu'à dix abris, y compris dans des communes proches du front, ajoutés à des écoles, des hôpitaux et des bâtiments publics déjà reconstruits avec l'aide de la banque. Les accords sont en cours de finalisation et les premiers investissements sont attendus en 2027 ; 1,5 million d'euros d'assistance technique est aussi prévu pour concevoir les abris. La BEI est membre de la coalition depuis son lancement, en novembre 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une aide humanitaire pour l'hiver",
+        "text": "La Commission a annoncé le même jour 12 millions d'euros d'aide humanitaire supplémentaire pour aider les Ukrainiens à affronter l'hiver : kits d'hiver, repas chauds, réparations des réseaux d'eau et d'assainissement. Sur cette somme, 5 millions servent à réparer et convertir des abris scolaires pour que les cours puissent continuer, sur place ou en ligne. Ce montant doit encore être approuvé par l'autorité budgétaire de l'UE. Selon la Commission, l'aide humanitaire de l'UE à l'Ukraine dépasse 1,5 milliard d'euros depuis 2022."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des montants à distinguer",
+        "text": "Selon hromadske et United24 Media, les partenaires de l'Ukraine ont promis plus de 115 millions d'euros pour les abris, dont 10 millions d'euros de la Finlande, mais ce total n'est pas détaillé dans un document officiel consulté. Les sommes européennes annoncées restent modestes au regard des besoins : 25 millions d'euros pour une dizaine d'abris, alors que l'objectif ukrainien se compte en milliers d'ouvrages."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne et BEI — EIB and Commission announce €25 million in EU grants to build shelters, 8 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2734"
+      },
+      {
+        "label": "Commission européenne — Daily News 08/12/2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2727"
+      },
+      {
+        "label": "ERR News — Estonia joins international coalition to build shelters for Ukraine, 8 décembre 2026",
+        "url": "https://news.err.ee/1610219089/estonia-joins-international-coalition-to-build-shelters-for-ukraine"
+      },
+      {
+        "label": "hromadske — Ukraine's partners pledge over €115 million for civilian shelters, 8 décembre 2026",
+        "url": "https://hromadske.ua/en/europa/275703-ukraines-partners-pledge-over-eur115-million-for-civilian-shelters"
+      },
+      {
+        "label": "United24 Media — Ukraine secures over €115 million at Finland-led summit to expand civil-defense shelters, 8 décembre 2026",
+        "url": "https://united24media.com/world/ukraine-secures-over-eur115-million-at-finland-led-summit-to-expand-civil-defense-shelters-25052"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quels pays coprésident la coalition pour les abris de protection civile en Ukraine ?",
+        "answer": "L'Ukraine et la Finlande."
+      }
+    ]
+  },
+  {
+    "slug": "les-trois-taux-directeurs-de-la-bce-un-plancher-un-plafond-et-un-taux-pivot",
+    "title": "Les trois taux directeurs de la BCE : un plancher, un plafond et un taux pivot",
+    "summary": "La Banque centrale européenne ne fixe pas un taux directeur mais trois : facilité de dépôt, opérations principales de refinancement et facilité de prêt marginal. Depuis 2024, c'est officiellement le taux de dépôt qui guide la politique monétaire. Explication à partir de la BCE et de la Banque de France ; niveaux des taux tels que publiés par la BCE, en vigueur depuis le 16 septembre 2026.",
+    "topic": "finance",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La facilité de dépôt rémunère l'argent que les banques placent pour 24 heures à la banque centrale ; les opérations principales de refinancement leur prêtent pour une semaine ; la facilité de prêt marginal leur prête pour 24 heures à un taux plus élevé.",
+      "La Banque de France décrit un corridor : le taux de dépôt sert de plancher et celui du prêt marginal de plafond aux taux auxquels les banques se prêtent entre elles.",
+      "En mars 2024, la BCE a confirmé piloter sa politique par le taux de dépôt et a réduit à 15 points de base l'écart avec le taux de refinancement ; depuis le 16 septembre 2026, les trois taux sont de 2,50 %, 2,65 % et 2,90 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois guichets pour les banques",
+        "text": "La BCE, comme d'autres banques centrales, utilise non pas un mais trois taux directeurs, rappelle la Banque de France. Chacun correspond à un guichet ouvert aux banques. Le taux de la facilité de dépôt est celui que les banques perçoivent quand elles déposent des fonds pour 24 heures auprès de la banque centrale. Le taux des opérations principales de refinancement fixe le coût auquel elles empruntent de la liquidité pour une semaine. La facilité de prêt marginal permet aux banques d'obtenir des liquidités pour 24 heures, à un taux plus élevé. Selon la BCE, ces trois taux sont fixés toutes les six semaines par le Conseil des gouverneurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un corridor pour les taux du marché",
+        "text": "Une banque n'a aucun intérêt à prêter à une autre banque en dessous du taux qu'elle obtiendrait en déposant son argent à la banque centrale, ni à emprunter au-dessus du taux du prêt marginal. La Banque de France parle donc d'un corridor des taux d'intérêt : le taux de dépôt sert de plancher, le taux de prêt marginal de plafond. Hors période de tensions, le taux auquel les banques se prêtent entre elles reste entre les deux. En temps normal, le taux des opérations principales de refinancement était le principal taux directeur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le taux de dépôt devenu le pivot",
+        "text": "Après la crise de 2008, les mesures non conventionnelles ont créé un excès de liquidité dans le système bancaire, et le taux de dépôt est devenu de fait le principal taux directeur, explique la Banque de France. Le 13 mars 2024, la BCE a confirmé qu'elle continuerait de piloter l'orientation de sa politique monétaire par le taux de la facilité de dépôt. Elle a réduit de 50 à 15 points de base l'écart entre ce taux et celui des opérations principales de refinancement, à compter du 18 septembre 2024, l'écart entre refinancement et prêt marginal restant de 25 points de base. Selon le tableau de la BCE, les taux en vigueur depuis le 16 septembre 2026 sont de 2,50 % pour la facilité de dépôt, 2,65 % pour le refinancement et 2,90 % pour le prêt marginal."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ces taux touchent les ménages",
+        "text": "Selon la Banque de France, quand l'inflation est trop élevée, la banque centrale relève ses taux ; les banques augmentent alors les taux de leurs crédits, ce qui conduit ménages et entreprises à moins emprunter, consommer et investir, et freine l'activité comme les prix. Le mécanisme joue en sens inverse quand l'inflation est trop basse. La BCE vise une inflation de 2 %. Le taux de dépôt a été négatif de juin 2014 à juillet 2022, avant dix hausses successives de juillet 2022 à septembre 2023, puis huit baisses de juin 2024 à juin 2025, qui l'ont ramené à 2,00 %. Selon le tableau de la BCE, il a ensuite été relevé deux fois en 2026 : à 2,25 % le 17 juin, puis à 2,50 % le 16 septembre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale européenne, « Qu'est-ce que le taux de la facilité de dépôt ? »",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.fr.html"
+      },
+      {
+        "label": "Banque de France, « Les taux directeurs », ABC de l'économie",
+        "url": "https://banque-france.fr/fr/publications-et-statistiques/publications/les-taux-directeurs"
+      },
+      {
+        "label": "Banque centrale européenne, communiqué du 13 mars 2024 sur le cadre opérationnel",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240313~807e240020.en.html"
+      },
+      {
+        "label": "Banque centrale européenne, tableau des taux d'intérêt directeurs",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les trois taux directeurs de la BCE ?",
+        "answer": "Le taux de la facilité de dépôt, le taux des opérations principales de refinancement et le taux de la facilité de prêt marginal."
+      },
+      {
+        "question": "Que rémunère le taux de la facilité de dépôt de la BCE ?",
+        "answer": "Les fonds que les banques déposent pour 24 heures auprès de la banque centrale."
+      },
+      {
+        "question": "Dans le corridor des taux, quel taux sert de plancher et lequel de plafond ?",
+        "answer": "Le taux de la facilité de dépôt sert de plancher et celui de la facilité de prêt marginal de plafond."
+      },
+      {
+        "question": "Par quel taux la BCE pilote-t-elle sa politique monétaire depuis mars 2024 ?",
+        "answer": "Par le taux de la facilité de dépôt, devenu de fait le principal taux directeur après la crise de 2008."
+      }
+    ]
+  },
+  {
+    "slug": "valeur-ajoutee-manufacturiere-mesurer-le-poids-reel-de-l-industrie-dans-un-pays",
+    "title": "Valeur ajoutée manufacturière : mesurer le poids réel de l'industrie dans un pays",
+    "summary": "Pour dire si un pays « se désindustrialise », les statisticiens comparent la valeur ajoutée de l'industrie manufacturière à l'ensemble de l'économie. Explication de l'indicateur à partir de la Banque mondiale, qui le publie pour chaque pays, et d'une étude de l'Insee parue en 2016 sur la période 1970-2014 ; chiffres Banque mondiale pour 2025, mis à jour le 11 novembre 2026.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La valeur ajoutée d'une industrie, c'est la valeur de ce qu'elle produit moins celle des biens et services qu'elle consomme pour produire ; rapportée au PIB, elle mesure le poids de la transformation de matières en nouveaux produits.",
+      "Selon la Banque mondiale, l'industrie manufacturière représentait en 2025 environ 9,5 % du PIB en France, 17,6 % en Allemagne et 24,7 % en Chine.",
+      "L'Insee a montré que le poids de l'industrie manufacturière française dans la valeur ajoutée a été divisé par deux entre 1970 et 2014, surtout parce que ses prix ont baissé par rapport au reste de l'économie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on compte, et ce que l'on ne compte pas",
+        "text": "Une usine vend des produits, mais elle achète aussi de l'énergie, des pièces et des services. Compter son chiffre d'affaires reviendrait à compter plusieurs fois la même richesse. Les comptables nationaux retiennent donc la valeur ajoutée : selon la définition de la Banque mondiale, c'est la contribution d'un producteur ou d'une branche à l'économie, obtenue en retirant de la valeur totale de sa production celle des biens et services consommés pour la produire. L'industrie manufacturière y est définie comme la transformation physique ou chimique de matériaux ou de composants en nouveaux produits. L'indicateur rapporte cette valeur ajoutée au produit intérieur brut."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts marqués entre pays",
+        "text": "La Banque mondiale publie cet indicateur pour la plupart des pays à partir des statistiques nationales. En 2025, selon sa base mise à jour le 11 novembre 2026, la valeur ajoutée manufacturière représentait environ 9,5 % du PIB en France, 17,6 % en Allemagne et 24,7 % en Chine. En 2024, ces parts étaient respectivement d'environ 9,6 %, 18,0 % et 24,8 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un recul qui tient d'abord aux prix",
+        "text": "Une part en baisse ne signifie pas forcément que l'on produit moins. Dans une étude de 2016, l'Insee a calculé que l'industrie manufacturière pesait 22,3 % de la valeur ajoutée française en 1970 et 11,2 % en 2014. Ce recul est essentiellement dû à la baisse des prix relatifs des produits manufacturés, rendue possible par des gains de productivité plus rapides que dans le reste de l'économie ; l'effet du volume produit est moindre. L'Insee cite aussi l'externalisation vers les services d'activités autrefois menées par les industriels, surtout dans les années 1990, une concurrence étrangère accrue et une demande davantage tournée vers les services."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bien lire l'indicateur",
+        "text": "Comme il s'agit d'un rapport entre deux valeurs, la part de l'industrie peut baisser parce que les services croissent plus vite, parce que les prix industriels baissent ou parce que des tâches passent d'une branche à l'autre, sans que la production d'usine recule d'autant. Les travaux de l'Insee invitent donc à distinguer l'effet des prix de celui des volumes avant de conclure à une désindustrialisation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque mondiale, définition de l'indicateur « Manufacturing, value added (% of GDP) »",
+        "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json"
+      },
+      {
+        "label": "Banque mondiale, valeur ajoutée manufacturière en % du PIB, France",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/NV.IND.MANF.ZS?format=json&mrv=3"
+      },
+      {
+        "label": "Banque mondiale, valeur ajoutée manufacturière en % du PIB, Allemagne",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/NV.IND.MANF.ZS?format=json&mrv=3"
+      },
+      {
+        "label": "Banque mondiale, valeur ajoutée manufacturière en % du PIB, Chine",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/NV.IND.MANF.ZS?format=json&mrv=3"
+      },
+      {
+        "label": "Insee Première n° 1592, « L'industrie manufacturière de 1970 à 2014 », avril 2016",
+        "url": "https://www.insee.fr/fr/statistiques/2121532"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment calcule-t-on la valeur ajoutée d'une industrie ?",
+        "answer": "On retire de la valeur totale de sa production la valeur des biens et services qu'elle a consommés pour produire."
+      },
+      {
+        "question": "Comment la Banque mondiale définit-elle l'industrie manufacturière ?",
+        "answer": "Comme la transformation physique ou chimique de matériaux ou de composants en nouveaux produits."
+      },
+      {
+        "question": "Quelle part de la valeur ajoutée française pesait l'industrie manufacturière en 1970 et en 2014, selon l'Insee ?",
+        "answer": "22,3 % en 1970 et 11,2 % en 2014 : son poids a été divisé par deux."
+      },
+      {
+        "question": "Selon l'Insee, quelle est la principale cause du recul du poids de l'industrie manufacturière ?",
+        "answer": "La baisse des prix relatifs des produits manufacturés, permise par des gains de productivité plus rapides que dans le reste de l'économie."
+      }
+    ]
+  },
+  {
+    "slug": "ilot-de-chaleur-urbain-pourquoi-la-ville-reste-plus-chaude-que-la-campagne-la",
+    "title": "Îlot de chaleur urbain : pourquoi la ville reste plus chaude que la campagne la nuit",
+    "summary": "Bitume, toits et bâtiments serrés stockent la chaleur du jour et la restituent la nuit : la ville devient une « bulle de chaleur » au milieu de campagnes plus fraîches. Explication du phénomène, de ses causes et des pistes pour l'atténuer, d'après Météo-France et l'Agence américaine de protection de l'environnement (EPA).",
+    "topic": "environnement",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Météo-France décrit l'îlot de chaleur urbain comme un phénomène surtout nocturne : la nuit, la ville reste plus chaude que la campagne qui l'entoure, alors que l'écart est moins net le jour.",
+      "Lors d'une nuit d'août 2003, Météo-France a observé un écart de plus de 8 °C entre Paris et la campagne alentour ; aux États-Unis, l'EPA évalue l'écart nocturne habituel à environ 2 à 5 °F.",
+      "Parmi les causes citées figurent la perte de végétation et d'eau, les matériaux qui absorbent la chaleur, la forme des rues et la chaleur rejetée par les activités humaines."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une bulle de chaleur, surtout la nuit",
+        "text": "Météo-France définit l'îlot de chaleur urbain, ou ICU, comme cette « bulle de chaleur » qui se forme lorsque la température de la ville reste, la nuit, plus élevée que celle de la campagne voisine. C'est un phénomène surtout nocturne : le jour, la différence est moins nette. L'écart peut être important. Lors d'une nuit d'août 2003, pendant la canicule, Météo-France a relevé plus de 8 °C de différence entre Paris et la campagne alentour. Aux États-Unis, une synthèse citée par l'EPA évalue les températures en ville à environ 1 à 7 °F de plus que dans les zones périphériques le jour, et 2 à 5 °F de plus la nuit, avec des écarts plus forts dans les villes grandes et denses."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui fabrique la chaleur urbaine",
+        "text": "À la campagne, les plantes et les sols humides consomment une partie de l'énergie solaire en évaporant de l'eau, ce qui rafraîchit l'air. En ville, les bâtiments et les surfaces imperméables comme le bitume stockent cette énergie et la restituent la nuit, explique Météo-France. Parmi les facteurs cités par l'EPA figurent la disparition de la végétation et de l'eau, qui offraient ombre et humidité ; les propriétés des matériaux, chaussées et toitures réfléchissant moins le soleil et absorbant plus de chaleur ; la géométrie urbaine, des rues étroites entre bâtiments rapprochés piégeant la chaleur et bloquant le vent ; enfin la chaleur rejetée par les véhicules, les climatiseurs, les bâtiments et l'industrie. Selon Météo-France, la pollution ne crée pas l'îlot de chaleur, même si certaines conditions météorologiques aggravent les deux à la fois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des effets sur la santé et l'énergie",
+        "text": "Le phénomène pèse surtout pendant les vagues de chaleur, quand des nuits trop chaudes empêchent le corps de récupérer. L'EPA rappelle que les Centres américains de contrôle des maladies ont recensé en moyenne 702 décès liés à la chaleur par an entre 2004 et 2018 aux États-Unis. Il fait aussi grimper la consommation d'énergie : selon l'EPA, la demande de climatisation augmente de 1 à 9 % pour chaque hausse de 2 °F de la température. Plus d'électricité produite à partir d'énergies fossiles signifie davantage de gaz à effet de serre et de polluants, dont l'ozone de basse altitude."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Végétaliser, éclaircir, rafraîchir",
+        "text": "Les pistes d'adaptation découlent directement des causes. Météo-France en cite trois : augmenter les espaces végétalisés, employer des matériaux réfléchissants et créer des espaces aquatiques. Arbres, parcs, toits clairs ou fontaines ne suppriment pas l'îlot de chaleur, mais en réduisent l'intensité là où ils sont installés, ce qui explique l'intérêt des cartes fines de la chaleur urbaine que produisent désormais les services météorologiques pour orienter ces aménagements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Météo-France, brochure « L'îlot de chaleur urbain »",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Brochure_ICU_web_V11.pdf"
+      },
+      {
+        "label": "EPA, Learn About Heat Islands",
+        "url": "https://www.epa.gov/heatislands/learn-about-heat-islands"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quel moment de la journée l'îlot de chaleur urbain est-il le plus marqué ?",
+        "answer": "La nuit : la ville reste alors plus chaude que la campagne voisine, l'écart étant moins net le jour."
+      },
+      {
+        "question": "Quel écart Météo-France a-t-il observé entre Paris et sa campagne une nuit d'août 2003 ?",
+        "answer": "Plus de 8 °C de différence."
+      },
+      {
+        "question": "Pourquoi la campagne se rafraîchit-elle mieux que la ville ?",
+        "answer": "Les plantes et les sols consomment une partie de l'énergie solaire en évaporant de l'eau, alors qu'en ville le bitume et les bâtiments stockent cette énergie et la restituent la nuit."
+      },
+      {
+        "question": "Quelles sont les trois pistes citées par Météo-France pour réduire l'îlot de chaleur ?",
+        "answer": "Augmenter les espaces végétalisés, utiliser des matériaux réfléchissants et créer des espaces aquatiques."
+      }
+    ]
+  },
+  {
+    "slug": "https-et-tls-ce-que-garantit-vraiment-le-cadenas-de-votre-navigateur",
+    "title": "HTTPS et TLS : ce que garantit vraiment le cadenas de votre navigateur",
+    "summary": "Le « s » de https et le petit cadenas signalent qu'une connexion est protégée par le protocole TLS. Explication de ce qu'il garantit, de son fonctionnement en deux temps et de ses limites, d'après la norme TLS 1.3 de l'IETF, publiée en août 2018 dans la RFC 8446 puis reprise en juillet 2026 dans la RFC 9846, et les recommandations de la CNIL.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "TLS permet à deux programmes de communiquer sur Internet en empêchant l'écoute, la modification et la falsification des messages, selon la RFC 8446 de l'IETF, première description de TLS 1.3, remplacée en juillet 2026 par la RFC 9846.",
+      "Le protocole garantit trois choses : l'identité du serveur est toujours authentifiée, les données ne sont visibles que des deux extrémités, et toute modification en route est détectée.",
+      "La CNIL recommande d'utiliser TLS sur tous les sites, en remplacement de SSL et dans ses versions les plus récentes, et de le rendre obligatoire sur les pages qui transmettent des données personnelles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un tunnel protégé entre deux machines",
+        "text": "Quand l'adresse d'un site commence par https, les échanges entre le navigateur et le serveur passent par TLS, pour Transport Layer Security. Sa version la plus récente, TLS 1.3, a d'abord été décrite par l'Internet Engineering Task Force, l'organisme qui rédige les normes techniques d'Internet, dans la RFC 8446 publiée en août 2018. Ce document la présente comme un protocole permettant à des applications de communiquer sur Internet d'une manière conçue pour empêcher l'écoute clandestine, la modification des messages et leur falsification. Il remplaçait plusieurs textes antérieurs, dont la RFC 5246 qui décrivait TLS 1.2. En juillet 2026, l'IETF a publié la RFC 9846, qui décrit toujours TLS 1.3 et rend à son tour obsolète la RFC 8446 : c'est désormais le document de référence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois garanties",
+        "text": "La norme définit trois propriétés du canal sécurisé. L'authentification d'abord : le serveur est toujours authentifié, le client seulement de façon facultative. C'est ce qui permet au navigateur de vérifier qu'il parle bien au site demandé, grâce à un certificat délivré par une autorité de certification. La confidentialité ensuite : une fois la connexion établie, les données ne sont visibles que des deux extrémités. L'intégrité enfin : un attaquant ne peut pas modifier les données en route sans que cela soit détecté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une poignée de main, puis le chiffrement",
+        "text": "TLS fonctionne en deux temps. Le protocole de « poignée de main » (handshake) authentifie les interlocuteurs, négocie les algorithmes et les paramètres cryptographiques et établit des clés partagées. Le protocole d'enregistrement (record protocol) utilise ensuite ces paramètres pour protéger tout le trafic échangé. En France, la CNIL recommande de mettre en œuvre TLS en remplacement de son ancêtre SSL sur tous les sites, en utilisant uniquement les versions les plus récentes et en vérifiant sa bonne mise en œuvre. Elle demande de le rendre obligatoire pour toutes les pages d'authentification et pour celles qui affichent ou transmettent des données personnelles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le cadenas ne dit pas",
+        "text": "Le cadenas protège le trajet des données, pas ce qui se passe aux deux bouts. Il atteste que l'on communique avec le serveur correspondant au nom de domaine affiché et que personne ne lit ou ne modifie les échanges en route. Les garanties décrites par la norme portent sur le canal de communication : elles ne disent rien du contenu du site ni des intentions de celui qui l'exploite. Et une fois arrivées sur le serveur, les données dépendent de la façon dont l'organisme les stocke et les protège. C'est pourquoi la CNIL associe TLS à d'autres mesures, comme ne jamais faire transiter d'identifiants ou de mots de passe dans une adresse web."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IETF, RFC 8446 : The Transport Layer Security (TLS) Protocol Version 1.3",
+        "url": "https://datatracker.ietf.org/doc/html/rfc8446"
+      },
+      {
+        "label": "CNIL, Sécurité : sécuriser les sites web",
+        "url": "https://www.cnil.fr/fr/securite-securiser-les-sites-web"
+      },
+      {
+        "label": "IETF, RFC 9846 : The Transport Layer Security (TLS) Protocol Version 1.3, juillet 2026",
+        "url": "https://datatracker.ietf.org/doc/rfc9846/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les trois garanties offertes par le protocole TLS ?",
+        "answer": "L'authentification du serveur, la confidentialité des données échangées et leur intégrité : toute modification en route est détectée."
+      },
+      {
+        "question": "Quel document de l'IETF décrit aujourd'hui la version 1.3 de TLS ?",
+        "answer": "La RFC 9846, publiée en juillet 2026, qui a remplacé la RFC 8446 d'août 2018."
+      },
+      {
+        "question": "À quoi sert la « poignée de main » de TLS ?",
+        "answer": "Elle authentifie les interlocuteurs, négocie les algorithmes et paramètres cryptographiques et établit des clés partagées."
+      },
+      {
+        "question": "Sur quelles pages la CNIL demande-t-elle de rendre TLS obligatoire ?",
+        "answer": "Sur toutes les pages d'authentification et sur celles qui affichent ou transmettent des données personnelles."
+      },
+      {
+        "question": "Le cadenas du navigateur garantit-il le contenu d'un site ?",
+        "answer": "Non : il protège le trajet des données entre le navigateur et le serveur, pas le contenu du site ni les intentions de celui qui l'exploite."
+      }
+    ]
+  },
+  {
+    "slug": "compte-de-resultat-comment-une-entreprise-passe-de-ses-ventes-a-son-benefice",
+    "title": "Compte de résultat : comment une entreprise passe de ses ventes à son bénéfice",
+    "summary": "Le bilan dit ce qu'une entreprise possède ; le compte de résultat raconte ce qu'elle a gagné ou perdu pendant l'année. Explication de ce document, des notions de valeur ajoutée, d'excédent brut d'exploitation et de taux de marge, d'après le site officiel Entreprendre.service-public.fr et les définitions de l'Insee, dont les chiffres portent sur l'année 2021.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les comptes annuels d'une société se composent d'un bilan, d'un compte de résultat et d'une annexe, établis à la fin de chaque exercice comptable.",
+      "Le compte de résultat rassemble les produits, comme les ventes, et les charges de l'exercice ; il fait apparaître le bénéfice ou la perte, après amortissements et provisions.",
+      "L'Insee mesure la rentabilité par le taux de marge, part de l'excédent brut d'exploitation dans la valeur ajoutée au coût des facteurs : 29,9 % en 2021 pour l'ensemble des entreprises marchandes non agricoles et non financières."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un film de l'année, pas une photo",
+        "text": "À la fin de chaque exercice comptable, une société doit établir ses comptes annuels, composés d'un bilan, d'un compte de résultat et d'une annexe, rappelle le site officiel Entreprendre.service-public.fr. Le bilan présente les éléments d'actif et de passif de l'entreprise à une date donnée. Le compte de résultat, lui, couvre toute la période : il rassemble les produits, comme les ventes ou les intérêts de capitaux placés, et les charges. Il fait apparaître le bénéfice ou la perte de l'exercice, après amortissements et provisions. L'annexe commente et complète ces deux documents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des comptes déposés et rendus publics",
+        "text": "Les comptes doivent être déposés en ligne sur le guichet des formalités des entreprises, ou sur papier au greffe du tribunal de commerce, qui les transmet au Bodacc pour publication. Les plus petites structures bénéficient d'allègements : une micro-entreprise ou une petite entreprise peut présenter ses comptes sous une forme simplifiée, et l'annexe n'est pas obligatoire pour une micro-entreprise. Une moyenne entreprise peut simplifier la présentation de son compte de résultat. Une société qui contrôle un groupe doit en outre établir des comptes consolidés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Valeur ajoutée, EBE et taux de marge",
+        "text": "Pour analyser la rentabilité des entreprises, l'Insee s'appuie sur quelques soldes tirés de leurs comptes. La valeur ajoutée est égale à la valeur de la production diminuée des consommations intermédiaires, c'est-à-dire des biens et services achetés et transformés ; elle est calculée hors taxes. L'excédent brut d'exploitation, ou EBE, est le solde du compte d'exploitation des sociétés : ce qui reste de l'activité courante avant de tenir compte notamment des amortissements et du financement. Le taux de marge rapporte l'EBE à la valeur ajoutée au coût des facteurs (VACF), c'est-à-dire la valeur ajoutée dont on déduit les impôts sur la production et à laquelle on ajoute les subventions d'exploitation. En 2021, il atteignait 29,9 % pour l'ensemble des entreprises marchandes non agricoles et non financières, de 21,1 % dans la construction à 33,9 % dans les transports et l'entreposage, et 59,5 % dans les activités immobilières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le bénéfice ne suffit pas",
+        "text": "Le résultat net, en bas du compte de résultat, mélange l'activité elle-même, la façon dont elle est financée et des éléments comme les amortissements. Les soldes intermédiaires servent à séparer ces effets. Le taux de marge permet ainsi de comparer des entreprises de tailles différentes, ou un secteur à un autre, en se concentrant sur ce que rapporte l'exploitation. Les écarts relevés par l'Insee, de 21,1 % dans la construction à 59,5 % dans l'immobilier, invitent toutefois à comparer une entreprise d'abord à celles de son secteur : un même taux n'a pas le même sens d'une activité à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.service-public.fr, obligations comptables d'une société commerciale",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37169?profil=tout"
+      },
+      {
+        "label": "Insee, Taux de marge, Les entreprises en France",
+        "url": "https://www.insee.fr/fr/statistiques/7678544?cId=cj"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De quels documents se composent les comptes annuels d'une société ?",
+        "answer": "D'un bilan, d'un compte de résultat et d'une annexe, établis à la fin de chaque exercice comptable."
+      },
+      {
+        "question": "Que rassemble le compte de résultat ?",
+        "answer": "Les produits de l'exercice, comme les ventes, et ses charges ; il fait apparaître le bénéfice ou la perte après amortissements et provisions."
+      },
+      {
+        "question": "Comment l'Insee définit-il la valeur ajoutée ?",
+        "answer": "C'est la valeur de la production diminuée des consommations intermédiaires, calculée hors taxes."
+      },
+      {
+        "question": "Qu'est-ce que le taux de marge d'une entreprise ?",
+        "answer": "La part de l'excédent brut d'exploitation dans la valeur ajoutée au coût des facteurs ; il était de 29,9 % en 2021 pour l'ensemble des entreprises marchandes non agricoles et non financières."
+      }
+    ]
+  },
+  {
+    "slug": "dividende-demographique-la-chance-economique-d-une-afrique-tres-jeune-sous",
+    "title": "Dividende démographique : la chance économique d'une Afrique très jeune, sous conditions",
+    "summary": "En Afrique subsaharienne, environ quatre habitants sur dix ont moins de 15 ans. Quand ces jeunes arriveront en âge de travailler, la région pourrait profiter d'un « dividende démographique ». Explication de ce concept défini par le Fonds des Nations unies pour la population (UNFPA), à partir des données de la Banque mondiale mises à jour le 11 novembre 2026 (part des moins de 15 ans en 2025, fécondité en 2024).",
+    "topic": "afrique",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'UNFPA définit le dividende démographique comme le potentiel de croissance économique qui peut résulter d'un changement de la structure par âge d'une population, surtout quand la part des 15-64 ans dépasse celle des personnes en dehors de l'âge de travailler.",
+      "Selon la Banque mondiale, les moins de 15 ans représentaient environ 40,4 % de la population d'Afrique subsaharienne en 2025, contre environ 16,2 % en France ; la fécondité y était d'environ 4,3 enfants par femme en 2024.",
+      "Le dividende n'a rien d'automatique : l'UNFPA souligne qu'il exige à la fois santé, éducation de qualité, emplois décents, bonne gouvernance et infrastructures, et que des pays ont déjà manqué leur chance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une population très jeune",
+        "text": "L'Afrique subsaharienne a l'une des populations les plus jeunes du monde. D'après les données de la Banque mondiale, les enfants de 0 à 14 ans représentaient environ 40,4 % de sa population totale en 2025, contre environ 40,7 % en 2024. À titre de comparaison, cette part était d'environ 16,2 % en France en 2025. La fécondité reste élevée : la Banque mondiale l'estime à environ 4,3 enfants par femme en 2024 dans la région, contre 1,61 en France la même année. Ces deux indicateurs baissent lentement, ce qui annonce une transformation de la pyramide des âges."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qu'est-ce que le dividende démographique ?",
+        "text": "Le Fonds des Nations unies pour la population (UNFPA) le définit comme le potentiel de croissance économique qui peut résulter d'un changement de la structure par âge d'une population, principalement lorsque la part des personnes en âge de travailler, de 15 à 64 ans, devient supérieure à celle des personnes qui ne le sont pas. Avec moins de jeunes enfants à charge par actif, les familles et les États peuvent consacrer davantage de ressources à l'investissement, à l'éducation ou à la santé. L'UNFPA précise que cette occasion se présente pendant une fenêtre qui se referme progressivement à mesure que la génération active vieillit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les conditions posées par l'ONU",
+        "text": "Pour l'UNFPA, le dividende suppose que les personnes en âge de travailler soient en bonne santé, bénéficient d'une éducation de qualité et d'un emploi décent, et aient moins de jeunes à charge. Il demande des investissements simultanés dans la création d'emplois décents, la bonne gouvernance, les infrastructures et un climat favorable aux affaires. Les jeunes doivent aussi avoir accès à une éducation de qualité, à un accompagnement et aux services de santé sexuelle et reproductive. L'agence recommande enfin aux gouvernements de bien connaître la taille, la structure par âge et le rythme de croissance de leur population."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une chance, pas une garantie",
+        "text": "L'UNFPA est explicite : il ne peut y avoir de dividende démographique lorsqu'un grand nombre de personnes voient leurs perspectives restreintes et leur santé dégradée, et l'histoire montre que des pays peuvent manquer leur chance. Une population jeune peut donc devenir un moteur de croissance si elle trouve des écoles, des soins et des emplois, ou au contraire une source de chômage et de frustration si ces investissements manquent. Pour l'Afrique subsaharienne, où la part des moins de 15 ans reste proche de 40 %, l'enjeu se joue dans les décennies où ces enfants entreront sur le marché du travail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNFPA, Demographic dividend",
+        "url": "https://www.unfpa.org/demographic-dividend"
+      },
+      {
+        "label": "Banque mondiale, population âgée de 0 à 14 ans (% du total), Afrique subsaharienne",
+        "url": "https://api.worldbank.org/v2/country/SSF/indicator/SP.POP.0014.TO.ZS?format=json&mrv=3"
+      },
+      {
+        "label": "Banque mondiale, population âgée de 0 à 14 ans (% du total), France",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SP.POP.0014.TO.ZS?format=json&mrv=3"
+      },
+      {
+        "label": "Banque mondiale, taux de fécondité, Afrique subsaharienne",
+        "url": "https://api.worldbank.org/v2/country/SSF/indicator/SP.DYN.TFRT.IN?format=json&mrv=3"
+      },
+      {
+        "label": "Banque mondiale, taux de fécondité, France",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SP.DYN.TFRT.IN?format=json&mrv=3"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "moins-de-15-ans-afrique-subsaharienne",
+        "kind": "stat",
+        "headline": "Part des moins de 15 ans dans la population d'Afrique subsaharienne",
+        "source": {
+          "label": "Banque mondiale",
+          "url": "https://api.worldbank.org/v2/country/SSF/indicator/SP.POP.0014.TO.ZS?format=json&mrv=3"
+        },
+        "asOf": "2025-12-31",
+        "note": "Environ 40,7 % en 2024. Données mises à jour par la Banque mondiale le 11 novembre 2026.",
+        "imageQuery": "primary school classroom children",
+        "measure": {
+          "value": 40.3797745629289,
+          "unit": "%",
+          "label": "Population âgée de 0 à 14 ans",
+          "scope": "Afrique subsaharienne",
+          "period": "2025",
+          "denominator": "population totale",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "fecondite-afrique-subsaharienne",
+        "kind": "stat",
+        "headline": "Nombre moyen d'enfants par femme en Afrique subsaharienne",
+        "source": {
+          "label": "Banque mondiale",
+          "url": "https://api.worldbank.org/v2/country/SSF/indicator/SP.DYN.TFRT.IN?format=json&mrv=3"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "maternity clinic waiting room",
+        "measure": {
+          "value": 4.26419372272935,
+          "unit": "enfants par femme",
+          "label": "Indice de fécondité",
+          "scope": "Afrique subsaharienne",
+          "period": "2024",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment l'UNFPA définit-il le dividende démographique ?",
+        "answer": "Comme le potentiel de croissance économique qui peut résulter d'un changement de la structure par âge d'une population, surtout quand les 15-64 ans deviennent plus nombreux que les personnes hors âge de travailler."
+      },
+      {
+        "question": "Quelle part de la population d'Afrique subsaharienne avait moins de 15 ans en 2025 ?",
+        "answer": "Environ 40,4 %, selon la Banque mondiale, contre environ 16,2 % en France."
+      },
+      {
+        "question": "Le dividende démographique est-il automatique ?",
+        "answer": "Non : selon l'UNFPA, il exige santé, éducation de qualité, emplois décents, bonne gouvernance et infrastructures, et des pays ont déjà manqué leur chance."
+      },
+      {
+        "question": "Pourquoi parle-t-on de « fenêtre » pour le dividende démographique ?",
+        "answer": "Parce que l'occasion se referme progressivement à mesure que la génération en âge de travailler vieillit."
+      }
+    ]
+  },
+  {
     "slug": "la-majorite-qualifiee-comment-les-vingt-sept-votent-au-conseil-de-l-ue",
     "title": "La majorité qualifiée : comment les Vingt-Sept votent au Conseil de l'UE",
     "summary": "Au Conseil de l'Union européenne, la plupart des textes sont adoptés à la majorité qualifiée, une « double majorité » d'États et de population en vigueur depuis le 1er novembre 2014. Explication à partir du Conseil de l'UE et du glossaire EUR-Lex de l'Office des publications ; règles valables pour une Union à 27 membres.",

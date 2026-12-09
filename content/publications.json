@@ -1,5 +1,495 @@
 [
   {
+    "slug": "la-majorite-qualifiee-comment-les-vingt-sept-votent-au-conseil-de-l-ue",
+    "title": "La majorité qualifiée : comment les Vingt-Sept votent au Conseil de l'UE",
+    "summary": "Au Conseil de l'Union européenne, la plupart des textes sont adoptés à la majorité qualifiée, une « double majorité » d'États et de population en vigueur depuis le 1er novembre 2014. Explication à partir du Conseil de l'UE et du glossaire EUR-Lex de l'Office des publications ; règles valables pour une Union à 27 membres.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La majorité qualifiée ordinaire exige au moins 55 % des États membres, soit 15 sur 27, représentant au moins 65 % de la population de l'Union.",
+      "Une minorité de blocage doit réunir au moins quatre États ; avec moins de quatre opposants, la majorité qualifiée est réputée atteinte, quel que soit leur poids démographique.",
+      "Selon le Conseil, environ 80 % de la législation de l'UE est adoptée par cette voie, celle de la procédure législative ordinaire, et une abstention y compte comme un vote contre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une double majorité, d'États et de citoyens",
+        "text": "Le Conseil de l'Union européenne réunit les ministres des États membres. Pour la majorité de ses décisions, il ne vote ni à l'unanimité ni à la majorité simple, mais à la majorité qualifiée. Selon le Conseil, celle-ci est atteinte quand deux conditions sont remplies : au moins 55 % des États membres votent pour, soit 15 sur 27, et ces États représentent au moins 65 % de la population totale de l'Union. Le glossaire EUR-Lex précise que cette règle de la double majorité s'applique depuis le 1er novembre 2014 et qu'elle découle de l'article 16 du traité sur l'Union européenne et de l'article 238 du traité sur le fonctionnement de l'Union européenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "La majorité renforcée et la minorité de blocage",
+        "text": "Quand la proposition ne vient ni de la Commission ni du haut représentant pour les affaires étrangères, le seuil monte : il faut alors au moins 72 % des États membres, soit au moins 20 sur 27, représentant au moins 65 % de la population, indique le Conseil. Pour empêcher l'adoption d'un texte, une minorité de blocage doit compter au moins quatre États membres. Si moins de quatre États s'y opposent, la majorité qualifiée est considérée comme atteinte, même si la condition de population n'est pas remplie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi s'abstenir revient à dire non",
+        "text": "Dans ce système, l'abstention n'est pas neutre : selon le Conseil, un État qui s'abstient lors d'un vote à la majorité qualifiée est compté comme votant contre et contribue donc à la minorité de blocage. Le Conseil distingue l'abstention de la simple non-participation au vote. La logique est inverse pour les décisions prises à l'unanimité : l'article 238 du traité sur le fonctionnement de l'Union prévoit que les abstentions des membres présents ou représentés ne font pas obstacle à leur adoption."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La règle la plus courante de la législation européenne",
+        "text": "La majorité qualifiée est la règle de la procédure législative ordinaire, dans laquelle le Conseil adopte les textes avec le Parlement européen. C'est pourquoi, selon le Conseil, environ 80 % de la législation de l'Union est adoptée de cette manière. Ce mode de calcul oblige les gouvernements à construire des coalitions mêlant grands et petits pays : ni le nombre d'États ni le poids démographique ne suffisent à eux seuls."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Conseil de l'Union européenne, « Majorité qualifiée »",
+        "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/"
+      },
+      {
+        "label": "EUR-Lex, glossaire des synthèses, « Majorité qualifiée »",
+        "url": "https://eur-lex.europa.eu/summary/glossary/qualified_majority.html"
+      },
+      {
+        "label": "Traité sur le fonctionnement de l'Union européenne, article 238, texte publié par The National Archives (legislation.gov.uk)",
+        "url": "https://www.legislation.gov.uk/eut/teec/article/238?view=plain"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "seuil-des-etats",
+        "kind": "stat",
+        "headline": "Il faut au moins 15 des 27 États membres pour atteindre la majorité qualifiée ordinaire",
+        "source": {
+          "label": "Conseil de l'Union européenne",
+          "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/"
+        },
+        "asOf": "2014-11-01",
+        "imageQuery": "conference room flags",
+        "measure": {
+          "value": 55,
+          "unit": "%",
+          "label": "part minimale des États membres votant pour",
+          "scope": "Conseil de l'UE, majorité qualifiée ordinaire",
+          "period": "règle en vigueur",
+          "denominator": "États membres de l'UE (27)"
+        },
+        "context": "Ces États doivent aussi représenter au moins 65 % de la population de l'Union."
+      },
+      {
+        "id": "deux-seuils",
+        "kind": "comparaison",
+        "headline": "Majorité ordinaire ou renforcée : le seuil d'États passe de 55 % à 72 %",
+        "source": {
+          "label": "Conseil de l'Union européenne",
+          "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/"
+        },
+        "asOf": "2014-11-01",
+        "note": "Dans les deux cas, les États favorables doivent représenter au moins 65 % de la population.",
+        "imageQuery": "voting ballot box",
+        "items": [
+          {
+            "value": 55,
+            "unit": "%",
+            "label": "majorité ordinaire, proposition de la Commission",
+            "scope": "Conseil de l'UE",
+            "period": "règle en vigueur",
+            "denominator": "États membres de l'UE"
+          },
+          {
+            "value": 72,
+            "unit": "%",
+            "label": "majorité renforcée, autre origine",
+            "scope": "Conseil de l'UE",
+            "period": "règle en vigueur",
+            "denominator": "États membres de l'UE"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "part-legislation",
+        "kind": "stat",
+        "headline": "Environ 80 % de la législation européenne passe par la majorité qualifiée",
+        "source": {
+          "label": "Conseil de l'Union européenne",
+          "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "legal documents stack",
+        "measure": {
+          "value": 80,
+          "unit": "%",
+          "label": "part de la législation adoptée à la majorité qualifiée",
+          "scope": "Union européenne",
+          "period": "ordre de grandeur indiqué par le Conseil",
+          "denominator": "ensemble de la législation de l'UE"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les deux conditions de la majorité qualifiée ordinaire au Conseil de l'UE ?",
+        "answer": "Au moins 55 % des États membres, soit 15 sur 27, et ces États doivent représenter au moins 65 % de la population de l'Union."
+      },
+      {
+        "question": "Depuis quand le Conseil de l'UE applique-t-il la règle de la double majorité ?",
+        "answer": "Depuis le 1er novembre 2014."
+      },
+      {
+        "question": "Combien d'États faut-il au minimum pour former une minorité de blocage au Conseil de l'UE ?",
+        "answer": "Au moins quatre États membres ; avec moins de quatre opposants, la majorité qualifiée est réputée atteinte."
+      },
+      {
+        "question": "Comment compte une abstention lors d'un vote à la majorité qualifiée au Conseil de l'UE ?",
+        "answer": "Elle compte comme un vote contre et contribue donc à la minorité de blocage."
+      }
+    ]
+  },
+  {
+    "slug": "inflation-sous-jacente-ce-qu-on-retire-des-prix-pour-voir-la-tendance-de-fond",
+    "title": "Inflation sous-jacente : ce qu'on retire des prix pour voir la tendance de fond",
+    "summary": "L'inflation sous-jacente cherche à isoler la tendance durable des prix en écartant les éléments les plus volatils ou administrés. L'Insee en calcule une version pour la France ; la BCE suit, pour la zone euro, plusieurs mesures concurrentes. Explication à partir de la définition de l'Insee et d'un encadré du Bulletin économique de la BCE paru en 2023.",
+    "topic": "economie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'Insee, l'inflation sous-jacente dégage une tendance de fond de l'évolution des prix, liée aux coûts de production et à la confrontation de l'offre et de la demande.",
+      "L'indice français exclut les prix soumis à l'intervention de l'État, comme l'électricité, le gaz ou le tabac, et les produits volatils comme les produits pétroliers ou les produits frais ; il est aussi corrigé des mesures fiscales.",
+      "La BCE ne s'en remet pas à une seule mesure : elle en suit onze, dont l'inflation hors énergie et alimentation, et rappelle que leurs performances varient dans le temps."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une tendance de fond, pas un prix payé",
+        "text": "L'indice des prix à la consommation mesure ce que paient réellement les ménages. Mais certains prix bougent fortement pour des raisons passagères : la météo, les tensions sur les marchés mondiaux ou une décision publique. L'inflation sous-jacente sert à regarder au-delà. Selon l'Insee, c'est un indice désaisonnalisé qui permet de dégager une tendance de fond de l'évolution des prix ; elle traduit l'évolution profonde des coûts de production et la confrontation entre l'offre et la demande."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'Insee retire de l'indice",
+        "text": "L'Insee exclut deux familles de prix. D'abord les prix soumis à l'intervention de l'État, comme l'électricité, le gaz et le tabac. Ensuite les produits à prix volatils : produits pétroliers, produits frais, produits laitiers, viandes, fleurs et plantes, dont les variations tiennent au climat ou aux tensions sur les marchés mondiaux. L'indice est enfin corrigé des mesures fiscales, comme une hausse ou une baisse de TVA, pour neutraliser leur effet direct sur les prix à la consommation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dans la zone euro, une famille de mesures",
+        "text": "La Banque centrale européenne parle d'inflation « core » pour l'indice des prix harmonisé hors énergie et alimentation. Mais un encadré de son Bulletin économique de 2023 rappelle que l'inflation sous-jacente est un concept théorique qui doit être estimé, et qu'elle vise les évolutions de prix plus persistantes et plus générales. La BCE en suit onze mesures, de trois types : celles qui excluent en permanence certains postes volatils, celles qui écartent temporairement les postes les plus volatils d'un mois donné, et celles qui reposent sur des modèles économiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil utile, mais à manier avec prudence",
+        "text": "Selon l'Insee, l'inflation sous-jacente sert à analyser les tensions inflationnistes parce qu'elle est moins perturbée par des phénomènes extérieurs. Elle ne remplace pas l'inflation d'ensemble, qui reste ce que subissent les ménages. La BCE souligne aussi les limites de l'exercice : la performance relative des mesures varie dans le temps, et après les chocs sur l'énergie et les chaînes d'approvisionnement, une part transitoire, possiblement lente à se résorber, s'est logée dans ces indicateurs eux-mêmes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition « Inflation sous-jacente »",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1481"
+      },
+      {
+        "label": "Banque centrale européenne, Bulletin économique n° 5/2023, encadré sur les mesures de l'inflation sous-jacente",
+        "url": "https://www.ecb.europa.eu//pub/economic-bulletin/focus/2023/html/ecb.ebbox202305_05~84e89bcb5d.en.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que cherche à mesurer l'inflation sous-jacente ?",
+        "answer": "La tendance de fond de l'évolution des prix, liée aux coûts de production et à la confrontation de l'offre et de la demande, en écartant les variations passagères."
+      },
+      {
+        "question": "Quels prix administrés l'Insee retire-t-il de l'inflation sous-jacente ?",
+        "answer": "Les prix soumis à l'intervention de l'État, comme l'électricité, le gaz et le tabac."
+      },
+      {
+        "question": "Quels produits volatils l'Insee exclut-il de l'inflation sous-jacente ?",
+        "answer": "Les produits pétroliers, les produits frais, les produits laitiers, les viandes, ainsi que les fleurs et plantes."
+      },
+      {
+        "question": "Que désigne la BCE par inflation « core » ?",
+        "answer": "L'indice des prix à la consommation harmonisé hors énergie et alimentation."
+      }
+    ]
+  },
+  {
+    "slug": "qu-est-ce-qui-rend-un-metal-critique-les-methodes-de-l-ue-et-des-etats-unis",
+    "title": "Qu'est-ce qui rend un métal « critique » ? Les méthodes de l'UE et des États-Unis",
+    "summary": "Bruxelles et Washington tiennent chacun une liste officielle des matières premières critiques, mais ne la construisent pas de la même façon. Explication à partir de la Commission européenne, dont la cinquième liste date de 2023, et de l'Institut d'études géologiques des États-Unis (USGS), qui a publié la liste américaine de 2025 en novembre 2025.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Union européenne croise deux critères : l'importance économique d'un matériau pour ses industries manufacturières et le risque de rupture de son approvisionnement, en tenant compte des substituts et du recyclage.",
+      "La liste européenne de 2023 compte 34 matières premières critiques, sur 70 candidates examinées ; la Commission s'est engagée à la mettre à jour au moins tous les trois ans.",
+      "L'USGS simule plus de 1 200 scénarios de perturbation du commerce sur plus de 400 industries ; la liste américaine de 2025 compte 60 minéraux, les 50 de 2022 plus 10 nouveaux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La méthode européenne : deux axes",
+        "text": "Pour la Commission européenne, un matériau est critique quand il est à la fois important pour l'économie et exposé à un risque d'approvisionnement. L'importance économique est évaluée à partir de la valeur ajoutée des secteurs manufacturiers européens qui l'utilisent, corrigée par un indice de substitution qui tient compte des performances techniques et du coût des matériaux de remplacement. Le risque d'approvisionnement reflète la probabilité d'une rupture : il prend en compte la concentration de la production primaire, la gouvernance des pays producteurs et les aspects commerciaux, tandis que la substitution et le recyclage viennent le réduire. Les matériaux qui dépassent les seuils fixés sur ces deux axes sont déclarés critiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une liste révisée régulièrement",
+        "text": "L'évaluation de 2023, la cinquième, a examiné 70 matières premières candidates et retenu 34 matières premières critiques, inscrites à l'annexe II de la proposition de règlement présentée cette année-là. La Commission s'est engagée à actualiser la liste au moins tous les trois ans. Le cuivre et le nickel ne franchissent pas les seuils de criticité mais figurent sur la liste, en tant que matières premières stratégiques, conformément au règlement européen sur les matières premières critiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "La méthode américaine : simuler des chocs",
+        "text": "Aux États-Unis, l'Energy Act de 2020 charge l'USGS d'établir la liste et de la mettre à jour au moins tous les trois ans. Pour la liste de 2025, l'institut a regroupé 84 produits minéraux en chaînes d'approvisionnement et utilisé un modèle économique estimant les effets de perturbations du commerce extérieur sur plus de 400 industries, à travers plus de 1 200 scénarios. Le risque est pondéré en multipliant la probabilité de chaque scénario par son impact ; un risque élevé, accru ou modéré conduit à proposer l'inscription, de même qu'un risque faible lorsqu'il n'existe qu'un seul producteur national. La liste finale compte 60 minéraux : les 50 de la liste de 2022, plus 10."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux listes, deux questions différentes",
+        "text": "Les deux approches partent de la même intuition, un matériau est critique s'il est à la fois indispensable et menacé, mais ne posent pas la question de la même manière. L'Union mesure un poids économique et un risque structurel à partir d'indicateurs ; les États-Unis estiment les pertes qu'entraîneraient des ruptures commerciales simulées. Un même métal peut donc figurer sur une liste et pas sur l'autre, et une liste n'est qu'un instantané, appelé à être révisé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, « Critical raw materials »",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+      },
+      {
+        "label": "USGS, « About the 2025 List of Critical Minerals »",
+        "url": "https://www.usgs.gov/programs/mineral-resources-program/science/about-2025-list-critical-minerals"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les deux critères de la Commission européenne pour déclarer un matériau critique ?",
+        "answer": "Son importance économique pour l'industrie manufacturière européenne et le risque de rupture de son approvisionnement."
+      },
+      {
+        "question": "Combien de matières premières critiques compte la liste européenne de 2023 ?",
+        "answer": "34, retenues parmi 70 matières premières candidates examinées."
+      },
+      {
+        "question": "Qu'est-ce qui réduit le risque d'approvisionnement dans la méthode européenne ?",
+        "answer": "La possibilité de substituer le matériau et son recyclage."
+      },
+      {
+        "question": "Combien de minéraux compte la liste critique américaine de 2025 ?",
+        "answer": "60 : les 50 minéraux de la liste de 2022, plus 10 nouveaux."
+      },
+      {
+        "question": "Comment l'USGS évalue-t-il le risque pour un minéral ?",
+        "answer": "En simulant des perturbations du commerce et en multipliant la probabilité de chaque scénario par son impact sur l'économie américaine."
+      }
+    ]
+  },
+  {
+    "slug": "facteur-de-charge-pourquoi-un-gigawatt-installe-ne-produit-pas-toujours-autant",
+    "title": "Facteur de charge : pourquoi un gigawatt installé ne produit pas toujours autant",
+    "summary": "La puissance d'une centrale ne dit pas combien d'électricité elle produira. Le facteur de charge compare la production réelle à ce que l'installation aurait fourni en tournant sans arrêt à pleine puissance. Explication à partir de RTE, le gestionnaire du réseau français, et de l'Agence d'information sur l'énergie des États-Unis (EIA), dont les chiffres portent sur l'année 2025.",
+    "topic": "energie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le facteur de charge rapporte l'électricité effectivement produite à celle qu'une installation aurait pu produire à sa puissance maximale sur la même période ; il s'exprime en pourcentage.",
+      "Aux États-Unis en 2025, selon l'EIA, le facteur de charge a atteint 91,1 % pour le nucléaire, 33,8 % pour l'éolien, 34,4 % pour l'hydraulique classique et 24,0 % pour le solaire photovoltaïque.",
+      "Il dépend de la ressource disponible, comme le vent ou le soleil, mais aussi des arrêts pour maintenance et des choix d'exploitation ; il ne mesure ni le rendement ni la qualité d'une technologie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Production réelle contre production possible",
+        "text": "La puissance d'une centrale, exprimée en mégawatts ou en gigawatts, indique ce qu'elle peut fournir à un instant donné. L'électricité produite sur une année, en térawattheures, dépend du temps pendant lequel elle fonctionne et à quel régime. Le facteur de charge fait le lien entre les deux. RTE le définit comme le rapport entre l'électricité effectivement produite par une filière et celle qu'elle aurait pu produire à sa puissance maximale théorique sur la même période. L'EIA américaine retient la même idée : le rapport entre l'énergie produite par une unité sur une période et celle qu'elle aurait produite en fonctionnant en continu à pleine puissance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts importants selon les filières",
+        "text": "Selon le tableau de l'EIA consacré aux centrales non fossiles de grande taille, les facteurs de charge américains de 2025 se sont établis à 91,1 % pour le nucléaire, 34,4 % pour l'hydraulique classique, 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque. En France, RTE publie en données ouvertes des facteurs de charge mensuels pour l'éolien et le solaire, calculés à partir de mesures à la demi-heure. Son bilan électrique 2025 indique par ailleurs une production nucléaire de 373,0 TWh pour un parc de 63,0 GW."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui fait varier le chiffre",
+        "text": "Pour l'éolien et le solaire, le facteur de charge dépend d'abord de la ressource : une éolienne ne tourne à pleine puissance que par vent suffisant, un panneau ne produit pas la nuit. D'où l'intérêt des séries mensuelles de RTE, qui montrent les variations au fil des saisons. Pour une centrale pilotable, comme un réacteur nucléaire, il dépend surtout de sa disponibilité, donc des arrêts pour maintenance ou rechargement, et de la façon dont elle est appelée par le système électrique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comparer des parcs sans se tromper",
+        "text": "Comparer des capacités installées en gigawatts sans tenir compte du facteur de charge conduit à surestimer la production des filières intermittentes ou à sous-estimer celle des centrales qui tournent presque en continu. À l'inverse, le facteur de charge ne mesure pas le rendement d'une installation, c'est-à-dire la part de l'énergie consommée qui est convertie en électricité, ni son coût. C'est un indicateur d'usage de la capacité, qui varie d'un pays et d'une année à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RTE, « Facteurs de charge et taux de couverture nationaux mensuels éoliens et solaires », data.gouv.fr",
+        "url": "https://www.data.gouv.fr/datasets/facteurs-de-charge-et-taux-de-couverture-nationaux-mensuels-eoliens-et-solaires"
+      },
+      {
+        "label": "RTE, Bilan électrique 2025, principaux résultats",
+        "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf"
+      },
+      {
+        "label": "EIA, glossaire, « Capacity factor »",
+        "url": "https://www.eia.gov/tools/glossary/index.php?id=Capacity_Factor"
+      },
+      {
+        "label": "EIA, Electric Power Annual, tableau 4.08.B, facteurs de charge des centrales non fossiles",
+        "url": "https://eia.gov/electricity/annual/html/epa_04_08_b.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le facteur de charge d'une installation électrique ?",
+        "answer": "Le rapport entre l'électricité qu'elle a réellement produite et celle qu'elle aurait produite à pleine puissance en continu sur la même période."
+      },
+      {
+        "question": "Quel a été le facteur de charge du nucléaire américain en 2025 selon l'EIA ?",
+        "answer": "91,1 %."
+      },
+      {
+        "question": "De quoi dépend surtout le facteur de charge de l'éolien et du solaire ?",
+        "answer": "De la ressource disponible : le vent pour l'éolien, l'ensoleillement pour le solaire, qui ne produit pas la nuit."
+      },
+      {
+        "question": "Le facteur de charge mesure-t-il le rendement d'une centrale ?",
+        "answer": "Non : il mesure l'usage de la capacité installée, pas la part de l'énergie consommée convertie en électricité, ni le coût."
+      }
+    ]
+  },
+  {
+    "slug": "methane-des-decharges-pourquoi-enfouir-des-dechets-organiques-rechauffe-le",
+    "title": "Méthane des décharges : pourquoi enfouir des déchets organiques réchauffe le climat",
+    "summary": "Une décharge n'est pas un lieu inerte : les restes de nourriture, le papier ou les déchets verts qui s'y décomposent sans oxygène produisent un gaz riche en méthane. Explication du phénomène, de sa place parmi les sources de méthane et de la réponse européenne, d'après l'Agence américaine de protection de l'environnement (EPA) et la Commission européenne.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'EPA, le gaz de décharge naît de la décomposition des matières organiques enfouies ; il contient environ 50 % de méthane et 50 % de dioxyde de carbone.",
+      "Le méthane piège la chaleur au moins 28 fois plus que le CO2 sur cent ans, d'après les chiffres du GIEC repris par l'EPA ; les décharges de déchets municipaux étaient en 2022 la troisième source humaine de méthane aux États-Unis, avec environ 14,4 %.",
+      "La directive européenne sur les décharges, entrée en vigueur le 16 juillet 1999 et modifiée en 2018, limite à 10 % la part des déchets municipaux enfouis d'ici 2035."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fermentation sans oxygène",
+        "text": "Dans une décharge, les déchets organiques commencent par se décomposer en présence d'oxygène, ce qui produit peu de méthane. Mais une fois recouverts et tassés, ils se retrouvent privés d'air. L'EPA indique que ces conditions sans oxygène, dites anaérobies, s'installent en général en moins d'un an. Des bactéries prennent alors le relais et produisent du méthane. Le gaz qui en résulte, appelé gaz de décharge, se compose d'environ 50 % de méthane et 50 % de dioxyde de carbone, avec une petite part d'autres composés organiques. Sa durée de production varie selon les conditions propres à chaque site."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un gaz à effet de serre puissant",
+        "text": "Le méthane retient beaucoup plus la chaleur que le CO2 : l'EPA, s'appuyant sur le cinquième rapport du GIEC, le juge au moins 28 fois plus efficace sur une période de cent ans. Aux États-Unis, les décharges de déchets municipaux constituaient en 2022 la troisième source de méthane liée aux activités humaines, avec environ 14,4 % des émissions. La Commission européenne rappelle de son côté que les décharges produisent du méthane, « un puissant gaz à effet de serre », ainsi que des lixiviats, ces jus qui peuvent contaminer les eaux souterraines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Capter le gaz, ou ne plus enfouir",
+        "text": "Le gaz peut être récupéré par des puits reliés à un système d'aspiration qui le conduit vers un point central. Il est ensuite brûlé en torchère ou valorisé. Parmi les projets américains en service recensés par l'EPA, environ 63 % produisent de l'électricité, environ 17 % utilisent directement la chaleur et environ 20 % épurent le gaz en gaz naturel renouvelable. L'Union européenne mise surtout sur la prévention : la directive 1999/31/CE oblige les États à réduire la quantité de déchets municipaux biodégradables mis en décharge. Modifiée par la directive (UE) 2018/850, elle restreint à partir de 2030 l'enfouissement des déchets pouvant être recyclés ou valorisés, et limite à 10 % en 2035 la part des déchets municipaux enfouis. En 2018, 24 % des déchets municipaux de l'UE étaient encore mis en décharge."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le tri des déchets organiques compte",
+        "text": "Le méthane d'une décharge vient de ce qui s'y décompose : les restes alimentaires, les déchets verts ou le papier. C'est pourquoi la Commission désigne le méthane issu des déchets biodégradables comme la principale menace liée aux décharges. Sortir ces déchets de la poubelle ordinaire, pour les composter ou les méthaniser, agit donc à la source, alors que le captage du gaz ne fait que limiter des émissions déjà produites. Dans la hiérarchie européenne des déchets, l'enfouissement reste l'option la moins souhaitable, à réduire au strict minimum."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA, Landfill Methane Outreach Program : informations de base sur le gaz de décharge",
+        "url": "https://www.epa.gov/lmop/basic-information-about-landfill-gas"
+      },
+      {
+        "label": "Commission européenne, déchets mis en décharge",
+        "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/landfill-waste_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De quoi se compose le gaz produit par une décharge ?",
+        "answer": "D'environ 50 % de méthane et 50 % de dioxyde de carbone, avec une petite part d'autres composés organiques."
+      },
+      {
+        "question": "Pourquoi les déchets enfouis produisent-ils du méthane ?",
+        "answer": "Privés d'oxygène, les déchets organiques sont décomposés par des bactéries qui produisent du méthane ; ces conditions s'installent en général en moins d'un an."
+      },
+      {
+        "question": "Combien de fois le méthane piège-t-il plus de chaleur que le CO2 sur cent ans ?",
+        "answer": "Au moins 28 fois plus, selon le cinquième rapport du GIEC repris par l'EPA."
+      },
+      {
+        "question": "Quelle limite l'UE fixe-t-elle pour l'enfouissement des déchets municipaux en 2035 ?",
+        "answer": "La part des déchets municipaux mis en décharge doit être limitée à 10 % d'ici 2035."
+      }
+    ]
+  },
+  {
+    "slug": "vaccins-a-arn-messager-comment-une-notice-de-fabrication-entraine-le-systeme",
+    "title": "Vaccins à ARN messager : comment une notice de fabrication entraîne le système immunitaire",
+    "summary": "Au lieu d'injecter un virus affaibli, un vaccin à ARN messager confie aux cellules la recette d'une protéine du virus. Explication de ce principe, de ce que devient l'ARN injecté et de l'histoire de cette technique, d'après les Centres américains de contrôle des maladies (CDC) et une fiche de l'Inserm publiée sur Santé.fr, mise à jour le 6 décembre 2021.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un vaccin à ARN messager utilise un ARN fabriqué en laboratoire pour apprendre aux cellules à produire un fragment inoffensif de protéine du virus, comme la protéine Spike du virus du Covid-19.",
+      "L'ARN reste dans le cytoplasme et n'entre pas dans le noyau où se trouve l'ADN ; instable, il est dégradé puis éliminé par les cellules, selon les CDC et l'Inserm.",
+      "La technique n'est pas née avec le Covid-19 : selon les CDC, les chercheurs travaillent sur les vaccins à ARNm depuis des décennies, notamment contre la grippe, Zika, la rage et le cytomégalovirus."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Livrer une recette plutôt que le virus",
+        "text": "Les vaccins classiques apportent à l'organisme un virus inactivé ou affaibli, ou un morceau de celui-ci. Le vaccin à ARN messager procède autrement : il ne contient pas le virus, mais une information. Selon les Centres américains de contrôle des maladies (CDC), il utilise un ARN messager créé en laboratoire pour apprendre à nos cellules à fabriquer une protéine. Dans le cas du Covid-19, il s'agit d'un fragment inoffensif de la protéine Spike, présente à la surface du virus. L'Inserm résume le principe : faire produire les fragments d'agents infectieux directement par les cellules de la personne vaccinée."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la protéine aux anticorps",
+        "text": "Une fois la protéine fabriquée, le système immunitaire la reconnaît comme étrangère et réagit. Cette réponse immunitaire, qui produit des anticorps, aide ensuite à se protéger contre une infection future, expliquent les CDC. Le corps a en quelque sorte été entraîné sur une copie partielle et sans danger du virus, sans avoir été exposé au virus lui-même."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que devient l'ARN injecté",
+        "text": "L'ARN messager pénètre dans le cytoplasme des cellules, mais pas dans le noyau, où se trouve l'ADN, précise la fiche de l'Inserm publiée sur Santé.fr. Les CDC indiquent de même que ces vaccins n'entrent pas dans le noyau et n'affectent pas l'ADN et n'interagissent pas avec lui. L'Inserm conclut que l'ARN injecté n'a aucun risque de transformer notre génome. Cet ARN est par ailleurs instable : il ne reste pas longtemps dans l'organisme. Après avoir servi, les cellules le dégradent et l'éliminent comme un déchet."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une technique ancienne, révélée par la pandémie",
+        "text": "Les vaccins à ARN messager ont été connus du grand public avec la pandémie de Covid-19, mais les CDC rappellent que les chercheurs étudient et utilisent cette technique depuis des décennies, et qu'elle avait déjà été étudiée contre la grippe, le virus Zika, la rage et le cytomégalovirus. Son principal atout tient à sa logique même : comme le vaccin transporte une recette plutôt que l'agent infectieux, changer de cible revient à changer l'information portée par l'ARN, ce qui explique l'intérêt de la recherche pour d'autres maladies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC, COVID-19 Vaccine Basics",
+        "url": "https://www.cdc.gov/covid/vaccines/how-they-work.html"
+      },
+      {
+        "label": "Inserm sur Santé.fr, Les vaccins à ARNm susceptibles de modifier notre génome, vraiment ?",
+        "url": "https://www.sante.fr/node/5030129"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que contient un vaccin à ARN messager ?",
+        "answer": "Pas le virus, mais un ARN messager fabriqué en laboratoire qui apprend aux cellules à produire un fragment inoffensif d'une protéine du virus."
+      },
+      {
+        "question": "L'ARN messager du vaccin entre-t-il dans le noyau de la cellule ?",
+        "answer": "Non : il pénètre dans le cytoplasme mais pas dans le noyau, où se trouve l'ADN, et n'affecte pas celui-ci."
+      },
+      {
+        "question": "Que devient l'ARN messager après la vaccination ?",
+        "answer": "Instable, il ne reste pas longtemps dans l'organisme : les cellules le dégradent puis l'éliminent comme un déchet."
+      },
+      {
+        "question": "Contre quelles maladies les vaccins à ARNm avaient-ils été étudiés avant le Covid-19 ?",
+        "answer": "Contre la grippe, le virus Zika, la rage et le cytomégalovirus, selon les CDC."
+      }
+    ]
+  },
+  {
     "slug": "recherche-l-ue-a-depense-422-milliards-d-euros-en-2025-mais-reste-a-2-2-du-pib",
     "title": "Recherche : l'UE a dépensé 422 milliards d'euros en 2025, mais reste à 2,2 % du PIB",
     "summary": "Selon des estimations provisoires publiées par Eurostat le 8 décembre 2026, les dépenses de recherche et développement de l'Union européenne ont atteint 422 milliards d'euros en 2025, 3 % de plus qu'en 2024. Rapportées au PIB, elles restent stables à 2,2 %, loin de l'objectif européen de 3 %, que seuls six pays atteignent. La France est à 2,19 %. Le chiffre autrichien est recoupé avec l'institut statistique national, Statistik Austria.",

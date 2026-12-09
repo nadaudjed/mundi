@@ -1,5 +1,677 @@
 [
   {
+    "slug": "recherche-l-ue-a-depense-422-milliards-d-euros-en-2025-mais-reste-a-2-2-du-pib",
+    "title": "Recherche : l'UE a dépensé 422 milliards d'euros en 2025, mais reste à 2,2 % du PIB",
+    "summary": "Selon des estimations provisoires publiées par Eurostat le 8 décembre 2026, les dépenses de recherche et développement de l'Union européenne ont atteint 422 milliards d'euros en 2025, 3 % de plus qu'en 2024. Rapportées au PIB, elles restent stables à 2,2 %, loin de l'objectif européen de 3 %, que seuls six pays atteignent. La France est à 2,19 %. Le chiffre autrichien est recoupé avec l'institut statistique national, Statistik Austria.",
+    "topic": "economie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'UE a consacré environ 422 milliards d'euros à la recherche et développement en 2025, contre 408,4 milliards en 2024, soit une hausse de 3 % selon Eurostat.",
+      "L'intensité de R&D, c'est-à-dire la dépense rapportée au PIB, reste stable à 2,2 % : elle n'a gagné que 0,1 point entre 2015 et 2025.",
+      "Six pays atteignent ou dépassent l'objectif européen de 3 %, dont la Suède (3,5 %) et l'Autriche (3,4 %) ; la France est à 2,19 % et l'Allemagne à 3,07 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une dépense en hausse, une intensité qui stagne",
+        "text": "L'office statistique européen Eurostat a publié le 8 décembre 2026 ses estimations des dépenses de recherche et développement (R&D) pour 2025. L'Union européenne y aurait consacré 422 milliards d'euros, soit 3 % de plus qu'en 2024 (408,4 milliards). Sur dix ans, la hausse atteint 63 %, contre 258,7 milliards en 2015. Mais l'économie a grandi presque au même rythme : l'intensité de R&D, c'est-à-dire la dépense rapportée au produit intérieur brut, reste stable à 2,2 % et n'a progressé que de 0,1 point depuis 2015. Toutes les données 2025 sont provisoires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six pays au-dessus de l'objectif de 3 %",
+        "text": "Le Conseil européen a fixé un objectif de 3 % du PIB consacré à la R&D. En 2025, six pays l'atteignent ou le dépassent. Les plus fortes intensités sont relevées en Suède (3,5 %), en Autriche (3,4 %), en Belgique et en Finlande (3,3 % chacune). À l'autre bout, six pays sont à 1 % ou moins : Malte et la Roumanie (0,5 %), Chypre (0,6 %), la Bulgarie (0,7 %), la Lettonie et le Luxembourg (1,0 %). Entre 2015 et 2025, l'intensité a progressé dans 20 pays, surtout en Belgique (+0,9 point), en Grèce (+0,7 point), en Estonie, en Croatie et au Portugal (+0,6 point chacun)."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France sous la moyenne, l'Allemagne en léger recul",
+        "text": "Dans la base de données d'Eurostat, la France affiche une intensité de R&D de 2,19 % en 2025, contre 2,18 % en 2024, sous la moyenne de l'UE. L'Allemagne recule légèrement, de 3,12 % à 3,07 %, mais reste au-dessus de l'objectif. Les entreprises restent le premier secteur qui réalise la recherche : la R&D exécutée par le secteur des entreprises représente 1,5 % du PIB de l'UE, devant l'enseignement supérieur (0,5 %)."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des chiffres encore provisoires",
+        "text": "Ces estimations sont provisoires et peuvent être révisées. Les instituts nationaux publient leurs propres calculs : Statistik Austria, l'institut statistique autrichien, chiffrait dès avril 2026 la dépense intérieure de R&D du pays à 17 389 millions d'euros en 2025, soit une intensité de 3,39 %, cohérente avec les 3,4 % retenus par Eurostat. L'institut autrichien anticipe un léger repli à 3,34 % en 2026. Le constat d'ensemble ne change pas : la dépense progresse en euros, mais l'UE ne se rapproche pas de son objectif de 3 %."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — EU spending on R&D at €422 billion in 2025, 8 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261208-1"
+      },
+      {
+        "label": "Eurostat — Base de données rd_e_gerdtot, dépenses intérieures de R&D en % du PIB",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table"
+      },
+      {
+        "label": "Statistik Austria — Estimation globale de la R&D 2026, 23 avril 2026",
+        "url": "https://www.statistik.at/fileadmin/announcement/2026/04/20260423FuEGlobalschaetzung2026EN.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on l'intensité de R&D d'un pays ?",
+        "answer": "C'est la dépense de recherche et développement rapportée au produit intérieur brut (PIB), exprimée en pourcentage."
+      },
+      {
+        "question": "Quel objectif de dépense de R&D l'Union européenne s'est-elle fixé ?",
+        "answer": "Consacrer 3 % du PIB à la recherche et développement ; en 2025, l'UE était à 2,2 %."
+      }
+    ]
+  },
+  {
+    "slug": "bce-les-eurodeputes-de-la-commission-econ-soutiennent-pablo-hernandez-de-cos",
+    "title": "BCE : les eurodéputés de la commission ECON soutiennent Pablo Hernández de Cos",
+    "summary": "La commission des affaires économiques et monétaires du Parlement européen a rendu un avis favorable, par 41 voix contre 1 et 4 abstentions, à la nomination de l'Espagnol Pablo Hernández de Cos à la présidence de la Banque centrale européenne. Le Conseil de l'UE avait recommandé le 26 novembre 2026 sa nomination pour huit ans à compter du 8 février 2027. L'avis doit encore passer en séance plénière en décembre, avant la nomination par le Conseil européen.",
+    "topic": "finance",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La commission ECON du Parlement européen a approuvé la candidature de Pablo Hernández de Cos à la présidence de la BCE par 41 voix pour, 1 contre et 4 abstentions, au scrutin secret.",
+      "Le Conseil de l'UE a recommandé le 26 novembre 2026 sa nomination pour un mandat de huit ans débutant le 8 février 2027.",
+      "Les mêmes eurodéputés ont aussi approuvé la Française Laurence Boone (42 voix pour) et l'Allemand Markus K. Brunnermeier (41 voix pour), candidats à d'autres postes au sein de la BCE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un avis très largement favorable",
+        "text": "Après une audition des candidats, la commission des affaires économiques et monétaires (ECON) du Parlement européen a voté au scrutin secret sur la nomination du prochain président de la Banque centrale européenne. L'Espagnol Pablo Hernández de Cos a recueilli 41 voix pour, 1 contre et 4 abstentions. Lors de son audition, il a notamment évoqué la stabilité des prix, les chocs d'offre et la supervision liée à l'intelligence artificielle. Le même jour, les eurodéputés ont approuvé la Française Laurence Boone (42 voix pour, 3 contre, 1 abstention) et l'Allemand Markus K. Brunnermeier (41 voix pour, 2 contre, 3 abstentions)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mandat de huit ans à partir de février 2027",
+        "text": "Le Conseil de l'Union européenne avait adopté le 26 novembre 2026 une recommandation adressée au Conseil européen : nommer Pablo Hernández de Cos président de la BCE pour un mandat de huit ans, à compter du 8 février 2027. Ce texte a été publié au Journal officiel de l'UE le 27 novembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un successeur à Christine Lagarde",
+        "text": "Selon Euronews, Pablo Hernández de Cos, 55 ans, dirige la Banque des règlements internationaux et a été gouverneur de la Banque d'Espagne de 2018 à 2024. Il a obtenu le 26 novembre le soutien d'une majorité des pays de la zone euro, devant l'ancien gouverneur de la banque centrale néerlandaise Klaas Knot. Christine Lagarde avait annoncé le 29 octobre qu'elle quitterait ses fonctions le 7 février 2027, près de neuf mois avant la fin de son mandat."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les étapes qui restent",
+        "text": "L'avis de la commission ECON sera soumis au vote de l'ensemble des eurodéputés lors de la session plénière de décembre, là encore au scrutin secret. Le Parlement n'a qu'un rôle consultatif : selon l'article 283, paragraphe 2, du traité sur le fonctionnement de l'UE, c'est le Conseil européen qui nomme le président de la BCE, à la majorité qualifiée des États de la zone euro, après avoir consulté le Parlement et le conseil des gouverneurs de la BCE. Un vote défavorable ne bloquerait donc pas juridiquement la nomination, mais pèserait politiquement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parlement européen — ECB president: Pablo Hernández de Cos given green light by ECON committee",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49243/"
+      },
+      {
+        "label": "Journal officiel de l'UE — Recommandation du Conseil du 26 novembre 2026 sur la nomination du président de la BCE (C/2026/6310)",
+        "url": "https://eur-lex.europa.eu/eli/C/2026/6310/oj/eng"
+      },
+      {
+        "label": "Euronews — Eurozone leaders back Hernández de Cos to succeed Lagarde at ECB, 26 novembre 2026",
+        "url": "https://euronews.com/2026/11/26/eurozone-leaders-back-hernandez-de-cos-to-succeed-lagarde-at-ecb"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "flashcards": [
+      {
+        "question": "Qui nomme le président de la Banque centrale européenne ?",
+        "answer": "Le Conseil européen, à la majorité qualifiée des États de la zone euro, après avoir consulté le Parlement européen et le conseil des gouverneurs de la BCE."
+      },
+      {
+        "question": "Quand le mandat du prochain président de la BCE doit-il commencer ?",
+        "answer": "Le 8 février 2027, pour une durée de huit ans, selon la recommandation du Conseil de l'UE pour Pablo Hernández de Cos."
+      }
+    ]
+  },
+  {
+    "slug": "acier-tk-accelis-et-thyssenkrupp-steel-europe-discutent-d-une-coentreprise",
+    "title": "Acier : tk accelis et Thyssenkrupp Steel Europe discutent d'une coentreprise",
+    "summary": "Le 7 décembre 2026, le négociant en matériaux tk accelis, coté en Bourse depuis octobre et toujours contrôlé par Thyssenkrupp, a annoncé des discussions avec Thyssenkrupp Steel Europe pour créer une coentreprise de transformation de l'acier et de l'aluminium en Europe. Steel Europe prendrait 40 % de l'activité européenne de transformation de tk accelis. Les informations viennent de Reuters, relayé par Euronext, et du centre d'analyse GMK Center ; aucun communiqué officiel des deux sociétés n'a été consulté.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Reuters, Thyssenkrupp Steel Europe prendrait 40 % de la division européenne de transformation de tk accelis, qui en garderait 60 %.",
+      "Steel Europe recevrait une option pour racheter plus tard le reste ; la finalisation est visée au premier semestre 2027, selon un porte-parole de tk accelis.",
+      "tk accelis est cotée à Francfort depuis le 28 octobre 2026 ; Thyssenkrupp en reste l'actionnaire majoritaire avec 51 % du capital."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une coentreprise à 40-60",
+        "text": "La directrice générale de tk accelis, Ilse Henne, a évoqué le 7 décembre 2026, après la présentation des résultats annuels du groupe, des discussions avec Thyssenkrupp Steel Europe. Selon Reuters, relayé par Euronext, les deux entités veulent créer une coentreprise de transformation de l'acier et de l'aluminium en Europe. Steel Europe prendrait 40 % de la division européenne de transformation de tk accelis, qui conserverait 60 %. Steel Europe obtiendrait aussi une option pour acquérir plus tard le reste. Un porte-parole de tk accelis vise une finalisation au premier semestre 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux filiales d'un même groupe",
+        "text": "tk accelis est l'ancienne activité de négoce et de services de matériaux de Thyssenkrupp, appelée jusqu'en 2026 Thyssenkrupp Materials Services. Ses actions sont cotées à la Bourse de Francfort depuis le 28 octobre 2026, et Thyssenkrupp en reste l'actionnaire majoritaire avec 51 % du capital, selon le communiqué du groupe. Ses ventes atteignaient 11,4 milliards d'euros sur l'exercice 2024-2025. Thyssenkrupp Steel Europe est présenté par Reuters comme le deuxième sidérurgiste européen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une activité de transformation en croissance",
+        "text": "Selon Reuters, les ventes de l'activité de transformation de tk accelis ont progressé de 8,2 %, à 3,4 milliards d'euros, sur l'exercice clos fin septembre. Le groupe ne détaille pas la part européenne de cette activité, également présente en Amérique du Nord."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une consolidation encore au stade des discussions",
+        "text": "Reuters y voit une nouvelle étape de la consolidation du marché européen des métaux. Il ne s'agit toutefois que de négociations : ni la valeur de l'opération, ni les sites ou les effectifs concernés n'ont été rendus publics dans les sources consultées. Le rapprochement réunirait par ailleurs deux entités dans lesquelles Thyssenkrupp reste actionnaire, alors que toutes deux cherchent un avenir plus indépendant de leur maison mère."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Euronext (dépêche Reuters) — Thyssenkrupp's steel, materials divisions in talks to form joint European processing venture, 7 décembre 2026",
+        "url": "https://live.euronext.com/en/financial-news/thyssenkrupps-steel-materials-divisions-talks-form-joint-european-processing-venture"
+      },
+      {
+        "label": "GMK Center — TK Accelis and Thyssenkrupp Steel Europe discuss setting up a joint venture, 7 décembre 2026",
+        "url": "https://gmk.center/en/news/tk-accelis-and-thyssenkrupp-steel-europe-discuss-setting-up-a-joint-venture/"
+      },
+      {
+        "label": "Thyssenkrupp — tk accelis makes its stock market debut, 28 octobre 2026",
+        "url": "https://www.thyssenkrupp.com/en/press-detail/tk-accelis-makes-its-stock-market-debut:-one-of-the-leading-materials-distributors-and-service-providers-steps-into-independence-96157"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une coentreprise dans l'industrie ?",
+        "answer": "Une société détenue en commun par plusieurs entreprises ; ici, Steel Europe détiendrait 40 % et tk accelis 60 % de l'activité européenne de transformation."
+      }
+    ]
+  },
+  {
+    "slug": "metaux-critiques-bruxelles-retient-19-projets-hors-de-l-ue-dont-plusieurs-au",
+    "title": "Métaux critiques : Bruxelles retient 19 projets hors de l'UE, dont plusieurs au Canada",
+    "summary": "Le 8 décembre 2026, la Commission européenne a désigné 19 nouveaux projets stratégiques de matières premières situés hors de l'Union, au titre du règlement sur les matières premières critiques. Sélectionnés parmi 68 dossiers complets, ils concernent le lithium, le graphite, les terres rares ou le cobalt, en Argentine, en Australie, au Canada ou en Tanzanie. Recoupé avec Clean Energy Canada et le développeur australien EcoGraf.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission a retenu 19 projets stratégiques dans des pays tiers et territoires d'outre-mer, parmi 68 candidatures complètes, avec l'accord explicite des pays hôtes.",
+      "Ils couvrent 9 des 17 matières premières stratégiques : 7 portent sur l'extraction, 4 sur la transformation, 1 sur le recyclage et 7 combinent plusieurs étapes.",
+      "Avec 32 projets hors de l'UE, Bruxelles estime atteindre l'objectif de diversification pour l'extraction de graphite, de lithium et de terres rares et pour le raffinage des terres rares."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "19 projets dans neuf pays",
+        "text": "La Commission européenne a désigné le 8 décembre 2026 19 projets stratégiques situés dans des pays tiers et des pays et territoires d'outre-mer. Elle a examiné 68 dossiers complets avec des experts extérieurs, selon les critères du règlement européen sur les matières premières critiques : normes environnementales, sociales et de gouvernance, faisabilité technique, apport à la sécurité d'approvisionnement de l'UE. Tous ont reçu l'avis favorable du comité des matières premières critiques et l'accord explicite de leur pays hôte. Quinze sont situés dans des pays liés à l'UE par un partenariat stratégique : Argentine (cuivre, lithium), Australie (terres rares), Canada (lithium, cobalt, graphite, tungstène, terres rares), Namibie (lithium), Norvège (terres rares, graphite) et Afrique du Sud (manganèse). Les quatre autres se trouvent en Albanie (cobalt, nickel), en Tanzanie (graphite) et au Royaume-Uni (terres rares, métaux du groupe du platine)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des batteries aux aimants",
+        "text": "Douze projets concernent des métaux essentiels aux véhicules électriques et au stockage d'énergie : lithium, nickel, cobalt, manganèse et graphite. Quatre portent sur l'extraction de terres rares, utilisées dans les aimants permanents de l'automatisation industrielle, de la défense et de l'électronique. Un projet concerne le cuivre et un autre le recyclage et la transformation des métaux du groupe du platine. Les projets retenus doivent bénéficier d'un accès facilité aux financements et d'une aide pour trouver des acheteurs. La Banque européenne d'investissement a signé un accord-cadre avec le Canada et une déclaration d'intention avec l'Australie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'en disent les intéressés",
+        "text": "Selon l'organisation Clean Energy Canada, huit des 19 projets sont canadiens, dont les projets de lithium Clearwater et Rose, alors qu'un seul projet canadien avait jusqu'ici ce statut. En Tanzanie, le développeur australien EcoGraf a annoncé que son projet de graphite d'Epanko figurait parmi les projets retenus, ce qui doit, selon lui, appuyer ses discussions de financement avec des institutions et acheteurs européens."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un objectif chiffré pour 2030",
+        "text": "Le règlement fixe pour 2030 qu'au plus 65 % de la consommation annuelle de chaque matière première stratégique proviennent d'un seul pays tiers. Ces 19 projets s'ajoutent aux 60 projets désignés en mars et juin 2025 et aux 46 projets situés dans l'UE publiés le 9 octobre 2026. Avec 32 projets hors de l'UE (13 en 2025, 19 en 2026), la Commission estime que l'objectif de diversification sera atteint pour l'extraction de graphite, de lithium et de terres rares, ainsi que pour le raffinage des terres rares, avec au moins 35 % de la consommation européenne prévue en 2030. Il s'agit d'une projection : un projet désigné n'est pas encore une mine en production."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — 19 new strategic projects for strategic raw materials in third countries and OCTs, 8 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712"
+      },
+      {
+        "label": "Clean Energy Canada — Canada is a clear winner in EU's new critical mineral list, 8 décembre 2026",
+        "url": "https://cleanenergycanada.org/canada-is-a-clear-winner-in-eus-new-critical-mineral-list/"
+      },
+      {
+        "label": "TipRanks — EU grants strategic project status to EcoGraf's Epanko (annonce de la société)",
+        "url": "https://www.tipranks.com/news/company-announcements/eu-grants-strategic-project-status-to-ecografs-epanko"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quel plafond de dépendance à un seul pays le règlement européen sur les matières premières critiques fixe-t-il pour 2030 ?",
+        "answer": "Au plus 65 % de la consommation annuelle de chaque matière première stratégique peut provenir d'un seul pays tiers."
+      }
+    ]
+  },
+  {
+    "slug": "nucleaire-chinon-blayais-nogent-et-creys-mepieu-accueilleront-les-huit-epr2-de",
+    "title": "Nucléaire : Chinon, Blayais, Nogent et Creys-Mépieu accueilleront les huit EPR2 de plus",
+    "summary": "Réuni le 8 décembre 2026, le Conseil de politique nucléaire a confirmé huit réacteurs EPR2 supplémentaires, par paires, sur quatre sites, et demandé à EDF de préparer d'ici à 2030 une décision sur six autres. Bruxelles a adressé une lettre de confort sur le financement des six premiers réacteurs, sans décision formelle avant 2027. Cet article actualise celui publié le matin du 8 décembre, avant l'annonce.",
+    "topic": "energie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les huit nouveaux EPR2 seront construits par paires à Chinon (Indre-et-Loire), au Blayais (Gironde), à Nogent-sur-Seine (Aube) et à Creys-Mépieu (Isère), portant le programme à 14 réacteurs.",
+      "EDF doit préparer, au plus tard à l'horizon 2030, une décision sur six réacteurs de plus à Belleville-sur-Loire, au Tricastin et à Golfech, soit 20 EPR2 au total.",
+      "Pour les six premiers EPR2, la Commission européenne a envoyé une lettre de confort à l'État, mais sa décision formelle sur les aides publiques n'est attendue qu'en 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quatre sites pour huit réacteurs",
+        "text": "À l'issue du Conseil de politique nucléaire du 8 décembre 2026, Emmanuel Macron a annoncé la construction de huit réacteurs EPR2 supplémentaires, deux par site, à Chinon (Indre-et-Loire), au Blayais (Gironde), à Nogent-sur-Seine (Aube) et à Creys-Mépieu (Isère). Ils s'ajoutent aux six EPR2 déjà prévus par paires à Penly, Gravelines et Bugey. Selon la Société française d'énergie nucléaire (Sfen), les 14 réacteurs représentent environ 23 gigawatts, avec des mises en service visées au rythme d'environ une par an entre 2038 et 2050. Emmanuel Macron a présenté ce choix comme celui « de la souveraineté, de l'indépendance »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six autres réacteurs à l'étude",
+        "text": "Le président a aussi demandé à EDF de préparer, au plus tard à l'horizon 2030, une décision sur six EPR2 supplémentaires à Belleville-sur-Loire (Cher), au Tricastin (Drôme et Vaucluse) et à Golfech (Tarn-et-Garonne). Le programme pourrait ainsi compter 20 nouveaux réacteurs. Pour les six premiers, la mise en service est prévue entre 2038 et 2043, et le premier béton nucléaire est attendu à Penly en mars 2029. Selon la Sfen, le décret autorisant les deux EPR2 de Penly a été publié au Journal officiel le 8 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le financement des six premiers, pas encore validé",
+        "text": "La Commission européenne, qui examine les aides publiques au programme, a adressé à l'État une lettre de confort : un accord de principe, pas une décision formelle, attendue en 2027. Selon Public Sénat, le modèle prévoit un prêt de l'État couvrant jusqu'à 60 % des coûts de construction des six premiers réacteurs, plafonné à 60 milliards d'euros courants et adossé aux fonds d'épargne de la Caisse des dépôts, ainsi qu'un prix garanti plafonné à 100 euros par mégawattheure en euros de 2024. Ces six réacteurs sont estimés à 72,8 milliards d'euros aux conditions économiques de 2020, hors frais de financement. La décision finale d'investissement d'EDF est attendue lors du conseil d'administration du 10 décembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "Les annonces du 8 décembre fixent des sites et un calendrier, mais les huit nouveaux réacteurs ne disposent encore ni d'un coût public détaillé ni d'un financement validé. Pour les six premiers, le financement doit encore figurer dans la loi de finances pour 2027, soumise au Parlement, et recevoir la décision formelle de Bruxelles. Les mises en service s'étalent jusqu'en 2050, ce qui expose le programme aux aléas industriels et aux choix des prochains gouvernements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sfen — Vingt EPR2 en perspective : la France engage une relance nucléaire sans précédent depuis cinquante ans, 8 décembre 2026",
+        "url": "https://www.sfen.org/rgn/vingt-epr2-en-perspective-la-france-engage-une-relance-nucleaire-sans-precedent-depuis-cinquante-ans/"
+      },
+      {
+        "label": "Public Sénat — Emmanuel Macron annonce huit EPR2 supplémentaires, Bruxelles donne son feu vert au financement des six premiers, 8 décembre 2026",
+        "url": "https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bruxelles-donne-son-feu-vert-le-financement-des-six-premiers"
+      },
+      {
+        "label": "Next — Le gouvernement officialise huit nouveaux réacteurs EPR2 et quatre sites, 8 décembre 2026",
+        "url": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/"
+      },
+      {
+        "label": "Élysée — Annonces importantes pour l'avenir, Conseil de politique nucléaire du 8 décembre 2026",
+        "url": "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une lettre de confort de la Commission européenne sur une aide d'État ?",
+        "answer": "Un accord de principe adressé à l'État, qui n'est pas une décision formelle ; pour les six premiers EPR2, la décision formelle est attendue en 2027."
+      }
+    ]
+  },
+  {
+    "slug": "montreal-donne-24-heures-au-ferrailleur-aim-pour-vider-son-site-de-montreal-est",
+    "title": "Montréal donne 24 heures au ferrailleur AIM pour vider son site de Montréal-Est",
+    "summary": "La Ville de Montréal a mis en demeure le 7 décembre 2026 le recycleur de métaux American Iron & Metal (AIM) : l'entreprise avait 24 heures pour présenter un plan de retrait des résidus de déchiquetage accumulés sur son site de Montréal-Est et devait cesser immédiatement d'en recevoir. Privé de permis depuis avril, AIM dit que l'accumulation accroît le risque d'incendie. D'après Journal Métro, CBC et la Ville de Montréal.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 7 décembre 2026, la Ville de Montréal a donné 24 heures à AIM pour présenter un plan concret de retrait progressif des matériaux accumulés sur son site de Montréal-Est, et lui a ordonné de cesser immédiatement d'en recevoir.",
+      "La Ville avait révoqué en avril 2026 des permis du site pour des dépassements répétés des limites d'émission de BPC, de particules et de métaux ; la Cour supérieure puis la Cour d'appel ont rejeté les recours d'AIM.",
+      "Selon la Ville, AIM a continué de recevoir des résidus de déchiquetage automobile ; l'entreprise affirme que l'arrêt de ses activités accroît le risque d'incendie et voulait reprendre ses opérations pour réduire les stocks."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une mise en demeure de 24 heures",
+        "text": "Le lundi 7 décembre 2026, la Ville de Montréal a adressé une mise en demeure à American Iron & Metal (AIM), un important recycleur de métaux. Selon CBC, elle lui a donné 24 heures pour présenter un plan concret de retrait progressif des matériaux accumulés sur son site de Montréal-Est et lui a demandé de cesser immédiatement d'en recevoir et d'en décharger. La Ville a prévenu qu'elle engagerait sans autre avis tous les recours juridiques nécessaires si l'entreprise ne s'y conformait pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des permis révoqués au printemps",
+        "text": "Le 23 avril 2026, la Ville a annoncé la révocation de permis visant des procédés du site, après des dépassements répétés des valeurs limites de biphényles polychlorés (BPC), de particules et de métaux, dont l'arsenic. Elle citait notamment un dépassement de 23 fois la valeur limite d'arsenic le 4 juin 2025 et de 90 fois celle des BPC le 3 novembre 2025. Le même jour, selon le site spécialisé SteelOrbis, un incendie touchait l'installation et dégageait une épaisse fumée. Selon CBC, la Cour supérieure a rejeté une demande d'AIM en juin, puis la Cour d'appel du Québec a rejeté en octobre ses procédures contre les décisions limitant l'usage des équipements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des résidus qui s'accumulent",
+        "text": "Selon la Ville, citée par CBC et Journal Métro, AIM a continué après ces jugements de recevoir et d'accumuler des résidus de déchiquetage automobile et de la ferraille. Après une inspection du service de sécurité incendie, une première mise en demeure, le 16 novembre, exigeait un entreposage conforme, une réduction des risques d'incendie à l'extérieur et une expertise sur le risque de combustion spontanée. De son côté, AIM affirme depuis juin que la suspension de ses activités augmente le risque d'incendie ; selon Journal Métro, son propriétaire a demandé à la Ville la permission de reprendre ses opérations pour réduire ces stocks, ce que la Ville refuse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un dilemme entre pollution et risque d'incendie",
+        "text": "Le dossier oppose deux risques : les émissions des procédés de broyage, à l'origine de la révocation des permis, et le risque d'incendie lié aux stocks de résidus qui grossissent pendant l'arrêt. La Ville veut que l'entreprise cesse d'abord d'accepter de nouveaux matériaux et vide le site ; AIM veut redémarrer pour traiter ce qui s'accumule. La suite dépendra de la réponse de l'entreprise et des éventuelles nouvelles procédures judiciaires annoncées par la Ville."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Journal Métro, 7 décembre 2026",
+        "url": "https://journalmetro.com/actualites/montreal/3237182/bras-de-fer-entre-montreal-et-le-ferrailleur-aim/"
+      },
+      {
+        "label": "CBC News via Yahoo Actualités Canada, 8 décembre 2026",
+        "url": "https://ca.news.yahoo.com/montreal-gives-aim-recycling-plant-020919264.html"
+      },
+      {
+        "label": "Ville de Montréal, communiqué du 23 avril 2026",
+        "url": "https://montreal.ca/communiques-de-presse/la-ville-de-montreal-revoque-des-permis-de-la-compagnie-americaine-de-fer-et-metaux-inc-aim-pour"
+      },
+      {
+        "label": "SteelOrbis, 24 avril 2026",
+        "url": "https://www.steelorbis.com/steel-news/latest-news/aim-fire-in-canada-prompts-permit-revocation-1449828.htm"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "flashcards": [
+      {
+        "question": "Pourquoi la Ville de Montréal a-t-elle révoqué en avril 2026 des permis du site d'AIM ?",
+        "answer": "Pour des dépassements répétés des valeurs limites d'émission de BPC, de particules et de métaux, dont l'arsenic."
+      }
+    ]
+  },
+  {
+    "slug": "eau-a-abou-dabi-l-onu-tente-d-accelerer-l-acces-a-l-eau-potable-pour-tous-d-ici",
+    "title": "Eau : à Abou Dabi, l'ONU tente d'accélérer l'accès à l'eau potable pour tous d'ici 2030",
+    "summary": "La Conférence des Nations unies sur l'eau s'est ouverte le 8 décembre 2026 à Abou Dabi, coorganisée par les Émirats arabes unis et le Sénégal, jusqu'au 10 décembre. Elle doit accélérer l'objectif d'eau potable et d'assainissement pour tous en 2030, alors que 2,1 milliards de personnes n'avaient pas accès à une eau potable gérée en toute sécurité en 2024. Elle ne produira pas de déclaration négociée. D'après ONU Info et Smart Water Magazine, qui cite le Rapport 2026 des Nations unies sur les objectifs de développement durable.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La troisième Conférence des Nations unies sur l'eau, après 1977 et 2023, se tient du 8 au 10 décembre 2026 au Centre national des expositions d'Abou Dabi, coorganisée par les Émirats arabes unis et le Sénégal.",
+      "Selon le Rapport 2026 des Nations unies sur les ODD, cité par Smart Water Magazine, 2,1 milliards de personnes n'avaient pas d'eau potable gérée en toute sécurité et 3,4 milliards pas d'assainissement géré en toute sécurité en 2024.",
+      "La conférence ne débouchera pas sur une déclaration négociée mais sur un résumé des travaux ; la prochaine est prévue en 2028 au Tadjikistan."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois jours à Abou Dabi",
+        "text": "La Conférence des Nations unies sur l'eau s'est ouverte le mardi 8 décembre 2026 au Centre national des expositions d'Abou Dabi et dure jusqu'au 10 décembre. Coorganisée par les Émirats arabes unis et le Sénégal, elle est la troisième du genre, après celles de 1977 en Argentine et de 2023 à New York. Elle vise à accélérer les progrès vers l'objectif de développement durable n° 6 : l'eau potable et l'assainissement pour tous d'ici 2030. Selon ONU Info, la conférence de New York avait suscité plus de 800 engagements volontaires, qu'il s'agit désormais de concrétiser."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des progrès, mais des milliards de personnes sans service sûr",
+        "text": "Selon le Rapport 2026 des Nations unies sur les objectifs de développement durable, cité par le site spécialisé Smart Water Magazine, 2,1 milliards de personnes n'avaient pas accès en 2024 à une eau potable gérée en toute sécurité, 3,4 milliards à un assainissement géré en toute sécurité et 1,7 milliard à des services d'hygiène de base à domicile. Entre 2015 et 2024, la part de la population disposant d'une eau potable gérée en toute sécurité est passée de 68 % à 74 %. À l'ouverture, selon ONU Info, le Secrétaire général António Guterres a évoqué un déficit de financement annuel de plus de 130 milliards de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six dialogues et pas de déclaration négociée",
+        "text": "Le programme compte des séances plénières et six dialogues thématiques, consacrés notamment à la coopération, aux investissements, aux droits humains à l'eau et à l'assainissement, et au climat. Leurs résumés doivent être présentés lors de la clôture, le 10 décembre. Le document final sera un résumé des travaux préparé par les deux présidents de la conférence, venus du Sénégal et des Émirats arabes unis, et non une déclaration négociée entre États. La prochaine conférence est prévue en 2028 à Douchanbé, au Tadjikistan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une conférence sans engagement contraignant",
+        "text": "À quatre ans de l'échéance de 2030, la conférence sert surtout à faire le point sur des engagements volontaires, dont la mise en œuvre est jugée inégale par Smart Water Magazine. L'absence de déclaration négociée limite sa portée politique : son effet dépendra des financements et des projets que les États et les autres acteurs annonceront ou concrétiseront ensuite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, 8 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1159973"
+      },
+      {
+        "label": "Smart Water Magazine, 1er décembre 2026",
+        "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Que vise l'objectif de développement durable n° 6 des Nations unies ?",
+        "answer": "L'objectif n° 6 vise l'eau potable et l'assainissement pour tous d'ici 2030."
+      },
+      {
+        "question": "Quel document final doit produire la Conférence des Nations unies sur l'eau de 2026 ?",
+        "answer": "Un résumé des travaux préparé par les deux présidents de la conférence, et non une déclaration négociée entre États."
+      }
+    ]
+  },
+  {
+    "slug": "cloud-bruxelles-place-aws-et-azure-sous-les-regles-des-controleurs-d-acces-du",
+    "title": "Cloud : Bruxelles place AWS et Azure sous les règles des contrôleurs d'accès du DMA",
+    "summary": "La Commission européenne a désigné le 8 décembre 2026 Amazon Web Services et Microsoft Azure comme les premiers « contrôleurs d'accès » du cloud au titre du règlement sur les marchés numériques (DMA). Les deux entreprises ont six mois pour se mettre en conformité. Amazon annonce un recours, Microsoft reproche à Bruxelles d'épargner Google. D'après la Commission européenne, l'AFP reprise par RTÉ et Mac4Ever.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 8 décembre 2026, la Commission européenne a désigné Amazon pour AWS et Microsoft pour Azure comme contrôleurs d'accès du cloud au titre du DMA, une première pour ce secteur.",
+      "Les deux groupes ont six mois pour mettre leurs services de cloud en conformité avec les obligations du DMA ; la Commission invoque leur position de premiers fournisseurs dans l'UE et la difficulté pour les clients de changer de prestataire.",
+      "Selon l'AFP, Amazon fera appel d'une décision jugée « erronée en fait et en droit », tandis que Microsoft estime qu'elle risque de fausser la concurrence et reproche à Bruxelles d'ignorer Google."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une première désignation dans le cloud",
+        "text": "Le mardi 8 décembre 2026, la Commission européenne a désigné les premiers contrôleurs d'accès (gatekeepers) pour les services d'informatique en nuage au titre du règlement sur les marchés numériques, le DMA : Amazon pour Amazon Web Services (AWS) et Microsoft pour Microsoft Azure. Les deux entreprises disposent de six mois pour assurer la pleine conformité de leurs services de cloud avec les obligations applicables. La procédure avait commencé avec deux enquêtes ouvertes le 18 novembre 2025, suivies d'un avis préliminaire adressé aux deux groupes le 25 juin 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la Commission a tranché",
+        "text": "Selon la Commission, AWS et Azure sont les deux plus grands fournisseurs de cloud de l'Union et servent de passage important entre les entreprises et leurs clients, dans des secteurs comme le voyage, la santé, la finance ou le commerce. Leur position de premier plan dure depuis près de vingt ans ; leur taille et l'étendue de leur offre créent une forte dépendance, et des fonctions techniques propriétaires rendent difficile le passage à un autre fournisseur. Les deux services n'atteignent pas les seuils chiffrés qui déclenchent une désignation automatique : la Commission a donc mené une analyse plus approfondie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Recours annoncé et critique visant Google",
+        "text": "Selon l'AFP, reprise par la radio-télévision irlandaise RTÉ, un porte-parole d'Amazon a annoncé un recours contre une décision jugée « erronée en fait et en droit ». Microsoft estime qu'elle risque de « fausser la concurrence plutôt que de la renforcer » et reproche à la Commission d'ignorer le poids croissant de Google, troisième acteur du secteur, qui n'est pas désigné. La commissaire chargée de la concurrence, Teresa Ribera, a déclaré que la décision doit faire jouer la concurrence sur le mérite et offrir aux entreprises européennes plus de choix et des prix plus justes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui change pour les clients",
+        "text": "Le DMA impose aux contrôleurs d'accès d'ouvrir des écosystèmes fermés et de rendre leurs technologies interopérables avec des services concurrents. Selon le site Mac4Ever, les obligations porteront notamment sur l'accès aux données, leur portabilité et les conditions de résiliation des contrats, et une infraction peut coûter jusqu'à 10 % du chiffre d'affaires annuel mondial, 20 % en cas de récidive. Les effets concrets dépendront de la manière dont les deux groupes se conformeront d'ici six mois, et de l'issue du recours annoncé par Amazon."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, 8 décembre 2026",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+      },
+      {
+        "label": "Commission européenne, avis préliminaire, 25 juin 2026",
+        "url": "https://digital-strategy.ec.europa.eu/fr/node/16993"
+      },
+      {
+        "label": "RTÉ (AFP), 8 décembre 2026",
+        "url": "https://www.rte.ie/news/business/2026/1208/1602099-digital-markets-act/"
+      },
+      {
+        "label": "Mac4Ever, 8 décembre 2026",
+        "url": "https://www.mac4ever.com/divers/199565-amazon-microsoft-et-google-deux-des-trois-geants-du-cloud-vont-devoir-se-plier-a-bruxelles"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un « contrôleur d'accès » au sens du DMA européen ?",
+        "answer": "Une grande plateforme désignée par la Commission européenne, qui doit notamment ouvrir ses écosystèmes fermés et rendre ses technologies interopérables avec des services concurrents."
+      }
+    ]
+  },
+  {
+    "slug": "samsung-rachete-l-americain-modexus-specialiste-du-refroidissement-pour-14-5",
+    "title": "Samsung rachète l'américain Modexus, spécialiste du refroidissement, pour 14,5 milliards $",
+    "summary": "Samsung Electronics a signé le 8 décembre 2026 un accord définitif pour racheter en numéraire Modexus Solutions, fabricant américain de systèmes de refroidissement, à 267,35 dollars par action, soit environ 14,5 milliards de dollars de valeur des fonds propres. Ce serait la plus grosse acquisition de l'histoire du groupe sud-coréen, qui vise les centres de données dédiés à l'IA. La clôture est attendue mi-2027. D'après le communiqué de Modexus, The Herald Business et The Edge Malaysia.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Samsung Electronics rachètera Modexus Solutions 267,35 dollars par action en numéraire, soit environ 14,5 milliards de dollars, financés par sa trésorerie, selon l'accord annoncé le 8 décembre 2026.",
+      "Modexus, basée dans le Wisconsin depuis 1916 et forte de plus de 9 000 salariés, fabrique des systèmes de gestion thermique ; selon The Herald Business, elle s'appelait Modine Manufacturing jusqu'au mois précédent.",
+      "L'opération doit être approuvée par les deux tiers des actionnaires de Modexus et obtenir le feu vert des autorités américaines, dont le CFIUS ; sa clôture est attendue vers le milieu de 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rachat en numéraire à 267,35 dollars par action",
+        "text": "Le 8 décembre 2026, Modexus Solutions et Samsung Electronics ont annoncé un accord définitif : le groupe sud-coréen rachètera la société américaine 267,35 dollars par action en numéraire, ce qui valorise ses fonds propres à environ 14,5 milliards de dollars. Samsung paiera avec sa trésorerie, sans condition de financement. Les conseils d'administration des deux sociétés ont approuvé l'opération à l'unanimité. Modexus deviendra une filiale autonome de Samsung et conservera son équipe dirigeante et son siège."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est Modexus",
+        "text": "Modexus Solutions, cotée à la Bourse de New York, est une entreprise de gestion thermique basée dans le Wisconsin depuis 1916 et compte plus de 9 000 salariés. Selon le quotidien économique sud-coréen The Herald Business, elle a changé de nom le mois précédent ; elle s'appelait auparavant Modine Manufacturing et a son siège à Racine. Le même journal indique que les ventes de sa division consacrée aux centres de données ont progressé de 95 % sur un an au trimestre de juillet à septembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "La plus grosse acquisition de Samsung",
+        "text": "Avant l'annonce, The Herald Business, citant Bloomberg, rapportait que l'action avait clôturé à 142,59 dollars, pour une capitalisation d'environ 7,6 milliards de dollars, puis bondi d'environ 65 % après la séance à la publication des premières informations. Selon The Edge Malaysia, qui cite des données de Bloomberg, la précédente plus grosse acquisition de Samsung était celle de Harman, pour environ 8 milliards de dollars en 2017."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le refroidissement des centres de données, un marché disputé",
+        "text": "Selon The Herald Business, Samsung veut renforcer sa place sur le marché des infrastructures de centres de données pour l'intelligence artificielle. Dans le communiqué, le directeur général de Samsung Electronics, TM Roh, présente l'opération comme une étape importante pour ses ambitions dans le chauffage, la ventilation et la climatisation. Selon le même journal, Samsung y affrontera notamment Daikin, LG Electronics et Vertiv. Le rachat doit encore obtenir l'accord d'au moins deux tiers des actions de Modexus, l'expiration du délai d'attente de la loi antitrust américaine Hart-Scott-Rodino et l'autorisation du Comité pour l'investissement étranger aux États-Unis (CFIUS) ; la clôture est attendue vers le milieu de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Modexus Solutions, communiqué du 8 décembre 2026",
+        "url": "https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+      },
+      {
+        "label": "The Herald Business, 5 décembre 2026",
+        "url": "https://biz.heraldcorp.com/article/10959910"
+      },
+      {
+        "label": "The Edge Malaysia, 7 décembre 2026",
+        "url": "https://theedgemalaysia.com/node/828764"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quel organisme américain doit autoriser le rachat de Modexus par Samsung au titre des investissements étrangers ?",
+        "answer": "Le Comité pour l'investissement étranger aux États-Unis (CFIUS) doit autoriser le rachat de Modexus par Samsung Electronics."
+      }
+    ]
+  },
+  {
+    "slug": "drogues-a-l-onu-l-afrique-decrite-comme-une-nouvelle-plaque-tournante-du-trafic",
+    "title": "Drogues : à l'ONU, l'Afrique décrite comme une nouvelle plaque tournante du trafic",
+    "summary": "Le Conseil de sécurité de l'ONU, présidé en décembre par le Liberia, a tenu le 8 décembre 2026 une séance sur le trafic de drogue en Afrique. La directrice de l'Office des Nations unies contre la drogue et le crime, Monica Juma, a indiqué que le continent représentait environ un cinquième des saisies mondiales d'héroïne en 2023 et 2024, contre 2 % en 2020. Le Liberia a demandé de viser l'argent des réseaux. D'après ONU Info et The Liberian Investigator, repris par AllAfrica.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil de sécurité de l'ONU a débattu le 8 décembre 2026, à l'initiative du Liberia qui le préside ce mois-ci, du trafic de drogue en Afrique comme menace pour la paix et la sécurité.",
+      "Selon la directrice de l'ONUDC, Monica Juma, l'Afrique a représenté environ un cinquième des saisies mondiales d'héroïne en 2023 et 2024, contre 2 % en 2020 ; les saisies de cocaïne y ont été multipliées par 20 en dix ans, selon ONU Info.",
+      "Le conseiller à la sécurité nationale du Liberia, Samuel Kofi Woods, a demandé de suivre l'argent : tracer les flux, saisir les avoirs criminels et poursuivre les chefs de réseau."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une séance voulue par le Liberia",
+        "text": "Le mardi 8 décembre 2026, le Conseil de sécurité des Nations unies a tenu une séance consacrée au trafic de drogue en Afrique et à ses effets sur la paix et la sécurité. Elle a été convoquée à l'initiative du Liberia, qui préside le Conseil en décembre. Y ont pris la parole la directrice exécutive de l'Office des Nations unies contre la drogue et le crime (ONUDC), Monica Juma, en visioconférence depuis Vienne, le représentant spécial du Secrétaire général pour l'Afrique de l'Ouest et le Sahel, Leonardo Santos Simão, et le conseiller à la sécurité nationale du Liberia, Samuel Kofi Woods."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des saisies en forte hausse",
+        "text": "Selon Monica Juma, l'Afrique a représenté environ un cinquième des saisies mondiales d'héroïne en 2023 et 2024, contre 2 % en 2020. ONU Info rapporte, d'après l'ONUDC, que les saisies de cocaïne sur le continent ont été multipliées par 20 en une décennie et que plus de 74 millions de personnes y ont consommé des drogues en 2024. Seules 3,2 % des personnes souffrant de troubles liés à la consommation y ont été traitées, contre 8,2 % dans le monde. ONU Info cite aussi des saisies récentes : plus de 1,5 tonne de méthamphétamine au Nigeria fin novembre et un record de 1,7 tonne de cocaïne en Mauritanie, près de la frontière malienne."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Suivre l'argent »",
+        "text": "Selon le journal libérien The Liberian Investigator, repris par AllAfrica, Samuel Kofi Woods a demandé de viser les finances des réseaux : tracer l'argent, récupérer les avoirs criminels et poursuivre ceux qui dirigent les trafics, et pas seulement saisir les cargaisons. Il a aussi plaidé pour une meilleure coopération transfrontalière et portuaire et pour accorder à la prévention et aux soins la même urgence qu'à la répression. Il a rappelé que le président Joseph Nyuma Boakai avait déclaré en 2024 l'abus de drogues urgence nationale de santé publique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "D'un couloir de transit à un marché",
+        "text": "Selon ONU Info, les flux de cocaïne d'Amérique latine vers l'Europe débordent désormais le couloir ouest-africain traditionnel, et des liens sont soupçonnés entre réseaux latino-américains et producteurs locaux de drogues de synthèse au Nigeria, au Kenya et au Mozambique. Au Sahel, des groupes armés tirent des revenus de taxes prélevées sur les trafics. Les chiffres de saisies mesurent aussi l'activité des services de répression : leur hausse ne dit pas à elle seule de combien le trafic réel a augmenté."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, 8 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1159972"
+      },
+      {
+        "label": "The Liberian Investigator via AllAfrica, 8 décembre 2026",
+        "url": "https://allafrica.com/stories/202612090071.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quelle part des saisies mondiales d'héroïne l'Afrique représentait-elle en 2023 et 2024, selon l'ONUDC ?",
+        "answer": "Environ un cinquième des saisies mondiales d'héroïne, contre 2 % en 2020, selon la directrice de l'ONUDC Monica Juma."
+      }
+    ]
+  },
+  {
+    "slug": "meteo-spatiale-la-nasa-choisit-rocket-lab-et-impulse-space-pour-sa-constellation",
+    "title": "Météo spatiale : la NASA choisit Rocket Lab et Impulse Space pour sa constellation GDC",
+    "summary": "La NASA a retenu le 8 décembre 2026 Rocket Lab et Impulse Space pour fournir et exploiter les premiers engins de la Geospace Dynamics Constellation, une mission réorganisée en deux volets, Sword et Shield, pour mesurer la météo spatiale en orbite terrestre très basse. Le premier satellite doit partir au plus tôt fin 2027. Les contrats sont estimés entre 31 et 36 millions de dollars pour Rocket Lab et à environ 14 millions pour Impulse Space. D'après la NASA et Orbital Wire.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NASA a choisi le 8 décembre 2026 Rocket Lab et Impulse Space comme premiers fournisseurs de la Geospace Dynamics Constellation (GDC), consacrée à la météo spatiale en orbite terrestre très basse.",
+      "Rocket Lab doit embarquer quatre instruments scientifiques de la NASA sur un engin Photon lancé par une fusée Electron, pour 31 à 36 millions de dollars ; Impulse Space fournira un engin Mira pour environ 14 millions.",
+      "Le volet Sword, un seul satellite, doit être lancé au plus tôt fin 2027 ; la NASA décidera début 2027 quelle entreprise construit Sword et laquelle contribue à la constellation Shield."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux entreprises retenues",
+        "text": "Le mardi 8 décembre 2026, la NASA a annoncé avoir choisi Rocket Lab et Impulse Space comme premiers fournisseurs de la Geospace Dynamics Constellation (GDC). La mission est désormais organisée en deux projets : Sword, un seul engin spatial chargé de recueillir les premières données et de montrer comment instruments et satellite fonctionnent en orbite très basse, puis Shield, une constellation de plusieurs engins lancés ensuite. Sword doit être lancé au plus tôt fin 2027, selon un calendrier accéléré."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des contrats de quelques dizaines de millions",
+        "text": "Rocket Lab doit installer quatre instruments scientifiques fournis par la NASA et une charge de surveillance de l'engin sur sa plateforme Photon, la lancer avec sa fusée Electron et assurer les opérations de la mission. Son contrat, passé dans le cadre du programme Flight Opportunities de la NASA, est estimé entre 31 et 36 millions de dollars selon les prestations et les options. Impulse Space doit livrer et exploiter un autre engin, bâti sur sa plateforme Mira, au titre d'un contrat d'environ 14 millions de dollars du programme d'aide à l'innovation des petites entreprises (SBIR). La NASA choisira début 2027 quelle entreprise fournit Sword et laquelle contribue à Shield."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mesurer les effets des tempêtes solaires",
+        "text": "La mission doit étudier comment les tempêtes solaires augmentent le freinage des satellites par l'atmosphère et perturbent le GPS et les communications mondiales. Selon le directeur de la division d'héliophysique de la NASA, Joe Westlake, elle offrira sur l'interface entre la Terre et l'espace une vue que l'agence n'a jamais eue. L'objectif est de passer de mesures ponctuelles à une véritable carte météorologique de l'espace proche de la Terre. La mission est gérée par le programme Living With a Star au centre Goddard de la NASA, dans le Maryland."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une science spatiale confiée au privé",
+        "text": "Pour la directrice adjointe de la division d'héliophysique, Nicki Rayl, le recours à des engins et à des lancements commerciaux permet de produire plus de science, plus vite et avec des économies importantes. Ni la NASA ni Orbital Wire ne donnent le nombre total de satellites prévus pour Shield ni le coût complet de la mission : ces éléments restent à préciser, de même que la répartition des rôles entre les deux entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, 8 décembre 2026",
+        "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+      },
+      {
+        "label": "Orbital Wire, 8 décembre 2026",
+        "url": "https://orbital-wire.com/agency-program-news/nasa-rocket-lab-impulse-space-weather-vendors/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quels effets des tempêtes solaires la mission GDC de la NASA doit-elle étudier ?",
+        "answer": "Le freinage accru des satellites et les perturbations du GPS et des communications mondiales provoqués par les tempêtes solaires."
+      }
+    ]
+  },
+  {
     "slug": "fusions-bruxelles-reecrit-ses-regles-pour-laisser-grandir-les-entreprises",
     "title": "Fusions : Bruxelles réécrit ses règles pour laisser grandir les entreprises européennes",
     "summary": "La Commission européenne a adopté le 7 décembre 2026 de nouvelles lignes directrices sur les fusions, qui remplacent celles de 2004 et de 2008. Elles expliquent quand un rapprochement qui donne de la taille peut être jugé favorable à la concurrence, intègrent l'innovation et l'investissement, et créent un « bouclier innovation » pour les rachats de jeunes pousses sans risque. Elles s'appliqueront aux opérations notifiées après le 1er janvier 2027. Article fondé sur le communiqué de la Commission, recoupé par le site d'information européen Eunews.",

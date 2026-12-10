@@ -1,5 +1,804 @@
 [
   {
+    "slug": "fleuves-partages-d-afrique-l-ue-double-son-soutien-a-907-millions-d-euros",
+    "title": "Fleuves partagés d'Afrique : l'UE double son soutien, à 907 millions d'euros",
+    "summary": "Le 9 décembre 2026, à Abou Dhabi, en marge de la conférence des Nations unies sur l'eau, la commissaire européenne Jessika Roswall a présenté le deuxième rapport d'étape de l'initiative Team Europe sur la gestion des eaux transfrontalières en Afrique. Son portefeuille est passé de 427 millions d'euros en 2023 à 907 millions cette année, et l'Espagne, l'Italie et les Pays-Bas la rejoignent. Chiffres tels qu'annoncés par la Commission, sans évaluation indépendante.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Commission européenne, le portefeuille de l'initiative est passé de 427 millions d'euros en 2023 à 907 millions en 2026, pour 65 actions dans 20 bassins fluviaux et aquifères transfrontaliers.",
+      "L'Espagne, l'Italie et les Pays-Bas rejoignent l'initiative : douze États membres y participent désormais aux côtés de l'Union européenne et de la Banque européenne d'investissement.",
+      "Les eaux partagées, fleuves, lacs et nappes, servent près de 80 % de la population africaine ; cinq pays africains ont adhéré cette année à la convention de l'ONU sur l'eau de 1992, dont la Mauritanie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un bilan présenté à la conférence de l'ONU sur l'eau",
+        "text": "La conférence des Nations unies sur l'eau se tient du 8 au 10 décembre 2026 à Abou Dhabi, coorganisée par les Émirats arabes unis et le Sénégal. Le 9 décembre au soir, la commissaire européenne Jessika Roswall, y a présenté le deuxième rapport d'étape de l'initiative Team Europe sur la gestion des eaux transfrontalières en Afrique, lancée trois ans plus tôt à New York, devant des représentants de l'Union africaine et du Conseil des ministres africains chargés de l'eau."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un portefeuille passé de 427 à 907 millions d'euros",
+        "text": "Selon la commissaire, le portefeuille de l'initiative est passé de 427 millions d'euros en 2023 à 907 millions en 2026. Il couvre 65 actions dans 20 bassins et aquifères transfrontaliers, du Nil au Zambèze et du lac Tchad au fleuve Sénégal. L'Espagne, l'Italie et les Pays-Bas en deviennent membres : douze États membres y participent désormais, avec l'Union européenne et la Banque européenne d'investissement. Plus de 17 000 personnes ont été formées avec des universités et centres d'excellence africains, dont près d'un tiers de femmes."
+      },
+      {
+        "kind": "fait",
+        "heading": "La convention de l'ONU sur l'eau gagne l'Afrique",
+        "text": "L'initiative soutient la convention de 1992 sur la protection et l'utilisation des cours d'eau transfrontaliers et des lacs internationaux, dite convention d'Helsinki sur l'eau. Selon Jessika Roswall, dix-huit pays africains l'ont rejointe depuis 2018, dont cinq cette année : le Botswana, le Bénin, le Lesotho, le Malawi et la Mauritanie. Le registre des traités des Nations unies confirme l'adhésion de la Mauritanie, effectuée le 29 octobre 2026 ; la convention entrera en vigueur pour ce pays le 27 janvier 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'eau, enjeu de paix et d'intégration régionale",
+        "text": "Pour la Commission, la coopération sur l'eau est une condition du développement, de l'intégration régionale et de la paix sur un continent où les eaux partagées servent près de 80 % de la population. L'enjeu dépasse l'Afrique : la conférence d'Abou Dhabi intervient alors que 2,1 milliards de personnes n'avaient pas accès en 2024 à une eau potable gérée de façon sûre, selon les chiffres de l'ONU repris par Smart Water Magazine. Les montants de l'initiative sont ceux annoncés par la Commission ; le discours ne précise pas leur répartition entre dons et prêts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Discours de Jessika Roswall, Abou Dhabi, 9 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794"
+      },
+      {
+        "label": "IISD Earth Negotiations Bulletin — Conférence des Nations unies sur l'eau 2026",
+        "url": "https://enb.iisd.org/2026-un-water-conference"
+      },
+      {
+        "label": "Smart Water Magazine — La conférence de l'ONU sur l'eau se réunit à Abou Dhabi, 1er décembre 2026",
+        "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+      },
+      {
+        "label": "Nations unies, collection des traités — Notification d'adhésion de la Mauritanie, 2026",
+        "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.473.2026-Eng.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "portefeuille-team-europe-eau",
+        "kind": "comparaison",
+        "headline": "Le soutien européen aux eaux partagées d'Afrique a plus que doublé en trois ans",
+        "source": {
+          "label": "Commission européenne — Discours de Jessika Roswall, 9 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "river dam Africa",
+        "items": [
+          {
+            "value": 427,
+            "unit": "millions d'euros",
+            "label": "2023",
+            "scope": "Initiative Team Europe, eaux transfrontalières en Afrique",
+            "period": "2023"
+          },
+          {
+            "value": 907,
+            "unit": "millions d'euros",
+            "label": "2026",
+            "scope": "Initiative Team Europe, eaux transfrontalières en Afrique",
+            "period": "2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "bassins-transfrontaliers",
+        "kind": "stat",
+        "headline": "65 actions financées dans 20 bassins et aquifères partagés",
+        "source": {
+          "label": "Commission européenne — Discours de Jessika Roswall, 9 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "Senegal River boats",
+        "measure": {
+          "value": 20,
+          "unit": "bassins et aquifères",
+          "label": "Bassins et aquifères transfrontaliers couverts",
+          "scope": "Afrique",
+          "period": "2026"
+        },
+        "context": "Du Nil au Zambèze, du lac Tchad au fleuve Sénégal."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel est l'objet de la convention d'Helsinki sur l'eau de 1992 ?",
+        "answer": "La protection et l'utilisation des cours d'eau transfrontaliers et des lacs internationaux."
+      }
+    ]
+  },
+  {
+    "slug": "ia-et-cryptographie-la-bce-presse-les-banques-de-se-preparer-des-maintenant",
+    "title": "IA et cryptographie : la BCE presse les banques de se préparer dès maintenant",
+    "summary": "Le 9 décembre 2026, à Aoste (Italie), Frank Elderson, vice-président du conseil de surveillance prudentielle de la Banque centrale européenne, a détaillé les risques que l'intelligence artificielle et les menaces sur la cryptographie font peser sur les banques. La BCE prévoit des inspections sur les prêts aux centres de données en 2027. Ses constats rejoignent ceux de l'Autorité bancaire européenne, publiés le 3 décembre.",
+    "topic": "economie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Frank Elderson, 85 % des banques supervisées par la BCE utilisent l'IA générative, contre 45 % en 2024 ; l'Autorité bancaire européenne compte 99 % de banques utilisant l'IA.",
+      "La BCE estime les prêts liés à l'IA à environ 62 milliards d'euros, soit 1,2 % des engagements des banques de la zone euro envers les entreprises, et inspectera en 2027 les prêts aux centres de données.",
+      "Face au risque que l'ordinateur quantique, voire l'IA, casse le chiffrement actuel, la BCE et l'Autorité bancaire européenne demandent aux banques de préparer dès maintenant la transition vers une cryptographie post-quantique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un discours sur trois fronts",
+        "text": "Frank Elderson, membre du directoire de la BCE et vice-président de son conseil de surveillance prudentielle, s'exprimait le 9 décembre 2026 au Grand Continent Summit, à Aoste, en Italie. Il a présenté l'intelligence artificielle comme un triple défi pour les banques : elle modifie leur position face à la concurrence, touche les deux côtés de leur bilan et amplifie les chocs opérationnels comme les cyberattaques. Selon lui, 85 % des banques placées sous la supervision de la BCE utilisent déjà l'IA générative, contre 45 % en 2024, et plus de 80 % voient dans l'automatisation des processus un moyen de réduire leurs coûts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des prêts liés à l'IA encore limités, mais surveillés",
+        "text": "D'après les données AnaCredit de la BCE pour le deuxième trimestre 2026, les prêts liés à l'IA représentent environ 62 milliards d'euros, soit 1,2 % des engagements totaux des banques de la zone euro envers les entreprises. Le financement direct des centres de données pèse aussi 1,2 % de leurs expositions de crédit aux entreprises, mais peut représenter une part importante des nouveaux prêts de certaines banques. La BCE annonce des examens approfondis et des inspections sur place consacrés aux prêts aux centres de données en 2027, en particulier aux expositions envers les grands fournisseurs d'informatique en nuage. Frank Elderson a aussi relevé qu'environ 40 % des incidents majeurs déclarés par les grandes banques au titre du règlement européen sur la résilience opérationnelle numérique (DORA) proviennent de prestataires tiers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Préparer la cryptographie post-quantique",
+        "text": "Un ordinateur quantique suffisamment puissant pourrait casser une grande partie de la cryptographie à clé publique utilisée dans la banque et les paiements. Des acteurs malveillants peuvent déjà collecter des données chiffrées pour les déchiffrer plus tard. Frank Elderson a jugé que la migration vers la cryptographie post-quantique est un chantier de plusieurs années qui doit commencer maintenant, et cité des premiers signes que des modèles d'IA avancés pourraient eux aussi servir à attaquer le chiffrement, sans percée pratique démontrée à ce jour. Le 3 décembre, l'Autorité bancaire européenne écrivait déjà que les banques doivent commencer à préparer cette transition, et que 99 % des banques de l'UE et de l'EEE utilisent l'IA, 26 points de plus qu'en 2023."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une vigilance plus qu'une alerte",
+        "text": "Les deux autorités parlent de préparation, pas de crise : aucune ne chiffre de calendrier précis pour la menace quantique, que Frank Elderson qualifie d'incertain. Le message porte surtout sur la gouvernance : les conseils d'administration doivent piloter ces sujets et prévoir des budgets sur plusieurs années. L'Autorité bancaire européenne souligne en outre un risque de dépendance envers un petit nombre de prestataires technologiques, pour la plupart non européens. Hors d'Europe, l'agence américaine NSA a appelé le 2 décembre les gestionnaires des systèmes de sécurité nationale à accélérer immédiatement leur passage à la cryptographie post-quantique, en évoquant des découvertes récentes signalées au gouvernement américain par des entreprises technologiques de pointe."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE — Discours de Frank Elderson, « Bank resilience in the age of AI and emerging risks to cryptography », 9 décembre 2026",
+        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+      },
+      {
+        "label": "NSA — Communiqué sur la transition vers la cryptographie post-quantique, 2 décembre 2026",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      },
+      {
+        "label": "Autorité bancaire européenne — Communiqué sur l'Innovation Trends Factsheet, 3 décembre 2026",
+        "url": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "ia-generative-banques",
+        "kind": "comparaison",
+        "headline": "L'IA générative s'est répandue dans les banques supervisées par la BCE",
+        "source": {
+          "label": "BCE — Discours de Frank Elderson, 9 décembre 2026",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "bank server room",
+        "items": [
+          {
+            "value": 45,
+            "unit": "%",
+            "label": "2024",
+            "scope": "Banques supervisées par la BCE",
+            "period": "2024",
+            "denominator": "banques supervisées par la BCE"
+          },
+          {
+            "value": 85,
+            "unit": "%",
+            "label": "Aujourd'hui",
+            "scope": "Banques supervisées par la BCE",
+            "period": "2026",
+            "denominator": "banques supervisées par la BCE"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "incidents-prestataires-tiers",
+        "kind": "stat",
+        "headline": "Environ 40 % des incidents majeurs des grandes banques viennent de prestataires tiers",
+        "source": {
+          "label": "BCE — Discours de Frank Elderson, 9 décembre 2026",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "data center cables",
+        "measure": {
+          "value": 40,
+          "unit": "%",
+          "label": "Incidents majeurs issus de prestataires tiers",
+          "scope": "Grandes banques, déclarations au titre de DORA",
+          "period": "2026",
+          "denominator": "incidents majeurs déclarés"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que désigne la stratégie « collecter maintenant, déchiffrer plus tard » ?",
+        "answer": "Collecter dès aujourd'hui des données chiffrées pour les déchiffrer plus tard, quand un ordinateur quantique suffisamment puissant le permettra."
+      }
+    ]
+  },
+  {
+    "slug": "canada-la-banque-centrale-releve-son-taux-a-2-75-deuxieme-hausse-d-affilee",
+    "title": "Canada : la banque centrale relève son taux à 2,75 %, deuxième hausse d'affilée",
+    "summary": "Le 9 décembre 2026, la Banque du Canada a relevé son taux directeur de 25 points de base, à 2,75 %, après une première hausse fin octobre. Elle juge l'inflation trop élevée, à 3,1 % sur un an en octobre, et estime que le soutien apporté à l'économie au début du conflit commercial avec les États-Unis n'est plus nécessaire. Article fondé sur le communiqué de la banque, dont le texte est reproduit par BNN Bloomberg, et sur une dépêche de La Presse canadienne.",
+    "topic": "finance",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque du Canada a porté son taux directeur de 2,5 % à 2,75 % ; le taux d'escompte passe à 3 % et le taux de rémunération des dépôts à 2,70 %.",
+      "L'inflation atteignait 3,1 % sur un an en octobre, et 2,2 % hors essence ; la croissance a été de 2,4 % sur les trois premiers trimestres de 2026, après révision.",
+      "Pour le gouverneur Tiff Macklem, le taux se situe désormais au milieu de la zone dite neutre, qui ne stimule ni ne freine l'activité ; la prochaine décision est prévue le 27 janvier 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une deuxième hausse en deux réunions",
+        "text": "La Banque du Canada a annoncé le 9 décembre 2026 une hausse de 25 points de base de son taux directeur, qui passe à 2,75 %. Le taux d'escompte est porté à 3 % et le taux de rémunération des dépôts à 2,70 %. Fin octobre, la banque avait déjà relevé son taux d'un quart de point, à 2,5 %, sa première hausse depuis plus de trois ans selon La Presse canadienne. Selon le communiqué, la décision retire la stimulation monétaire dont l'économie avait auparavant besoin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation jugée trop élevée",
+        "text": "L'indice des prix à la consommation a progressé de 3,1 % sur un an en octobre, et de 2,2 % hors essence. La banque note que la baisse des prix de l'énergie améliore les perspectives à court terme, mais que la hausse des prix à la production et à l'importation devrait se répercuter sur les prix à la consommation. Côté activité, l'économie a progressé de 2,2 % au troisième trimestre, comme prévu, et de 2,4 % sur les trois premiers trimestres de 2026 après révision des données. L'emploi a augmenté en novembre et le taux de chômage avoisine 6,5 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La fin du soutien lié aux droits de douane",
+        "text": "Le gouverneur Tiff Macklem a expliqué que la croissance avait rebondi plus que prévu cette année, les entreprises s'adaptant aux droits de douane américains, et que l'économie avait donc moins de capacités inutilisées qu'estimé. Selon lui, le soutien mis en place au début du conflit commercial n'est plus nécessaire, et le taux se trouve maintenant au milieu de la zone neutre, qui ne stimule ni ne freine l'activité. La banque s'attend à un ralentissement au quatrième trimestre, sous l'effet de nouveaux droits de douane américains sur les exportations, puis à une reprise l'an prochain."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une trajectoire suspendue aux données",
+        "text": "La banque ne s'engage pas sur la suite : l'évolution de son taux dépendra des données à venir et de son évaluation des risques, parmi lesquels le commerce, la situation au Moyen-Orient et la réaction des entreprises à la hausse de leurs coûts. La prochaine annonce est prévue le 27 janvier 2027, avec un nouveau Rapport sur la politique monétaire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque du Canada — Communiqué du 9 décembre 2026 sur le taux directeur",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "label": "BNN Bloomberg — Texte de la décision de la Banque du Canada, 9 décembre 2026",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+      },
+      {
+        "label": "BNN Bloomberg — La Banque du Canada relève son taux pour la deuxième fois, 9 décembre 2026",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/"
+      },
+      {
+        "label": "Investment Executive / La Presse canadienne — Dernière décision de l'année, 9 décembre 2026",
+        "url": "https://www.investmentexecutive.com/news/economy/boc-set-for-final-interest-rate-decision-of-the-year/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "taux-directeur-canada",
+        "kind": "stat",
+        "headline": "La Banque du Canada porte son taux directeur à 2,75 %",
+        "source": {
+          "label": "BNN Bloomberg — Texte de la décision, 9 décembre 2026",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "Ottawa bank building",
+        "measure": {
+          "value": 2.75,
+          "unit": "%",
+          "label": "Taux directeur",
+          "scope": "Canada",
+          "period": "Décision du 9 décembre 2026",
+          "denominator": "taux annuel",
+          "decimals": 2
+        }
+      },
+      {
+        "id": "inflation-canada-octobre",
+        "kind": "comparaison",
+        "headline": "En octobre, l'inflation canadienne est nettement plus basse hors essence",
+        "source": {
+          "label": "BNN Bloomberg — Texte de la décision, 9 décembre 2026",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+        },
+        "asOf": "2026-10-31",
+        "imageQuery": "gas station price sign",
+        "items": [
+          {
+            "value": 3.1,
+            "unit": "%",
+            "label": "Inflation totale",
+            "scope": "Canada",
+            "period": "Octobre 2026",
+            "denominator": "prix à la consommation sur un an",
+            "decimals": 1
+          },
+          {
+            "value": 2.2,
+            "unit": "%",
+            "label": "Inflation hors essence",
+            "scope": "Canada",
+            "period": "Octobre 2026",
+            "denominator": "prix à la consommation sur un an",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que désigne la zone neutre évoquée par la Banque du Canada ?",
+        "answer": "Une plage de taux directeur qui ne stimule ni ne freine l'activité économique."
+      }
+    ]
+  },
+  {
+    "slug": "slovaquie-primetals-fournira-le-four-electrique-geant-de-l-acierie-de-kosice",
+    "title": "Slovaquie : Primetals fournira le four électrique géant de l'aciérie de Košice",
+    "summary": "Le 9 décembre 2026, le constructeur Primetals Technologies a annoncé qu'il fournira un four à arc électrique de 180 tonnes à l'aciérie de Košice, en Slovaquie, propriété du japonais Nippon Steel. Le projet, chiffré à environ 0,9 milliard d'euros en septembre et soutenu par jusqu'à 350 millions d'euros de subventions issues du Fonds européen pour la modernisation, doit démarrer en 2030. Commande rapportée par le site spécialisé Eurometal ; communiqué de Primetals non consulté directement.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Primetals Technologies fournira un four à arc électrique de 180 tonnes pour une nouvelle aciérie électrique d'environ 1,6 million de tonnes par an à Košice, dont la mise en service est prévue au premier trimestre 2030.",
+      "Nippon Steel avait décidé en septembre 2026 d'investir environ 0,9 milliard d'euros à Košice dans ce four électrique et une nouvelle unité de séparation de l'air.",
+      "Le gouvernement slovaque accorde jusqu'à 350 millions d'euros de subventions, issues du Fonds européen pour la modernisation ; le four fonctionnera aux côtés des hauts fourneaux existants."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une commande pour l'aciérie de Košice",
+        "text": "Selon le site spécialisé Eurometal, qui rapporte une annonce du 9 décembre 2026, Primetals Technologies fournira à Nippon Steel un four à arc électrique de 180 tonnes pour son usine de Košice, dans l'est de la Slovaquie. Le contrat comprend aussi des équipements de métallurgie secondaire, l'alimentation et la distribution électriques, l'automatisation et des dispositifs environnementaux. La nouvelle aciérie électrique aura une capacité d'environ 1,6 million de tonnes par an, et sa mise en service est prévue au premier trimestre 2030."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un investissement décidé en septembre",
+        "text": "Le 16 septembre 2026, Nippon Steel avait annoncé que sa filiale slovaque investirait environ 0,9 milliard d'euros dans un nouveau four à arc électrique et une nouvelle unité de séparation de l'air, qui produit notamment l'oxygène utilisé en aciérie. Cette unité doit démarrer en 2029 et le four en 2030. Le gouvernement slovaque a signé un accord prévoyant jusqu'à 350 millions d'euros de subventions, dont 310 millions pour le four et 40 millions pour l'unité de séparation de l'air, versés par le Fonds européen pour la modernisation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Décarboner sans fermer les hauts fourneaux",
+        "text": "Un four à arc électrique fond surtout de la ferraille avec de l'électricité, au lieu de transformer du minerai avec du charbon dans un haut fourneau, ce qui réduit les émissions de dioxyde de carbone. Nippon Steel promet une réduction importante des émissions mais n'avance pas de chiffre, et précise que le four sera exploité avec les hauts fourneaux existants, sans les remplacer. L'usine de Košice, qui portait jusqu'ici le nom de U. S. Steel Košice, est la base slovaque du groupe japonais."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurometal — Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia, 9 décembre 2026",
+        "url": "https://eurometal.net/primetals-to-supply-180-tonne-electric-arc-furnace-to-nippon-steel-slovakia/"
+      },
+      {
+        "label": "Nippon Steel — Décision d'investissement de 0,9 milliard d'euros à Košice, 16 septembre 2026",
+        "url": "https://www.nipponsteel.com/en/newsroom/news/2026/20260916_100.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quelle différence entre un four à arc électrique et un haut fourneau ?",
+        "answer": "Le four à arc électrique fond surtout de la ferraille avec de l'électricité ; le haut fourneau transforme du minerai avec du charbon, ce qui émet plus de dioxyde de carbone."
+      }
+    ]
+  },
+  {
+    "slug": "gaz-les-etats-unis-vont-battre-des-records-de-production-en-2026-et-2027-selon-l",
+    "title": "Gaz : les États-Unis vont battre des records de production en 2026 et 2027, selon l'EIA",
+    "summary": "Dans ses perspectives énergétiques de court terme de décembre 2026, publiées le 8 décembre, l'Agence américaine d'information sur l'énergie (EIA) prévoit une production de gaz naturel sec de 113,2 milliards de pieds cubes par jour en 2026 puis 118,7 en 2027, deux records. La consommation et les exportations de gaz naturel liquéfié progresseraient aussi. Prévisions, donc révisables chaque mois ; article fondé sur le rapport de l'EIA et une dépêche de Reuters.",
+    "topic": "energie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'EIA prévoit une production américaine de gaz naturel sec de 113,2 milliards de pieds cubes par jour en 2026 et 118,7 en 2027, après le record de 108,4 en 2025.",
+      "Les exportations de gaz naturel liquéfié atteindraient 17,7 milliards de pieds cubes par jour en 2026 et 19,2 en 2027, soit 27 % de plus qu'en 2025.",
+      "La production de charbon reculerait à environ 500 millions de tonnes courtes en 2027 ; selon Reuters, ce serait son plus bas niveau depuis 1963."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une production record deux années de suite",
+        "text": "L'Agence américaine d'information sur l'énergie (EIA) a publié le 8 décembre 2026 l'édition de décembre de ses perspectives énergétiques de court terme. Elle prévoit une production de gaz naturel sec de 113,2 milliards de pieds cubes par jour en 2026, puis de 118,7 milliards en 2027, après 108,4 milliards en 2025. Selon Reuters, ce serait la deuxième année consécutive de production record, et l'agence a relevé sa prévision pour 2026 par rapport au mois précédent, où elle tablait sur 113,0 milliards de pieds cubes par jour."
+      },
+      {
+        "kind": "fait",
+        "heading": "Consommation et exportations en hausse",
+        "text": "La consommation américaine de gaz passerait de 93,0 milliards de pieds cubes par jour en 2025 à 93,8 en 2026 et 96,2 en 2027. Les exportations de gaz naturel liquéfié progresseraient plus vite encore : 15,1 milliards de pieds cubes par jour en 2025, 17,7 en 2026 et 19,2 en 2027, soit 27 % de plus qu'en 2025 selon l'EIA. L'agence prévoit un prix moyen du gaz au point de référence Henry Hub de 3,42 dollars par million de BTU en 2026, puis 2,91 dollars en 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le charbon continue de reculer",
+        "text": "La production de charbon baisserait de 528 millions de tonnes courtes en 2025 à 518 millions en 2026 et environ 500 millions en 2027. Reuters précise que ce serait le niveau le plus bas depuis 1963. Les émissions de dioxyde de carbone liées à l'énergie reculeraient de 1,4 % en 2026 avant de remonter de 0,5 % en 2027, selon l'EIA."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des prévisions, pas des constats",
+        "text": "Ces chiffres sont des projections, que l'EIA révise chaque mois en fonction des prix, de la météo et de la demande. Pour les importateurs de gaz naturel liquéfié, la hausse prévue des exportations américaines signifie une offre mondiale plus abondante, sans que le rapport ne détaille leur destination."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA — Short-Term Energy Outlook, décembre 2026",
+        "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+      },
+      {
+        "label": "BOE Report / Reuters — US natural gas output and demand to hit record highs in 2026 and 2027, 8 décembre 2026",
+        "url": "https://boereport.com/2026/12/08/us-natural-gas-output-and-demand-to-hit-record-highs-in-2026-and-2027-eia-says/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le Henry Hub ?",
+        "answer": "Le point de référence américain pour le prix du gaz naturel, exprimé en dollars par million de BTU."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-l-ue-interdit-d-exporter-la-masse-noire-hors-des-pays-de-l-ocde",
+    "title": "Batteries : l'UE interdit d'exporter la « masse noire » hors des pays de l'OCDE",
+    "summary": "Depuis le 9 décembre 2026, l'Union européenne interdit d'exporter vers les pays non membres de l'OCDE la « masse noire », poudre issue du broyage des batteries usagées et riche en métaux. Cette interdiction découle du classement de ce résidu comme déchet dangereux, décidé par la Commission en mars 2025. Les exportations vers les pays de l'OCDE restent possibles, sous consentement préalable. D'après la Commission européenne, Eunews et The Brussels Times.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Depuis le 9 décembre 2026, l'exportation de masse noire de batteries depuis l'UE vers des pays non membres de l'OCDE est interdite, en application du règlement européen sur les transferts de déchets.",
+      "L'interdiction découle de la décision déléguée (UE) 2025/934 du 5 mars 2025, qui a classé comme dangereux plusieurs déchets de batteries et les fractions intermédiaires du recyclage, dont la masse noire.",
+      "Selon une étude citée par la Commission, au moins 60 % de la masse noire européenne quitte l'UE, pour une valeur d'environ 150 millions d'euros par an ; Bruxelles veut garder ces matières premières critiques sur son sol."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui change le 9 décembre",
+        "text": "La Commission européenne a annoncé le 9 décembre 2026 que l'exportation de masse noire depuis l'Union vers les pays non membres de l'Organisation de coopération et de développement économiques (OCDE) est désormais interdite. La masse noire est le résidu obtenu après le traitement mécanique des batteries usagées : elle contient des métaux qui peuvent être récupérés pour fabriquer de nouvelles batteries. Les exportations vers les pays de l'OCDE restent autorisées, mais chaque transfert exige le consentement préalable écrit de toutes les autorités concernées, du pays d'origine au pays de destination, en passant par les pays de transit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un classement décidé en 2025",
+        "text": "Cette interdiction est la conséquence d'une décision déléguée de la Commission du 5 mars 2025, la décision (UE) 2025/934, qui a mis à jour la liste européenne des déchets. Elle a classé comme dangereux les déchets de batteries au lithium, au nickel ou au zinc, ainsi que les fractions intermédiaires issues du recyclage et de la fabrication des batteries, dont la masse noire. Ce classement, appuyé selon la Commission par des recommandations techniques de son Centre commun de recherche, entraîne l'application des contrôles plus stricts prévus par la convention de Bâle et par le règlement européen sur les transferts de déchets."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Santé, environnement et matières premières",
+        "text": "La Commission avance deux raisons. La première est d'éviter que ces déchets dangereux ne nuisent à l'environnement et à la santé humaine dans des pays aux contrôles moins stricts. La seconde est économique : garder dans l'UE des matières premières critiques, soutenir le recyclage européen et réduire la dépendance aux importations. Selon une étude citée par la Commission, au moins 60 % de la masse noire produite en Europe quitte l'Union, pour une valeur d'environ 150 millions d'euros par an. « En gardant la masse noire des batteries en Europe, nous faisons un pas important pour boucler la boucle des matières premières critiques », a déclaré la commissaire à l'environnement, Jessika Roswall."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une capacité de recyclage encore à construire",
+        "text": "L'efficacité de la mesure dépendra de la capacité des usines européennes à traiter la masse noire qui partait jusqu'ici à l'étranger. Ni la Commission ni les articles consultés ne chiffrent cette capacité : l'interdiction peut soutenir les recycleurs européens, mais rien ne garantit encore que tout le volume sera recyclé sur le continent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement, 9 décembre 2026",
+        "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en"
+      },
+      {
+        "label": "Eunews, 9 décembre 2026",
+        "url": "https://www.eunews.it/en/2026/12/09/the-eu-bans-exports-of-certain-types-of-battery-waste-to-non-oecd-countries/"
+      },
+      {
+        "label": "The Brussels Times, 9 décembre 2026",
+        "url": "https://www.brusselstimes.com/eu-affairs/2442746/eu-bans-black-mass-waste-exports-beyond-oecd-over-health-environment-fears"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la « masse noire » des batteries ?",
+        "answer": "Le résidu obtenu après le traitement mécanique des batteries usagées, qui contient des métaux récupérables pour de nouvelles batteries."
+      },
+      {
+        "question": "Vers quels pays l'UE interdit-elle d'exporter la masse noire depuis le 9 décembre 2026 ?",
+        "answer": "Vers les pays non membres de l'OCDE ; les exportations vers les pays de l'OCDE restent possibles avec un consentement préalable."
+      }
+    ]
+  },
+  {
+    "slug": "ia-medicale-medlog-un-journal-de-bord-libre-pour-surveiller-les-modeles-a-l",
+    "title": "IA médicale : MedLog, un journal de bord libre pour surveiller les modèles à l'hôpital",
+    "summary": "Des chercheurs de la faculté de médecine de Harvard et de 54 institutions de 11 pays ont publié le 8 décembre 2026 dans la revue Nature MedLog, un protocole ouvert qui enregistre chaque interaction d'un modèle d'intelligence artificielle médicale. Testé dans quatre hôpitaux, il a révélé des comportements que leurs concepteurs ignoraient. D'après la Harvard Medical School, la prépublication des auteurs sur arXiv et le site du protocole.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "MedLog crée un enregistrement chaque fois qu'un modèle d'IA médicale interagit avec un humain, un autre algorithme ou un flux automatisé, afin d'étudier ce que fait le modèle une fois déployé.",
+      "Chaque enregistrement compte neuf champs, dont les entrées, les sorties, les résultats cliniques et les retours des utilisateurs ; le protocole est disponible librement en ligne.",
+      "Dans quatre hôpitaux en Suisse, au Vietnam et aux États-Unis, il a notamment montré une baisse de précision d'un modèle de prévision des rendez-vous manqués lors d'intempéries."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un protocole publié dans Nature",
+        "text": "Selon la Harvard Medical School, l'article présentant MedLog a été publié le 8 décembre 2026 dans la revue Nature. Il est signé par des chercheurs de 54 institutions dans 11 pays. Le premier auteur est Ayush Noori, doctorant à l'université d'Oxford et chercheur invité au laboratoire de Marinka Zitnik ; Marinka Zitnik et Isaac Kohane, de l'institut Blavatnik de Harvard, en sont les co-auteurs principaux. Une version préliminaire du travail avait été déposée sur la plateforme arXiv le 5 octobre 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que MedLog enregistre",
+        "text": "Les auteurs présentent MedLog comme l'équivalent, pour l'IA médicale, des journaux système utilisés en informatique. Chaque fois qu'un modèle interagit avec un humain, un autre algorithme ou un flux de travail automatisé, le protocole crée un enregistrement. Celui-ci comporte neuf champs : en-tête, modèle, utilisateur, cible, entrées, éléments intermédiaires, sorties, résultats et retours. Les enregistrements peuvent être reliés dans le temps pour suivre des tâches en plusieurs étapes. Pour limiter le stockage, le protocole prévoit un échantillonnage selon le risque et des durées de conservation adaptées, ce qui doit permettre son usage dans des établissements aux moyens limités."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre hôpitaux, des surprises",
+        "text": "MedLog a été testé à l'hôpital universitaire de Berne, en Suisse, sur un modèle d'alerte précoce en réanimation ; à l'hôpital des maladies tropicales d'Hô Chi Minh-Ville, au Vietnam, sur un outil qui prédit l'évolution du tétanos à partir de capteurs portés par les patients ; à UC San Diego Health, sur la préparation de rapports qualité sur le sepsis ; et à l'hôpital Mount Sinai de New York, sur la prévision des rendez-vous manqués. Selon Harvard, l'outil sur le tétanos envoyait tant d'alertes qu'il provoquait une lassitude des soignants ; le modèle de Berne donnait moins d'alertes à mesure que la dernière prise de sang s'éloignait ; celui de Mount Sinai était moins précis lors de vagues de chaleur ou de tempêtes de neige."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi surveiller après le déploiement",
+        "text": "Un modèle d'IA est en général évalué avant sa mise en service, sur des données passées. Les cas observés montrent qu'il peut se comporter autrement dans les conditions réelles d'un hôpital. « Nous ne pouvons pas anticiper ce que feront les modèles d'IA médicale dans les contextes variés où se déroulent les soins », explique Isaac Kohane. Un journal de ce type ne corrige pas les modèles : il fournit les données pour repérer un problème. Les sources consultées ne précisent ni la licence exacte du protocole ni le nombre d'établissements qui l'utilisent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Harvard Medical School, 8 décembre 2026",
+        "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
+      },
+      {
+        "label": "Noori et al., « A global log for medical AI », arXiv, 5 octobre 2025",
+        "url": "https://arxiv.org/abs/2510.04033v1"
+      },
+      {
+        "label": "Site du protocole MedLog",
+        "url": "https://medlogprotocol.ai/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "À quoi sert le protocole MedLog en intelligence artificielle médicale ?",
+        "answer": "À enregistrer chaque interaction d'un modèle d'IA médicale une fois déployé, pour vérifier s'il se comporte comme prévu dans les conditions réelles."
+      }
+    ]
+  },
+  {
+    "slug": "television-tf1-relance-le-rachat-de-m6-valorise-1-9-milliard-d-euros",
+    "title": "Télévision : TF1 relance le rachat de M6, valorisé 1,9 milliard d'euros",
+    "summary": "Bouygues, TF1 et RTL Group ont signé le 9 décembre 2026 un protocole d'accord pour entrer en négociations exclusives sur le rachat de M6 par TF1, quatre ans après l'abandon d'une première fusion. M6 est valorisé 1,9 milliard d'euros avant synergies. L'opération, soumise à plusieurs autorités dont l'Arcom et le contrôle de la concurrence, n'aboutirait pas avant le second semestre 2028 et n'est pas certaine. D'après le communiqué des trois groupes et Télésatellite.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le protocole signé le 9 décembre 2026 ouvre des négociations exclusives : TF1 rachèterait d'abord les quelque 49,5 % de M6 détenus par RTL Group, puis lancerait une offre publique obligatoire sur le reste du capital.",
+      "M6 est valorisé 1,9 milliard d'euros avant synergies, soit une prime de 36 % sur son cours moyen d'un mois au 3 décembre 2026 ; les deux groupes ont réalisé ensemble environ 3,5 milliards d'euros de chiffre d'affaires en 2025.",
+      "La finalisation est envisagée au second semestre 2028, sous réserve notamment du feu vert des autorités de la concurrence, de la Commission européenne et de l'Arcom ; en 2022, une première fusion avait été abandonnée face aux exigences de l'Autorité de la concurrence."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un protocole d'accord, pas encore une vente",
+        "text": "Le 9 décembre 2026, les groupes Bouygues, TF1 et RTL Group ont signé un protocole d'accord pour entrer en négociations exclusives sur l'acquisition de M6 par TF1. Le communiqué précise qu'il n'y a « aucune certitude » que l'opération se réalise. Le schéma prévoit d'abord le rachat de la participation d'environ 49,5 % de RTL Group dans M6, puis une offre publique obligatoire sur les autres actions, aux mêmes conditions, sans retrait obligatoire de la cote envisagé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix payé surtout en actions",
+        "text": "M6 est valorisé 1,9 milliard d'euros avant synergies, contre une capitalisation boursière de 1,4 milliard d'euros calculée sur le cours moyen pondéré d'un mois au 3 décembre 2026, soit une prime de 36 %. Bouygues et TF1 paieraient chacun 200 millions d'euros en numéraire pour 12,5 millions d'actions M6 à 16 euros. Le reste serait payé en titres : environ 13,2 millions d'actions Bouygues et environ 130,3 millions d'actions TF1. Après l'opération, Bouygues détiendrait environ 45 % de TF1 et en aurait seul le contrôle, RTL Group environ 15 %. Les groupes attendent environ 300 millions d'euros de synergies annuelles, pleinement atteintes trois ans après la finalisation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier long et plusieurs feux verts",
+        "text": "Le contrat de cession pourrait être signé au premier trimestre 2027, après consultation des représentants du personnel de Bouygues, TF1 et M6. L'opération doit être autorisée par les autorités de la concurrence, par la Commission européenne au titre du règlement sur les subventions étrangères, et par l'Arcom, qui devra aussi se prononcer sur la restitution des fréquences hertziennes de Gulli, W9, 6ter et Paris Première. La finalisation est envisagée au second semestre 2028, avec une date limite au 31 décembre 2028. Si les autorisations ne sont pas obtenues, M6 recevrait, sous conditions, une indemnité de 150 millions d'euros. Rodolphe Belmer présiderait le nouvel ensemble et David Larramendy, actuel président du directoire de M6, en serait le directeur général."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le précédent de 2022",
+        "text": "Une première fusion entre TF1 et M6 avait été abandonnée le 16 septembre 2022. Les deux groupes avaient alors expliqué que l'Autorité de la concurrence n'aurait accepté l'opération qu'avec des cessions structurelles, au minimum celle de la chaîne TF1 ou de M6, ce qui lui retirait selon eux toute logique. Le nouveau projet prévoit déjà de rendre quatre fréquences de la TNT. Rien ne permet encore de dire si cela suffira : l'examen par les autorités n'a pas commencé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Communiqué de Bouygues, TF1 et RTL Group, 9 décembre 2026",
+        "url": "https://finance.yahoo.com/media-advertising/articles/bouygues-group-tf1-group-rtl-220000586.html"
+      },
+      {
+        "label": "Télésatellite, 9 décembre 2026",
+        "url": "https://www.telesatellite.com/actu/70415-tf1-et-m6-bouygues-tf1-et-rtl-group-signent-un-protocole.html"
+      },
+      {
+        "label": "Communiqué de M6 sur l'abandon de la fusion, 16 septembre 2022",
+        "url": "https://www.businesswire.com/news/home/20220916005456/en/M6-METROPOLE-TELEVISION-Proposed-Merger-Between-the-TF1-and-M6-Groups-Abandoned"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Pourquoi la première fusion entre TF1 et M6 a-t-elle été abandonnée en 2022 ?",
+        "answer": "Parce que l'Autorité de la concurrence n'aurait accepté l'opération qu'avec des cessions structurelles, au minimum celle de la chaîne TF1 ou de M6."
+      }
+    ]
+  },
+  {
+    "slug": "mozambique-pres-de-55-000-deplaces-en-dix-jours-dans-le-nord-selon-l-onu",
+    "title": "Mozambique : près de 55 000 déplacés en dix jours dans le nord, selon l'ONU",
+    "summary": "Entre le 28 novembre et le 7 décembre 2026, près de 55 000 personnes ont fui de nouvelles attaques de groupes armés dans la province de Cabo Delgado, au nord du Mozambique, selon le Bureau de coordination des affaires humanitaires de l'ONU (OCHA), cité par ONU Info le 9 décembre. Au moins 17 civils ont été tués. Un relevé de l'Organisation internationale pour les migrations (OIM) sur la fin novembre montre que les enfants forment la majorité des déplacés.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Près de 55 000 personnes ont fui leur domicile entre le 28 novembre et le 7 décembre 2026 dans plusieurs districts de Cabo Delgado, avec des départs vers les provinces de Niassa et de Nampula, selon l'OCHA cité par ONU Info.",
+      "Des attaques attribuées à des groupes armés non étatiques ont été signalées à Namuno, Balama, Montepuez et Ancuabe : au moins 17 civils tués, des maisons pillées ou incendiées et trois enfants qui auraient été enlevés.",
+      "Une épidémie de choléra déclarée le 18 novembre dans le district d'Ancuabe compte 78 cas et 5 morts, et la saison des pluies et des cyclones fait craindre de nouveaux besoins humanitaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une nouvelle vague de départs",
+        "text": "Selon l'OCHA, cité par ONU Info le 9 décembre 2026, près de 55 000 personnes ont quitté leur domicile dans le nord du Mozambique entre le 28 novembre et le 7 décembre. Les violences touchent plusieurs districts de la province de Cabo Delgado et ont aussi provoqué des départs vers les provinces voisines de Niassa et de Nampula. Plus de la moitié des déplacés sont des enfants. La plupart des familles sont hébergées par des proches ou des communautés d'accueil, qui manquent déjà de ressources."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des attaques dans le sud et l'ouest de Cabo Delgado",
+        "text": "Les attaques sont attribuées à des groupes armés non étatiques. Sur la même période, des incidents ont été signalés dans les districts de Namuno, Balama, Montepuez et Ancuabe. Au moins 17 civils ont été tués, des habitations et des infrastructures communautaires ont été pillées, incendiées ou détruites, et trois enfants auraient été enlevés. L'OCHA signale aussi des violences collectives contre des personnes accusées de liens avec les groupes armés, et des affrontements impliquant des groupes locaux d'autodéfense."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les relevés de l'OIM",
+        "text": "L'Organisation internationale pour les migrations suit ces mouvements avec son outil de suivi d'urgence. Son alerte n° 172, datée du 30 novembre 2026, recense 5 680 personnes, soit 1 338 ménages, arrivées entre le 26 et le 28 novembre dans les districts de Montepuez et de Namuno. La cause principale indiquée est « les attaques et la peur des attaques ». Parmi ces personnes, 63 % sont des enfants, 22 % des femmes et 15 % des hommes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Choléra, rumeurs et saison des pluies",
+        "text": "Une épidémie de choléra déclarée le 18 novembre dans le district d'Ancuabe a fait 78 cas et 5 morts. Selon l'OCHA, de fausses informations sur la maladie ont conduit des habitants à détruire un espace sûr réservé aux femmes et aux filles, et des épisodes antérieurs avaient déjà visé des responsables communautaires, faisant un mort. La saison des pluies et des cyclones accroît les risques d'inondations, de propagation des maladies et de coupure de l'accès humanitaire ; l'OCHA appelle à des financements supplémentaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, d'après l'OCHA, 9 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1159982"
+      },
+      {
+        "label": "OIM, DTM Mozambique, alerte de mouvement n° 172, 30 novembre 2026",
+        "url": "https://clubofmozambique.com/wp-content/uploads/2026/12/Mozambique-%E2%80%94-ETT-Movement-Alert-Report-%E2%80%94172_0.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "deplaces-dix-jours",
+        "kind": "stat",
+        "headline": "Près de 55 000 personnes ont fui en dix jours dans le nord du Mozambique",
+        "source": {
+          "label": "ONU Info, d'après l'OCHA",
+          "url": "https://news.un.org/fr/story/2026/12/1159982"
+        },
+        "asOf": "2026-12-07",
+        "note": "Chiffre arrondi (« près de ») donné par l'OCHA.",
+        "imageQuery": "refugee tents dirt road",
+        "measure": {
+          "value": 55000,
+          "unit": "personnes",
+          "label": "Personnes ayant fui leur domicile",
+          "scope": "Nord du Mozambique (Cabo Delgado, Niassa, Nampula)",
+          "period": "28 novembre - 7 décembre 2026"
+        }
+      },
+      {
+        "id": "enfants-deplaces-oim",
+        "kind": "stat",
+        "headline": "Fin novembre, près de deux déplacés sur trois arrivés à Montepuez et Namuno étaient des enfants",
+        "source": {
+          "label": "OIM, alerte n° 172",
+          "url": "https://clubofmozambique.com/wp-content/uploads/2026/12/Mozambique-%E2%80%94-ETT-Movement-Alert-Report-%E2%80%94172_0.pdf"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "children carrying water buckets",
+        "measure": {
+          "value": 63,
+          "unit": "%",
+          "label": "Part des enfants parmi les personnes déplacées recensées",
+          "scope": "Districts de Montepuez et Namuno",
+          "period": "26-28 novembre 2026",
+          "denominator": "5 680 personnes déplacées recensées par l'OIM"
+        }
+      },
+      {
+        "id": "cholera-ancuabe",
+        "kind": "stat",
+        "headline": "Une épidémie de choléra s'ajoute aux violences dans le district d'Ancuabe",
+        "source": {
+          "label": "ONU Info, d'après l'OCHA",
+          "url": "https://news.un.org/fr/story/2026/12/1159982"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "oral rehydration salts sachet",
+        "measure": {
+          "value": 78,
+          "unit": "cas",
+          "label": "Cas de choléra",
+          "scope": "District d'Ancuabe (Cabo Delgado)",
+          "period": "depuis le 18 novembre 2026"
+        },
+        "context": "5 morts selon l'OCHA."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Dans quelle province du Mozambique se concentrent les violences qui ont déplacé près de 55 000 personnes fin 2026 ?",
+        "answer": "Dans la province de Cabo Delgado, au nord du pays, avec des départs vers Niassa et Nampula."
+      }
+    ]
+  },
+  {
+    "slug": "base-lunaire-la-nasa-confie-a-a-i-solutions-le-controle-technique-des-cargos",
+    "title": "Base lunaire : la NASA confie à a.i. solutions le contrôle technique des cargos privés",
+    "summary": "La NASA a attribué le 9 décembre 2026 à l'entreprise a.i. solutions une commande d'environ 45,8 millions de dollars au maximum pour aider le centre spatial Kennedy, en Floride, à évaluer les vaisseaux commerciaux chargés d'acheminer du matériel vers sa future base lunaire. Le contrat court de janvier 2027 jusqu'à fin novembre 2031 si toutes les options sont levées. D'après la NASA et Orbital Wire.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NASA a choisi a.i. solutions pour un appui d'ingénierie et d'opérations au bureau chargé du transport vers la base lunaire (Moon Base Transportation Office), au centre spatial Kennedy.",
+      "La commande, à prix fixe, a une valeur potentielle d'environ 45,8 millions de dollars ; elle passe par un contrat existant de l'entreprise avec l'administration américaine des services généraux (GSA).",
+      "Les ingénieurs de Kennedy analyseront de façon indépendante les vaisseaux commerciaux et leurs cargaisons, ainsi que leurs essais, pour juger si chaque fournisseur peut assurer ses livraisons."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoit le contrat",
+        "text": "Le 9 décembre 2026, la NASA a annoncé avoir retenu la société a.i. solutions pour le programme Moon Base Transportation Engineering Support, abrégé TENS. Il s'agit d'une commande à prix fixe, au niveau d'effort, d'une valeur potentielle d'environ 45,8 millions de dollars, passée dans le cadre du contrat OASIS+ que l'entreprise détient déjà auprès de l'administration américaine des services généraux (GSA). La période de base va du 4 janvier au 30 septembre 2027. Si la NASA lève les quatre options d'un an et une dernière option de deux mois, le travail se poursuivra jusqu'au 29 novembre 2031."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vérifier les cargos avant la Lune",
+        "text": "Le contrat soutient le Moon Base Transportation Office du centre spatial Kennedy, en Floride. Ce bureau travaille avec des entreprises privées chargées de livrer l'équipement et les fournitures nécessaires pour construire et entretenir la base lunaire. Les ingénieurs de Kennedy analyseront de façon indépendante le comportement des vaisseaux commerciaux et de leurs cargaisons pendant le lancement et le vol, et examineront leurs plans et leurs résultats d'essais pour juger si chaque fournisseur peut respecter ses obligations de livraison. Selon Orbital Wire, ces analyses doivent éclairer la décision d'autoriser ou non chaque mission de fret."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La NASA achète des livraisons, pas des vaisseaux",
+        "text": "Pour approvisionner la Lune, la NASA achète des services de transport à des entreprises privées au lieu de construire elle-même les engins. Ce choix rend nécessaire un contrôle technique indépendant de ce que proposent les fournisseurs : c'est le rôle confié ici à a.i. solutions, aux côtés des ingénieurs de la NASA. Selon Orbital Wire, l'agence vise l'installation d'une base lunaire d'ici 2032. Le montant annoncé est un plafond : la dépense réelle dépendra des options effectivement levées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, communiqué C26-018, 9 décembre 2026",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+      },
+      {
+        "label": "Orbital Wire, 9 décembre 2026",
+        "url": "https://orbital-wire.com/agency-program-news/nasa-selects-ai-solutions-moon-base-transportation/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quel est le rôle du contrat TENS attribué par la NASA à a.i. solutions ?",
+        "answer": "Aider le centre spatial Kennedy à évaluer de façon indépendante les vaisseaux commerciaux et leurs cargaisons destinés à la base lunaire."
+      }
+    ]
+  },
+  {
     "slug": "onu-une-resolution-protege-les-hopitaux-des-drones-et-des-cyberattaques",
     "title": "ONU : une résolution protège les hôpitaux des drones et des cyberattaques",
     "summary": "Le 7 décembre 2026, le Conseil de sécurité de l'ONU a adopté la résolution 2840, proposée par le Danemark, par 13 voix et deux abstentions, celles des États-Unis et de la Russie. Dix ans après la résolution 2286, elle actualise la protection des soins dans les conflits et vise pour la première fois les attaques numériques, les drones et l'intelligence artificielle.",

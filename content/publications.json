@@ -1,5 +1,493 @@
 [
   {
+    "slug": "balance-des-paiements-le-grand-livre-des-echanges-d-un-pays-avec-le-reste-du",
+    "title": "Balance des paiements : le grand livre des échanges d'un pays avec le reste du monde",
+    "summary": "La balance des paiements recense, sur une période donnée, toutes les transactions entre les résidents d'un pays et le reste du monde. Elle se divise en trois comptes : transactions courantes, capital et financier. En France, la Banque de France l'établit selon le cadre méthodologique du FMI ; ses chiffres de 2025 servent ici d'exemple.",
+    "topic": "economie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La balance des paiements enregistre uniquement les transactions entre résidents et non-résidents ; la résidence dépend du lieu de l'activité économique principale, pas de la nationalité.",
+      "Elle comprend trois comptes : les transactions courantes (biens, services, revenus), le compte de capital (par exemple des remises de dettes) et le compte financier (investissements, prêts, placements).",
+      "En 2025, la France a enregistré un déficit des transactions courantes de 12,5 milliards d'euros, selon la Banque de France, après un excédent de 3,4 milliards en 2024."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un état comptable des échanges avec l'étranger",
+        "text": "Selon l'Insee, la balance des paiements est un état statistique qui retrace sous forme comptable les flux d'actifs réels, financiers et monétaires entre les résidents d'une économie et les non-résidents, sur une période donnée. La Banque de France précise que seules les transactions entre un résident et un non-résident y figurent, et que la résidence dépend du lieu où l'agent exerce son activité économique principale, non de sa nationalité. Une entreprise étrangère installée en France est donc un résident."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois comptes",
+        "text": "Le compte des transactions courantes retrace les échanges de biens, de services et de revenus. Une recette, comme une exportation, est inscrite au crédit ; une dépense, comme une importation, au débit. Un solde positif signale une capacité de financement, un solde négatif un besoin de financement. Le compte de capital regroupe notamment la vente d'actifs incorporels, comme des marques, et les remises de dettes accordées à un autre pays. Le compte financier décrit les investissements directs, les prêts et emprunts et les autres placements : un investissement d'un résident à l'étranger augmente les avoirs de la France, celui d'un non-résident en France augmente ses engagements."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi elle est en principe équilibrée",
+        "text": "Chaque transaction a une contrepartie : une importation payée se traduit aussi par un mouvement financier. En théorie, la balance est donc toujours à l'équilibre. En pratique, les sources statistiques sont multiples et certaines opérations difficiles à évaluer ; l'écart est porté par une ligne « erreurs et omissions ». La Banque de France résume cette relation ainsi : solde courant plus solde de capital, moins solde financier, plus erreurs et omissions, égale zéro."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple de la France en 2025",
+        "text": "Selon la Banque de France, le solde des transactions courantes de la France est passé d'un excédent de 3,4 milliards d'euros en 2024 à un déficit de 12,5 milliards en 2025. Le déficit des biens a atteint 60,1 milliards d'euros, compensé en partie par un excédent des services de 55,6 milliards, tandis que le solde des revenus est devenu négatif, à 8,0 milliards. Le texte de la Banque de France parle d'entrées nettes de capitaux de 36,7 milliards d'euros en 2025 : la convention de signe du compte financier varie selon les présentations, ce qui impose de lire les tableaux avec attention."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une norme mondiale et un document jumeau",
+        "text": "Les pays établissent leur balance des paiements selon un manuel du FMI. Sa sixième édition, dite BPM6, a remplacé la cinquième, parue en 1993, et a été préparée avec le comité du FMI sur les statistiques de balance des paiements. La Banque de France publie aussi la position extérieure, qui présente non des flux mais des encours : les avoirs des résidents à l'étranger et les engagements envers les non-résidents."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la balance des paiements",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1151"
+      },
+      {
+        "label": "Banque de France, fiche pédagogique sur la balance des paiements",
+        "url": "https://www.banque-france.fr/system/files/2025-01/Fiche_Balance_paiements.pdf"
+      },
+      {
+        "label": "Banque de France, balance des paiements de la France, décembre 2025",
+        "url": "https://www.banque-france.fr/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2025-12"
+      },
+      {
+        "label": "FMI, sixième édition du manuel de la balance des paiements (BPM6)",
+        "url": "https://imf.org/external/pubs/ft/bop/2007/bopman6.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles transactions la balance des paiements enregistre-t-elle ?",
+        "answer": "Uniquement les transactions entre résidents d'un pays et non-résidents, sur une période donnée."
+      },
+      {
+        "question": "Qu'est-ce qui détermine si un agent est résident d'un pays ?",
+        "answer": "Le lieu où il exerce son activité économique principale, et non sa nationalité."
+      },
+      {
+        "question": "Quels sont les trois comptes de la balance des paiements ?",
+        "answer": "Le compte des transactions courantes, le compte de capital et le compte financier."
+      },
+      {
+        "question": "À quoi sert la ligne « erreurs et omissions » de la balance des paiements ?",
+        "answer": "Elle porte l'écart statistique qui empêche l'équilibre théorique de la balance d'être parfait en pratique."
+      },
+      {
+        "question": "Quelle différence entre balance des paiements et position extérieure ?",
+        "answer": "La balance des paiements retrace des flux sur une période ; la position extérieure présente des encours d'avoirs et d'engagements."
+      }
+    ]
+  },
+  {
+    "slug": "taux-d-usure-le-plafond-legal-qui-limite-le-cout-d-un-credit-en-france",
+    "title": "Taux d'usure : le plafond légal qui limite le coût d'un crédit en France",
+    "summary": "En France, un prêteur professionnel ne peut pas accorder un crédit dont le coût total dépasse le taux d'usure. La Banque de France fixe ces plafonds chaque trimestre, catégorie par catégorie, en ajoutant un tiers aux taux effectifs moyens observés. Les seuils cités ici sont ceux applicables au 1er octobre 2026, calculés sur les taux du troisième trimestre 2026.",
+    "topic": "finance",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux d'usure est le taux maximal légal qu'un établissement de crédit peut pratiquer ; un prêt est usuraire si son TAEG, frais et assurance obligatoire compris, le dépasse.",
+      "La Banque de France le calcule chaque trimestre en ajoutant un tiers aux taux effectifs moyens pratiqués par les prêteurs au trimestre précédent, selon le montant, la durée et le type de prêt.",
+      "Au 1er octobre 2026, le plafond va de 4,09 % pour un prêt immobilier à taux fixe de moins de 10 ans à 23,60 % pour un crédit à la consommation de 3 000 euros au plus."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plafond fixé par la loi",
+        "text": "Selon le ministère de l'Économie, le taux d'usure est le taux maximal légal que les établissements de crédit peuvent pratiquer lorsqu'ils accordent un prêt. Il est prévu par l'article L. 314-6 du code de la consommation et s'applique aux prêts immobiliers, aux crédits à la consommation, aux découverts et aux crédits renouvelables. Il ne concerne que les prêteurs professionnels : les prêts entre particuliers en sont exclus. L'usure est un délit, puni de deux ans d'emprisonnement et de 300 000 euros d'amende, ou de l'une de ces deux peines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un tiers au-dessus de la moyenne du marché",
+        "text": "Le plafond n'est pas un chiffre unique. La Banque de France relève les taux effectifs moyens pratiqués par les établissements de crédit au trimestre précédent, catégorie par catégorie, puis leur ajoute un tiers. Les seuils sont publiés au Journal officiel à la fin d'un trimestre pour le trimestre suivant. Par exemple, pour les prêts immobiliers à taux fixe de 20 ans et plus, le taux effectif moyen du troisième trimestre 2026 était de 4,05 % et le seuil applicable au 1er octobre 2026 est de 5,40 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui entre dans le calcul",
+        "text": "Le taux comparé au plafond est le taux annuel effectif global (TAEG), pas le seul taux d'intérêt. Selon le ministère de l'Économie, il inclut les frais et commissions, comme les frais de dossier, les coûts d'assurance et de garantie obligatoires, ainsi que les frais de compte et de moyens de paiement liés au prêt. Un crédit dont le taux nominal paraît modeste peut donc dépasser le seuil une fois l'assurance ajoutée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des seuils très différents selon le prêt",
+        "text": "Les plafonds reflètent les écarts de taux observés sur le marché. Au 1er octobre 2026, la Banque de France fixe 4,09 % pour un prêt immobilier à taux fixe de moins de 10 ans, 4,68 % entre 10 et moins de 20 ans et 5,40 % à 20 ans et plus. Pour les crédits à la consommation, le plafond atteint 23,60 % jusqu'à 3 000 euros, 15,76 % entre 3 000 et 6 000 euros et 8,56 % au-delà. Comme le seuil suit les taux moyens du trimestre précédent avec un décalage, il peut devenir contraignant quand les taux de marché montent vite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, taux d'usure du 4e trimestre 2026",
+        "url": "https://banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4"
+      },
+      {
+        "label": "Ministère de l'Économie, ce qu'il faut savoir sur le taux d'usure",
+        "url": "https://www.economie.gouv.fr/particuliers/emprunter-et-sassurer/pret-ce-quil-faut-savoir-sur-le-taux-dusure"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "usure-immobilier-taux-fixe",
+        "kind": "comparaison",
+        "headline": "Plafonds de l'usure pour un prêt immobilier à taux fixe, selon la durée",
+        "source": {
+          "label": "Banque de France",
+          "url": "https://banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4"
+        },
+        "asOf": "2026-10-01",
+        "note": "Seuils calculés sur les taux effectifs moyens du troisième trimestre 2026.",
+        "imageQuery": "house keys on table",
+        "items": [
+          {
+            "value": 4.09,
+            "unit": "%",
+            "label": "Moins de 10 ans",
+            "scope": "Prêts immobiliers à taux fixe",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          },
+          {
+            "value": 4.68,
+            "unit": "%",
+            "label": "De 10 à moins de 20 ans",
+            "scope": "Prêts immobiliers à taux fixe",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          },
+          {
+            "value": 5.4,
+            "unit": "%",
+            "label": "20 ans et plus",
+            "scope": "Prêts immobiliers à taux fixe",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "usure-credit-consommation",
+        "kind": "comparaison",
+        "headline": "Plafonds de l'usure pour un crédit à la consommation, selon le montant",
+        "source": {
+          "label": "Banque de France",
+          "url": "https://banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4"
+        },
+        "asOf": "2026-10-01",
+        "imageQuery": "credit card payment terminal",
+        "items": [
+          {
+            "value": 23.6,
+            "unit": "%",
+            "label": "3 000 euros ou moins",
+            "scope": "Crédits de trésorerie aux particuliers",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          },
+          {
+            "value": 15.76,
+            "unit": "%",
+            "label": "De 3 000 à 6 000 euros",
+            "scope": "Crédits de trésorerie aux particuliers",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          },
+          {
+            "value": 8.56,
+            "unit": "%",
+            "label": "Plus de 6 000 euros",
+            "scope": "Crédits de trésorerie aux particuliers",
+            "period": "applicable au 1er octobre 2026",
+            "denominator": "montant emprunté, par an (TAEG)",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "usure-calcul-trimestriel",
+        "kind": "explication",
+        "headline": "Comment le plafond de l'usure est fixé chaque trimestre",
+        "source": {
+          "label": "Ministère de l'Économie",
+          "url": "https://www.economie.gouv.fr/particuliers/emprunter-et-sassurer/pret-ce-quil-faut-savoir-sur-le-taux-dusure"
+        },
+        "asOf": "2026-10-01",
+        "imageQuery": "official gazette printed pages",
+        "steps": [
+          {
+            "label": "Relever",
+            "text": "La Banque de France relève les taux effectifs moyens pratiqués par les prêteurs au trimestre précédent.",
+            "nature": "fait"
+          },
+          {
+            "label": "Majorer",
+            "text": "Elle leur ajoute un tiers, catégorie par catégorie.",
+            "nature": "fait"
+          },
+          {
+            "label": "Publier",
+            "text": "Les seuils paraissent au Journal officiel à la fin du trimestre, pour le trimestre suivant.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le taux d'usure ?",
+        "answer": "Le taux maximal légal qu'un établissement de crédit peut pratiquer lorsqu'il accorde un prêt en France."
+      },
+      {
+        "question": "Comment la Banque de France calcule-t-elle le taux d'usure ?",
+        "answer": "Elle ajoute un tiers aux taux effectifs moyens pratiqués par les prêteurs au trimestre précédent, pour chaque catégorie de prêt."
+      },
+      {
+        "question": "Quel taux est comparé au taux d'usure pour juger un prêt ?",
+        "answer": "Le TAEG, qui inclut intérêts, frais de dossier, assurance et garanties obligatoires."
+      },
+      {
+        "question": "Les prêts entre particuliers sont-ils soumis au taux d'usure ?",
+        "answer": "Non, le taux d'usure ne concerne que les prêteurs professionnels."
+      }
+    ]
+  },
+  {
+    "slug": "50-hertz-pourquoi-le-reseau-electrique-doit-rester-en-equilibre-a-chaque-instant",
+    "title": "50 hertz : pourquoi le réseau électrique doit rester en équilibre à chaque instant",
+    "summary": "Sur le réseau d'Europe continentale, le courant alternatif oscille à 50 hertz. Cette fréquence baisse dès que la consommation dépasse la production, et monte dans le cas inverse. Les gestionnaires de réseau la maintiennent grâce à trois réserves qui s'enchaînent en quelques secondes puis en quelques minutes, selon le régulateur allemand de l'énergie et le réseau européen des gestionnaires de transport, l'ENTSO-E.",
+    "topic": "energie",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La fréquence du réseau d'Europe continentale est de 50 Hz ; elle augmente en cas d'excédent de production et baisse en cas de manque, ce qui en fait le thermomètre de l'équilibre.",
+      "Trois réserves prennent le relais : une réserve de maintien de la fréquence fournie en 30 secondes, une réserve automatique qui prend le relais en cinq minutes et une réserve manuelle activée après 15 minutes.",
+      "En Europe continentale, la réserve de maintien est dimensionnée pour garder la fréquence à 50 Hz plus ou moins 200 mHz en cas de déséquilibre de 3 GW, selon l'ENTSO-E."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un thermomètre de l'équilibre",
+        "text": "Dans la zone synchrone d'Europe continentale, le courant alternatif a une fréquence de 50 Hz. Selon la plateforme SMARD de la Bundesnetzagentur, le régulateur allemand, production et consommation doivent rester équilibrées pour la maintenir : si la production est insuffisante, la fréquence baisse ; si elle est excédentaire, elle monte. L'ENTSO-E, qui regroupe les gestionnaires européens de réseaux de transport, décrit le même mécanisme et cite, parmi les causes de déséquilibre, les erreurs de prévision et les pertes soudaines de production ou de consommation."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'inertie, premier amortisseur",
+        "text": "Juste après un incident, la vitesse à laquelle la fréquence varie dépend de l'inertie du système, c'est-à-dire de la masse des machines tournantes synchronisées au réseau. L'ENTSO-E observe que cette opposition aux variations de fréquence tend à diminuer à mesure que la part des énergies renouvelables augmente."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois réserves qui s'enchaînent",
+        "text": "Pour corriger l'écart, les gestionnaires de réseau mobilisent trois types de réserves. Selon SMARD, la réserve de maintien de la fréquence (FCR) réagit à partir d'un écart de 0,02 Hz et est fournie en 30 secondes. La réserve automatique de restauration de la fréquence (aFRR) la remplace dans les cinq minutes et ramène la fréquence à sa valeur nominale. La réserve manuelle (mFRR) est activée après 15 minutes. En Europe continentale, la réserve de maintien est dimensionnée, selon l'ENTSO-E, pour garder la fréquence en régime établi à 50 Hz plus ou moins 200 mHz face à un déséquilibre de 3 GW."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les derniers recours",
+        "text": "Si la fréquence chute fortement malgré les réserves, des protections entrent en jeu. Selon SMARD, 47,5 Hz est le seuil critique en dessous duquel une panne surviendrait. L'ENTSO-E recommande que la coupure sélective de consommations non essentielles intervienne avant le délestage automatique déclenché par la fréquence."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la question revient",
+        "text": "Avec la hausse de la part des renouvelables, l'effet amortisseur de l'inertie tend à diminuer, selon l'ENTSO-E, qui juge le temps de réponse crucial pour toutes les ressources de réglage de la fréquence. Les variations de fréquence deviennent alors plus rapides à contenir, ce qui renforce le rôle des réserves."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundesnetzagentur (SMARD), fréquence du réseau et réserves d'équilibrage",
+        "url": "https://www.smard.de/page/en/wiki-article/5884/211056"
+      },
+      {
+        "label": "ENTSO-E, document d'orientation sur la réponse de la demande et le contrôle de la fréquence",
+        "url": "https://eepublicdownloads.entsoe.eu/clean-documents/Network%20codes%20documents/NC%20RfG/210601_IGD_Demand_Response_System_Frequency_Control.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est la fréquence nominale du réseau électrique d'Europe continentale ?",
+        "answer": "50 hertz."
+      },
+      {
+        "question": "Que se passe-t-il pour la fréquence quand la consommation d'électricité dépasse la production ?",
+        "answer": "La fréquence baisse ; elle monte à l'inverse quand la production est excédentaire."
+      },
+      {
+        "question": "En combien de temps la réserve de maintien de la fréquence (FCR) est-elle fournie ?",
+        "answer": "En 30 secondes, dès un écart de fréquence de 0,02 Hz."
+      },
+      {
+        "question": "Quel déséquilibre de référence sert à dimensionner la réserve de maintien en Europe continentale ?",
+        "answer": "Un déséquilibre de 3 GW, avec l'objectif de garder la fréquence à 50 Hz plus ou moins 200 mHz."
+      }
+    ]
+  },
+  {
+    "slug": "biodiversite-les-cinq-pressions-directes-qui-font-reculer-le-vivant",
+    "title": "Biodiversité : les cinq pressions directes qui font reculer le vivant",
+    "summary": "En 2019, l'évaluation mondiale de l'IPBES, le groupe d'experts intergouvernemental sur la biodiversité, a classé cinq causes directes du déclin de la nature. Le changement d'usage des terres et des mers arrive en tête, devant l'exploitation directe des organismes, le changement climatique, la pollution et les espèces exotiques envahissantes. Ce classement porte sur l'impact relatif mondial observé jusque-là.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'évaluation mondiale de l'IPBES, publiée le 6 mai 2019, a été rédigée par 145 experts de 50 pays, aidés de 310 auteurs contributeurs, à partir d'environ 15 000 sources scientifiques et gouvernementales.",
+      "Les cinq pressions directes, par ordre d'impact mondial : changement d'usage des terres et des mers, exploitation directe des organismes, changement climatique, pollution, espèces exotiques envahissantes.",
+      "Le rapport estime que jusqu'à un million d'espèces sont menacées d'extinction, sur environ 8 millions d'espèces animales et végétales."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport intergouvernemental de référence",
+        "text": "L'IPBES est la plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques ; elle compte plus de 130 gouvernements membres. Son évaluation mondiale, dont le résumé a été approuvé lors de sa septième session plénière à Paris, du 29 avril au 4 mai 2019, a été publiée le 6 mai 2019. Elle a mobilisé 145 experts de 50 pays et 310 auteurs contributeurs pendant trois ans, et passé en revue environ 15 000 sources scientifiques et gouvernementales. Elle examine cinq décennies de changements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq pressions classées",
+        "text": "Les auteurs ont classé les cinq causes directes de changement qui ont eu jusqu'ici le plus fort impact relatif à l'échelle mondiale, par ordre décroissant : les changements d'usage des terres et des mers, l'exploitation directe des organismes, le changement climatique, la pollution et les espèces exotiques envahissantes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure le rapport",
+        "text": "Selon l'IPBES, environ 75 % du milieu terrestre et 66 % du milieu marin ont été altérés par les activités humaines. Plus de 85 % des zones humides présentes en 1700 avaient disparu en 2000. L'abondance moyenne des espèces locales dans la plupart des grands habitats terrestres a baissé d'au moins 20 %, surtout depuis 1900. Plus de 40 % des espèces d'amphibiens et près de 33 % des coraux constructeurs de récifs sont menacés, et au moins 680 espèces de vertébrés ont disparu depuis le XVIe siècle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un classement qui peut évoluer",
+        "text": "Le classement décrit les impacts passés, pas l'avenir. Le rapport souligne que le changement climatique, troisième aujourd'hui, devrait voir ses effets s'accroître et, dans certains cas, dépasser ceux du changement d'usage des terres et des mers. Il rappelle que, depuis 1980, les émissions de gaz à effet de serre ont doublé, faisant monter la température moyenne mondiale d'au moins 0,7 °C."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les limites des chiffres",
+        "text": "Le chiffre d'un million d'espèces menacées est un ordre de grandeur, formulé comme « jusqu'à » un million, rapporté à un total estimé d'environ 8 millions d'espèces animales et végétales. Pour les insectes, le rapport ne donne qu'une estimation provisoire d'environ 10 % d'espèces menacées. Le Programme des Nations unies pour l'environnement présente ces cinq pressions dans un autre ordre dans ses supports grand public ; l'ordre de référence reste celui de l'évaluation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMM, présentation du rapport mondial de l'IPBES (2019)",
+        "url": "https://wmo.int/node/11717"
+      },
+      {
+        "label": "ONU, communiqué sur l'évaluation mondiale de l'IPBES (mai 2019)",
+        "url": "https://www.un.org/sustainabledevelopment/blog/2019/05/nature-decline-unprecedented-report/"
+      },
+      {
+        "label": "PNUE, les cinq causes de la crise de la nature",
+        "url": "https://www.unep.org/index%2Ephp/en/news-and-stories/story/five-drivers-nature-crisis"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est, selon l'IPBES en 2019, la première pression directe sur la biodiversité mondiale ?",
+        "answer": "Les changements d'usage des terres et des mers, devant l'exploitation directe des organismes."
+      },
+      {
+        "question": "Quelles sont les cinq pressions directes sur la biodiversité classées par l'IPBES ?",
+        "answer": "Changement d'usage des terres et des mers, exploitation directe des organismes, changement climatique, pollution et espèces exotiques envahissantes."
+      },
+      {
+        "question": "Combien d'espèces l'IPBES estime-t-elle menacées d'extinction en 2019 ?",
+        "answer": "Jusqu'à un million, sur un total estimé d'environ 8 millions d'espèces animales et végétales."
+      },
+      {
+        "question": "Quelle part des zones humides de 1700 avait disparu en 2000, selon l'IPBES ?",
+        "answer": "Plus de 85 % des zones humides présentes en 1700 avaient disparu en 2000."
+      },
+      {
+        "question": "Pourquoi le rang du changement climatique pourrait-il évoluer dans le classement de l'IPBES ?",
+        "answer": "Parce que ses effets devraient s'accroître et, dans certains cas, dépasser ceux du changement d'usage des terres et des mers."
+      }
+    ]
+  },
+  {
+    "slug": "devoir-de-vigilance-ce-que-la-loi-de-2017-impose-aux-grandes-entreprises",
+    "title": "Devoir de vigilance : ce que la loi de 2017 impose aux grandes entreprises françaises",
+    "summary": "Depuis la loi du 27 mars 2017, les plus grandes sociétés françaises doivent établir, publier et appliquer un plan de vigilance couvrant les risques d'atteintes graves aux droits humains, à la santé, à la sécurité et à l'environnement, chez elles, dans leurs filiales et chez leurs sous-traitants et fournisseurs. Le Conseil constitutionnel a censuré l'amende prévue ; restent l'injonction du juge et la responsabilité civile.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La loi n° 2017-399 du 27 mars 2017 vise les sociétés employant, avec leurs filiales, au moins 5 000 salariés en France ou 10 000 salariés dans le monde.",
+      "Le plan de vigilance comprend cinq mesures : cartographie des risques, évaluation des filiales et fournisseurs, actions d'atténuation, mécanisme d'alerte et dispositif de suivi.",
+      "Une société défaillante peut être mise en demeure, puis contrainte par le juge sous astreinte ; elle peut aussi devoir réparer le préjudice que le plan aurait permis d'éviter."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une loi pour les chaînes d'approvisionnement",
+        "text": "La loi n° 2017-399 relative au devoir de vigilance des sociétés mères et des entreprises donneuses d'ordre a été promulguée le 27 mars 2017 et publiée au Journal officiel le 28 mars. Elle s'applique aux sociétés qui, à la clôture de deux exercices consécutifs, emploient au moins 5 000 salariés avec leurs filiales ayant leur siège en France, ou au moins 10 000 salariés avec leurs filiales en France et à l'étranger. Le principe : une grande entreprise répond des risques graves liés non seulement à ses propres activités, mais aussi à celles de ses filiales, sous-traitants et fournisseurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plan de vigilance",
+        "text": "La société doit établir un plan de vigilance, le mettre en œuvre de manière effective et le rendre public. Il vise les atteintes graves envers les droits humains et les libertés fondamentales, la santé et la sécurité des personnes ainsi que l'environnement. Il comporte cinq mesures : une cartographie des risques ; des procédures d'évaluation régulière des filiales, sous-traitants et fournisseurs ; des actions adaptées pour atténuer les risques ou prévenir les atteintes graves ; un mécanisme d'alerte et de recueil des signalements, élaboré en concertation avec les syndicats représentatifs ; un dispositif de suivi des mesures et d'évaluation de leur efficacité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sanctions : l'amende censurée, le juge maintenu",
+        "text": "Le texte voté prévoyait une amende civile. Dans sa décision 2017-750 DC du 23 mars 2017, le Conseil constitutionnel l'a censurée, jugeant que les manquements punis d'une amende devaient être définis de façon suffisamment claire et précise. Restent deux leviers. Toute personne intéressée peut mettre la société en demeure ; si celle-ci ne s'exécute pas dans les trois mois, le juge peut lui enjoindre de respecter ses obligations, au besoin sous astreinte. Et un manquement peut engager sa responsabilité civile : elle peut être condamnée à réparer le préjudice que le respect de ces obligations aurait permis d'éviter, et le juge peut ordonner la publication de sa décision."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une obligation de moyens",
+        "text": "La loi ne garantit pas l'absence de toute atteinte dans la chaîne d'approvisionnement : elle oblige l'entreprise à identifier les risques, à agir pour les prévenir et à rendre compte de ce qu'elle fait. Pour engager sa responsabilité, il faut relier un dommage à un manquement à ces obligations. Le seuil élevé de salariés limite le dispositif aux plus grands groupes ; les PME n'y sont soumises qu'indirectement, lorsqu'elles sont fournisseurs ou sous-traitantes d'une entreprise concernée et doivent répondre à ses procédures d'évaluation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Direction générale du Trésor, la loi sur le devoir de vigilance (2017)",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2017/05/09/devoir-de-vigilance-des-societes-meres-et-des-entreprises-donneuses-d-ordre"
+      },
+      {
+        "label": "ONUDC, le devoir de vigilance en France",
+        "url": "https://businessintegrity.unodc.org/bip/fr/template/encadre-3-2--le-devoir-de-vigilance-en-france.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles entreprises la loi française de 2017 sur le devoir de vigilance concerne-t-elle ?",
+        "answer": "Les sociétés employant, avec leurs filiales, au moins 5 000 salariés en France ou au moins 10 000 salariés dans le monde."
+      },
+      {
+        "question": "Quelles sont les cinq mesures d'un plan de vigilance ?",
+        "answer": "Cartographie des risques, évaluation des filiales et fournisseurs, actions d'atténuation, mécanisme d'alerte et dispositif de suivi des mesures."
+      },
+      {
+        "question": "Quels risques le plan de vigilance doit-il couvrir ?",
+        "answer": "Les atteintes graves aux droits humains et libertés fondamentales, à la santé et à la sécurité des personnes, et à l'environnement."
+      },
+      {
+        "question": "Pourquoi la loi sur le devoir de vigilance ne prévoit-elle plus d'amende civile ?",
+        "answer": "Le Conseil constitutionnel l'a censurée en mars 2017, jugeant les manquements sanctionnés pas assez clairement et précisément définis."
+      },
+      {
+        "question": "Que peut faire un juge si une entreprise ignore une mise en demeure sur son plan de vigilance ?",
+        "answer": "Après trois mois, lui enjoindre de respecter ses obligations, au besoin sous astreinte."
+      }
+    ]
+  },
+  {
     "slug": "fleuves-partages-d-afrique-l-ue-double-son-soutien-a-907-millions-d-euros",
     "title": "Fleuves partagés d'Afrique : l'UE double son soutien, à 907 millions d'euros",
     "summary": "Le 9 décembre 2026, à Abou Dhabi, en marge de la conférence des Nations unies sur l'eau, la commissaire européenne Jessika Roswall a présenté le deuxième rapport d'étape de l'initiative Team Europe sur la gestion des eaux transfrontalières en Afrique. Son portefeuille est passé de 427 millions d'euros en 2023 à 907 millions cette année, et l'Espagne, l'Italie et les Pays-Bas la rejoignent. Chiffres tels qu'annoncés par la Commission, sans évaluation indépendante.",

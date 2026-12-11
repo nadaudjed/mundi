@@ -1,5 +1,924 @@
 [
   {
+    "slug": "titrisation-comment-des-credits-deviennent-des-titres-vendus-aux-investisseurs",
+    "title": "Titrisation : comment des crédits deviennent des titres vendus aux investisseurs",
+    "summary": "La titrisation regroupe des prêts ou d'autres créances pour les transformer en titres achetés par des investisseurs, qui reçoivent les remboursements des emprunteurs. Utile pour refinancer les banques et partager le risque, elle a été mise en cause dans la crise des subprimes de 2007. L'Union européenne l'encadre depuis 2019 et a proposé de simplifier ses règles en juin 2025.",
+    "topic": "finance",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une banque ou une autre entreprise, l'initiateur, regroupe des prêts et les vend à une entité créée exprès, qui finance cet achat en émettant des titres vendus aux investisseurs.",
+      "Les titres sont découpés en tranches de risque différent : la tranche junior, la plus petite, absorbe les premières pertes et rapporte le plus ; la tranche senior est censée subir peu de pertes.",
+      "Selon le FMI, la titrisation peut affaiblir l'incitation des prêteurs à bien sélectionner les emprunteurs ; l'UE impose depuis 2019 des règles de rétention du risque, de diligence et de transparence."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le principe : transformer des prêts en titres",
+        "text": "Selon une fiche pédagogique du FMI publiée en septembre 2008, la titrisation consiste à regrouper certains types d'actifs, comme des crédits, pour les reconditionner en titres porteurs d'intérêts ; les paiements des emprunteurs sont reversés aux acheteurs de ces titres. La Commission européenne la décrit comme le regroupement de prêts et de dettes détenus par des banques et des institutions financières en produits que des investisseurs peuvent acheter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les acteurs du montage",
+        "text": "L'initiateur est l'entreprise, souvent une banque, qui détient les prêts. Il les rassemble dans un portefeuille et les cède à une entité ad hoc, créée spécialement pour les acheter, ce qui permet de les sortir de son bilan. Cette entité finance l'achat en vendant des titres négociables aux investisseurs. Dans la plupart des cas, l'initiateur continue de gérer les prêts : il encaisse les remboursements et les reverse, moins des frais de gestion. Les titres adossés à des crédits immobiliers sont appelés titres adossés à des créances hypothécaires ; le terme général est celui de titres adossés à des actifs. Les obligations structurées dites CDO reprennent la même mécanique avec un éventail d'actifs plus large."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des tranches, du plus risqué au plus sûr",
+        "text": "Le portefeuille est découpé en tranches, qui reçoivent les paiements et supportent les pertes selon un ordre de priorité. La structure classique en compte trois : junior, mezzanine et senior. La tranche junior, généralement la plus petite, est la plus exposée au risque de crédit et offre le rendement le plus élevé ; la tranche senior est censée subir peu de pertes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Avantages et dangers",
+        "text": "Pour l'initiateur, la titrisation peut offrir un financement moins cher et alléger les fonds propres que la banque doit détenir ; elle rend négociables des actifs qui ne l'étaient pas. La Commission européenne souligne qu'elle libère du capital pour de nouveaux prêts et permet de partager le risque de crédit au-delà du système bancaire. Mais le FMI relève qu'elle peut affaiblir l'incitation des prêteurs à sélectionner et surveiller les emprunteurs. Dans la crise des subprimes, qui a commencé en 2007, les défauts ont d'abord touché les tranches les plus risquées, puis la perte de confiance s'est étendue aux détenteurs des tranches senior, provoquant une ruée vers les placements sûrs et des ventes forcées de dette titrisée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cadre européen",
+        "text": "Le règlement européen 2017/2402 sur la titrisation, adopté le 12 décembre 2017, s'applique depuis 2019. Il fixe des règles communes de diligence, de rétention du risque et de transparence, et crée une catégorie de titrisations simples, transparentes et standardisées, dites STS, qui bénéficient d'un traitement favorable dans les exigences de fonds propres des banques. Le 17 juin 2025, la Commission a proposé de simplifier ce cadre et de réduire ses coûts."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il faut retenir",
+        "text": "La titrisation ne fait pas disparaître le risque : elle le déplace et le répartit. Sa solidité dépend de la qualité des prêts d'origine et de ce que savent réellement les investisseurs sur ces prêts, d'où l'accent mis par les règles européennes sur la transparence et sur l'obligation pour l'initiateur de garder une part du risque."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FMI, Finance & Development, « Back to Basics: What Is Securitization? », septembre 2008",
+        "url": "https://www.imf.org/external/pubs/ft/fandd/2008/09/basics.htm"
+      },
+      {
+        "label": "Commission européenne, titrisation",
+        "url": "https://finance.ec.europa.eu/financial-markets/financial-markets-policy/securities-markets/securitisation_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la titrisation ?",
+        "answer": "Le regroupement de prêts ou d'autres créances pour les transformer en titres vendus à des investisseurs, qui reçoivent les remboursements des emprunteurs."
+      },
+      {
+        "question": "Quel est le rôle de l'entité ad hoc dans une titrisation ?",
+        "answer": "Créée exprès, elle achète les prêts à l'initiateur et finance cet achat en vendant des titres aux investisseurs."
+      },
+      {
+        "question": "Quelle tranche d'une titrisation absorbe en premier les pertes ?",
+        "answer": "La tranche junior, généralement la plus petite, la plus exposée au risque et la mieux rémunérée."
+      },
+      {
+        "question": "Quel risque de la titrisation le FMI met-il en avant ?",
+        "answer": "Elle peut affaiblir l'incitation des prêteurs à bien sélectionner et surveiller les emprunteurs."
+      },
+      {
+        "question": "Que signifie le label européen STS pour une titrisation ?",
+        "answer": "Simple, transparente et standardisée : une catégorie créée par le règlement européen 2017/2402, avec un traitement favorable en fonds propres pour les banques."
+      }
+    ]
+  },
+  {
+    "slug": "densite-de-robots-comment-on-mesure-l-automatisation-des-usines-d-un-pays",
+    "title": "Densité de robots : comment on mesure l'automatisation des usines d'un pays",
+    "summary": "Pour comparer l'automatisation entre pays, la Fédération internationale de la robotique rapporte le nombre de robots industriels en service au nombre de salariés. Selon ses chiffres pour 2024, la Corée du Sud est en tête avec 1 220 robots pour 10 000 salariés, loin devant la moyenne mondiale de 132. Eurostat mesure autre chose : la part des entreprises qui utilisent des robots.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La densité de robots est le nombre de robots industriels en service rapporté au nombre de salariés ; elle s'exprime en robots pour 10 000 salariés.",
+      "En 2024, selon la Fédération internationale de la robotique, la Corée du Sud comptait 1 220 robots pour 10 000 salariés, Singapour 818, l'Allemagne 449 et le Japon 446, contre une moyenne mondiale de 132.",
+      "Eurostat suit un autre indicateur : en 2018, 7 % des entreprises européennes d'au moins dix salariés utilisaient des robots industriels ou de service, et 25 % des grandes entreprises."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un ratio pour comparer des pays de taille différente",
+        "text": "Compter les robots installés dans un pays ne dit pas grand-chose de son degré d'automatisation : un grand pays industriel en aura mécaniquement plus. La Fédération internationale de la robotique, qui publie chaque année le rapport World Robotics, utilise donc la densité de robots, définie comme le nombre de robots industriels en service rapporté au nombre de salariés. Le résultat s'exprime en robots pour 10 000 salariés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres de 2024",
+        "text": "Selon la fédération, la Corée du Sud a la densité la plus élevée du monde, avec 1 220 robots pour 10 000 salariés. Singapour suit avec 818, puis l'Allemagne avec 449 et le Japon avec 446. Les États-Unis sont huitièmes avec 307, l'Union européenne à vingt-sept atteint 231 et la Chine 166. La moyenne mondiale est de 132 robots pour 10 000 salariés. Huit pays d'Europe de l'Ouest, dont la France, figurent parmi les vingt premiers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un autre angle : la part des entreprises équipées",
+        "text": "L'office statistique européen, Eurostat, interroge les entreprises sur leur usage de robots. En 2018, 7 % des entreprises de l'Union d'au moins dix salariés utilisaient des robots industriels ou de service : 25 % des grandes entreprises, 12 % des moyennes et 5 % des petites. Dans l'industrie manufacturière, 16 % des entreprises utilisaient des robots industriels. Eurostat distingue les robots industriels, employés dans des environnements très structurés et protégés, des robots de service, dotés d'une certaine autonomie et capables de travailler au contact de personnes ou d'objets."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'indicateur ne dit pas",
+        "text": "La densité de robots mesure un équipement, pas une productivité ni une qualité d'emploi. Elle dépend aussi de la composition de l'industrie de chaque pays, car tous les secteurs ne se prêtent pas autant à la robotisation. Les deux mesures, densité et part des entreprises équipées, ne se comparent pas directement : l'une compte des machines, l'autre des entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fédération internationale de la robotique (IFR), Robot density surges in Europe, Asia and Americas",
+        "url": "https://ifr.org/news/robot-density-surges-in-europe-asia-and-americas/"
+      },
+      {
+        "label": "Eurostat, 25% of large enterprises in the EU use robots",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20190121-1"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "pays-les-plus-robotises",
+        "kind": "comparaison",
+        "headline": "Robots pour 10 000 salariés : 1 220 en Corée du Sud, 132 en moyenne dans le monde",
+        "source": {
+          "label": "Fédération internationale de la robotique (IFR)",
+          "url": "https://ifr.org/news/robot-density-surges-in-europe-asia-and-americas/"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "industrial robot arm welding",
+        "items": [
+          {
+            "value": 1220,
+            "unit": "robots",
+            "label": "Corée du Sud",
+            "scope": "Robots industriels en service",
+            "period": "2024",
+            "denominator": "10 000 salariés"
+          },
+          {
+            "value": 449,
+            "unit": "robots",
+            "label": "Allemagne",
+            "scope": "Robots industriels en service",
+            "period": "2024",
+            "denominator": "10 000 salariés"
+          },
+          {
+            "value": 307,
+            "unit": "robots",
+            "label": "États-Unis",
+            "scope": "Robots industriels en service",
+            "period": "2024",
+            "denominator": "10 000 salariés"
+          },
+          {
+            "value": 132,
+            "unit": "robots",
+            "label": "Moyenne mondiale",
+            "scope": "Robots industriels en service",
+            "period": "2024",
+            "denominator": "10 000 salariés"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "entreprises-equipees-ue",
+        "kind": "comparaison",
+        "headline": "Dans l'UE, l'usage des robots dépend surtout de la taille de l'entreprise",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20190121-1"
+        },
+        "asOf": "2018-12-31",
+        "note": "Robots industriels ou de service.",
+        "imageQuery": "warehouse autonomous mobile robot",
+        "items": [
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Grandes entreprises",
+            "scope": "UE, entreprises utilisant des robots",
+            "period": "2018",
+            "denominator": "entreprises de 250 personnes ou plus"
+          },
+          {
+            "value": 12,
+            "unit": "%",
+            "label": "Moyennes entreprises",
+            "scope": "UE, entreprises utilisant des robots",
+            "period": "2018",
+            "denominator": "entreprises de 50 à 249 personnes"
+          },
+          {
+            "value": 5,
+            "unit": "%",
+            "label": "Petites entreprises",
+            "scope": "UE, entreprises utilisant des robots",
+            "period": "2018",
+            "denominator": "entreprises de 10 à 49 personnes"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment calcule-t-on la densité de robots d'un pays ?",
+        "answer": "En rapportant le nombre de robots industriels en service au nombre de salariés ; on l'exprime en robots pour 10 000 salariés."
+      },
+      {
+        "question": "Quel pays avait la densité de robots la plus élevée en 2024 selon la Fédération internationale de la robotique ?",
+        "answer": "La Corée du Sud, avec 1 220 robots pour 10 000 salariés."
+      },
+      {
+        "question": "Quelle était la moyenne mondiale de la densité de robots en 2024 ?",
+        "answer": "132 robots pour 10 000 salariés, selon la Fédération internationale de la robotique."
+      },
+      {
+        "question": "Quelle part des entreprises européennes utilisait des robots en 2018 selon Eurostat ?",
+        "answer": "7 % des entreprises d'au moins dix salariés, et 25 % des grandes entreprises."
+      }
+    ]
+  },
+  {
+    "slug": "platinoides-six-metaux-rares-deux-grands-producteurs-et-des-pots-catalytiques",
+    "title": "Platinoïdes : six métaux rares, deux grands producteurs et des pots catalytiques",
+    "summary": "Platine, palladium, rhodium, ruthénium, iridium et osmium forment la famille des platinoïdes. Leur premier usage aux États-Unis est le pot catalytique, qui réduit la pollution des voitures. Selon l'institut géologique américain, l'Afrique du Sud a produit environ 120 000 kg de platine en 2025 et la Russie 84 000 kg de palladium, des estimations. L'UE les classe parmi ses matières premières critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les platinoïdes sont six métaux : palladium, platine, iridium, osmium, rhodium et ruthénium ; leur premier usage aux États-Unis est le pot catalytique des voitures.",
+      "Selon les estimations de l'institut géologique américain pour 2025, l'Afrique du Sud a extrait 120 000 kg des 170 000 kg de platine produits dans le monde, et la Russie 84 000 kg des 190 000 kg de palladium.",
+      "L'Union européenne fait figurer les platinoïdes sur sa liste de matières premières critiques de 2023 ; selon la Commission, l'Afrique du Sud fournit 71 % de ses besoins en platine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une famille de six métaux",
+        "text": "L'institut géologique des États-Unis (USGS) regroupe sous le nom de platinoïdes six métaux : le palladium, le platine, l'iridium, l'osmium, le rhodium et le ruthénium. Leur premier usage aux États-Unis est le pot catalytique, qui réduit les émissions nocives des automobiles. Ils servent aussi de catalyseurs dans la chimie et le pétrole, et entrent dans des dispositifs dentaires et médicaux, l'électronique, la fabrication du verre, la bijouterie, les équipements de laboratoire et l'investissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une production très concentrée",
+        "text": "Selon les estimations de l'USGS pour 2025, la production minière mondiale a atteint environ 170 000 kg de platine et 190 000 kg de palladium. L'Afrique du Sud a fourni 120 000 kg de platine et 70 000 kg de palladium ; la Russie 20 000 kg de platine et 84 000 kg de palladium ; le Zimbabwe 18 000 kg de platine et 15 000 kg de palladium. Les réserves mondiales dépassent 76 millions de kilogrammes, dont 63 millions en Afrique du Sud, et les plus grandes ressources se trouvent dans le complexe du Bushveld, dans ce pays."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une offre fragile",
+        "text": "L'USGS relève qu'en 2025 la production sud-africaine a reculé d'environ 9 %, en raison de la baisse du prix du palladium, du coût de l'exploitation en profondeur et de perturbations de l'approvisionnement en électricité. La production russe estimée a reculé de 6 %. Les prix moyens ont fortement varié entre 2024 et 2025 : plus 25 % pour le platine, plus 11 % pour le palladium, plus 24 % pour le rhodium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Remplacer un platinoïde par un autre",
+        "text": "Selon l'USGS, le palladium a remplacé le platine dans la plupart des pots catalytiques des moteurs à essence, car il a longtemps coûté moins cher. Environ 25 % du palladium peut couramment se substituer au platine dans les pots des moteurs diesel, et jusqu'à 50 % dans certaines applications. Pour certains usages industriels, un platinoïde peut en remplacer un autre, avec une perte d'efficacité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un enjeu européen",
+        "text": "La Commission européenne fait figurer les platinoïdes sur la liste des matières premières critiques publiée en 2023, et indique que l'Afrique du Sud fournit 71 % des besoins de l'Union en platine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est critique",
+        "text": "Deux pays fournissent l'essentiel du platine et du palladium extraits dans le monde. Une difficulté dans l'un d'eux, qu'il s'agisse d'électricité, de coûts ou de conflit, pèse donc directement sur l'offre mondiale. Les possibilités de substitution existent, mais surtout entre platinoïdes eux-mêmes, ce qui limite la marge de manœuvre des industriels."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026, platinum-group metals",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+      },
+      {
+        "label": "Commission européenne, matières premières critiques",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en?prefLang=de"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "platine-par-pays",
+        "kind": "comparaison",
+        "headline": "Platine : l'Afrique du Sud extrait l'essentiel de la production mondiale",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "platinum mine headframe",
+        "items": [
+          {
+            "value": 120000,
+            "unit": "kg",
+            "label": "Afrique du Sud",
+            "scope": "Production minière de platine",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 20000,
+            "unit": "kg",
+            "label": "Russie",
+            "scope": "Production minière de platine",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 18000,
+            "unit": "kg",
+            "label": "Zimbabwe",
+            "scope": "Production minière de platine",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 170000,
+            "unit": "kg",
+            "label": "Monde",
+            "scope": "Production minière de platine",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "palladium-par-pays",
+        "kind": "comparaison",
+        "headline": "Palladium : la Russie devance l'Afrique du Sud",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "car catalytic converter",
+        "items": [
+          {
+            "value": 84000,
+            "unit": "kg",
+            "label": "Russie",
+            "scope": "Production minière de palladium",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 70000,
+            "unit": "kg",
+            "label": "Afrique du Sud",
+            "scope": "Production minière de palladium",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 190000,
+            "unit": "kg",
+            "label": "Monde",
+            "scope": "Production minière de palladium",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels sont les six métaux de la famille des platinoïdes ?",
+        "answer": "Le palladium, le platine, l'iridium, l'osmium, le rhodium et le ruthénium."
+      },
+      {
+        "question": "Quel est le premier usage des platinoïdes aux États-Unis ?",
+        "answer": "Le pot catalytique, qui réduit les émissions nocives des automobiles."
+      },
+      {
+        "question": "Quel pays a extrait le plus de platine en 2025 selon l'USGS ?",
+        "answer": "L'Afrique du Sud, avec environ 120 000 kg sur 170 000 kg dans le monde, selon des estimations."
+      },
+      {
+        "question": "Quel métal a remplacé le platine dans la plupart des pots catalytiques des moteurs à essence ?",
+        "answer": "Le palladium, parce qu'il a longtemps coûté moins cher."
+      }
+    ]
+  },
+  {
+    "slug": "raffinage-comment-un-baril-de-petrole-brut-devient-essence-gazole-et-kerosene",
+    "title": "Raffinage : comment un baril de pétrole brut devient essence, gazole et kérosène",
+    "summary": "Le pétrole brut ne sert presque à rien tel quel : la raffinerie le sépare par distillation, puis le transforme et le purifie. Dans les raffineries américaines en 2023, un baril de 42 gallons a donné en moyenne 19,57 gallons d'essence, 12,47 de distillats comme le gazole et 4,41 de kérosène, selon des données provisoires de l'Agence américaine d'information sur l'énergie.",
+    "topic": "energie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La première étape est la distillation : le brut est chauffé à environ 400 °C et séparé en coupes légères, moyennes et lourdes selon leur température d'ébullition.",
+      "Les coupes lourdes sont ensuite converties en produits plus légers, notamment par craquage catalytique vers 500 °C, puis les carburants sont désulfurés par hydrotraitement.",
+      "Aux États-Unis en 2023, un baril de 42 gallons a produit 44,65 gallons de produits : le volume augmente au raffinage, avec un gain moyen d'environ 6,3 %, selon l'EIA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Séparer : la distillation",
+        "text": "Selon la fiche pédagogique de Connaissance des Énergies, le raffinage commence par la distillation atmosphérique : le brut, chauffé à environ 400 °C, est séparé en coupes légères, moyennes et lourdes. Les résidus de cette première étape passent ensuite dans une colonne de distillation sous vide, dépressurisée. L'Agence américaine d'information sur l'énergie (EIA) précise qu'un brut léger permet d'obtenir des produits à forte valeur, comme l'essence, par simple distillation, alors que les bruts lourds exigent des traitements supplémentaires plus coûteux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Transformer et purifier",
+        "text": "Les coupes lourdes sont converties en produits plus recherchés. Le craquage catalytique, mené vers 500 °C avec un catalyseur, sert notamment à produire des supercarburants ; la viscoréduction, entre 450 et 500 °C, traite les fractions les plus lourdes. L'hydrodésulfuration et l'hydrotraitement réduisent la teneur en soufre, en particulier des gazoles et des kérosènes, tandis que l'isomérisation, l'alkylation et le reformage catalytique améliorent les essences."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que donne un baril",
+        "text": "Un baril contient 42 gallons. Selon les données provisoires de l'EIA pour les raffineries américaines en 2023, ce baril a donné en moyenne 19,57 gallons d'essence, 12,47 gallons de distillats, vendus surtout comme gazole, 4,41 gallons de kérosène pour l'aviation, 2,06 gallons de coke de pétrole et 0,84 gallon de bitume, parmi une quinzaine de produits. Au total, la sortie atteint 44,65 gallons : le volume des produits dépasse celui du brut traité, un gain d'environ 6,3 % en 2023. Ces rendements varient selon les mois, les années et les bruts traités."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est important",
+        "text": "Le raffinage explique pourquoi le prix à la pompe ne suit pas exactement celui du brut : chaque raffinerie produit un panier de produits fixé en partie par ses équipements et la qualité du pétrole qu'elle reçoit. Une installation qui ne sait pas convertir les coupes lourdes produit moins d'essence et de gazole par baril. En France, Connaissance des Énergies recense sept raffineries en activité."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA, Refining crude oil: inputs and outputs",
+        "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-inputs-and-outputs.php"
+      },
+      {
+        "label": "EIA, Oil and petroleum products explained: refining",
+        "url": "https://www.eia.gov/energyexplained/index.php?page=oil_refining"
+      },
+      {
+        "label": "Connaissance des Énergies, fiche pédagogique « Raffinage pétrolier »",
+        "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/raffinage-petrolier"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "produits-d-un-baril",
+        "kind": "comparaison",
+        "headline": "Dans un baril de 42 gallons raffiné aux États-Unis, l'essence domine, devant le gazole et le kérosène",
+        "source": {
+          "label": "EIA, Refining crude oil: inputs and outputs",
+          "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-inputs-and-outputs.php"
+        },
+        "asOf": "2023-12-31",
+        "note": "Pour un baril de brut de 42 gallons ; données provisoires.",
+        "imageQuery": "gasoline pump nozzle",
+        "items": [
+          {
+            "value": 19.57,
+            "unit": "gallons",
+            "label": "Essence",
+            "scope": "Raffineries américaines",
+            "period": "2023",
+            "decimals": 2
+          },
+          {
+            "value": 12.47,
+            "unit": "gallons",
+            "label": "Distillats, dont gazole",
+            "scope": "Raffineries américaines",
+            "period": "2023",
+            "decimals": 2
+          },
+          {
+            "value": 4.41,
+            "unit": "gallons",
+            "label": "Kérosène pour l'aviation",
+            "scope": "Raffineries américaines",
+            "period": "2023",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "gain-de-raffinage",
+        "kind": "stat",
+        "headline": "Le volume augmente au raffinage : un baril de brut donne plus d'un baril de produits",
+        "source": {
+          "label": "EIA, Refining crude oil: inputs and outputs",
+          "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-inputs-and-outputs.php"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "oil barrels stacked",
+        "measure": {
+          "value": 6.3,
+          "unit": "%",
+          "label": "Gain de traitement moyen",
+          "scope": "Raffineries américaines",
+          "period": "2023",
+          "denominator": "volume de pétrole brut traité",
+          "decimals": 1
+        },
+        "context": "Un baril de 42 gallons a donné 44,65 gallons de produits."
+      },
+      {
+        "id": "etapes-du-raffinage",
+        "kind": "explication",
+        "headline": "Séparer, convertir, purifier : les trois grandes familles d'opérations d'une raffinerie",
+        "source": {
+          "label": "Connaissance des Énergies, fiche pédagogique « Raffinage pétrolier »",
+          "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/raffinage-petrolier"
+        },
+        "asOf": "2026-07-08",
+        "imageQuery": "refinery distillation column",
+        "steps": [
+          {
+            "label": "Distillation",
+            "text": "Le brut est chauffé à environ 400 °C et séparé en coupes légères, moyennes et lourdes ; les résidus passent sous vide.",
+            "nature": "fait"
+          },
+          {
+            "label": "Conversion",
+            "text": "Le craquage catalytique, vers 500 °C, transforme des coupes lourdes en produits plus légers.",
+            "nature": "fait"
+          },
+          {
+            "label": "Traitement",
+            "text": "L'hydrodésulfuration réduit le soufre des gazoles et des kérosènes.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la première étape du raffinage du pétrole brut ?",
+        "answer": "La distillation atmosphérique : le brut, chauffé à environ 400 °C, est séparé en coupes légères, moyennes et lourdes."
+      },
+      {
+        "question": "À quoi sert le craquage catalytique dans une raffinerie ?",
+        "answer": "À convertir des coupes lourdes en produits plus recherchés, notamment des supercarburants, vers 500 °C avec un catalyseur."
+      },
+      {
+        "question": "Pourquoi une raffinerie désulfure-t-elle ses carburants ?",
+        "answer": "Pour réduire leur teneur en soufre, en particulier celle des gazoles et des kérosènes, par hydrodésulfuration et hydrotraitement."
+      },
+      {
+        "question": "Combien d'essence a donné en moyenne un baril de brut dans les raffineries américaines en 2023 ?",
+        "answer": "19,57 gallons d'essence pour un baril de 42 gallons, selon les données provisoires de l'EIA."
+      }
+    ]
+  },
+  {
+    "slug": "sauvegarde-redressement-liquidation-les-trois-issues-d-une-entreprise-en",
+    "title": "Sauvegarde, redressement, liquidation : les trois issues d'une entreprise en difficulté",
+    "summary": "En France, une société en difficulté peut être placée sous la protection du tribunal selon trois procédures collectives. Ce qui les distingue d'abord, c'est la cessation des paiements : la sauvegarde intervient avant, le redressement et la liquidation après. Les règles décrites ici sont celles des fiches publiques du ministère de la Justice et de Bpifrance Création.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La procédure de sauvegarde est réservée à une société qui n'est pas en cessation des paiements ; seul son dirigeant peut la demander, et le plan qui en sort ne peut pas dépasser dix ans.",
+      "Le redressement judiciaire suppose la cessation des paiements, à déclarer dans les 45 jours ; la période d'observation peut durer jusqu'à 18 mois avant un plan, une cession ou une liquidation.",
+      "La liquidation judiciaire est prononcée quand le redressement est manifestement impossible : l'activité cesse, un liquidateur vend les actifs et paie les créanciers dans un ordre fixé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La cessation des paiements, ligne de partage",
+        "text": "Une entreprise est en cessation des paiements quand l'argent dont elle dispose ne couvre plus ses dettes exigibles. Selon le tableau de Bpifrance Création, le mandat ad hoc et la conciliation, procédures amiables et confidentielles, ne la supposent pas ; le redressement et la liquidation judiciaires l'exigent. Les procédures judiciaires, elles, ne sont pas confidentielles."
+      },
+      {
+        "kind": "fait",
+        "heading": "La sauvegarde, avant la cessation des paiements",
+        "text": "D'après la fiche du ministère de la Justice, la sauvegarde s'adresse à une société qui rencontre des difficultés juridiques, économiques ou financières qu'elle ne peut surmonter, sans être en cessation des paiements. Seul son représentant légal peut la demander, de façon volontaire. Le jugement d'ouverture arrête le paiement des dettes antérieures et interdit les poursuites individuelles des créanciers. La période d'observation dure six mois, renouvelable une fois, soit douze mois au plus, et le plan de sauvegarde ne peut pas excéder dix ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le redressement, quand l'argent manque déjà",
+        "text": "Le redressement judiciaire concerne une société en cessation des paiements. Le dirigeant doit en demander l'ouverture dans les 45 jours ; un créancier ou le ministère public peuvent aussi la demander. La période d'observation peut aller jusqu'à 18 mois. Elle débouche sur la clôture de la procédure si la société peut payer ses créanciers, cas rare, sur un plan de redressement d'au plus dix ans, qui peut prévoir la cession ou l'arrêt de certaines activités, ou sur la liquidation."
+      },
+      {
+        "kind": "fait",
+        "heading": "La liquidation, la fin de l'activité",
+        "text": "La liquidation judiciaire est ouverte quand la société est en cessation des paiements et que son redressement est manifestement impossible. L'activité s'arrête, sauf exception de trois mois renouvelable une fois, et un liquidateur prend la main. Les contrats de travail sont rompus dans les 15 jours, ou 21 jours en cas de plan de sauvegarde de l'emploi. Le liquidateur vend les actifs et paie les créanciers dans l'ordre : salaires, frais de justice, dettes fiscales et sociales, dettes garanties par un bien immobilier, puis les autres. Le plus souvent, la procédure est close pour insuffisance d'actif et la société est dissoute."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Agir tôt élargit les options",
+        "text": "Plus le dirigeant réagit tôt, plus il garde la main : en sauvegarde, il est seul à pouvoir déclencher la procédure, alors qu'en redressement ou en liquidation, créanciers et ministère public peuvent aussi saisir le tribunal. Avant même la cessation des paiements, les procédures amiables, mandat ad hoc et conciliation, offrent en outre un cadre confidentiel pour négocier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Justice.fr, procédure de sauvegarde d'une société",
+        "url": "https://www.justice.fr/fiche/procedure-sauvegarde-societe"
+      },
+      {
+        "label": "Justice.fr, redressement judiciaire d'une société",
+        "url": "https://www.justice.fr/fiche/redressement-judiciaire-societe"
+      },
+      {
+        "label": "Justice.fr, liquidation judiciaire d'une société",
+        "url": "https://www.justice.fr/fiche/liquidation-judiciaire-societe"
+      },
+      {
+        "label": "Bpifrance Création, panorama des procédures de traitement des difficultés",
+        "url": "https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/prevention-difficultes/panorama-procedures-traitement"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle situation distingue la sauvegarde du redressement judiciaire ?",
+        "answer": "La cessation des paiements : la sauvegarde s'ouvre avant, quand la société n'y est pas encore ; le redressement suppose qu'elle y soit."
+      },
+      {
+        "question": "Qui peut demander l'ouverture d'une procédure de sauvegarde ?",
+        "answer": "Seul le représentant légal de la société, de façon volontaire."
+      },
+      {
+        "question": "Dans quel délai un dirigeant doit-il déclarer la cessation des paiements ?",
+        "answer": "Dans les 45 jours, en demandant l'ouverture d'un redressement ou d'une liquidation judiciaire."
+      },
+      {
+        "question": "Quelle est la durée maximale d'un plan de sauvegarde ou de redressement ?",
+        "answer": "Dix ans."
+      },
+      {
+        "question": "Comment se termine le plus souvent une liquidation judiciaire ?",
+        "answer": "Par une clôture pour insuffisance d'actif : la société est dissoute."
+      }
+    ]
+  },
+  {
+    "slug": "couche-d-ozone-comment-le-protocole-de-montreal-a-enclenche-sa-reconstitution",
+    "title": "Couche d'ozone : comment le protocole de Montréal a enclenché sa reconstitution",
+    "summary": "Signé en 1987 et en vigueur depuis 1989, le protocole de Montréal a organisé l'abandon des substances qui détruisent l'ozone stratosphérique. En janvier 2023, le groupe d'évaluation scientifique du protocole a estimé que près de 99 % des substances interdites avaient été éliminées et que la couche d'ozone retrouverait ses valeurs de 1980 d'ici 2040 à 2066 selon les régions, si les politiques restent en place.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le protocole de Montréal, entré en vigueur en 1989, est le premier traité de l'histoire de l'ONU à avoir obtenu une ratification universelle, selon l'Agence américaine de protection de l'environnement.",
+      "Selon l'évaluation scientifique publiée en janvier 2023 par l'OMM et le PNUE, près de 99 % des substances appauvrissant la couche d'ozone interdites ont été éliminées.",
+      "Si les politiques actuelles sont maintenues, la couche d'ozone retrouverait ses valeurs de 1980 vers 2066 au-dessus de l'Antarctique, en 2045 dans l'Arctique et en 2040 ailleurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un traité universel",
+        "text": "Le protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone a été signé en 1987 ; le 16 septembre, anniversaire de sa signature, est devenu la Journée internationale de la protection de la couche d'ozone. Il est entré en vigueur en 1989. L'Agence américaine de protection de l'environnement (EPA) le présente comme le premier traité de l'histoire des Nations unies à avoir obtenu une ratification universelle. En décembre 2014, le Programme des Nations unies pour l'environnement (PNUE) annonçait que tous ses amendements avaient à leur tour été ratifiés par ses 197 parties, la Mauritanie ayant été la dernière à ratifier l'amendement de Pékin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un démantèlement progressif",
+        "text": "Le protocole a été renforcé par des amendements successifs, adoptés à Londres en 1990, à Copenhague en 1992 et à Montréal en 1997, puis à Pékin, un amendement en vigueur depuis 2002. Un Fonds multilatéral, créé en 1991, aide les pays en développement à s'y conformer ; il avait fourni plus de 3 milliards de dollars selon le PNUE en 2014. L'amendement de Kigali de 2016 y a ajouté la réduction progressive de certains hydrofluorocarbures (HFC)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le bilan scientifique de 2023",
+        "text": "Le 9 janvier 2023, l'Organisation météorologique mondiale (OMM) a diffusé le rapport quadriennal du groupe d'évaluation scientifique du protocole, préparé avec le PNUE, la NOAA, la NASA et la Commission européenne. Il conclut que l'élimination de près de 99 % des substances interdites a permis de préserver la couche d'ozone. Si les politiques en vigueur sont maintenues, elle retrouverait ses valeurs de 1980 vers 2066 au-dessus de l'Antarctique, en 2045 dans l'Arctique et en 2040 dans le reste du monde. Les experts estiment aussi que l'amendement de Kigali éviterait de 0,3 à 0,5 °C de réchauffement d'ici 2100."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce succès sert de modèle",
+        "text": "Le protocole est souvent cité comme exemple de coopération environnementale réussie : un diagnostic scientifique partagé, des obligations chiffrées et un financement pour les pays en développement. La reconstitution reste toutefois lente, car les substances déjà émises persistent longtemps dans l'atmosphère ; les dates annoncées dépendent du respect continu des engagements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMM, la reconstitution de la couche d'ozone est en bonne voie (9 janvier 2023)",
+        "url": "https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"
+      },
+      {
+        "label": "PNUE, ratification universelle des amendements au protocole de Montréal (décembre 2014)",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/montreal-protocol-celebrates-landmark-achievement-universal"
+      },
+      {
+        "label": "EPA, le protocole de Montréal",
+        "url": "https://epa.gov/ozone-layer-protection/international-actions-montreal-protocol-substances-deplete-ozone-layer"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "substances-eliminees",
+        "kind": "stat",
+        "headline": "Près de 99 % des substances interdites qui détruisent l'ozone ont été éliminées",
+        "source": {
+          "label": "OMM",
+          "url": "https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"
+        },
+        "asOf": "2023-01-09",
+        "imageQuery": "refrigerator coolant pipes",
+        "measure": {
+          "value": 99,
+          "unit": "%",
+          "label": "Part des substances appauvrissant la couche d'ozone interdites qui ont été éliminées (près de)",
+          "scope": "Monde",
+          "period": "Bilan publié en janvier 2023",
+          "denominator": "substances appauvrissant la couche d'ozone interdites par le protocole de Montréal"
+        }
+      },
+      {
+        "id": "retour-valeurs-1980",
+        "kind": "comparaison",
+        "headline": "Retour aux valeurs de 1980 : 2040 dans le monde, 2045 dans l'Arctique, vers 2066 en Antarctique",
+        "source": {
+          "label": "OMM",
+          "url": "https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"
+        },
+        "asOf": "2023-01-09",
+        "imageQuery": "antarctic research station",
+        "items": [
+          {
+            "value": 2040,
+            "unit": "année",
+            "label": "Reste du monde",
+            "scope": "Couche d'ozone hors régions polaires",
+            "period": "Projection, politiques actuelles maintenues"
+          },
+          {
+            "value": 2045,
+            "unit": "année",
+            "label": "Arctique",
+            "scope": "Couche d'ozone au-dessus de l'Arctique",
+            "period": "Projection, politiques actuelles maintenues"
+          },
+          {
+            "value": 2066,
+            "unit": "année",
+            "label": "Antarctique (vers)",
+            "scope": "Couche d'ozone au-dessus de l'Antarctique",
+            "period": "Projection, politiques actuelles maintenues"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand le protocole de Montréal a-t-il été signé et quand est-il entré en vigueur ?",
+        "answer": "Il a été signé en 1987 et est entré en vigueur en 1989."
+      },
+      {
+        "question": "Quelle part des substances interdites appauvrissant l'ozone a été éliminée, selon l'évaluation de 2023 ?",
+        "answer": "Près de 99 %, selon le groupe d'évaluation scientifique du protocole de Montréal."
+      },
+      {
+        "question": "Vers quand la couche d'ozone de l'Antarctique retrouverait-elle ses valeurs de 1980 ?",
+        "answer": "Vers 2066, si les politiques actuelles sont maintenues."
+      },
+      {
+        "question": "Que vise l'amendement de Kigali au protocole de Montréal ?",
+        "answer": "La réduction progressive de certains hydrofluorocarbures (HFC)."
+      }
+    ]
+  },
+  {
+    "slug": "conseil-de-l-europe-conseil-europeen-conseil-de-l-ue-trois-noms-a-ne-pas",
+    "title": "Conseil de l'Europe, Conseil européen, Conseil de l'UE : trois noms à ne pas confondre",
+    "summary": "Trois institutions européennes portent presque le même nom. Deux appartiennent à l'Union européenne : le Conseil européen, qui réunit les chefs d'État ou de gouvernement, et le Conseil de l'Union européenne, qui réunit les ministres. La troisième, le Conseil de l'Europe, est une organisation distincte de 46 États, fondée en 1949 et gardienne de la Convention européenne des droits de l'homme.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil européen réunit les chefs d'État ou de gouvernement des Vingt-Sept et fixe les grandes orientations politiques de l'Union ; il est une institution officielle de l'UE depuis 2009.",
+      "Le Conseil de l'Union européenne réunit les ministres des États membres par domaine ; avec le Parlement européen, il amende et adopte les lois de l'Union, sous une présidence tournante de six mois.",
+      "Le Conseil de l'Europe, fondé en 1949 et installé à Strasbourg, n'appartient pas à l'UE : il compte 46 États, dont les 27 de l'Union, et a fait naître la Convention européenne des droits de l'homme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le Conseil européen, le sommet des dirigeants",
+        "text": "Le Conseil européen rassemble les chefs d'État ou de gouvernement des pays de l'Union. Il définit les orientations et les priorités politiques générales de l'UE et décide en principe par consensus. Il se réunit au moins deux fois par semestre, lors de ce que l'on appelle les sommets européens. Institution officielle de l'Union depuis le traité de Lisbonne, en 2009, il est présidé par une personnalité élue pour deux ans et demi, renouvelable une fois ; le Portugais António Costa a succédé au Belge Charles Michel le 1er décembre 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le Conseil de l'UE, la chambre des ministres",
+        "text": "Le Conseil de l'Union européenne, souvent appelé simplement « le Conseil », réunit les ministres des gouvernements nationaux, en dix formations selon les sujets, par exemple les finances ou les affaires étrangères. Il représente les États membres et, avec le Parlement européen, amende et adopte les textes législatifs de l'Union ; il partage aussi l'autorité budgétaire. Chaque pays en assure la présidence à tour de rôle pendant six mois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le Conseil de l'Europe, une autre organisation",
+        "text": "Le Conseil de l'Europe n'est pas une institution de l'Union : c'est une organisation intergouvernementale créée en 1949 et installée au Palais de l'Europe, à Strasbourg. Il réunit 46 États, dont les 27 membres de l'UE, et représente quelque 700 millions de citoyens. Son premier grand acquis est la Convention européenne des droits de l'homme ; la Cour européenne des droits de l'homme peut être saisie en dernier recours par des particuliers. Son Comité des ministres est l'organe de décision ; son Assemblée parlementaire compte 306 parlementaires nationaux. La Russie en a été exclue le 16 mars 2022, après l'invasion de l'Ukraine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des liens, mais pas de fusion",
+        "text": "Le Conseil de l'Europe présente l'Union européenne comme une entité distincte, aux missions différentes mais complémentaires, qui partage ses valeurs fondamentales : droits humains, démocratie et État de droit. Les deux organisations mènent des programmes de coopération conjoints, d'un montant supérieur à 230 millions d'euros. Le traité de Lisbonne a ouvert la voie à l'adhésion de l'Union à la Convention européenne des droits de l'homme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un repère simple",
+        "text": "Pour s'y retrouver, il suffit de regarder qui siège. Des chefs d'État ou de gouvernement de l'UE : c'est le Conseil européen. Des ministres de l'UE qui votent des lois : c'est le Conseil de l'Union européenne. Une organisation de 46 pays centrée sur les droits humains, avec sa propre Cour à Strasbourg : c'est le Conseil de l'Europe."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Toute l'Europe, Conseil européen, Conseil de l'UE, Conseil de l'Europe : comment les distinguer",
+        "url": "https://www.touteleurope.eu/actualite/conseil-europeen-conseil-de-l-ue-conseil-de-l-europe-comment-les-distinguer.html"
+      },
+      {
+        "label": "Conseil de l'Europe, éléments clés",
+        "url": "https://www.coe.int/fr/web/portal/the-council-of-europe-key-facts"
+      },
+      {
+        "label": "Conseil de l'Europe, 46 États membres, 700 millions de citoyens",
+        "url": "https://www.coe.int/fr/web/coe-story/coe-at-a-glance"
+      },
+      {
+        "label": "Conseil de l'Europe, le Conseil de l'Europe et l'Union européenne",
+        "url": "https://www.coe.int/fr/web/portal/european-union"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui siège au Conseil européen ?",
+        "answer": "Les chefs d'État ou de gouvernement des pays de l'Union européenne."
+      },
+      {
+        "question": "Qui siège au Conseil de l'Union européenne ?",
+        "answer": "Les ministres des États membres, réunis par domaine, qui adoptent les lois de l'Union avec le Parlement européen."
+      },
+      {
+        "question": "Combien d'États compte le Conseil de l'Europe ?",
+        "answer": "46 États, dont les 27 membres de l'Union européenne."
+      },
+      {
+        "question": "Le Conseil de l'Europe fait-il partie de l'Union européenne ?",
+        "answer": "Non. C'est une organisation intergouvernementale distincte, créée en 1949 et installée à Strasbourg."
+      },
+      {
+        "question": "Quel texte est le premier grand acquis du Conseil de l'Europe ?",
+        "answer": "La Convention européenne des droits de l'homme, dont la Cour européenne des droits de l'homme assure le respect."
+      }
+    ]
+  },
+  {
+    "slug": "creation-monetaire-quand-une-banque-prete-elle-cree-de-la-monnaie",
+    "title": "Création monétaire : quand une banque prête, elle crée de la monnaie",
+    "summary": "La plus grande partie de la monnaie ne sort pas d'une planche à billets : elle naît sur les comptes bancaires, quand une banque accorde un crédit. Selon la Banque de France, cette monnaie scripturale représente plus de 90 % de la monnaie en circulation dans la zone euro. Le remboursement du prêt la détruit, rappelle le ministère de l'Économie.",
+    "topic": "economie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Quand une banque accorde un prêt, elle crédite le compte de son client d'une somme qui ne correspond pas forcément à des dépôts existants : c'est le sens de l'expression « les crédits font les dépôts ».",
+      "Le remboursement du prêt a l'effet inverse et détruit de la monnaie ; la masse de monnaie dépend donc du rythme des nouveaux crédits et des remboursements.",
+      "La Banque centrale a le monopole des billets, mais la monnaie scripturale représente plus de 90 % de la monnaie en circulation dans la zone euro ; la banque centrale l'influence par ses taux directeurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois formes de monnaie, trois émetteurs",
+        "text": "Dans la zone euro, la monnaie prend trois formes. Les billets sont émis par la banque centrale, qui en a le monopole ; ils sont seuls à avoir cours légal. Les pièces sont émises par les Trésors nationaux ; en France, elles sont fabriquées par la Monnaie de Paris. La monnaie scripturale, enfin, correspond aux sommes inscrites sur les comptes bancaires : selon la Banque de France, elle représente plus de 90 % de la monnaie en circulation dans la zone euro."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Les crédits font les dépôts »",
+        "text": "Selon le ministère de l'Économie, cette expression désigne la capacité des banques à créer de la monnaie. Lorsqu'elle accorde un prêt, la banque crédite le compte de son client d'un montant qui ne correspond pas forcément à des dépôts qu'elle détenait déjà : une monnaie nouvelle apparaît. Les institutions financières spécialisées, qui ne reçoivent pas de dépôts, ne créent pas de monnaie de cette façon. Le remboursement du prêt a l'effet inverse : il détruit de la monnaie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le rôle de la banque centrale",
+        "text": "La banque centrale ne fixe pas directement la quantité de monnaie créée par les banques, mais elle l'oriente. D'après la Banque de France, quand elle relève ses taux directeurs, le crédit devient plus cher, la demande de prêts recule et la création monétaire des banques ralentit. La réglementation bancaire limite aussi la capacité des banques à prêter."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une idée reçue à corriger",
+        "text": "On imagine souvent la banque comme un simple intermédiaire qui prête l'argent déposé par d'autres clients. Le mécanisme décrit par la Banque de France et le ministère de l'Économie montre l'inverse pour l'essentiel de la monnaie : c'est le crédit qui fait naître le dépôt. La quantité de monnaie en circulation dépend donc de la demande d'emprunts des ménages et des entreprises, de la prudence des banques et de la politique de taux de la banque centrale."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, comment est créée la monnaie ?",
+        "url": "https://banque-france.fr/fr/publications-et-statistiques/publications/comment-est-creee-la-monnaie"
+      },
+      {
+        "label": "Ministère de l'Économie, Facil'éco, réponses à quelques questions sur les banques",
+        "url": "https://www.economie.gouv.fr/facileco/reponses-a-quelques-questions-sur-banques"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que signifie l'expression « les crédits font les dépôts » ?",
+        "answer": "Qu'en accordant un prêt, une banque crédite le compte de son client d'une somme nouvelle : elle crée de la monnaie."
+      },
+      {
+        "question": "Que devient la monnaie créée par un crédit quand le prêt est remboursé ?",
+        "answer": "Elle est détruite : le remboursement a l'effet inverse de l'octroi du prêt."
+      },
+      {
+        "question": "Quelle part de la monnaie en circulation dans la zone euro est scripturale ?",
+        "answer": "Plus de 90 %, selon la Banque de France."
+      },
+      {
+        "question": "Qui a le monopole d'émission des billets en euros ?",
+        "answer": "La banque centrale ; les billets sont les seuls à avoir cours légal."
+      },
+      {
+        "question": "Comment la banque centrale influence-t-elle la création monétaire des banques ?",
+        "answer": "Par ses taux directeurs : des taux plus élevés rendent le crédit plus cher, réduisent la demande de prêts et freinent la création monétaire."
+      }
+    ]
+  },
+  {
     "slug": "mobilite-militaire-l-ue-s-accorde-pour-faire-circuler-troupes-et-materiel-en",
     "title": "Mobilité militaire : l'UE s'accorde pour faire circuler troupes et matériel en cinq jours",
     "summary": "Le Conseil de l'UE et le Parlement européen ont conclu le 10 décembre 2026 un accord provisoire sur un règlement qui accélère les transports militaires à travers l'Union : certaines autorisations devront être délivrées en cinq jours calendaires, et un mécanisme d'urgence pourra donner la priorité aux armées sur les réseaux de transport. Les États gardent le dernier mot sur le passage par leur territoire. Communiqués du Conseil et du Parlement, recoupés par Eunews ; le texte doit encore être adopté formellement.",

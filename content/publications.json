@@ -1,5 +1,589 @@
 [
   {
+    "slug": "produits-dangereux-bruxelles-propose-un-reglement-unique-l-european-product-act",
+    "title": "Produits dangereux : Bruxelles propose un règlement unique, l'European Product Act",
+    "summary": "La Commission européenne a adopté le 10 décembre 2026 sa proposition d'« European Product Act », qui fond dans un seul cadre des règles de sécurité des produits vieilles de près de vingt ans. Le texte vise surtout les achats en ligne : 5,9 milliards de colis de faible valeur sont entrés dans l'UE en 2025, trois fois plus qu'en 2022. Communiqué de la Commission recoupé par l'agence Reuters ; le Parlement européen et le Conseil doivent encore s'accorder sur le texte.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La proposition regroupe dans un cadre unique des règles communes sur les produits aujourd'hui dispersées dans de nombreuses lois européennes, et remplace les formulaires papier par des informations numériques.",
+      "Selon Reuters, les places de marché en ligne devraient empêcher les annonces illégales, les retirer immédiatement, éviter qu'elles réapparaissent et vérifier le passeport numérique du produit ainsi qu'un représentant légal du vendeur en Europe.",
+      "Le texte doit encore être adopté par le Parlement européen et le Conseil de l'UE avant d'entrer en vigueur ; il s'inscrit dans la feuille de route « One Europe, One Market », qui vise la fin de 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un règlement unique pour les produits",
+        "text": "Le 10 décembre 2026, la Commission européenne a adopté sa proposition d'« European Product Act ». Elle veut renforcer les contrôles contre les produits dangereux ou non conformes, y compris vendus en ligne, simplifier les règles pour les entreprises qui vendent dans tout le marché unique et clarifier celles qui s'appliquent aux entreprises qui réparent, reconditionnent ou améliorent des produits. Les règles communes, aujourd'hui réparties dans de nombreuses lois, seraient réunies dans un seul cadre, avec un format commun pour le passeport numérique des produits. Le dispositif actuel repose sur le « nouveau cadre législatif » de 2008 et sur les règles générales de sécurité des produits."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des colis trois fois plus nombreux qu'en 2022",
+        "text": "D'après la Commission, le nombre de colis de faible valeur entrant dans l'UE a triplé entre 2022 et 2025, pour atteindre 5,9 milliards par an. Reuters rapporte que les autorités nationales ont inspecté 65 articles sur un million et que près de 80 % des produits jugés dangereux venaient de l'extérieur de l'Union. Les contrôles varient fortement d'un pays à l'autre : un État a refusé 200 produits par million, un autre 0,5. La proposition prévoit des sanctions pour les vendeurs qui ne respectent pas les normes européennes et impose de nouvelles obligations aux plateformes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une réponse à la concurrence des plateformes étrangères",
+        "text": "Pour la Commission, les entreprises qui respectent les règles, dans l'UE ou ailleurs, ne doivent plus être désavantagées face à celles qui les contournent. Reuters replace le texte dans la stratégie européenne de compétitivité face aux concurrents américains et chinois. La proposition n'est qu'un point de départ : le Parlement européen et les États membres, réunis au Conseil, peuvent la modifier, et la Commission prévoit d'aligner ensuite les législations sectorielles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, communiqué du 10 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738"
+      },
+      {
+        "label": "PubAffairs Bruxelles, reprise du communiqué de la Commission",
+        "url": "https://www.pubaffairsbruxelles.eu/eu-institution-news/commission-proposes-new-european-product-act-to-strengthen-product-safety-simplify-rules-and-support-refurbishment/"
+      },
+      {
+        "label": "Reuters, via Euronext",
+        "url": "https://live.euronext.com/en/financial-news/eu-proposes-product-act-block-unsafe-goods-online"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "colis-faible-valeur-2025",
+        "kind": "stat",
+        "headline": "5,9 milliards de colis de faible valeur sont entrés dans l'UE en 2025",
+        "source": {
+          "label": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/eu-proposes-product-act-block-unsafe-goods-online"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "parcel sorting center",
+        "measure": {
+          "value": 5.9,
+          "unit": "milliards de colis",
+          "label": "Colis de faible valeur entrés dans l'UE",
+          "scope": "Union européenne",
+          "period": "2025",
+          "decimals": 1
+        },
+        "context": "Trois fois plus qu'en 2022."
+      },
+      {
+        "id": "controles-produits-refuses",
+        "kind": "comparaison",
+        "headline": "Des contrôles très inégaux selon les pays de l'UE",
+        "source": {
+          "label": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/eu-proposes-product-act-block-unsafe-goods-online"
+        },
+        "asOf": "2026-12-10",
+        "note": "Reuters ne nomme pas les deux pays.",
+        "imageQuery": "customs inspection officer",
+        "items": [
+          {
+            "value": 200,
+            "unit": "produits refusés",
+            "label": "Pays le plus strict",
+            "scope": "un État membre de l'UE",
+            "period": "dernières données citées",
+            "denominator": "un million de produits"
+          },
+          {
+            "value": 0.5,
+            "unit": "produits refusés",
+            "label": "Pays le moins strict",
+            "scope": "un État membre de l'UE",
+            "period": "dernières données citées",
+            "denominator": "un million de produits",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel est l'objet de l'European Product Act proposé par la Commission en décembre 2026 ?",
+        "answer": "Réunir dans un seul cadre les règles communes de sécurité des produits, renforcer les contrôles contre les produits dangereux, y compris vendus en ligne, et remplacer les formulaires papier par des informations numériques."
+      }
+    ]
+  },
+  {
+    "slug": "ue-0-2-des-entreprises-realisent-50-9-du-chiffre-d-affaires",
+    "title": "UE : 0,2 % des entreprises réalisent 50,9 % du chiffre d'affaires",
+    "summary": "Selon des données provisoires d'Eurostat pour 2025, publiées le 9 décembre 2026, les 55 600 grandes entreprises de l'Union, celles de plus de 249 personnes, ne pèsent que 0,2 % des entreprises mais réalisent 50,9 % du chiffre d'affaires net de l'économie marchande. Les micro et petites entreprises, 99,1 % du total, emploient 48,3 % des actifs. Chiffres repris par le Cyprus Mail ; la taille est mesurée par le seul nombre de personnes occupées.",
+    "topic": "economie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2025, l'économie marchande de l'UE comptait 33,8 millions d'entreprises, 166,2 millions de personnes occupées et 39 900 milliards d'euros de chiffre d'affaires net, selon Eurostat.",
+      "Les grandes entreprises, 0,2 % du total, emploient 36,6 % des personnes occupées et réalisent 50,9 % du chiffre d'affaires, soit 20 300 milliards d'euros.",
+      "Les services pèsent 34,7 % du chiffre d'affaires, l'industrie 30,8 %, le commerce 29,0 % et la construction 5,6 % ; l'industrie domine en Slovaquie, en Italie et en Tchéquie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Peu nombreuses, les grandes entreprises dominent",
+        "text": "Eurostat a publié le 9 décembre 2026 ses statistiques structurelles provisoires sur les entreprises pour 2025. L'économie marchande de l'Union, hors administration publique, comptait 33,8 millions d'entreprises, 166,2 millions de personnes occupées et 39 900 milliards d'euros de chiffre d'affaires net. Les 55 600 grandes entreprises, celles de plus de 249 personnes, représentent 0,2 % des entreprises, 36,6 % de l'emploi, soit 60,8 millions de personnes, et 50,9 % du chiffre d'affaires, soit 20 300 milliards d'euros. Les entreprises moyennes, de 50 à 249 personnes, sont 251 800 : 0,7 % des entreprises, 15,1 % de l'emploi et 17,3 % du chiffre d'affaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les petites entreprises, premières employeuses",
+        "text": "Les micro et petites entreprises, jusqu'à 49 personnes, sont 33,5 millions, soit 99,1 % du total. Elles emploient 80,2 millions de personnes, 48,3 % de l'emploi, mais ne réalisent que 31,8 % du chiffre d'affaires, soit 12 700 milliards d'euros. Par secteur, les services pèsent 13 900 milliards d'euros, l'industrie 12 300 milliards, le commerce 11 600 milliards et la construction 2 300 milliards. L'industrie est le premier secteur dans neuf pays, avec 41,2 % du chiffre d'affaires en Slovaquie, 38,1 % en Italie et 37,6 % en Tchéquie ; les services dominent dans onze pays, dont Malte avec 67,1 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que mesurent ces chiffres",
+        "text": "Eurostat classe les entreprises selon le seul nombre de personnes occupées, salariés et indépendants compris, sans tenir compte du chiffre d'affaires ni du bilan. Une petite entreprise peut appartenir à un grand groupe. Le chiffre d'affaires additionne des ventes sans retirer les achats entre entreprises : il ne mesure pas la richesse créée, que donne la valeur ajoutée. Les données de 2025 sont provisoires et établies selon la nouvelle nomenclature d'activités NACE Rév. 2.1. Le Cyprus Mail, qui reprend ces chiffres, souligne que Chypre fait partie des économies les plus tournées vers les services, avec 48,7 % de son chiffre d'affaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, actualité du 9 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261209-2"
+      },
+      {
+        "label": "Cyprus Mail, 9 décembre 2026",
+        "url": "https://cyprus-mail.com/2026/12/09/cyprus-among-eus-most-service-dependent-economies"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Comment Eurostat définit-il une grande entreprise dans ses statistiques structurelles ?",
+        "answer": "Une entreprise de plus de 249 personnes occupées, salariés et indépendants compris, sans tenir compte du chiffre d'affaires ni du bilan."
+      },
+      {
+        "question": "Quelle part du chiffre d'affaires de l'économie marchande de l'UE les grandes entreprises réalisaient-elles en 2025 ?",
+        "answer": "50,9 %, alors qu'elles ne représentaient que 0,2 % des entreprises, selon les données provisoires d'Eurostat."
+      }
+    ]
+  },
+  {
+    "slug": "etats-unis-la-fed-releve-ses-taux-a-4-4-25-deuxieme-hausse-de-l-annee",
+    "title": "États-Unis : la Fed relève ses taux à 4-4,25 %, deuxième hausse de l'année",
+    "summary": "La Réserve fédérale américaine a relevé le 9 décembre 2026 sa fourchette de taux directeurs d'un quart de point, à 4 % - 4,25 %, à l'unanimité de ses 12 votants. Elle juge l'inflation « élevée » et l'activité en forte expansion. Selon CBS News, c'est la deuxième hausse de l'année après celle de septembre, et les projections des responsables de la Fed placent le taux à 4,6 % fin 2027, ce qui suppose au moins deux nouvelles hausses.",
+    "topic": "finance",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Comité de politique monétaire de la Fed a voté par 12 voix contre 0 une hausse d'un quart de point, portant la fourchette cible des fonds fédéraux à 4 % - 4,25 %.",
+      "Le communiqué indique que l'inflation reste élevée, que l'activité progresse à un rythme soutenu et que le taux de chômage a peu changé.",
+      "Selon CBS News, les projections situent le taux directeur à 4,6 % fin 2027 et l'inflation à 2,4 % à la même date ; le président Donald Trump réclamait au contraire une baisse."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un quart de point de plus",
+        "text": "Le 9 décembre 2026, le Comité fédéral de l'open market (FOMC) de la Réserve fédérale a relevé la fourchette cible du taux des fonds fédéraux d'un quart de point, à 4 % - 4,25 %. La décision a été prise par 12 voix contre 0. Le communiqué constate que l'activité économique progresse à un rythme soutenu, que la dépense intérieure résiste malgré une incertitude élevée liée notamment à la situation géopolitique, que les créations d'emplois suivent la population active et que le chômage a peu varié. Il ajoute que l'inflation reste élevée et que la hausse doit favoriser son retour à l'objectif de 2 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "La deuxième hausse depuis septembre",
+        "text": "Selon CBS News, la Fed avait relevé ses taux en septembre, pour la première fois depuis 2023, puis les avait laissés inchangés en octobre. Le niveau atteint est le plus haut depuis octobre 2025. Les projections des membres du comité placent le taux directeur à 4,6 % fin 2027, ce qui implique au moins deux nouvelles hausses, et l'inflation à 2,4 % fin 2027, contre 2,3 % dans la projection précédente. CBS News attribue la remontée des prix au pétrole et au gaz, aux droits de douane et à une croissance forte."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une banque centrale sous pression politique",
+        "text": "Le président Donald Trump avait écrit directement aux responsables de la Fed pour réclamer des baisses de taux, puis a critiqué la décision. Le président de la Fed, Kevin Warsh, a jugé l'inflation « trop élevée ». CBS News relève aussi un signal contraire : les chiffres de l'emploi de novembre ont montré des suppressions de postes inattendues. Les projections de taux ne sont pas des engagements ; elles évoluent avec les données. Le communiqué officiel ne détaille ni les noms des votants ni la trajectoire future."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Réserve fédérale, communiqué du 9 décembre 2026",
+        "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "label": "CBS News, 9 décembre 2026",
+        "url": "https://cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "À quel niveau la Fed a-t-elle porté ses taux directeurs le 9 décembre 2026 ?",
+        "answer": "À une fourchette de 4 % à 4,25 %, après une hausse d'un quart de point votée à l'unanimité."
+      }
+    ]
+  },
+  {
+    "slug": "indonesie-une-usine-de-batteries-liee-a-catl-entre-en-service-a-karawang",
+    "title": "Indonésie : une usine de batteries liée à CATL entre en service à Karawang",
+    "summary": "Le président indonésien Prabowo Subianto a inauguré le 9 décembre 2026 à Karawang, dans l'ouest de Java, une usine de cellules de batteries pour véhicules électriques construite avec un consortium mené par le chinois CATL. Selon le Jakarta Post, elle démarre avec 6,9 GWh et doit atteindre 15 GWh en 2027, au sein d'un projet de 5,7 milliards de dollars qui va de la mine de nickel au recyclage. Faits recoupés par Xinhua ; aucun chiffre d'emplois n'est publié.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'usine est une coentreprise entre le consortium CBL, mené par CATL, et deux entreprises publiques indonésiennes, le minier Aneka Tambang (Antam) et Indonesia Battery Corporation.",
+      "Selon le Jakarta Post, sa capacité est de 6,9 GWh, avec 9 à 10 GWh de plus visés d'ici 2027 pour atteindre 15 GWh ; Xinhua indique qu'à pleine capacité elle suffirait pour environ 300 000 voitures électriques.",
+      "L'ensemble du projet, évalué à 5,7 milliards de dollars, couvre l'extraction du nickel, la fonderie, la lixiviation acide sous pression, les précurseurs, les cathodes, les cellules et le recyclage."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine de cellules à Java",
+        "text": "Le 9 décembre 2026, Prabowo Subianto a assisté à la mise en service d'une usine de batteries pour véhicules électriques à Karawang, dans la province de Java-Ouest, rapporte l'agence chinoise Xinhua. Exploitée par PT Contemporary Amperex Technology Indonesia Battery, elle est le fruit d'une coentreprise entre le consortium chinois CBL, mené par CATL, et les entreprises publiques indonésiennes Aneka Tambang et Indonesia Battery Corporation. Selon le ministre de l'Énergie Bahlil Lahadalia, cité par Xinhua, l'usine produira des batteries pour voitures et motos électriques, pour le stockage d'énergie solaire et pour les navires."
+      },
+      {
+        "kind": "fait",
+        "heading": "De 6,9 à 15 GWh",
+        "text": "Le Jakarta Post indique que l'usine démarre avec une capacité de 6,9 GWh et que le gouvernement vise 9 à 10 GWh supplémentaires d'ici 2027, soit 15 GWh au total. Xinhua évoque une capacité annuelle attendue de 15 GWh, de quoi équiper environ 300 000 voitures électriques. L'usine n'est qu'un maillon d'un projet de 5,7 milliards de dollars qui compte six installations : mines de nickel, fonderies RKEF, fonderies par lixiviation acide sous haute pression (HPAL), matériaux de batterie, cellules et recyclage. Xinhua précise qu'environ 500 Indonésiens iront se former aux technologies de batteries en Chine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Valoriser le nickel sur place",
+        "text": "L'Indonésie cherche à ne plus seulement exporter son nickel, mais à fabriquer sur son sol les produits qui en contiennent, jusqu'à la batterie. Le projet repose sur un partenaire chinois, ce qui lie cette montée en gamme à la technologie de CATL. Les deux sources ne donnent ni la répartition du capital ni le nombre d'emplois créés, et l'objectif de 15 GWh en 2027 reste une cible du gouvernement, pas une production constatée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jakarta Post, 10 décembre 2026",
+        "url": "https://www.thejakartapost.com/business/2026/12/10/prabowo-inaugurates-5-7b-catl-backed-battery-cell-plant"
+      },
+      {
+        "label": "Xinhua, 9 décembre 2026",
+        "url": "https://english.news.cn/20261209/31b5b6e8833f4acba857e231b39b854b/c.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quelle capacité l'usine de batteries de Karawang, en Indonésie, doit-elle atteindre en 2027 ?",
+        "answer": "15 GWh, contre 6,9 GWh au démarrage, selon l'objectif du gouvernement indonésien rapporté par le Jakarta Post."
+      }
+    ]
+  },
+  {
+    "slug": "nickel-le-bresil-menace-l-ue-de-represailles-si-elle-bloque-la-vente-d-anglo-a",
+    "title": "Nickel : le Brésil menace l'UE de représailles si elle bloque la vente d'Anglo à MMG",
+    "summary": "Le Brésil a averti l'Union européenne, par une lettre diplomatique, qu'il pourrait riposter si Bruxelles bloquait la vente des mines de nickel brésiliennes d'Anglo American au groupe MMG, contrôlé par l'État chinois, a rapporté Reuters le 9 décembre 2026. La Commission européenne craint que le ferronickel ne soit détourné de l'Europe vers la Chine ; sa décision est repoussée au 27 janvier 2027. Faits recoupés par Business Day et Redimin.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La vente porte sur jusqu'à 500 millions de dollars et comprend les mines de ferronickel de Barro Alto et Codemin, qui ont produit ensemble 39 400 tonnes de nickel en 2024, selon Redimin.",
+      "Bruxelles redoute que MMG, détenu majoritairement par le chinois China Minmetals, détourne vers la Chine le ferronickel utilisé par les aciéristes européens d'inox ; MMG propose de porter ses livraisons à l'Europe de 11 500 à 16 000 tonnes par an.",
+      "Le Brésil conteste la compétence de l'UE sur des actifs situés sur son sol ; selon une source de Reuters, il pourrait soumettre les opérations d'entreprises européennes à un nouveau conseil national des minéraux critiques."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une lettre diplomatique de Brasilia",
+        "text": "Selon Reuters, qui cite un diplomate et une personne associée aux discussions, le Brésil a envoyé la semaine précédant le 9 décembre 2026 une lettre diplomatique à l'Union européenne, sans préciser les mesures de rétorsion envisagées. Brasilia juge l'examen européen comme une ingérence : son autorité de la concurrence, le CADE, n'a pas fait d'objection à l'opération. Une source évoque la possibilité de soumettre toutes les transactions mêlant actifs brésiliens et entreprises européennes au Conseil national pour l'industrialisation des minéraux critiques et stratégiques, récemment créé, ce qui pourrait freiner de futurs accords."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que Bruxelles examine",
+        "text": "Anglo American vend à MMG ses activités de nickel au Brésil pour un montant pouvant atteindre 500 millions de dollars : 350 millions à la clôture, jusqu'à 100 millions liés aux cours du nickel et 50 millions conditionnés à des décisions d'investissement, détaille Redimin. L'ensemble comprend les mines de Barro Alto et Codemin et deux projets, Jacaré et Morro Sem Boné. La Commission européenne a ouvert une enquête approfondie en novembre 2025. Elle craint que MMG, détenu majoritairement par China Minmetals, ne détourne le ferronickel vers la Chine, au détriment des producteurs européens d'acier inoxydable. Sa décision, attendue le 21 décembre, a été repoussée au 27 janvier 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un test pour la politique européenne des matières critiques",
+        "text": "Pour Business Day, qui reprend Reuters, MMG a proposé de porter ses livraisons de ferronickel à l'Europe de 11 500 à 16 000 tonnes par an, sans satisfaire encore la Commission ; Reuters ajoute qu'il propose aussi de céder une part minoritaire des actifs brésiliens. Anglo American a prévenu qu'il pourrait fermer ses mines brésiliennes si l'opération était bloquée. L'affaire montre la difficulté, pour l'UE, de protéger ses approvisionnements en métaux quand les mines se trouvent hors de son territoire et que le pays d'accueil revendique sa souveraineté."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters, via Mining.com.au, 9 décembre 2026",
+        "url": "https://mining.com.au/brazil-warns-eu-of-retaliation-if-anglo-mmg-nickel-deal-is-blocked/"
+      },
+      {
+        "label": "Business Day, d'après Reuters, 30 novembre 2026",
+        "url": "https://www.businessday.co.za/world/international-companies/2026-11-30-eu-delays-decision-on-mmgs-anglo-american-bid-to-january-2027/"
+      },
+      {
+        "label": "Redimin, 30 novembre 2026",
+        "url": "https://www.redimin.com/mining-stocks/eu-delays-anglo-american-s-brazil-nickel-sale-beyond-mmg-deal-deadline/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Pourquoi la Commission européenne examine-t-elle la vente des mines de nickel brésiliennes d'Anglo American à MMG ?",
+        "answer": "Elle craint que MMG, détenu majoritairement par China Minmetals, détourne vers la Chine le ferronickel dont ont besoin les producteurs européens d'acier inoxydable."
+      }
+    ]
+  },
+  {
+    "slug": "petrole-l-aie-reduit-a-2-5-millions-de-barils-par-jour-l-excedent-prevu-en-2027",
+    "title": "Pétrole : l'AIE réduit à 2,5 millions de barils par jour l'excédent prévu en 2027",
+    "summary": "Dans son rapport mensuel publié le 11 décembre 2026, l'Agence internationale de l'énergie prévoit que l'offre mondiale de pétrole dépassera la demande de 2,5 millions de barils par jour en 2027, contre environ 3,8 millions dans son rapport de novembre. La demande, en baisse de 2,7 millions de barils par jour en 2026, remonterait à 104,4 millions en 2027, encore sous son niveau de 2025. Chiffres de l'AIE rapportés par Euronews et Reuters.",
+    "topic": "energie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'AIE ramène l'excédent attendu en 2027 à 2,5 millions de barils par jour, environ 2,4 % de la demande mondiale selon Reuters, contre 3,8 millions prévus un mois plus tôt.",
+      "L'offre mondiale a reculé d'environ 2,3 millions de barils par jour en novembre ; les exportations du Golfe sont tombées à 17,8 millions, 28 % sous leur niveau d'avant-guerre.",
+      "La demande remonterait de 2,2 millions de barils par jour en 2027, à 104,4 millions, mais resterait sous son niveau de 2025, selon l'AIE citée par Euronews."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un surplus revu nettement à la baisse",
+        "text": "L'Agence internationale de l'énergie (AIE), basée à Paris, a publié le 11 décembre 2026 son rapport mensuel sur le marché pétrolier. Selon Reuters, elle prévoit pour 2027 un excédent de l'offre sur la demande de 2,5 millions de barils par jour, contre 3,8 millions attendus précédemment, soit environ 2,4 % de la demande mondiale. D'après Euronews, l'agence a abaissé sa prévision d'offre pour 2027 de 1,3 million de barils par jour, à 106,9 millions. Pour la Russie, Reuters indique une prévision réduite de 300 000 barils par jour, à 9,6 millions, pétrole et condensats compris."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'offre recule en novembre",
+        "text": "Euronews rapporte que l'offre mondiale a baissé d'environ 2,3 millions de barils par jour en novembre, effaçant presque toute la hausse d'octobre. Les exportations du Golfe ont perdu près d'un million de barils par jour, à 17,8 millions, 28 % sous leur niveau d'avant-guerre, et la production russe de brut a reculé de 760 000 barils par jour. Côté demande, l'AIE prévoit une baisse de 2,7 millions de barils par jour en 2026, puis un rebond de 2,2 millions en 2027, à 104,4 millions, un niveau toujours inférieur à celui de 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des stocks à reconstituer",
+        "text": "Un excédent sur le papier ne signifie pas forcément une baisse durable des prix. Selon l'AIE citée par Euronews, la reconstitution des stocks entamés et des réserves d'urgence pourrait absorber une grande partie du surplus ; Reuters précise que la reconstitution des stocks de brut et de condensats pourrait prendre jusqu'en 2028. Le gazole et le kérosène restent tendus jusqu'en 2027. Euronews indique que le Brent était en baisse de près de 5 %, autour de 86 dollars le baril, le jour de la publication. Ces chiffres sont des prévisions, révisées chaque mois."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence internationale de l'énergie, Oil Market Report",
+        "url": "https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr"
+      },
+      {
+        "label": "Euronews, 11 décembre 2026",
+        "url": "https://www.euronews.com/2026/12/11/global-oil-demand-to-stay-well-below-2025-levels-in-2027-iea-says"
+      },
+      {
+        "label": "Reuters, via SRN News, 11 décembre 2026",
+        "url": "https://srnnews.com/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Quel excédent pétrolier mondial l'AIE prévoit-elle pour 2027 dans son rapport de décembre 2026 ?",
+        "answer": "2,5 millions de barils par jour, contre environ 3,8 millions prévus dans son rapport de novembre."
+      }
+    ]
+  },
+  {
+    "slug": "quebec-consignaction-met-en-pause-son-usine-de-verre-de-sorel-tracy",
+    "title": "Québec : Consignaction met en pause son usine de verre de Sorel-Tracy",
+    "summary": "Le 10 décembre 2026, Consignaction, l'organisme des producteurs de boissons qui gère la consigne au Québec, a suspendu son projet d'usine de conditionnement du verre à Sorel-Tracy, évalué à 60 millions de dollars selon La Presse Canadienne. Il dit vouloir réévaluer ses options avec les conditionneurs et recycleurs existants, après les critiques de PME du secteur et de partis d'opposition. Aucune décision définitive n'est annoncée.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Consignaction (AQRCB) met sur pause son projet d'usine de conditionnement du verre à Sorel-Tracy, annoncé par communiqué le 10 décembre 2026.",
+      "Le projet, évalué à 60 millions de dollars, était critiqué par des PME du verre et par les partis libéral et conservateur, qui craignaient pour les entreprises existantes.",
+      "Québec a par ailleurs reporté au 15 juillet 2027 l'élargissement de la consigne aux bouteilles de vin et de spiritueux en verre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pause, pas un abandon",
+        "text": "Dans un communiqué publié le 10 décembre 2026 à Montréal, l'Association québécoise de récupération des contenants de boissons (AQRCB), qui opère sous la bannière Consignaction, annonce mettre sur pause son projet de construction d'une usine de conditionnement du verre à Sorel-Tracy, en Montérégie. Elle explique que le contexte dans lequel les producteurs avaient décidé de se doter de leur propre usine a évolué, et qu'elle veut actualiser son analyse. Le but affiché est de retenir la solution qui permettra de respecter ses obligations réglementaires au meilleur coût possible. Des échanges avec les conditionneurs et les recycleurs de verre du Québec sont prévus au cours des prochaines semaines. Le communiqué remercie le ministre de l'Environnement, Jean Pellerin, d'avoir encouragé ces discussions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un projet contesté",
+        "text": "Selon La Presse Canadienne, reprise par Noovo Info, l'usine était évaluée à 60 millions de dollars. Le Parti conservateur du Québec et le Parti libéral du Québec avaient demandé au gouvernement d'arrêter le projet, par crainte de mettre en péril les entreprises qui récupèrent déjà les bouteilles de vin. Des PME du secteur voulaient que Consignaction travaille avec elles plutôt que de construire sa propre installation. Consignaction s'appuyait sur une étude de Deloitte, non publique, qui concluait à un manque de capacité industrielle pour conditionner le verre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La consigne du verre, un chantier qui glisse",
+        "text": "La décision intervient alors que la réforme de la consigne accumule les retards. Québec a reporté du 1er mars au 15 juillet 2027 l'élargissement de la consigne aux bouteilles de vin et de spiritueux en verre, et a renoncé à consigner les contenants multicouches, selon la même dépêche. La question centrale reste ouverte : qui conditionnera le verre récupéré, les producteurs eux-mêmes ou les entreprises déjà en place ? Le communiqué ne donne ni calendrier ni scénario chiffré."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Consignaction (AQRCB), communiqué du 10 décembre 2026",
+        "url": "https://www.newswire.ca/fr/news-releases/consignaction-met-sur-pause-son-projet-d-usine-de-conditionnement-du-verre-a-sorel-tracy-870607263.html"
+      },
+      {
+        "label": "Noovo Info et La Presse Canadienne",
+        "url": "https://www.noovo.info/nouvelles/societe/article/le-projet-dusine-de-recyclage-de-consignaction-mis-sur-pause-a-sorel-tracy/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Quel organisme gère la consigne des contenants de boissons au Québec ?",
+        "answer": "L'Association québécoise de récupération des contenants de boissons (AQRCB), qui opère sous la bannière Consignaction."
+      }
+    ]
+  },
+  {
+    "slug": "eau-la-conference-de-l-onu-a-abou-dabi-s-acheve-sans-accord-contraignant",
+    "title": "Eau : la conférence de l'ONU à Abou Dabi s'achève sans accord contraignant",
+    "summary": "La Conférence des Nations unies sur l'eau, coorganisée par les Émirats arabes unis et le Sénégal, s'est achevée le 10 décembre 2026 à Abou Dabi. Elle a surtout produit des annonces de financement et des accords de coopération régionaux, mais aucun accord international contraignant, selon ONU Info et Khaama Press. Les montants annoncés sont des engagements, pas des dépenses constatées.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les Émirats arabes unis ont annoncé 43,2 milliards de dollars de financements pour l'eau et l'assainissement ; Water.org lance une coalition visant 10 milliards de dollars.",
+      "Le Sénégal, la Gambie, la Guinée-Bissau et la Mauritanie ont convenu de gérer ensemble l'aquifère qu'ils partagent, et l'Irlande est devenue la 64e partie à la Convention de l'ONU sur l'eau.",
+      "La conférence s'achève sans accord international contraignant ; l'ONU a prévu des conférences sur l'eau tous les trois ans à partir de 2031."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des annonces financières",
+        "text": "La conférence s'est tenue du 8 au 10 décembre 2026 à Abou Dabi, coorganisée par les Émirats arabes unis et le Sénégal, pour accélérer l'accès à l'eau potable et à l'assainissement pour tous. Selon ONU Info, les Émirats ont annoncé 43,2 milliards de dollars de financements pour des projets d'eau et d'assainissement dans le monde. L'organisation Water.org a lancé « Blue Access », une coalition qui vise à lever 10 milliards de dollars pour apporter l'eau à 100 millions de personnes. L'Égypte et le Japon ont présenté six initiatives d'une valeur supérieure à 3,5 milliards de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des nappes partagées",
+        "text": "Le Sénégal, la Gambie, la Guinée-Bissau et la Mauritanie ont convenu de gérer conjointement le bassin aquifère qu'ils partagent ; selon Khaama Press, cette nappe alimente plus de 20 millions de personnes. Le Kazakhstan et l'Ouzbékistan ont, eux, convenu de surveiller ensemble un aquifère. L'Irlande est devenue la 64e partie à la Convention de l'ONU sur l'eau, qui encadre la gestion des eaux transfrontalières. La Commission européenne rappelait avant la conférence que plus de 60 % des eaux douces mondiales s'écoulent dans des bassins, lacs ou aquifères partagés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le test de la mise en œuvre",
+        "text": "Khaama Press souligne que les résultats relèvent surtout d'engagements financiers, d'accords de coopération et de nouvelles initiatives, sans accord international contraignant. Plusieurs intervenants ont insisté sur l'exécution : la ministre sud-africaine de l'Eau, Pemmy Majodina, a dit vouloir pouvoir affirmer que la conférence n'a pas été un simple « talk show ». L'Assemblée générale de l'ONU a adopté en novembre 2026 une résolution prévoyant des conférences sur l'eau et l'assainissement tous les trois ans à partir de 2031, selon ONU Info. MUNDI avait présenté l'ouverture de la conférence le 9 décembre ; cet article en tire le bilan."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, 10 décembre 2026",
+        "url": "https://news.un.org/en/story/2026/12/1168977"
+      },
+      {
+        "label": "Khaama Press",
+        "url": "https://www.khaama.com/afghanistan-water-crisis-un-conference-abu-dhabi/"
+      },
+      {
+        "label": "Commission européenne, DG Environnement",
+        "url": "https://environment.ec.europa.eu/news/eu-steps-global-action-water-ahead-un-conference-2026-12-07_en"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Quels pays ont convenu à Abou Dabi de gérer ensemble leur aquifère partagé ?",
+        "answer": "Le Sénégal, la Gambie, la Guinée-Bissau et la Mauritanie."
+      }
+    ]
+  },
+  {
+    "slug": "puces-asml-s-inquiete-du-match-act-la-haye-mobilise-ses-ministres",
+    "title": "Puces : ASML s'inquiète du MATCH Act, La Haye mobilise ses ministres",
+    "summary": "Le 9 décembre 2026, le néerlandais ASML, fournisseur clé de machines de lithographie, a dit craindre les « conséquences imprévues » du MATCH Act, un texte américain qui durcirait les contrôles à l'exportation d'équipements de fabrication de puces vers la Chine. Le gouvernement néerlandais demande son retrait. D'après Bloomberg (Taipei Times) et l'agence ANP (NL Times). Le texte n'est pas encore adopté.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un porte-parole d'ASML s'est dit préoccupé par les conséquences imprévues de cette extension des contrôles à l'exportation, qui toucherait tout l'écosystème des semi-conducteurs.",
+      "Selon Bloomberg, la loi obligerait des fournisseurs comme ASML à obtenir une licence pour entretenir des machines déjà installées en Chine, qui pèse environ un cinquième de leurs ventes.",
+      "Le Premier ministre Rob Jetten et le ministre Sjoerd Sjoerdsma font pression à Washington pour obtenir le retrait du texte."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "ASML sort de sa réserve",
+        "text": "Le 9 décembre 2026, un porte-parole d'ASML a déclaré que l'entreprise était préoccupée par les « conséquences imprévues potentielles » d'une approche qui étend les contrôles à l'exportation, avec des effets sur l'ensemble de l'écosystème des semi-conducteurs, selon l'agence ANP reprise par NL Times et Bloomberg repris par le Taipei Times. ASML dit discuter avec les autorités. Son directeur financier, Roger Dassen, a averti que des restrictions plus strictes pourraient pousser la Chine à accélérer le développement de sa propre industrie, et que perdre le contrôle des machines accroîtrait le risque de vol de propriété intellectuelle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoirait le texte",
+        "text": "Selon Bloomberg, le MATCH Act vise à restreindre les ventes d'équipements de fabrication de puces à la Chine et à soumettre entreprises américaines et étrangères aux mêmes règles. Il figure parmi trois mesures de contrôle à l'exportation intégrées au projet de loi annuel de défense, dont le vote est attendu dans les prochains jours. S'il était adopté, des fournisseurs comme ASML devraient obtenir une licence pour entretenir les machines déjà installées en Chine. La Chine représente environ un cinquième des ventes d'ASML ; des analystes de Bernstein estiment qu'environ 16 % du chiffre d'affaires serait à risque dans le pire scénario."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une bataille diplomatique",
+        "text": "Le gouvernement néerlandais juge les contrôles existants suffisants. Le ministre du Commerce extérieur, Sjoerd Sjoerdsma, s'est rendu à Washington pour s'opposer au texte, et le Premier ministre Rob Jetten affirme que le cabinet fait tout son possible pour obtenir son retrait, selon NL Times. Les ministres de l'UE ont évoqué des réponses possibles en cas d'adoption, sans les détailler. MUNDI avait déjà rapporté, le 1er décembre, que l'UE pressait Washington de renoncer au texte : le fait nouveau est la prise de position publique d'ASML. Les estimations d'impact restent celles d'analystes, non de l'entreprise."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Taipei Times (Bloomberg), 10 décembre 2026",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869182"
+      },
+      {
+        "label": "NL Times (ANP), 9 décembre 2026",
+        "url": "https://nltimes.nl/node/93753"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Que devraient obtenir des fournisseurs comme ASML si le MATCH Act était adopté ?",
+        "answer": "Une licence pour entretenir les machines déjà installées en Chine, selon Bloomberg."
+      }
+    ]
+  },
+  {
+    "slug": "artemis-iii-la-nasa-va-tester-sa-fusee-sls-sans-orion-a-partir-du-28-decembre",
+    "title": "Artemis III : la NASA va tester sa fusée SLS sans Orion à partir du 28 décembre",
+    "summary": "Le 9 décembre 2026, la NASA a annoncé qu'elle déplacerait au plus tôt le 28 décembre vers le pas de tir 39B, en Floride, une version réduite de la fusée SLS d'Artemis III : l'étage central et ses deux propulseurs, sans étage supérieur ni vaisseau Orion. Elle y testera le remplissage en ergols et de nouvelles connexions censées limiter les fuites d'hydrogène. La date du test lui-même n'est pas encore fixée.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le « short stack » réunit l'étage central du SLS et ses deux propulseurs à poudre, assemblés le 26 octobre 2026 ; il doit rejoindre le pas de tir 39B au plus tôt le 28 décembre.",
+      "Le test répète le chargement d'hydrogène et d'oxygène liquides et un compte à rebours jusqu'à environ 30 secondes avant le lancement.",
+      "Il doit évaluer de nouvelles interfaces de connexion rapide conçues pour réduire le risque de fuites d'hydrogène, qui avaient retardé Artemis I et II selon Starlust."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fusée sans tête sur le pas de tir",
+        "text": "Dans un avis aux médias publié le 9 décembre 2026, la NASA indique viser au plus tôt le lundi 28 décembre pour déplacer la configuration dite « short stack » d'Artemis III, du bâtiment d'assemblage des véhicules (VAB) au pas de tir 39B du centre spatial Kennedy, en Floride. Cette configuration comprend l'étage central du SLS et ses deux propulseurs d'appoint à poudre, intégrés le 26 octobre 2026, sans étage supérieur ni vaisseau Orion. Ce sera le deuxième SLS envoyé au pas de tir cette année, après celui de la mission Artemis II en avril 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la NASA veut vérifier",
+        "text": "Les équipes doivent répéter le compte à rebours et les procédures de remplissage en hydrogène et oxygène liquides, compter jusqu'à un arrêt prévu environ 30 secondes avant le lancement, vidanger les ergols, puis refaire des démonstrations de compte à rebours. Le test doit aussi évaluer de nouvelles interfaces de connexion rapide pour l'hydrogène et l'oxygène liquides, conçues pour réduire le risque de fuites d'hydrogène. Selon le site Starlust, de telles fuites avaient causé des retards lors des missions Artemis I et II."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une mission en orbite terrestre",
+        "text": "Artemis III doit envoyer Orion et son équipage, Randy Bresnik, Frank Rubio et Andre Douglas pour la NASA et Luca Parmitano pour l'Agence spatiale européenne, en orbite terrestre basse. Orion y testera pour la première fois l'amarrage avec des versions d'essai des atterrisseurs lunaires commerciaux de Blue Origin et SpaceX. Starlust indique un lancement prévu à ce stade en juin 2027 ; la NASA ne donne pas de date dans son avis. Le test au sol sert à réduire les risques avant d'assembler la fusée complète."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, avis aux médias du 9 décembre 2026",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+      },
+      {
+        "label": "Starlust, 10 décembre 2026",
+        "url": "https://starlust.org/artemis-iii-update-nasa-to-move-sls-rocket-short-stack-to-launch-pad-later-this-month-for-testing/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on le « short stack » de la fusée SLS d'Artemis III ?",
+        "answer": "L'étage central du SLS et ses deux propulseurs à poudre, sans étage supérieur ni vaisseau Orion."
+      }
+    ]
+  },
+  {
     "slug": "matieres-critiques-bruxelles-retient-19-projets-hors-de-l-ue-dont-12-pour-les",
     "title": "Matières critiques : Bruxelles retient 19 projets hors de l'UE, dont 12 pour les batteries",
     "summary": "La Commission européenne a désigné le 8 décembre 2026 dix-neuf nouveaux projets stratégiques situés hors de l'Union, choisis parmi 68 candidatures, au titre du règlement sur les matières premières critiques. Ils portent sur le lithium, le graphite, le nickel, le cobalt, le manganèse ou les terres rares, dans neuf pays. Décision rapportée par Electrive, EU Reporter et Lovguiden, qui reprend le communiqué de la Commission ; selon EU Reporter, ces projets demandent environ 16,6 milliards d'euros d'investissement, sans financement européen dédié à ce stade.",

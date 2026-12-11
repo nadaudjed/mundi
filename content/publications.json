@@ -1,5 +1,679 @@
 [
   {
+    "slug": "mobilite-militaire-l-ue-s-accorde-pour-faire-circuler-troupes-et-materiel-en",
+    "title": "Mobilité militaire : l'UE s'accorde pour faire circuler troupes et matériel en cinq jours",
+    "summary": "Le Conseil de l'UE et le Parlement européen ont conclu le 10 décembre 2026 un accord provisoire sur un règlement qui accélère les transports militaires à travers l'Union : certaines autorisations devront être délivrées en cinq jours calendaires, et un mécanisme d'urgence pourra donner la priorité aux armées sur les réseaux de transport. Les États gardent le dernier mot sur le passage par leur territoire. Communiqués du Conseil et du Parlement, recoupés par Eunews ; le texte doit encore être adopté formellement.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Certaines autorisations de transport militaire entre États membres devront être accordées en cinq jours calendaires, avec des formulaires communs à toute l'Union.",
+      "Un mécanisme d'urgence activé par le Conseil, pour six mois au plus en cas de crise, donnera aux forces armées un accès prioritaire aux infrastructures de transport.",
+      "Les règles simplifiées pourront s'étendre aux alliés de l'OTAN hors UE et, sous conditions, à l'Ukraine et à la Moldavie ; Parlement et Conseil doivent encore adopter l'accord."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord conclu après une longue nuit",
+        "text": "Les négociateurs du Conseil, sous présidence irlandaise, et du Parlement européen ont trouvé le 10 décembre 2026 un accord politique provisoire sur le règlement relatif à la mobilité militaire. Le texte avait été proposé par la Commission en novembre 2025 et les négociations avaient commencé en septembre 2026. Le rapporteur de la commission des transports, le Letton Roberts Zīle, évoque un accord trouvé « après une longue nuit de discussions ». L'objectif est d'accélérer et de simplifier les déplacements de troupes et d'équipements dans l'Union, en temps de paix, de crise ou de conflit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq jours pour une autorisation",
+        "text": "Certaines autorisations de transport militaire devront être délivrées dans un délai de cinq jours calendaires, sur la base de formulaires communs à tous les États membres ; les autorisations permanentes passeront par une simple notification. Un système d'information numérique gérera les demandes et les formalités douanières ; il devra fonctionner au plus tard fin 2029. Les mêmes règles s'appliqueront aux transports effectués par les armées et par leurs sous-traitants civils. Chaque État désignera un coordinateur national pour le transport militaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mécanisme de crise et un pool de solidarité",
+        "text": "Un système de réponse renforcé, baptisé EMMERS, permettra des transports militaires à grande échelle dans des circonstances exceptionnelles. Activé par le Conseil pour six mois au plus, il donnera aux forces armées un accès prioritaire aux infrastructures de transport. Les États devront recenser et protéger les infrastructures stratégiques à double usage, comme les ponts, les voies ferrées et les ports. Un pool de solidarité, que la Commission devra mettre en place dans les douze mois suivant l'entrée en vigueur, permettra de partager des capacités de transport et de logistique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Souveraineté nationale et partenaires extérieurs",
+        "text": "Le texte cherche un équilibre : les États membres gardent le dernier mot sur les opérations qui traversent leur territoire et sur la mobilisation de leurs moyens, même en cas de crise. Il ouvre aussi la porte aux alliés de l'OTAN qui ne sont pas membres de l'UE et, sous certaines conditions, à l'Ukraine et à la Moldavie, qui pourront bénéficier des procédures simplifiées. Sa portée réelle dépendra de l'adoption formelle par le Parlement et le Conseil, puis de la mise en service du système numérique, attendue d'ici fin 2029."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Conseil de l'UE — Military mobility: Council and Parliament strike a deal, 10 décembre 2026",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+      },
+      {
+        "label": "Parlement européen — Deal to secure military mobility in the EU, communiqué de presse",
+        "url": "https://www.europarl.europa.eu/news/ro/press-room/20261204IPR49241/deal-to-secure-military-mobility-in-the-eu"
+      },
+      {
+        "label": "Eunews — EU agreement on military mobility: transit permits within five days, 10 décembre 2026",
+        "url": "https://www.eunews.it/en/2026/12/10/eu-agreement-on-military-mobility-transit-permits-within-five-days/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "calendrier-mobilite-militaire",
+        "kind": "explication",
+        "headline": "Du projet de la Commission au système numérique de 2029",
+        "source": {
+          "label": "Conseil de l'UE, communiqué du 10 décembre 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "military convoy trucks",
+        "steps": [
+          {
+            "label": "Novembre 2025",
+            "text": "La Commission propose le règlement sur la mobilité militaire.",
+            "nature": "fait"
+          },
+          {
+            "label": "Septembre 2026",
+            "text": "Début des négociations entre le Conseil et le Parlement.",
+            "nature": "fait"
+          },
+          {
+            "label": "10 décembre 2026",
+            "text": "Accord politique provisoire, à adopter formellement par les deux institutions.",
+            "nature": "fait"
+          },
+          {
+            "label": "Fin 2029 au plus tard",
+            "text": "Mise en service du système d'information numérique pour les autorisations et la douane.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "delai-autorisation-transport",
+        "kind": "stat",
+        "headline": "Cinq jours calendaires pour accorder certaines autorisations de transport militaire",
+        "source": {
+          "label": "Conseil de l'UE, communiqué du 10 décembre 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "railway flatcar tanks",
+        "measure": {
+          "value": 5,
+          "unit": "jours calendaires",
+          "label": "Délai maximal pour certaines autorisations de transport militaire",
+          "scope": "États membres de l'UE",
+          "period": "règlement en cours d'adoption, décembre 2026"
+        },
+        "context": "Le délai repose sur des informations et des formulaires communs à tous les États membres."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que permet le mécanisme d'urgence EMMERS prévu par le règlement européen sur la mobilité militaire ?",
+        "answer": "Activé par le Conseil pour six mois au plus en cas de crise, il donne aux forces armées un accès prioritaire aux infrastructures de transport."
+      }
+    ]
+  },
+  {
+    "slug": "ue-inde-les-vingt-sept-autorisent-la-signature-de-l-accord-de-libre-echange",
+    "title": "UE-Inde : les Vingt-Sept autorisent la signature de l'accord de libre-échange",
+    "summary": "Le Conseil de l'UE a approuvé le 9 décembre 2026 la signature et l'application provisoire de l'accord de libre-échange avec l'Inde, conclu politiquement en janvier. La signature est prévue le 16 décembre à Bruxelles, pendant la visite du Premier ministre indien Narendra Modi. Chiffres de la Commission européenne, décision rapportée par Kurs.com.ua et l'agence indienne ANI ; le Parlement européen doit encore donner son approbation.",
+    "topic": "economie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Inde supprimera ses droits de douane sur des biens représentant 93 % de la valeur de ses importations venant de l'UE ; l'UE libéralisera totalement 91,4 % de ses importations indiennes.",
+      "Selon la Commission, les exportateurs européens pourraient économiser environ 4 milliards d'euros de droits de douane par an.",
+      "Après la signature prévue le 16 décembre, l'accord doit être approuvé par le Parlement européen ; une application provisoire peut commencer avant l'entrée en vigueur complète."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Feu vert du Conseil avant la signature",
+        "text": "Le 9 décembre 2026, le Conseil de l'UE a approuvé la signature et l'application provisoire de l'accord de libre-échange entre l'Union européenne et l'Inde. L'accord politique avait été conclu le 27 janvier 2026, lors du sommet UE-Inde de New Delhi, au terme de négociations ouvertes en 2007, suspendues en 2013 et relancées en juin 2022. La Commission avait transmis sa proposition de signature au Conseil en septembre 2026. La signature est prévue le 16 décembre à Bruxelles, en marge d'une rencontre des dirigeants pendant la tournée européenne du Premier ministre indien Narendra Modi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoit l'accord",
+        "text": "L'Inde éliminera ses droits de douane sur des biens représentant 93 % de la valeur de ses importations venant de l'UE et les réduira en partie sur 3,6 % supplémentaires. L'UE libéralisera totalement 91,4 % de ses importations venant d'Inde. Les droits indiens sur les voitures passeront de 110 % à 10 %, dans la limite d'un quota de 250 000 véhicules ; ceux sur le vin passeront de 150 % à un niveau de 20 à 30 %. La plupart des machines et des médicaments seront exonérés. Selon la Commission, les exportateurs européens pourraient économiser environ 4 milliards d'euros par an. L'accord ouvre aussi les marchés indiens de services et renforce la protection de la propriété intellectuelle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un commerce déjà important",
+        "text": "En 2025, les échanges entre l'UE et l'Inde ont atteint 118 milliards d'euros pour les biens et 67 milliards d'euros pour les services. Plus de 6 000 entreprises européennes sont présentes en Inde. Des accords séparés sur la protection des investissements et sur les indications géographiques sont encore en négociation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les étapes qui restent",
+        "text": "La signature ne suffit pas : selon la Commission, le Parlement européen doit donner son approbation, puis le Conseil prendre une décision de conclusion ; l'Inde doit de son côté ratifier l'accord. L'application provisoire ne pourra commencer qu'une fois que les deux parties auront notifié l'achèvement de leurs procédures internes. Les gains annoncés restent des estimations de la Commission, qui dépendront du rythme réel des baisses de droits."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — The EU-India trade agreement",
+        "url": "https://commission.europa.eu/node/48669_en"
+      },
+      {
+        "label": "Kurs.com.ua — EU Council approves signing of large-scale free trade agreement with India, 9 décembre 2026",
+        "url": "https://kurs.com.ua/en/novost/1491892-rada-es-shvalila-pidpisannja-masshtabnoyi-ugodi-pro-vilnu-torgivlju-z-indieju"
+      },
+      {
+        "label": "Asianet Newsable (ANI) — EU Council formally authorizes landmark India-EU free trade agreement, 10 décembre 2026",
+        "url": "https://newsable.asianetnews.com/world/eu-council-formally-authorizes-landmark-india-eu-free-trade-agreement-articleshow-lg9i7xc"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'application provisoire d'un accord commercial de l'UE ?",
+        "answer": "C'est la mise en œuvre de l'accord avant son entrée en vigueur complète, une fois que les deux parties ont notifié l'achèvement de leurs procédures internes."
+      }
+    ]
+  },
+  {
+    "slug": "marelli-fermeture-de-l-usine-de-venaria-et-cession-des-suspensions-a-stellantis",
+    "title": "Marelli : fermeture de l'usine de Venaria et cession des suspensions à Stellantis",
+    "summary": "L'équipementier automobile Marelli, sous protection du chapitre 11 de la loi américaine sur les faillites depuis juin 2025, a présenté le 9 décembre 2026 au ministère italien des Entreprises son plan pour l'Italie : fermeture de l'usine de phares de Venaria Reale d'ici fin 2027, cession de la branche suspensions à Stellantis et 323 millions d'euros d'investissements sur cinq ans. Faits rapportés par l'agence Teleborsa et le Journal de l'Automobile ; les chiffres de transferts et de suppressions de postes restent des estimations provisoires.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'usine de phares de Venaria Reale, près de Turin, fermera d'ici fin 2027, et la branche suspensions de Marelli doit passer chez Stellantis en 2027.",
+      "Selon Teleborsa, environ 1 700 ouvriers rejoindraient Stellantis et au moins 300 postes seraient supprimés, une estimation provisoire selon Marelli.",
+      "Marelli prévoit 323 millions d'euros d'investissements en Italie sur cinq ans et scindera ses activités en quatre sociétés au 1er janvier 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plan présenté au ministère",
+        "text": "Le 9 décembre 2026, Marelli a présenté au ministère italien des Entreprises et du Made in Italy (Mimit) son plan pour ses sites italiens. L'équipementier, issu de l'ancienne Magneti Marelli, est placé depuis juin 2025 sous la protection du chapitre 11 de la loi américaine sur les faillites, devant un tribunal du Delaware. Selon Teleborsa, l'audience sur l'approbation de son plan de restructuration a été repoussée du 8 au 16 décembre ; ses créanciers, emmenés par le fonds Strategic Value Partners, en prendraient le contrôle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Venaria fermée, les suspensions chez Stellantis",
+        "text": "L'usine de phares de Venaria Reale, près de Turin, doit fermer d'ici la fin de 2027. La branche suspensions, dont les sites italiens sont Melfi, Sulmona et Rivalta, sera cédée à Stellantis, son unique client depuis 1998 selon le Journal de l'Automobile ; l'opération doit être finalisée en 2027. Teleborsa évoque environ 1 700 ouvriers transférés à Stellantis et au moins 300 suppressions de postes parmi les cadres et employés et à Venaria, dont 145 dans l'ingénierie ; Marelli parle d'estimations préliminaires encore en cours d'examen. Marelli emploie aujourd'hui 5 900 personnes en Italie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre sociétés au 1er janvier 2027",
+        "text": "À partir du 1er janvier 2027, les activités électronique, propulsion, technologies vertes et sport automobile deviendront des sociétés distinctes. Selon Teleborsa, Marelli Propulsion Italy comptera 1 663 salariés, Marelli Electronics Italy 893, Marelli Green Technologies Italy 279 et Marelli Motorsport Italy 168. Le groupe prévoit 323 millions d'euros d'investissements en Italie sur cinq ans, dont 117,9 millions pour la propulsion."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des chiffres encore mouvants",
+        "text": "Les décomptes divergent selon les sources : le Journal de l'Automobile cite des estimations de la presse italienne allant de 1 600 à 1 700 salariés transférés, et des syndicats qui voient Marelli garder environ 4 200 de ses 5 900 salariés italiens, tandis que Teleborsa évoque un périmètre inférieur à 4 000. L'accord avec Stellantis n'est qu'un accord de principe dont les détails restent à fixer, et l'issue dépend aussi de la décision attendue du tribunal du Delaware. Le cas illustre les difficultés des fournisseurs européens dépendants d'un seul constructeur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Teleborsa — Marelli, al Mimit il piano: ramo sospensioni a Stellantis, chiude Venaria, 9 décembre 2026",
+        "url": "https://www.teleborsa.it/News/2026/12/09/marelli-al-mimit-il-piano-ramo-sospensioni-a-stellantis-chiude-venaria-153.html"
+      },
+      {
+        "label": "Journal de l'Automobile — Marelli dévoile son plan qui transfère 1 600 salariés chez Stellantis, 10 décembre 2026",
+        "url": "https://journalauto.com/industrie/marelli-devoile-son-plan-qui-transfere-1-600-salaries-chez-stellantis/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "marelli-quatre-societes",
+        "kind": "comparaison",
+        "headline": "Les effectifs des quatre sociétés italiennes créées par Marelli au 1er janvier 2027",
+        "source": {
+          "label": "Teleborsa, 9 décembre 2026",
+          "url": "https://www.teleborsa.it/News/2026/12/09/marelli-al-mimit-il-piano-ramo-sospensioni-a-stellantis-chiude-venaria-153.html"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "automotive electronics assembly line",
+        "items": [
+          {
+            "value": 1663,
+            "unit": "salariés",
+            "label": "Marelli Propulsion Italy",
+            "scope": "Italie",
+            "period": "à partir du 1er janvier 2027"
+          },
+          {
+            "value": 893,
+            "unit": "salariés",
+            "label": "Marelli Electronics Italy",
+            "scope": "Italie",
+            "period": "à partir du 1er janvier 2027"
+          },
+          {
+            "value": 279,
+            "unit": "salariés",
+            "label": "Marelli Green Technologies Italy",
+            "scope": "Italie",
+            "period": "à partir du 1er janvier 2027"
+          },
+          {
+            "value": 168,
+            "unit": "salariés",
+            "label": "Marelli Motorsport Italy",
+            "scope": "Italie",
+            "period": "à partir du 1er janvier 2027"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "marelli-investissements-italie",
+        "kind": "stat",
+        "headline": "323 millions d'euros d'investissements prévus en Italie sur cinq ans",
+        "source": {
+          "label": "Teleborsa, 9 décembre 2026",
+          "url": "https://www.teleborsa.it/News/2026/12/09/marelli-al-mimit-il-piano-ramo-sospensioni-a-stellantis-chiude-venaria-153.html"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "car headlight factory",
+        "measure": {
+          "value": 323,
+          "unit": "millions d'euros",
+          "label": "Investissements prévus par Marelli en Italie",
+          "scope": "Sites italiens de Marelli",
+          "period": "cinq ans"
+        },
+        "context": "Dont 117,9 millions d'euros pour la propulsion."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que prévoit le plan de Marelli pour sa branche suspensions en Italie ?",
+        "answer": "Elle doit être cédée à Stellantis, avec ses sites de Melfi, Sulmona et Rivalta, une opération à finaliser en 2027."
+      }
+    ]
+  },
+  {
+    "slug": "eolien-en-mer-la-belgique-relance-le-21-decembre-l-appel-d-offres-princesse",
+    "title": "Éolien en mer : la Belgique relance le 21 décembre l'appel d'offres Princesse-Élisabeth",
+    "summary": "Le ministre belge de l'Énergie, Mathieu Bihet, a annoncé le 8 décembre 2026 que l'appel d'offres pour le premier parc de la zone Princesse-Élisabeth, en mer du Nord, sera relancé le 21 décembre. Suspendue en 2025, la procédure revient avec un contrat pour différence unique, un délai de construction allongé et des critères européens limitant les turbines d'origine chinoise. Faits recoupés auprès de l'agence Belga (The Brussels Times), d'Offshorewind.biz et d'Enerdata ; résultats attendus fin 2027.",
+    "topic": "energie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le premier lot de la zone Princesse-Élisabeth peut accueillir jusqu'à 735 mégawatts et produire jusqu'à 2,6 térawattheures par an ; l'appel d'offres rouvre le 21 décembre 2026.",
+      "Tous les candidats concourront pour un contrat pour différence à double sens ; la Commission européenne a validé en novembre 2026 ce régime d'aide de 2,04 milliards d'euros.",
+      "Au moins 75 % des éoliennes ne devront être ni d'origine chinoise ni assemblées en Chine, en application du règlement européen pour une industrie « zéro net »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une procédure relancée après un an d'arrêt",
+        "text": "Le 8 décembre 2026, le ministre fédéral de l'Énergie, Mathieu Bihet, a annoncé que l'appel d'offres pour le premier parc éolien de la zone Princesse-Élisabeth serait relancé le 21 décembre, après la publication d'un arrêté royal fixant les nouvelles règles. Selon Offshorewind.biz, cet arrêté est paru au Moniteur belge le 8 décembre et entre en vigueur le 18 décembre. La procédure, lancée sous la législature précédente, avait été interrompue en 2025 par le gouvernement de Bart De Wever en raison d'incertitudes sur le mécanisme de soutien, sur sa conformité aux règles européennes d'aides d'État, sur le calendrier de l'île énergétique et sur le renforcement du réseau électrique. Le gouvernement fédéral a approuvé le nouveau cadre en juillet 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "735 mégawatts reliés par une île artificielle",
+        "text": "Ce premier lot peut accueillir jusqu'à 735 mégawatts et produire jusqu'à 2,6 térawattheures d'électricité par an. La zone Princesse-Élisabeth compte trois sites, pour une capacité prévue d'environ 3,5 gigawatts au total. Le parc sera raccordé par l'île Princesse-Élisabeth, que le gestionnaire de réseau Elia construit à environ 45 kilomètres de la côte belge. Les résultats de l'appel d'offres sont attendus au quatrième trimestre 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un contrat unique et des critères européens",
+        "text": "Tous les candidats seront mis en concurrence pour un même contrat pour différence à double sens : l'État complète la recette du producteur quand les prix de marché tombent sous un niveau convenu et récupère l'excédent quand ils le dépassent. Le prix d'exercice le plus bas l'emporte. La Commission européenne a autorisé en novembre 2026 ce régime d'aide, évalué à 2,04 milliards d'euros. Les exigences administratives et financières ont été allégées et le délai maximal de construction passe de quatre à cinq ans. La présélection intègre les critères du règlement européen pour une industrie « zéro net » : au moins 75 % des éoliennes ne doivent être ni d'origine chinoise ni assemblées en Chine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "La relance ne garantit pas l'intérêt des industriels : le calendrier de l'île énergétique et du réseau à terre, qui avait contribué à l'arrêt de 2025, reste une contrainte, et le résultat ne sera connu qu'en fin d'année 2027. Le ministre présente les critères sur l'origine des turbines comme un moyen de ne pas dépendre d'un petit nombre de fournisseurs, mais leur effet sur le prix final ne pourra être mesuré qu'au vu des offres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Brussels Times (Belga) — North Sea wind plot tender to be relaunched on 21 December, 8 décembre 2026",
+        "url": "https://www.brusselstimes.com/2441846/north-sea-wind-plot-tender-to-be-relaunched-on-21-december"
+      },
+      {
+        "label": "Offshorewind.biz — Belgium to relaunch first Princess Elisabeth Zone offshore wind tender on 21 December, 9 décembre 2026",
+        "url": "https://www.offshorewind.biz/2026/12/09/belgium-to-relaunch-first-princess-elisabeth-zone-offshore-wind-tender-on-21-december"
+      },
+      {
+        "label": "Enerdata — Belgium sets new tender for 735 MW Princess Elisabeth offshore wind park, 10 décembre 2026",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/belgium-sets-new-tender-735-mw-princess-elisabeth-offshore-wind-park.html"
+      },
+      {
+        "label": "The Brussels Times — EU approves €2 billion Belgian support scheme for offshore wind turbines, 10 novembre 2026",
+        "url": "https://www.brusselstimes.com/2401458/eu-approves-e2-billion-belgian-support-scheme-for-offshore-wind-turbines"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Comment fonctionne un contrat pour différence à double sens dans l'éolien en mer ?",
+        "answer": "L'État complète la recette du producteur quand les prix de marché tombent sous un niveau convenu, et récupère l'excédent quand ils le dépassent."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-usagees-un-institut-allemand-recupere-le-lithium-par-electrochimie",
+    "title": "Batteries usagées : un institut allemand récupère le lithium par électrochimie",
+    "summary": "Le 10 décembre 2026, la Commission européenne a mis en avant eLiRec, un projet de l'Institut Leibniz pour les nouveaux matériaux (INM) de Sarrebruck, soutenu par le Fonds européen de développement régional. Le procédé récupère le lithium des solutions issues du recyclage des batteries grâce à des électrodes et un courant électrique, sans hautes températures ni produits chimiques agressifs. Il reste à le tester en conditions réelles et à l'échelle industrielle.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le procédé eLiRec utilise des électrodes, par exemple en phosphate de fer lithié, qui captent les ions lithium d'un liquide de recyclage puis les relâchent dans un autre liquide lorsqu'on applique un courant, selon la Commission européenne.",
+      "L'INM présente cette méthode comme une alternative aux procédés à haute température, aux produits chimiques agressifs et aux séparations en plusieurs étapes ; le projet a reçu un prix REGIOSTARS 2026, selon l'institut.",
+      "Les prochaines étapes annoncées sont des essais en conditions réalistes, une évaluation de la rentabilité à l'échelle industrielle et une collaboration avec des recycleurs et des fabricants de batteries."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que présente la Commission",
+        "text": "La direction générale de l'environnement de la Commission européenne a publié le 10 décembre 2026 un article consacré à eLiRec, un projet de l'Institut Leibniz pour les nouveaux matériaux (INM), situé à Sarrebruck, dans la Sarre, en Allemagne. Le projet a bénéficié du Fonds européen de développement régional (FEDER). Il vise à récupérer le lithium contenu dans les liquides produits lors du recyclage des batteries."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment fonctionne le procédé",
+        "text": "Des matériaux d'électrode, comme le phosphate de fer lithié, absorbent les ions lithium présents dans la solution de recyclage. Lorsqu'on leur applique un courant électrique, ils les relâchent dans un autre liquide, où le lithium peut être récupéré. Selon l'INM, la méthode s'inspire de la déionisation capacitive, une technique de dessalement, mais emploie des électrodes de batterie sélectives pour le lithium. L'institut la présente comme une façon d'éviter les hautes températures, les produits chimiques agressifs et les séparations en plusieurs étapes. Le projet est dirigé par Volker Presser, responsable des matériaux pour l'énergie à l'INM."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des résultats de laboratoire encore limités",
+        "text": "La page du projet cite, pour un système de référence en flux continu testé avec de l'eau de mer simulée, une pureté du lithium de 93,5 % et une consommation de 2,5 Wh d'électricité par gramme de lithium, d'après une publication de 2022. Ces chiffres ne portent pas sur des solutions réelles de recyclage de batteries. L'article de la Commission ne donne ni budget, ni durée, ni capacité de traitement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu pour l'économie circulaire",
+        "text": "Le lithium entre dans la fabrication des batteries des véhicules électriques et du stockage d'énergie. Le récupérer dans les batteries usagées réduit le besoin d'extraction minière. La Commission rattache ce projet à sa stratégie d'économie circulaire. Les prochaines étapes annoncées sont des essais en conditions réalistes, une évaluation de la rentabilité à l'échelle industrielle et des collaborations entre chercheurs, recycleurs et fabricants de batteries : la viabilité économique du procédé n'est donc pas encore démontrée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement, « Batteries inspire positive solution for lithium recovery », 10 décembre 2026",
+        "url": "https://environment.ec.europa.eu/news/batteries-inspire-positive-solution-lithium-recovery-2026-12-10_en"
+      },
+      {
+        "label": "Institut Leibniz pour les nouveaux matériaux (INM), page du projet eLiRec",
+        "url": "https://www.leibniz-inm.de/en/elirec/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Comment le procédé eLiRec récupère-t-il le lithium d'un liquide de recyclage ?",
+        "answer": "Des électrodes, par exemple en phosphate de fer lithié, captent les ions lithium puis les relâchent dans un autre liquide quand on applique un courant électrique."
+      }
+    ]
+  },
+  {
+    "slug": "whatsapp-le-royaume-uni-enquete-sur-meta-pour-avoir-ecarte-les-assistants-ia",
+    "title": "WhatsApp : le Royaume-Uni enquête sur Meta pour avoir écarté les assistants IA rivaux",
+    "summary": "L'Autorité britannique de la concurrence et des marchés (CMA) a ouvert le 9 décembre 2026 une enquête pour abus de position dominante contre Meta. Elle le soupçonne d'empêcher les agents d'intelligence artificielle concurrents d'échanger avec les utilisateurs de WhatsApp, alors que Meta y met en avant son propre agent, Muse. La CMA envisage des mesures provisoires ; elle n'a pas conclu à une infraction.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La CMA a ouvert le 9 décembre 2026 une enquête au titre du chapitre II du Competition Act 1998, qui interdit l'abus de position dominante, sur le traitement des agents d'IA tiers par WhatsApp au Royaume-Uni.",
+      "Elle reproche à Meta d'empêcher des agents d'IA tiers d'atteindre les utilisateurs de WhatsApp, y compris en retirant un accès dont certains disposaient, alors que Meta a lancé son agent Muse au Royaume-Uni le 23 novembre 2026.",
+      "La CMA est disposée à imposer des mesures provisoires obligeant Meta à rétablir les conditions d'accès antérieures pendant l'enquête ; Meta doit d'abord pouvoir présenter ses observations, et aucune infraction n'est établie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une enquête pour abus de position dominante",
+        "text": "Le 9 décembre 2026, la Competition and Markets Authority (CMA), l'autorité britannique de la concurrence, a annoncé l'ouverture d'une enquête contre Meta, maison mère de WhatsApp, Facebook et Instagram. Elle repose sur le chapitre II du Competition Act 1998, la loi qui interdit l'abus de position dominante. La CMA soupçonne Meta d'empêcher des agents d'intelligence artificielle tiers, c'est-à-dire des assistants capables de converser ou d'agir pour l'utilisateur, d'échanger avec les utilisateurs de WhatsApp, y compris en retirant un accès dont certains disposaient auparavant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Muse, l'agent de Meta, mis en avant",
+        "text": "Selon la CMA, Meta a lancé son propre agent d'IA, Muse, au Royaume-Uni le 23 novembre 2026, avec un accès direct et visible aux utilisateurs de WhatsApp. Sa directrice générale, Sarah Cardell, se dit préoccupée que Meta empêche les consommateurs d'accéder à des agents concurrents par WhatsApp. Selon Euronews, l'Ofcom, le régulateur britannique des communications, attribue à WhatsApp 92 % du marché britannique de la messagerie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des mesures provisoires envisagées",
+        "text": "La CMA se dit disposée à imposer des mesures provisoires pendant l'enquête : Meta devrait alors proposer les conditions d'accès en vigueur auparavant et laisser d'autres agents d'IA fonctionner sur WhatsApp. Aucune décision n'est prise : Meta doit d'abord pouvoir présenter ses observations, et la CMA examinera aussi les éléments fournis par les entreprises concernées. L'autorité précise qu'elle n'a tiré aucune conclusion sur une éventuelle infraction. Elle devra d'abord établir si Meta occupe une position dominante sur un ou plusieurs marchés britanniques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un dossier déjà ouvert à Bruxelles",
+        "text": "La CMA rappelle que la Commission européenne enquête sur des griefs similaires et a déjà imposé ses propres mesures provisoires. Selon Euronews, Meta avait interdit en janvier 2026 les assistants d'IA généralistes tiers sur WhatsApp, puis remplacé cette interdiction en mars par des frais d'accès élevés ; en juin, la Commission européenne lui a ordonné de rétablir un accès gratuit dans l'Espace économique européen aux conditions d'avant l'interdiction, le temps de son enquête. La messagerie devient ainsi un point d'entrée disputé pour les assistants d'IA."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CMA (gov.uk), « CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp », 9 décembre 2026",
+        "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+      },
+      {
+        "label": "Euronews, « UK launches investigation into Meta's AI dominance on WhatsApp », 9 décembre 2026",
+        "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une mesure provisoire dans une enquête de concurrence ?",
+        "answer": "Une obligation imposée pendant l'enquête, avant toute conclusion ; pour WhatsApp, la CMA envisage d'obliger Meta à rétablir l'accès antérieur des agents d'IA rivaux."
+      }
+    ]
+  },
+  {
+    "slug": "soudan-du-sud-huit-zones-de-l-est-menacees-de-famine-d-ici-l-ete-2027-selon-l",
+    "title": "Soudan du Sud : huit zones de l'est menacées de famine d'ici l'été 2027, selon l'ONU",
+    "summary": "Le 10 décembre 2026, la FAO, le PAM et l'UNICEF ont alerté sur un risque de famine dans huit zones de cinq comtés de l'est du Soudan du Sud entre avril et juillet 2027, d'après les dernières projections du Cadre intégré de classification de la sécurité alimentaire (IPC), rapportées par ONU Info. Selon l'agence Reuters, un comité d'experts doit encore dire s'il faut déclarer une famine. Les chiffres sont des projections, pas des constats.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon les projections IPC citées par ONU Info, 8,7 millions de personnes, soit 58 % de la population étudiée, seraient en insécurité alimentaire aiguë entre avril et juillet 2027, près de 900 000 de plus qu'en 2026.",
+      "Jusqu'à 110 000 personnes pourraient être en situation de « catastrophe » alimentaire dès avril 2027, contre 73 000 en avril 2026 ; huit zones des comtés d'Akobo, Uror, Nyirol, Luakpiny/Nasir et Ulang risquent de basculer dans la famine dans un scénario pessimiste jugé plausible.",
+      "D'après Reuters, le comité d'examen de la famine de l'IPC doit se prononcer dans les semaines suivantes ; des sources diplomatiques et humanitaires citées par l'agence affirment que le gouvernement refuse de coopérer avec ce comité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les agences de l'ONU",
+        "text": "Dans un article publié le 10 décembre 2026, ONU Info rapporte l'alerte de trois agences des Nations unies, l'Organisation pour l'alimentation et l'agriculture (FAO), le Programme alimentaire mondial (PAM) et l'UNICEF. D'après les projections de l'IPC, l'outil commun utilisé pour classer la gravité des crises alimentaires, 8,7 millions de personnes, soit 58 % de la population étudiée, connaîtraient une insécurité alimentaire aiguë d'avril à juillet 2027, la période de soudure qui précède les récoltes. C'est près de 900 000 personnes de plus qu'en 2026. Jusqu'à 110 000 personnes pourraient se trouver en situation de « catastrophe » dès avril 2027, contre 73 000 en avril 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Huit zones de l'est sous la menace",
+        "text": "Le scénario le plus pessimiste, jugé plausible, verrait huit zones de cinq comtés de l'est basculer dans la famine entre avril et juillet 2027 : Akobo, Uror, Nyirol, Luakpiny/Nasir et Ulang. Il suppose une intensification des combats, des inondations qui isolent des communautés et une interruption de l'aide. Les agences citent aussi la malnutrition : 2,2 millions d'enfants de moins de cinq ans auraient besoin d'un traitement contre la malnutrition aiguë entre juillet 2026 et juin 2027, dont 681 000 pour la forme sévère, ainsi que 1,2 million de femmes enceintes ou allaitantes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les causes avancées",
+        "text": "Les agences mettent en avant la destruction des moyens de subsistance, les violences, notamment dans l'État de Jonglei et le long du fleuve Sobat, des sécheresses prolongées liées au phénomène El Niño, des inondations et l'instabilité économique. Elles relèvent aussi que les financements humanitaires diminuent alors que les besoins augmentent. Depuis la création de l'IPC, six famines ont été recensées dans le monde, dont deux au Soudan du Sud, en 2017 et en 2020."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une déclaration de famine encore incertaine",
+        "text": "Une famine n'est pas déclarée par les agences elles-mêmes : un comité d'experts de l'IPC, le Famine Review Committee, examine les données. Selon un article de Reuters du 9 décembre 2026, ce comité devait se prononcer dans un délai d'environ deux semaines. L'agence rapporte que, selon sept sources diplomatiques et humanitaires, le gouvernement sud-soudanais refuse de coopérer avec lui ; un porte-parole n'a pas répondu à ses questions détaillées. Reuters note par ailleurs que le président Salva Kiir a signé le 25 novembre un décret demandant la libre circulation de l'aide humanitaire."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut encore changer",
+        "text": "Ces chiffres sont des projections qui reposent sur des hypothèses de combats, d'inondations et d'accès humanitaire. Les agences jugent que le pire n'est pas inévitable si l'aide alimentaire et nutritionnelle est renforcée rapidement et si l'accès aux zones isolées est garanti."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, « Le Soudan du Sud de nouveau menacé par la famine », 10 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1159988"
+      },
+      {
+        "label": "Reuters via TimesLIVE, « Inside the hunger zone in South Sudan as famine looms », 9 décembre 2026",
+        "url": "https://www.timeslive.co.za/news/africa/2026-12-09-inside-the-hunger-zone-in-south-sudan-as-famine-looms/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qui décide de déclarer officiellement une famine dans le cadre de l'IPC ?",
+        "answer": "Un comité d'experts de l'IPC, le Famine Review Committee, qui examine les données avant toute déclaration."
+      },
+      {
+        "question": "Combien de famines l'IPC a-t-il recensées dans le monde depuis sa création ?",
+        "answer": "Six, dont deux au Soudan du Sud, en 2017 et en 2020."
+      }
+    ]
+  },
+  {
+    "slug": "station-spatiale-six-experiences-pour-apprendre-a-construire-sur-la-lune-et-sur",
+    "title": "Station spatiale : six expériences pour apprendre à construire sur la Lune et sur Mars",
+    "summary": "La NASA a présenté le 10 décembre 2026 six expériences livrées à la Station spatiale internationale par la mission de ravitaillement CRS-25 de Northrop Grumman, lancée le 29 novembre. Modules qui s'assemblent seuls, fibre de carbone, béton lunaire, brasage et soudage robotisé : elles testent des techniques utiles à de futures infrastructures. Les essais de soudage de Lockheed Martin sont prévus en 2027 ; aucun résultat n'est encore publié.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La cargaison de la mission CRS-25, partie le 29 novembre 2026 de Cap Canaveral sur une fusée Falcon 9 de SpaceX à bord d'un vaisseau Cygnus XL, comprend six expériences consacrées à la construction dans l'espace, selon la NASA.",
+      "L'expérience JOINS de Lockheed Martin doit mener 24 démonstrations de soudage et d'inspection sur de l'aluminium et de l'acier inoxydable, exposées à l'extérieur de la station via le sas Bishop de Voyager ; les démonstrations sont prévues en 2027.",
+      "D'autres essais portent sur des modules magnétiques qui s'assemblent seuls en sphère, de la fibre de carbone durcie en microgravité, des mousses tirées de matériaux lunaires simulés et un béton qui change de couleur sous l'effet des radiations."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une cargaison tournée vers la construction",
+        "text": "Le vaisseau Cygnus XL de Northrop Grumman a décollé le 29 novembre 2026 à 10 h 47, heure de la côte est des États-Unis, depuis Cap Canaveral, en Floride, sur une fusée Falcon 9 de SpaceX, pour la mission de ravitaillement CRS-25. Selon Northrop Grumman, il emportait environ 11 000 livres de fret, soit près de 5 tonnes, et devait rejoindre la station le 1er décembre. Dans un article du 10 décembre, la NASA détaille six expériences de cette cargaison, financées pour la NASA et le laboratoire national de l'ISS, qui préparent de futures infrastructures sur la Lune et sur Mars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Assembler et fabriquer en apesanteur",
+        "text": "TESSERAE Gen 5 teste des tuiles autonomes aux bords aimantés qui doivent s'assembler seules en une structure sphérique ; le projet prolonge des travaux de l'Aurelia Institute. Voyager Rapid Extrusion, mené par l'université de l'Illinois à Urbana-Champaign et Champaign-Urbana Aerospace, essaie de fabriquer des pièces en fibre de carbone avec une résine qui se conserve des mois et durcit plus tard, avec moins de temps et d'énergie qu'une colle époxy classique. POSITIVE, conduit par Admantis, produit des mousses et matériaux poreux à partir de matériaux lunaires simulés, pour les comparer à des échantillons faits sur Terre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un béton lunaire qui signale les radiations",
+        "text": "Une autre expérience, soutenue par Aexa Aerospace, teste un béton fabriqué à partir de matériaux d'origine animale, issus d'insectes, et d'un simulant des ressources du pôle Sud lunaire. Ce béton change de couleur sous l'effet des radiations. Ses échantillons seront exposés à l'extérieur de la station pour mesurer combien de temps dure leur fluorescence et comment ils supportent les températures extrêmes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Braser et souder hors de la Terre",
+        "text": "SUBSA-BRAINS2, développée par l'université du Kentucky et Consolidated Safety Services, étudie le brasage, qui assemble des métaux avec un métal d'apport fondu et donne une liaison plus solide que la soudure à l'étain, au prix de températures plus élevées. JOINS, de Lockheed Martin, doit réaliser 24 démonstrations de soudage et d'inspection sur de l'aluminium et de l'acier inoxydable, à l'extérieur de la station, via le sas Bishop de l'entreprise Voyager. Selon Lockheed Martin, les essais, prévus en 2027, porteront sur le soudage par faisceau laser et le soudage par friction-malaxage ; des caméras suivront les soudures et les échantillons reviendront sur Terre quelques mois plus tard. Le projet a reçu 9,1 millions de dollars de la NASA au titre du programme Tipping Point, en plus d'un investissement de l'entreprise."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des essais, pas encore des résultats",
+        "text": "Ces expériences ne livrent pour l'instant aucun résultat : elles viennent d'arriver à bord ou attendent leur mise en service. Leur intérêt est de tester, dans le vide, l'apesanteur et le rayonnement réels, des techniques qui éviteraient d'envoyer depuis la Terre chaque pièce d'une future base. Les conclusions dépendront des analyses menées après le retour des échantillons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, « NASA's Space Station Research Advances Future Moon, Mars Infrastructure », 10 décembre 2026",
+        "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+      },
+      {
+        "label": "Northrop Grumman, mission NASA Commercial Resupply NG-25",
+        "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+      },
+      {
+        "label": "Lockheed Martin, « Lockheed Martin-developed JOINS to Test Robotic In-Space Welding », 29 novembre 2026",
+        "url": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding?asPDF=1"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "joins-demonstrations-soudage",
+        "kind": "stat",
+        "headline": "Lockheed Martin prévoit 24 démonstrations de soudage et d'inspection à l'extérieur de la station",
+        "source": {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "laser welding metal",
+        "measure": {
+          "value": 24,
+          "unit": "essais",
+          "label": "Démonstrations de soudage et d'inspection prévues par JOINS",
+          "scope": "Station spatiale internationale, exposition extérieure",
+          "period": "Mission CRS-25"
+        },
+        "context": "Sur aluminium et acier inoxydable, via le sas Bishop de Voyager."
+      },
+      {
+        "id": "joins-financement-nasa",
+        "kind": "stat",
+        "headline": "La NASA a accordé 9,1 millions de dollars au projet de soudage robotisé JOINS",
+        "source": {
+          "label": "Lockheed Martin",
+          "url": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding?asPDF=1"
+        },
+        "asOf": "2026-11-29",
+        "note": "S'y ajoute un investissement de l'entreprise, non chiffré.",
+        "imageQuery": "robotic arm workshop",
+        "measure": {
+          "value": 9.1,
+          "unit": "millions de dollars",
+          "label": "Contrat NASA Tipping Point pour JOINS",
+          "scope": "Lockheed Martin",
+          "period": "2026",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "construire-en-orbite-etapes",
+        "kind": "explication",
+        "headline": "Trois familles d'essais pour bâtir hors de la Terre",
+        "source": {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "carbon fiber fabric",
+        "steps": [
+          {
+            "label": "Assembler",
+            "text": "Des tuiles aimantées autonomes doivent s'assembler seules en une structure sphérique (TESSERAE Gen 5).",
+            "nature": "fait"
+          },
+          {
+            "label": "Fabriquer",
+            "text": "Fibre de carbone durcie en microgravité, mousses tirées de matériaux lunaires simulés et béton qui change de couleur sous les radiations.",
+            "nature": "fait"
+          },
+          {
+            "label": "Joindre",
+            "text": "Brasage d'alliages d'aluminium (SUBSA-BRAINS2) et soudage robotisé à l'extérieur de la station (JOINS).",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le brasage, testé dans l'expérience SUBSA-BRAINS2 ?",
+        "answer": "Une technique qui assemble des métaux avec un métal d'apport fondu ; elle donne une liaison plus solide que la soudure à l'étain mais demande des températures plus élevées."
+      },
+      {
+        "question": "Pourquoi tester la construction en orbite avant d'aller sur la Lune ou Mars ?",
+        "answer": "Pour éprouver dans le vide, l'apesanteur et le rayonnement réels des techniques qui éviteraient d'envoyer depuis la Terre chaque pièce d'une future base."
+      }
+    ]
+  },
+  {
     "slug": "sanctions-contre-la-russie-deux-pays-de-l-ue-manquent-encore-au-22e-paquet",
     "title": "Sanctions contre la Russie : deux pays de l'UE manquent encore au 22e paquet",
     "summary": "Le 9 décembre 2026, les ambassadeurs des Vingt-Sept ont presque bouclé le 22e paquet de sanctions contre la Russie, proposé par la Commission le 23 novembre : deux pays ne l'ont pas encore approuvé, selon des diplomates cités par le Kyiv Independent, qui ne les nomme pas. Parmi les réserves rapportées figurent celles de la Bulgarie, inquiète notamment de l'exclusion des sportifs russes, et du Danemark. Un accord est attendu le 11 décembre ; rien n'est encore adopté.",

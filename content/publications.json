@@ -1,5 +1,799 @@
 [
   {
+    "slug": "emballages-pourquoi-le-plastique-se-recycle-deux-fois-moins-que-le-papier-en",
+    "title": "Emballages : pourquoi le plastique se recycle deux fois moins que le papier en Europe",
+    "summary": "Dans l'Union européenne, 85,7 % des déchets d'emballages en papier et carton ont été recyclés en 2024, contre 42,3 % des emballages en plastique, selon Eurostat. Chaque matière a ses propres objectifs, fixés par une directive de 2018 : le plastique est la seule grande famille encore sous la barre prévue pour 2025.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Eurostat, l'Union européenne a recyclé en 2024 67,1 % de ses déchets d'emballages : 85,9 % pour l'acier, 85,7 % pour le papier et le carton, 75,3 % pour le verre, 58,9 % pour l'aluminium, 42,3 % pour le plastique et 39,2 % pour le bois.",
+      "La directive de 2018 sur les emballages fixait pour fin 2025 un recyclage d'au moins 65 % de tous les emballages et de 50 % pour le plastique, puis 70 % et 55 % pour fin 2030.",
+      "Le plastique est le matériau d'emballage ayant la plus forte intensité de carbone, souligne le règlement européen de 2025 ; à l'échelle mondiale, l'OCDE estimait en 2022 que seuls 9 % des déchets plastiques étaient recyclés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des taux très différents selon la matière",
+        "text": "Eurostat publie chaque année un taux de recyclage des déchets d'emballages, calculé pour suivre les objectifs européens. Pour 2024, dans l'Union à 27, il atteint 67,1 % pour l'ensemble des emballages, après 67,4 % en 2023. Derrière cette moyenne, les écarts sont grands : 85,9 % pour l'acier, 85,7 % pour le papier et le carton, 75,3 % pour le verre, 58,9 % pour l'aluminium, 42,3 % pour le plastique et 39,2 % pour le bois. Le taux du plastique a légèrement progressé, après 41,6 % en 2023."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des objectifs fixés matière par matière",
+        "text": "La directive (UE) 2018/852 a fixé des objectifs minimaux de recyclage, en poids. Pour le 31 décembre 2025 : 65 % de tous les déchets d'emballages, 50 % pour le plastique, 25 % pour le bois, 70 % pour les métaux ferreux, 50 % pour l'aluminium, 70 % pour le verre et 75 % pour le papier et le carton. Pour le 31 décembre 2030 : 70 % au total, 55 % pour le plastique, 30 % pour le bois, 80 % pour les métaux ferreux, 60 % pour l'aluminium, 75 % pour le verre et 85 % pour le papier et le carton. Un État membre pouvait reporter ces échéances de cinq ans au plus, dans la limite de 15 points de pourcentage et sans descendre sous 30 % pour aucun objectif. Selon EUR-Lex, ce texte n'est plus en vigueur depuis le 11 août 2026 : il a été remplacé par le règlement (UE) 2025/40 sur les emballages."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plastique, cas à part",
+        "text": "Le règlement de 2025 rappelle que 40 % des plastiques et 50 % du papier utilisés dans l'Union sont destinés aux emballages, et que ceux-ci représentent 36 % des déchets municipaux solides. Il qualifie le plastique de matériau d'emballage ayant la plus forte intensité de carbone et estime que, pour l'usage de combustibles fossiles, recycler les déchets plastiques est environ cinq fois mieux que les incinérer avec valorisation énergétique. Depuis le 1er janvier 2021, chaque État membre verse aussi au budget européen une contribution proportionnelle à ses déchets d'emballages en plastique non recyclés. Hors d'Europe, l'OCDE estimait en 2022 que seuls 9 % des déchets plastiques étaient recyclés dans le monde, et que la planète produisait deux fois plus de déchets plastiques que vingt ans plus tôt."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que disent, et ne disent pas, ces taux",
+        "text": "En 2024, un an avant l'échéance, les taux européens dépassaient déjà les objectifs de 2025 pour toutes les matières sauf le plastique, à 42,3 % pour un objectif de 50 %. Ces moyennes européennes cachent toutefois des écarts entre pays, et un taux de recyclage mesure ce qui entre dans la filière, pas forcément la qualité de la matière qui en sort."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, taux de recyclage des déchets d'emballages par type d'emballage (env_waspacr), mise à jour du 10 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspacr/default/table"
+      },
+      {
+        "label": "EUR-Lex, directive (UE) 2018/852 modifiant la directive 94/62/CE relative aux emballages",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018L0852"
+      },
+      {
+        "label": "EUR-Lex, règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32025R0040"
+      },
+      {
+        "label": "OCDE, Plastic pollution is growing relentlessly as waste management and recycling fall short, février 2022",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "taux-recyclage-emballages-2024",
+        "kind": "comparaison",
+        "headline": "En 2024, l'UE recyclait 85,7 % de ses emballages en papier et carton, mais 42,3 % de ses emballages en plastique",
+        "source": {
+          "label": "Eurostat, env_waspacr",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspacr/default/table"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "paper bale recycling plant",
+        "items": [
+          {
+            "value": 85.7,
+            "unit": "%",
+            "label": "Papier et carton",
+            "scope": "Union européenne à 27",
+            "period": "2024",
+            "denominator": "déchets d'emballages de cette matière produits dans l'année, en poids",
+            "decimals": 1
+          },
+          {
+            "value": 75.3,
+            "unit": "%",
+            "label": "Verre",
+            "scope": "Union européenne à 27",
+            "period": "2024",
+            "denominator": "déchets d'emballages de cette matière produits dans l'année, en poids",
+            "decimals": 1
+          },
+          {
+            "value": 58.9,
+            "unit": "%",
+            "label": "Aluminium",
+            "scope": "Union européenne à 27",
+            "period": "2024",
+            "denominator": "déchets d'emballages de cette matière produits dans l'année, en poids",
+            "decimals": 1
+          },
+          {
+            "value": 42.3,
+            "unit": "%",
+            "label": "Plastique",
+            "scope": "Union européenne à 27",
+            "period": "2024",
+            "denominator": "déchets d'emballages de cette matière produits dans l'année, en poids",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "objectifs-recyclage-2030",
+        "kind": "comparaison",
+        "headline": "Objectifs de recyclage pour fin 2030 fixés par la directive de 2018 : 85 % pour le papier, 55 % pour le plastique",
+        "source": {
+          "label": "EUR-Lex, directive (UE) 2018/852",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018L0852"
+        },
+        "asOf": "2018-05-30",
+        "note": "Objectifs minimaux ; la directive a depuis été remplacée par le règlement (UE) 2025/40.",
+        "imageQuery": "glass bottle bank",
+        "items": [
+          {
+            "value": 85,
+            "unit": "%",
+            "label": "Papier et carton",
+            "scope": "chaque État membre de l'UE",
+            "period": "31 décembre 2030",
+            "denominator": "déchets d'emballages de cette matière, en poids"
+          },
+          {
+            "value": 75,
+            "unit": "%",
+            "label": "Verre",
+            "scope": "chaque État membre de l'UE",
+            "period": "31 décembre 2030",
+            "denominator": "déchets d'emballages de cette matière, en poids"
+          },
+          {
+            "value": 60,
+            "unit": "%",
+            "label": "Aluminium",
+            "scope": "chaque État membre de l'UE",
+            "period": "31 décembre 2030",
+            "denominator": "déchets d'emballages de cette matière, en poids"
+          },
+          {
+            "value": 55,
+            "unit": "%",
+            "label": "Plastique",
+            "scope": "chaque État membre de l'UE",
+            "period": "31 décembre 2030",
+            "denominator": "déchets d'emballages de cette matière, en poids"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "plastique-recycle-monde",
+        "kind": "stat",
+        "headline": "Dans le monde, seuls 9 % des déchets plastiques sont recyclés, selon l'OCDE",
+        "source": {
+          "label": "OCDE, février 2022",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+        },
+        "asOf": "2022-02-22",
+        "imageQuery": "plastic waste sorting conveyor",
+        "measure": {
+          "value": 9,
+          "unit": "%",
+          "label": "Part des déchets plastiques recyclés",
+          "scope": "Monde",
+          "period": "estimation publiée en 2022",
+          "denominator": "déchets plastiques produits"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel taux de recyclage l'UE a-t-elle atteint en 2024 pour l'ensemble de ses déchets d'emballages ?",
+        "answer": "67,1 % selon Eurostat, après 67,4 % en 2023."
+      },
+      {
+        "question": "Quel était en 2024 le taux de recyclage des emballages en plastique dans l'UE ?",
+        "answer": "42,3 %, contre 85,7 % pour le papier et le carton et 75,3 % pour le verre."
+      },
+      {
+        "question": "Quel objectif de recyclage la directive de 2018 fixait-elle au plastique d'emballage pour fin 2025 ?",
+        "answer": "Au moins 50 % en poids, puis 55 % pour fin 2030."
+      },
+      {
+        "question": "Quel texte a remplacé la directive de 2018 sur les emballages ?",
+        "answer": "Le règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages."
+      }
+    ]
+  },
+  {
+    "slug": "dns-l-annuaire-qui-traduit-les-noms-de-sites-en-adresses-internet",
+    "title": "DNS : l'annuaire qui traduit les noms de sites en adresses Internet",
+    "summary": "Chaque fois qu'on tape une adresse comme un nom de site, un système discret, le DNS (Domain Name System), la traduit en adresse IP, celle que les machines utilisent pour se trouver. Tout en haut de ce système se trouvent les serveurs racines : 13 identités, de A à M, tenues par 12 organisations, et des centaines de machines dans de nombreux pays.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le DNS permet d'utiliser un nom de domaine écrit en lettres plutôt que l'adresse IP d'un ordinateur : l'ICANN le décrit comme le carnet d'adresses d'Internet.",
+      "Les serveurs racines sont organisés en 13 identités nommées de A à M, tenues par 12 opérateurs, dont l'entreprise Verisign, qui en gère deux.",
+      "Les réponses sont mises en mémoire : pour la racine, cette mémoire dure jusqu'à deux jours, si bien qu'une infime partie des requêtes doit remonter jusqu'à elle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un carnet d'adresses pour les machines",
+        "text": "Sur Internet, les ordinateurs se trouvent grâce à des adresses IP, des suites de chiffres. Le DNS permet d'utiliser à la place un nom de domaine écrit en lettres : il relie l'adresse IP au nom de domaine pour aider les internautes à naviguer. L'ICANN résume son rôle en une formule : le DNS est le carnet d'adresses d'Internet."
+      },
+      {
+        "kind": "fait",
+        "heading": "La racine : 13 lettres, 12 opérateurs",
+        "text": "Au sommet du système se trouvent les serveurs racines, les serveurs de noms qui font autorité pour la zone racine du DNS. Selon l'IANA, il s'agit d'un réseau de centaines de serveurs répartis dans de nombreux pays, configurés en 13 autorités nommées, de a.root-servers.net à m.root-servers.net. Le site root-servers.org précise qu'il existe aujourd'hui 12 opérateurs, l'un d'eux gérant deux identités. Cet opérateur est l'entreprise Verisign, responsable des lettres A et J. Les autres sont des universités (Californie du Sud, Maryland), des organismes publics américains (NASA, ministère de la Défense, laboratoire de recherche de l'armée de terre), des organisations du réseau comme Internet Systems Consortium, le RIPE NCC et Netnod, le projet WIDE, l'ICANN et l'entreprise Cogent Communications."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la racine n'est presque jamais sollicitée",
+        "text": "Selon root-servers.org, un ordinateur qui cherche un nom doit connaître la racine du DNS, mais il garde en mémoire ce qu'il a déjà trouvé et réutilise la réponse pendant un certain temps. Pour la racine, cette mise en cache dure jusqu'à deux jours. Résultat : seule une infime partie des requêtes nécessite un nouveau contact avec un serveur racine. Le nombre d'instances de serveurs racines change avec le temps et, en général, augmente."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un service essentiel et réparti",
+        "text": "Le nombre de 13 ne désigne donc pas 13 machines, mais 13 identités, chacune servie par plusieurs serveurs dans le monde. Cette répartition entre opérateurs et pays, combinée à la mise en mémoire des réponses, explique qu'un incident sur un serveur isolé ne suffise pas à empêcher les internautes de trouver les sites qu'ils cherchent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ICANN, The Domain Name System",
+        "url": "https://icann.org/resources/pages/dns-2022-09-13-en"
+      },
+      {
+        "label": "IANA, Root Servers",
+        "url": "https://iana.org/domains/root/servers"
+      },
+      {
+        "label": "Root Server System (root-servers.org), FAQ",
+        "url": "https://root-servers.org/faq/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert le DNS sur Internet ?",
+        "answer": "Il traduit un nom de domaine écrit en lettres en adresse IP, l'adresse que les machines utilisent pour se trouver : c'est le carnet d'adresses d'Internet."
+      },
+      {
+        "question": "Combien d'identités de serveurs racines compte le DNS ?",
+        "answer": "13 identités, nommées de A à M, servies par des centaines de serveurs dans de nombreux pays."
+      },
+      {
+        "question": "Combien d'organisations gèrent les serveurs racines du DNS ?",
+        "answer": "12 opérateurs ; l'un d'eux, Verisign, gère deux identités, les lettres A et J."
+      },
+      {
+        "question": "Pourquoi les serveurs racines reçoivent-ils peu de requêtes nouvelles ?",
+        "answer": "Parce que les réponses sont gardées en mémoire et réutilisées ; pour la racine, jusqu'à deux jours, si bien qu'une infime partie des requêtes doit remonter jusqu'à elle."
+      }
+    ]
+  },
+  {
+    "slug": "delais-de-paiement-les-regles-qui-encadrent-le-credit-entre-entreprises",
+    "title": "Délais de paiement : les règles qui encadrent le crédit entre entreprises",
+    "summary": "Entre professionnels, une facture ne peut pas être payée n'importe quand. En France, la loi fixe un délai de 30 jours par défaut et un plafond négocié de 60 jours après la facture, ou 45 jours fin de mois. Ce cadre, posé par la loi de modernisation de l'économie de 2008, est expliqué par le ministère de l'Économie et par la Banque de France, qui en suit l'application.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Sans clause contraire, une entreprise doit payer au plus tard 30 jours après la réception des marchandises ou l'exécution de la prestation, selon le ministère de l'Économie.",
+      "Un contrat peut allonger ce délai jusqu'à 60 jours après l'émission de la facture, ou 45 jours fin de mois : ce plafond vient de la loi de modernisation de l'économie d'août 2008.",
+      "Un retard déclenche des pénalités et une indemnité forfaitaire de 40 euros pour frais de recouvrement ; la DGCCRF peut infliger jusqu'à 2 millions d'euros d'amende à une société."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Payer à terme, une forme de crédit",
+        "text": "Quand un fournisseur livre aujourd'hui et accepte d'être payé plus tard, il fait de fait crédit à son client. La Banque de France appelle ce mécanisme le crédit inter-entreprises. Il pèse sur la trésorerie : plus le client tarde, plus le fournisseur doit financer lui-même ce décalage. C'est pourquoi la loi encadre la durée de ces délais entre professionnels."
+      },
+      {
+        "kind": "fait",
+        "heading": "30 jours par défaut, 60 jours au maximum",
+        "text": "Si les conditions générales de vente ne disent rien, le délai maximal est fixé au 30e jour suivant la réception des marchandises ou l'exécution de la prestation, rappelle le ministère de l'Économie. Les parties peuvent convenir d'un délai plus long, dans la limite de 60 jours après l'émission de la facture, ou de 45 jours fin de mois si le contrat le prévoit. Pour les factures périodiques, le plafond est de 45 jours après l'émission. Selon la Banque de France, ce plafond est issu de la loi de modernisation de l'économie (LME) du 4 août 2008 et s'applique depuis le 1er janvier 2009."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des exceptions selon les secteurs",
+        "text": "Certains secteurs ont des délais propres. Le ministère cite par exemple 20 jours après la livraison pour le bétail sur pied destiné à la consommation et les viandes fraîches qui en sont issues, ou 30 jours après la fin du mois de livraison pour les boissons alcooliques soumises aux droits de consommation. Pour la commande publique, la Banque de France indique un délai de 30 jours pour l'État et les collectivités, et de 50 jours pour les établissements publics de santé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pénalités, indemnité et amendes",
+        "text": "En cas de retard, des pénalités sont dues ; leurs conditions et leur taux figurent dans les conditions générales de vente. La Banque de France précise que le taux par défaut est le taux de refinancement de la BCE majoré de 10 points. S'y ajoute une indemnité forfaitaire de 40 euros pour frais de recouvrement. La DGCCRF peut sanctionner le mauvais payeur : jusqu'à 75 000 euros d'amende pour une personne physique et 2 millions d'euros pour une personne morale, montants doublés en cas de récidive selon le ministère. Depuis la loi Pacte de 2019, la sanction doit être publiée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu de trésorerie pour les PME",
+        "text": "La Banque de France, qui assure le secrétariat de l'Observatoire des délais de paiement, a estimé dans sa fiche de 2022 que si tous les paiements respectaient la loi, les PME récupéreraient 12 milliards d'euros de trésorerie et les entreprises de taille intermédiaire 4 milliards, tandis que les grandes entreprises en perdraient 9 milliards. Ces chiffres montrent qui finance qui : les retards profitent surtout aux plus gros clients, au détriment de leurs petits fournisseurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de l'Économie, Entreprises : quels sont les délais de paiement à respecter ?",
+        "url": "https://www.economie.gouv.fr/node/34700"
+      },
+      {
+        "label": "Banque de France, Fiche 601, Le crédit inter-entreprises (délais de paiement)",
+        "url": "https://www.banque-france.fr/system/files/2024-04/823415%20Fiche-601.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel est le délai de paiement par défaut entre entreprises en France ?",
+        "answer": "Sans clause contraire, 30 jours après la réception des marchandises ou l'exécution de la prestation."
+      },
+      {
+        "question": "Quel délai maximal deux entreprises peuvent-elles négocier ?",
+        "answer": "60 jours après l'émission de la facture, ou 45 jours fin de mois si le contrat le prévoit."
+      },
+      {
+        "question": "Quelle loi a fixé le plafond de 60 jours ?",
+        "answer": "La loi de modernisation de l'économie (LME) du 4 août 2008, appliquée depuis le 1er janvier 2009."
+      },
+      {
+        "question": "Quel montant forfaitaire est dû en cas de retard de paiement ?",
+        "answer": "Une indemnité forfaitaire de 40 euros pour frais de recouvrement, en plus des pénalités de retard."
+      },
+      {
+        "question": "Qu'appelle-t-on le crédit inter-entreprises ?",
+        "answer": "Le crédit qu'un fournisseur accorde de fait à son client lorsqu'il accepte d'être payé après la livraison."
+      }
+    ]
+  },
+  {
+    "slug": "paludisme-pourquoi-l-afrique-concentre-l-essentiel-des-cas-et-des-deces",
+    "title": "Paludisme : pourquoi l'Afrique concentre l'essentiel des cas et des décès",
+    "summary": "Le paludisme, dû à un parasite transmis par la piqûre de moustiques anophèles femelles, a touché environ 282 millions de personnes et tué 610 000 en 2024, selon les chiffres de l'OMS repris par l'Institut Pasteur et Gavi. L'Afrique en supporte l'essentiel. Vaccins, moustiquaires et traitements progressent, mais les résistances aux médicaments et aux insecticides gagnent du terrain.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le paludisme est causé par des parasites du genre Plasmodium, transmis par la piqûre de moustiques anophèles femelles ; en Afrique, le principal vecteur est Anopheles gambiae.",
+      "En 2024, environ 282 millions de cas et 610 000 décès ont été comptés dans le monde ; selon Gavi, 95 % des décès surviennent dans la région Afrique de l'OMS, surtout chez les moins de cinq ans.",
+      "Le premier vaccin, le RTS,S, a été introduit en 2019 au Ghana, au Kenya et au Malawi ; 17 pays avaient introduit des vaccins antipaludiques fin 2024, selon Gavi."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un parasite et un moustique",
+        "text": "Le paludisme est dû à des parasites du genre Plasmodium, dont P. falciparum, P. vivax et P. ovale. Il se transmet par la piqûre d'un moustique du genre Anopheles : seule la femelle pique, précise l'Institut Pasteur. En Afrique, le principal vecteur est Anopheles gambiae. La maladie peut aussi passer de la mère à l'enfant pendant la grossesse, ou par transfusion. Une fièvre apparaît 8 à 30 jours après l'infection ; les formes graves peuvent provoquer difficultés respiratoires, jaunisse ou convulsions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un fardeau très africain",
+        "text": "Selon les chiffres de l'Organisation mondiale de la santé repris par l'Institut Pasteur, le paludisme a touché 282 millions de personnes et causé 610 000 décès dans le monde en 2024, et 95 % des cas sont survenus dans les zones tropicales d'Afrique. Gavi, l'Alliance du vaccin, indique que 95 % des décès surviennent dans la région Afrique de l'OMS, principalement chez les enfants de moins de cinq ans, et que le nombre de cas a augmenté d'environ 9 millions par rapport à 2023."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vaccins, moustiquaires, chimioprévention",
+        "text": "Le RTS,S, premier vaccin antipaludique, a été introduit en 2019 dans certaines régions du Ghana, du Kenya et du Malawi. En 2024, 14 pays supplémentaires ont introduit les vaccins, portant le total à 17, selon Gavi ; plus de 2,1 millions d'enfants avaient reçu au moins une dose. L'Institut Pasteur souligne que l'efficacité du RTS,S reste modérée. Les autres outils se développent : 33 millions de moustiquaires à double principe actif ont été distribuées en 2024, et la chimioprévention saisonnière a atteint 54 millions d'enfants dans 20 pays, contre environ 200 000 en 2012."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des résistances qui progressent",
+        "text": "La résistance partielle à l'artémisinine, pilier des traitements actuels, est confirmée ou suspectée dans au moins huit pays africains, selon Gavi ; l'Institut Pasteur cite le Rwanda et l'Ouganda. Des moustiques résistants aux pyréthrinoïdes, une famille d'insecticides, sont confirmés dans 48 pays. Anopheles stephensi, moustique urbain venu d'Asie, s'est propagé à neuf pays africains."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un combat qui dépend de l'argent",
+        "text": "Gavi rappelle que les dépenses mondiales contre le paludisme ont atteint 3,9 milliards de dollars en 2024, moins de la moitié des besoins estimés par l'OMS. Avec des cas en hausse et des résistances qui s'étendent, les progrès obtenus par les vaccins et les moustiquaires restent fragiles, en particulier en Afrique où se concentre le fardeau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institut Pasteur, fiche maladie paludisme",
+        "url": "https://www.pasteur.fr/fr/votre-sante/comprendre-les-maladies/les-maladies-de-z/paludisme"
+      },
+      {
+        "label": "Gavi VaccinesWork, Paludisme : 7 faits essentiels (décembre 2025)",
+        "url": "https://www.gavi.org/fr/vaccineswork/paludisme-7-faits-essentiels-2025"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel organisme provoque le paludisme ?",
+        "answer": "Des parasites du genre Plasmodium, comme P. falciparum, transmis par la piqûre de moustiques anophèles femelles."
+      },
+      {
+        "question": "Combien de décès le paludisme a-t-il causés dans le monde en 2024 ?",
+        "answer": "Environ 610 000 décès, pour environ 282 millions de cas."
+      },
+      {
+        "question": "Quelle part des décès dus au paludisme survient dans la région Afrique de l'OMS ?",
+        "answer": "95 %, principalement chez les enfants de moins de cinq ans, selon Gavi."
+      },
+      {
+        "question": "Quel est le premier vaccin antipaludique et où a-t-il été introduit en 2019 ?",
+        "answer": "Le RTS,S, introduit en 2019 dans certaines régions du Ghana, du Kenya et du Malawi."
+      },
+      {
+        "question": "Quelle résistance menace les traitements du paludisme en Afrique ?",
+        "answer": "La résistance partielle à l'artémisinine, confirmée ou suspectée dans au moins huit pays africains."
+      }
+    ]
+  },
+  {
+    "slug": "essais-cliniques-les-quatre-phases-que-traverse-un-nouveau-traitement",
+    "title": "Essais cliniques : les quatre phases que traverse un nouveau traitement",
+    "summary": "Avant d'arriver en pharmacie, un traitement est testé sur l'être humain par étapes : tolérance d'abord, puis dose et activité, puis comparaison à grande échelle, et enfin surveillance après sa mise sur le marché. Ce parcours, encadré en France par l'ANSM et des comités d'éthique, est décrit par l'Institut national du cancer sur Santé.fr et par l'AP-HP.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un essai clinique est une étude scientifique menée sur l'être humain pour évaluer la non-toxicité, la tolérance et l'efficacité d'un traitement, selon l'AP-HP.",
+      "Les phases I et II testent la tolérance puis la dose et l'activité sur peu de personnes ; la phase III compare le traitement au traitement de référence sur plusieurs centaines ou milliers de malades.",
+      "Un essai sur un médicament exige l'avis favorable d'un Comité de protection des personnes et l'autorisation de l'ANSM, ainsi que le consentement écrit et éclairé du participant."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une étude sur l'être humain",
+        "text": "L'AP-HP définit l'essai clinique comme une étude scientifique menée sur l'homme pour évaluer la non-toxicité, la tolérance et l'efficacité d'un traitement ou d'une stratégie thérapeutique, selon des bonnes pratiques cliniques. Elle intervient après les recherches en laboratoire et se déroule en plusieurs phases successives."
+      },
+      {
+        "kind": "fait",
+        "heading": "Phases I et II : tolérance, puis dose",
+        "text": "La phase I correspond à la première administration chez l'homme, généralement à des volontaires sains selon l'AP-HP ; elle cherche la dose maximale tolérée et étudie le devenir de la molécule dans l'organisme. En cancérologie, où l'on teste souvent des malades dès cette étape, l'Institut national du cancer cite un petit nombre de 10 à 40 patients. La phase II précise l'activité du traitement à la dose retenue et ses effets secondaires ; l'Institut national du cancer indique qu'elle inclut en général 40 à 80 malades."
+      },
+      {
+        "kind": "fait",
+        "heading": "Phase III : la comparaison à grande échelle",
+        "text": "La phase III, dite étude pivot, compare le nouveau traitement au traitement de référence. Elle nécessite plusieurs centaines ou milliers de malades, souvent sur une longue période. Les participants sont répartis en deux groupes par tirage au sort, la randomisation. En double aveugle, ni le patient ni l'équipe soignante ne savent quel traitement est administré, ce qui limite les biais."
+      },
+      {
+        "kind": "fait",
+        "heading": "Phase IV : la surveillance après l'autorisation",
+        "text": "Selon l'Institut national du cancer, la phase IV intervient après l'autorisation de mise sur le marché. Elle relève de la pharmacovigilance : repérer des effets secondaires graves, rares ou inattendus qui n'apparaissent qu'une fois le traitement utilisé par un grand nombre de personnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cadre éthique et légal",
+        "text": "Pour un essai sur un médicament, le lancement exige l'avis favorable d'un Comité de protection des personnes, indépendant, qui vérifie que l'étude est acceptable sur le plan scientifique et éthique, ainsi que l'autorisation de l'Agence nationale de sécurité du médicament (ANSM). Le participant donne un consentement libre, écrit et éclairé, après avoir reçu une note d'information, et peut quitter l'essai à tout moment."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi tant d'étapes",
+        "text": "Chaque phase répond à une question différente et expose de plus en plus de personnes seulement si la précédente a été concluante. Ce découpage explique la durée du développement d'un médicament, mais aussi pourquoi certains effets rares ne se révèlent qu'en phase IV, une fois le traitement largement utilisé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Santé.fr (Institut national du cancer), Qu'est-ce qu'un essai clinique ?",
+        "url": "https://www.sante.fr/quest-ce-quun-essai-clinique"
+      },
+      {
+        "label": "AP-HP, Qu'est-ce qu'un essai clinique ?",
+        "url": "https://www.aphp.fr/recherche-et-innovation/je-suis-patient/quest-ce-quun-essai-clinique"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel est l'objectif principal de la phase I d'un essai clinique ?",
+        "answer": "Évaluer la tolérance d'un nouveau traitement et déterminer la dose maximale tolérée, lors de la première administration chez l'homme."
+      },
+      {
+        "question": "Que fait la phase III d'un essai clinique ?",
+        "answer": "Elle compare le nouveau traitement au traitement de référence, sur plusieurs centaines ou milliers de malades."
+      },
+      {
+        "question": "Qu'est-ce que la randomisation dans un essai clinique ?",
+        "answer": "La répartition des participants en groupes par tirage au sort."
+      },
+      {
+        "question": "Que signifie un essai en double aveugle ?",
+        "answer": "Ni le patient ni l'équipe soignante ne savent quel traitement est administré."
+      },
+      {
+        "question": "Quand intervient la phase IV d'un essai clinique ?",
+        "answer": "Après l'autorisation de mise sur le marché, pour repérer des effets secondaires graves, rares ou inattendus."
+      }
+    ]
+  },
+  {
+    "slug": "conseil-de-securite-de-l-onu-comment-se-vote-une-resolution-et-ce-que-bloque-le",
+    "title": "Conseil de sécurité de l'ONU : comment se vote une résolution, et ce que bloque le veto",
+    "summary": "Le Conseil de sécurité réunit 15 membres, dont cinq permanents dotés d'un droit de veto. Une décision de fond exige neuf voix favorables sans vote contre d'un permanent ; une abstention ne bloque pas. Ce mécanisme, inscrit à l'article 27 de la Charte des Nations unies, est décrit par l'ONU ; la France défend un encadrement du veto en cas d'atrocités de masse.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil compte 15 membres : cinq permanents, la Chine, les États-Unis, la Russie, la France et le Royaume-Uni, et dix non permanents élus par les autres membres de l'ONU.",
+      "Chaque membre a une voix ; une question de procédure exige neuf voix, une question de fond neuf voix dont aucune opposition d'un membre permanent : c'est le veto.",
+      "Un permanent qui s'abstient ne bloque pas la décision ; la France, qui n'a plus utilisé son veto depuis 1989, promeut avec le Mexique un encadrement soutenu par 127 États."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quinze membres, deux catégories",
+        "text": "Selon le Centre régional d'information des Nations unies, le Conseil de sécurité est composé de 15 membres : cinq permanents, la Chine, les États-Unis, la Fédération de Russie, la France et le Royaume-Uni, et dix non permanents, élus par les autres membres de l'ONU. Ses mesures sont contraignantes pour tous les États membres : au titre du chapitre VII de la Charte, il peut imposer des sanctions et, en dernier ressort, autoriser le recours à la force."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle des neuf voix",
+        "text": "L'article 27 de la Charte donne une voix à chaque membre du Conseil. Les décisions de procédure sont adoptées par un vote affirmatif de neuf membres. Les autres décisions, sur le fond, exigent aussi neuf voix, y compris les voix concordantes des membres permanents, explique l'ONU. Dans le cadre du chapitre VI, qui porte sur le règlement pacifique des différends, une partie au différend doit s'abstenir de voter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Veto et abstention",
+        "text": "Si l'un des cinq permanents vote contre un projet de résolution sur le fond, celui-ci est rejeté, même s'il a réuni neuf voix : c'est le droit de veto. La pratique a toutefois établi qu'un permanent en désaccord peut s'abstenir sans bloquer le texte, qui est alors adopté s'il obtient les neuf voix nécessaires, précise l'ONU. Les cinq permanents ont tous utilisé leur veto depuis 1946."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand le Conseil est bloqué",
+        "text": "Face à un veto, l'Assemblée générale dispose d'un recours limité. La résolution 377 A (V) de 1950, dite « L'union pour le maintien de la paix », lui permet de faire des recommandations quand les permanents ne sont pas unanimes. Ses résolutions ne sont toutefois pas contraignantes, rappelle le Centre régional d'information des Nations unies."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Encadrer le veto, une réforme difficile",
+        "text": "La France s'est engagée en 2013 à ne pas utiliser son veto en cas d'atrocités de masse et promeut depuis 2015, avec le Mexique, un encadrement de son usage ; 127 États soutiennent cette initiative, selon le ministère français des Affaires étrangères. Paris soutient aussi un élargissement du Conseil dans ses deux catégories. Mais toute réforme de la Charte suppose l'accord des membres permanents eux-mêmes, ce qui explique la lenteur de ces débats."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations unies, Conseil de sécurité, Voting System",
+        "url": "https://www.un.org/securitycouncil/content/voting-system"
+      },
+      {
+        "label": "Centre régional d'information des Nations unies, Que peut faire l'ONU face à la guerre ?",
+        "url": "https://unric.org/fr/que-peut-faire-l-onu-reponses-a-cinq-de-vos-questions/"
+      },
+      {
+        "label": "Ministère de l'Europe et des Affaires étrangères, Encadrer l'usage du veto, réformer le Conseil de sécurité",
+        "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/encadrer-l-usage-du-veto-reformer-le-conseil-de-securite"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "vote-d-une-resolution",
+        "kind": "explication",
+        "headline": "Une résolution de fond passe si elle réunit neuf voix sans vote contre d'un membre permanent",
+        "source": {
+          "label": "Nations unies, Conseil de sécurité, Voting System",
+          "url": "https://www.un.org/securitycouncil/content/voting-system"
+        },
+        "asOf": "2026-12-12",
+        "imageQuery": "ballot hands raised",
+        "steps": [
+          {
+            "label": "Une voix par membre",
+            "text": "Chacun des 15 membres du Conseil dispose d'une voix.",
+            "nature": "fait"
+          },
+          {
+            "label": "Neuf voix favorables",
+            "text": "Une décision exige le vote affirmatif de neuf membres.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le veto",
+            "text": "Sur le fond, un vote contre d'un seul membre permanent fait échouer le texte.",
+            "nature": "fait"
+          },
+          {
+            "label": "L'abstention",
+            "text": "Un permanent qui s'abstient ne bloque pas une résolution qui a neuf voix.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "initiative-encadrement-veto",
+        "kind": "stat",
+        "headline": "127 États soutiennent l'initiative franco-mexicaine pour encadrer le veto en cas d'atrocités de masse",
+        "source": {
+          "label": "Ministère de l'Europe et des Affaires étrangères",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/encadrer-l-usage-du-veto-reformer-le-conseil-de-securite"
+        },
+        "asOf": "2026-09-23",
+        "imageQuery": "national flags row",
+        "measure": {
+          "value": 127,
+          "unit": "États",
+          "label": "soutiens de l'initiative",
+          "scope": "États membres de l'ONU",
+          "period": "septembre 2026"
+        },
+        "context": "La France s'est engagée dès 2013 à ne pas utiliser son veto dans ces situations."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de membres compte le Conseil de sécurité de l'ONU ?",
+        "answer": "15 membres : cinq permanents et dix non permanents élus."
+      },
+      {
+        "question": "Quels sont les cinq membres permanents du Conseil de sécurité ?",
+        "answer": "La Chine, les États-Unis, la Russie, la France et le Royaume-Uni."
+      },
+      {
+        "question": "Combien de voix faut-il pour adopter une résolution au Conseil de sécurité ?",
+        "answer": "Neuf voix, et sur le fond sans vote contre d'un membre permanent."
+      },
+      {
+        "question": "L'abstention d'un membre permanent bloque-t-elle une résolution ?",
+        "answer": "Non : une résolution qui obtient neuf voix est adoptée malgré l'abstention d'un permanent."
+      },
+      {
+        "question": "Que promeut l'initiative franco-mexicaine sur le veto ?",
+        "answer": "Un encadrement de l'usage du veto en cas d'atrocités de masse, soutenu par 127 États."
+      }
+    ]
+  },
+  {
+    "slug": "chomage-au-sens-du-bit-trois-conditions-pour-etre-compte-comme-chomeur",
+    "title": "Chômage au sens du BIT : trois conditions pour être compté comme chômeur",
+    "summary": "Le taux de chômage publié par l'Insee ne compte pas les inscrits à France Travail, mais les personnes qui remplissent trois critères définis par le Bureau international du travail. Cette définition, appliquée en France depuis 1982 selon l'Unédic, permet de comparer les pays : Eurostat mesurait 8,3 % de chômage en France en octobre 2026, données corrigées des variations saisonnières.",
+    "topic": "economie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, est chômeur au sens du BIT une personne de 15 ans ou plus sans emploi durant une semaine donnée, disponible sous deux semaines et ayant cherché activement un emploi dans les quatre dernières semaines.",
+      "Ce chiffre vient de l'enquête Emploi de l'Insee ; il diffère du nombre d'inscrits à France Travail : selon l'Unédic, seuls 49 % des inscrits en catégorie A relevaient du chômage BIT en 2024.",
+      "Définition commune, comparaison possible : en octobre 2026, Eurostat mesurait un taux de chômage de 8,3 % en France, 4,1 % en Allemagne, 10,3 % en Espagne et 6,6 % dans la zone euro."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois conditions à remplir en même temps",
+        "text": "L'Insee définit le chômeur au sens du Bureau international du travail (BIT) comme une personne âgée de 15 ans ou plus qui répond simultanément à trois conditions : être sans emploi durant une semaine donnée, c'est-à-dire ne pas avoir travaillé, même une heure ; être disponible pour prendre un emploi dans les deux semaines ; avoir cherché activement un emploi au cours des quatre dernières semaines, ou en avoir trouvé un qui commence dans moins de trois mois. Selon l'Unédic, la France applique cette définition depuis 1982."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une enquête, pas un fichier",
+        "text": "Le taux de chômage BIT est calculé par l'Insee à partir de l'enquête Emploi, réalisée en continu auprès d'environ 80 000 logements, précise l'Unédic. Le taux rapporte le nombre de chômeurs à la population active, qui réunit les personnes en emploi et les chômeurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Chômeurs et inscrits à France Travail",
+        "text": "Les demandeurs d'emploi inscrits à France Travail relèvent d'une source administrative, répartie en catégories de A à G. Les deux notions ne se recoupent que partiellement : certains inscrits travaillent un peu ou sont en formation. Selon une étude de l'Insee citée par l'Unédic, seuls 49 % des inscrits en catégorie A relevaient du chômage au sens du BIT en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le halo du chômage",
+        "text": "Certaines personnes sans emploi ne remplissent pas toutes les conditions, par exemple parce qu'elles ne sont pas disponibles tout de suite ou ont cessé de chercher. L'Unédic rappelle qu'elles forment le halo du chômage, proche du chômage sans en relever strictement. Le sous-emploi désigne, lui, des personnes en emploi dont la durée de travail est contrainte, comme les temps partiels subis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un thermomètre commun à l'Europe",
+        "text": "Parce qu'elle est harmonisée, la définition du BIT permet à Eurostat de comparer les pays. En octobre 2026, le taux de chômage corrigé des variations saisonnières atteignait 8,3 % en France, 4,1 % en Allemagne, 10,3 % en Espagne et 6,6 % dans la zone euro. Ces écarts reflètent la situation des marchés du travail, mais aussi des différences de démographie et d'organisation de la formation et des transitions vers l'emploi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du chômeur au sens du BIT",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1129"
+      },
+      {
+        "label": "Unédic, Comprendre le chômage au sens du BIT",
+        "url": "https://www.unedic.org/publications/comprendre-le-chomage-au-sens-du-bit"
+      },
+      {
+        "label": "Eurostat, taux de chômage mensuel (une_rt_m)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "trois-criteres-bit",
+        "kind": "explication",
+        "headline": "Pour être chômeur au sens du BIT, il faut remplir trois conditions à la fois",
+        "source": {
+          "label": "Insee",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1129"
+        },
+        "asOf": "2026-12-12",
+        "imageQuery": "job centre waiting room",
+        "steps": [
+          {
+            "label": "Sans emploi",
+            "text": "Ne pas avoir travaillé durant une semaine donnée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Disponible",
+            "text": "Pouvoir prendre un emploi dans les deux semaines.",
+            "nature": "fait"
+          },
+          {
+            "label": "En recherche",
+            "text": "Avoir cherché activement un emploi dans les quatre dernières semaines, ou en avoir trouvé un qui commence dans moins de trois mois.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "chomage-europe-octobre-2026",
+        "kind": "comparaison",
+        "headline": "En octobre 2026, le chômage allait de 4,1 % en Allemagne à 10,3 % en Espagne",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
+        },
+        "asOf": "2026-10-31",
+        "note": "Données corrigées des variations saisonnières.",
+        "imageQuery": "office workers desks",
+        "items": [
+          {
+            "value": 8.3,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 4.1,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 10.3,
+            "unit": "%",
+            "label": "Espagne",
+            "scope": "Espagne",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          },
+          {
+            "value": 6.6,
+            "unit": "%",
+            "label": "Zone euro",
+            "scope": "Zone euro, 21 pays",
+            "period": "octobre 2026",
+            "denominator": "population active",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les trois conditions pour être chômeur au sens du BIT ?",
+        "answer": "Être sans emploi durant une semaine donnée, disponible sous deux semaines et avoir cherché activement un emploi dans les quatre dernières semaines."
+      },
+      {
+        "question": "D'où vient le taux de chômage BIT publié par l'Insee ?",
+        "answer": "De l'enquête Emploi, réalisée en continu auprès d'environ 80 000 logements."
+      },
+      {
+        "question": "Les inscrits à France Travail sont-ils tous chômeurs au sens du BIT ?",
+        "answer": "Non : en 2024, seuls 49 % des inscrits en catégorie A relevaient du chômage au sens du BIT."
+      },
+      {
+        "question": "Qu'est-ce que le halo du chômage ?",
+        "answer": "Les personnes proches du chômage qui ne remplissent pas strictement toutes les conditions du BIT."
+      },
+      {
+        "question": "Quel était le taux de chômage en France en octobre 2026 selon Eurostat ?",
+        "answer": "8,3 %, en données corrigées des variations saisonnières."
+      }
+    ]
+  },
+  {
     "slug": "demolition-de-navires-feu-vert-des-etats-de-l-ue-a-deux-chantiers-indiens",
     "title": "Démolition de navires : feu vert des États de l'UE à deux chantiers indiens",
     "summary": "Le 11 décembre 2026, les États membres ont soutenu la proposition de la Commission européenne d'ajouter deux chantiers indiens de démolition de navires à la liste européenne des installations agréées, malgré l'objection votée par le Parlement européen le 25 novembre. Faits tirés du communiqué de la Commission, recoupés avec Swarajya et Baird Maritime pour le vote du Parlement et le nom des chantiers.",

@@ -1,5 +1,421 @@
 [
   {
+    "slug": "1er-janvier-1983-le-jour-ou-l-arpanet-a-bascule-d-un-coup-vers-tcp-ip",
+    "title": "1er janvier 1983 : le jour où l'Arpanet a basculé d'un coup vers TCP/IP",
+    "summary": "Le 1er janvier 1983, le réseau Arpanet, ancêtre d'Internet, abandonne son ancien protocole NCP pour TCP/IP. Planifiée dès novembre 1981 par Jon Postel dans le document RFC 801, cette bascule simultanée a imposé une langue commune aux ordinateurs du réseau, celle qu'utilise encore Internet aujourd'hui.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans le RFC 801 de novembre 1981, Jon Postel fixe l'objectif d'un passage complet de NCP à TCP/IP au 1er janvier 1983.",
+      "Le plan prévoyait des machines relais pour faire communiquer les deux mondes pendant la transition, puis leur arrêt une fois NCP supprimé.",
+      "Selon l'Internet Society, la bascule exigeait que tous les ordinateurs connectés convertissent simultanément ; TCP/IP est devenu le socle du réseau mondial."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plan écrit un an à l'avance",
+        "text": "En novembre 1981, Jon Postel, de l'Information Sciences Institute, publie le RFC 801, intitulé « NCP/TCP Transition Plan ». L'objectif y est formulé sans détour : passer entièrement du protocole NCP, utilisé jusque-là par les ordinateurs de l'Arpanet, à IP et TCP au 1er janvier 1983. Chaque organisation raccordée doit commencer à mettre en œuvre TCP/IP au plus tard le 1er janvier 1982."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des relais, puis la coupure",
+        "text": "Le plan prévoit des étapes : en juillet 1982, la plupart des machines doivent savoir parler TCP ; en novembre 1982, la dernière conversion doit être achevée ; en janvier 1983, NCP est retiré. En attendant, des machines relais assurent les services Telnet, transfert de fichiers et courrier entre les deux environnements ; une fois NCP supprimé, ces relais s'arrêtent et tous les services passent par TCP. Postel évoque, avec prudence, quelque 250 machines au 1er janvier 1983, une projection qu'il qualifie lui-même de « plutôt spéculative »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une date devenue anniversaire",
+        "text": "Pour l'Internet Society, l'Arpanet, prédécesseur direct de l'Internet actuel, a adopté TCP/IP le 1er janvier 1983, une transition qui exigeait que tous les ordinateurs connectés se convertissent en même temps et qui avait été planifiée plusieurs années à l'avance. L'organisation présente le protocole ouvert TCP/IP comme une technologie fondatrice des réseaux qui composent l'Internet mondial."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Une bascule d'un seul coup n'était possible qu'avec quelques centaines de machines et une autorité de coordination. Le passage d'IPv4 à IPv6, ou aujourd'hui celui vers la cryptographie post-quantique, ne peut plus se faire ainsi : des milliards d'appareils doivent cohabiter pendant des années entre deux versions. Le RFC 801 reste un cas d'école de migration planifiée, avec ses relais temporaires et sa date butoir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IETF / RFC Editor, RFC 801 : NCP/TCP Transition Plan (J. Postel, 1981)",
+        "url": "https://www.rfc-editor.org/rfc/rfc801.html"
+      },
+      {
+        "label": "Internet Society, 30e anniversaire de la transition du 1er janvier 1983",
+        "url": "https://www.internetsociety.org/news/press-releases/2013/new-years-day-marks-30th-anniversary-of-major-milestone-for-global-internet/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel protocole l'Arpanet a-t-il abandonné le 1er janvier 1983 ?",
+        "answer": "NCP, l'ancien protocole de communication entre ordinateurs de l'Arpanet, remplacé par TCP/IP."
+      },
+      {
+        "question": "Quel document a planifié le passage de l'Arpanet à TCP/IP ?",
+        "answer": "Le RFC 801, « NCP/TCP Transition Plan », publié par Jon Postel en novembre 1981."
+      },
+      {
+        "question": "À quoi servaient les machines relais pendant la transition vers TCP/IP ?",
+        "answer": "À faire fonctionner Telnet, le transfert de fichiers et le courrier entre machines NCP et TCP, jusqu'au retrait de NCP."
+      },
+      {
+        "question": "Pourquoi parle-t-on d'une bascule simultanée en 1983 ?",
+        "answer": "Parce que tous les ordinateurs connectés à l'Arpanet devaient passer à TCP/IP en même temps, à une date fixée."
+      }
+    ]
+  },
+  {
+    "slug": "sharpeville-21-mars-1960-la-police-tire-sur-une-foule-opposee-aux-laissez-passer",
+    "title": "Sharpeville, 21 mars 1960 : la police tire sur une foule opposée aux laissez-passer",
+    "summary": "Le 21 mars 1960, dans le township de Sharpeville, en Afrique du Sud, la police ouvre le feu sur des manifestants qui protestaient contre les lois sur les laissez-passer imposées aux Africains noirs : 69 morts et 180 blessés. Le massacre a fait connaître au monde la violence de l'apartheid et a donné naissance à la Journée internationale pour l'élimination de la discrimination raciale, que l'ONU célèbre chaque 21 mars.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Congrès panafricain (PAC), dirigé par Robert Sobukwe, lance le 21 mars 1960 une campagne contre les lois sur les laissez-passer, qui obligeaient les Africains de plus de 16 ans à porter un livret en permanence.",
+      "À Sharpeville, environ 300 policiers armés font face à une foule d'environ 5 000 personnes ; les tirs, qui durent environ deux minutes, font 69 morts et 180 blessés graves.",
+      "En 1966, l'Assemblée générale de l'ONU proclame le 21 mars Journée internationale pour l'élimination de la discrimination raciale, par sa résolution 2142 (XXI)."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des lois qui encadraient chaque déplacement",
+        "text": "Selon le gouvernement sud-africain, les lois sur les laissez-passer obligeaient tous les Africains noirs de plus de 16 ans à porter un livret partout où ils allaient. Ce document conditionnait le droit de circuler et de travailler dans les zones urbaines réservées aux Blancs. Le Congrès panafricain, mouvement dirigé par Robert Sobukwe, avait annoncé le 19 mars 1960 une campagne contre ces lois, qui devait commencer le lundi 21 mars, rapporte South African History Online."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux minutes de tirs",
+        "text": "D'après South African History Online, vers midi, environ 300 policiers armés faisaient face à une foule d'environ 5 000 personnes à Sharpeville. La police a ouvert le feu ; les tirs ont duré environ deux minutes. Le bilan est de 69 morts ; l'enquête officielle a compté 180 blessés graves. Un grand nombre de victimes ont été atteintes dans le dos alors qu'elles fuyaient, selon la même source, qui ne donne pas de chiffre précis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une date devenue universelle",
+        "text": "Le 26 octobre 1966, l'Assemblée générale des Nations unies a adopté la résolution 2142 (XXI), qui proclame le 21 mars Journée internationale pour l'élimination de la discrimination raciale, en mémoire de Sharpeville, rappelle le gouvernement sud-africain."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Sharpeville éclaire encore l'actualité",
+        "text": "Le massacre a marqué un tournant : il a montré au monde la brutalité du régime d'apartheid et fait de la discrimination raciale une question internationale. Chaque 21 mars, les débats de l'ONU sur le racisme repartent de cette date, et l'Afrique du Sud démocratique en a fait un jour de commémoration. Les sources consultées ne détaillent pas ici la suite immédiate, comme les interdictions de mouvements politiques qui ont suivi, qui ne sont donc pas développées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement sud-africain, International Day for the Elimination of Racial Discrimination",
+        "url": "https://www.gov.za/node/810078"
+      },
+      {
+        "label": "South African History Online, Sharpeville massacre, 21 March 1960",
+        "url": "https://www.sahistory.org.za/article/sharpeville-massacre-21-march-1960"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé à Sharpeville le 21 mars 1960 ?",
+        "answer": "La police sud-africaine a ouvert le feu sur une foule qui protestait contre les lois sur les laissez-passer, faisant 69 morts et 180 blessés."
+      },
+      {
+        "question": "Qu'imposaient les lois sur les laissez-passer en Afrique du Sud ?",
+        "answer": "Elles obligeaient les Africains noirs de plus de 16 ans à porter un livret partout où ils allaient."
+      },
+      {
+        "question": "Quel mouvement a organisé la campagne contre les laissez-passer en mars 1960 ?",
+        "answer": "Le Congrès panafricain (PAC), dirigé par Robert Sobukwe."
+      },
+      {
+        "question": "Quelle journée de l'ONU commémore le massacre de Sharpeville ?",
+        "answer": "La Journée internationale pour l'élimination de la discrimination raciale, le 21 mars, proclamée en 1966."
+      }
+    ]
+  },
+  {
+    "slug": "photographie-51-le-cliche-de-rosalind-franklin-derriere-la-double-helice-de-l",
+    "title": "Photographie 51 : le cliché de Rosalind Franklin derrière la double hélice de l'ADN",
+    "summary": "Le 25 avril 1953, la revue Nature publie la structure en double hélice de l'ADN proposée par James Watson et Francis Crick. Leur modèle s'appuyait sur une image prise en mai 1952 par Rosalind Franklin et Raymond Gosling, montrée à Watson sans qu'elle le sache. L'histoire nourrit toujours le débat sur la reconnaissance des chercheuses et le partage du crédit scientifique.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En mai 1952, au King's College de Londres, Rosalind Franklin et son doctorant Raymond Gosling obtiennent la photographie 51, après 62 heures d'exposition de l'ADN aux rayons X.",
+      "En janvier 1953, Maurice Wilkins montre ce cliché à James Watson, à l'insu de Franklin ; le 28 février 1953, Watson construit en carton les modèles corrigés des bases.",
+      "Le 25 avril 1953, Nature publie l'article d'une page de Watson et Crick, accompagné de celui de Franklin et Gosling ; selon la Bibliothèque nationale de médecine américaine, Franklin n'a reçu qu'une reconnaissance minime."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Soixante-deux heures d'exposition",
+        "text": "Selon le King's College de Londres, Rosalind Franklin et son doctorant Raymond Gosling ont pris la photographie 51 en mai 1952 : l'appareil a été installé le vendredi 2 mai, le cliché développé le mardi 6 mai, et l'ADN exposé aux rayons X pendant 62 heures au total. C'était le 51e d'une série, et le meilleur des clichés de la forme « B » de l'ADN, obtenue en atmosphère humide. L'espacement des taches indiquait dix bases empilées par tour d'hélice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cliché montré sans son accord",
+        "text": "En janvier 1953, Maurice Wilkins, collègue de Franklin au King's College, montre la photographie à James Watson, sans que Franklin le sache, rapporte l'université. La Bibliothèque nationale de médecine des États-Unis (NLM) précise que les données cristallographiques de Franklin ont été transmises à Watson et Crick à son insu par Wilkins et Max Perutz, et qu'elles ont été cruciales. En mars 1953, Franklin rédigeait de son côté un manuscrit jugeant une structure hélicoïdale « très probable »."
+      },
+      {
+        "kind": "fait",
+        "heading": "La publication du 25 avril 1953",
+        "text": "Le 28 février 1953, Watson construit en carton les modèles corrigés des bases, selon la NLM. Le 25 avril 1953, Nature publie l'article d'une page de Watson et Crick, qui montre que l'ADN a une structure assez complexe, et pourtant assez simple, pour être la molécule maîtresse du vivant. L'article de Franklin et Gosling paraît dans le même numéro. Franklin meurt en 1958."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une reconnaissance tardive",
+        "text": "Pour la NLM, Watson et Crick n'ont accordé à Franklin qu'une « maigre reconnaissance » ; le King's College estime que sa contribution n'a été correctement reconnue que bien après sa mort. L'épisode est devenu un cas d'école sur la circulation des données entre laboratoires, le consentement des chercheurs et la place des femmes en science, des questions toujours débattues quand se pose la question de savoir qui mérite le crédit d'une découverte."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US National Library of Medicine, Francis Crick Papers : The Discovery of the Double Helix, 1951-1953",
+        "url": "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix"
+      },
+      {
+        "label": "King's College London, The story behind Photograph 51",
+        "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui a pris la photographie 51 de l'ADN ?",
+        "answer": "Rosalind Franklin et son doctorant Raymond Gosling, au King's College de Londres, en mai 1952."
+      },
+      {
+        "question": "Comment James Watson a-t-il vu la photographie 51 ?",
+        "answer": "Maurice Wilkins la lui a montrée en janvier 1953, sans que Rosalind Franklin le sache."
+      },
+      {
+        "question": "Quand Nature a-t-elle publié la structure en double hélice de l'ADN ?",
+        "answer": "Le 25 avril 1953, dans un article d'une page de Watson et Crick."
+      },
+      {
+        "question": "Combien de bases par tour d'hélice indiquait la photographie 51 ?",
+        "answer": "Dix bases empilées par tour d'hélice."
+      }
+    ]
+  },
+  {
+    "slug": "12-decembre-2015-195-pays-adoptent-l-accord-de-paris-sur-le-climat",
+    "title": "12 décembre 2015 : 195 pays adoptent l'accord de Paris sur le climat",
+    "summary": "Il y a onze ans jour pour jour, la COP21 adoptait à Paris le premier accord climatique universel : contenir le réchauffement « nettement en dessous de 2 °C » et poursuivre l'effort vers 1,5 °C. Son mécanisme, des engagements nationaux revus tous les cinq ans, structure encore chaque négociation climatique, au moment où les pays doivent présenter leurs nouveaux plans.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 12 décembre 2015 à Paris, 195 pays adoptent un accord visant à contenir la hausse de la température mondiale nettement en dessous de 2 °C et à poursuivre les efforts pour la limiter à 1,5 °C, selon la convention climat de l'ONU.",
+      "Chaque pays présente un plan national, actualisé tous les cinq ans ; un bilan mondial commence en 2023 et se répète tous les cinq ans.",
+      "L'accord est ouvert à la signature le 22 avril 2016 à New York et entre en vigueur le 4 novembre 2016, après sa ratification par au moins 55 Parties représentant au moins 55 % des émissions."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord adopté au bout de deux semaines de COP21",
+        "text": "Selon le secrétariat de la convention-cadre des Nations unies sur les changements climatiques (CCNUCC), 195 pays ont adopté l'accord de Paris le 12 décembre 2015, lors de la 21e conférence des Parties. Son objectif principal est de maintenir la hausse de la température mondiale au cours du siècle « nettement en dessous de 2 °C » et de poursuivre les efforts pour la limiter à 1,5 °C au-dessus des niveaux préindustriels. Avant la conférence, 188 pays avaient déjà déposé des plans d'action climatique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des engagements nationaux revus tous les cinq ans",
+        "text": "L'accord repose sur des contributions déterminées au niveau national : chaque pays fixe lui-même ses objectifs et doit les actualiser tous les cinq ans. Un bilan mondial, qui mesure les progrès collectifs, commence en 2023 puis se répète tous les cinq ans. Sur le financement, les pays s'engagent à tracer une feuille de route pour porter l'aide climatique à 100 milliards de dollars par an d'ici 2020, et à fixer avant 2025 un nouvel objectif partant de ce plancher."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une entrée en vigueur rapide",
+        "text": "D'après la collection juridique de l'ONU, l'accord a été ouvert à la signature le 22 avril 2016 à New York. Son article 21 prévoyait une entrée en vigueur trente jours après la ratification par au moins 55 Parties à la convention représentant au moins environ 55 % des émissions mondiales de gaz à effet de serre. Ce double seuil a été atteint en 2016 et l'accord est entré en vigueur le 4 novembre 2016."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le texte compte encore",
+        "text": "La force de l'accord tient à son universalité plus qu'à des contraintes : les objectifs chiffrés sont fixés par chaque pays, et la pression vient du rendez-vous régulier des plans nationaux et du bilan mondial. C'est ce cycle de cinq ans qui rythme toujours les conférences annuelles sur le climat et leurs débats sur l'écart entre promesses et trajectoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CCNUCC, Historic Paris Agreement on Climate Change: 195 Nations Set Path to Keep Temperature Rise Well Below 2 Degrees Celsius, 12 décembre 2015",
+        "url": "https://unfccc.int/fr/node/13935"
+      },
+      {
+        "label": "Nations unies, Audiovisual Library of International Law, Paris Agreement",
+        "url": "https://legal.un.org/avl/ha/pa/pa.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand l'accord de Paris sur le climat a-t-il été adopté ?",
+        "answer": "Le 12 décembre 2015, à Paris, lors de la COP21, par 195 pays."
+      },
+      {
+        "question": "Quel objectif de température fixe l'accord de Paris ?",
+        "answer": "Contenir la hausse nettement en dessous de 2 °C et poursuivre les efforts pour la limiter à 1,5 °C au-dessus des niveaux préindustriels."
+      },
+      {
+        "question": "À quel rythme les pays doivent-ils actualiser leurs plans climat dans l'accord de Paris ?",
+        "answer": "Tous les cinq ans."
+      },
+      {
+        "question": "Quelle condition fallait-il remplir pour que l'accord de Paris entre en vigueur ?",
+        "answer": "La ratification par au moins 55 Parties représentant au moins environ 55 % des émissions mondiales ; il est entré en vigueur le 4 novembre 2016."
+      }
+    ]
+  },
+  {
+    "slug": "mexique-aout-1982-le-pays-ne-peut-plus-payer-et-ouvre-la-crise-de-la-dette",
+    "title": "Mexique, août 1982 : le pays ne peut plus payer et ouvre la crise de la dette",
+    "summary": "Le 12 août 1982, le ministre mexicain des Finances, Jesús Silva Herzog, prévient les créanciers que son pays ne peut plus rembourser. L'annonce ouvre la crise de la dette latino-américaine, qui fera des années 1980 une « décennie perdue » pour la région. Elle éclaire les débats actuels sur l'endettement des pays émergents face à la hausse des taux.",
+    "topic": "economie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 12 août 1982, Jesús Silva Herzog fait fermer les marchés des changes et annonce que le Mexique ne peut pas payer le principal dû le lundi suivant, selon l'histoire officielle du FMI.",
+      "La dette extérieure de l'Amérique latine était passée de 29 milliards de dollars fin 1970 à 327 milliards en 1982 ; celle du Mexique atteignait 80 milliards, selon la Réserve fédérale.",
+      "Seize pays latino-américains rééchelonnent leur dette ; le plan Brady de 1989 conduit les prêteurs privés à effacer 61 milliards de dollars entre 1989 et 1994."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le coup de téléphone du 12 août",
+        "text": "Selon l'histoire officielle du Fonds monétaire international, le jeudi 12 août 1982, le ministre des Finances Jesús Silva Herzog ordonne la fermeture des marchés des changes, informe les créanciers que le Mexique ne peut pas payer le principal dû le lundi suivant et s'envole pour Washington. La Réserve fédérale résume : il dit au président de la Fed, au secrétaire américain au Trésor et au directeur général du FMI que son pays ne peut plus assurer le service d'une dette qui atteint alors 80 milliards de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un sauvetage coordonné",
+        "text": "Le 13 août, le directeur général du FMI, Jacques de Larosière, pose une condition : éviter d'abord le défaut. Le 20 août, environ 115 banques commerciales réunies à la Fed de New York acceptent un report « purement temporaire » de 90 jours du principal. Un prêt relais de 1,85 milliard de dollars est monté, à parts égales entre la Banque des règlements internationaux et les États-Unis, et le FMI prépare un programme de 3,6 milliards de DTS sur trois ans. Les banques sont priées d'apporter 5 milliards de dollars d'argent frais."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une dette qui avait décuplé",
+        "text": "La Fed rappelle que la dette extérieure totale de l'Amérique latine est passée de 29 milliards de dollars fin 1970 à 159 milliards fin 1978, puis à 327 milliards en 1982. En 1982, la dette latino-américaine détenue par les neuf plus grandes banques américaines représentait 176 % de leurs fonds propres. Seize pays de la région ont fini par rééchelonner leur dette, ainsi que onze autres pays en développement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une « décennie perdue », puis le plan Brady",
+        "text": "Pour la Fed, les années 1980 ont été une « décennie perdue » en Amérique latine : chômage élevé, forte baisse du revenu par habitant, croissance nulle ou négative. La sortie de crise est venue du plan proposé en 1989 par le secrétaire au Trésor Nicholas Brady, fondé sur des réductions définitives du principal : de 1989 à 1994, les prêteurs privés ont effacé 61 milliards de dollars, environ un tiers de la dette, et dix-huit pays y ont adhéré."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que l'épisode dit d'aujourd'hui",
+        "text": "L'enchaînement de 1982, des emprunts abondants suivis d'une remontée des taux américains, est souvent invoqué quand des pays émergents très endettés font face à un resserrement monétaire. La comparaison a ses limites, chaque crise ayant ses propres créanciers et ses propres règles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History, Latin American Debt Crisis of the 1980s",
+        "url": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis"
+      },
+      {
+        "label": "FMI, Silent Revolution: The International Monetary Fund 1979-1989, chapitre 7",
+        "url": "https://imf.org/external/pubs/Ft/history/2001/ch07.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel événement ouvre la crise de la dette latino-américaine en 1982 ?",
+        "answer": "L'annonce par le Mexique, le 12 août 1982, qu'il ne peut plus rembourser sa dette extérieure."
+      },
+      {
+        "question": "Combien la dette extérieure de l'Amérique latine atteignait-elle en 1982 ?",
+        "answer": "327 milliards de dollars, contre 29 milliards fin 1970."
+      },
+      {
+        "question": "Pourquoi parle-t-on de « décennie perdue » pour l'Amérique latine ?",
+        "answer": "Parce que les années 1980 y ont été marquées par un chômage élevé, une forte baisse du revenu par habitant et une croissance nulle ou négative."
+      },
+      {
+        "question": "Sur quoi reposait le plan Brady de 1989 ?",
+        "answer": "Sur des réductions définitives du principal des dettes : 61 milliards de dollars effacés par les prêteurs privés de 1989 à 1994."
+      }
+    ]
+  },
+  {
+    "slug": "madoff-11-decembre-2008-la-chute-d-une-pyramide-de-ponzi-estimee-a-50-milliards",
+    "title": "Madoff, 11 décembre 2008 : la chute d'une pyramide de Ponzi estimée à 50 milliards",
+    "summary": "Le 11 décembre 2008, Bernard Madoff, fondateur d'une société d'investissement new-yorkaise créée en 1960, est arrêté après avoir avoué à deux cadres que son activité de gestion était « une gigantesque pyramide de Ponzi ». Il estimait lui-même les pertes à au moins 50 milliards de dollars. L'affaire rappelle, à chaque nouvelle fraude financière, ce qu'un rendement régulier et une surveillance défaillante peuvent cacher.",
+    "topic": "finance",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 10 décembre 2008, Bernard Madoff dit à deux cadres que son activité de conseil en investissement est « une gigantesque pyramide de Ponzi » et chiffre les pertes à au moins 50 milliards de dollars, selon le parquet fédéral de Manhattan.",
+      "Le 11 décembre 2008, il est arrêté et inculpé de fraude sur titres ; le même jour, la SEC, le gendarme boursier américain, l'attaque en justice et demande le gel des avoirs de sa société.",
+      "Selon le FBI, la fraude a duré au moins depuis les années 1980 ; fin 2008, les relevés envoyés à environ 4 800 comptes affichaient quelque 64,8 milliards de dollars, dont seule une petite fraction existait."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un aveu la veille de l'arrestation",
+        "text": "Selon le communiqué du procureur fédéral du district sud de New York, Bernard Madoff a expliqué le 10 décembre 2008 à deux cadres de sa société que son activité de gestion pour des clients était « une gigantesque pyramide de Ponzi », qu'elle était insolvable depuis des années et que les pertes atteignaient au moins environ 50 milliards de dollars. Il comptait se rendre aux autorités une semaine plus tard, après avoir distribué les 200 à 300 millions de dollars restants à certains employés, à sa famille et à des amis. Il est arrêté le 11 décembre 2008 et poursuivi pour un chef de fraude sur titres, passible de 20 ans de prison et de 5 millions de dollars d'amende."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pilier de Wall Street",
+        "text": "La SEC rappelle que Madoff avait fondé sa société, Bernard L. Madoff Investment Securities, en 1960 et qu'il avait occupé des postes de direction à la NASD et au Nasdaq. Début 2008, les déclarations réglementaires de la société faisaient état de plus de 17 milliards de dollars d'actifs gérés ; selon la SEC, la quasi-totalité de ces actifs semblait avoir disparu. Le gendarme boursier a demandé au tribunal un gel des avoirs et la nomination d'un administrateur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une fraude d'au moins trois décennies",
+        "text": "Le 10 mars 2009, le parquet dépose contre Madoff une accusation en 11 chefs, dont fraude sur titres, fraude postale et électronique, blanchiment et parjure, passible au total de 150 ans de prison, selon le FBI. L'acte indique que la fraude a duré « au moins depuis les années 1980 » jusqu'à l'arrestation. Au 30 novembre 2008, la société gérait environ 4 800 comptes clients ; les relevés du 1er décembre 2008 affichaient environ 64,8 milliards de dollars, alors qu'elle n'en détenait qu'une petite fraction."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment fonctionne une pyramide de Ponzi",
+        "text": "Dans une pyramide de Ponzi, les gains promis aux anciens investisseurs sont payés avec l'argent des nouveaux, et non avec des profits réels. Le système tient tant que les entrées dépassent les retraits ; il s'effondre quand les demandes de remboursement s'accélèrent. Les 64,8 milliards affichés sur les relevés n'étaient ainsi qu'un solde fictif, et l'écart avec l'estimation de 50 milliards de pertes avancée par Madoff illustre la difficulté à chiffrer une richesse qui n'a jamais existé."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Pourquoi l'affaire reste une référence",
+        "text": "Le cas Madoff sert encore de repère quand une nouvelle fraude d'investissement est découverte : un rendement trop régulier, une gestion opaque et une réputation solide ont suffi à rassurer des milliers de clients pendant des décennies. Le rôle exact des failles de contrôle relève toutefois de l'analyse et non des documents judiciaires cités ici."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC, communiqué 2008-293 : SEC Charges Bernard L. Madoff for Multi-Billion Dollar Ponzi Scheme, 11 décembre 2008",
+        "url": "https://sec.gov/news/press/2008/2008-293.htm"
+      },
+      {
+        "label": "Parquet fédéral du district sud de New York, communiqué sur l'arrestation de Bernard Madoff, 11 décembre 2008",
+        "url": "https://justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf"
+      },
+      {
+        "label": "FBI New York, Bernard L. Madoff Charged in 11-Count Criminal Information, 10 mars 2009",
+        "url": "https://archives.fbi.gov/archives/newyork/press-releases/2009/nyfo031009.htm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand Bernard Madoff a-t-il été arrêté ?",
+        "answer": "Le 11 décembre 2008, au lendemain de son aveu à deux cadres de sa société."
+      },
+      {
+        "question": "À combien Madoff estimait-il lui-même les pertes de sa fraude ?",
+        "answer": "À au moins environ 50 milliards de dollars."
+      },
+      {
+        "question": "Qu'est-ce qu'une pyramide de Ponzi ?",
+        "answer": "Un montage où les gains promis aux anciens investisseurs sont payés avec l'argent des nouveaux, et non avec des profits réels."
+      },
+      {
+        "question": "Depuis quand la fraude de Madoff durait-elle selon l'accusation ?",
+        "answer": "Au moins depuis les années 1980, jusqu'à son arrestation en décembre 2008."
+      }
+    ]
+  },
+  {
     "slug": "emploi-le-taux-d-emploi-de-l-ue-stable-a-76-4-au-3e-trimestre-2026",
     "title": "Emploi : le taux d'emploi de l'UE stable à 76,4 % au 3e trimestre 2026",
     "summary": "Selon Eurostat, 76,4 % des 20-64 ans avaient un emploi dans l'UE au troisième trimestre 2026, comme au trimestre précédent. Le sous-emploi au sens large, qui inclut les chômeurs, progresse à 11,2 % de la population active élargie. Données trimestrielles corrigées des variations saisonnières, publiées le 11 décembre 2026 ; pour la France, l'Insee publie ses propres chiffres sur les 15-64 ans.",

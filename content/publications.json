@@ -1,5 +1,655 @@
 [
   {
+    "slug": "emploi-le-taux-d-emploi-de-l-ue-stable-a-76-4-au-3e-trimestre-2026",
+    "title": "Emploi : le taux d'emploi de l'UE stable à 76,4 % au 3e trimestre 2026",
+    "summary": "Selon Eurostat, 76,4 % des 20-64 ans avaient un emploi dans l'UE au troisième trimestre 2026, comme au trimestre précédent. Le sous-emploi au sens large, qui inclut les chômeurs, progresse à 11,2 % de la population active élargie. Données trimestrielles corrigées des variations saisonnières, publiées le 11 décembre 2026 ; pour la France, l'Insee publie ses propres chiffres sur les 15-64 ans.",
+    "topic": "economie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au troisième trimestre 2026, le taux d'emploi des 20-64 ans dans l'UE reste à 76,4 %, inchangé par rapport au deuxième trimestre, selon Eurostat.",
+      "La « détente du marché du travail », part des personnes qui voudraient travailler davantage ou trouver un emploi, monte de 11,0 % à 11,2 % de la population active élargie.",
+      "En France, le taux d'emploi des 20-64 ans atteint 75,2 % selon Eurostat ; l'Insee, qui mesure les 15-64 ans, l'évalue à 69,1 %, avec un chômage de 8,2 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un taux d'emploi qui ne bouge plus",
+        "text": "Eurostat a publié le 11 décembre 2026 ses chiffres du marché du travail pour le troisième trimestre. Dans l'UE, 76,4 % des personnes âgées de 20 à 64 ans avaient un emploi, un niveau stable par rapport au deuxième trimestre. Le taux d'emploi a progressé dans 18 pays, est resté stable dans 2 et a reculé dans 7. Les plus fortes hausses concernent Malte (+1,6 point), la Slovénie (+0,9 point), l'Irlande et la Roumanie (+0,8 point chacune) ; les plus fortes baisses, l'Estonie (-0,8 point), le Portugal (-0,5 point) et l'Autriche (-0,3 point)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus de personnes en attente de travail",
+        "text": "Eurostat suit aussi la « détente du marché du travail » (labour market slack) : la part des personnes dont le besoin d'emploi n'est pas satisfait, chômeurs compris, mais aussi personnes disponibles qui ne cherchent pas activement ou travailleurs à temps partiel qui voudraient travailler plus. Elle s'établit à 11,2 % de la population active élargie des 20-64 ans au troisième trimestre 2026, contre 11,0 % au deuxième trimestre."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France, deux mesures pour un même trimestre",
+        "text": "Dans la base d'Eurostat, le taux d'emploi des 20-64 ans en France est de 75,2 % au troisième trimestre 2026, après 75,1 % au deuxième. L'Insee, qui publie sa propre mesure sur les 15-64 ans, l'évalue à 69,1 %, en hausse de 0,1 point sur le trimestre et en baisse de 0,2 point sur un an. Il établit le taux de chômage au sens du BIT à 8,2 %, en hausse de 0,4 point sur un an, avec une marge d'estimation de plus ou moins 0,3 point."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les chiffres diffèrent",
+        "text": "Les écarts entre Eurostat et l'Insee tiennent surtout aux tranches d'âge : inclure les 15-19 ans, souvent étudiants, fait baisser mécaniquement le taux d'emploi. Les deux séries reposent sur l'enquête Emploi menée selon les règles européennes. La stabilité du taux d'emploi européen, alors que la détente du marché du travail progresse légèrement, suggère un marché qui ne se dégrade pas mais ne crée plus assez d'emplois pour absorber toutes les personnes disponibles ; un seul trimestre ne permet pas d'en tirer une tendance."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat, « Employment rate stable in Q3 2026 », 11 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4"
+      },
+      {
+        "label": "Eurostat, base de données lfsi_emp_q (taux d'emploi trimestriel)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table"
+      },
+      {
+        "label": "Insee, Informations rapides n° 270, chômage au troisième trimestre 2026, 10 novembre 2026",
+        "url": "https://insee.fr/fr/statistiques/9118603"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "dataCards": [
+      {
+        "id": "detente-marche-travail",
+        "kind": "stat",
+        "headline": "11,2 % de la population active élargie de l'UE voudrait travailler ou travailler davantage",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4"
+        },
+        "asOf": "2026-09-30",
+        "imageQuery": "job centre waiting room",
+        "measure": {
+          "value": 11.2,
+          "unit": "%",
+          "label": "Détente du marché du travail",
+          "scope": "UE, 20-64 ans",
+          "period": "3e trimestre 2026",
+          "denominator": "population active élargie des 20-64 ans",
+          "decimals": 1
+        },
+        "context": "11,0 % au deuxième trimestre 2026."
+      },
+      {
+        "id": "variations-par-pays",
+        "kind": "comparaison",
+        "headline": "Les plus fortes hausses du taux d'emploi en un trimestre : Malte en tête avec 1,6 point",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4"
+        },
+        "asOf": "2026-09-30",
+        "note": "Variation du taux d'emploi en points de pourcentage.",
+        "imageQuery": "harbour town valletta",
+        "items": [
+          {
+            "value": 1.6,
+            "unit": "point",
+            "label": "Malte",
+            "scope": "20-64 ans",
+            "period": "2e au 3e trimestre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 0.9,
+            "unit": "point",
+            "label": "Slovénie",
+            "scope": "20-64 ans",
+            "period": "2e au 3e trimestre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 0.8,
+            "unit": "point",
+            "label": "Irlande",
+            "scope": "20-64 ans",
+            "period": "2e au 3e trimestre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 0.8,
+            "unit": "point",
+            "label": "Roumanie",
+            "scope": "20-64 ans",
+            "period": "2e au 3e trimestre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure la « détente du marché du travail » suivie par Eurostat ?",
+        "answer": "La part des personnes dont le besoin d'emploi n'est pas satisfait : chômeurs, personnes disponibles qui ne cherchent pas activement et travailleurs à temps partiel qui voudraient travailler plus."
+      }
+    ]
+  },
+  {
+    "slug": "nouvelle-zelande-la-banque-centrale-releve-son-taux-a-3-et-prevoit-d-autres",
+    "title": "Nouvelle-Zélande : la banque centrale relève son taux à 3 % et prévoit d'autres hausses",
+    "summary": "Le 9 décembre 2026, la Banque de réserve de Nouvelle-Zélande a relevé son taux directeur de 0,25 point, à 3 %, la troisième hausse depuis que le conflit au Moyen-Orient a perturbé les marchés de l'énergie. L'inflation, à 3,7 % sur un an au troisième trimestre, dépasse la cible de 1 à 3 % et devrait atteindre 4,3 % au quatrième trimestre, selon la banque.",
+    "topic": "finance",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le comité de politique monétaire de la Banque de réserve de Nouvelle-Zélande a porté son taux directeur, l'OCR, de 2,75 % à 3 % le 9 décembre 2026, par consensus.",
+      "L'inflation annuelle atteint 3,7 % au troisième trimestre 2026 ; la banque l'attend à 4,3 % au quatrième trimestre, puis de retour dans la cible de 1 à 3 % mi-2027.",
+      "La banque juge probables de nouvelles hausses, sans qu'il y en ait forcément à chaque réunion, alors que le chômage reste élevé et la consommation des ménages faible."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une troisième hausse",
+        "text": "La Banque de réserve de Nouvelle-Zélande a annoncé le 9 décembre 2026 une hausse de 25 points de base de son taux directeur, appelé OCR (official cash rate), qui passe de 2,75 % à 3 %. Selon la banque, c'est la troisième hausse depuis que le conflit au Moyen-Orient a désorganisé les marchés mondiaux de l'énergie. La décision a été prise par consensus, alors qu'en octobre le comité s'était divisé à quatre voix contre trois pour maintenir le taux, selon le site spécialisé investingLive."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation au-dessus de la cible",
+        "text": "L'inflation annuelle s'établit à 3,7 % au troisième trimestre 2026, après 4,1 % au deuxième, pour une cible fixée entre 1 et 3 %. La banque prévoit 4,3 % au quatrième trimestre, puis un retour dans la cible à la mi-2027 et près de 2 % fin 2027. Elle explique que la hausse des prix de l'énergie se diffuse à l'inflation sous-jacente, autour de 3 %, et que le dollar néo-zélandais a perdu environ 5 % depuis septembre, ce qui renchérit les importations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une économie à deux vitesses",
+        "text": "La banque décrit une reprise inégale : les secteurs exportateurs et les régions qui en dépendent se portent bien, tandis que la consommation des ménages reste faible ailleurs. Le marché du travail est jugé fragile et le chômage élevé, ce qui limite la capacité des entreprises à répercuter leurs coûts. Selon le communiqué, d'autres hausses du taux seront probablement nécessaires, leur rythme dépendant des perspectives d'inflation, sans hausse automatique à chaque réunion."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Monter les taux malgré un chômage élevé",
+        "text": "La banque centrale fait un pari : freiner l'inflation importée par l'énergie avant qu'elle ne s'installe, même si l'économie intérieure reste faible. Elle souligne que les anticipations d'inflation à long terme restent proches de 2 % et que les salaires progressent modérément, ce qui plaide pour des hausses limitées. Le nouveau taux se situe, selon elle, autour de l'estimation centrale du taux neutre, ni stimulant ni freinant l'activité, une estimation qu'elle reconnaît incertaine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de réserve de Nouvelle-Zélande, « OCR increased by 25 basis points to 3 percent », 9 décembre 2026",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      },
+      {
+        "label": "investingLive, « RBNZ raises its cash rate target by 25bp to 3% », 9 décembre 2026",
+        "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'OCR en Nouvelle-Zélande ?",
+        "answer": "L'official cash rate, le taux directeur fixé par la Banque de réserve de Nouvelle-Zélande. Il a été porté de 2,75 % à 3 % le 9 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "thule-fermera-fin-2027-son-usine-de-seymour-aux-etats-unis-et-supprime-78-postes",
+    "title": "Thule fermera fin 2027 son usine de Seymour, aux États-Unis, et supprime 78 postes",
+    "summary": "Le 8 décembre 2026, le suédois Thule, fabricant de porte-vélos et de coffres de toit, a annoncé la fermeture fin 2027 de son site de production de Seymour, dans le Connecticut. L'opération doit supprimer 78 emplois et économiser environ 50 millions de couronnes suédoises par an à partir de 2028, pour un coût ponctuel d'environ 120 millions de couronnes. Faits rapportés par Bicycle Retailer, Finwire et EFN.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Thule fermera fin 2027 son site de production et d'entrepôt de Seymour, dans le Connecticut ; son usine de Forest Park, dans l'Illinois, reste ouverte.",
+      "78 emplois seront supprimés d'ici fin 2027 ; 116 salariés, dont des employés de bureau, restent rattachés à Seymour en attendant un nouveau siège régional nord-américain.",
+      "Le groupe attend environ 50 millions de couronnes d'économies annuelles à partir de 2028 et 100 millions de capital libéré, pour environ 120 millions de couronnes de coûts ponctuels."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un site fermé, un autre conservé",
+        "text": "Le groupe suédois Thule, connu pour ses porte-vélos, coffres de toit et poussettes, a annoncé le 8 décembre 2026 la fermeture, à la fin de 2027, de son site de Seymour, dans le Connecticut. Ce bâtiment de production et d'entrepôt de 108 000 pieds carrés, soit environ 10 000 mètres carrés, sera vendu après l'arrêt de la production. L'usine de Forest Park, dans l'Illinois, continuera de fonctionner, et le réseau mondial du groupe approvisionnera l'Amérique du Nord depuis les États-Unis, l'Europe et l'Asie, selon Bicycle Retailer."
+      },
+      {
+        "kind": "fait",
+        "heading": "78 emplois supprimés",
+        "text": "Selon Bicycle Retailer, 78 emplois disparaîtront d'ici fin 2027. Les 116 autres salariés rattachés à Seymour, dont des employés de bureau et des personnes en télétravail, y restent pour l'instant ; Thule doit choisir d'ici fin 2027 l'emplacement d'un nouveau bureau régional nord-américain. Le directeur général, Mattias Ankarberg, explique vouloir améliorer l'efficacité de la chaîne d'approvisionnement en regroupant les sites de fabrication."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le coût et les économies",
+        "text": "Selon l'agence Finwire, Thule attend des économies d'environ 50 millions de couronnes suédoises par an, à plein effet en 2028, et environ 100 millions de couronnes de capital libéré. L'opération coûtera environ 120 millions de couronnes, dont 62 millions de frais de restructuration en trésorerie et 60 millions de dépréciations. Exprimés en dollars, ces montants représentent environ 5 millions d'économies annuelles et 12 millions de coûts ponctuels, selon le quotidien économique suédois EFN, qui indique que l'action a été orientée à la baisse après l'annonce."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Moins d'usines, plus de vente directe",
+        "text": "Thule dit vouloir réinvestir en Amérique du Nord dans le développement de produits, les ventes, le marketing et la vente directe aux consommateurs. La décision illustre un arbitrage fréquent dans l'industrie : concentrer la fabrication sur moins de sites pour réduire les coûts fixes, au prix d'emplois locaux. Le groupe ne précise pas quelle part de la production de Seymour sera reprise par l'Illinois ou importée d'Europe et d'Asie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bicycle Retailer and Industry News, « Thule closing Connecticut facility at end of next year », 8 décembre 2026",
+        "url": "https://bicycleretailer.com/industry-news/2026/12/08/thule-closing-connecticut-facility-end-next-year"
+      },
+      {
+        "label": "Placera / Finwire, Thule renforce sa croissance en Amérique du Nord et ferme une usine, 8 décembre 2026",
+        "url": "https://www.placera.se/telegram/thule-group-thule-okar-tillvaxtsatsningar-i-nordamerika-stanger-fabrik-och-sparar-50-miljoner-kronor-arligen-20261208"
+      },
+      {
+        "label": "EFN, « Thule stänger fabrik i USA – aktien faller », 8 décembre 2026",
+        "url": "https://efn.se/thule-stanger-fabrik-i-usa-aktien-faller"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Où se trouvent les deux usines nord-américaines de Thule citées dans l'annonce du 8 décembre 2026 ?",
+        "answer": "À Seymour, dans le Connecticut, qui fermera fin 2027, et à Forest Park, dans l'Illinois, qui reste ouverte."
+      }
+    ]
+  },
+  {
+    "slug": "minerais-critiques-le-canada-annonce-35-accords-avec-13-pays-pour-16-projets",
+    "title": "Minerais critiques : le Canada annonce 35 accords avec 13 pays pour 16 projets",
+    "summary": "Le 9 décembre 2026, après une réunion des ministres du G7 chargés des minerais critiques, le gouvernement canadien a présenté 35 partenariats et investissements conclus avec des acteurs de 13 pays, liés à 16 projets canadiens évalués au total à 15,7 milliards de dollars canadiens. Le chiffre désigne la valeur des projets concernés, pas des sommes versées, et plusieurs accords ne sont que des protocoles ou lettres d'intention non contraignants.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ottawa annonce 35 nouveaux partenariats et investissements avec 13 pays, portant sur 16 projets canadiens de minerais critiques d'une valeur totale de 15,7 milliards de dollars canadiens.",
+      "Lithium, cuivre, palladium, nickel, graphite, phosphate, tungstène et terres rares sont concernés ; parmi les partenaires figurent LG Energy Solution, Eramet, Hitachi et la banque allemande KfW IPEX-Bank.",
+      "Plusieurs accords sont non contraignants ; Ottawa accorde aussi jusqu'à 49,7 millions de dollars à trois entreprises de transformation des minerais."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une quatrième vague d'accords",
+        "text": "Le ministre canadien de l'Énergie et des Ressources naturelles, Tim Hodgson, a annoncé le 9 décembre 2026 à Ottawa, à l'issue d'une réunion des ministres du G7 chargés des minerais critiques, 35 nouveaux partenariats et investissements avec 13 pays. Ils concernent 16 projets canadiens représentant 15,7 milliards de dollars canadiens. C'est la quatrième série de ce type depuis 2025, dans le cadre de l'Alliance pour la résilience et la production des minerais critiques lancée par le Canada au sein du G7, qui compte désormais 104 partenariats et initiatives avec 20 pays et partenaires alliés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des acheteurs et des financeurs étrangers",
+        "text": "Selon la note détaillée du gouvernement, le sud-coréen LG Energy Solution s'engage à acheter 240 000 tonnes sèches de concentré de la mine North American Lithium d'Elevra, au Québec, sur trois ans. Le français Eramet pourra acquérir jusqu'à 65 % du projet Serpent de Harfang Exploration, au Québec. Le japonais Hitachi et le canadien Wajax fourniront des engins à la mine d'or et de cuivre de Troilus, pour environ 455 millions de dollars. KfW IPEX-Bank s'intéresse à un financement allant jusqu'à 570 millions de dollars américains pour le projet de phosphate de First Phosphate, au Québec. Volta Metals a signé une lettre d'intention avec l'américain Advanced Material Technologies pour séparer terres rares et gallium près de Sudbury, en Ontario."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'argent public pour la transformation",
+        "text": "Selon The Northern Miner, Ottawa accorde un financement conditionnel de 49,7 millions de dollars canadiens à trois entreprises de transformation : jusqu'à 33,7 millions pour NORAM Electrolysis Systems, qui veut récupérer des minerais dans des batteries recyclées, jusqu'à 9 millions pour NiVolt Technologies, au Québec, pour du raffinage intermédiaire de nickel, et jusqu'à 7 millions pour Saltworks Technologies, pour du raffinage de lithium en Saskatchewan. Le projet de tungstène de Fireweed Metals, à la frontière du Yukon et des Territoires du Nord-Ouest, peut recevoir jusqu'à 14 millions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des montants à lire avec prudence",
+        "text": "Le total de 15,7 milliards de dollars correspond à la valeur des projets concernés, pas à de l'argent déjà engagé. Plusieurs accords sont des protocoles d'entente non contraignants ou des lettres d'intention, comme ceux de E3 Lithium avec l'indien Epsilon CAM ou de Focus Graphite avec l'américain C4V, et certains financements restent soumis à conditions. L'annonce montre surtout la stratégie canadienne : se présenter comme un fournisseur de remplacement pour les pays du G7 qui veulent réduire leur dépendance aux minerais transformés en Chine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ressources naturelles Canada, communiqué du 9 décembre 2026 (diffusé par CNW)",
+        "url": "https://www.cantechletter.com/newswires/canada-secures-35-new-partnerships-to-unlock-15-7-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-resilience-and-production-alliance/"
+      },
+      {
+        "label": "Ressources naturelles Canada, document d'information sur les 35 partenariats, 9 décembre 2026",
+        "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html"
+      },
+      {
+        "label": "The Northern Miner, « Canada details $50M of new funding in $15.7B minerals package », 9 décembre 2026",
+        "url": "https://www.northernminer.com/news/canada-details-50m-of-new-funding-in-15-7b-minerals-package/1003898859/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Que compte l'Alliance pour la résilience et la production des minerais critiques lancée par le Canada au G7 ?",
+        "answer": "Après l'annonce du 9 décembre 2026, elle compte 104 partenariats et initiatives avec 20 pays et partenaires alliés."
+      }
+    ]
+  },
+  {
+    "slug": "mer-du-nord-les-ministres-fixent-des-principes-de-partage-des-couts-de-l-eolien",
+    "title": "Mer du Nord : les ministres fixent des principes de partage des coûts de l'éolien en mer",
+    "summary": "Le 10 décembre 2026 à Bruxelles, les ministres de l'Énergie des pays de la Coopération énergétique des mers du Nord et la Commission ont adopté des principes de partage des coûts pour les parcs éoliens en mer construits à plusieurs pays. Ces principes sont volontaires et non contraignants. La filière, représentée par WindEurope, rappelle que 32 des 59 GW attribués aux enchères en Europe risquent de ne pas être construits.",
+    "topic": "energie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les ministres de huit pays de la Coopération énergétique des mers du Nord et la Commission ont adopté le 10 décembre 2026 des principes volontaires de partage des coûts pour les projets éoliens en mer transfrontaliers.",
+      "Ils veulent aussi coordonner leurs calendriers d'appels d'offres pour éviter un afflux de projets au même moment, et mieux protéger les câbles sous-marins.",
+      "Selon WindEurope, l'Europe devrait installer environ 6 GW d'éolien en mer en 2026, un record, mais 32 des 59 GW attribués aux enchères risquent de ne pas voir le jour."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des principes communs, mais facultatifs",
+        "text": "La Coopération énergétique des mers du Nord (NSEC) réunit des pays riverains et la Commission européenne. Le 10 décembre 2026, les ministres de l'Énergie du Danemark, de l'Allemagne, des Pays-Bas, de la Belgique, de la France, du Luxembourg, de l'Irlande et de la Norvège, avec le Royaume-Uni invité, ont adopté des conclusions qui fixent des principes de partage des coûts pour les discussions bilatérales ou multilatérales sur l'éolien en mer régional. Selon la Commission, ces principes sont volontaires et non contraignants, et chaque pays peut les appliquer avec souplesse dans son propre cadre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Éviter un embouteillage de projets",
+        "text": "Les ministres veulent éviter que de nombreux parcs arrivent en même temps, ce qui surchargerait les fabricants et les fournisseurs, et viser un flux de projets régulier. Une première étape pourrait être de coordonner les calendriers des appels d'offres nationaux. Ils ont aussi engagé des travaux sur la sécurité, en particulier celle des câbles en mer. L'Allemagne a passé le relais aux Pays-Bas, qui coprésideront la coopération avec la Commission en 2027. L'objectif reste celui fixé au sommet de Hambourg en 2026 : 300 GW de capacité en mer du Nord en 2050, dont jusqu'à 100 GW issus de projets transfrontaliers."
+      },
+      {
+        "kind": "fait",
+        "heading": "La filière s'inquiète des projets non construits",
+        "text": "À la veille de la réunion, l'association professionnelle WindEurope a demandé aux gouvernements de transformer leurs engagements en projets réels. Selon elle, l'Europe devrait installer environ 6 GW d'éolien en mer en 2026, plus que jamais, mais 32 des 59 GW attribués lors d'enchères risquent de ne pas être construits. Elle demande un marché prévisible d'environ 15 GW par an et une meilleure conception des appels d'offres, citant notamment l'appel d'offres français AO10, de 10 GW."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un accord de méthode plus que de moyens",
+        "text": "Partager les coûts est la principale difficulté des projets communs : un parc relié à plusieurs pays profite à tous, mais le pays qui l'accueille supporte souvent l'essentiel des dépenses de raccordement. Des principes facultatifs peuvent faciliter les négociations sans rien imposer. L'écart entre l'objectif de 300 GW en 2050 et les 6 GW installés en 2026, ainsi que les projets attribués mais menacés, montrent que le rythme de construction reste la vraie question."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Énergie, « The North Seas Energy Cooperation advance on regional offshore wind deployment », 10 décembre 2026",
+        "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en"
+      },
+      {
+        "label": "WindEurope, « Governments must turn North Sea offshore wind commitments into real projects », 9 décembre 2026",
+        "url": "https://windeurope.org/news/governments-must-turn-north-sea-offshore-wind-commitments-into-real-projects/"
+      },
+      {
+        "label": "reNEWS, « WindEurope flags 32GW offshore wind delivery risk », 9 décembre 2026",
+        "url": "https://www.renews.biz/offshore-wind/windeurope-flags-32gw-offshore-wind-delivery-risk/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "projets-attribues-menaces",
+        "kind": "comparaison",
+        "headline": "Sur 59 GW d'éolien en mer attribués aux enchères en Europe, 32 GW risquent de ne pas être construits",
+        "source": {
+          "label": "WindEurope",
+          "url": "https://windeurope.org/news/governments-must-turn-north-sea-offshore-wind-commitments-into-real-projects/"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "offshore wind turbine installation vessel",
+        "items": [
+          {
+            "value": 59,
+            "unit": "GW",
+            "label": "Capacité attribuée aux enchères",
+            "scope": "Europe, éolien en mer",
+            "period": "Situation au 9 décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 32,
+            "unit": "GW",
+            "label": "Dont capacité menacée",
+            "scope": "Europe, éolien en mer",
+            "period": "Situation au 9 décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "installations-2026",
+        "kind": "stat",
+        "headline": "Environ 6 GW d'éolien en mer installés en Europe en 2026, un record selon WindEurope",
+        "source": {
+          "label": "WindEurope",
+          "url": "https://windeurope.org/news/governments-must-turn-north-sea-offshore-wind-commitments-into-real-projects/"
+        },
+        "asOf": "2026-12-09",
+        "imageQuery": "wind turbine blades port",
+        "measure": {
+          "value": 6,
+          "unit": "GW",
+          "label": "Capacité installée prévue",
+          "scope": "Europe, éolien en mer",
+          "period": "2026",
+          "decimals": 0
+        },
+        "context": "WindEurope demande un marché prévisible d'environ 15 GW par an."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la Coopération énergétique des mers du Nord ?",
+        "answer": "Un cadre qui réunit des pays riverains des mers du Nord et la Commission européenne pour coordonner l'éolien en mer, avec un objectif de 300 GW en 2050."
+      }
+    ]
+  },
+  {
+    "slug": "data-centers-samsung-rachete-l-americain-modexus-pour-14-5-milliards-de-dollars",
+    "title": "Data centers : Samsung rachète l'américain Modexus pour 14,5 milliards de dollars",
+    "summary": "Samsung Electronics a annoncé le rachat de Modexus, fabricant américain de systèmes de refroidissement pour bâtiments et centres de données, pour 267,35 dollars par action en numéraire, soit une valeur d'environ 14,5 milliards de dollars. L'opération doit être bouclée vers la mi-2027, sous réserve du vote des actionnaires de Modexus et du feu vert des autorités américaines.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Samsung Electronics paiera 267,35 dollars par action en numéraire, pour une valeur d'environ 14,5 milliards de dollars, sans recourir à un emprunt.",
+      "Modexus, anciennement Modine, basé à Racine (Wisconsin), conçoit des systèmes de gestion thermique pour le chauffage, la climatisation et les centres de données ; il emploie plus de 9 000 personnes.",
+      "La vente doit encore obtenir l'accord des deux tiers des actionnaires de Modexus, l'expiration du délai antitrust américain et le feu vert du CFIUS, qui contrôle les investissements étrangers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rachat en numéraire",
+        "text": "Selon le communiqué publié par Modexus et déposé auprès du gendarme boursier américain, la SEC, Samsung Electronics rachètera l'entreprise pour 267,35 dollars par action, payés en numéraire, soit une valeur des fonds propres d'environ 14,5 milliards de dollars. Les conseils d'administration des deux groupes ont approuvé l'accord à l'unanimité. Samsung financera l'opération avec sa trésorerie, sans condition de financement. Modexus conservera son siège et ses sites de Racine, dans le Wisconsin. La clôture est attendue vers le milieu de l'année 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est Modexus",
+        "text": "Modexus, connu auparavant sous le nom de Modine, se présente comme un spécialiste des technologies de gestion thermique, actif depuis 1916, avec un accent sur la climatisation des bâtiments commerciaux et le refroidissement des centres de données. Il compte plus de 9 000 salariés dans le monde. Selon le site spécialisé The Next Web, ses clients sont surtout de grands fournisseurs de cloud et des exploitants de centres de données en Amérique du Nord."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le pari du refroidissement",
+        "text": "Les serveurs qui font tourner l'intelligence artificielle dégagent beaucoup de chaleur, et leur refroidissement devient un marché à part entière. The Next Web rapporte que Samsung veut ainsi chercher de la croissance au-delà des puces mémoire, une activité très cyclique, et rapprocher Modexus de l'allemand FläktGroup, racheté en 2025. Le même site décrit l'opération comme la plus grosse acquisition de l'histoire de Samsung, près de deux fois le rachat de Harman pour 8 milliards de dollars, et note qu'un analyste s'interroge sur la prime payée, alors que les ventes de Modexus progressent plus vite que ses bénéfices."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut encore bloquer",
+        "text": "L'accord n'est pas encore définitif. Il faut l'approbation d'au moins deux tiers des actions de Modexus, la fin du délai d'examen antitrust prévu par la loi américaine Hart-Scott-Rodino et l'autorisation du CFIUS, le comité qui examine les investissements étrangers aux États-Unis. Un refus ou des conditions imposées par l'un de ces organismes pourraient retarder ou modifier l'opération."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Modexus Solutions — communiqué du 8 décembre 2026 (SEC, formulaire 8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+      },
+      {
+        "label": "The Next Web — Samsung buys US cooling firm Modexus for $14.5bn",
+        "url": "https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooling-deal"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Quelle entreprise Samsung Electronics a-t-elle accepté de racheter en décembre 2026 ?",
+        "answer": "Modexus, anciennement Modine, une entreprise américaine de Racine (Wisconsin) spécialisée dans le refroidissement des bâtiments et des centres de données."
+      },
+      {
+        "question": "Quel organisme américain doit autoriser le rachat de Modexus par Samsung au titre des investissements étrangers ?",
+        "answer": "Le CFIUS, le comité qui examine les investissements étrangers aux États-Unis."
+      }
+    ]
+  },
+  {
+    "slug": "legoland-la-famille-lego-va-racheter-tout-merlin-entertainments-a-blackstone",
+    "title": "Legoland : la famille Lego va racheter tout Merlin Entertainments à Blackstone",
+    "summary": "Le 11 décembre 2026, Merlin Entertainments, exploitant des parcs Legoland, a annoncé que LEGO Holding, contrôlée par la famille fondatrice de Lego via KIRKBI, rachète les 52,5 % qu'elle ne détenait pas encore, notamment à Blackstone et CPP Investments. Le prix n'est pas publié. La clôture est attendue au premier semestre 2027, sous réserve des autorisations.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "LEGO Holding détient déjà 47,5 % de Merlin Entertainments et rachète les 52,5 % restants à des actionnaires dont Blackstone et CPP Investments.",
+      "Merlin est présent dans 20 pays et accueille plus de 60 millions de visiteurs par an ; le montant de la transaction n'a pas été communiqué.",
+      "La clôture est prévue au premier semestre 2027, sous réserve des contrôles des concentrations et des investissements étrangers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été annoncé",
+        "text": "Merlin Entertainments a indiqué le 11 décembre 2026 que LEGO Holding, la structure par laquelle KIRKBI, la société d'investissement de la famille fondatrice de Lego, regroupe ses activités liées à la marque, allait acquérir les 52,5 % du capital qu'elle ne possédait pas. Les vendeurs sont des actionnaires parmi lesquels le fonds américain Blackstone et le fonds de pension canadien CPP Investments. Selon le site spécialisé Blooloop, LEGO Holding détient déjà 47,5 % de Merlin. Aucun prix n'a été rendu public."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un groupe de loisirs mondial",
+        "text": "Merlin exploite notamment les parcs Legoland et des attractions dans 20 pays, et accueille plus de 60 millions de visiteurs chaque année, selon son communiqué. KIRKBI est actionnaire de Merlin depuis 2005. Après l'opération, Merlin serait entièrement détenu par LEGO Holding, à côté du groupe LEGO et de LEGO Digital Play."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une marque, plusieurs métiers",
+        "text": "En prenant le contrôle total de Merlin, la famille Lego réunit sous un même toit les jouets, les activités numériques et les parcs de loisirs qui portent sa marque. Pour Blackstone et CPP Investments, il s'agit d'une sortie du capital. Faute de prix publié, il n'est pas possible d'évaluer la valorisation retenue."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Les étapes restantes",
+        "text": "La transaction doit encore obtenir les autorisations au titre du contrôle des concentrations et des investissements étrangers, ainsi que d'autres conditions habituelles. Merlin et Blooloop évoquent une clôture au premier semestre 2027 ; un retard reste possible si une autorité demande un examen approfondi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merlin Entertainments — communiqué du 11 décembre 2026",
+        "url": "https://www.merlinentertainments.biz/newsroom/news-releases/2026/lego-holding-merlin-acquisition-2026/"
+      },
+      {
+        "label": "Blooloop — Lego family set to take full ownership of Merlin Entertainments",
+        "url": "https://blooloop.com/news/lego-full-ownership-merlin-entertainments"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Quelle part de Merlin Entertainments LEGO Holding rachète-t-elle en décembre 2026 ?",
+        "answer": "Les 52,5 % restants, ce qui lui donnerait la totalité du capital de Merlin, exploitant des parcs Legoland."
+      }
+    ]
+  },
+  {
+    "slug": "rdc-la-bad-debloque-90-millions-de-dollars-pour-un-recensement-attendu-depuis",
+    "title": "RDC : la BAD débloque 90 millions de dollars pour un recensement attendu depuis 1984",
+    "summary": "Le 9 décembre 2026, à Abidjan, le conseil d'administration de la Banque africaine de développement a approuvé un prêt de 90 millions de dollars du Fonds africain de développement à la République démocratique du Congo, dont 65 millions pour le recensement de la population et 25 millions pour le secteur minier. Le pays n'a pas compté sa population depuis 1984. Le gouvernement estimait en mars le coût total des opérations à 192 millions de dollars.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le prêt de 90 millions de dollars du Fonds africain de développement, approuvé le 9 décembre 2026, finance un projet d'appui au recensement et à la gouvernance économique.",
+      "65 millions de dollars vont au recensement et 25 millions au renforcement du secteur minier ; l'État congolais apporte 30 millions de dollars.",
+      "Le dernier recensement de la RDC date de 1984 ; en mars 2026, la Banque mondiale avait annoncé environ 100 millions de dollars, dont 75 millions pour le recensement, sous réserve de l'accord de son conseil."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été approuvé",
+        "text": "Selon un communiqué publié le 11 décembre 2026, le conseil d'administration de la Banque africaine de développement (BAD) a approuvé le 9 décembre, à Abidjan, un prêt de 90 millions de dollars du Fonds africain de développement, son guichet de prêts aux pays à faible revenu. Le projet, appelé PARGE, soutient le recensement et la gouvernance économique : 65 millions de dollars vont au recensement et 25 millions au secteur minier. Le gouvernement congolais apporte 30 millions de dollars. Le projet est cofinancé avec la Banque mondiale, le Fonds des Nations unies pour la population (UNFPA) et l'Unicef."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays sans recensement depuis 1984",
+        "text": "La RDC n'a plus compté sa population depuis 1984, rappellent la BAD et le média congolais Actualite.cd. Lors d'une table ronde des bailleurs le 23 mars 2026, la Banque mondiale avait annoncé une enveloppe d'environ 100 millions de dollars, dont 75 millions pour le recensement, encore soumise à l'approbation de son conseil d'administration. Le gouvernement estimait alors le coût global des opérations à 192 millions de dollars."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi compter la population compte",
+        "text": "Sans recensement, un État doit s'appuyer sur des estimations pour répartir écoles, centres de santé, budgets ou sièges électifs. En liant le recensement à la gouvernance du secteur minier, la BAD associe deux leviers de la gestion publique : savoir combien d'habitants il faut servir et mieux suivre une ressource clé pour les recettes de l'État."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste incertain",
+        "text": "Le communiqué de la BAD ne donne pas de calendrier pour les opérations de terrain. Le bouclage complet du financement et la sécurité dans l'est du pays, où sévissent des conflits, conditionneront la possibilité de recenser tout le territoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque africaine de développement — communiqué du 11 décembre 2026",
+        "url": "https://www.afdb.org/fr/news-and-events/press-releases/rdc-fonds-africain-developpement-apportera-90-99349"
+      },
+      {
+        "label": "Actualite.cd — la Banque mondiale annonce 100 millions USD pour le recensement (25 mars 2026)",
+        "url": "https://actualite.cd/2026/03/25/rdc-la-banque-mondiale-annonce-100-millions-usd-pour-appuyer-le-recensement-general-de"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "De quand date le dernier recensement de la population en République démocratique du Congo ?",
+        "answer": "De 1984 : la RDC n'a plus compté sa population depuis cette date."
+      }
+    ]
+  },
+  {
+    "slug": "ethiopie-un-elephant-decoupe-il-y-a-2-6-millions-d-annees-la-plus-ancienne-trace",
+    "title": "Éthiopie : un éléphant découpé il y a 2,6 millions d'années, la plus ancienne trace connue",
+    "summary": "Une équipe internationale décrit dans la revue Nature, le 9 décembre 2026, un site de l'Afar, en Éthiopie, où des hominines auraient découpé la carcasse d'un parent disparu de l'éléphant il y a environ 2,6 millions d'années. Plus de 500 outils de pierre entourent les os. Si l'interprétation est confirmée, la trace précède d'environ 820 000 ans le plus ancien cas connu jusqu'ici, en Tanzanie. Un spécialiste conteste toutefois la lecture des marques.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le site Ali Toyta 2, dans la zone de recherche de Ledi-Geraru (Afar), a livré 513 outils de pierre taillée et 2 percuteurs autour de la carcasse d'un proboscidien adulte, daté d'environ 2,6 millions d'années.",
+      "Selon National Geographic, le plus ancien site de découpe d'éléphant connu jusque-là, à Olduvai en Tanzanie, date de 1,78 million d'années, soit environ 820 000 ans plus tard.",
+      "L'espèce d'hominine responsable reste inconnue, et le chercheur Manuel Dominguez Rodrigo estime que les marques pourraient venir de crocodiles, du piétinement ou de racines."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un site figé au bord d'un ancien lac",
+        "text": "L'étude, publiée dans Nature et présentée par un communiqué diffusé sur EurekAlert, porte sur le site Ali Toyta 2, dans la région de l'Afar, en Éthiopie. Les chercheurs y ont trouvé la carcasse d'un proboscidien adulte, un parent disparu des éléphants d'environ 10 tonnes, entourée de 513 outils de pierre taillée et de 2 percuteurs. Des données géologiques et paléomagnétiques datent l'ensemble d'environ 2,6 millions d'années. Les sédiments fins d'une rive de lac l'ont recouvert rapidement, ce qui a préservé la disposition des objets."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des outils fabriqués sur place",
+        "text": "Selon l'équipe dirigée par David Braun, de l'université George Washington et de l'Institut Max-Planck d'anthropologie évolutionniste, les outils ont été fabriqués et utilisés en lien avec l'animal, et non simplement retrouvés à côté. Des côtes portent des entailles en forme de V. Les os montrent aussi des traces de dents de carnivores et de crocodiles. Les auteurs estiment que l'épisode a été bref, peut-être moins d'un mois, sans pouvoir dire si un seul groupe ou plusieurs sont venus."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est important",
+        "text": "National Geographic rappelle que le plus ancien site de découpe d'éléphant connu jusqu'ici, à Olduvai en Tanzanie, date de 1,78 million d'années. Si l'interprétation tient, des hominines savaient déjà exploiter une très grosse carcasse environ 820 000 ans plus tôt. Une telle carcasse offrait beaucoup de nourriture, mais attirait aussi des concurrents dangereux, souligne le coauteur Shannon McPherron."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une lecture encore discutée",
+        "text": "Les chercheurs ne savent pas quelle espèce a laissé ces traces : National Geographic cite comme candidats Australopithecus, Paranthropus ou un des premiers Homo. Le spécialiste Manuel Dominguez Rodrigo, de l'université Rice, conteste l'interprétation : l'éléphant aurait pu mourir sur un lieu déjà fréquenté, et les marques venir de crocodiles, du piétinement ou de racines. David Braun répond que les traces de crocodile diffèrent des entailles et que les racines laissent des sillons en U, pas en V."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EurekAlert — communiqué sur l'étude publiée dans Nature (Ledi-Geraru)",
+        "url": "https://www.eurekalert.org/news-releases/1155068"
+      },
+      {
+        "label": "National Geographic — Oldest evidence of ancient hominins butchering an elephant",
+        "url": "https://www.nationalgeographic.com/history/article/oldest-elephant-butchery-site"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quel âge a la plus ancienne trace connue de découpe d'un éléphant par des hominines, décrite en Éthiopie en 2026 ?",
+        "answer": "Environ 2,6 millions d'années, sur le site Ali Toyta 2, dans l'Afar, en Éthiopie."
+      },
+      {
+        "question": "Où se trouvait le plus ancien site de découpe d'éléphant connu avant la découverte éthiopienne de 2026 ?",
+        "answer": "À Olduvai, en Tanzanie, daté de 1,78 million d'années."
+      }
+    ]
+  },
+  {
     "slug": "etats-unis-les-regulateurs-finalisent-bale-iii-et-allegent-les-fonds-propres-des",
     "title": "États-Unis : les régulateurs finalisent Bâle III et allègent les fonds propres des banques",
     "summary": "Le 10 décembre 2026, la Réserve fédérale, la FDIC et l'OCC ont adopté les règles finales qui transposent les derniers volets des normes de Bâle III aux États-Unis, en vigueur le 1er janvier 2028. Les exigences de fonds propres baisseront légèrement pour les grandes banques et un peu plus pour les petites, selon les agences ; chiffres tirés de leurs communiqués, d'une déclaration de Michelle Bowman et de Reuters.",

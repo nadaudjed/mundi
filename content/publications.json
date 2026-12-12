@@ -1,5 +1,396 @@
 [
   {
+    "slug": "fiscalite-les-vingt-sept-s-accordent-pour-alleger-les-declarations-des",
+    "title": "Fiscalité : les Vingt-Sept s'accordent pour alléger les déclarations des entreprises",
+    "summary": "Le 11 décembre 2026, les ministres des Finances de l'UE ont trouvé un accord sur la refonte de la directive relative à la coopération administrative dans le domaine fiscal, dite DAC. Le texte fusionne neuf directives en une seule et supprime une partie des déclarations demandées aux entreprises ; la Commission en attend environ 1,2 milliard d'euros d'économies par an. Le Parlement européen doit encore rendre son avis avant l'adoption formelle.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Réunis en Conseil Ecofin le 11 décembre 2026, les États membres ont arrêté leur position sur la refonte de la directive DAC, proposée par la Commission en juin 2026.",
+      "Les groupes déjà soumis à l'impôt minimum mondial, dit Pilier 2, n'auront plus à déclarer certains montages fiscaux transfrontaliers, du 1er janvier 2029 au 1er janvier 2035.",
+      "Le seuil de déclaration des vendeurs de biens sur les plateformes en ligne passe de 2 000 à 3 000 euros ; la Commission estime les économies pour les entreprises à environ 1,2 milliard d'euros par an."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Neuf directives fusionnées en une",
+        "text": "La directive relative à la coopération administrative dans le domaine fiscal, en vigueur depuis 2011, organise l'échange d'informations entre administrations fiscales de l'UE pour les impôts directs. Elle a été modifiée huit fois, ce qui a donné une série de textes appelés DAC1 à DAC9. La refonte proposée par la Commission en juin 2026, dans un paquet de simplification fiscale, les réunit en un seul acte. Le 11 décembre 2026, les ministres réunis au Conseil Ecofin ont adopté une orientation générale, c'est-à-dire la position commune des États sur ce texte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui disparaît ou change",
+        "text": "Les montages fiscaux transfrontaliers dont chaque participant appartient à un groupe soumis au Pilier 2, l'impôt minimum mondial sur les multinationales, sortent du champ de la déclaration obligatoire du 1er janvier 2029 au 1er janvier 2035 ; la Commission doit faire le point avant le 31 décembre 2033. Selon le cabinet EY, une catégorie entière de marqueurs de montages à déclarer est supprimée et le délai de déclaration passe de 30 à 90 jours. Pour les plateformes en ligne, le seuil au-delà duquel un vendeur de biens est déclaré passe de 2 000 à 3 000 euros par an, et le critère de 30 ventes disparaît. Un outil numérique permettra de vérifier automatiquement les numéros d'identification fiscale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier étalé jusqu'en 2032",
+        "text": "Selon EY, les règles s'appliqueront pour l'essentiel à partir du 1er janvier 2032 ; l'outil de vérification des numéros fiscaux est attendu au plus tard le 31 décembre 2030. La fiscalité directe relevant de l'unanimité, le Parlement européen est seulement consulté : le Conseil pourra, après son avis, adopter formellement la directive, que les États devront ensuite transposer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Simplifier sans renoncer au contrôle",
+        "text": "La Commission présente le texte comme une simplification qui préserve la capacité des administrations à lutter contre la fraude et l'évasion fiscales. L'estimation de 1,2 milliard d'euros d'économies annuelles vient de la Commission et du Conseil ; elle n'a pas été évaluée de façon indépendante. EY relève par ailleurs que la clause qui aurait interdit aux États d'aller au-delà des exigences européennes a été abandonnée : un pays pourra garder ou ajouter des obligations nationales plus strictes, ce qui limite l'harmonisation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, communiqué IP/26/2806 du 11 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806"
+      },
+      {
+        "label": "EY Tax News, accord politique des États membres sur la refonte de la DAC, 11 décembre 2026",
+        "url": "https://taxnews.ey.com/news/2026-2639-eu-member-states-reach-political-agreement-on-dac-recast"
+      },
+      {
+        "label": "Conseil de l'UE, document 16947/1/26 REV 1 : projet de directive DAC refondue, 8 décembre 2026",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-16947-2026-REV-1/en/pdf"
+      },
+      {
+        "label": "Cyprus Inform, l'UE s'accorde pour simplifier les règles de déclaration fiscale, 11 décembre 2026",
+        "url": "https://www.kiprinform.com/en/news/eu-council-agrees-to-recast-tax-cooperation-directive-which-it-says-will-save-businesses-about-e1-2-billion-a-year/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "dataCards": [
+      {
+        "id": "economies-attendues",
+        "kind": "stat",
+        "headline": "La Commission attend environ 1,2 milliard d'euros d'économies par an pour les entreprises européennes",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806"
+        },
+        "asOf": "2026-12-11",
+        "note": "Estimation de la Commission, non évaluée de façon indépendante.",
+        "imageQuery": "office paperwork tax forms",
+        "measure": {
+          "value": 1.2,
+          "unit": "milliard d'euros",
+          "label": "Économies annuelles estimées",
+          "scope": "Entreprises de l'UE",
+          "period": "Par an, après application de la refonte",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "calendrier-refonte",
+        "kind": "explication",
+        "headline": "Une refonte qui s'appliquera par étapes jusqu'en 2032",
+        "source": {
+          "label": "EY Tax News",
+          "url": "https://taxnews.ey.com/news/2026-2639-eu-member-states-reach-political-agreement-on-dac-recast"
+        },
+        "asOf": "2026-12-11",
+        "imageQuery": "calendar wall planner",
+        "steps": [
+          {
+            "label": "2029",
+            "text": "Du 1er janvier 2029 au 1er janvier 2035, les groupes soumis au Pilier 2 sont dispensés de déclarer certains montages.",
+            "nature": "fait"
+          },
+          {
+            "label": "2030",
+            "text": "L'outil de vérification des numéros d'identification fiscale est attendu au plus tard le 31 décembre 2030.",
+            "nature": "fait"
+          },
+          {
+            "label": "2032",
+            "text": "Les règles de la directive refondue s'appliquent pour l'essentiel à partir du 1er janvier 2032.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que fait la directive européenne dite DAC ?",
+        "answer": "Elle organise l'échange d'informations entre administrations fiscales de l'UE pour les impôts directs. En vigueur depuis 2011, elle a été modifiée huit fois."
+      }
+    ]
+  },
+  {
+    "slug": "seveso-10-juillet-1976-le-nuage-de-dioxine-qui-a-donne-son-nom-aux-usines-a",
+    "title": "Seveso, 10 juillet 1976 : le nuage de dioxine qui a donné son nom aux usines à risque",
+    "summary": "Le 10 juillet 1976, un accident dans l'usine chimique ICMESA, à Meda près de Milan, libère un nuage chargé de dioxine qui retombe sur Seveso. L'Europe en tire une directive, en vigueur depuis 1982 et révisée deux fois, qui encadre aujourd'hui plus de 11 000 installations industrielles.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 10 juillet 1976, l'usine ICMESA laisse échapper un nuage toxique, surtout composé de dioxines, qui empoisonne une zone densément peuplée de six kilomètres carrés.",
+      "La substance principale, la 2,3,7,8-TCDD, est restée dans l'histoire sous le nom de « poison de Seveso », selon l'agence allemande de l'environnement.",
+      "La directive Seveso est entrée en vigueur le 24 juin 1982 ; ses versions II (1997) et III (2012) couvrent aujourd'hui plus de 11 000 installations dans l'UE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un samedi d'été en Lombardie",
+        "text": "Le 10 juillet 1976, un accident survient dans l'usine chimique ICMESA, à Meda, au nord de Milan. Un nuage toxique composé principalement de dioxines s'échappe et retombe sur la commune voisine de Seveso. Selon l'agence fédérale allemande de l'environnement (UBA), il empoisonne une zone densément peuplée de six kilomètres carrés. La molécule en cause, la 2,3,7,8-tétrachlorodibenzo-p-dioxine (TCDD), devient le « poison de Seveso »."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la catastrophe à la directive",
+        "text": "L'accident pousse l'Europe à légiférer. Selon la Commission européenne, la première directive Seveso entre en vigueur le 24 juin 1982. Elle est remplacée par Seveso II, en vigueur le 3 février 1997, puis par la directive 2012/18/UE, dite Seveso III, en vigueur le 13 août 2012. Elle s'applique aux sites où des substances dangereuses dépassent des quantités seuils, avec des obligations d'autant plus strictes que les quantités sont grandes, comme le rappelle l'administration belge de l'emploi. L'Allemagne avait adopté dès 1980 sa propre ordonnance sur les accidents majeurs, selon l'UBA."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que couvre la règle aujourd'hui",
+        "text": "La directive s'applique à plus de 11 000 installations industrielles dans l'Union, dans la chimie, la pétrochimie, le commerce de gros des carburants et le stockage. Elle vise à prévenir les accidents majeurs, à en limiter les conséquences pour la santé et l'environnement et à tirer les leçons de ceux qui surviennent. Selon le rapport de mise en œuvre publié en 2025, l'Union a connu en moyenne moins de 22 accidents industriels majeurs par an entre 2019 et 2022."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Cinquante ans après, le mot « Seveso » sert encore à désigner les usines classées à risque en Europe. Chaque débat sur l'implantation d'un site chimique ou d'un dépôt de carburant près d'habitations renvoie à la logique née de cet accident : recenser les substances dangereuses, graduer les obligations selon les quantités et informer les riverains. Le bilan sanitaire exact de Seveso reste discuté ; les sources consultées ici décrivent surtout la contamination et ses suites réglementaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, Accidents industriels (directive Seveso)",
+        "url": "https://environment.ec.europa.eu/topics/industrial-emissions-and-safety/industrial-accidents_en"
+      },
+      {
+        "label": "Umweltbundesamt, communiqué 47/09 : Der Weg von Seveso bis heute – von Dioxinen zu POPs (10 juillet 2009)",
+        "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/der-weg-von-seveso-bis-heute-von-dioxinen-zu-pops"
+      },
+      {
+        "label": "SPF Emploi (Belgique), La directive Seveso, 50 ans au service de la prévention",
+        "url": "https://emploi.belgique.be/fr/actualites/le-chiffre-du-mois-la-directive-seveso-50-ans-au-service-de-la-prevention-des-accidents"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle substance a été libérée lors de l'accident de Seveso en 1976 ?",
+        "answer": "Un nuage composé principalement de dioxines, surtout la 2,3,7,8-TCDD, surnommée « poison de Seveso »."
+      },
+      {
+        "question": "Quand la première directive européenne Seveso est-elle entrée en vigueur ?",
+        "answer": "Le 24 juin 1982, six ans après l'accident de l'usine ICMESA."
+      },
+      {
+        "question": "Combien d'installations industrielles la directive Seveso couvre-t-elle dans l'UE ?",
+        "answer": "Plus de 11 000 installations, dans la chimie, la pétrochimie, le commerce de gros des carburants et le stockage."
+      },
+      {
+        "question": "Selon quel principe la directive Seveso gradue-t-elle les obligations des sites ?",
+        "answer": "Selon la quantité de substances dangereuses présentes : plus elle est grande, plus les exigences sont strictes."
+      }
+    ]
+  },
+  {
+    "slug": "cobalt-1978-la-crise-du-zaire-qui-a-precede-l-aimant-au-neodyme",
+    "title": "Cobalt, 1978 : la crise du Zaïre qui a précédé l'aimant au néodyme",
+    "summary": "En mai 1978, des insurgés perturbent l'extraction et le raffinage du cobalt autour de Kolwezi, au Zaïre, qui fournit alors l'essentiel du cobalt du monde occidental. Le principal fournisseur rationne ses clients et le prix producteur passe de 6,85 à 25 dollars la livre, selon une étude publiée en novembre 1979. Le cobalt cher a poussé les industriels vers d'autres matériaux, dont l'aimant au néodyme.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1978, le Zaïre, aujourd'hui République démocratique du Congo, assurait environ 55 % de la production mondiale de cobalt raffiné, selon une étude parue en 1979 dans IEEE Transactions on Magnetics.",
+      "Après les troubles de mai 1978 dans la région de Kolwezi, le principal fournisseur impose un rationnement à 70 % et le prix producteur du cobalt passe de 6,85 à 25 dollars la livre en cinq hausses.",
+      "La hausse des prix a rendu moins attractifs les aimants samarium-cobalt ; des ingénieurs de General Motors et de Sumitomo Special Metals ont ensuite mis au point les aimants au néodyme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pays, un métal",
+        "text": "Dans les années 1970, l'essentiel du cobalt mondial vient du Zaïre, l'actuelle République démocratique du Congo. Une étude publiée en novembre 1979 dans la revue IEEE Transactions on Magnetics estime que le pays a assuré environ 55 % de la production mondiale de cobalt raffiné en 1978, devant l'URSS et la Zambie. Le module pédagogique du Carleton College rappelle que l'extraction avait déjà été interrompue en 1977, quand des séparatistes ont envahi la province du Shaba (Katanga)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Kolwezi, mai 1978",
+        "text": "À la mi-mai 1978, des insurgés perturbent l'extraction et le raffinage du cobalt dans la région de Kolwezi, dans la province du Shaba. L'occupation de la ville ne dure qu'environ deux semaines, selon l'étude de 1979, mais elle suffit à affoler le marché : le principal fournisseur impose à ses clients un système d'allocation à 70 %. Le prix producteur du cobalt passe de 6,85 dollars la livre à la mi-1978 à 25 dollars, en cinq hausses successives, et reste alors inférieur d'environ 15 dollars au prix du marché libre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la crise a changé",
+        "text": "Selon le Carleton College, la flambée des prix, due d'abord à une pénurie d'offre, a conduit à mettre au point des matériaux de substitution et de nouvelles technologies. Le cobalt cher rendait moins attractifs les aimants samarium-cobalt, utilisés dans les haut-parleurs, les téléphones et les moteurs électriques. Des ingénieurs de General Motors et de Sumitomo Special Metals ont inventé les aimants au néodyme, faits de néodyme, de fer et de bore, devenus les principaux aimants de l'électronique et des moteurs. Pourtant, en 1979, les auteurs de l'étude parue dans IEEE Transactions on Magnetics jugeaient encore qu'aucun matériau ne pouvait remplacer les aimants cobalt-terres rares les plus performants."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "La crise de 1978 montre qu'un marché très concentré peut s'emballer après une interruption de quelques semaines chez le premier fournisseur. Le Congo est redevenu le premier producteur mondial de cobalt, rappelle le Carleton College. L'histoire contient aussi une ironie : la parade trouvée à l'époque, l'aimant au néodyme, dépend à son tour des terres rares."
+      }
+    ],
+    "sources": [
+      {
+        "label": "G. Y. Chin et al., « Impact of Recent Cobalt Supply Situation on Magnetic Materials and Applications », IEEE Transactions on Magnetics, novembre 1979 (copie CDC Stacks)",
+        "url": "https://stacks.cdc.gov/view/cdc/219859/cdc_219859_DS1.pdf"
+      },
+      {
+        "label": "Carleton College (SERC, InTeGrate), Unit 2 Reading: Cobalt",
+        "url": "https://serc.carleton.edu/integrate/teaching_materials/mineral_resources/student_materials/unit2cobaltexample.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle part de la production mondiale de cobalt raffiné le Zaïre assurait-il en 1978 ?",
+        "answer": "Environ 55 %, selon une étude parue en 1979 dans IEEE Transactions on Magnetics."
+      },
+      {
+        "question": "Quel événement de mai 1978 a déclenché la crise du cobalt ?",
+        "answer": "Des insurgés ont perturbé l'extraction et le raffinage du cobalt dans la région de Kolwezi, au Zaïre, et occupé la ville environ deux semaines."
+      },
+      {
+        "question": "De combien le prix producteur du cobalt a-t-il augmenté après la mi-1978 ?",
+        "answer": "Il est passé de 6,85 à 25 dollars la livre, en cinq hausses successives."
+      },
+      {
+        "question": "Quelle invention est liée à la hausse du prix du cobalt à la fin des années 1970 ?",
+        "answer": "L'aimant au néodyme, mis au point par des ingénieurs de General Motors et de Sumitomo Special Metals, alors que les aimants samarium-cobalt devenaient moins attractifs."
+      }
+    ]
+  },
+  {
+    "slug": "minamata-1956-1968-douze-ans-pour-reconnaitre-le-mercure-d-une-usine-japonaise",
+    "title": "Minamata, 1956-1968 : douze ans pour reconnaître le mercure d'une usine japonaise",
+    "summary": "Le 1er mai 1956, une maladie neurologique inconnue est signalée à Minamata, au Japon. Les chercheurs pointent le poisson contaminé dès 1956 et le mercure organique dès 1959, mais l'État japonais n'admet le lien avec les rejets de l'usine Chisso qu'en septembre 1968. Le drame a donné son nom à la convention mondiale sur le mercure.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La maladie de Minamata est signalée officiellement le 1er mai 1956 ; le 3 novembre 1956, l'université de Kumamoto relie l'intoxication aux poissons et coquillages contaminés.",
+      "Le gouvernement japonais ne reconnaît qu'en septembre 1968 le lien entre le méthylmercure issu de l'usine Chisso et la maladie ; l'Agence européenne pour l'environnement estime à 488 tonnes le mercure rejeté en mer de 1932 à 1968.",
+      "La convention de Minamata sur le mercure, adoptée à Kumamoto en octobre 2013, est entrée en vigueur le 16 août 2017."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une maladie venue de la mer",
+        "text": "Le 21 avril 1956, un médecin examine une fillette de cinq ans atteinte de troubles neurologiques ; le 1er mai 1956, le centre de santé publique de Minamata est averti. Selon l'Agence européenne pour l'environnement (AEE), les pêcheurs signalaient des dommages aux pêcheries depuis le milieu des années 1920 et des chats mouraient depuis 1953 environ. Dès le 3 novembre 1956, le groupe de recherche de l'université de Kumamoto attribue la maladie aux poissons et coquillages contaminés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une cause connue, une reconnaissance tardive",
+        "text": "L'usine de la société Chisso produisait de l'acétaldéhyde depuis 1932 avec un catalyseur au mercure. En juillet 1959, les chercheurs de Kumamoto désignent le mercure organique comme cause probable. Selon l'Institut national japonais sur la maladie de Minamata (NIMD), le méthylmercure est extrait de coquillages en 1961 puis de résidus de catalyseur de l'usine en 1962. Pourtant, la production d'acétaldéhyde ne s'arrête qu'en mai 1968, et ce n'est qu'en septembre 1968 que le gouvernement reconnaît que la maladie est causée par le méthylmercure issu des procédés de l'usine. Entre-temps, une seconde épidémie est apparue en 1965 à Niigata, liée à une usine de Showa Denko."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un long contentieux",
+        "text": "L'AEE estime à 488 tonnes la quantité de mercure rejetée en mer de 1932 à 1968. Les critères de reconnaissance des malades ont été resserrés en 1977, puis jugés invalides par la Cour suprême en octobre 2004 ; en septembre 2011, 2 273 patients étaient officiellement reconnus, alors que les demandes dépassaient 8 000 en 2010. Des cas congénitaux, contaminés avant la naissance, ont été reconnus à partir de 1962."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "La convention de Minamata sur le mercure, adoptée à Kumamoto les 10 et 11 octobre 2013, est en vigueur depuis le 16 août 2017. Pour l'AEE, Minamata illustre le coût d'une exigence de preuve excessive : des signaux d'alerte ignorés et la priorité donnée à l'économie ont retardé l'action. Cette leçon revient chaque fois qu'un polluant persistant est soupçonné sans que son mécanisme soit encore entièrement établi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIMD (ministère japonais de l'Environnement), Cause investigation",
+        "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation"
+      },
+      {
+        "label": "Agence européenne pour l'environnement, Late lessons from early warnings II, chapitre 5 : Minamata disease, a challenge for democracy and justice (PDF, 2013)",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-5/@@download/file"
+      },
+      {
+        "label": "Secrétariat de la convention de Minamata, Historique",
+        "url": "https://minamataconvention.org/en/about/history"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle substance a causé la maladie de Minamata ?",
+        "answer": "Le méthylmercure rejeté par l'usine d'acétaldéhyde de la société Chisso et accumulé dans les poissons et coquillages."
+      },
+      {
+        "question": "Quand l'État japonais a-t-il reconnu la cause de la maladie de Minamata ?",
+        "answer": "En septembre 1968, plus de douze ans après le signalement officiel de la maladie, le 1er mai 1956."
+      },
+      {
+        "question": "Combien de mercure aurait été rejeté en mer à Minamata de 1932 à 1968 ?",
+        "answer": "Environ 488 tonnes, selon l'estimation reprise par l'Agence européenne pour l'environnement."
+      },
+      {
+        "question": "Quand la convention de Minamata sur le mercure est-elle entrée en vigueur ?",
+        "answer": "Le 16 août 2017, après son adoption à Kumamoto en octobre 2013."
+      }
+    ]
+  },
+  {
+    "slug": "at-t-1er-janvier-1984-le-monopole-du-telephone-americain-coupe-en-huit",
+    "title": "AT&T, 1er janvier 1984 : le monopole du téléphone américain coupé en huit",
+    "summary": "Le 1er janvier 1984, AT&T, qui était devenue dans les années 1970 la plus grande entreprise du monde, se sépare de ses compagnies de téléphone locales, regroupées en sept sociétés régionales. Ce démantèlement, issu d'un procès antitrust ouvert en 1974, reste la référence chaque fois qu'un juge envisage de scinder un géant, comme aujourd'hui dans les procédures visant les grandes plateformes numériques.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le département de la Justice attaque AT&T le 20 novembre 1974 ; l'accord conclu en janvier 1982 est validé par le juge Harold Greene, qui clôt l'affaire le 24 août 1982.",
+      "Le 1er janvier 1984, les compagnies locales, dont 22 détenues à 100 % par AT&T, sont regroupées en sept sociétés régionales, les « Baby Bells » ; AT&T ne garde que 34 milliards de dollars sur 149,5 milliards d'actifs.",
+      "AT&T garde le réseau longue distance, Western Electric et les Bell Laboratories, et peut désormais entrer sur le marché informatique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Dix ans de procédure",
+        "text": "Selon le Federal Judicial Center, organisme de recherche des tribunaux fédéraux américains, le département de la Justice a engagé le 20 novembre 1974 une action antitrust contre AT&T devant le tribunal fédéral du district de Columbia. Dans les années 1970, l'entreprise était devenue la plus grande du monde. Le procès, présidé par le juge Harold Greene, s'est ouvert le 15 janvier 1981. Les parties se sont entendues en janvier 1982 ; le juge a approuvé l'accord avec de nombreuses modifications et l'affaire a été close le 24 août 1982."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sept « Baby Bells »",
+        "text": "Selon le Federal Judicial Center, AT&T comptait vingt-quatre compagnies d'exploitation locales, dont vingt-deux détenues en totalité ; elles sont regroupées dans sept sociétés régionales, surnommées les « Baby Bells ». Le démantèlement prend effet le 1er janvier 1984. D'après une histoire de l'entreprise rédigée par Sheldon Hochheiser, des archives d'AT&T, le groupe passe d'une seule entreprise à huit sociétés indépendantes : sur les 149,5 milliards de dollars d'actifs qu'il détenait la veille, AT&T n'en conserve que 34 milliards, et garde 373 000 de ses 1 009 000 salariés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que garde AT&T",
+        "text": "AT&T conserve le service longue distance, la fabrication d'équipements de l'ancienne Western Electric et la recherche des Bell Laboratories, selon Sheldon Hochheiser. Le Federal Judicial Center relève qu'AT&T avait gardé ses actifs les plus rentables et cédé les moins rentables. En échange, l'accord modifiait un décret de 1956 qui lui interdisait le marché informatique. Le libre choix de l'opérateur longue distance par les abonnés a commencé en juillet 1984 à Charleston, en Virginie-Occidentale ; son déploiement a pris environ vingt-six mois, et trois clients sur quatre sont restés chez AT&T."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'épisode revient dans l'actualité",
+        "text": "Le cas AT&T reste l'exemple le plus abouti d'une séparation structurelle imposée par la justice américaine à une entreprise dominante : au lieu de lui interdire certains comportements, on a séparé l'infrastructure locale des activités ouvertes à la concurrence. C'est cette option, plus radicale que de simples obligations de conduite, qui est discutée dans les procédures antitrust visant les grandes plateformes numériques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Judicial Center, The Breakup of « Ma Bell »: United States v. AT&T",
+        "url": "https://www.fjc.gov/history/spotlight-judicial-history/breakup-ma-bell"
+      },
+      {
+        "label": "Sheldon Hochheiser (archives d'AT&T), The American Telephone and Telegraph Company, essai pour The Encyclopedia of Telecommunications, 1989",
+        "url": "https://memorial.bellsystem.com/pdf/tattc.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le démantèlement d'AT&T a-t-il pris effet ?",
+        "answer": "Le 1er janvier 1984, après un procès antitrust engagé en 1974."
+      },
+      {
+        "question": "Que sont les « Baby Bells » ?",
+        "answer": "Les sept holdings régionales qui ont reçu les compagnies de téléphone locales d'AT&T lors de son démantèlement en 1984."
+      },
+      {
+        "question": "Quelles activités AT&T a-t-elle gardées après 1984 ?",
+        "answer": "Le réseau longue distance, Western Electric et les Bell Laboratories."
+      },
+      {
+        "question": "Quelle part de ses actifs AT&T a-t-elle conservée lors du démantèlement de 1984 ?",
+        "answer": "34 milliards de dollars sur les 149,5 milliards d'actifs qu'elle détenait la veille du 1er janvier 1984."
+      }
+    ]
+  },
+  {
     "slug": "1er-janvier-1983-le-jour-ou-l-arpanet-a-bascule-d-un-coup-vers-tcp-ip",
     "title": "1er janvier 1983 : le jour où l'Arpanet a basculé d'un coup vers TCP/IP",
     "summary": "Le 1er janvier 1983, le réseau Arpanet, ancêtre d'Internet, abandonne son ancien protocole NCP pour TCP/IP. Planifiée dès novembre 1981 par Jon Postel dans le document RFC 801, cette bascule simultanée a imposé une langue commune aux ordinateurs du réseau, celle qu'utilise encore Internet aujourd'hui.",

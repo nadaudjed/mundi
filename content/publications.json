@@ -1,5 +1,674 @@
 [
   {
+    "slug": "tabac-les-vingt-sept-relevent-les-taxes-minimales-et-visent-aussi-le-vapotage",
+    "title": "Tabac : les Vingt-Sept relèvent les taxes minimales et visent aussi le vapotage",
+    "summary": "Le 11 décembre 2026, les ministres des Finances de l'UE ont trouvé un accord sur la révision de la directive sur la taxation du tabac, presque inchangée depuis 2011. Le minimum de référence sur les cigarettes doit passer de 90 à 200 euros pour 1 000 unités en 2032, et les liquides de cigarette électronique comme le tabac chauffé entrent dans le champ des taxes minimales. Faits tirés du communiqué de la Commission européenne, recoupés avec Eunews et l'agence Belga ; le Parlement européen doit encore rendre son avis.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Réunis le 11 décembre 2026 au Conseil Ecofin, les ministres des Finances ont adopté une orientation générale sur la nouvelle directive sur la taxation du tabac, proposée par la Commission le 16 juillet 2025.",
+      "Selon Eunews, le taux de référence européen sur les cigarettes passera de 90 à 200 euros pour 1 000 unités en 2032, après une transition à partir de 2028 ; les liquides de vapotage seront taxés à au moins 36 centimes par millilitre.",
+      "Les sachets de nicotine entrent dans le champ de la directive, mais chaque État choisit son taux : plusieurs associations de santé jugent l'accord trop timide, tandis que l'industrie le dit plus équilibré."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord au Conseil Ecofin",
+        "text": "Le 11 décembre 2026, à Bruxelles, les ministres des Finances de l'Union européenne ont trouvé un accord sur la révision de la directive sur la taxation du tabac, a annoncé la Commission européenne, qui avait présenté sa proposition le 16 juillet 2025. Selon le site Eunews, ces règles étaient restées en grande partie inchangées depuis 2011. Le 9 novembre, 26 pays soutenaient déjà le texte, Malte étant le seul à s'y opposer ; le site Brussels Signal rapporte que l'île a levé sa réserve début décembre. En matière fiscale, l'unanimité des États est requise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des minimums plus élevés et de nouveaux produits",
+        "text": "D'après Eunews, le taux de référence européen sur les cigarettes doit atteindre 200 euros pour 1 000 unités en 2032, contre 90 euros aujourd'hui, avec une période de transition qui commence en 2028. Les liquides de cigarette électronique seront taxés à 36 centimes par millilitre au minimum, quelle que soit leur teneur en nicotine. Pour le tabac chauffé, chaque État pourra choisir une base : 55 % du prix de vente, 240 euros par kilo ou 80 euros pour 1 000 unités. Les sachets de nicotine entrent dans le champ de la directive, mais chaque pays choisit le taux appliqué ; le snus suédois reste en dehors, précise la Commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins de cigarettes achetées à l'étranger",
+        "text": "Le texte encadre aussi les achats dans un autre pays de l'Union. Selon l'agence Belga, le seuil indicatif d'achat pour usage personnel passe de 800 à 200 cigarettes, et chaque État pourra imposer une limite stricte de 300 cigarettes ; pour le tabac à rouler, la limite passe d'un kilo à 500 grammes. La Commission indique qu'au-delà de 300 cigarettes, les États pourront considérer que l'achat n'est pas destiné à un usage personnel. Elle chiffre la fraude jusqu'à 13 milliards d'euros par an et le nombre de décès liés au tabac à environ 535 000 chaque année dans l'Union."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Santé publique contre souplesse nationale",
+        "text": "La Commission présente la réforme comme un alignement sur l'objectif du plan européen de lutte contre le cancer : moins de 5 % de fumeurs en 2040. Selon Eunews, l'organisation Smoke Free Partnership regrette l'absence d'indexation automatique sur l'inflation, et l'association française Contre-Feu parle d'occasion manquée, faute de taux minimum pour les sachets de nicotine. Le lobby Tobacco Europe juge le compromis plus équilibré que la proposition initiale. Le Parlement européen n'est que consulté : son avis est un préalable à l'adoption formelle de la directive par le Conseil."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Commission welcomes Member States' agreement… modernised tobacco taxation framework, 11 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
+      },
+      {
+        "label": "Eunews — EU member states approve tobacco excise duty revision, 11 décembre 2026",
+        "url": "https://www.eunews.it/en/2026/12/11/eu-member-states-approve-tobacco-excise-duty-revision-also-reach-agreement-on-tax-cooperation/"
+      },
+      {
+        "label": "Belga via DH — Accord des 27 sur les accises du tabac et les achats à l'étranger, 11 décembre 2026",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/accord-des-27-sur-les-accises-du-tabac-et-les-achats-a-letranger-2SLMXTELRFGTJKBK3IUKDUGKZQ/"
+      },
+      {
+        "label": "Brussels Signal — EU capitals reach deal on sweeping tobacco tax hike, décembre 2026",
+        "url": "https://brusselssignal.eu/2026/12/eu-capitals-reach-deal-on-sweeping-tobacco-tax-hike-after-gutting-pouch-levy-and-sidelining-parliament/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "dataCards": [
+      {
+        "id": "tabac-cigarettes-minimum",
+        "kind": "comparaison",
+        "headline": "Le minimum européen sur les cigarettes plus que doublé d'ici 2032",
+        "source": {
+          "label": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/11/eu-member-states-approve-tobacco-excise-duty-revision-also-reach-agreement-on-tax-cooperation/"
+        },
+        "asOf": "2026-12-11",
+        "note": "Transition à partir de 2028. Orientation générale du Conseil, avant adoption formelle.",
+        "imageQuery": "cigarette packs shop shelf",
+        "items": [
+          {
+            "value": 90,
+            "unit": "euros pour 1 000 cigarettes",
+            "label": "Taux de référence actuel",
+            "scope": "Union européenne",
+            "period": "2026"
+          },
+          {
+            "value": 200,
+            "unit": "euros pour 1 000 cigarettes",
+            "label": "Taux de référence visé",
+            "scope": "Union européenne",
+            "period": "2032"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "tabac-liquides-vapotage",
+        "kind": "stat",
+        "headline": "Les liquides de vapotage taxés au millilitre, quelle que soit la nicotine",
+        "source": {
+          "label": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/11/eu-member-states-approve-tobacco-excise-duty-revision-also-reach-agreement-on-tax-cooperation/"
+        },
+        "asOf": "2026-12-11",
+        "imageQuery": "electronic cigarette liquid bottles",
+        "measure": {
+          "value": 0.36,
+          "unit": "euro par millilitre",
+          "label": "Taxe minimale sur les liquides de cigarette électronique",
+          "scope": "Union européenne",
+          "period": "règles révisées"
+        }
+      },
+      {
+        "id": "tabac-deces-ue",
+        "kind": "stat",
+        "headline": "Le tabac, premier facteur de risque comportemental pour la santé dans l'UE",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
+        },
+        "asOf": "2026-12-11",
+        "imageQuery": "hospital lung x-ray",
+        "measure": {
+          "value": 535000,
+          "unit": "décès par an",
+          "label": "Décès attribués au tabac",
+          "scope": "États membres de l'UE",
+          "period": "chaque année"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel taux minimum de référence l'UE vise-t-elle sur les cigarettes en 2032 ?",
+        "answer": "200 euros pour 1 000 cigarettes, contre 90 euros auparavant, selon l'accord des ministres des Finances du 11 décembre 2026."
+      },
+      {
+        "question": "Quel rôle joue le Parlement européen dans la directive sur la taxation du tabac ?",
+        "answer": "Il est seulement consulté : son avis est un préalable à l'adoption de la directive par le Conseil, qui décide à l'unanimité."
+      }
+    ]
+  },
+  {
+    "slug": "corruption-82-947-infractions-enregistrees-par-la-police-dans-l-ue-en-2024",
+    "title": "Corruption : 82 947 infractions enregistrées par la police dans l'UE en 2024",
+    "summary": "Selon Eurostat, les polices des pays de l'UE ont enregistré 82 947 infractions de corruption en 2024, 9,8 % de plus qu'en 2023 et le chiffre le plus élevé depuis 2017. Les faits de pots-de-vin, une partie de cet ensemble, sont restés presque stables. Il s'agit d'infractions enregistrées par la police, qui dépendent aussi de l'activité des enquêteurs et des signalements ; données publiées le 9 décembre 2026, Journée internationale de lutte contre la corruption, reprises par The Brussels Times et mises en regard de l'Eurobaromètre 2026 de la Commission européenne.",
+    "topic": "economie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2024, les polices de l'UE ont enregistré 82 947 infractions de corruption, dont 9 207 faits de pots-de-vin : une hausse de 9,8 % et de 0,4 % par rapport à 2023, selon Eurostat.",
+      "C'est le plus haut niveau depuis 2017, année où 74 767 infractions avaient été recensées ; les pots-de-vin avaient atteint leur maximum en 2018, avec 18 464 cas.",
+      "En France, la police et la gendarmerie ont enregistré 2 893 actes de corruption en 2024, contre 2 584 en 2023 ; selon l'Eurobaromètre 2026, 71 % des Européens jugent la corruption répandue dans leur pays."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une hausse de près de 10 %",
+        "text": "Eurostat, l'office statistique de l'Union européenne, a publié le 9 décembre 2026, Journée internationale de lutte contre la corruption, le nombre d'infractions de corruption enregistrées par les polices des États membres. En 2024, elles ont recensé 82 947 infractions, en hausse de 9,8 % sur un an. C'est le chiffre le plus élevé depuis 2017, quand 74 767 infractions avaient été enregistrées. Parmi elles, 9 207 faits de pots-de-vin, un nombre presque stable (+0,4 %) et nettement inférieur au sommet de 2018, avec 18 464 cas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que recouvre le mot corruption",
+        "text": "Eurostat suit la définition de la convention des Nations unies contre la corruption. La catégorie regroupe la corruption active et passive, le détournement de fonds, l'abus de fonction, le trafic d'influence, l'enrichissement illicite et les conflits d'intérêts. Le pot-de-vin désigne le fait de promettre, d'offrir, de donner, de solliciter ou d'accepter un avantage indu, pour qu'un agent public ou un salarié du privé agisse ou s'abstienne d'agir dans l'exercice de ses fonctions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts entre pays",
+        "text": "Dans la base de données d'Eurostat, la France compte 2 893 actes de corruption enregistrés en 2024, contre 2 584 en 2023. L'Allemagne en recense 7 383, contre 7 413 l'année précédente ; l'Espagne 1 505, contre 1 187 ; l'Italie 2 504, contre 2 760. Côté opinion, l'Eurobaromètre spécial 573 de la Commission européenne, publié en 2026, indique que 71 % des Européens estiment la corruption répandue dans leur pays."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Plus d'infractions ou plus de détection ?",
+        "text": "Ces chiffres comptent les infractions enregistrées par la police, pas la corruption réelle, qui reste en grande partie cachée. Une hausse peut traduire davantage de faits, mais aussi plus de signalements, des enquêtes plus actives ou des changements de règles d'enregistrement d'un pays à l'autre. Les comparaisons entre États doivent donc rester prudentes : les définitions nationales et les pratiques policières diffèrent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Police record 10% increase in corruption offences, 9 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261209-1"
+      },
+      {
+        "label": "Eurostat — Infractions enregistrées par la police par type d'infraction (crim_off_cat), mise à jour du 25 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table"
+      },
+      {
+        "label": "The Brussels Times — Corruption offences in the EU hit 7-year high, 9 décembre 2026",
+        "url": "https://www.brusselstimes.com/2442723/corruption-offences-in-the-eu-hit-7-year-high-data-reveals-sharp-rise"
+      },
+      {
+        "label": "Commission européenne — Corruption : public opinion, Eurobaromètre spécial 573 (2026)",
+        "url": "https://commission.europa.eu/corruption-public-opinion_en"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Combien d'infractions de corruption les polices de l'UE ont-elles enregistrées en 2024 ?",
+        "answer": "82 947, soit 9,8 % de plus qu'en 2023 et le niveau le plus élevé depuis 2017, selon Eurostat."
+      },
+      {
+        "question": "Pourquoi le nombre d'infractions de corruption enregistrées ne mesure-t-il pas toute la corruption ?",
+        "answer": "Il ne compte que les faits enregistrés par la police : il dépend aussi des signalements, de l'activité des enquêteurs et des règles d'enregistrement de chaque pays."
+      }
+    ]
+  },
+  {
+    "slug": "turquie-la-banque-centrale-garde-son-taux-a-36-l-inflation-remonte-a-30-08",
+    "title": "Turquie : la banque centrale garde son taux à 36 %, l'inflation remonte à 30,08 %",
+    "summary": "Le 10 décembre 2026, la banque centrale de Turquie a laissé son taux directeur à 36 %, comme attendu, en promettant une politique monétaire serrée jusqu'au retour de la stabilité des prix. L'inflation annuelle est remontée à 30,08 % en novembre, selon l'institut turc de la statistique, et le choc énergétique lié à la guerre avec l'Iran freine la désinflation. Faits tirés du quotidien Hürriyet Daily News et d'une dépêche de l'agence chinoise Xinhua ; prochaine réunion le 21 janvier 2027.",
+    "topic": "finance",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le comité de politique monétaire a maintenu le taux de pension à une semaine à 36 %, le taux de prêt au jour le jour à 39 % et le taux d'emprunt au jour le jour à 34,5 %.",
+      "L'inflation annuelle est passée de 29,77 % en octobre à 30,08 % en novembre, alors que la hausse mensuelle des prix a ralenti à 1,11 %, contre 2,58 % un mois plus tôt.",
+      "La banque centrale juge que la demande intérieure s'affaiblit plus nettement, mais voit dans les tensions géopolitiques un risque de hausse des prix ; sa cible de moyen terme reste 5 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un statu quo attendu",
+        "text": "La banque centrale de la République de Turquie a annoncé le 10 décembre 2026 le maintien de son principal taux, le taux de pension à une semaine, à 36 %, une décision largement attendue selon le quotidien Hürriyet Daily News. Le taux de prêt au jour le jour reste à 39 % et le taux d'emprunt au jour le jour à 34,5 %. L'institution répète qu'elle gardera une politique monétaire restrictive jusqu'à ce que la stabilité des prix soit atteinte et qu'elle décidera réunion par réunion. Sa prochaine réunion est prévue le 21 janvier 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation encore à 30 %",
+        "text": "Selon l'institut turc de la statistique, cité par l'agence Xinhua, l'inflation annuelle est remontée à 30,08 % en novembre, après 29,77 % en octobre, tandis que la hausse mensuelle des prix a ralenti à 1,11 %, contre 2,58 %. La banque centrale estime que les données récentes confirment le ralentissement de la tendance de fond, malgré les à-coups mensuels, et que l'affaiblissement de la demande intérieure est devenu plus net. Elle prévient qu'elle pourrait resserrer davantage si les perspectives d'inflation se dégradaient de façon nette et durable."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le poids de l'énergie",
+        "text": "Les prix de l'énergie ont un peu reculé, note la banque centrale, mais les tensions géopolitiques font peser un risque de hausse. D'après Xinhua, le ministre des Finances, Mehmet Şimşek, a déclaré que l'inflation de 2026 aurait été inférieure d'au moins 7 points sans la guerre entre les États-Unis, Israël et l'Iran. Il estime qu'elle pourrait descendre à 21 % ou moins en 2027 si l'énergie se détend, mais approcher 30 % si le baril de pétrole atteignait 110 dollars."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un programme de désinflation retardé",
+        "text": "Lancé en septembre 2023, le programme économique turc visait d'abord une inflation à un chiffre en 2027, avant que la prévision soit relevée à 21 %. L'économiste Şenol Babuşcu, de l'université Başkent d'Ankara, cité par Xinhua, s'attend à une inflation d'environ 31 % fin 2026 et de 24 à 25 % l'an prochain, même dans un scénario favorable. L'écart reste donc très grand avec la cible de 5 % de la banque centrale."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hürriyet Daily News — Central Bank keeps policy rate unchanged at 36 percent, 10 décembre 2026",
+        "url": "https://www.hurriyetdailynews.com/central-bank-holds-rate-at-36-percent-230396"
+      },
+      {
+        "label": "Xinhua via The Star — Türkiye holds key rate at 36 pct as energy shock clouds inflation outlook, 12 décembre 2026",
+        "url": "https://www.thestar.com.my/news/world/2026/12/12/roundup-trkiye-holds-key-rate-at-36-pct-as-energy-shock-clouds-inflation-outlook"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "À quel niveau la banque centrale de Turquie a-t-elle laissé son taux directeur en décembre 2026 ?",
+        "answer": "36 %, pour le taux de pension à une semaine, avec une inflation annuelle de 30,08 % en novembre."
+      }
+    ]
+  },
+  {
+    "slug": "espagne-ford-propose-de-mettre-4-200-salaries-d-almussafes-au-chomage-partiel-en",
+    "title": "Espagne : Ford propose de mettre 4 200 salariés d'Almussafes au chômage partiel en 2027",
+    "summary": "Le 9 décembre 2026, la direction de l'usine Ford d'Almussafes, près de Valence, a présenté aux syndicats un nouveau dispositif de chômage partiel couvrant toute l'année 2027 et environ 4 200 salariés, avec un complément ramené de 90 % à 80 % du salaire. L'usine, qui ne produit plus que le Kuga, attend de nouveaux modèles en 2028. Faits tirés des sites espagnols Valencia News et Merca2 ; il s'agit d'une proposition, les négociations se poursuivent.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ford propose un chômage partiel de type ERTE pour toute l'année 2027 à Almussafes, qui toucherait 4 205 salariés selon l'entreprise, par roulement selon les équipes et les lignes, sans rupture de contrat.",
+      "Le complément versé passerait de 90 % à 80 % du salaire : le syndicat majoritaire UGT refuse de renégocier ces compléments, et le syndicat STM-Intersindical réclame 100 %.",
+      "L'usine devrait produire environ 95 000 véhicules en 2026 pour une capacité d'environ 400 000 par an ; de nouveaux modèles, dont un SUV compact de la famille Bronco, sont attendus en 2028."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une proposition pour toute l'année 2027",
+        "text": "La direction de l'usine Ford d'Almussafes, dans la région de Valence, en Espagne, a présenté le 9 décembre 2026 aux représentants du personnel un nouveau dispositif de chômage partiel pour toute l'année 2027, rapportent les sites Valencia News et Merca2. Selon l'entreprise, il concernerait 4 205 salariés, ouvriers, employés et techniciens ; Merca2 note que d'autres médias avancent 4 100 personnes et que le chiffre exact reste discuté. Les arrêts tourneraient selon les équipes et les lignes de production, sans rupture des contrats de travail."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins de salaire garanti",
+        "text": "Ce dispositif doit succéder au mécanisme dit RED, qui expire le 31 décembre. Avec lui, les salariés touchaient 90 % de leur salaire : une allocation publique spécifique de 70 %, complétée par Ford. Le nouveau régime reposerait sur l'allocation chômage ordinaire, qui consomme les droits des salariés, et Ford propose de ne garantir que 80 % du salaire. Le syndicat majoritaire UGT refuse de rouvrir la question des compléments ; le syndicat STM-Intersindical Valenciana demande 100 %. Une nouvelle réunion était prévue le 11 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une usine qui tourne au quart de sa capacité",
+        "text": "Selon Valencia News, Almussafes devrait assembler environ 95 000 véhicules en 2026, pour une capacité d'environ 400 000 par an, et ne produit plus que le Ford Kuga. De nouveaux modèles sont attendus en 2028, dont un SUV compact de la famille Bronco et des véhicules liés à l'alliance de Ford avec le chinois Geely. Le magazine français Autoplus résume que l'usine doit patienter avant de retrouver un rythme normal."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une année de transition coûteuse",
+        "text": "Le recours au chômage partiel permet à Ford de garder ses salariés en attendant les nouveaux modèles, mais il fait porter une partie du creux d'activité sur les salaires et sur les droits au chômage des employés. Le nombre de personnes concernées et le niveau du complément restent à négocier : rien n'est encore signé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valencia News — article sur l'ERTE de Ford à Almussafes pour 2027, 9 décembre 2026",
+        "url": "https://valencianews.es/economia/ford-erte-almussafes-4200-trabajadores-2027/"
+      },
+      {
+        "label": "Merca2 — ERTE Ford Almussafes : 4.200 trabajadores y el 80 % del sueldo en 2027, 9 décembre 2026",
+        "url": "https://www.merca2.es/2026/12/09/erte-ford-almussafes-2027-2-2570727/"
+      },
+      {
+        "label": "Autoplus via Titres Presse — Ford veut placer 4200 salariés au chômage partiel en 2027, 11 décembre 2026",
+        "url": "https://www.titrespresse.com/32574702603/ford-almussafes-salaries"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quel complément de salaire Ford propose-t-il aux salariés d'Almussafes en chômage partiel en 2027 ?",
+        "answer": "80 % du salaire, contre 90 % avec le dispositif précédent, qui expire le 31 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "lithium-vulcan-avance-d-un-an-le-chantier-de-son-usine-d-hydroxyde-a-francfort",
+    "title": "Lithium : Vulcan avance d'un an le chantier de son usine d'hydroxyde à Francfort",
+    "summary": "Le 11 décembre 2026, Vulcan Energy a annoncé le début des fondations et du génie civil de son usine de lithium à Francfort-Höchst, des travaux prévus pour 2027. Elle doit transformer le lithium extrait des saumures géothermales du Rhin supérieur en hydroxyde de lithium pour batteries, à raison de 24 000 tonnes par an à partir du second semestre 2028. Faits tirés de la société, rapportés par Shanghai Metals Market et Global Mining Review ; les capacités et le calendrier sont des objectifs de l'entreprise.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Vulcan Energy a lancé les fondations et le génie civil de son usine chimique de lithium, dans le parc industriel de Höchst à Francfort, en avance sur un calendrier qui les prévoyait en 2027.",
+      "Le projet Lionheart vise 24 000 tonnes par an d'hydroxyde de lithium monohydraté de qualité batterie, de quoi équiper environ 500 000 batteries de véhicules électriques, avec une première production au second semestre 2028.",
+      "L'usine recevra une solution de chlorure de lithium venue du site d'extraction de Landau, où le génie civil a commencé en novembre 2026 ; la production est déjà vendue par contrats d'achat ferme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un chantier avancé d'un an",
+        "text": "La société germano-australienne Vulcan Energy a annoncé le 11 décembre 2026 le début du battage des pieux et des travaux de génie civil de son usine chimique de lithium, installée dans le parc industriel Infraserv de Höchst, à Francfort. Ces travaux étaient prévus pour 2027, rapportent l'agence d'information Shanghai Metals Market et le magazine Global Mining Review. Son directeur général, Cris Moreno, y voit une nouvelle étape importante pour le projet, qu'il dit toujours dans les délais et dans le budget."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du chlorure à l'hydroxyde",
+        "text": "Cette usine est le maillon aval du projet Lionheart. Elle recevra une solution concentrée de chlorure de lithium produite par l'usine d'extraction de Landau, dans le Palatinat, où le génie civil a commencé en novembre 2026. Une électrolyse la transformera en hydroxyde de lithium, raffiné ensuite en hydroxyde de lithium monohydraté, la forme utilisée par les fabricants de batteries. La première phase vise 24 000 tonnes par an, assez pour environ 500 000 batteries de voitures électriques, selon l'entreprise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier jusqu'en 2028",
+        "text": "La première production est visée au second semestre 2028, et la production est couverte par des contrats d'achat ferme, dits take-or-pay. Le projet doit aussi fournir chaque année 275 gigawattheures d'électricité renouvelable et 560 gigawattheures de chaleur à des consommateurs locaux, sur une durée de vie estimée à 30 ans. En avril 2026, lors du lancement de la construction, le site Mining Weekly rappelait que Vulcan avait obtenu fin 2025 un financement de 2,2 milliards d'euros."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un enjeu de raffinage européen",
+        "text": "Une usine d'hydroxyde de lithium en Allemagne rapprocherait une partie du raffinage des fabricants de batteries européens. Les volumes et la date de mise en service restent des objectifs annoncés par l'entreprise : ils dépendront de la montée en puissance de l'extraction à Landau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shanghai Metals Market — SMM Lithium Flash : Vulcan starts piling at Frankfurt hydroxide plant ahead of schedule, 11 décembre 2026",
+        "url": "https://news.metal.com/newscontent/TAW7VEAFGPTHDHCMV3EYMECZMFXIH4XA2AQPDUA-smm-lithium-flash-vulcan-starts-piling-at-frankfurt-hydroxide-plant-ahead-of-schedule-lionheart-targets-24-ktpa"
+      },
+      {
+        "label": "Global Mining Review — Vulcan delivers 2027 construction milestone ahead of schedule at lithium chemical plant, 11 décembre 2026",
+        "url": "https://www.globalminingreview.com/mining/11122026/vulcan-delivers-2027-construction-milestone-ahead-of-schedule-at-lithium-chemical-plant/"
+      },
+      {
+        "label": "Mining Weekly — Vulcan starts building Lionheart lithium plant in Frankfurt, 24 avril 2026",
+        "url": "https://www.miningweekly.com/article/vulcan-starts-building-39bn-lionheart-lithium-plant-in-frankfurt-2026-04-24"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Que produira l'usine de Vulcan Energy à Francfort-Höchst ?",
+        "answer": "De l'hydroxyde de lithium monohydraté pour batteries, à partir de chlorure de lithium venu de Landau : 24 000 tonnes par an visées dès le second semestre 2028."
+      }
+    ]
+  },
+  {
+    "slug": "climat-novembre-2026-premier-mois-a-plus-de-2-c-au-dessus-de-l-ere",
+    "title": "Climat : novembre 2026, premier mois à plus de 2 °C au-dessus de l'ère préindustrielle",
+    "summary": "Selon le service Copernicus sur le changement climatique, la température moyenne mondiale de novembre 2026 a dépassé de 2,05 °C celle de la période préindustrielle 1850-1900 : c'est le premier mois jamais mesuré au-delà de ce seuil, et le novembre le plus chaud enregistré. Le service météorologique suédois SMHI relie ce record à la poursuite du réchauffement, combinée à un El Niño très fort. Un mois isolé ne signifie pas que la limite à long terme de l'accord de Paris est franchie, rappelle Copernicus.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Novembre 2026 a été 2,05 °C plus chaud que la moyenne préindustrielle de 1850-1900 et 1,16 °C plus chaud que la moyenne 1991-2020, selon Copernicus.",
+      "C'est le premier mois enregistré au-delà de 2 °C de réchauffement, et le novembre le plus chaud jamais mesuré ; la surface des océans a aussi atteint un record pour un mois de novembre, à 20,92 °C.",
+      "L'Europe n'a connu que son 15e novembre le plus chaud ; Copernicus souligne qu'un seul mois au-dessus de 2 °C ne veut pas dire que le seuil à long terme de l'accord de Paris est franchi."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un seuil symbolique dépassé pour un mois",
+        "text": "Dans son bulletin mensuel publié le 9 décembre 2026, le service Copernicus sur le changement climatique (C3S), financé par l'Union européenne, indique que la température moyenne de l'air à la surface du globe a atteint 14,53 °C en novembre 2026. C'est 1,16 °C de plus que la moyenne 1991-2020 et 2,05 °C de plus que la période 1850-1900, utilisée comme référence préindustrielle. Aucun mois n'avait jusqu'ici dépassé 2 °C au-dessus de cette référence. Novembre 2026 est aussi le novembre le plus chaud jamais mesuré."
+      },
+      {
+        "kind": "fait",
+        "heading": "Océans chauds, El Niño très fort",
+        "text": "La température moyenne de surface de la mer, entre 60° de latitude sud et 60° nord, a atteint 20,92 °C, un record pour un mois de novembre. Dans la zone du Pacifique tropical qui sert à suivre El Niño, l'écart à la moyenne atteint 3,30 °C, selon le SMHI, l'institut météorologique et hydrologique suédois, qui reprend les données de Copernicus. Erik Kjellström, climatologue au SMHI, y voit un signe que le réchauffement se poursuit sans ralentir, amplifié par ce phénomène naturel."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Europe moins concernée",
+        "text": "Le continent européen a connu son 15e novembre le plus chaud, avec 0,70 °C de plus que la moyenne 1991-2020. Une grande partie du centre et du nord de l'Europe a été plus froide que la normale, d'après Copernicus ; le SMHI cite notamment le sud de la Scandinavie et les îles Britanniques. La banquise arctique était, elle, environ 10 % sous la moyenne."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le chiffre ne dit pas",
+        "text": "L'accord de Paris vise à contenir le réchauffement nettement sous 2 °C, mais cette limite porte sur le réchauffement à long terme, pas sur un mois isolé. Carlo Buontempo, directeur de C3S, précise que dépasser 2 °C n'est pas inattendu vu la tendance, et que cela ne signifie pas que le seuil à long terme est franchi. Un El Niño intense pousse temporairement les températures mondiales vers le haut ; il se superpose au réchauffement de fond dû aux gaz à effet de serre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Copernicus Climate Change Service, « November 2026 first month on record to exceed 2°C above pre-industrial levels », 9 décembre 2026",
+        "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+      },
+      {
+        "label": "SMHI, « November blev drygt två grader varmare än förindustriell tid », 10 décembre 2026",
+        "url": "https://www.smhi.se/nyheter/nyheter/2026-12-10-november-blev-drygt-tva-grader-varmare-an-forindustriell-tid"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quelle période sert de référence préindustrielle pour mesurer le réchauffement ?",
+        "answer": "La période 1850-1900, utilisée notamment par le service Copernicus sur le changement climatique."
+      },
+      {
+        "question": "Un mois à plus de 2 °C signifie-t-il que la limite de l'accord de Paris est franchie ?",
+        "answer": "Non : selon Copernicus, cette limite porte sur le réchauffement à long terme, pas sur un mois isolé."
+      }
+    ]
+  },
+  {
+    "slug": "windows-microsoft-publie-un-correctif-d-urgence-pour-son-serveur-web-iis",
+    "title": "Windows : Microsoft publie un correctif d'urgence pour son serveur web IIS",
+    "summary": "Le 10 décembre 2026, Microsoft a publié hors de son calendrier mensuel une mise à jour de sécurité pour Windows 11 et Windows Server. Elle corrige la faille CVE-2026-105519 dans IIS, le logiciel de serveur web intégré à Windows, qui permettrait à un attaquant non authentifié de contourner des restrictions d'accès aux applications. Selon Windows Central, Microsoft dit avoir connaissance d'une exploitation active et conseille d'installer d'abord le correctif sur les serveurs IIS exposés à Internet.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Microsoft a publié le 10 décembre 2026 des mises à jour hors bande pour Windows 11, dont KB5143579 pour les versions 24H2, 25H2 et 26H2.",
+      "La faille corrigée, CVE-2026-105519, touche IIS (Internet Information Services) : un attaquant non authentifié pourrait contourner certaines restrictions d'accès aux applications.",
+      "Selon Windows Central, Microsoft dit avoir connaissance d'une exploitation active et recommande de traiter en priorité les serveurs IIS exposés à Internet et ceux qui hébergent des applications critiques."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une mise à jour hors calendrier",
+        "text": "Microsoft publie normalement ses correctifs de sécurité le deuxième mardi du mois. Le 10 décembre 2026, l'éditeur a diffusé en dehors de ce rythme des mises à jour dites « hors bande » pour Windows 11 et Windows Server, dont KB5143579 pour Windows 11 dans ses versions 24H2, 25H2 et 26H2. Elles visent une vulnérabilité d'IIS, pour Internet Information Services, le serveur web intégré à Windows qui sert à héberger des sites et des applications."
+      },
+      {
+        "kind": "fait",
+        "heading": "La faille et son exploitation",
+        "text": "Selon la page d'assistance de Microsoft, la faille, enregistrée sous l'identifiant CVE-2026-105519, permettrait à un attaquant non authentifié de contourner certaines restrictions d'accès aux applications. Windows Central rapporte que Microsoft la juge critique et dit avoir connaissance d'une exploitation active. Le site précise que le correctif est aussi distribué à Windows 10 22H2 et à des versions de Windows Server remontant à 2016, et que certaines éditions serveur et professionnelles le reçoivent sans redémarrage, par « hotpatch »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Qui doit agir",
+        "text": "Les particuliers qui n'utilisent pas IIS sont peu exposés, mais la mise à jour s'installe automatiquement. Les entreprises et administrations qui hébergent des sites ou des applications sous IIS sont les premières concernées : Microsoft conseille de commencer par les serveurs accessibles depuis Internet. Microsoft demande aussi d'installer séparément la mise à jour de sécurité de .NET Framework publiée le 8 décembre, qui corrige une autre faille."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un problème connu",
+        "text": "Microsoft signale un effet indésirable de KB5143579 : des fichiers synchronisés par Autodesk Desktop Connector peuvent devenir illisibles après leur mise à jour. L'éditeur indique enquêter et propose une solution de contournement aux entreprises qui contactent son support."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft, KB5143579, mise à jour de sécurité hors bande pour Windows 11 24H2, 25H2 et 26H2, 10 décembre 2026",
+        "url": "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
+      },
+      {
+        "label": "Windows Central, « Microsoft issues emergency Windows 11 and Windows Server update… », 11 décembre 2026",
+        "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-issues-emergency-windows-11-and-windows-server-update-to-address-major-vulnerability-being-actively-exploited-by-attackers"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'IIS dans Windows ?",
+        "answer": "Internet Information Services, le serveur web intégré à Windows, qui sert à héberger des sites et des applications."
+      },
+      {
+        "question": "Qu'appelle-t-on une mise à jour « hors bande » chez Microsoft ?",
+        "answer": "Une mise à jour publiée en dehors du rythme habituel, le deuxième mardi du mois, en raison d'une urgence de sécurité."
+      }
+    ]
+  },
+  {
+    "slug": "roumanie-le-cimentier-titan-rachete-l-usine-de-beton-cellulaire-de-holcim-a",
+    "title": "Roumanie : le cimentier Titan rachète l'usine de béton cellulaire de Holcim à Adjud",
+    "summary": "Le groupe de matériaux de construction Titan a annoncé le 10 décembre 2026 un accord pour racheter l'activité de béton cellulaire autoclavé de Holcim à Adjud, en Roumanie, vendue sous la marque Performo. L'usine a une capacité nominale de 580 000 m³ par an. Le prix n'a pas été publié ; la finalisation est attendue au premier semestre 2027. Selon le site roumain Profit.ro, Holcim doit céder ce site pour pouvoir reprendre l'activité roumaine de l'allemand Xella.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Titan rachète l'activité de béton cellulaire autoclavé de Holcim à Adjud, exploitée par Danube Peak Holdings et vendue sous la marque Performo.",
+      "L'usine, modernisée, a une capacité nominale de 580 000 m³ par an ; le montant n'est pas communiqué et l'opération doit être finalisée au premier semestre 2027, sous réserve des autorisations.",
+      "D'après Profit.ro, Holcim doit se séparer de ce site pour pouvoir reprendre les activités roumaines de l'allemand Xella."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'opération",
+        "text": "Le 10 décembre 2026, Titan, groupe de ciment et de matériaux de construction, a annoncé avoir signé un accord pour acquérir l'activité de béton cellulaire autoclavé de Holcim à Adjud, dans l'est de la Roumanie. Cette activité est exploitée par la société Danube Peak Holdings et comprend la marque Performo. Le béton cellulaire est un matériau léger, rempli de petites bulles d'air et durci à la vapeur sous pression, qui sert surtout à fabriquer des blocs pour monter des murs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Chiffres et calendrier",
+        "text": "Selon l'annonce reprise par ABC Bourse et Profit.ro, l'usine d'Adjud, modernisée, a une capacité de production nominale de 580 000 m³ par an et compte parmi les principaux fournisseurs de blocs de construction du pays. Le prix n'a pas été publié. L'opération reste soumise aux autorisations réglementaires habituelles ; Titan prévoit de la finaliser au premier semestre 2027 et attend un effet positif sur son bénéfice par action dès la première année."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Holcim vend",
+        "text": "Profit.ro indique que Holcim doit céder ce site pour pouvoir reprendre l'activité roumaine du groupe allemand Xella, autre fabricant de béton cellulaire. Ce type de cession est fréquent quand une fusion risquerait de donner à un acteur une position trop forte sur un marché. Pour Titan, Adrian Horia, directeur pour l'Europe du Sud-Est, présente l'achat comme une étape vers une offre européenne de solutions de construction industrialisées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ABC Bourse, « Titan signe un accord pour racheter l'activité AAC de Holcim en Roumanie », 10 décembre 2026",
+        "url": "https://www.abcbourse.com/marches/titan-signe-un-accord-pour-racheter-lactivite-aac-de-holcim-en-roumanie_707434"
+      },
+      {
+        "label": "Profit.ro, « Tranzacție surpriză în România: Titan SA cumpără fabrica de BCA a Holcim din Adjud », 10 décembre 2026",
+        "url": "https://www.profit.ro/povesti-cu-profit/tranzactie-surpriza-in-romania-titan-sa-cumpara-fabrica-de-bca-a-holcim-din-adjud-23045445"
+      },
+      {
+        "label": "Option Finance, « Titan se renforce en Roumanie par une acquisition », 10 décembre 2026",
+        "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-10-titan-se-renforce-en-roumanie-par-une-acquisition.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le béton cellulaire autoclavé ?",
+        "answer": "Un matériau de construction léger, rempli de petites bulles d'air et durci à la vapeur sous pression, utilisé surtout pour fabriquer des blocs de murs."
+      }
+    ]
+  },
+  {
+    "slug": "benin-fitch-releve-la-note-de-la-dette-du-pays-a-bb-perspective-stable",
+    "title": "Bénin : Fitch relève la note de la dette du pays à « BB- », perspective stable",
+    "summary": "Le 11 décembre 2026, l'agence Fitch Ratings a relevé la note souveraine à long terme du Bénin de « B+ » à « BB- », avec une perspective stable, selon l'Agence de presse africaine et Financial Afrik. Fitch met en avant une croissance attendue au-dessus de 7 % par an jusqu'en 2028, un déficit public contenu à 2,5 % du PIB en 2025 et une dette de 50 % du PIB.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Fitch Ratings a relevé le 11 décembre 2026 la note souveraine à long terme du Bénin de « B+ » à « BB- », avec une perspective stable, après une perspective positive accordée en janvier.",
+      "L'agence prévoit une croissance réelle du PIB supérieure à 7 % par an jusqu'en 2028 ; le déficit public était de 2,3 % du PIB en 2024 et de 2,5 % en 2025, sous le plafond de 3 % de l'UEMOA.",
+      "La dette publique atteignait 50 % du PIB fin 2025, avec une échéance moyenne de plus de neuf ans et un taux d'intérêt moyen de 3,4 %, selon les chiffres repris par la presse."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un cran de plus",
+        "text": "Selon l'Agence de presse africaine (APA) et Financial Afrik, Fitch Ratings a relevé le 11 décembre 2026 la note de la dette à long terme de l'État béninois, de « B+ » à « BB- », avec une perspective stable. Cette décision fait suite à la perspective positive que l'agence avait accordée au pays en janvier 2026. Une note souveraine mesure le risque qu'un État ne rembourse pas ses emprunts : plus elle est élevée, moins le pays paie cher pour emprunter, en principe."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les arguments de l'agence",
+        "text": "Fitch prévoit une croissance réelle du PIB supérieure à 7 % par an jusqu'en 2028. Le déficit public a été de 2,3 % du PIB en 2024 et de 2,5 % en 2025, sous le plafond de 3 % fixé par l'Union économique et monétaire ouest-africaine (UEMOA). La dette publique représentait 50 % du PIB fin 2025, après une révision des comptes nationaux ; Fitch s'attend à une baisse progressive. Son échéance moyenne dépasse neuf ans et son taux d'intérêt moyen est de 3,4 %. Le déficit courant, qui retrace les échanges avec l'étranger, devrait passer de 5,3 % du PIB en 2025 à 4,1 % en 2027 et 2028."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Parmi les mieux notés de la région",
+        "text": "Selon la présidence béninoise, citée par APA et Financial Afrik, le Bénin fait désormais partie des trois seuls pays d'Afrique subsaharienne classés dans la catégorie BB, ou Ba, par les trois grandes agences, Fitch, Moody's et S&P. Ces chiffres reposent sur les projections de l'agence, qui peuvent être revues."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence de presse africaine (APA), « Bénin : Fitch Ratings relève la note souveraine à \"BB-\" », 12 décembre 2026",
+        "url": "https://fr.apanews.net/news/benin-fitch-ratings-releve-la-note-souveraine-a-bb/"
+      },
+      {
+        "label": "Financial Afrik, « Bénin : Fitch relève la note souveraine à \"BB-\", avec perspective stable », 12 décembre 2026",
+        "url": "https://www.financialafrik.com/2026/12/12/benin-fitch-releve-la-note-souveraine-a-bb-avec-perspective-stable/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Que mesure la note souveraine d'un État ?",
+        "answer": "Le risque que l'État ne rembourse pas ses emprunts : plus la note est élevée, moins il paie cher pour emprunter, en principe."
+      },
+      {
+        "question": "Quel plafond de déficit public fixe l'UEMOA à ses membres ?",
+        "answer": "3 % du PIB ; le Bénin était à 2,5 % en 2025."
+      }
+    ]
+  },
+  {
+    "slug": "paludisme-les-parasites-resistants-passent-a-travers-le-filtre-de-la-rate",
+    "title": "Paludisme : les parasites résistants passent à travers le filtre de la rate",
+    "summary": "Une étude publiée le 10 décembre 2026 dans Nature Communications, menée notamment par l'Inserm, l'Université Paris Cité et le CNRS, explique en partie pourquoi les parasites du paludisme résistants à l'artémisinine, le principal traitement, sont éliminés plus lentement. Les globules rouges qu'ils infectent restent souples après le traitement et franchissent la rate, l'organe qui filtre le sang, au lieu d'y être retenus. Ces parasites peuvent alors persister et provoquer une rechute.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Chez les patients porteurs de parasites résistants à l'artémisinine, la rate élimine les globules rouges infectés plus lentement, selon l'étude publiée dans Nature Communications.",
+      "Les parasites sensibles rendent la membrane des globules rouges plus rigide après le traitement, ce qui les fait retenir par la rate ; les parasites résistants la préservent et restent déformables.",
+      "Les travaux associent des observations chez des patients, des études ex vivo et des expériences en laboratoire, avec le NIH américain et le Centre de parasitologie du Cambodge."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que montre l'étude",
+        "text": "Des équipes de l'Inserm, de l'Université Paris Cité, de l'Université de Toulouse, de l'AP-HP et du CNRS ont publié le 10 décembre 2026 dans la revue Nature Communications une étude sur Plasmodium falciparum, le parasite responsable de plus de 95 % des cas de paludisme chez l'humain. Elles montrent que, chez les patients infectés par des parasites résistants à l'artémisinine, la clairance par la rate, c'est-à-dire l'élimination des globules rouges parasités, est plus longue et moins efficace."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le rôle de la rate",
+        "text": "La rate filtre le sang en permanence. Pour traverser ses passages très étroits, un globule rouge doit être souple ; ceux qui sont anormaux, abîmés ou infectés, et devenus rigides, sont retenus puis éliminés. Après le traitement, les parasites sensibles endommagent la membrane du globule rouge qu'ils occupent, qui se rigidifie et reste bloqué. Les parasites résistants, eux, préservent mieux cette membrane : le globule reste déformable, franchit le filtre et le parasite peut persister, puis provoquer une rechute."
+      },
+      {
+        "kind": "fait",
+        "heading": "Méthode et partenaires",
+        "text": "Les chercheurs ont combiné des observations chez des patients, des études ex vivo, sur des organes ou tissus prélevés, et des expériences en laboratoire. Ils ont travaillé avec des équipes du NIH, aux États-Unis, et du Centre de parasitologie du Cambodge. Les communiqués consultés ne précisent pas le nombre de patients suivis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est important",
+        "text": "Selon l'Inserm, le paludisme touche plus de 280 millions de personnes par an et cause plus de 600 000 décès. La résistance à l'artémisinine, pilier des traitements actuels, inquiète parce qu'elle allonge la durée de l'infection. Comprendre que la rate laisse passer ces parasites ouvre une piste pour expliquer les échecs de traitement ; l'étude ne propose pas encore de nouveau médicament."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Inserm, « Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? », 11 décembre 2026",
+        "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/"
+      },
+      {
+        "label": "Université Paris Cité, « Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? », décembre 2026",
+        "url": "https://u-paris.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la clairance splénique ?",
+        "answer": "L'élimination par la rate des globules rouges anormaux, abîmés ou infectés, devenus trop rigides pour franchir ses passages étroits."
+      },
+      {
+        "question": "Pourquoi les parasites du paludisme résistants à l'artémisinine échappent-ils à la rate ?",
+        "answer": "Ils préservent la membrane du globule rouge infecté, qui reste souple et passe le filtre de la rate au lieu d'y être retenu."
+      }
+    ]
+  },
+  {
     "slug": "portefeuille-numerique-des-entreprises-accord-entre-le-conseil-et-le-parlement",
     "title": "Portefeuille numérique des entreprises : accord entre le Conseil et le Parlement européen",
     "summary": "Dans la nuit du 10 au 11 décembre 2026, le Conseil de l'UE et le Parlement européen ont conclu un accord provisoire sur les « portefeuilles européens des entreprises », un outil numérique unique pour prouver son identité, signer et échanger des documents avec les administrations des 27 États. La Commission en attend jusqu'à 150 milliards d'euros d'économies par an si l'outil est largement adopté. Faits tirés des communiqués du Conseil et de la Commission, recoupés avec The Brussels Times ; le texte doit encore être adopté formellement.",

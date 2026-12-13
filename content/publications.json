@@ -1,5 +1,905 @@
 [
   {
+    "slug": "cuivre-pourquoi-le-metal-des-cables-et-des-reseaux-electriques-devient",
+    "title": "Cuivre : pourquoi le métal des câbles et des réseaux électriques devient stratégique",
+    "summary": "Le cuivre n'est pas rare, mais il conduit très bien l'électricité, et l'électrification des réseaux en fait un métal sous tension. Le service géologique américain (USGS) recense une production minière mondiale d'environ 23 millions de tonnes en 2025, dominée par le Chili, tandis que l'Agence internationale de l'énergie anticipe une demande en hausse de 30 % d'ici 2040 et un déficit d'offre en 2035. Chiffres 2025 de l'USGS estimés, publiés en janvier 2026.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'USGS, la production minière mondiale de cuivre est estimée à 23 000 milliers de tonnes en 2025, avec le Chili en tête (5 300), devant la RDC (3 200) et le Pérou (2 700).",
+      "L'extraction et l'affinage ne se font pas aux mêmes endroits : la Chine ne produit que 1 800 milliers de tonnes à la mine mais affine 14 000 milliers de tonnes, près de la moitié du total mondial estimé à 29 000.",
+      "L'AIE prévoit une demande de cuivre en hausse de 30 % d'ici 2040, tirée par les réseaux électriques, et un déficit implicite de 30 % en 2035 au vu des projets miniers annoncés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un métal abondant mais indispensable",
+        "text": "Le cuivre sert surtout là où passe le courant. Aux États-Unis, l'USGS, citant l'association professionnelle Copper Development Association, répartit ses usages entre la construction de bâtiments (42 %), les produits électriques et électroniques (23 %), les équipements de transport (18 %), les produits de consommation (10 %) et les machines industrielles (7 %). Il n'est pas rare au sens géologique : l'USGS évaluait en 2015 les ressources identifiées à 1,5 milliard de tonnes de cuivre non extrait, et les ressources non découvertes à 3,5 milliards de tonnes. Les réserves mondiales, c'est-à-dire la part exploitable dans les conditions actuelles, atteignent 980 000 milliers de tonnes dans le dernier tableau de l'USGS, dont 180 000 au Chili."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mine et l'affinerie, deux cartes différentes",
+        "text": "En 2025, selon les estimations de l'USGS, le Chili a extrait 5 300 milliers de tonnes de cuivre, la république démocratique du Congo 3 200, le Pérou 2 700, la Chine 1 800 et les États-Unis 1 000, pour un total mondial d'environ 23 000. L'affinage, qui transforme le minerai concentré en métal pur, est beaucoup plus concentré : la Chine a produit 14 000 milliers de tonnes de cuivre affiné sur un total mondial de 29 000, loin devant la RDC (2 800), le Chili (1 700) et le Japon (1 400). L'AIE souligne que la Chine est à la fois le premier consommateur et le premier fournisseur de cuivre affiné."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une demande tirée par l'électrification",
+        "text": "Dans son rapport 2025 sur les minerais critiques, l'Agence internationale de l'énergie indique que l'électrification des réseaux et des équipements industriels alimente la hausse de la demande de cuivre, qui progresserait de 30 % d'ici 2040 dans son scénario fondé sur les politiques actuelles. Au vu des seuls projets miniers annoncés, elle calcule un déficit implicite de 30 % pour le cuivre en 2035. Elle cite comme obstacles la baisse des teneurs des gisements, en particulier dans les pays miniers anciens, la hausse des coûts des projets et le net ralentissement des découvertes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Recycler et substituer, deux soupapes partielles",
+        "text": "Le cuivre se recycle sans perdre ses propriétés. Aux États-Unis, les déchets ont fourni environ 30 % de l'offre de cuivre en 2025, selon l'USGS. L'AIE estime qu'à l'échelle mondiale, le recyclage peut réduire de 35 % les besoins de nouvelles mines de cuivre d'ici 2050. La substitution existe aussi : l'USGS cite l'aluminium dans les câbles électriques et les radiateurs automobiles, la fibre optique dans les télécommunications, le plastique dans les canalisations. Mais ces solutions ne couvrent qu'une partie des usages, d'où le caractère stratégique que les grandes économies prêtent désormais à ce métal."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que les chiffres ne disent pas",
+        "text": "Les données 2025 de l'USGS sont des estimations, et les projections de l'AIE dépendent de ses scénarios : un déficit calculé sur les projets annoncés peut se réduire si de nouvelles mines sont décidées ou si la demande ralentit. Les réserves évoluent aussi avec les prix et les techniques d'extraction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026, Copper",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+      },
+      {
+        "label": "Agence internationale de l'énergie, Global Critical Minerals Outlook 2025, perspectives par minerai",
+        "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "production-miniere-cuivre-2025",
+        "kind": "comparaison",
+        "headline": "Le Chili extrait plus de cuivre que la RDC et le Pérou, selon les estimations 2025 de l'USGS",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026, Copper",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Total mondial estimé : 23 000 milliers de tonnes.",
+        "imageQuery": "open pit copper mine",
+        "items": [
+          {
+            "value": 5300,
+            "unit": "milliers de tonnes",
+            "label": "Chili",
+            "scope": "production minière, cuivre contenu",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 3200,
+            "unit": "milliers de tonnes",
+            "label": "RDC",
+            "scope": "production minière, cuivre contenu",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 2700,
+            "unit": "milliers de tonnes",
+            "label": "Pérou",
+            "scope": "production minière, cuivre contenu",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 1800,
+            "unit": "milliers de tonnes",
+            "label": "Chine",
+            "scope": "production minière, cuivre contenu",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "affinage-cuivre-2025",
+        "kind": "comparaison",
+        "headline": "La Chine affine 14 000 milliers de tonnes de cuivre, loin devant la RDC, deuxième",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026, Copper",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Total mondial estimé : 29 000 milliers de tonnes.",
+        "imageQuery": "copper cathode sheets",
+        "items": [
+          {
+            "value": 14000,
+            "unit": "milliers de tonnes",
+            "label": "Chine",
+            "scope": "production de cuivre affiné",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 2800,
+            "unit": "milliers de tonnes",
+            "label": "RDC",
+            "scope": "production de cuivre affiné",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 1700,
+            "unit": "milliers de tonnes",
+            "label": "Chili",
+            "scope": "production de cuivre affiné",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 1400,
+            "unit": "milliers de tonnes",
+            "label": "Japon",
+            "scope": "production de cuivre affiné",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "usages-cuivre-etats-unis",
+        "kind": "stat",
+        "headline": "Aux États-Unis, 42 % du cuivre sert à la construction de bâtiments",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026, Copper",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "copper water pipes",
+        "measure": {
+          "value": 42,
+          "unit": "%",
+          "label": "Part de la construction de bâtiments",
+          "scope": "usages finaux du cuivre aux États-Unis",
+          "period": "2025",
+          "denominator": "consommation de cuivre aux États-Unis par usage final"
+        },
+        "context": "Viennent ensuite les produits électriques et électroniques (23 %) et les transports (18 %)."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel pays est le premier producteur minier de cuivre en 2025 selon l'USGS ?",
+        "answer": "Le Chili, avec une production estimée à 5 300 milliers de tonnes, sur environ 23 000 dans le monde."
+      },
+      {
+        "question": "Quel pays domine l'affinage du cuivre ?",
+        "answer": "La Chine, qui a produit 14 000 milliers de tonnes de cuivre affiné en 2025 sur un total mondial estimé à 29 000, selon l'USGS."
+      },
+      {
+        "question": "De combien l'AIE prévoit-elle que la demande de cuivre augmente d'ici 2040 ?",
+        "answer": "De 30 %, tirée notamment par l'électrification des réseaux et des équipements industriels."
+      },
+      {
+        "question": "Quel déficit d'offre de cuivre l'AIE calcule-t-elle pour 2035 ?",
+        "answer": "Un déficit implicite de 30 %, au vu des seuls projets miniers annoncés."
+      },
+      {
+        "question": "Quels matériaux peuvent remplacer le cuivre dans certains usages ?",
+        "answer": "L'aluminium dans les câbles électriques et les radiateurs automobiles, la fibre optique dans les télécommunications, le plastique dans les canalisations."
+      }
+    ]
+  },
+  {
+    "slug": "energie-primaire-et-energie-finale-pourquoi-la-france-n-en-consomme-pas-autant",
+    "title": "Énergie primaire et énergie finale : pourquoi la France n'en consomme pas autant",
+    "summary": "Les bilans énergétiques donnent deux chiffres très différents pour la même année : l'énergie primaire, tirée de la nature, et l'énergie finale, livrée au consommateur. L'écart tient aux pertes de transformation et de transport, et à des conventions de calcul, notamment pour le nucléaire. Définitions de l'Insee et du service statistique du ministère de la Transition écologique ; chiffres Eurostat pour 2025, mis à jour le 9 décembre 2026.",
+    "topic": "energie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'énergie primaire est l'énergie non transformée, tirée de la nature ; l'énergie finale est celle livrée au consommateur final pour satisfaire ses besoins, selon l'Insee.",
+      "Selon Eurostat, la France a consommé 213,27 millions de tonnes équivalent pétrole d'énergie primaire en 2025, mais 129,11 millions d'énergie finale.",
+      "Par convention, la chaleur des réacteurs nucléaires compte en énergie primaire avec un rendement supposé de 33 %, alors que l'hydraulique, l'éolien et le solaire comptent pour l'électricité produite."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux étages du même bilan",
+        "text": "L'Insee définit l'énergie primaire comme l'énergie non transformée, tirée de la nature : pétrole brut, gaz, charbon, uranium, mais aussi soleil, fleuves ou vent. L'énergie finale est celle qui est livrée au consommateur final pour satisfaire ses besoins : l'essence à la pompe, le gaz au compteur, l'électricité à la prise. La consommation d'énergie primaire est, selon la même définition, la somme de la consommation finale, des pertes et de la consommation des producteurs et des transformateurs d'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où se perd la différence",
+        "text": "Entre les deux étages, l'énergie est transformée et transportée. L'Insee cite les pertes lors de la production d'électricité ou de chaleur et du raffinage, ainsi que les pertes de transport, par exemple par effet Joule dans les lignes électriques. Le service statistique du ministère de la Transition écologique (SDES) définit la consommation finale énergétique comme la consommation d'énergie à toutes fins autres que la transformation, le transport, la distribution et le stockage de l'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'écart en chiffres",
+        "text": "Selon Eurostat, la France a consommé en 2025 213,27 millions de tonnes équivalent pétrole (Mtep) d'énergie primaire, au sens de la directive européenne sur l'efficacité énergétique, et 129,11 Mtep d'énergie finale. Pour l'ensemble de l'Union européenne, les chiffres sont de 1 212,64 Mtep en énergie primaire et de 897,06 Mtep en énergie finale."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une convention qui pèse sur le nucléaire",
+        "text": "Une partie de l'écart français vient d'une règle de comptabilité. Le SDES indique que l'énergie primaire nucléaire est la chaleur produite par les réacteurs, convertie en électricité avec un rendement supposé de 33 %. À l'inverse, l'énergie primaire hydraulique, éolienne, marémotrice et photovoltaïque est comptée, par convention, à hauteur de l'électricité produite. Un pays qui produit beaucoup d'électricité nucléaire affiche donc mécaniquement une consommation primaire élevée par rapport à sa consommation finale. C'est pourquoi comparer des pays ou suivre une transition demande de préciser de quelle énergie on parle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, métadonnées de l'indicateur de consommation d'énergie primaire",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2658589/metadonnees-07.i3.pdf"
+      },
+      {
+        "label": "SDES, Bilan énergétique de la France, annexes méthodologiques",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/bilan-energetique-2021/pdf/pages/annexes/34-annexes-methodologiques.pdf"
+      },
+      {
+        "label": "Eurostat, consommation d'énergie primaire et finale (nrg_ind_eff)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_eff/default/table"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'énergie primaire ?",
+        "answer": "L'énergie non transformée, tirée de la nature : pétrole brut, gaz, charbon, uranium, soleil, fleuves ou vent."
+      },
+      {
+        "question": "Qu'est-ce que l'énergie finale ?",
+        "answer": "L'énergie livrée au consommateur final pour satisfaire ses besoins, comme l'essence à la pompe ou l'électricité à la prise."
+      },
+      {
+        "question": "Pourquoi la consommation d'énergie primaire dépasse-t-elle la consommation finale ?",
+        "answer": "Parce qu'elle inclut aussi les pertes de transformation et de transport et la consommation des producteurs et transformateurs d'énergie."
+      },
+      {
+        "question": "Avec quel rendement le nucléaire est-il compté en énergie primaire ?",
+        "answer": "Un rendement supposé de 33 % : la chaleur des réacteurs est l'énergie primaire, convertie en électricité."
+      },
+      {
+        "question": "Combien d'énergie primaire et finale la France a-t-elle consommé en 2025 selon Eurostat ?",
+        "answer": "213,27 millions de tonnes équivalent pétrole d'énergie primaire et 129,11 millions d'énergie finale."
+      }
+    ]
+  },
+  {
+    "slug": "consigne-pour-recyclage-ce-que-l-europe-impose-aux-bouteilles-et-aux-canettes",
+    "title": "Consigne pour recyclage : ce que l'Europe impose aux bouteilles et aux canettes",
+    "summary": "Rapporter sa bouteille vide contre quelques centimes n'est pas seulement une habitude allemande ou nordique : le règlement européen sur les emballages, applicable depuis le 12 août 2026, oblige chaque pays à collecter séparément au moins 90 % des bouteilles en plastique et des canettes d'ici 2029, et à instaurer une consigne s'il n'y parvient pas autrement. Explication à partir du résumé officiel du règlement (UE) 2025/40 et des chiffres français disponibles.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au plus tard le 1er janvier 2029, les États membres doivent collecter séparément au moins 90 % en poids, par an, des emballages de boissons en plastique et en métal à usage unique jusqu'à trois litres.",
+      "Le règlement (UE) 2025/40 impose des systèmes de consigne pour ces récipients d'ici 2029, sauf aux pays qui atteignent déjà un taux élevé de collecte séparée.",
+      "Il existe deux consignes différentes : la consigne pour réemploi, où l'emballage est lavé et rempli à nouveau, et la consigne pour recyclage, où il est collecté pour être recyclé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux consignes à ne pas confondre",
+        "text": "La consigne pour réemploi concerne des emballages lavés puis remplis de nouveau, comme certaines bouteilles en verre. La consigne pour recyclage vise des emballages à usage unique, collectés pour que leur matière soit recyclée. Dans une étude consacrée à la France, l'association Reloop, qui promeut ces dispositifs, décrit un schéma où la consigne pour réemploi porterait sur le verre et la consigne pour recyclage sur les bouteilles en PET et les canettes en aluminium ou en acier, hors lait, vin et spiritueux. Les points de reprise, magasins notamment, y perçoivent une indemnité de manutention."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit le règlement européen",
+        "text": "Le règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages s'applique depuis le 12 août 2026. Selon le résumé publié par l'Observatoire législatif du Parlement européen, au plus tard le 1er janvier 2029, les États membres devront assurer la collecte séparée d'au moins 90 % en poids, par an, des emballages de boissons en plastique et en métal à usage unique d'une contenance allant jusqu'à trois litres. Le résumé officiel d'EUR-Lex précise que des systèmes de consigne devront être mis en place d'ici 2029 pour ces récipients, à moins que les pays n'atteignent déjà un taux élevé de collecte séparée. Le texte fixe aussi un objectif de réemploi : en 2030, les distributeurs de boissons devront vendre 10 % de leurs produits dans des emballages réutilisables."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est la France",
+        "text": "Selon un communiqué de février 2025 signé notamment par Citeo, l'éco-organisme des emballages, et par Reloop, environ 60 % des bouteilles en plastique et 45 % des canettes étaient collectées pour recyclage en France en 2022, et moins de 3 % des bouteilles étaient réemployées. Le même texte indique que la consigne pour recyclage deviendrait obligatoire si la France n'atteignait pas un seuil de 80 % de collecte séparée en 2026. En mai 2026, la Banque des Territoires rapportait que le ministre Mathieu Lefèvre citait un taux de recyclage de 55 % pour les bouteilles en plastique et affirmait qu'une vingtaine de pays européens qui atteignent les objectifs ont mis en place une consigne."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le débat persiste",
+        "text": "Les pays qui ont adopté une consigne affichent souvent des taux de collecte élevés : Reloop cite la Lituanie, passée de 75 % la première année du dispositif, en 2016, à 92 % en 2017. En France, le choix entre consigne et amélioration du tri dans la poubelle jaune oppose depuis des années collectivités, industriels et distributeurs, qui ne partagent pas la même lecture des coûts. L'échéance européenne de 2029 réduit désormais la marge de manœuvre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EUR-Lex, résumé du règlement (UE) 2025/40 sur les emballages",
+        "url": "https://eur-lex.europa.eu/FR/legal-content/summary/packaging-and-packaging-waste-from-2026.html"
+      },
+      {
+        "label": "Parlement européen, Observatoire législatif, résumé du règlement (UE) 2025/40",
+        "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1802233"
+      },
+      {
+        "label": "Citeo, Reloop et autres signataires, communiqué sur la consigne, février 2025",
+        "url": "https://www.citeo.com/wp-content/uploads/2025/11/250211_CP_-Consigne_Entree-en-vigueur-PPWR_vdef.pdf"
+      },
+      {
+        "label": "Reloop, Consigne mixte en France",
+        "url": "https://reloopplatform.org/wp-content/uploads/2024/05/Reloop-Consigne-mixte-en-France.pdf"
+      },
+      {
+        "label": "Banque des Territoires, Le spectre de la consigne pour recyclage des bouteilles en plastique prend à nouveau corps",
+        "url": "https://www.banquedesterritoires.fr/le-spectre-de-la-consigne-pour-recyclage-des-bouteilles-en-plastique-prend-nouveau-corps"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel taux de collecte séparée l'UE impose-t-elle pour les bouteilles en plastique et les canettes en 2029 ?",
+        "answer": "Au moins 90 % en poids, par an, des emballages de boissons en plastique et en métal à usage unique jusqu'à trois litres."
+      },
+      {
+        "question": "Quelle est la différence entre consigne pour réemploi et consigne pour recyclage ?",
+        "answer": "Pour réemploi, l'emballage est lavé et rempli à nouveau ; pour recyclage, l'emballage à usage unique est collecté pour que sa matière soit recyclée."
+      },
+      {
+        "question": "Dans quel cas un pays de l'UE peut-il éviter de créer une consigne pour bouteilles et canettes ?",
+        "answer": "S'il atteint déjà un taux élevé de collecte séparée de ces emballages, selon le règlement (UE) 2025/40."
+      },
+      {
+        "question": "Depuis quand s'applique le règlement européen sur les emballages ?",
+        "answer": "Depuis le 12 août 2026."
+      }
+    ]
+  },
+  {
+    "slug": "empreinte-carbone-compter-aussi-les-emissions-de-ce-qu-un-pays-importe",
+    "title": "Empreinte carbone : compter aussi les émissions de ce qu'un pays importe",
+    "summary": "Il existe deux façons de mesurer les gaz à effet de serre d'un pays : ceux émis sur son sol, et ceux causés par ce qu'il consomme, où qu'ils soient émis. Cette seconde mesure, l'empreinte carbone, atteignait 571 millions de tonnes équivalent CO2 en France en 2025, dont 52 % importées. Estimation provisoire publiée le 13 octobre 2026 par le service statistique du ministère de la Transition écologique.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, l'empreinte carbone est la quantité de gaz à effet de serre induite par la demande finale intérieure d'un pays, que les biens et services soient produits sur le territoire ou importés.",
+      "En 2025, l'empreinte carbone de la France est estimée à 571 millions de tonnes équivalent CO2, soit 8,3 tonnes par personne, contre 359 millions dans l'inventaire territorial.",
+      "Les émissions associées aux importations représentent 52 % de l'empreinte, soit 296 millions de tonnes ; depuis 1990, elles ont augmenté de 5 %, selon le SDES."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux comptabilités pour un même pays",
+        "text": "L'inventaire national recense les émissions produites sur le territoire : centrales, usines, voitures, élevages situés dans le pays. Il inclut ce qui est fabriqué pour l'exportation, mais pas ce qui est importé. L'empreinte carbone adopte le point de vue du consommateur. L'Insee la définit comme la quantité de gaz à effet de serre induite par la demande finale intérieure d'un pays, que les biens ou services consommés soient produits sur le territoire national ou importés. Elle couvre la consommation des ménages, des administrations publiques et des associations, ainsi que l'investissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois blocs",
+        "text": "L'empreinte additionne les émissions directes des ménages, principalement le chauffage des logements et le carburant des voitures, les émissions de la production intérieure destinée à la demande intérieure et les émissions associées aux importations. Selon le service statistique du ministère de la Transition écologique (SDES), en 2025, les émissions directes des ménages pèsent 100 millions de tonnes équivalent CO2, soit 18 % de l'empreinte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les chiffres de la France",
+        "text": "Le SDES estime l'empreinte carbone de la France à 571 millions de tonnes équivalent CO2 en 2025, soit 8,3 tonnes par personne, en baisse de 0,6 % sur un an. Les émissions importées atteignent 296 millions de tonnes, soit 52 % du total. À titre de comparaison, l'inventaire territorial au format Secten compte 359 millions de tonnes en 2025. Depuis 1990, l'empreinte totale a baissé de 19 %, et de 31 % par personne, passant de 12,1 à 8,3 tonnes ; dans le même temps, les émissions importées ont augmenté de 5 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'écart compte",
+        "text": "Quand un pays ferme des usines et importe les produits qu'elles fabriquaient, ses émissions territoriales baissent, mais pas forcément celles qu'il provoque ailleurs. L'empreinte permet de vérifier si la baisse affichée par l'inventaire se retrouve dans la consommation. Pour la France, les deux mesures reculent depuis 1990, mais l'empreinte recule moins vite, car la part importée a progressé. Le chiffre de 2025 reste une estimation provisoire, susceptible d'être révisée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SDES, L'empreinte carbone de la France de 1990 à 2025",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2025"
+      },
+      {
+        "label": "Insee, définition de l'empreinte carbone",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c2132"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'empreinte carbone d'un pays ?",
+        "answer": "Les gaz à effet de serre induits par sa demande finale intérieure, que les biens et services consommés soient produits sur place ou importés."
+      },
+      {
+        "question": "Quelle est la différence entre l'empreinte carbone et l'inventaire national ?",
+        "answer": "L'inventaire compte les émissions produites sur le territoire, exportations comprises, sans les importations ; l'empreinte compte celles de la consommation, importations comprises."
+      },
+      {
+        "question": "À combien est estimée l'empreinte carbone de la France en 2025 ?",
+        "answer": "571 millions de tonnes équivalent CO2, soit 8,3 tonnes par personne, selon une estimation provisoire du SDES."
+      },
+      {
+        "question": "Quelle part de l'empreinte carbone française vient des importations en 2025 ?",
+        "answer": "52 %, soit 296 millions de tonnes équivalent CO2."
+      }
+    ]
+  },
+  {
+    "slug": "besoin-en-fonds-de-roulement-l-argent-qu-une-entreprise-doit-avancer-pour",
+    "title": "Besoin en fonds de roulement : l'argent qu'une entreprise doit avancer pour tourner",
+    "summary": "Une entreprise peut être rentable et manquer de trésorerie, parce qu'elle paie ses stocks et ses fournisseurs avant d'être payée par ses clients. Ce décalage s'appelle le besoin en fonds de roulement, ou BFR. Explications de Bpifrance Création et de la méthodologie de la Banque de France, qui le mesure en jours de chiffre d'affaires.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le BFR correspond à l'argent dont l'entreprise a besoin en permanence pour financer son exploitation, selon Bpifrance Création.",
+      "Il se calcule en ajoutant les stocks moyens et les créances clients en attente de paiement, puis en retranchant les dettes fournisseurs non réglées.",
+      "Il peut être négatif dans la grande distribution, qui encaisse ses ventes avant de payer ses fournisseurs ; la Banque de France l'exprime en jours de chiffre d'affaires hors taxes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un décalage de trésorerie",
+        "text": "Bpifrance Création définit le besoin en fonds de roulement comme l'argent dont l'entreprise a besoin en permanence pour financer son exploitation, autrement dit le décalage de trésorerie issu de son activité courante. La Banque de France décrit le même phénomène : le BFR d'exploitation naît des écarts de temps entre le moment où l'entreprise engage une opération et celui où elle l'encaisse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois composantes",
+        "text": "La formule donnée par Bpifrance Création additionne les stocks moyens nécessaires à l'activité et l'encours moyen des créances clients, c'est-à-dire les sommes facturées mais pas encore réglées, puis retranche l'encours moyen des dettes fournisseurs, les sommes dues mais pas encore payées. Les stocks immobilisent de l'argent qui ne revient qu'à la vente, les délais accordés aux clients retardent l'encaissement, tandis que les délais obtenus des fournisseurs repoussent la dépense."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mesuré en jours",
+        "text": "Pour comparer des entreprises de tailles différentes, la Banque de France exprime le poids du BFR en jours de chiffre d'affaires hors taxes. Elle mesure aussi chaque composante en jours : le délai clients, net des avances et acomptes reçus, rapporté au chiffre d'affaires ; le délai fournisseurs, rapporté aux achats et charges externes ; et le poids des stocks. Elle note que le BFR est généralement un besoin de financement, mais qu'il peut être négatif dans certaines activités, comme le commerce de détail, notamment les supermarchés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi il compte",
+        "text": "Un BFR positif doit être financé, soit par des ressources stables, le fonds de roulement, soit par la trésorerie ou des crédits à court terme. Une entreprise en croissance rapide voit souvent son BFR grossir avec ses ventes, ce qui peut la mettre en difficulté même si elle gagne de l'argent. Bpifrance Création cite les leviers pour le réduire : raccourcir les délais accordés aux clients, faire tourner les stocks plus vite, demander des acomptes et allonger les délais obtenus des fournisseurs, dans la limite de ce que la loi autorise."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bpifrance Création, Le besoin en fonds de roulement (BFR)",
+        "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement-bfr"
+      },
+      {
+        "label": "Banque de France, méthodologie des fascicules sectoriels",
+        "url": "https://www.banque-france.fr/system/files/2023-02/methodologie-fascicules-sectoriels.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le besoin en fonds de roulement d'une entreprise ?",
+        "answer": "L'argent dont elle a besoin en permanence pour financer son exploitation, né du décalage entre ses dépenses et ses encaissements."
+      },
+      {
+        "question": "Comment calcule-t-on le BFR ?",
+        "answer": "Stocks moyens plus créances clients non encore réglées, moins dettes fournisseurs non encore payées."
+      },
+      {
+        "question": "Dans quel secteur le BFR est-il souvent négatif ?",
+        "answer": "La grande distribution, notamment les supermarchés, qui encaissent leurs ventes avant de payer leurs fournisseurs."
+      },
+      {
+        "question": "En quelle unité la Banque de France exprime-t-elle le poids du BFR ?",
+        "answer": "En jours de chiffre d'affaires hors taxes."
+      },
+      {
+        "question": "Quels leviers permettent de réduire le BFR ?",
+        "answer": "Raccourcir les délais clients, faire tourner les stocks plus vite, demander des acomptes et allonger les délais fournisseurs."
+      }
+    ]
+  },
+  {
+    "slug": "article-5-de-l-otan-ce-que-promet-vraiment-la-clause-de-defense-collective",
+    "title": "Article 5 de l'OTAN : ce que promet vraiment la clause de défense collective",
+    "summary": "L'article 5 du traité de l'Atlantique Nord, signé à Washington le 4 avril 1949, prévoit qu'une attaque armée contre un allié en Europe ou en Amérique du Nord est considérée comme une attaque contre tous. Chaque allié reste libre de choisir son aide. Selon l'OTAN, il n'a été invoqué qu'une seule fois, après les attentats du 11 septembre 2001.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'OTAN, une attaque armée contre un ou plusieurs alliés en Europe ou en Amérique du Nord est considérée comme dirigée contre tous ; chacun assiste l'allié attaqué par l'action qu'il juge nécessaire, y compris la force armée.",
+      "La clause n'a été invoquée qu'une fois : le 12 septembre 2001, le Conseil de l'Atlantique Nord a décidé que l'attaque contre les États-Unis relèverait de l'article 5, ce qu'il a confirmé le 2 octobre 2001.",
+      "L'article 4, distinct, permet à tout allié qui se sent menacé de demander des consultations ; selon l'OTAN, ce n'est pas une étape obligatoire avant l'article 5."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un traité signé en 1949",
+        "text": "Le traité de l'Atlantique Nord a été signé à Washington le 4 avril 1949 par les ministres des Affaires étrangères de douze pays, rappelle le gouvernement fédéral allemand. Il a donné naissance à l'OTAN. Son article 5 s'ouvre sur cet engagement : « Les parties conviennent qu'une attaque armée contre l'une ou plusieurs d'entre elles » survenant en Europe ou en Amérique du Nord sera considérée comme une attaque dirigée contre toutes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une solidarité, pas un automatisme militaire",
+        "text": "Selon l'OTAN, chaque allié assiste alors l'allié attaqué en prenant les mesures qu'il juge nécessaires, y compris l'emploi de la force armée, pour rétablir et maintenir la sécurité dans la zone de l'Atlantique Nord. Le texte laisse donc à chaque pays le choix de la forme de son aide. Les mesures prises doivent être signalées au Conseil de sécurité de l'ONU et prennent fin lorsque celui-ci a agi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une seule invocation, après le 11 septembre 2001",
+        "text": "Le Conseil de l'Atlantique Nord a publié une déclaration le jour même des attentats, puis s'est réuni le 12 septembre 2001 au soir : il a décidé qu'une attaque dirigée de l'étranger contre les États-Unis serait assimilée à une action relevant de l'article 5. Le 2 octobre 2001, après l'enquête, il a confirmé que c'était le cas. L'OTAN présente ce précédent comme la première et, à ce jour, la seule invocation de l'article 5."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'invocation a déclenché",
+        "text": "Du 9 octobre 2001 à la mi-mai 2002, l'opération Eagle Assist a mobilisé sept avions radar AWACS de l'OTAN pour patrouiller dans l'espace aérien américain : 830 membres d'équipage venus de 13 pays alliés ont effectué plus de 360 sorties. Le 26 octobre 2001, l'Alliance a lancé l'opération Active Endeavour, des patrouilles navales en Méditerranée contre l'activité terroriste, terminée en 2016."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Article 4 et dissuasion",
+        "text": "L'article 4 est souvent confondu avec l'article 5. Il permet à tout allié de demander des consultations s'il estime son intégrité territoriale, son indépendance politique ou sa sécurité menacées ; l'OTAN précise que ces consultations ne sont ni un préalable obligatoire ni un signe que l'article 5 sera envisagé. Hors de toute invocation, l'Alliance renforce aussi sa défense collective : après l'annexion illégale de la Crimée en 2014 et surtout l'invasion à grande échelle de l'Ukraine en 2022, elle a déployé des forces multinationales avancées dans huit pays, de l'Estonie à la Bulgarie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OTAN, défense collective et article 5",
+        "url": "https://www.nato.int/cps/fr/natohq/topics_110496.htm"
+      },
+      {
+        "label": "Gouvernement fédéral allemand, questions et réponses sur l'OTAN",
+        "url": "https://www.bundesregierung.de/breg-fr/service/archives/faq-otan-2009348"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "article-5-septembre-octobre-2001",
+        "kind": "explication",
+        "headline": "Septembre-octobre 2001 : comment l'OTAN a invoqué l'article 5 pour la seule fois de son histoire",
+        "source": {
+          "label": "OTAN",
+          "url": "https://www.nato.int/cps/fr/natohq/topics_110496.htm"
+        },
+        "asOf": "2025-11-13",
+        "imageQuery": "north atlantic council table",
+        "steps": [
+          {
+            "label": "12 septembre 2001",
+            "text": "Le Conseil de l'Atlantique Nord décide qu'une attaque venue de l'étranger contre les États-Unis relèvera de l'article 5.",
+            "nature": "fait"
+          },
+          {
+            "label": "2 octobre 2001",
+            "text": "Après l'enquête, il confirme que les attentats relèvent de l'article 5.",
+            "nature": "fait"
+          },
+          {
+            "label": "9 octobre 2001",
+            "text": "Début de l'opération Eagle Assist : des AWACS de l'OTAN patrouillent dans le ciel américain.",
+            "nature": "fait"
+          },
+          {
+            "label": "26 octobre 2001",
+            "text": "Lancement de l'opération navale Active Endeavour en Méditerranée.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "eagle-assist-sorties",
+        "kind": "stat",
+        "headline": "Pour Eagle Assist, 830 membres d'équipage de 13 alliés ont effectué plus de 360 sorties",
+        "source": {
+          "label": "OTAN",
+          "url": "https://www.nato.int/cps/fr/natohq/topics_110496.htm"
+        },
+        "asOf": "2002-05-15",
+        "imageQuery": "awacs radar aircraft",
+        "measure": {
+          "value": 830,
+          "unit": "membres d'équipage",
+          "label": "Équipages mobilisés pour Eagle Assist",
+          "scope": "Sept avions AWACS de l'OTAN au-dessus des États-Unis",
+          "period": "octobre 2001 - mai 2002",
+          "decimals": 0
+        },
+        "context": "Venus de 13 pays alliés, ils ont effectué plus de 360 sorties."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que prévoit l'article 5 du traité de l'Atlantique Nord ?",
+        "answer": "Qu'une attaque armée contre un ou plusieurs alliés en Europe ou en Amérique du Nord est considérée comme une attaque contre tous."
+      },
+      {
+        "question": "L'article 5 oblige-t-il chaque allié à envoyer des troupes ?",
+        "answer": "Non : chaque allié assiste l'allié attaqué par l'action qu'il juge nécessaire, qui peut aller jusqu'à la force armée."
+      },
+      {
+        "question": "Combien de fois l'article 5 a-t-il été invoqué, et à quelle occasion ?",
+        "answer": "Une seule fois, après les attentats du 11 septembre 2001 contre les États-Unis."
+      },
+      {
+        "question": "Quelle différence entre l'article 4 et l'article 5 de l'OTAN ?",
+        "answer": "L'article 4 permet à un allié menacé de demander des consultations ; l'article 5 engage les alliés à assister un membre attaqué."
+      },
+      {
+        "question": "Quand et où le traité de l'Atlantique Nord a-t-il été signé ?",
+        "answer": "À Washington, le 4 avril 1949, par les ministres des Affaires étrangères de douze pays."
+      }
+    ]
+  },
+  {
+    "slug": "coefficient-de-gini-un-seul-chiffre-pour-mesurer-les-inegalites-de-revenus",
+    "title": "Coefficient de Gini : un seul chiffre pour mesurer les inégalités de revenus",
+    "summary": "Le coefficient de Gini résume en un nombre la façon dont un revenu se répartit dans une population : 0 si tout le monde touche la même chose, le maximum si une seule personne reçoit tout. L'Insee l'exprime entre 0 et 1, Eurostat entre 0 et 100. Selon Eurostat, il valait 30,4 en France et 29,2 dans l'Union européenne dans l'édition 2025 de ses statistiques sur le revenu disponible.",
+    "topic": "economie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, l'indice de Gini varie entre 0, égalité parfaite, et 1, inégalité extrême où la variable vaut 0 pour toute la population sauf un seul individu ; Eurostat utilise la même idée sur une échelle de 0 à 100.",
+      "L'indicateur peut porter sur différentes variables, comme les revenus, les salaires ou le niveau de vie : il faut toujours savoir quelle variable et quelle population il décrit.",
+      "Pour le revenu disponible équivalent, Eurostat publie pour 2025 un coefficient de 30,4 en France, 30,1 en Allemagne, 37,7 en Bulgarie, 23 en Slovaquie et 29,2 pour l'ensemble de l'UE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indicateur synthétique entre deux extrêmes",
+        "text": "L'Insee définit l'indice, ou coefficient, de Gini comme un indicateur synthétique qui rend compte du niveau d'inégalité d'une variable dans une population donnée. Il vaut 0 dans une situation d'égalité parfaite, où chacun a la même valeur. Il vaut 1 dans la situation la plus inégalitaire possible, où la variable est nulle pour tout le monde sauf pour un seul individu. Entre les deux, plus l'indice est élevé, plus l'inégalité est forte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux échelles pour la même mesure",
+        "text": "Eurostat présente le coefficient sur une échelle de 0 à 100 : 0 exprime l'égalité parfaite, où chacun a le même revenu, et 100 l'inégalité totale, où une seule personne détient tout le revenu. Un coefficient de 0,30 dans une publication de l'Insee et de 30 dans une publication d'Eurostat expriment donc le même degré d'inégalité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les chiffres européens",
+        "text": "Eurostat calcule le coefficient sur le revenu disponible équivalent, c'est-à-dire ajusté à la taille et à la composition des ménages. Dans ses données de 2025, mises à jour en novembre 2026, il atteint 30,4 en France, 30,1 en Allemagne et 29,2 pour l'Union européenne à 27. L'écart entre pays membres est net : 37,7 en Bulgarie, 23 en Slovaquie. En France, la valeur est passée de 28,5 en 2018 à 30,4 en 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un résumé utile, mais qui cache des choses",
+        "text": "Un seul nombre ne dit pas où se situent les inégalités : deux pays peuvent avoir le même coefficient avec des écarts concentrés en haut ou en bas de l'échelle des revenus. Le résultat dépend aussi de la variable choisie, revenus, salaires ou niveau de vie, comme le rappelle l'Insee. C'est pourquoi Eurostat publie à côté d'autres mesures, comme le rapport entre les revenus des 20 % les plus aisés et des 20 % les plus modestes. Enfin, certaines séries comportent des ruptures de méthode, signalées par Eurostat, qui invitent à la prudence dans les comparaisons dans le temps."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de l'indice de Gini",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1551"
+      },
+      {
+        "label": "Eurostat, glossaire : coefficient de Gini",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Gini_coefficient"
+      },
+      {
+        "label": "Eurostat, coefficient de Gini du revenu disponible équivalent (ilc_di12)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "gini-europe-2025",
+        "kind": "comparaison",
+        "headline": "En 2025, le coefficient de Gini allait de 23 en Slovaquie à 37,7 en Bulgarie",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table"
+        },
+        "asOf": "2025-12-31",
+        "note": "Échelle de 0 (égalité parfaite) à 100 (inégalité totale). La valeur slovaque comporte une rupture de série.",
+        "imageQuery": "coins on table",
+        "items": [
+          {
+            "value": 23,
+            "unit": "points",
+            "label": "Slovaquie",
+            "scope": "Slovaquie, revenu disponible équivalent",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 30.4,
+            "unit": "points",
+            "label": "France",
+            "scope": "France, revenu disponible équivalent",
+            "period": "2025",
+            "decimals": 1
+          },
+          {
+            "value": 29.2,
+            "unit": "points",
+            "label": "UE à 27",
+            "scope": "Union européenne, 27 pays",
+            "period": "2025",
+            "decimals": 1
+          },
+          {
+            "value": 37.7,
+            "unit": "points",
+            "label": "Bulgarie",
+            "scope": "Bulgarie, revenu disponible équivalent",
+            "period": "2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "gini-france-2018-2025",
+        "kind": "stat",
+        "headline": "En France, le coefficient de Gini est passé de 28,5 en 2018 à 30,4 en 2025",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "paris apartment buildings",
+        "measure": {
+          "value": 30.4,
+          "unit": "points",
+          "label": "Coefficient de Gini, France",
+          "scope": "France, revenu disponible équivalent",
+          "period": "2025",
+          "decimals": 1
+        },
+        "context": "Il valait 28,5 en 2018, sur la même échelle de 0 à 100."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure le coefficient de Gini ?",
+        "answer": "Le niveau d'inégalité d'une variable, comme le revenu, dans une population donnée, résumé en un seul nombre."
+      },
+      {
+        "question": "Que signifie un coefficient de Gini de 0 ?",
+        "answer": "Une égalité parfaite : chacun a exactement la même valeur, par exemple le même revenu."
+      },
+      {
+        "question": "Pourquoi trouve-t-on le coefficient de Gini exprimé entre 0 et 1 ou entre 0 et 100 ?",
+        "answer": "L'Insee l'exprime entre 0 et 1, Eurostat entre 0 et 100 : 0,30 et 30 désignent le même degré d'inégalité."
+      },
+      {
+        "question": "Quelle était la valeur du coefficient de Gini en France en 2025 selon Eurostat ?",
+        "answer": "30,4 sur une échelle de 0 à 100, contre 29,2 pour l'Union européenne à 27."
+      }
+    ]
+  },
+  {
+    "slug": "assouplissement-quantitatif-quand-la-banque-centrale-achete-des-obligations-en",
+    "title": "Assouplissement quantitatif : quand la banque centrale achète des obligations en masse",
+    "summary": "L'assouplissement quantitatif, ou quantitative easing, consiste pour une banque centrale à acheter massivement des titres, surtout de la dette publique, lorsque ses taux directeurs ne peuvent plus guère baisser. La BCE l'a lancé à grande échelle en janvier 2015, avec 60 milliards d'euros d'achats par mois, puis l'a prolongé pendant la pandémie, avant d'arrêter ses achats nets en juillet 2022, selon la Banque de France.",
+    "topic": "finance",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Banque de France, la banque centrale crée de la monnaie pour acheter des obligations ; la demande fait monter leur prix et baisser leurs rendements, y compris les taux longs, ce qui rend l'emprunt moins cher.",
+      "La BCE a annoncé le 22 janvier 2015 un programme étendu d'achats d'actifs de 60 milliards d'euros par mois, incluant des obligations souveraines achetées sur le marché secondaire, pour lutter contre une inflation trop faible.",
+      "La BCE souligne qu'elle n'achète pas de titres directement aux États, en raison de l'interdiction du financement monétaire ; ses achats nets ont pris fin en juillet 2022, ceux de la Fed en mars 2022."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un outil pour quand les taux sont au plancher",
+        "text": "Une banque centrale agit d'ordinaire en modifiant ses taux d'intérêt directeurs. Mais lorsque ces taux sont proches de leur plancher et que l'inflation risque de rester trop faible trop longtemps, explique la BCE, baisser les taux ne suffit plus. Elle peut alors acheter des actifs, le plus souvent des obligations. La Banque de France classe cet outil parmi les instruments de politique monétaire non conventionnelle : la banque centrale achète des titres, principalement de la dette publique, à grande échelle et dans la durée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment les achats font baisser le coût du crédit",
+        "text": "Pour acheter ces obligations, la banque centrale crée de la monnaie, décrit la Banque de France. La demande supplémentaire fait monter le prix des obligations et baisser leurs rendements, y compris les taux d'intérêt à long terme. Ménages, entreprises et États peuvent alors emprunter moins cher. Selon la BCE, les vendeurs des titres peuvent utiliser les liquidités reçues pour acheter d'autres actifs ou accorder des crédits, ce qui assouplit aussi les conditions financières."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la crise de 2008 au programme européen de 2015",
+        "text": "La Réserve fédérale américaine, la Banque du Japon et la Banque d'Angleterre ont eu recours à ces achats pendant la crise de 2008, rappelle la Banque de France. Dans la zone euro, la BCE a annoncé le 22 janvier 2015 un programme étendu d'achats d'actifs : 60 milliards d'euros par mois, en ajoutant des obligations émises par les États, les agences et les institutions européennes aux achats de titres privés lancés fin 2014. En mars 2020, la pandémie a donné naissance à un second programme, le PEPP."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des garde-fous et une fin",
+        "text": "La BCE n'achète des obligations publiques que sur le marché secondaire, auprès d'investisseurs, et jamais directement aux États, car les traités interdisent le financement monétaire. Elle précise que la Cour de justice de l'Union européenne a confirmé que ces achats relèvent de sa politique monétaire. Selon la Banque de France, les titres détenus au titre du programme de 2015 ont culminé en 2022 à 3 254 milliards d'euros. La Fed a arrêté ses achats en mars 2022, la BCE en juillet 2022, avant que les banques centrales ne réduisent progressivement leur bilan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil discuté",
+        "text": "La BCE estime que ses achats ont aidé à ramener l'inflation vers son objectif de 2 %, facilité le financement des entreprises et soutenu l'emploi. L'instrument reste pourtant débattu : il fait gonfler fortement le bilan des banques centrales et soulève des questions sur le partage d'éventuelles pertes entre banques centrales nationales, un point que la BCE a encadré en soumettant 20 % des achats de 2015 à un régime de partage des risques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, ABC de l'économie : le quantitative easing",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/quantitative-easing"
+      },
+      {
+        "label": "BCE, communiqué du 22 janvier 2015 sur le programme étendu d'achats d'actifs",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.fr.html"
+      },
+      {
+        "label": "BCE, questions-réponses sur le programme d'achats d'actifs",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/asset-purchase.fr.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'assouplissement quantitatif ?",
+        "answer": "Un outil de politique monétaire non conventionnelle : la banque centrale achète massivement des titres, surtout de la dette publique, en créant de la monnaie."
+      },
+      {
+        "question": "Comment l'assouplissement quantitatif fait-il baisser le coût de l'emprunt ?",
+        "answer": "Les achats font monter le prix des obligations et baisser leurs rendements, y compris les taux longs, si bien que ménages, entreprises et États empruntent moins cher."
+      },
+      {
+        "question": "Quand et à quel rythme la BCE a-t-elle lancé son programme étendu d'achats d'actifs ?",
+        "answer": "Le 22 janvier 2015, avec 60 milliards d'euros d'achats par mois."
+      },
+      {
+        "question": "Pourquoi la BCE n'achète-t-elle pas les obligations directement aux États ?",
+        "answer": "Parce que les traités interdisent le financement monétaire : elle n'achète que sur le marché secondaire, auprès d'investisseurs."
+      },
+      {
+        "question": "Quand la BCE a-t-elle arrêté ses achats nets d'actifs ?",
+        "answer": "En juillet 2022, quelques mois après la Réserve fédérale américaine, qui avait arrêté en mars 2022."
+      }
+    ]
+  },
+  {
+    "slug": "marquage-ce-ce-que-garantit-le-logo-appose-sur-les-produits-vendus-en-europe",
+    "title": "Marquage CE : ce que garantit le logo apposé sur les produits vendus en Europe",
+    "summary": "Le marquage CE indique qu'un fabricant affirme que son produit respecte les exigences européennes qui le concernent. Ce n'est ni un label de qualité ni une certification : le fabricant appose le logo sous sa responsabilité, après une évaluation de la conformité, une documentation technique et une déclaration UE de conformité qu'il doit conserver dix ans, selon la Commission européenne et la DGCCRF.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la DGCCRF, les produits couverts par certaines règles européennes doivent porter le marquage CE pour circuler librement dans l'UE ; le fabricant l'appose pour indiquer que le produit respecte les exigences applicables.",
+      "La DGCCRF précise que le marquage CE n'est pas une marque de certification : c'est le fabricant, ou son mandataire dans l'Espace économique européen, qui l'appose avant la mise sur le marché.",
+      "Selon le portail européen L'Europe est à vous, la déclaration UE de conformité est signée après l'évaluation de la conformité et la constitution de la documentation technique, et doit être conservée dix ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une condition pour circuler dans le marché unique",
+        "text": "La DGCCRF, l'administration française chargée de la protection des consommateurs, explique que les produits relevant de certaines législations européennes doivent porter le marquage CE pour circuler librement dans l'Union. En l'apposant, le fabricant indique que son produit satisfait aux exigences européennes qui lui sont applicables. Les textes ne donnent jamais de liste exhaustive de produits : une vingtaine de règlements ou de directives couvrent de grandes catégories."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une déclaration du fabricant, pas un label",
+        "text": "Le marquage CE n'est pas une marque de certification, souligne la DGCCRF. Il est apposé par le fabricant, ou par son mandataire établi dans l'Espace économique européen, après avoir effectué ou fait effectuer les contrôles et essais requis, et avant la mise du produit sur le marché européen. Il figure sur le produit lui-même ou, à défaut, sur l'emballage ou les documents qui l'accompagnent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Évaluation, documentation, déclaration",
+        "text": "Le portail européen L'Europe est à vous décrit l'enchaînement : le fabricant procède à l'évaluation de la conformité du produit, rassemble la documentation technique, puis signe une déclaration UE de conformité par laquelle il assume l'entière responsabilité de la conformité. Pour certains produits, cette évaluation fait intervenir un organisme notifié, dont les coordonnées doivent alors figurer dans la déclaration. Une copie de la déclaration la plus récente doit être conservée pendant dix ans après la mise sur le marché."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des contrôles a posteriori",
+        "text": "Le système repose sur la responsabilité du fabricant, contrôlée après coup. Selon la DGCCRF, les autorités nationales, comme les douanes ou la DGCCRF elle-même, peuvent exiger la déclaration de conformité et la documentation technique, et sanctionner sur le plan administratif ou pénal un marquage absent ou trompeur."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le consommateur peut en déduire",
+        "text": "Pour un acheteur, le logo CE signale qu'un responsable identifié s'est engagé sur le respect des règles européennes applicables, et qu'il doit pouvoir le prouver en cas de contrôle. Il ne dit rien de la qualité du produit au-delà de ces exigences. Et comme l'apposition dépend du fabricant, son efficacité repose largement sur la capacité des autorités à contrôler les produits mis sur le marché."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DGCCRF, Marquage CE : pour des achats en toute tranquillité",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/marquage-ce-pour-des-achats-en-toute-tranquillite"
+      },
+      {
+        "label": "Commission européenne, L'Europe est à vous : signature d'une déclaration de conformité",
+        "url": "https://europa.eu/youreurope/business/product-requirements/compliance/signing-declaration-conformity/index_fr.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que signifie le marquage CE apposé sur un produit ?",
+        "answer": "Que le fabricant affirme, sous sa responsabilité, que le produit respecte les exigences européennes qui lui sont applicables."
+      },
+      {
+        "question": "Le marquage CE est-il un label de qualité délivré par un organisme ?",
+        "answer": "Non : ce n'est pas une marque de certification, il est apposé par le fabricant ou son mandataire dans l'Espace économique européen."
+      },
+      {
+        "question": "Que doit faire le fabricant avant de signer la déclaration UE de conformité ?",
+        "answer": "Procéder à l'évaluation de la conformité du produit et rassembler toute la documentation technique."
+      },
+      {
+        "question": "Combien de temps faut-il conserver la déclaration UE de conformité ?",
+        "answer": "Dix ans après la mise du produit sur le marché européen."
+      }
+    ]
+  },
+  {
     "slug": "perou-la-banque-centrale-garde-son-taux-a-4-50-malgre-une-inflation-a-6-3",
     "title": "Pérou : la banque centrale garde son taux à 4,50 % malgré une inflation à 6,3 %",
     "summary": "Le 10 décembre 2026, la Banque centrale de réserve du Pérou a maintenu son taux directeur à 4,50 %, un mois après l'avoir relevé de 0,25 point. L'inflation sur un an est pourtant passée de 5,3 % en octobre à 6,3 % en novembre, poussée par l'alimentation et les transports. Décision rapportée par l'agence publique péruvienne Andina et analysée par BBVA Research, qui jugeait une hausse préventive justifiée ; prochaine réunion le 14 janvier.",

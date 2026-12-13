@@ -1,5 +1,300 @@
 [
   {
+    "slug": "aluminium-1886-le-procede-qui-a-fait-d-un-metal-de-luxe-un-metal-de-masse",
+    "title": "Aluminium, 1886 : le procédé qui a fait d'un métal de luxe un métal de masse",
+    "summary": "Au milieu du XIXe siècle, l'aluminium coûtait autant que l'argent. En 1886, l'Américain Charles Martin Hall et le Français Paul Héroult découvrent indépendamment la même méthode d'électrolyse ; le coût de production chute de deux ordres de grandeur. L'histoire rappelle qu'un métal abondant peut rester rare tant que son extraction est coûteuse.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Vers 1859, l'aluminium vaut environ 17 dollars la livre, à peu près le prix de l'argent ; en 1869, le monde n'en produit qu'environ 2 tonnes.",
+      "Le 23 février 1886, Charles Martin Hall obtient ses premiers morceaux d'aluminium ; Paul Héroult dépose son brevet en France le 23 avril 1886.",
+      "Le procédé dissout l'oxyde d'aluminium dans la cryolithe puis le réduit par un courant électrique ; il divise le coût de production par environ cent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un métal plus précieux que l'or à la table de Napoléon III",
+        "text": "Au milieu du XIXe siècle, l'aluminium passe pour plus précieux que l'or : selon le Science History Institute, les invités de marque de Napoléon III avaient droit à des couverts en aluminium. Le chimiste Henri Sainte-Claire Deville présente ses travaux à l'Académie des sciences en 1854, expose un lingot à l'Exposition universelle de Paris en 1855 et fonde une usine à Paris en 1856, transférée à Nanterre en 1857. En 1859, le métal vaut encore environ 17 dollars la livre, à peu près le prix de l'argent, et la production mondiale ne dépasse pas environ 2 tonnes en 1869."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux inventeurs, une même année",
+        "text": "Le 9 février 1886, Charles Martin Hall, chimiste d'Oberlin, dans l'Ohio, constate que la cryolithe dissout l'alumine ; le 23 février, il obtient ses premiers morceaux d'aluminium métallique et dépose son brevet le 9 juillet 1886. De l'autre côté de l'Atlantique, Paul Héroult, de Thury-Harcourt, en France, arrive au même procédé : il dépose en France le 23 avril 1886, puis aux États-Unis le 22 mai. Les deux hommes, nés la même année, en 1863, travaillent indépendamment."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'électricité remplace la chaleur",
+        "text": "L'oxyde d'aluminium fond à une température trop élevée pour être traité économiquement par la seule chaleur. Le procédé Hall-Héroult le dissout dans la cryolithe, qui abaisse son point de fusion, puis fait passer un courant électrique dans le mélange pour réduire l'oxyde en métal. Selon Physics Today, le coût de production chute alors de deux ordres de grandeur. Le prix passe sous 1 dollar la livre en 1891. Hall industrialise le procédé et fonde Alcoa ; Héroult invente ensuite le premier four électrique à arc commercialement réussi pour l'acier."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Les débats actuels sur les matériaux critiques portent souvent sur la taille des gisements. L'épisode de 1886 rappelle qu'un élément très répandu dans la croûte terrestre peut rester rare et cher tant que le procédé pour l'extraire est coûteux : la disponibilité d'un métal dépend autant de la technique et de l'énergie que de la géologie. Cette lecture est une interprétation, pas une conclusion des sources citées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science History Institute – Aluminum: Common Metal, Uncommon Past",
+        "url": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/"
+      },
+      {
+        "label": "Physics Today (AIP) – The Hall–Héroult process",
+        "url": "https://physicstoday.aip.org/news/hall-heroult-process"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui a découvert en 1886 le procédé d'électrolyse de l'aluminium ?",
+        "answer": "L'Américain Charles Martin Hall et le Français Paul Héroult, indépendamment l'un de l'autre, la même année 1886."
+      },
+      {
+        "question": "À quoi sert la cryolithe dans le procédé Hall-Héroult ?",
+        "answer": "Elle dissout l'oxyde d'aluminium et abaisse son point de fusion, ce qui permet de le réduire en métal par un courant électrique."
+      },
+      {
+        "question": "Combien valait l'aluminium vers 1859 ?",
+        "answer": "Environ 17 dollars la livre, à peu près le prix de l'argent."
+      },
+      {
+        "question": "Quel effet le procédé Hall-Héroult a-t-il eu sur le coût de l'aluminium ?",
+        "answer": "Le coût de production a chuté de deux ordres de grandeur ; le prix est passé sous 1 dollar la livre en 1891."
+      }
+    ]
+  },
+  {
+    "slug": "penicilline-1928-la-moisissure-de-fleming-et-les-douze-ans-pour-en-faire-un",
+    "title": "Pénicilline, 1928 : la moisissure de Fleming, et les douze ans pour en faire un médicament",
+    "summary": "En 1928, à l'hôpital St Mary's de Londres, Alexander Fleming remarque qu'une moisissure a tué les bactéries d'une de ses cultures. Il faut attendre les travaux de Howard Florey et Ernst Chain à Oxford, puis une production industrielle aux États-Unis, pour que la pénicilline soigne des malades. Le récit éclaire l'enjeu actuel de la résistance aux antibiotiques, que l'OMS associe à plus de 4,7 millions de décès en 2021.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1928, Fleming constate que des colonies de staphylocoques proches d'une tache de moisissure ont été tuées et dissoutes ; la moisissure est Penicillium notatum, selon la Fondation Nobel.",
+      "Son article paraît en juin 1929 dans le British Journal of Experimental Pathology ; en 1940, Florey et Chain montrent que la pénicilline peut traiter de nombreuses maladies bactériennes, selon le Science History Institute.",
+      "Le prix Nobel de médecine 1945 récompense conjointement Fleming, Chain et Florey ; aujourd'hui, l'OMS associe la résistance bactérienne aux antimicrobiens à plus de 4,7 millions de décès dans le monde en 2021."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une culture contaminée",
+        "text": "Alexander Fleming travaille depuis 1906 au département d'inoculation de l'hôpital St Mary's de Londres, rappelle le Science History Institute. En 1928, une spore de moisissure contamine une culture de staphylocoques laissée sur la paillasse pendant ses vacances. Selon le discours de remise du prix Nobel, Fleming remarque que les colonies bactériennes proches de la tache de moisissure ont été tuées et dissoutes. La moisissure se révèle être Penicillium notatum. Fleming publie ses observations en juin 1929 dans le British Journal of Experimental Pathology."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'Oxford aux usines américaines",
+        "text": "En 1938, Howard Florey et Ernst Chain décident à Oxford d'étudier les substances antibactériennes produites par des micro-organismes et choisissent la pénicilline, selon la Fondation Nobel. En 1940, ils montrent qu'elle peut traiter de nombreuses maladies bactériennes. Les premiers essais sur des malades sont publiés en août 1941 ; faute de quantités suffisantes, certains traitements doivent être interrompus. Florey intéresse alors les autorités américaines, et un travail intensif aux États-Unis permet de produire de grandes quantités, puis de la pénicilline cristallisée pure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un Nobel à trois",
+        "text": "En 1945, le prix Nobel de physiologie ou médecine est attribué conjointement à Fleming, Chain et Florey pour la découverte de la pénicilline et de ses propriétés curatives dans diverses maladies infectieuses. Fleming prononce sa conférence Nobel le 11 décembre 1945."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Hasard et persévérance",
+        "text": "Le récit retient souvent le hasard de la boîte contaminée. Les sources montrent qu'il a fallu plus d'une décennie et le travail d'autres équipes pour passer de l'observation à un médicament disponible : purification, essais cliniques et production à grande échelle."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Les antibiotiques nés de cette découverte perdent une partie de leur efficacité. Selon l'OMS, dans une fiche datée du 16 juillet 2026, la résistance bactérienne aux antimicrobiens a été associée à plus de 4,7 millions de décès dans le monde en 2021, et le coût du traitement des infections résistantes pourrait atteindre 412 milliards de dollars par an d'ici 2035. Ces projections reposent sur des modèles et comportent des incertitudes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science History Institute, Alexander Fleming",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/"
+      },
+      {
+        "label": "Fondation Nobel, discours de remise du prix 1945",
+        "url": "https://www.nobelprize.org/prizes/medicine/1945/ceremony-speech/"
+      },
+      {
+        "label": "OMS, fiche sur la résistance aux antimicrobiens",
+        "url": "https://who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle observation fait Alexander Fleming en 1928 ?",
+        "answer": "Des colonies de staphylocoques proches d'une tache de moisissure avaient été tuées et dissoutes ; la moisissure était Penicillium notatum."
+      },
+      {
+        "question": "Qui a transformé la pénicilline en médicament à Oxford ?",
+        "answer": "Howard Florey et Ernst Chain, qui ont choisi d'étudier la pénicilline en 1938 et ont montré en 1940 qu'elle traitait de nombreuses maladies bactériennes."
+      },
+      {
+        "question": "Qui a reçu le prix Nobel de médecine 1945 ?",
+        "answer": "Alexander Fleming, Ernst Chain et Howard Florey, conjointement, pour la découverte de la pénicilline et de ses propriétés curatives."
+      },
+      {
+        "question": "Combien de décès l'OMS associe-t-elle à la résistance bactérienne en 2021 ?",
+        "answer": "Plus de 4,7 millions de décès dans le monde."
+      }
+    ]
+  },
+  {
+    "slug": "14-decembre-1995-a-paris-l-accord-de-dayton-met-fin-a-la-guerre-de-bosnie",
+    "title": "14 décembre 1995 : à Paris, l'accord de Dayton met fin à la guerre de Bosnie",
+    "summary": "Négocié en novembre 1995 sur une base aérienne de l'Ohio, paraphé à Dayton le 21 novembre, l'accord-cadre pour la paix en Bosnie-Herzégovine est signé à Paris le 14 décembre 1995. Il clôt une guerre d'environ 100 000 morts et organise l'État bosnien en deux entités. Trente et un ans plus tard, il éclaire les débats sur la manière de négocier la fin d'une guerre et sur ce qu'un accord de paix fige pour longtemps.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'accord-cadre général pour la paix en Bosnie-Herzégovine a été paraphé à Dayton le 21 novembre 1995 et signé à Paris le 14 décembre 1995, selon le Bureau du Haut Représentant.",
+      "Il est signé par la Bosnie-Herzégovine, la Croatie et la République fédérale de Yougoslavie, et reconnaît deux entités : la Fédération de Bosnie-Herzégovine et la Republika Srpska.",
+      "La guerre de 1992-1995 a fait environ 100 000 morts selon le Musée américain du mémorial de l'Holocauste ; à Srebrenica, en juillet 1995, jusqu'à 8 000 hommes et garçons bosniaques ont été tués."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une guerre de trois ans",
+        "text": "La Bosnie-Herzégovine déclare son indépendance de la Yougoslavie le 3 mars 1992. Selon le Musée américain du mémorial de l'Holocauste (USHMM), la guerre qui suit fait environ 100 000 morts, dont environ 80 % des civils tués étaient bosniaques. Les forces serbes de Bosnie prennent près des deux tiers du territoire et assiègent Sarajevo. En juillet 1995, à Srebrenica, elles tuent jusqu'à 8 000 hommes et garçons bosniaques ; en 2001, le Tribunal pénal international pour l'ex-Yougoslavie a jugé qu'un génocide avait eu lieu à Srebrenica."
+      },
+      {
+        "kind": "fait",
+        "heading": "De Dayton à Paris",
+        "text": "Après des principes de base agréés le 8 septembre 1995, complétés le 26 septembre, et des cessez-le-feu des 14 septembre et 5 octobre, les négociations se tiennent en novembre 1995 sur la base aérienne de Wright-Patterson, à Dayton, dans l'Ohio, selon l'OSCE. L'accord est paraphé à Dayton le 21 novembre et signé à Paris le 14 décembre 1995, indique le Bureau du Haut Représentant (OHR). Il entre en vigueur dès la signature. Les signataires sont la République de Bosnie-Herzégovine, la République de Croatie et la République fédérale de Yougoslavie ; l'Union européenne, la France, l'Allemagne, la Russie, le Royaume-Uni et les États-Unis en sont témoins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un État, deux entités, onze annexes",
+        "text": "L'accord reconnaît deux entités, la Fédération de Bosnie-Herzégovine et la Republika Srpska. Ses onze annexes portent notamment sur les aspects militaires, la stabilisation régionale, la ligne de démarcation entre entités, les élections, la Constitution, les droits humains, les réfugiés et la mise en œuvre civile. L'annexe 1B confie à l'OSCE l'appui à des mesures de confiance et de maîtrise des armements ; l'OSCE ouvre sa mission en Bosnie-Herzégovine le 8 décembre 1995."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une paix qui a figé un équilibre",
+        "text": "Selon l'USHMM, l'accord intervient après une campagne de bombardements de l'OTAN et crée deux entités sous un gouvernement central faible. Il a arrêté les combats, mais l'organisation institutionnelle qu'il a fixée reste au cœur des débats politiques bosniens."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Alors que des négociations sur la fin de la guerre en Ukraine sont évoquées, Dayton est souvent cité comme exemple d'accord obtenu sous forte pression extérieure. La comparaison a ses limites : chaque guerre a ses acteurs, ses lignes de front et ses garants."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau du Haut Représentant (OHR), texte de l'accord de Dayton",
+        "url": "https://www.ohr.int/dayton-peace-agreement/"
+      },
+      {
+        "label": "OSCE, signature des accords de Dayton",
+        "url": "https://www.osce.org/node/44004"
+      },
+      {
+        "label": "Musée américain du mémorial de l'Holocauste, Bosnie",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/bosnia"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où et quand l'accord de Dayton a-t-il été signé ?",
+        "answer": "À Paris, le 14 décembre 1995, après avoir été paraphé à Dayton, dans l'Ohio, le 21 novembre 1995."
+      },
+      {
+        "question": "Quels États ont signé l'accord de Dayton ?",
+        "answer": "La Bosnie-Herzégovine, la Croatie et la République fédérale de Yougoslavie."
+      },
+      {
+        "question": "Quelles sont les deux entités de la Bosnie-Herzégovine selon Dayton ?",
+        "answer": "La Fédération de Bosnie-Herzégovine et la Republika Srpska."
+      },
+      {
+        "question": "Combien de morts a fait la guerre de Bosnie de 1992 à 1995 ?",
+        "answer": "Environ 100 000, selon le Musée américain du mémorial de l'Holocauste."
+      }
+    ]
+  },
+  {
+    "slug": "lehman-brothers-15-septembre-2008-la-faillite-que-les-autorites-n-ont-pas",
+    "title": "Lehman Brothers, 15 septembre 2008 : la faillite que les autorités n'ont pas empêchée",
+    "summary": "Le lundi 15 septembre 2008, faute d'acheteur, la banque Lehman Brothers se déclare en faillite. Contrairement à Bear Stearns six mois plus tôt et à AIG le lendemain, elle ne reçoit aucun sauvetage spécifique. Le choc gèle le crédit à court terme dans le monde. Le récit éclaire les débats actuels sur les banques trop grosses pour faire faillite et sur les règles de fonds propres.",
+    "topic": "finance",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lehman Brothers se déclare en faillite le lundi 15 septembre 2008, après l'échec d'un week-end de recherche d'une solution privée mené par la Fed, le Trésor et la SEC, selon Federal Reserve History.",
+      "Selon Ben Bernanke, la Fed ne disposait pas de garanties suffisantes pour assurer le remboursement d'un prêt à Lehman ; le lendemain, la Fed de New York prête à AIG en échange de 79,9 % du capital pour le Trésor.",
+      "Environ 26 000 salariés de Lehman perdent leur emploi et le Dow Jones recule de 504 points le jour de la faillite, selon la Baker Library de Harvard."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un week-end sans acheteur",
+        "text": "Selon Federal Reserve History, le site d'histoire du système de réserve fédérale, Lehman Brothers dépose son bilan le 15 septembre 2008, après l'échec d'un effort mené pendant le week-end par la Fed, le Trésor et la SEC pour trouver une solution privée. Son action avait chuté de plus de 90 % depuis février 2007, rappelle la Baker Library de la Harvard Business School. Le jour de la faillite, le Dow Jones perd 504 points."
+      },
+      {
+        "kind": "fait",
+        "heading": "Bear Stearns et AIG secourus, pas Lehman",
+        "text": "En mars 2008, la Fed de New York avait facilité le rachat de Bear Stearns par JPMorgan Chase, en prêtant environ 29 milliards de dollars à une structure, Maiden Lane, qui reprenait environ 30 milliards d'actifs. Lehman, elle, ne bénéficie d'aucun programme propre. Le président de la Fed, Ben Bernanke, a indiqué qu'il n'existait pas de garanties de qualité et de quantité suffisantes pour assurer le remboursement d'un prêt. Le 16 septembre, la Fed de New York accorde un crédit à AIG, le Trésor recevant 79,9 % de son capital ; la Baker Library chiffre ce prêt à 85 milliards de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les répliques",
+        "text": "Le 16 septembre 2008, un grand fonds monétaire annonce ne plus pouvoir rembourser ses parts à 1 dollar à cause de pertes sur des titres de Lehman, ce qui déclenche des retraits, selon Federal Reserve History. Barclays rachète les activités américaines de taux de Lehman, Nomura ses activités en Asie et en Europe. Environ 26 000 salariés perdent leur emploi. En mars 2009, le Dow Jones tombe à 6 594 points, plus de 50 % sous son niveau de 2007, et le chômage américain atteint 10 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un choix débattu",
+        "text": "La décision de laisser Lehman faire faillite reste discutée : les autorités ont invoqué l'absence de garanties suffisantes, quand des critiques estiment qu'elles auraient pu agir. Le choc a en tout cas gelé le marché mondial du crédit à court terme et précipité la pire récession depuis les années 1930, selon la Baker Library."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La loi Dodd-Frank de 2010 et le renforcement des fonds propres bancaires sont nés de cette crise. Les débats actuels sur l'allègement de ces règles, aux États-Unis comme ailleurs, renvoient directement à la question posée par Lehman : jusqu'où les autorités doivent-elles laisser une grande banque échouer ?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History, Support for Specific Institutions",
+        "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+      },
+      {
+        "label": "Baker Library, Harvard Business School, Lehman : la faillite",
+        "url": "https://www.library.hbs.edu/hc/lehman/Exhibition/Bankruptcy"
+      },
+      {
+        "label": "Baker Library, Harvard Business School, impact mondial",
+        "url": "https://www.library.hbs.edu/hc/lehman/Exhibition/Global-Impact-of-the-Collapse"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand Lehman Brothers s'est-elle déclarée en faillite ?",
+        "answer": "Le lundi 15 septembre 2008, faute d'acheteur."
+      },
+      {
+        "question": "Pourquoi la Fed n'a-t-elle pas prêté à Lehman Brothers selon Ben Bernanke ?",
+        "answer": "Il n'existait pas de garanties de qualité et de quantité suffisantes pour assurer le remboursement d'un prêt."
+      },
+      {
+        "question": "Quelle institution la Fed de New York a-t-elle secourue le lendemain de la faillite de Lehman ?",
+        "answer": "L'assureur AIG, le 16 septembre 2008, le Trésor recevant 79,9 % de son capital."
+      },
+      {
+        "question": "Combien de salariés de Lehman ont perdu leur emploi ?",
+        "answer": "Environ 26 000 salariés dans le monde."
+      }
+    ]
+  },
+  {
     "slug": "tabac-les-vingt-sept-relevent-les-taxes-minimales-et-visent-aussi-le-vapotage",
     "title": "Tabac : les Vingt-Sept relèvent les taxes minimales et visent aussi le vapotage",
     "summary": "Le 11 décembre 2026, les ministres des Finances de l'UE ont trouvé un accord sur la révision de la directive sur la taxation du tabac, presque inchangée depuis 2011. Le minimum de référence sur les cigarettes doit passer de 90 à 200 euros pour 1 000 unités en 2032, et les liquides de cigarette électronique comme le tabac chauffé entrent dans le champ des taxes minimales. Faits tirés du communiqué de la Commission européenne, recoupés avec Eunews et l'agence Belga ; le Parlement européen doit encore rendre son avis.",

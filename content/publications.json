@@ -1,5 +1,263 @@
 [
   {
+    "slug": "portefeuille-numerique-des-entreprises-accord-entre-le-conseil-et-le-parlement",
+    "title": "Portefeuille numérique des entreprises : accord entre le Conseil et le Parlement européen",
+    "summary": "Dans la nuit du 10 au 11 décembre 2026, le Conseil de l'UE et le Parlement européen ont conclu un accord provisoire sur les « portefeuilles européens des entreprises », un outil numérique unique pour prouver son identité, signer et échanger des documents avec les administrations des 27 États. La Commission en attend jusqu'à 150 milliards d'euros d'économies par an si l'outil est largement adopté. Faits tirés des communiqués du Conseil et de la Commission, recoupés avec The Brussels Times ; le texte doit encore être adopté formellement.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil et le Parlement européen ont conclu le 11 décembre 2026 un accord provisoire sur les portefeuilles européens des entreprises, fondés sur le cadre de l'identité numérique européenne.",
+      "Le portefeuille permettra aux entreprises et aux indépendants de prouver leur identité, de signer et sceller des documents, de les échanger de façon sécurisée et de déléguer des droits à leurs salariés.",
+      "Son usage restera volontaire pour les entreprises ; les administrations devront l'accepter, deux ans après l'adoption des spécifications techniques que la Commission aura 12 mois pour définir."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord conclu dans la nuit",
+        "text": "Le Conseil de l'Union européenne et le Parlement européen ont trouvé un accord provisoire sur les portefeuilles européens des entreprises (European Business Wallets), annoncé par le Conseil le 11 décembre 2026 au petit matin. Le Conseil avait adopté sa position de négociation en juin 2026. Selon le Conseil, ce texte est une réalisation concrète de la feuille de route « One Europe, One Market » et vise à accélérer les démarches administratives en permettant aux entreprises d'en traiter une grande partie en ligne. Le ministre irlandais de l'Entreprise, Peter Burke, y voit un outil qui changera la donne pour les entreprises de l'UE."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que fera le portefeuille",
+        "text": "Le portefeuille s'appuie sur le cadre européen d'identité numérique et ses services de confiance. Le Conseil énumère sept fonctions : gérer les informations et certificats de l'entreprise en ne révélant que les détails choisis ; prouver son identité et celle des personnes autorisées à agir pour elle ; signer et sceller des documents électroniquement, avec horodatage ; échanger des documents par un service de remise électronique sécurisé ; déléguer des tâches à des salariés ou représentants avec des rôles définis ; suivre ses échanges dans un tableau de bord ; et transférer ses données dans un format commun pour changer de fournisseur. Les fournisseurs devront respecter des exigences européennes communes de sécurité, de fonctionnement et de fiabilité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Calendrier et obligations",
+        "text": "Selon la Commission européenne, toutes les administrations publiques de l'UE, y compris les institutions et agences européennes, devront permettre l'usage du portefeuille quand une entreprise choisit de s'en servir. La Commission disposera de 12 mois pour définir les spécifications techniques qui garantissent l'interopérabilité ; les administrations auront ensuite 2 ans pour s'adapter. Pour les entreprises, l'usage restera volontaire. La Commission estime que l'outil pourrait générer jusqu'à 150 milliards d'euros d'économies annuelles pour les entreprises, à condition d'une large adoption. Les portefeuilles d'identité numérique destinés aux citoyens sont attendus dans les États membres en 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une estimation et un texte encore à adopter",
+        "text": "Le chiffre de 150 milliards d'euros est une estimation de la Commission qui suppose une adoption massive, non une économie garantie. L'outil reste aussi volontaire pour les entreprises : son effet dépendra de leur choix de l'utiliser. L'accord doit encore être approuvé par le Conseil et le Parlement, puis adopté formellement après une révision juridique et linguistique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Conseil de l'UE — European Business Wallets: Council and Parliament strike deal, 11 décembre 2026",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+      },
+      {
+        "label": "Commission européenne — Commission welcomes political agreement on European Business Wallets (IP/26/2812)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812"
+      },
+      {
+        "label": "The Brussels Times — EU deal paves way for digital business wallets, 11 décembre 2026",
+        "url": "https://www.brusselstimes.com/2446348/eu-deal-paves-way-for-digital-business-wallets-to-transform-firms-official-dealings"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Sur quel cadre s'appuie le portefeuille européen des entreprises ?",
+        "answer": "Sur le cadre européen d'identité numérique et ses services de confiance."
+      },
+      {
+        "question": "L'usage du portefeuille européen des entreprises sera-t-il obligatoire pour les entreprises ?",
+        "answer": "Non : il restera volontaire pour les entreprises, mais les administrations devront l'accepter."
+      }
+    ]
+  },
+  {
+    "slug": "cables-sous-marins-les-fibres-au-fond-des-oceans-qui-transportent-internet",
+    "title": "Câbles sous-marins : les fibres au fond des océans qui transportent Internet",
+    "summary": "Un message envoyé vers un autre continent ne passe presque jamais par satellite : il voyage par des câbles de fibre optique posés au fond des mers. L'Internet Society en recense 570 en 2025, et environ 200 ruptures par an, surtout accidentelles. Chiffres de l'Internet Society, recoupés avec TeleGeography et une analyse publiée sur le blog de l'APNIC en octobre 2026.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Internet Society, il existait 570 câbles sous-marins commerciaux en fibre optique en 2025, et 81 autres étaient prévus ; ils acheminent 97 à 98 % du trafic Internet intercontinental.",
+      "L'Internet Society évoque environ 200 ruptures de câbles sous-marins chaque année ; une analyse publiée par l'APNIC donne le même ordre de grandeur.",
+      "Les dommages viennent surtout d'accidents, comme la pêche et l'ancrage, puis de risques naturels comme les séismes et les glissements de terrain sous-marins, plutôt que du sabotage."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'essentiel du trafic passe sous la mer",
+        "text": "Quand une vidéo est chargée depuis un serveur situé sur un autre continent, les données passent dans des fibres optiques enfermées dans des câbles posés sur le fond marin. L'Internet Society, association internationale consacrée au développement d'Internet, estime que ces câbles acheminent 97 à 98 % du trafic Internet intercontinental. Les satellites restent marginaux : la société d'études TeleGeography cite un chiffre du régulateur américain selon lequel ils représentaient 0,37 % de la capacité internationale des États-Unis, tout en rappelant que ces données ne sont plus collectées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un réseau privé, fin comme un tuyau d'arrosage",
+        "text": "Selon l'Internet Society, on comptait 570 câbles commerciaux en 2025, avec 81 autres prévus. Ils appartiennent à des entreprises privées ou à des consortiums d'entreprises et sont souvent aussi fins qu'un tuyau d'arrosage. Ils ne touchent terre qu'en un nombre limité de points de connexion, ce que l'Internet Society décrit comme un risque en soi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pannes fréquentes, surtout accidentelles",
+        "text": "L'Internet Society évoque environ 200 ruptures de câbles par an, dues pour la plupart à des causes naturelles ou à des erreurs humaines ; les tensions géopolitiques font davantage parler d'elles sans en être la cause principale. Une analyse de l'ingénieur Geoff Huston, publiée sur le blog du registre Internet APNIC en octobre 2026, cite aussi environ 200 pannes signalées chaque année et place en tête la pêche et l'ancrage, devant les événements géologiques comme les glissements de terrain sous-marins."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une infrastructure discrète mais stratégique",
+        "text": "Ce réseau fonctionne grâce à la redondance : quand un câble casse, le trafic passe par d'autres routes, à condition qu'elles existent. Les régions reliées par peu de câbles sont plus exposées, et la réparation dépend de navires spécialisés, qui doivent parfois venir de loin. L'Internet Society recommande pour cette raison des flottes de réparation régionales. C'est ce qui explique l'attention croissante des États et des organisations internationales pour leur protection."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Internet Society, Renforcer la résilience de l'infrastructure Internet sous-marine",
+        "url": "https://www.internetsociety.org/wp-content/uploads/2025/11/Enhancing_the_Resilience_of_Submarine_Internet_Infrastructure-FR.pdf"
+      },
+      {
+        "label": "TeleGeography, Do submarine cables account for over 99% of intercontinental data traffic?",
+        "url": "https://resources.telegeography.com/2023-mythbusting-part-3"
+      },
+      {
+        "label": "APNIC Blog (Geoff Huston), Submarine cable resilience, 14 octobre 2026",
+        "url": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle part du trafic Internet intercontinental passe par les câbles sous-marins ?",
+        "answer": "97 à 98 %, selon l'Internet Society."
+      },
+      {
+        "question": "Combien de câbles sous-marins commerciaux existaient en 2025 selon l'Internet Society ?",
+        "answer": "570, et 81 autres étaient prévus."
+      },
+      {
+        "question": "Combien de ruptures de câbles sous-marins se produisent chaque année ?",
+        "answer": "Environ 200 par an, selon l'Internet Society."
+      },
+      {
+        "question": "Quelle est la principale cause des dommages aux câbles sous-marins ?",
+        "answer": "Les accidents liés à la pêche et à l'ancrage, devant les risques naturels comme les séismes et les glissements de terrain sous-marins."
+      }
+    ]
+  },
+  {
+    "slug": "grande-muraille-verte-le-projet-de-reverdir-le-sahel-sur-8-000-kilometres",
+    "title": "Grande Muraille verte : le projet de reverdir le Sahel sur 8 000 kilomètres",
+    "summary": "Lancée en 2007, la Grande Muraille verte vise à restaurer des terres dégradées le long de la bordure sud du Sahara, de l'Atlantique à la mer Rouge, dans 11 pays. Objectif pour 2030 : 100 millions d'hectares restaurés et 10 millions d'emplois. Selon le rapport d'état présenté par la Convention des Nations unies sur la lutte contre la désertification en septembre 2020, environ 4 millions d'hectares avaient été restaurés dans les zones d'intervention de l'initiative, et près de 18 millions en comptant toute la région ; plus de 14 milliards de dollars ont été promis en 2021.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Convention des Nations unies sur la lutte contre la désertification, la Grande Muraille verte longe la bordure sud du Sahara, de l'océan Atlantique à la mer Rouge, sur 8 000 km et dans au moins 11 pays.",
+      "Le PNUE indique que l'initiative, lancée par l'Union africaine en 2007, vise d'ici 2030 à restaurer 100 millions d'hectares, séquestrer 250 millions de tonnes de carbone et créer 10 millions d'emplois.",
+      "Selon le rapport d'état présenté par la CNULCD en septembre 2020, environ 4 millions d'hectares avaient été restaurés dans les zones d'intervention, soit 4 % de l'objectif ; près de 18 millions en comptant toute la région."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une bande verte au sud du Sahara",
+        "text": "La Grande Muraille verte serpente le long de la bordure sud du désert du Sahara, de la côte atlantique à la mer Rouge, décrit la Convention des Nations unies sur la lutte contre la désertification (CNULCD). Elle s'étend sur 8 000 kilomètres et concerne au moins 11 pays. Le Programme des Nations unies pour l'environnement (PNUE) précise qu'elle a été lancée par l'Union africaine en 2007 ; la CNULCD parle d'une initiative des dirigeants des pays du Sahel."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus qu'une rangée d'arbres",
+        "text": "Le PNUE décrit le projet comme une mosaïque de paysages verts et productifs dans 11 pays, plutôt que comme un mur d'arbres continu. Les objectifs fixés pour 2030 sont de restaurer 100 millions d'hectares de terres dégradées, de séquestrer 250 millions de tonnes de carbone et de créer 10 millions d'emplois. La CNULCD reprend les objectifs de 100 millions d'hectares et de 10 millions d'emplois verts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des promesses de financement en 2021",
+        "text": "Lors du One Planet Summit pour la biodiversité, tenu à Paris le 11 janvier 2021, plus de 14 milliards de dollars de nouveaux financements ont été annoncés pour l'initiative, selon la CNULCD. Celle-ci évaluait alors à 33 milliards de dollars les besoins pour atteindre les objectifs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un objectif encore lointain",
+        "text": "Le rapport d'état présenté par la CNULCD le 7 septembre 2020 donne deux chiffres qu'il faut distinguer. Dans les zones d'intervention strictes de l'initiative, environ 4 millions d'hectares de terres dégradées avaient été restaurés depuis 2007, soit 4 % de l'objectif de 100 millions. En comptant l'ensemble des terres de la région plus large, le total atteint près de 17,8 millions d'hectares, dont 12 millions en Éthiopie. C'est ce second chiffre, « près de 18 millions d'hectares », que reprend le PNUE en février 2023 ; il ne mesure donc pas la seule Grande Muraille verte. Les annonces de financement de 2021 ne disent pas, à elles seules, quelle part a été effectivement versée et dépensée sur le terrain."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNULCD, communiqué du 11 janvier 2021 sur le financement de la Grande Muraille verte",
+        "url": "https://www.unccd.int/news-events/great-green-wall-receives-over-14-billion-regreen-sahel-france-world-bank-listed-0"
+      },
+      {
+        "label": "PNUE, Une muraille verte pour promouvoir la paix et restaurer la nature, février 2023",
+        "url": "https://www.unep.org/fr/actualites-et-recits/recit/une-muraille-verte-pour-promouvoir-la-paix-et-restaurer-la-nature-dans"
+      },
+      {
+        "label": "CNULCD, Africa's Great Green Wall officially 4% and unofficially 18% complete, rapport d'état de septembre 2020",
+        "url": "https://www.unccd.int/resources/unccd-library/africas-great-green-wall-officially-4-and-unofficially-18-complete"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "objectifs-2030-grande-muraille-verte",
+        "kind": "explication",
+        "headline": "Grande Muraille verte : trois objectifs fixés pour 2030",
+        "source": {
+          "label": "PNUE",
+          "url": "https://www.unep.org/fr/actualites-et-recits/recit/une-muraille-verte-pour-promouvoir-la-paix-et-restaurer-la-nature-dans"
+        },
+        "asOf": "2023-02-22",
+        "imageQuery": "tree seedlings nursery",
+        "steps": [
+          {
+            "label": "Terres",
+            "text": "Restaurer 100 millions d'hectares de terres dégradées.",
+            "nature": "fait"
+          },
+          {
+            "label": "Carbone",
+            "text": "Séquestrer 250 millions de tonnes de carbone.",
+            "nature": "fait"
+          },
+          {
+            "label": "Emplois",
+            "text": "Créer 10 millions d'emplois.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "hectares-restaures-zones-intervention",
+        "kind": "stat",
+        "headline": "Environ 4 millions d'hectares restaurés dans les zones d'intervention, sur un objectif de 100 millions",
+        "source": {
+          "label": "CNULCD",
+          "url": "https://www.unccd.int/resources/unccd-library/africas-great-green-wall-officially-4-and-unofficially-18-complete"
+        },
+        "asOf": "2020-09-07",
+        "note": "En comptant la région plus large, la CNULCD arrive à près de 17,8 millions d'hectares, dont 12 millions en Éthiopie.",
+        "imageQuery": "sahel farmland acacia",
+        "measure": {
+          "value": 4,
+          "unit": "millions d'hectares",
+          "label": "Terres dégradées restaurées",
+          "scope": "Zones d'intervention strictes de la Grande Muraille verte",
+          "period": "2007 à 2020",
+          "decimals": 0
+        },
+        "context": "L'objectif fixé pour 2030 est de 100 millions d'hectares."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Où s'étend la Grande Muraille verte ?",
+        "answer": "Le long de la bordure sud du Sahara, de l'océan Atlantique à la mer Rouge, sur 8 000 km et dans au moins 11 pays."
+      },
+      {
+        "question": "En quelle année la Grande Muraille verte a-t-elle été lancée ?",
+        "answer": "En 2007."
+      },
+      {
+        "question": "Combien d'hectares la Grande Muraille verte doit-elle restaurer d'ici 2030 ?",
+        "answer": "100 millions d'hectares de terres dégradées, avec aussi 10 millions d'emplois à créer."
+      },
+      {
+        "question": "Combien d'hectares la Grande Muraille verte avait-elle restaurés selon le rapport d'état de 2020 ?",
+        "answer": "Environ 4 millions dans ses zones d'intervention, soit 4 % de l'objectif ; près de 18 millions en comptant toute la région, selon la CNULCD."
+      }
+    ]
+  },
+  {
     "slug": "cuivre-pourquoi-le-metal-des-cables-et-des-reseaux-electriques-devient",
     "title": "Cuivre : pourquoi le métal des câbles et des réseaux électriques devient stratégique",
     "summary": "Le cuivre n'est pas rare, mais il conduit très bien l'électricité, et l'électrification des réseaux en fait un métal sous tension. Le service géologique américain (USGS) recense une production minière mondiale d'environ 23 millions de tonnes en 2025, dominée par le Chili, tandis que l'Agence internationale de l'énergie anticipe une demande en hausse de 30 % d'ici 2040 et un déficit d'offre en 2035. Chiffres 2025 de l'USGS estimés, publiés en janvier 2026.",

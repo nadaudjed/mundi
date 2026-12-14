@@ -1,5 +1,674 @@
 [
   {
+    "slug": "tanzanie-absa-fusionne-ses-deux-banques-pour-creer-le-troisieme-preteur-du-pays",
+    "title": "Tanzanie : Absa fusionne ses deux banques pour créer le troisième prêteur du pays",
+    "summary": "Le 11 décembre 2026, le groupe sud-africain Absa a signé un accord pour regrouper ses deux filiales tanzaniennes : National Bank of Commerce (NBC) reprendra l'activité d'Absa Bank Tanzania. L'ensemble pèserait environ 8 650 milliards de shillings tanzaniens d'actifs, soit environ 3,5 milliards de dollars, et deviendrait la troisième banque du pays. Faits rapportés par Business Day, Daba Finance et Billionaires.Africa ; l'opération doit encore être autorisée par les régulateurs et s'achever au second semestre 2027.",
+    "topic": "finance",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "NBC doit reprendre l'activité d'Absa Bank Tanzania, avec ses salariés, ses prêts, ses dépôts, ses agences et ses distributeurs automatiques, selon Business Day.",
+      "Avec environ 8 650 milliards de shillings d'actifs, la banque fusionnée serait la troisième de Tanzanie, derrière CRDB Bank et NMB Bank.",
+      "Absa détient 55 % de NBC, l'État tanzanien 30 % et la Société financière internationale 15 % ; l'accord doit encore recevoir le feu vert des régulateurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux banques, un seul établissement",
+        "text": "Absa Group a annoncé le vendredi 11 décembre 2026 un accord d'achat et de vente pour regrouper ses deux banques tanzaniennes, rapporte le quotidien sud-africain Business Day. National Bank of Commerce (NBC) reprendra l'activité d'Absa Bank Tanzania : salariés, prêts et dépôts des clients, agences et distributeurs. Selon Daba Finance, repris par AllAfrica, les actionnaires de NBC ont approuvé l'opération, NBC proposera un emploi à tous les salariés d'Absa Bank Tanzania, et les deux banques continueront de fonctionner séparément jusqu'à la finalisation. Absa Bank Tanzania sera ensuite liquidée en concertation avec la Banque de Tanzanie."
+      },
+      {
+        "kind": "fait",
+        "heading": "La taille du nouvel ensemble",
+        "text": "Selon les derniers états financiers des deux banques, cités par Daba Finance, NBC détient environ 6 710 milliards de shillings d'actifs et Absa Bank Tanzania environ 1 940 milliards. Ensemble, environ 8 650 milliards de shillings, soit près de 3,5 milliards de dollars : la nouvelle banque serait la troisième du pays par les actifs, derrière CRDB Bank et NMB Bank, selon Billionaires.Africa. Absa détient 55 % de NBC, l'État tanzanien 30 % et la Société financière internationale, filiale de la Banque mondiale, 15 %. La structure finale du capital n'a pas été rendue publique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une stratégie de taille critique",
+        "text": "Selon Business Day, Charles Russon, qui dirige les activités d'Absa dans les régions africaines, a jugé peu satisfaisant de posséder deux banques dans le même pays et vise une banque Absa plus grande en Tanzanie. Le journal replace l'opération dans la stratégie du directeur général Kenny Fihla, qui veut rendre les résultats du groupe moins dépendants de l'Afrique du Sud, du Kenya et du Ghana. Le gouvernement tanzanien a salué l'accord. La fusion n'est pas encore acquise : elle dépend de l'autorisation des régulateurs et d'autres conditions, avec une finalisation attendue au second semestre 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Business Day — Absa to merge Tanzania banks in East Africa push, 11 décembre 2026",
+        "url": "https://www.businessday.co.za/companies/insights/2026-12-11-absa-to-merge-tanzania-banks-in-east-africa-push/"
+      },
+      {
+        "label": "Daba Finance, via AllAfrica — South Africa's Absa to Merge Tanzania Banks Into $3.5b Lender, 13 décembre 2026",
+        "url": "https://allafrica.com/stories/202612140008.html"
+      },
+      {
+        "label": "Billionaires.Africa — Tanzania's NBC to acquire Absa Bank Tanzania, creating $3.5 billion lender, 11 décembre 2026",
+        "url": "https://www.billionaires.africa/2026/12/11/tanzanias-nbc-to-acquire-absa-bank-tanzania-creating-3-5-billion-lender/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "dataCards": [
+      {
+        "id": "actifs-des-deux-banques",
+        "kind": "comparaison",
+        "headline": "NBC pèse plus de trois fois Absa Bank Tanzania en actifs",
+        "source": {
+          "label": "Daba Finance, via AllAfrica",
+          "url": "https://allafrica.com/stories/202612140008.html"
+        },
+        "asOf": "2026-12-11",
+        "note": "Un billion = mille milliards.",
+        "imageQuery": "bank branch tanzania",
+        "items": [
+          {
+            "value": 6.71,
+            "unit": "billions de shillings tanzaniens",
+            "label": "NBC",
+            "scope": "Actifs totaux",
+            "period": "Derniers états financiers publiés",
+            "decimals": 2
+          },
+          {
+            "value": 1.94,
+            "unit": "billions de shillings tanzaniens",
+            "label": "Absa Bank Tanzania",
+            "scope": "Actifs totaux",
+            "period": "Derniers états financiers publiés",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "capital-de-nbc",
+        "kind": "comparaison",
+        "headline": "Qui possède NBC : Absa, l'État tanzanien et la Société financière internationale",
+        "source": {
+          "label": "Billionaires.Africa",
+          "url": "https://www.billionaires.africa/2026/12/11/tanzanias-nbc-to-acquire-absa-bank-tanzania-creating-3-5-billion-lender/"
+        },
+        "asOf": "2026-12-11",
+        "imageQuery": "shareholder certificate document",
+        "items": [
+          {
+            "value": 55,
+            "unit": "%",
+            "label": "Absa Group",
+            "scope": "Capital de NBC",
+            "period": "Décembre 2026",
+            "denominator": "Capital total de NBC"
+          },
+          {
+            "value": 30,
+            "unit": "%",
+            "label": "État tanzanien",
+            "scope": "Capital de NBC",
+            "period": "Décembre 2026",
+            "denominator": "Capital total de NBC"
+          },
+          {
+            "value": 15,
+            "unit": "%",
+            "label": "Société financière internationale",
+            "scope": "Capital de NBC",
+            "period": "Décembre 2026",
+            "denominator": "Capital total de NBC"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles banques tanzaniennes du groupe Absa doivent fusionner ?",
+        "answer": "National Bank of Commerce (NBC), qui doit reprendre l'activité d'Absa Bank Tanzania."
+      }
+    ]
+  },
+  {
+    "slug": "japon-le-moral-des-grands-industriels-au-plus-haut-depuis-1991-selon-le-tankan",
+    "title": "Japon : le moral des grands industriels au plus haut depuis 1991, selon le Tankan",
+    "summary": "L'indice du climat des affaires des grandes entreprises manufacturières japonaises est passé de 24 à 27 points en décembre 2026, selon l'enquête trimestrielle Tankan de la Banque du Japon publiée le 14 décembre. Il s'agit, selon Investing.com, du plus haut niveau depuis 1991. Les industriels anticipent toutefois un recul à 23 points au trimestre suivant. Enquête menée du 10 novembre au 11 décembre auprès de 9 067 entreprises, avec 99,4 % de réponses.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indice des grandes entreprises manufacturières, solde entre les réponses « favorable » et « défavorable », atteint 27 points en décembre 2026, contre 24 en septembre, selon la Banque du Japon.",
+      "Les petites entreprises manufacturières progressent aussi, de 14 à 18 points ; les grandes entreprises non manufacturières passent de 35 à 36 points.",
+      "Les grands industriels prévoient un recul à 23 points au prochain trimestre ; selon Investing.com, les entreprises citent la hausse des coûts et l'incertitude sur la demande liée à l'IA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indice en hausse",
+        "text": "Le Tankan est une enquête trimestrielle de la Banque du Japon auprès des entreprises. Son indice principal, dit indice de diffusion, est le solde en points entre la part des entreprises qui jugent leur situation favorable et celle qui la jugent défavorable. Pour les grandes entreprises manufacturières, il est passé de 24 points en septembre à 27 points en décembre 2026. Selon Investing.com, c'est la septième amélioration trimestrielle d'affilée, le plus haut niveau depuis mai 1991, et un résultat légèrement supérieur à la prévision médiane des marchés, de 26 points. L'enquête a été menée du 10 novembre au 11 décembre auprès de 9 067 entreprises, avec un taux de réponse de 99,4 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Grandes et petites entreprises",
+        "text": "Selon la Banque du Japon, l'indice des grandes entreprises non manufacturières est passé de 35 à 36 points. Chez les petites entreprises, il a progressé de 14 à 18 points dans l'industrie et de 15 à 17 points hors industrie. Pour l'ensemble des entreprises, il atteint 22 points, contre 21 en septembre. Les grandes entreprises prévoient d'augmenter leurs investissements fixes de 11,4 % sur l'exercice 2026, hors logiciels et recherche-développement, une prévision inchangée par rapport à l'enquête précédente."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un optimisme qui ne se projette pas",
+        "text": "Toutes les catégories d'entreprises anticipent une dégradation au trimestre suivant : 23 points pour les grands industriels, 31 pour les grandes entreprises hors industrie et 16 pour l'ensemble des entreprises. Selon Investing.com, la forte demande de produits liés à l'intelligence artificielle et aux semi-conducteurs, ainsi que la répercussion des coûts sur les prix, ont soutenu les profits, tandis que la hausse des coûts et l'incertitude sur la demande liée à l'IA pèsent sur les perspectives. L'enquête intervient avant la réunion de politique monétaire de la Banque du Japon qui s'achève le 18 décembre, où une hausse de taux est largement attendue, selon The Thursday Times."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque du Japon — Tankan, résumé de l'enquête de décembre 2026, 14 décembre 2026",
+        "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+      },
+      {
+        "label": "Investing.com — Japan business sentiment hits 35-year high in December quarter, Tankan survey, décembre 2026",
+        "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
+      },
+      {
+        "label": "The Thursday Times — Japan's big manufacturers most confident since 1991, 14 décembre 2026",
+        "url": "https://thursdaytimes.com/2026/12/14/news/economy/japan-tankan-december-large-manufacturers-confidence-highest-since-1991/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "dataCards": [
+      {
+        "id": "grands-industriels-trois-points",
+        "kind": "comparaison",
+        "headline": "Grands industriels japonais : 24 points en septembre, 27 en décembre, 23 attendus ensuite",
+        "source": {
+          "label": "Banque du Japon — Tankan, décembre 2026",
+          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+        },
+        "asOf": "2026-12-14",
+        "note": "Solde entre réponses « favorable » et « défavorable ».",
+        "imageQuery": "japanese factory assembly line",
+        "items": [
+          {
+            "value": 24,
+            "unit": "points",
+            "label": "Septembre 2026",
+            "scope": "Grandes entreprises manufacturières, Japon",
+            "period": "Enquête de septembre 2026"
+          },
+          {
+            "value": 27,
+            "unit": "points",
+            "label": "Décembre 2026",
+            "scope": "Grandes entreprises manufacturières, Japon",
+            "period": "Enquête de décembre 2026"
+          },
+          {
+            "value": 23,
+            "unit": "points",
+            "label": "Prévision",
+            "scope": "Grandes entreprises manufacturières, Japon",
+            "period": "Trimestre suivant, prévision de décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "grandes-et-petites-industries",
+        "kind": "comparaison",
+        "headline": "En décembre, les petites industries restent loin derrière les grandes",
+        "source": {
+          "label": "Banque du Japon — Tankan, décembre 2026",
+          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "small machine workshop lathe",
+        "items": [
+          {
+            "value": 27,
+            "unit": "points",
+            "label": "Grandes entreprises manufacturières",
+            "scope": "Japon",
+            "period": "Enquête de décembre 2026"
+          },
+          {
+            "value": 18,
+            "unit": "points",
+            "label": "Petites entreprises manufacturières",
+            "scope": "Japon",
+            "period": "Enquête de décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment se calcule l'indice principal du Tankan de la Banque du Japon ?",
+        "answer": "C'est le solde, en points, entre la part des entreprises qui jugent leur situation favorable et celle qui la jugent défavorable."
+      }
+    ]
+  },
+  {
+    "slug": "nucleaire-belge-faute-de-gouvernement-pas-d-accord-entre-l-etat-et-engie-au-12",
+    "title": "Nucléaire belge : faute de gouvernement, pas d'accord entre l'État et Engie au 12 décembre",
+    "summary": "Le 12 décembre 2026, l'État belge et Engie ont reconnu ne pas pouvoir conclure à la date prévue les grands principes de la reprise par l'État des activités nucléaires du groupe français, le jour même de la démission du gouvernement de Bart De Wever. Selon leur déclaration commune, rapportée par La Libre, les positions se sont rapprochées mais des désaccords persistent ; la lettre d'intention d'avril reste valable jusqu'au 30 juin 2027. Faits recoupés avec GSM Global News ; contexte des réacteurs selon World Nuclear News.",
+    "topic": "energie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'État belge et Engie s'étaient fixé le 12 décembre 2026 pour conclure les « Heads of Terms », les principes de la reprise des activités nucléaires d'Engie et d'Electrabel, dont les sept réacteurs du pays.",
+      "Le même jour, le Premier ministre Bart De Wever a présenté la démission de son gouvernement ; les parties ont jugé que ce contexte politique ne permettait pas de conclure.",
+      "La lettre d'intention du 29 avril 2026 reste en vigueur jusqu'au 30 juin 2027, sauf résiliation anticipée ; les discussions doivent se poursuivre « là où cela est possible »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une échéance manquée",
+        "text": "Dans une déclaration commune publiée le samedi 12 décembre 2026 par les cabinets du Premier ministre, du ministre de l'Énergie Mathieu Bihet et par Engie, les parties reconnaissent que le contexte politique ne permet pas de conclure l'accord prévu, rapporte La Libre. Le même jour, Bart De Wever a présenté la démission de son gouvernement, que le Roi a acceptée. Selon GSM Global News, la coalition de cinq partis était divisée sur le budget de l'an prochain. La déclaration fait état d'« avancées significatives » et d'un rapprochement des positions, mais aussi de désaccords persistants."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoit la reprise",
+        "text": "Lancée par une lettre d'intention signée le 29 avril 2026, la négociation porte sur la reprise par l'État de l'ensemble des activités nucléaires d'Engie et de sa filiale Electrabel : les sept réacteurs belges, le personnel, les filiales nucléaires et les actifs et passifs associés, dont le démantèlement, selon World Nuclear News. Sur ces sept réacteurs, seuls Doel 4 et Tihange 3 fonctionnent encore, avec une exploitation prolongée jusqu'en 2035. La date cible avait déjà été repoussée du 1er octobre au 4 novembre, puis au 12 décembre ; en novembre, les parties citaient surtout un désaccord sur la valorisation de l'opération."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un dossier suspendu à la politique",
+        "text": "La lettre d'intention reste valable jusqu'au 30 juin 2027, sauf résiliation anticipée, et les parties doivent examiner dans les jours suivants comment poursuivre les discussions, selon La Libre et GSM Global News. Aucun montant n'a été rendu public. Un gouvernement démissionnaire ne gérant en principe que les affaires courantes, la conclusion d'un accord engageant l'État pour des décennies paraît difficile tant qu'une nouvelle majorité n'est pas formée : c'est une lecture du calendrier, pas une position exprimée par les parties."
+      }
+    ],
+    "sources": [
+      {
+        "label": "La Libre — Prolongation du nucléaire : la crise gouvernementale empêche un accord avec Engie, 12 décembre 2026",
+        "url": "https://lalibre.be/economie/conjoncture/2026/12/12/prolongation-du-nucleaire-le-gouvernement-et-engie-conviennent-dune-nouvelle-date-butoir-2ZYJMVWJBZFFDDQ6I6PBGULEX4"
+      },
+      {
+        "label": "GSM Global News — Engie Fails to Clinch Nuclear Asset Deal With Belgium, Talks to Continue, 12 décembre 2026",
+        "url": "https://gsmglobalnews.com/article/d20261212-gap1427-engie1.html"
+      },
+      {
+        "label": "World Nuclear News — Belgian nuclear power plant negotiations extended, 5 novembre 2026",
+        "url": "https://www.world-nuclear-news.org/articles/belgian-nuclear-power-plant-negotiations-extended"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-12",
+    "dataCards": [
+      {
+        "id": "echeances-successives",
+        "kind": "explication",
+        "headline": "Reprise du nucléaire belge : trois dates cibles manquées depuis la lettre d'intention",
+        "source": {
+          "label": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/belgian-nuclear-power-plant-negotiations-extended"
+        },
+        "asOf": "2026-12-12",
+        "imageQuery": "cooling tower nuclear plant",
+        "steps": [
+          {
+            "label": "Fin avril 2026",
+            "text": "Une lettre d'intention lance la négociation sur la reprise des activités nucléaires d'Engie par l'État.",
+            "nature": "fait"
+          },
+          {
+            "label": "1er octobre",
+            "text": "Première date cible pour les grands principes de l'accord, repoussée au 4 novembre.",
+            "nature": "fait"
+          },
+          {
+            "label": "4 novembre",
+            "text": "Nouveau report au 12 décembre, sur fond de désaccord sur la valorisation.",
+            "nature": "fait"
+          },
+          {
+            "label": "12 décembre",
+            "text": "Pas d'accord, le jour de la démission du gouvernement ; la lettre d'intention reste valable jusqu'au 30 juin 2027.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "sept-reacteurs",
+        "kind": "stat",
+        "headline": "Sept réacteurs : tout le parc nucléaire belge est concerné par la reprise envisagée",
+        "source": {
+          "label": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/belgian-nuclear-power-plant-negotiations-extended"
+        },
+        "asOf": "2026-11-05",
+        "imageQuery": "reactor control room panel",
+        "measure": {
+          "value": 7,
+          "unit": "réacteurs",
+          "label": "Réacteurs d'Engie et d'Electrabel en Belgique",
+          "scope": "Belgique, Doel et Tihange",
+          "period": "Négociation ouverte en avril 2026"
+        },
+        "context": "Seuls Doel 4 et Tihange 3 fonctionnent encore, prolongés jusqu'en 2035."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Jusqu'à quand reste valable la lettre d'intention entre l'État belge et Engie sur le nucléaire ?",
+        "answer": "Jusqu'au 30 juin 2027, sauf si l'une des parties y met fin plus tôt."
+      }
+    ]
+  },
+  {
+    "slug": "deforestation-bruxelles-ouvre-ses-registres-de-lois-et-de-labels-avant-le-30",
+    "title": "Déforestation : Bruxelles ouvre ses registres de lois et de labels avant le 30 décembre",
+    "summary": "Le 11 décembre 2026, la Commission européenne a ouvert, avec le Centre du commerce international, deux registres en ligne pour aider les entreprises à appliquer le règlement européen contre la déforestation importée (RDUE), qui entre en application le 30 décembre 2026 pour les grandes et moyennes entreprises. L'un recense les lois des pays producteurs, l'autre les certifications et systèmes de traçabilité. Selon le cabinet Linklaters, figurer dans ce registre ne vaut pas approbation d'un label.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les deux registres, tenus par le Centre du commerce international sur une même plateforme, rassemblent les lois des pays producteurs utiles au règlement et les systèmes de certification et de traçabilité des produits concernés, selon la Commission.",
+      "Le règlement couvre sept produits : bovins, cacao, café, palmier à huile, caoutchouc, soja et bois, ainsi que certains dérivés ; il s'applique dès le 30 décembre 2026 aux grandes et moyennes entreprises et, selon Linklaters, au 30 juin 2027 aux micro et petites entreprises.",
+      "Une certification ne remplace pas le devoir de diligence : l'entreprise qui met le produit sur le marché européen en reste responsable, rappellent Linklaters et l'Association Donau Soja, citée par UkrAgroConsult."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux registres pour se préparer",
+        "text": "Le 11 décembre 2026, la direction générale de l'environnement de la Commission européenne a annoncé l'ouverture des registres du règlement sur la déforestation, conçus avec le Centre du commerce international (ITC). Le premier recense les lois des pays producteurs utiles au règlement ; le second décrit les systèmes de certification et de traçabilité, publics ou privés, et les autres dispositifs de vérification par des tiers. Les autorités publiques et les propriétaires de labels peuvent y contribuer. Selon le cabinet d'avocats Linklaters, le registre des certifications avait été annoncé le 4 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un règlement qui s'applique à la fin du mois",
+        "text": "Le règlement vise sept produits : bovins, cacao, café, palmier à huile, caoutchouc, soja et bois, ainsi que certains produits dérivés. Selon la Commission, à partir du 30 décembre 2026, les moyennes et grandes entreprises, ainsi que les micro et petites entreprises du bois déjà soumises à l'ancien règlement sur le bois, devront déposer une déclaration de diligence raisonnable ou une déclaration simplifiée dans le système informatique du règlement avant de mettre ces produits sur le marché européen ou de les exporter. Selon Linklaters, les autres micro et petites entreprises y seront soumises à partir du 30 juin 2027. Pour le soja, il faut montrer qu'aucune déforestation n'a eu lieu après le 31 décembre 2020, rappelle UkrAgroConsult."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un label n'est pas un passe-droit",
+        "text": "Linklaters souligne que l'inscription d'un système de certification au registre ne vaut pas approbation par la Commission, et que l'absence d'un système ne l'empêche pas de servir à démontrer la conformité ; l'ITC contrôle seulement que les dossiers sont complets et bien présentés. La certification peut faciliter la documentation, mais l'entreprise qui met le produit sur le marché reste responsable de sa diligence, rappelle l'Association Donau Soja, dont les standards de soja figurent au registre selon le site UkrAgroConsult."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste à observer",
+        "text": "Le registre des législations était attendu avant l'entrée en application du règlement, selon Linklaters. Son utilité dépendra du nombre de pays et de labels qui le renseigneront, ce que les sources consultées ne chiffrent pas encore."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement, « Commission opens new EUDR repositories to help firms prepare », 11 décembre 2026",
+        "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en"
+      },
+      {
+        "label": "Linklaters, Sustainable Futures, « EU Deforestation Regulation: new certification repository and clarification on waste », 9 décembre 2026",
+        "url": "https://sustainablefutures.linklaters.com/post/102oeag/eu-deforestation-regulation-new-certification-repository-and-clarification-on-wa"
+      },
+      {
+        "label": "UkrAgroConsult, « Donau Soja and Europe Soya standards included in the EUDR certification schemes repository », 8 décembre 2026",
+        "url": "https://ukragroconsult.com/en/news/donau-soja-and-europe-soya-standards-included-in-the-eudr-certification-schemes-repository/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Quels produits vise le règlement européen contre la déforestation importée ?",
+        "answer": "Sept produits : bovins, cacao, café, palmier à huile, caoutchouc, soja et bois, ainsi que certains produits dérivés."
+      },
+      {
+        "question": "Une certification suffit-elle pour respecter le règlement européen sur la déforestation ?",
+        "answer": "Non : elle peut faciliter la documentation, mais l'entreprise qui met le produit sur le marché européen reste responsable de sa diligence raisonnable."
+      }
+    ]
+  },
+  {
+    "slug": "taiwan-veut-attirer-100-milliards-de-dollars-pour-son-calcul-d-intelligence",
+    "title": "Taïwan veut attirer 100 milliards de dollars pour son calcul d'intelligence artificielle",
+    "summary": "Le 11 décembre 2026, à Tainan, le président taïwanais Lai Ching-te a présenté un « plan d'action pour une nation intelligente ». Son premier volet vise à attirer, en dix ans et par des partenariats public-privé, 100 milliards de dollars d'investissements et à bâtir au moins 2 gigawatts d'infrastructures de calcul avancé pour une intelligence artificielle souveraine. Les sources consultées, l'agence CNA via Focus Taiwan et le Taipei Times, ne détaillent ni budget public ni étapes intermédiaires.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le plan a été annoncé lors de la première pierre du pôle d'innovation intelligente de Shalun, à Tainan, selon Focus Taiwan et le Taipei Times.",
+      "Il compte trois volets : une infrastructure d'IA souveraine (100 milliards de dollars attendus en dix ans, au moins 2 gigawatts de calcul), des technologies clés adossées aux semi-conducteurs, et la conversion des PME et des services publics à l'IA.",
+      "Les chiffres annoncés sont des objectifs d'investissement à attirer, en grande partie privés, et non un budget public ; aucun ministère chargé de leur mise en œuvre n'est nommé dans les sources consultées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plan annoncé à Tainan",
+        "text": "Le vendredi 11 décembre 2026, le président taïwanais Lai Ching-te a présenté le « Taiwan Smart Nation Action Plan », un plan d'action pour une nation intelligente, lors de la cérémonie de première pierre du pôle d'innovation intelligente de Shalun, à Tainan, selon l'agence taïwanaise CNA, publiée par Focus Taiwan, et le quotidien Taipei Times. L'objectif affiché est d'étendre les forces de Taïwan dans la fabrication technologique aux technologies clés et aux systèmes intelligents, et de faire de l'île un centre mondial des applications innovantes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois volets",
+        "text": "Le premier volet porte sur une infrastructure d'intelligence artificielle souveraine : au cours des dix prochaines années, le gouvernement veut attirer 100 milliards de dollars d'investissements grâce à des partenariats public-privé et établir au moins 2 gigawatts d'infrastructures de calcul avancé. Il prévoit aussi des modèles d'IA souverains, des plateformes d'applications, une meilleure gouvernance des données et des garanties sur l'approvisionnement en énergie, la cybersécurité et la résilience. Le deuxième volet s'appuie sur l'industrie des semi-conducteurs pour développer, avec des partenaires taïwanais et étrangers, les véhicules sans pilote, la robotique, les technologies quantiques, le spatial, la biomédecine et la fabrication avancée. Le troisième doit aider les petites et moyennes entreprises à adopter l'IA et numériser la santé, les transports et les services publics."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des objectifs plus qu'un budget",
+        "text": "Le chiffre de 100 milliards de dollars désigne des investissements à attirer, et non une dépense publique votée. Les articles consultés ne nomment aucun ministère ni agence chargé du plan, et la seule échéance citée est la fenêtre de dix ans ; selon le Taipei Times, le gouvernement central doit travailler avec les collectivités, les universités et l'industrie. La puissance visée, 2 gigawatts, montre que l'énergie est une condition du projet, ce que le plan reconnaît en incluant l'approvisionnement électrique dans son premier volet."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faudra suivre",
+        "text": "La réalisation dépendra des investisseurs privés et de la capacité à fournir l'électricité nécessaire. Les sources consultées ne donnent ni calendrier par étape ni répartition entre fonds publics et privés ; ces éléments restent à publier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Focus Taiwan (agence CNA), « President Lai announces Taiwan Smart Nation Action Plan », 11 décembre 2026",
+        "url": "https://focustaiwan.tw/business/202612110015"
+      },
+      {
+        "label": "Taipei Times, « Lai unveils action plan to boost Taiwan tech », 12 décembre 2026",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Combien d'investissements Taïwan veut-il attirer pour son infrastructure d'IA souveraine ?",
+        "answer": "100 milliards de dollars en dix ans, par des partenariats public-privé, pour bâtir au moins 2 gigawatts d'infrastructures de calcul avancé."
+      }
+    ]
+  },
+  {
+    "slug": "mer-du-nord-bp-cede-quatre-gisements-britanniques-a-serica-pour-3-6-milliards-de",
+    "title": "Mer du Nord : BP cède quatre gisements britanniques à Serica pour 3,6 milliards de dollars",
+    "summary": "Le 13 décembre 2026, BP a annoncé la vente de quatre actifs pétroliers et gaziers britanniques en mer du Nord, ETAP, Glen Lyon, Clair et Clair Ridge, à Serica Energy, pour au plus 3,6 milliards de dollars, dont environ 2,45 milliards à la clôture. Serica reprend aussi les obligations de démantèlement de ces installations. La clôture est attendue d'ici fin 2027, sous réserve des autorisations publiques.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le prix comprend environ 2,45 milliards de dollars à la clôture et jusqu'à 1,15 milliard de paiements conditionnels liés à la production future et à l'avancée de projets, selon le communiqué de BP.",
+      "Ces quatre actifs devraient fournir environ 80 000 barils équivalent pétrole par jour de la production de BP en 2026 ; environ 1 000 salariés, en mer et à terre, sont concernés par un transfert.",
+      "Selon le site maritime Splash247, l'opération doit environ tripler la production de Serica, financée par une augmentation de capital de 339 millions de livres et par de la dette ; le hub d'Andrew, qui doit cesser de produire début 2027, reste chez BP."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que BP vend",
+        "text": "Le 13 décembre 2026, BP a annoncé un accord pour vendre à Serica Energy quatre actifs en production au Royaume-Uni : ETAP, dans le centre de la mer du Nord, ainsi que Glen Lyon, Clair et Clair Ridge, à l'ouest des îles Shetland. Le prix peut atteindre 3,6 milliards de dollars : environ 2,45 milliards à la clôture, sous réserve d'ajustements habituels, et jusqu'à 1,15 milliard de paiements conditionnels liés à la production future et à des étapes de projets. La vente prend effet économiquement au 1er juillet 2026. Le hub d'Andrew, dont la production doit cesser au premier trimestre 2027, n'en fait pas partie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Production, réserves et démantèlement",
+        "text": "Selon BP, ces actifs devraient représenter environ 80 000 barils équivalent pétrole par jour de sa production en 2026, et l'opération porte sur environ 296 millions de barils équivalent pétrole de réserves prouvées et probables au 30 juin 2026. Serica reprend les obligations de démantèlement de ces installations, pour lesquelles BP avait provisionné environ 1,3 milliard de dollars ; BP conserve environ 2,8 milliards de dollars de provisions pour ses autres actifs de mer du Nord. Environ 1 000 salariés pourraient être transférés. La clôture est attendue d'ici la fin de 2027, sous réserve des autorisations gouvernementales et réglementaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux stratégies opposées",
+        "text": "Pour BP, la mer du Nord ne rivalise pas avec les autres projets de son portefeuille pour l'allocation du capital, selon sa directrice générale Meg O'Neill, qui présente la vente comme une étape de simplification du groupe. Serica fait le pari inverse : selon Splash247, l'opération doit environ tripler sa production, à près de 120 000 barils équivalent pétrole par jour, et elle la finance par une augmentation de capital de 339 millions de livres et par de la dette, dont un prêt relais de 2,5 milliards de dollars. Le site français L'EnerGeek indique que Serica prévoit de relancer des forages sur le champ de Bruce en 2027."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut encore bouger",
+        "text": "Le montant final dépendra des paiements conditionnels, donc de la production effective des gisements, et l'opération reste soumise aux autorisations publiques britanniques. Les sources consultées ne précisent pas de calendrier plus détaillé que la fin de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BP, « bp agrees sale of North Sea business to Serica Energy », 13 décembre 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"
+      },
+      {
+        "label": "Splash247, « BP strikes $3.6bn deal to sell North Sea business to Serica »",
+        "url": "https://splash247.com/bp-strikes-3-6bn-deal-to-sell-north-sea-business-to-serica/"
+      },
+      {
+        "label": "OilPrice.com, « BP to Sell North Sea Business to Serica Energy for Up to $3.6 Billion », 13 décembre 2026",
+        "url": "https://oilprice.com/Company-News/BP-to-Sell-North-Sea-Business-to-Serica-Energy-for-Up-to-36-Billion.html"
+      },
+      {
+        "label": "L'EnerGeek, « Mer du Nord : BP cède ses gisements à Serica Energy », 14 décembre 2026",
+        "url": "https://lenergeek.com/2026/12/14/mer-du-nord-bp-serica-production-petrole-gaz/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-13",
+    "flashcards": [
+      {
+        "question": "Que sont des paiements conditionnels dans un rachat d'entreprise ?",
+        "answer": "Une partie du prix versée plus tard seulement si certains résultats sont atteints ; dans la vente de BP à Serica, ils dépendent de la production future et d'étapes de projets."
+      }
+    ]
+  },
+  {
+    "slug": "cedeao-le-senegalais-birame-diop-prete-serment-et-place-l-eco-au-c-ur-de-2027",
+    "title": "Cédéao : le Sénégalais Birame Diop prête serment et place l'Eco au cœur de 2027",
+    "summary": "Le 13 décembre 2026, à Abuja, le général sénégalais Birame Diop a prêté serment comme président de la Commission de la Cédéao, à l'ouverture du 70e sommet ordinaire des chefs d'État de l'organisation. Il a fixé ses priorités pour 2027 : préparer la monnaie unique Eco, rendre opérationnelle une brigade antiterroriste et poursuivre les discussions avec le Burkina Faso, le Mali et le Niger, sortis de la communauté. Selon TVC News, la Commission a engagé 8,2 millions de dollars pour cette force.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Ancien ministre sénégalais des Forces armées, Birame Diop avait été désigné en juillet 2026 au sommet de Lungi, en Sierra Leone, et dirige la Commission depuis fin août, selon Socialnetlink ; il succède au Gambien Omar Alieu Touray, selon l'Agence de presse africaine.",
+      "Ses chantiers pour 2027 vont de la préparation de l'Eco au renseignement et à la gestion des frontières, en passant par un accord-cadre de coopération avec l'Alliance des États du Sahel (AES) et l'accompagnement des élections au Nigeria, prévues les 16 janvier et 6 février 2027.",
+      "Selon TVC News, le vice-président nigérian Kashim Shettima a indiqué que la Commission engageait 8,2 millions de dollars pour activer une force régionale antiterroriste, et a appelé les États membres à honorer leurs engagements financiers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un serment devant les chefs d'État",
+        "text": "Le dimanche 13 décembre 2026, à Abuja, au Nigeria, le général sénégalais Birame Diop a prêté serment comme président de la Commission de la Communauté économique des États de l'Afrique de l'Ouest (Cédéao), devant les chefs d'État et de gouvernement réunis pour la 70e session ordinaire de l'organisation, présidée par le chef de l'État sénégalais Bassirou Diomaye Faye. Il s'est engagé à servir loyalement la Communauté et à ne recevoir d'instructions d'aucun gouvernement ni d'aucune autorité extérieure, selon l'Agence de presse africaine (APA). Ancien ministre des Forces armées du Sénégal, il avait été désigné en juillet au sommet de Lungi, en Sierra Leone, et a pris la tête de la Commission fin août, selon le site sénégalais Socialnetlink. Il succède au Gambien Omar Alieu Touray."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les priorités annoncées pour 2027",
+        "text": "Selon APA et Socialnetlink, Birame Diop a présenté ses chantiers pour 2027 : préparer le lancement de l'Eco, la monnaie unique régionale ; rendre opérationnelle la brigade antiterroriste et renforcer le renseignement et la gestion des frontières ; poursuivre les négociations avec l'Alliance des États du Sahel, formée par le Burkina Faso, le Mali et le Niger, qui ont quitté la Cédéao ; accompagner la transition en Guinée-Bissau et les élections générales au Nigeria, prévues les 16 janvier et 6 février 2027 ; renforcer l'aide humanitaire et la protection des migrants et réfugiés ; appliquer le schéma de libéralisation des échanges et mieux collecter le prélèvement communautaire. Il a aussi relevé que trois pays n'avaient pas encore rendu opérationnelles leurs structures nationales d'alerte précoce."
+      },
+      {
+        "kind": "fait",
+        "heading": "8,2 millions de dollars pour la force antiterroriste",
+        "text": "Selon la chaîne nigériane TVC News, le vice-président du Nigeria, Kashim Shettima, représentant le président Bola Ahmed Tinubu, a indiqué que la Commission de la Cédéao engageait 8,2 millions de dollars pour activer une force régionale antiterroriste. Il a appelé les États membres à honorer leurs engagements financiers face au terrorisme, au crime organisé, au trafic d'armes et à l'insécurité maritime."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "Selon TVC News, le sommet a discuté de l'introduction de l'Eco en 2027, sans qu'une date de lancement ait été décidée dans les sources consultées. La Commission s'inquiète aussi de la prolongation unilatérale, jusqu'au 26 novembre 2028, de la transition en Guinée-Bissau, selon APA."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence de presse africaine (APA), « Cédéao : Birame Diop prête serment et fixe les priorités de la Commission pour 2027 », 13 décembre 2026",
+        "url": "https://fr.apanews.net/diplomacy/cedeao-birame-diop-prete-serment-et-fixe-les-priorites-de-la-commission-pour-2027"
+      },
+      {
+        "label": "TVC News, « ECOWAS Leaders Meet in Abuja, Commit $8.2m to Regional Counter-Terrorism Force », 13 décembre 2026",
+        "url": "https://www.tvcnews.tv/ecowas-leaders-meet-in-abuja-commit-8-2m-to-regional-counter-terrorism-force/"
+      },
+      {
+        "label": "Socialnetlink, « ECOWAS: Birame Diop sworn in, Eco set for 2027 », 13 décembre 2026",
+        "url": "https://www.socialnetlink.org/2026/12/13/ecowas-birame-diop-sworn-in-eco-2027-priorities/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-13",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'Eco, dont la Cédéao prépare le lancement ?",
+        "answer": "Le projet de monnaie unique de la Cédéao, dont le nouveau président de la Commission, Birame Diop, a fait une priorité pour 2027."
+      },
+      {
+        "question": "Quels pays forment l'Alliance des États du Sahel (AES) ?",
+        "answer": "Le Burkina Faso, le Mali et le Niger, trois pays qui ont quitté la Cédéao."
+      }
+    ]
+  },
+  {
+    "slug": "espace-le-kazakhstan-pays-de-baikonour-rejoint-les-accords-artemis-de-la-nasa",
+    "title": "Espace : le Kazakhstan, pays de Baïkonour, rejoint les accords Artemis de la NASA",
+    "summary": "Le 13 décembre 2026, à Miami Beach, en marge du sommet du G20, le Kazakhstan est devenu le 79e signataire des accords Artemis, les principes portés par les États-Unis pour une exploration pacifique de la Lune et au-delà. Selon la NASA, 20 pays les ont rejoints en 2026, un record pour une seule année. L'adhésion est rapportée par la NASA et par les agences Kazinform et Interfax.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le vice-Premier ministre kazakh Jaslan Madiev, ministre de l'Intelligence artificielle et du Développement numérique, a signé les accords le 13 décembre 2026 à Miami Beach, en présence de l'administrateur de la NASA Jared Isaacman, selon la NASA et Kazinform.",
+      "Le Kazakhstan devient le 79e signataire ; d'après la NASA, 20 pays ont adhéré en 2026, le plus grand nombre en une seule année depuis le lancement des accords en 2020 par les États-Unis et sept autres pays.",
+      "Le pays abrite le cosmodrome de Baïkonour, d'où décollent des vaisseaux Soyouz ; les discussions avaient commencé lorsque Jared Isaacman y avait assisté au lancement de Soyouz MS-29, selon la NASA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une signature en marge du G20",
+        "text": "Le dimanche 13 décembre 2026, le Kazakhstan a rejoint les accords Artemis, devenant leur 79e signataire, selon un communiqué de la NASA. Le document a été signé à Miami Beach, en Floride, en marge du sommet des dirigeants du G20, par Jaslan Madiev, vice-Premier ministre et ministre de l'Intelligence artificielle et du Développement numérique. L'administrateur de la NASA, Jared Isaacman, et le secrétaire d'État adjoint américain chargé de l'Asie du Sud et centrale, Paul Kapur, étaient présents. L'adhésion a été annoncée au début d'une rencontre entre le président kazakh Kassym-Jomart Tokaïev et Jared Isaacman. L'agence d'État kazakhe Kazinform et l'agence russe Interfax rapportent la même adhésion."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que sont les accords Artemis",
+        "text": "Les accords Artemis ont été lancés en 2020 par les États-Unis et sept autres pays. Ce sont des principes pour une exploration civile de l'espace pacifique et responsable, associés au programme américain de retour sur la Lune. Selon Interfax, ils portent notamment sur l'échange de données scientifiques, la compatibilité des technologies spatiales, la sécurité des activités, la préservation du patrimoine spatial et l'utilisation responsable des ressources spatiales. D'après la NASA, 20 pays les ont rejoints en 2026, un record pour une seule année."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le pays de Baïkonour",
+        "text": "Le symbole tient au lieu : c'est du cosmodrome de Baïkonour, au Kazakhstan, que décollent des vaisseaux habités Soyouz, comme Soyouz MS-29 cette année. La NASA rappelle que ses liens avec le Kazakhstan remontent à mars 1995, avec le lancement de l'astronaute américain Norman Thagard depuis Baïkonour, et que les discussions sur l'adhésion ont commencé cette année, lorsque Jared Isaacman a assisté sur place au lancement de Soyouz MS-29 qui emportait l'astronaute de la NASA Anil Menon. Selon Kazinform, le Kazakhstan s'intéresse en particulier à la télédétection de la Terre, par exemple aux données satellitaires pour la gestion de l'eau, l'agriculture et la prévision des catastrophes naturelles."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste à voir",
+        "text": "Les sources consultées ne détaillent ni projet commun ni financement associé à cette adhésion. Ses effets concrets dépendront des coopérations que les deux pays bâtiront ensuite ; la NASA dit seulement attendre une coopération pratique avec le Kazakhstan et les autres signataires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, « Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year », 13 décembre 2026",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      },
+      {
+        "label": "Kazinform, « Le Kazakhstan devient le 79e pays signataire des accords Artemis », 14 décembre 2026",
+        "url": "https://www.inform.kz/ru/kazahstan-stal-79-y-stranoy-podpisavshey-soglasheniya-artemidi-beliy-dom-65d780c9"
+      },
+      {
+        "label": "Interfax, « Le Kazakhstan a rejoint les accords Artemis », 14 décembre 2026",
+        "url": "https://www.interfax.ru/world/1135371"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-13",
+    "flashcards": [
+      {
+        "question": "Combien de pays ont rejoint les accords Artemis en 2026, selon la NASA ?",
+        "answer": "Vingt pays, un record pour une seule année ; le Kazakhstan est devenu le 79e signataire le 13 décembre 2026."
+      },
+      {
+        "question": "Que sont les accords Artemis ?",
+        "answer": "Des principes lancés en 2020 par les États-Unis et sept autres pays pour une exploration civile de l'espace pacifique et responsable, liés au programme américain de retour sur la Lune."
+      }
+    ]
+  },
+  {
     "slug": "petrole-le-brent-chute-de-pres-de-6-et-tombe-sous-85-dollars-au-plus-bas-depuis",
     "title": "Pétrole : le Brent chute de près de 6 % et tombe sous 85 dollars, au plus bas depuis août",
     "summary": "Le 11 décembre 2026, le prix du baril de Brent a perdu près de 6 % en séance, à 84,87 dollars, son plus bas niveau depuis août. Les marchés réagissent au vote de la Chambre des représentants américaine pour encadrer la guerre contre l'Iran et à l'arrivée de Gadi Eisenkot à la tête du gouvernement israélien, à la place de Benjamin Netanyahou. Faits tirés de l'agence Reuters et du journal spécialisé Upstream ; prix relevés en cours de séance, pas en clôture.",

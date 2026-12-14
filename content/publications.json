@@ -1,5 +1,598 @@
 [
   {
+    "slug": "budget-carbone-le-co2-qu-il-reste-a-emettre-avant-de-depasser-1-5-c",
+    "title": "Budget carbone : le CO2 qu'il reste à émettre avant de dépasser 1,5 °C",
+    "summary": "Le budget carbone restant est la quantité totale de CO2 que l'humanité peut encore émettre en gardant une probabilité donnée de limiter le réchauffement à un niveau choisi. Le GIEC l'estimait à 500 milliards de tonnes à partir de 2020 pour 1,5 °C ; une équipe internationale qui actualise ses indicateurs chaque année l'évalue à environ 130 milliards de tonnes au début de 2026. Estimations centrales, avec de larges incertitudes.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le budget carbone restant mesure le CO2 encore émissible pour une probabilité donnée de rester sous un seuil de réchauffement ; il dépend aussi de la baisse des autres gaz à effet de serre.",
+      "Le GIEC évaluait ce budget, à partir de 2020, à 500 milliards de tonnes de CO2 pour 50 % de chances de limiter le réchauffement à 1,5 °C, et à 1 150 milliards pour 67 % de chances de rester sous 2 °C.",
+      "Selon l'étude Indicators of Global Climate Change publiée le 11 juin 2026, il ne restait plus qu'environ 130 milliards de tonnes au début de 2026 pour 1,5 °C, soit autour de trois ans d'émissions actuelles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un compte à rebours en tonnes",
+        "text": "Le budget carbone restant est une enveloppe : la quantité totale de dioxyde de carbone que l'humanité peut encore émettre tout en gardant une probabilité donnée de limiter le réchauffement à un niveau choisi. On raisonne en cumul, car c'est la somme des émissions de CO2 qui compte. Le GIEC rappelle qu'entre 1850 et 2019, les émissions nettes cumulées de CO2 ont atteint 2 400 milliards de tonnes, à 240 milliards près, un résultat qu'il juge établi avec un degré de confiance élevé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les chiffres du GIEC",
+        "text": "Dans le résumé pour les décideurs du troisième volet de son sixième rapport, le GIEC évalue le budget carbone restant à partir de 2020 à 500 milliards de tonnes de CO2 pour une probabilité de 50 % de limiter le réchauffement à 1,5 °C, et à 1 150 milliards de tonnes pour une probabilité de 67 % de rester sous 2 °C. Ces enveloppes dépendent de l'ampleur de la baisse des autres gaz, comme le méthane : selon le GIEC, elles varient de 220 milliards de tonnes dans un sens ou dans l'autre."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mise à jour annuelle",
+        "text": "Entre deux rapports du GIEC, une équipe internationale dirigée par Piers Forster, de l'université de Leeds, actualise chaque année les principaux indicateurs. Son étude Indicators of Global Climate Change 2025, publiée le 11 juin 2026 dans la revue Earth System Science Data, estime le réchauffement d'origine humaine à 1,37 °C en 2025 par rapport à 1850-1900. Selon l'université de Leeds, le budget restant pour 1,5 °C n'est plus que d'environ 130 milliards de tonnes de CO2 à partir du début de 2026, en estimation centrale, soit autour de trois ans au rythme actuel des émissions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le chiffre ne dit pas",
+        "text": "Le budget carbone n'est pas une limite physique précise : c'est une estimation probabiliste, qui change avec les connaissances, la méthode de calcul et l'évolution des autres gaz. Les deux chiffres cités ici ne se comparent pas directement, car ils ne partent pas de la même année et ne sont pas présentés avec la même probabilité. Un budget épuisé ne signifie pas non plus que tout est joué : chaque tonne émise en plus ajoute du réchauffement, et dépasser 1,5 °C ne rend pas indifférent l'écart entre 1,6 °C et 2 °C."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GIEC, sixième rapport, groupe III, résumé pour les décideurs",
+        "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/"
+      },
+      {
+        "label": "Université de Leeds, communiqué sur Indicators of Global Climate Change 2025",
+        "url": "https://climate.leeds.ac.uk/news/the-earth-is-accumulating-heat-at-an-accelerating-rate-global-warming-reached-1-37c-in-2025/"
+      },
+      {
+        "label": "Earth System Science Data, Indicators of Global Climate Change 2025",
+        "url": "https://essd.copernicus.org/articles/18/3889/2026/essd-18-3889-2026.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "budget-giec-2020",
+        "kind": "stat",
+        "headline": "Pour 50 % de chances de rester sous 1,5 °C, le GIEC comptait 500 milliards de tonnes de CO2 à émettre à partir de 2020",
+        "source": {
+          "label": "GIEC, AR6 groupe III, résumé pour les décideurs",
+          "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/"
+        },
+        "asOf": "2020-01-01",
+        "note": "Probabilité de 50 % ; variation de plus ou moins 220 GtCO2 selon la baisse des autres gaz.",
+        "imageQuery": "coal power plant chimney",
+        "measure": {
+          "value": 500,
+          "unit": "GtCO2",
+          "label": "Budget carbone restant pour 1,5 °C",
+          "scope": "Monde",
+          "period": "À partir de 2020"
+        }
+      },
+      {
+        "id": "budget-2026",
+        "kind": "stat",
+        "headline": "Au début de 2026, il ne resterait qu'environ 130 milliards de tonnes de CO2 pour 1,5 °C",
+        "source": {
+          "label": "Université de Leeds, Indicators of Global Climate Change 2025",
+          "url": "https://climate.leeds.ac.uk/news/the-earth-is-accumulating-heat-at-an-accelerating-rate-global-warming-reached-1-37c-in-2025/"
+        },
+        "asOf": "2026-01-01",
+        "note": "Environ trois ans au rythme actuel des émissions.",
+        "imageQuery": "highway traffic jam",
+        "measure": {
+          "value": 130,
+          "unit": "GtCO2",
+          "label": "Budget carbone restant pour 1,5 °C, estimation centrale",
+          "scope": "Monde",
+          "period": "À partir du début de 2026"
+        }
+      },
+      {
+        "id": "cumul-historique",
+        "kind": "stat",
+        "headline": "De 1850 à 2019, l'humanité a déjà émis 2 400 milliards de tonnes nettes de CO2",
+        "source": {
+          "label": "GIEC, AR6 groupe III, résumé pour les décideurs",
+          "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/"
+        },
+        "asOf": "2019-12-31",
+        "note": "Incertitude de plus ou moins 240 GtCO2.",
+        "imageQuery": "steam locomotive smoke",
+        "measure": {
+          "value": 2400,
+          "unit": "GtCO2",
+          "label": "Émissions nettes cumulées de CO2",
+          "scope": "Monde",
+          "period": "1850-2019"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le budget carbone restant ?",
+        "answer": "La quantité totale de CO2 que l'humanité peut encore émettre en gardant une probabilité donnée de limiter le réchauffement à un niveau choisi."
+      },
+      {
+        "question": "À combien le GIEC évaluait-il le budget carbone restant pour 1,5 °C à partir de 2020 ?",
+        "answer": "À 500 milliards de tonnes de CO2, pour une probabilité de 50 % de limiter le réchauffement à 1,5 °C."
+      },
+      {
+        "question": "Combien de CO2 l'humanité a-t-elle émis en cumul entre 1850 et 2019 selon le GIEC ?",
+        "answer": "Environ 2 400 milliards de tonnes nettes de CO2, à 240 milliards près."
+      },
+      {
+        "question": "Que restait-il du budget pour 1,5 °C au début de 2026 selon la mise à jour annuelle des indicateurs ?",
+        "answer": "Environ 130 milliards de tonnes de CO2 en estimation centrale, soit autour de trois ans au rythme actuel des émissions."
+      }
+    ]
+  },
+  {
+    "slug": "ipv4-et-ipv6-pourquoi-internet-a-manque-d-adresses-et-comment-il-en-change",
+    "title": "IPv4 et IPv6 : pourquoi Internet a manqué d'adresses et comment il en change",
+    "summary": "Chaque appareil connecté à Internet a besoin d'une adresse IP. L'ancien format, IPv4, n'en offre qu'environ 4,3 milliards, et le registre européen a épuisé son stock le 25 novembre 2019. Son successeur, IPv6, progresse en France. Explications à partir des pages du RIPE NCC et du baromètre de l'Arcep mis à jour le 16 juillet 2026.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le protocole IPv4 est limité à environ 4,3 milliards d'adresses, soit 2 puissance 32, ce qui ne suffit plus pour tous les appareils connectés.",
+      "Le RIPE NCC, registre qui distribue les adresses en Europe, a épuisé son stock d'adresses IPv4 le 25 novembre 2019 ; il ne gère plus qu'une liste d'attente alimentée par les adresses rendues.",
+      "Selon l'Arcep, 94 % des clients de l'Internet fixe grand public et 83 % des clients mobiles avaient l'IPv6 activé en France, mais seulement environ 38 % des sites web."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une adresse pour chaque appareil",
+        "text": "Pour échanger des données sur Internet, un ordinateur, un téléphone ou un serveur doit disposer d'une adresse IP, l'équivalent d'une adresse postale. Le format historique, IPv4, est limité à environ 4,3 milliards d'adresses, soit 2 puissance 32, rappelle l'Arcep, le régulateur français des télécoms. Ce stock, qui semblait immense aux débuts du réseau, ne suffit plus face à la multiplication des appareils connectés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le stock européen épuisé en 2019",
+        "text": "Les adresses sont distribuées par des registres régionaux. Pour l'Europe, c'est le RIPE NCC. Selon son site, il avait atteint son dernier bloc dit « /8 » en 2012, n'avait plus de blocs « /22 » à partir du 2 octobre 2019 et a épuisé tout son espace IPv4 disponible le 25 novembre 2019. Depuis, les opérateurs membres peuvent seulement s'inscrire sur une liste d'attente pour obtenir un petit bloc « /24 », servi à partir des adresses rendues à l'avenir."
+      },
+      {
+        "kind": "fait",
+        "heading": "Partager les adresses, avec des inconvénients",
+        "text": "Faute d'adresses, les opérateurs font partager une même adresse IPv4 à plusieurs clients, y compris sur la fibre. L'Arcep souligne que ce partage peut provoquer des dysfonctionnements de services, compliquer l'identification des utilisateurs et poser des problèmes de sécurité ; il empêche aussi d'héberger soi-même un service accessible en IPv4. Depuis 2022, certains hébergeurs et services de cloud facturent les adresses IPv4."
+      },
+      {
+        "kind": "fait",
+        "heading": "IPv6, le successeur",
+        "text": "IPv6, finalisé en 1998, offre un espace d'adressage bien plus grand, selon l'Arcep. Il n'est pas rétrocompatible avec IPv4 : les deux protocoles doivent cohabiter pendant la transition. Le RIPE NCC juge que déployer IPv6 est la meilleure solution à long terme aux problèmes créés par l'épuisement d'IPv4. Dans son baromètre mis à jour le 16 juillet 2026, l'Arcep indique que 94 % des clients de l'Internet fixe grand public et 83 % des clients mobiles avaient l'IPv6 activé, contre environ 38 % des sites web, environ 25 % des serveurs de messagerie et 8 % des sites en .gouv.fr."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une transition à deux vitesses",
+        "text": "Les chiffres de l'Arcep montrent un décalage : les réseaux d'accès des opérateurs sont largement passés à IPv6, mais beaucoup de sites et de services restent joignables uniquement en IPv4. Tant que ce décalage dure, les opérateurs doivent faire fonctionner les deux protocoles et continuer à partager des adresses IPv4 devenues rares."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RIPE NCC, épuisement des adresses IPv4",
+        "url": "https://www.ripe.net/manage-ips-and-asns/ipv4/ipv4-run-out/"
+      },
+      {
+        "label": "Arcep, la transition vers l'IPv6",
+        "url": "https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/transition-ipv6.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien d'adresses le protocole IPv4 peut-il offrir ?",
+        "answer": "Environ 4,3 milliards d'adresses, soit 2 puissance 32."
+      },
+      {
+        "question": "Quand le RIPE NCC, registre européen des adresses IP, a-t-il épuisé son stock IPv4 ?",
+        "answer": "Le 25 novembre 2019."
+      },
+      {
+        "question": "Que font les opérateurs pour pallier le manque d'adresses IPv4 ?",
+        "answer": "Ils font partager une même adresse IPv4 à plusieurs clients, ce qui peut causer des dysfonctionnements et des problèmes de sécurité."
+      },
+      {
+        "question": "Pourquoi IPv4 et IPv6 doivent-ils cohabiter pendant la transition ?",
+        "answer": "Parce qu'IPv6, finalisé en 1998, n'est pas rétrocompatible avec IPv4."
+      }
+    ]
+  },
+  {
+    "slug": "bilan-comptable-ce-qu-une-entreprise-possede-et-comment-elle-l-a-finance",
+    "title": "Bilan comptable : ce qu'une entreprise possède, et comment elle l'a financé",
+    "summary": "Le bilan est la photographie du patrimoine d'une entreprise à une date donnée, en général la clôture de l'exercice. À gauche, l'actif ; à droite, le passif, qui doivent toujours être égaux. Les capitaux propres y jouent un rôle clé : l'Insee a montré, sur les bilans de 2014 à 2018, que leur faiblesse fragilise les très petites entreprises.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le bilan présente la situation patrimoniale d'une entreprise à un instant donné, par exemple à la clôture d'un exercice comptable qui dure en général 12 mois ; l'actif y est toujours égal au passif.",
+      "L'actif rassemble ce que l'entreprise possède ; le passif décrit comment elle le finance, par ses capitaux propres ou par ses dettes et provisions.",
+      "Selon l'Insee, 18 % des très petites entreprises avaient des fonds propres négatifs ou nuls en 2018, un facteur qui augmente fortement le risque de défaillance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une photographie à une date",
+        "text": "Selon le site officiel d'information des entreprises, Entreprendre.Service-Public, le bilan présente la situation patrimoniale de l'entreprise à un instant donné, par exemple à la clôture de l'exercice comptable, qui dure en général 12 mois. Il se distingue ainsi du compte de résultat, qui retrace l'activité sur toute la période. Le bilan se lit en deux colonnes : l'actif à gauche, le passif à droite. Les deux totaux doivent toujours être égaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'actif : ce que l'entreprise possède",
+        "text": "L'actif regroupe ce que l'entreprise possède, matériel ou immatériel, et qui a une valeur financière positive. L'actif immobilisé réunit les biens utiles durablement à l'activité : immobilisations corporelles comme les bâtiments ou les machines, incorporelles comme les brevets, le fonds de commerce ou les logiciels, et financières comme les titres de participation ou les prêts. L'actif circulant rassemble les biens mobilisables à court terme : stocks, créances sur les clients, valeurs mobilières de placement et disponibilités."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le passif : comment c'est financé",
+        "text": "Le passif décrit les moyens de financement de l'actif. Le passif interne, ce sont les capitaux propres : capital apporté par les associés, réserves, report à nouveau et résultat de l'exercice. Le passif externe comprend les dettes, dont le montant et l'échéance sont connus, comme les emprunts ou les dettes fiscales et sociales, et les provisions pour risques et charges, dont le montant ou l'échéance restent incertains. Quand les capitaux propres tombent sous la moitié du capital social, la société doit suivre une procédure spécifique : c'est le cas, par exemple, d'une SARL au capital de 5 000 euros dont les capitaux propres sont ramenés à 2 000 euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des fonds propres fragiles dans les TPE",
+        "text": "L'Insee a étudié les bilans des très petites entreprises de 2014 à 2018, dans une publication du 10 décembre 2020. En 2018, 18 % d'entre elles avaient des fonds propres négatifs ou nuls, contre 20 % en 2014, et 21 % avaient des capitaux propres inférieurs à la moitié de leur capital social. Selon l'Insee, les fonds propres négatifs sont le facteur qui augmente le plus le risque de défaillance : toutes choses égales par ailleurs, une TPE dans ce cas avait 2,9 fois plus de chances de défaillir dans l'année qu'une TPE aux fonds propres positifs mais inférieurs à la moitié de son bilan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le bilan permet de lire",
+        "text": "Lire un bilan, c'est comparer ce qu'une entreprise détient et la façon dont elle le finance. Des capitaux propres solides offrent un coussin pour absorber des pertes ; une entreprise qui dépend surtout de ses dettes est plus exposée à un choc. Le bilan reste toutefois une image à une date précise : il ne dit pas, à lui seul, si l'activité est rentable ni si la trésorerie suffira dans les mois suivants."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.Service-Public, différence entre l'actif et le passif",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31439?profil=tout"
+      },
+      {
+        "label": "Entreprendre.Service-Public, capitaux propres de la société",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22354"
+      },
+      {
+        "label": "Insee, la faiblesse des fonds propres des TPE accroît leur fragilité",
+        "url": "https://www.insee.fr/fr/statistiques/4986839"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que présente le bilan d'une entreprise ?",
+        "answer": "Sa situation patrimoniale à un instant donné, par exemple à la clôture de l'exercice comptable."
+      },
+      {
+        "question": "Quelle égalité doit toujours être respectée dans un bilan ?",
+        "answer": "Le total de l'actif doit toujours être égal au total du passif."
+      },
+      {
+        "question": "Que regroupe le passif interne d'un bilan ?",
+        "answer": "Les capitaux propres : capital apporté par les associés, réserves, report à nouveau et résultat de l'exercice."
+      },
+      {
+        "question": "Quelle part des TPE avait des fonds propres négatifs ou nuls en 2018 selon l'Insee ?",
+        "answer": "18 % des très petites entreprises, contre 20 % en 2014."
+      }
+    ]
+  },
+  {
+    "slug": "cedeao-comment-fonctionne-la-communaute-des-etats-d-afrique-de-l-ouest",
+    "title": "CEDEAO : comment fonctionne la communauté des États d'Afrique de l'Ouest",
+    "summary": "Fondée en 1975 à Lagos, la Communauté économique des États de l'Afrique de l'Ouest vise l'intégration économique de la région. Elle compte aujourd'hui 12 États membres, après le départ du Burkina Faso, du Mali et du Niger le 29 janvier 2025. Ses institutions, ses objectifs et ce que change ce retrait, d'après la CEDEAO, l'Union africaine et l'ONU.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La CEDEAO est née d'un traité signé en 1975 à Lagos, au Nigeria, puis révisé à Cotonou, au Bénin, en juillet 1993 ; son siège est à Abuja.",
+      "Elle s'appuie sur une Commission, un Parlement, une Cour de justice et une banque d'investissement, la BIDC ; l'Union africaine la compte parmi les communautés économiques régionales qu'elle coordonne.",
+      "Le retrait du Burkina Faso, du Mali et du Niger a pris effet le 29 janvier 2025 ; la libre circulation sans visa de leurs citoyens est maintenue jusqu'à nouvel ordre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De Lagos à Cotonou",
+        "text": "Selon son site officiel, la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) est née d'un traité signé en 1975 à Lagos, au Nigeria, par les chefs d'État et de gouvernement de la région. Ce traité a été révisé à Cotonou, au Bénin, en juillet 1993, pour tenir compte de nouvelles évolutions et de nouveaux mandats. L'organisation résume sa mission par trois mots : intégration, paix et prospérité partagée de l'Afrique de l'Ouest. Son siège est à Abuja, au Nigeria."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les institutions",
+        "text": "La CEDEAO fonctionne avec plusieurs institutions : la Commission, qui en est l'organe exécutif, le Parlement de la Communauté, la Cour de justice de la Communauté et la Banque d'investissement et de développement de la CEDEAO (BIDC). Elle compte aussi l'Organisation ouest-africaine de la santé, le GIABA, chargé de la lutte contre le blanchiment d'argent, et un bureau de l'auditeur général. L'Union africaine la range parmi les communautés économiques régionales qu'elle coordonne, avec pour mission de promouvoir l'intégration dans tous les domaines de l'activité économique, notamment l'industrie, les transports, les télécommunications, l'énergie et l'agriculture."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le départ de trois pays du Sahel",
+        "text": "Le Burkina Faso, le Mali et le Niger, dirigés par des militaires arrivés au pouvoir par des coups d'État en 2021, 2022 et 2023, ont annoncé leur retrait de la CEDEAO en janvier 2024. Ce retrait a pris effet le 29 janvier 2025, selon un communiqué de l'organisation publié ce jour-là. La CEDEAO indique désormais compter 12 États membres. Elle a décidé de continuer, jusqu'à nouvel ordre, à reconnaître les passeports et cartes d'identité portant son logo détenus par les citoyens de ces trois pays, de leur laisser le droit de circuler, de résider et de s'établir sans visa, et d'appliquer aux biens et services de ces pays son schéma de libéralisation des échanges."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que coûte un divorce régional",
+        "text": "En juillet 2024, devant le Conseil de sécurité de l'ONU, le chef du bureau des Nations unies pour l'Afrique de l'Ouest et le Sahel, Leonardo Santos Simão, estimait que quitter la CEDEAO revenait à renoncer à des avantages clés : l'intégration régionale, la libre circulation, la coopération en matière de sécurité et une économie régionale intégrée. Les mesures transitoires de la CEDEAO limitent pour l'instant les effets concrets pour les habitants. Leur durée dépend des négociations sur les relations futures, menées par une structure créée par la Commission avec chacun des trois pays."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CEDEAO, présentation de l'organisation",
+        "url": "https://ecowas.int/?p=63179"
+      },
+      {
+        "label": "CEDEAO, communiqué du 29 janvier 2025 sur le retrait du Burkina Faso, du Mali et du Niger",
+        "url": "https://ecowas.int/wp-content/uploads/2025/01/FINAL_Communique-de-Presse_CEDEAO_Retrait-BURKINA_MALI_NIGER.pdf"
+      },
+      {
+        "label": "Union africaine, page de la CEDEAO",
+        "url": "https://au.int/fr/recs/ecowas"
+      },
+      {
+        "label": "ONU Info, intervention du chef de l'UNOWAS, 12 juillet 2024",
+        "url": "https://news.un.org/en/node/1152076"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Où et en quelle année a été signé le traité fondateur de la CEDEAO ?",
+        "answer": "À Lagos, au Nigeria, en 1975 ; il a été révisé à Cotonou, au Bénin, en juillet 1993."
+      },
+      {
+        "question": "Quels pays ont quitté la CEDEAO le 29 janvier 2025 ?",
+        "answer": "Le Burkina Faso, le Mali et le Niger ; l'organisation compte depuis 12 États membres."
+      },
+      {
+        "question": "Où se trouve le siège de la CEDEAO ?",
+        "answer": "À Abuja, au Nigeria."
+      },
+      {
+        "question": "Quelles mesures la CEDEAO maintient-elle pour les citoyens des trois pays sortis ?",
+        "answer": "Jusqu'à nouvel ordre, la reconnaissance des documents portant son logo et le droit de circuler, résider et s'établir sans visa."
+      }
+    ]
+  },
+  {
+    "slug": "antibioresistance-comment-les-bacteries-finissent-par-survivre-aux-antibiotiques",
+    "title": "Antibiorésistance : comment les bactéries finissent par survivre aux antibiotiques",
+    "summary": "La résistance aux antibiotiques est un phénomène naturel : ce sont les bactéries, pas les humains, qui deviennent résistantes. Mutations, échanges de gènes et sélection par les traitements l'expliquent. Selon l'OMS, la résistance bactérienne était associée à plus de 4,7 millions de décès dans le monde en 2021.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'OMS, ce sont les bactéries, et non les êtres humains ou les animaux, qui deviennent résistantes ; le phénomène est naturel, mais le mauvais usage des antibiotiques chez l'homme et l'animal l'accélère.",
+      "Des mutations rendent certaines bactéries insensibles à un antibiotique ; les bactéries s'échangent aussi des gènes de résistance, surtout par de petits fragments d'ADN, les plasmides, selon l'Institut Pasteur.",
+      "En France, environ 103 000 infections liées à des bactéries résistantes et plus de 4 400 décès ont été recensés en 2019, selon les chiffres de Santé publique France repris par le site public Santé.fr."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui devient résistant",
+        "text": "La résistance aux antimicrobiens survient quand les bactéries, les virus, les champignons et les parasites ne réagissent plus aux médicaments censés les combattre, rappelle l'Organisation mondiale de la santé (OMS). Pour les antibiotiques, l'OMS insiste sur un point souvent mal compris : ce sont les bactéries, et non les êtres humains ou les animaux, qui deviennent résistantes. La résistance est un phénomène naturel, mais le mauvais usage de ces médicaments chez l'homme et l'animal accélère le processus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mutation, puis sélection",
+        "text": "À chaque génération, des mutations apparaissent dans l'ADN des bactéries, et certaines rendent une bactérie insensible à un antibiotique, explique le site public Santé.fr. Certaines bactéries savent détruire l'antibiotique ou l'empêcher d'entrer. Lors d'un traitement, les bactéries sensibles meurent, tandis que celles qui portent des gènes de résistance peuvent survivre et se multiplier. L'Institut Pasteur décrit le même mécanisme de sélection : les lignées résistantes se reproduisent mieux et finissent par devenir majoritaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des gènes qui passent d'une bactérie à l'autre",
+        "text": "La résistance ne se transmet pas seulement de mère en fille. Selon l'Institut Pasteur, elle peut passer d'une bactérie à une autre, même d'une lignée différente : ce sont les transferts horizontaux, qui propagent les résistances bien plus vite. Le principal est la conjugaison, l'échange de petits fragments d'ADN, les plasmides, porteurs de gènes de résistance. La bactérie peut aussi intégrer de l'ADN présent dans son environnement (transformation) ou le recevoir par un virus qui l'infecte (transduction), un rôle jugé mineur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un poids sanitaire mesuré",
+        "text": "L'OMS indique que la résistance bactérienne était associée à plus de 4,7 millions de décès dans le monde en 2021. Elle complique le traitement de la pneumonie, de la tuberculose ou de la gonorrhée. Pour l'Europe, Santé.fr cite une estimation du Centre européen de prévention et de contrôle des maladies : 865 000 infections bactériennes résistantes et environ 38 000 décès en 2019. En France, environ 103 000 infections et plus de 4 400 décès ont été recensés la même année."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui freine le phénomène",
+        "text": "Les antibiotiques ne soignent que les infections bactériennes et restent inefficaces contre les virus, comme ceux du rhume ou de la grippe, rappelle Santé.fr. Les autorités recommandent de ne les prendre que sur prescription, de suivre le traitement jusqu'au bout et de rapporter les restes en pharmacie. L'OMS ajoute la vaccination, l'hygiène des mains et l'arrêt des antibiotiques comme facteurs de croissance chez les animaux. Son plan d'action mondial 2026-2036 vise, d'ici à 2030, une baisse de 10 % des décès humains associés à la résistance aux antimicrobiens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMS, fiche sur la résistance aux antimicrobiens",
+        "url": "https://www.who.int/fr/news-room/fact-sheets/detail/r%C3%A9sistance-aux-antimicrobiens"
+      },
+      {
+        "label": "OMS, fiche sur la résistance aux antibiotiques",
+        "url": "https://www.who.int/fr/news-room/fact-sheets/detail/r%C3%A9sistance-aux-antibiotiques"
+      },
+      {
+        "label": "Santé.fr, L'antibiorésistance",
+        "url": "https://www.sante.fr/antibiomalin-pour-savoir-comment-bien-utiliser-les-antibiotiques/lantibioresistance"
+      },
+      {
+        "label": "Institut Pasteur, comment les bactéries deviennent résistantes",
+        "url": "https://www.pasteur.fr/fr/journal-recherche/actualites/antibioresistance-ou-comment-bacteries-deviennent-resistantes"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui devient résistant aux antibiotiques : le patient ou la bactérie ?",
+        "answer": "Ce sont les bactéries, et non les êtres humains ou les animaux, qui deviennent résistantes aux antibiotiques."
+      },
+      {
+        "question": "Comment un traitement antibiotique favorise-t-il les bactéries résistantes ?",
+        "answer": "Les bactéries sensibles meurent, tandis que celles qui portent des gènes de résistance survivent et se multiplient jusqu'à devenir majoritaires."
+      },
+      {
+        "question": "Qu'est-ce qu'un plasmide dans l'antibiorésistance ?",
+        "answer": "Un petit fragment d'ADN que des bactéries s'échangent par conjugaison et qui peut porter des gènes de résistance."
+      },
+      {
+        "question": "Les antibiotiques soignent-ils le rhume ou la grippe ?",
+        "answer": "Non : les antibiotiques ne soignent que les infections bactériennes et restent inefficaces contre les virus du rhume ou de la grippe."
+      },
+      {
+        "question": "Combien de décès la résistance bactérienne était-elle associée dans le monde en 2021, selon l'OMS ?",
+        "answer": "Plus de 4,7 millions de décès dans le monde en 2021."
+      }
+    ]
+  },
+  {
+    "slug": "pib-trois-facons-de-mesurer-la-meme-richesse-produite",
+    "title": "PIB : trois façons de mesurer la même richesse produite",
+    "summary": "Le produit intérieur brut mesure la richesse créée sur un territoire pendant une période donnée. L'Insee et le FMI décrivent trois façons de le calculer, par la production, par les dépenses et par les revenus, qui doivent aboutir au même total. Le PIB ne mesure pourtant ni le bien-être, ni le travail domestique.",
+    "topic": "economie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, le PIB mesure la richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée, comme un trimestre ou une année.",
+      "On peut l'obtenir en additionnant les valeurs ajoutées, les dépenses finales plus le solde des échanges extérieurs, ou les revenus tirés de la production, avec dans chaque cas un ajustement pour les impôts et subventions.",
+      "Le FMI rappelle que le PIB ignore le travail non rémunéré, comme les tâches domestiques et le bénévolat, et n'est pas une mesure du niveau de vie global ni du bien-être."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une mesure de la production",
+        "text": "Le produit intérieur brut aux prix du marché mesure la richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée, selon la définition de l'Insee. Le Fonds monétaire international (FMI) le décrit comme la valeur monétaire des biens et services finals produits à l'intérieur des frontières d'un pays sur une période, un trimestre ou une année. Le mot « finals » compte : on ne veut pas compter deux fois ce qui est consommé pour produire autre chose."
+      },
+      {
+        "kind": "fait",
+        "heading": "Première approche : la production",
+        "text": "La première méthode additionne les valeurs ajoutées de toutes les activités. La valeur ajoutée d'une entreprise correspond à ses ventes moins la valeur des biens et services intermédiaires qu'elle a achetés pour produire, explique le FMI. L'Insee précise qu'on ajoute ensuite les impôts sur les produits, nets des subventions, pour obtenir le PIB aux prix du marché."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deuxième approche : les dépenses",
+        "text": "La deuxième méthode part de ceux qui achètent la production finale : ménages, entreprises, administrations et acheteurs étrangers. L'Insee additionne la consommation finale et l'investissement, puis ajoute le solde des échanges extérieurs, c'est-à-dire les exportations moins les importations de biens et services."
+      },
+      {
+        "kind": "fait",
+        "heading": "Troisième approche : les revenus",
+        "text": "La troisième méthode suit l'argent distribué par la production. Elle additionne les rémunérations des salariés, l'excédent brut d'exploitation des entreprises et le revenu mixte des entrepreneurs individuels, puis les impôts sur la production et les importations, nets des subventions, selon l'Insee. Ce qui est produit est forcément vendu ou stocké, et ce qui est vendu devient le revenu de quelqu'un : en théorie, les trois chemins aboutissent au même total."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Nominal, réel et limites",
+        "text": "Le PIB nominal est mesuré aux prix courants. Pour savoir si l'économie produit vraiment plus, le FMI rappelle qu'on calcule un PIB réel, corrigé de l'inflation par un déflateur, afin de comparer des périodes à prix constants. Pour comparer des pays, on utilise des taux de change de parité de pouvoir d'achat. Le PIB a aussi ses angles morts : il exclut le travail non rémunéré, comme les tâches domestiques et le bénévolat, ainsi que l'activité au noir, et ne mesure ni les dégâts environnementaux, ni le temps libre, ni la répartition de la production. Le FMI souligne qu'il n'est pas une mesure du niveau de vie global ou du bien-être."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du produit intérieur brut",
+        "url": "https://insee.fr/fr/metadonnees/definition/c1365"
+      },
+      {
+        "label": "FMI, Finance & Development, Gross Domestic Product: An Economy's All",
+        "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure le produit intérieur brut ?",
+        "answer": "La richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée."
+      },
+      {
+        "question": "Comment calcule-t-on la valeur ajoutée d'une entreprise ?",
+        "answer": "Ses ventes moins la valeur des biens et services intermédiaires achetés pour produire."
+      },
+      {
+        "question": "Que retient l'approche du PIB par les dépenses ?",
+        "answer": "La consommation finale et l'investissement, plus le solde des échanges extérieurs, exportations moins importations."
+      },
+      {
+        "question": "Quelle différence entre PIB nominal et PIB réel ?",
+        "answer": "Le PIB nominal est aux prix courants ; le PIB réel est corrigé de l'inflation pour comparer des périodes à prix constants."
+      },
+      {
+        "question": "Le PIB compte-t-il le travail domestique non rémunéré ?",
+        "answer": "Non : il exclut le travail non rémunéré, comme les tâches domestiques et le bénévolat."
+      }
+    ]
+  },
+  {
+    "slug": "obligations-pourquoi-leur-prix-baisse-quand-les-taux-d-interet-montent",
+    "title": "Obligations : pourquoi leur prix baisse quand les taux d'intérêt montent",
+    "summary": "Une obligation est un morceau de dette émis par un État, une collectivité ou une entreprise. Quand les taux montent, les nouvelles obligations rapportent plus et les anciennes, à taux fixe, perdent de la valeur sur le marché. C'est le risque de taux, que l'Autorité des marchés financiers explique aux épargnants.",
+    "topic": "finance",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une obligation est un titre de dette : l'investisseur prête une somme, la valeur nominale, contre un intérêt périodique, le coupon, et récupère son capital à l'échéance, en général entre 5 et 30 ans.",
+      "Selon l'AMF, quand les taux montent, les nouvelles obligations sont émises avec des coupons plus élevés ; les anciennes à taux fixe perdent de la valeur, car les investisseurs les vendent pour acheter celles qui rapportent davantage.",
+      "La perte ne se matérialise que si l'on revend avant l'échéance : à l'échéance, l'investisseur récupère sa mise de départ, sauf en cas de faillite de l'émetteur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prêt découpé en titres",
+        "text": "Une obligation est, selon la définition de l'Autorité des marchés financiers (AMF) reprise par le ministère de l'Économie, un morceau de dette émis par une entreprise, une collectivité territoriale ou un État sur les marchés financiers. Le capital prêté s'appelle la valeur nominale. Il est rémunéré par un intérêt, le coupon, versé périodiquement, à taux fixe ou variable, et restitué à une échéance fixe, en général entre 5 et 30 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un exemple simple",
+        "text": "Le ministère de l'Économie donne cet exemple : un emprunt de 10 millions d'euros divisé en 1 000 obligations de 10 000 euros, à 5 % sur 10 ans. Le détenteur d'une obligation reçoit 500 euros par an, soit 5 000 euros d'intérêts au total, et récupère ses 10 000 euros à l'échéance. Tant qu'il garde le titre, ces montants ne changent pas, quels que soient les taux du marché."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui se passe quand les taux montent",
+        "text": "L'obligation peut aussi s'échanger avant son échéance, et c'est là que les taux comptent. Quand les taux montent, les nouvelles obligations sont émises avec des coupons plus élevés, explique l'AMF. Les anciennes perdent de la valeur, car les investisseurs les vendent pour acheter celles qui rapportent davantage. À l'inverse, quand les taux baissent, le prix des obligations à taux fixe déjà en circulation monte."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le prix doit s'ajuster",
+        "text": "Le mécanisme se comprend du côté de l'acheteur. Un titre qui verse un coupon fixe devient moins intéressant dès que le marché offre mieux pour la même somme : pour trouver preneur, son prix doit baisser jusqu'à ce que son rendement redevienne comparable à celui des nouvelles émissions. Les obligations à taux variable échappent en partie à ce mouvement : selon l'AMF, c'est alors le coupon qui varie, et la valeur du titre reste relativement stable."
+      },
+      {
+        "kind": "fait",
+        "heading": "Risque de taux et autres risques",
+        "text": "L'AMF appelle ce phénomène le risque de taux : un épargnant peut perdre une partie de son capital s'il revend une obligation à taux fixe avant l'échéance alors que les taux ont monté depuis son achat. S'il la conserve jusqu'au bout, il récupère sa mise de départ, sauf en cas de faillite de l'émetteur. Le ministère de l'Économie rappelle les autres risques : défaut du débiteur, difficulté à revendre le titre faute d'acheteur, change et inflation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF, pourquoi le prix des obligations baisse lorsque les taux montent",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent"
+      },
+      {
+        "label": "AMF, fiche pédagogique au format PDF",
+        "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/59282/fr/Pourquoi_le_prix_des_obligations_baisse_lorsque_les_taux_montent_.pdf?1768522119"
+      },
+      {
+        "label": "Ministère de l'Économie, qu'est-ce qu'une obligation ?",
+        "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/placements-quest-ce-quune-obligation"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une obligation ?",
+        "answer": "Un morceau de dette émis par une entreprise, une collectivité territoriale ou un État sur les marchés financiers."
+      },
+      {
+        "question": "Comment s'appelle l'intérêt versé périodiquement par une obligation ?",
+        "answer": "Le coupon, versé à taux fixe ou variable au détenteur de l'obligation."
+      },
+      {
+        "question": "Pourquoi une obligation à taux fixe perd-elle de la valeur quand les taux montent ?",
+        "answer": "Les nouvelles obligations offrent des coupons plus élevés, donc les investisseurs vendent les anciennes pour acheter celles qui rapportent davantage."
+      },
+      {
+        "question": "Qu'appelle-t-on le risque de taux pour une obligation ?",
+        "answer": "Le risque de perdre une partie de son capital en revendant avant l'échéance une obligation à taux fixe après une hausse des taux."
+      },
+      {
+        "question": "Que récupère l'investisseur qui garde son obligation jusqu'à l'échéance ?",
+        "answer": "Sa mise de départ, sauf en cas de faillite de l'émetteur."
+      }
+    ]
+  },
+  {
     "slug": "tanzanie-absa-fusionne-ses-deux-banques-pour-creer-le-troisieme-preteur-du-pays",
     "title": "Tanzanie : Absa fusionne ses deux banques pour créer le troisième prêteur du pays",
     "summary": "Le 11 décembre 2026, le groupe sud-africain Absa a signé un accord pour regrouper ses deux filiales tanzaniennes : National Bank of Commerce (NBC) reprendra l'activité d'Absa Bank Tanzania. L'ensemble pèserait environ 8 650 milliards de shillings tanzaniens d'actifs, soit environ 3,5 milliards de dollars, et deviendrait la troisième banque du pays. Faits rapportés par Business Day, Daba Finance et Billionaires.Africa ; l'opération doit encore être autorisée par les régulateurs et s'achever au second semestre 2027.",

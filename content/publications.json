@@ -1,5 +1,639 @@
 [
   {
+    "slug": "obligations-vertes-de-l-ue-88-milliards-leves-21-8-millions-de-tonnes-de-co2",
+    "title": "Obligations vertes de l'UE : 88 milliards levés, 21,8 millions de tonnes de CO2 évitées",
+    "summary": "Le 10 décembre 2026, la Commission européenne a publié son rapport annuel sur les obligations vertes NextGenerationEU : 88 milliards d'euros émis depuis 2021, et des émissions évitées estimées à 21,8 millions de tonnes d'équivalent CO2 par an, contre 14 millions un an plus tôt. Deux semaines plus tôt, la Cour des comptes européenne jugeait surestimées d'environ 10 % les dépenses vertes déclarées par sept pays. Faits tirés de la Commission, de The Brussels Times et d'Eunews ; les émissions évitées sont des estimations.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Commission, 88 milliards d'euros d'obligations vertes NextGenerationEU ont été émis depuis la première vente, en 2021.",
+      "Les projets financés éviteraient 21,8 millions de tonnes d'équivalent CO2 par an, contre 14 millions dans l'estimation précédente, soit l'empreinte carbone annuelle d'environ 2,4 millions d'Européens.",
+      "La Cour des comptes européenne estime que sept pays ont surestimé leurs dépenses vertes éligibles de 5,4 milliards d'euros, soit 9,8 % du total déclaré, et réclame davantage de contrôles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport annuel publié le 10 décembre",
+        "text": "La Commission européenne a annoncé la publication, le 10 décembre 2026, de l'édition 2026 de son rapport annuel d'allocation et d'impact des obligations vertes NextGenerationEU. Ces titres de dette, vendus aux investisseurs sur les marchés, doivent financer exclusivement des dépenses favorables à l'environnement prévues par la facilité pour la reprise et la résilience, le principal programme du plan de relance européen. Selon The Brussels Times, 88 milliards d'euros de ces obligations ont été émis depuis 2021, ce qui fait de l'UE l'un des plus grands émetteurs d'obligations vertes au monde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des émissions évitées revues à la hausse",
+        "text": "D'après le rapport, les projets financés permettraient d'éviter 21,8 millions de tonnes d'équivalent CO2 par an, contre 14 millions de tonnes dans l'édition précédente. La Commission compare ce volume à l'empreinte carbone annuelle d'environ 2,4 millions d'Européens. Il s'agit d'estimations d'impact, calculées à partir des projets déclarés, et non de mesures directes des émissions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les réserves de la Cour des comptes",
+        "text": "Dans son rapport spécial 28/2026, présenté le 25 novembre selon le site Eunews, la Cour des comptes européenne juge le programme conforme aux principes de marché, mais estime que les contrôles des dépenses vertes ne sont pas toujours suffisants. Elle a examiné sept pays, dont la France, l'Allemagne et l'Italie, qui représentaient 88 % des dépenses vertes éligibles déclarées au 1er août 2025. Leurs dépenses éligibles seraient surestimées de 5,4 milliards d'euros, soit 9,8 % du total déclaré. La Cour recommande de réduire le risque d'émettre trop d'obligations vertes ; la Commission dit accueillir favorablement ces conclusions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une émission liée aux déclarations des États",
+        "text": "Le montant des futures émissions dépend des dépenses vertes que les États membres déclarent au titre de la facilité pour la reprise. Les versements de NextGenerationEU doivent s'achever en 2026, mais les pays continueront ensuite à rendre compte de ces dépenses, et la Commission prévoit de poursuivre ses rapports annuels et un tableau de bord en ligne. La critique de la Cour porte précisément sur ce point : la Commission s'appuie entièrement sur les déclarations nationales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — NextGenerationEU Green Bonds continue to support sustainable investments across Europe (IP/26/2810)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810"
+      },
+      {
+        "label": "The Brussels Times — EU green bonds slash CO2 equivalent by 21.8m tonnes",
+        "url": "https://www.brusselstimes.com/2446297/eu-green-bonds-slash-co2-equivalent-by-21-8m-tonnes-report-reveals"
+      },
+      {
+        "label": "Eunews — The EU Court of Auditors: NextGenerationEU green bonds are not always green",
+        "url": "https://www.eunews.it/en/2026/11/25/the-eu-court-of-auditors-nextgenerationeu-green-bonds-are-not-always-green/"
+      },
+      {
+        "label": "EU Agenda — Special report 28/2026 : NGEU green bonds",
+        "url": "https://euagenda.eu/publications/ngeu-green-bonds-aligned-with-market-principles-but-controls-of-green-expenditure-not-always-sufficient-special-report-28-2026"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "emissions-evitees-obligations-vertes",
+        "kind": "comparaison",
+        "headline": "Les émissions évitées estimées passent de 14 à 21,8 millions de tonnes d'équivalent CO2 par an",
+        "source": {
+          "label": "The Brussels Times, d'après la Commission européenne",
+          "url": "https://www.brusselstimes.com/2446297/eu-green-bonds-slash-co2-equivalent-by-21-8m-tonnes-report-reveals"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "solar panel field",
+        "items": [
+          {
+            "value": 14,
+            "unit": "millions de tonnes d'équivalent CO2 par an",
+            "label": "Estimation précédente",
+            "scope": "Projets financés par les obligations vertes NextGenerationEU",
+            "period": "Rapport précédent"
+          },
+          {
+            "value": 21.8,
+            "unit": "millions de tonnes d'équivalent CO2 par an",
+            "label": "Rapport 2026",
+            "scope": "Projets financés par les obligations vertes NextGenerationEU",
+            "period": "Rapport 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "surestimation-depenses-vertes",
+        "kind": "stat",
+        "headline": "Selon la Cour des comptes, 5,4 milliards d'euros de dépenses vertes surestimés dans sept pays",
+        "source": {
+          "label": "Eunews",
+          "url": "https://www.eunews.it/en/2026/11/25/the-eu-court-of-auditors-nextgenerationeu-green-bonds-are-not-always-green/"
+        },
+        "asOf": "2026-11-25",
+        "imageQuery": "audit documents desk",
+        "measure": {
+          "value": 5.4,
+          "unit": "milliards d'euros",
+          "label": "Dépenses vertes éligibles surestimées",
+          "scope": "Sept États membres examinés",
+          "period": "Déclarations au 1er août 2025",
+          "decimals": 1
+        },
+        "context": "Ce montant représente 9,8 % du total des dépenses vertes déclarées par ces pays."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi doivent servir les obligations vertes NextGenerationEU ?",
+        "answer": "Ce sont des titres de dette vendus aux investisseurs par l'UE, dont le produit doit financer uniquement des dépenses favorables à l'environnement prévues par la facilité pour la reprise et la résilience."
+      },
+      {
+        "question": "Que reproche la Cour des comptes européenne au programme d'obligations vertes NextGenerationEU ?",
+        "answer": "Elle estime que les contrôles des dépenses vertes ne sont pas toujours suffisants et que la Commission s'appuie entièrement sur les déclarations des États membres."
+      }
+    ]
+  },
+  {
+    "slug": "coree-du-sud-la-fusion-envisagee-de-deux-banques-de-bnk-souleve-une-fronde",
+    "title": "Corée du Sud : la fusion envisagée de deux banques de BNK soulève une fronde locale",
+    "summary": "Le 2 décembre 2026, le groupe sud-coréen BNK Financial a décidé d'étudier, à la demande d'actionnaires, la fusion de ses deux banques régionales, Busan Bank et Kyongnam Bank. Depuis, élus de tous bords, syndicats et collectivités de la province du Gyeongsang du Sud s'y opposent ; la ville de Changwon a tenu une conférence de presse le 14 décembre et le conseil provincial doit voter une résolution le 15. Faits tirés de Digital Today, du Herald Corporation et du Seoul Economic Daily ; aucune fusion n'est décidée.",
+    "topic": "finance",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le conseil d'administration de BNK Financial a décidé le 2 décembre 2026 d'examiner plus avant une proposition d'actionnaires de fusionner Busan Bank et Kyongnam Bank, en précisant que cela ne vaut pas décision de fusion.",
+      "Lors du rachat de Kyongnam Bank en 2014, BNK s'était engagé à garder deux banques distinctes, une gestion indépendante et des réseaux informatiques séparés, et à éviter toute restructuration forcée.",
+      "La province du Gyeongsang du Sud, la ville de Changwon, des partis de majorité comme d'opposition et le syndicat de Kyongnam Bank s'opposent au projet ; le conseil provincial doit voter une résolution le 15 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un examen lancé par le conseil de BNK",
+        "text": "Le groupe financier sud-coréen BNK Financial, qui détient Busan Bank et Kyongnam Bank, a annoncé le 2 décembre 2026 que son conseil d'administration avait examiné une proposition d'actionnaires visant à fusionner les deux banques, selon le site Digital Today. Le conseil a décidé de poursuivre l'examen après avoir entendu les deux établissements. BNK met en avant la compétitivité du groupe, la réduction des doublons et le renforcement de la base financière régionale, tout en précisant que cette décision ne signifie pas qu'une fusion est arrêtée. La méthode, les conditions et le calendrier ne sont pas fixés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une promesse de 2014 invoquée",
+        "text": "BNK a racheté Kyongnam Bank, fondée en 1970, en 2014. L'accord conclu alors prévoyait de maintenir deux banques, de garantir l'indépendance de gestion de Kyongnam Bank, de conserver un réseau informatique séparé et d'interdire toute restructuration forcée, rapporte le Herald Corporation. En 2020, lors d'une précédente controverse, le groupe aurait confirmé qu'il ne fusionnerait pas les deux banques sans l'accord de la population locale et du personnel de Kyongnam Bank."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une opposition de tous bords",
+        "text": "Le 7 décembre, la province du Gyeongsang du Sud et la ville de Changwon, siège de Kyongnam Bank, ont demandé le maintien des deux banques. Le conseil municipal de Changwon a adopté à l'unanimité une résolution d'opposition le 10 décembre, et plusieurs partis, dont le Parti démocrate et le Parti du pouvoir du peuple, ont publié des déclarations hostiles, selon le Seoul Economic Daily. La ville a tenu une conférence de presse le 14 décembre. La section syndicale de Kyongnam Bank menace les administrateurs de plaintes et d'actions en responsabilité s'ils poursuivent le projet. Le conseil provincial doit voter le 15 décembre une résolution destinée notamment à la présidence, au Parlement et aux autorités financières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le dilemme des banques régionales",
+        "text": "Pour ses opposants, la disparition de la seule banque ayant son siège dans la province risquerait de détourner l'épargne locale et de réduire le crédit aux petites entreprises. BNK invoque au contraire les coûts des activités en double. Le dossier illustre une tension fréquente dans les groupes bancaires régionaux : les économies d'échelle attendues d'une fusion se heurtent à l'attachement des collectivités à un prêteur ancré dans leur territoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Today — BNK Financial starts review of merger between Busan Bank and Kyongnam Bank",
+        "url": "https://www.digitaltoday.co.kr/en/view/134109/bnk-financial-starts-review-of-merger-between-busan-bank-and-kyongnam-bank"
+      },
+      {
+        "label": "Herald Corporation — South Gyeongsang Province, Changwon push back against BNK bank merger talks",
+        "url": "https://mbiz.heraldcorp.com/article/10961687"
+      },
+      {
+        "label": "Seoul Economic Daily — Assembly, labor and all parties oppose Kyongnam Bank merger review",
+        "url": "https://en.sedaily.com/society/2026/12/14/assembly-labor-and-all-parties-oppose-kyongnam-bank-merger"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quelles banques le groupe sud-coréen BNK Financial envisage-t-il de fusionner ?",
+        "answer": "Busan Bank et Kyongnam Bank, ses deux banques régionales ; le groupe a seulement décidé d'étudier le projet, sans arrêter de fusion."
+      }
+    ]
+  },
+  {
+    "slug": "duralex-l-etat-prete-4-millions-d-euros-au-verrier-qui-vise-un-four-electrique",
+    "title": "Duralex : l'État prête 4 millions d'euros au verrier, qui vise un four électrique en 2029",
+    "summary": "Un arrêté publié au Journal officiel le 13 décembre 2026 autorise un prêt de 4 millions d'euros du Fonds de développement économique et social à la SAS Duralex, le fabricant de verres du Loiret repris en octobre par Cédric Meston. Le plan de reprise, de 16 millions d'euros, prévoit de remplacer le four à gaz par un four entièrement électrique à l'horizon 2029. Faits tirés de l'arrêté et du site spécialisé L'EnerGeek ; la durée et le taux du prêt ne sont pas publiés.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'arrêté du 11 décembre 2026, publié au Journal officiel le 13 décembre, autorise un prêt de 4 millions d'euros du Fonds de développement économique et social à la SAS Duralex, versé par l'intermédiaire de Bpifrance Assurance Export.",
+      "Validé le 14 octobre 2026 par le tribunal de commerce d'Orléans, le plan de reprise de Cédric Meston mobilise 16 millions d'euros et prévoit 64 suppressions de postes, selon L'EnerGeek.",
+      "Le nouveau four électrique, estimé entre 8 et 10 millions d'euros, doit remplacer le four à gaz à l'horizon 2029 ; l'énergie pèse aujourd'hui environ 20 % du chiffre d'affaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prêt du FDES publié au Journal officiel",
+        "text": "Un arrêté du 11 décembre 2026, publié au Journal officiel du 13 décembre, autorise le versement d'un prêt de 4 millions d'euros du Fonds de développement économique et social (FDES) à la SAS Duralex. Le texte, pris par le ministère de l'Économie et le ministre délégué chargé de l'Industrie, précise que l'État verse le prêt par l'intermédiaire de Bpifrance Assurance Export, selon un contrat conclu avec l'entreprise. Ni la durée ni le taux du prêt ne figurent dans l'arrêté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une reprise à 16 millions d'euros",
+        "text": "Le fabricant de vaisselle en verre trempé, installé à La Chapelle-Saint-Mesmin, dans le Loiret, a été repris par Cédric Meston, dont le plan a été validé le 14 octobre 2026 par le tribunal de commerce d'Orléans, selon L'EnerGeek. Le plan mobilise 16 millions d'euros, dont 10 millions de fonds privés et 6 millions de soutiens publics, et prévoit 64 suppressions de postes. La société coopérative qui exploitait l'usine depuis 2024 avait fait faillite en juin 2026. Le prêt de l'État représente le quart de l'enveloppe totale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sortir du gaz d'ici 2029",
+        "text": "Duralex avait mis son four à gaz en veille en novembre 2022, face à la flambée des prix de l'énergie, avant de reprendre la production en avril 2023 grâce à un premier prêt de l'État de 15 millions d'euros. Le nouveau projet prévoit un four de fusion entièrement électrique, estimé entre 8 et 10 millions d'euros, à l'horizon 2029. Selon L'EnerGeek, il nécessitera une puissance continue de 5 à 15 mégawatts et un raccordement dédié en haute tension."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un pari sur le coût de l'énergie",
+        "text": "L'énergie représente environ 20 % du chiffre d'affaires de Duralex ; le plan vise 10 à 12 %. Selon les estimations publiées par L'EnerGeek, un four électrique alimenté par le réseau français émettrait environ 0,04 tonne de CO2 par tonne de verre, contre 0,4 tonne pour un four à gaz. Ces gains dépendent toutefois du prix de l'électricité payé par l'usine et du calendrier du raccordement, qui ne sont pas encore publics."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Journal officiel, reproduit par Kohen Avocats — Arrêté du 11 décembre 2026 relatif au versement d'un prêt du FDES à la SAS Duralex",
+        "url": "https://kohenavocats.com/journal-officiel/textes/arrete-du-11-decembre-2026-relatif-au-versement-d-un-pret-du-fonds-de-developpement-economique-et-social-a-la-2/"
+      },
+      {
+        "label": "L'EnerGeek — Duralex : un prêt de 4 millions d'euros avant le four électrique de 2029",
+        "url": "https://lenergeek.com/2026/12/14/duralex-pret-etat-four-electrique-gaz-2029"
+      },
+      {
+        "label": "L'EnerGeek — Duralex et le passage au four électrique (15 octobre 2026)",
+        "url": "https://lenergeek.com/2026/10/15/duralex-four-electrique-decarbonation/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-13",
+    "dataCards": [
+      {
+        "id": "plan-reprise-duralex",
+        "kind": "comparaison",
+        "headline": "Le plan de reprise de Duralex : 10 millions d'euros privés, 6 millions publics",
+        "source": {
+          "label": "L'EnerGeek",
+          "url": "https://lenergeek.com/2026/10/15/duralex-four-electrique-decarbonation/"
+        },
+        "asOf": "2026-10-15",
+        "imageQuery": "glass tumblers stack",
+        "items": [
+          {
+            "value": 10,
+            "unit": "millions d'euros",
+            "label": "Fonds privés",
+            "scope": "Plan de reprise de Duralex",
+            "period": "Octobre 2026"
+          },
+          {
+            "value": 6,
+            "unit": "millions d'euros",
+            "label": "Soutiens publics",
+            "scope": "Plan de reprise de Duralex",
+            "period": "Octobre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "co2-four-verre",
+        "kind": "comparaison",
+        "headline": "Un four électrique émettrait environ dix fois moins de CO2 par tonne de verre qu'un four à gaz",
+        "source": {
+          "label": "L'EnerGeek",
+          "url": "https://lenergeek.com/2026/10/15/duralex-four-electrique-decarbonation/"
+        },
+        "asOf": "2026-10-15",
+        "note": "Estimations publiées par L'EnerGeek, pour un réseau à environ 50 g de CO2 par kWh.",
+        "imageQuery": "molten glass furnace",
+        "items": [
+          {
+            "value": 0.4,
+            "unit": "tonne de CO2",
+            "label": "Four à gaz",
+            "scope": "Production de verre, estimation",
+            "period": "2026",
+            "denominator": "par tonne de verre",
+            "decimals": 1
+          },
+          {
+            "value": 0.04,
+            "unit": "tonne de CO2",
+            "label": "Four électrique sur le réseau français",
+            "scope": "Production de verre, estimation",
+            "period": "2026",
+            "denominator": "par tonne de verre",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel organisme public prête 4 millions d'euros à Duralex en décembre 2026 ?",
+        "answer": "Le Fonds de développement économique et social (FDES), un prêt de l'État versé par l'intermédiaire de Bpifrance Assurance Export."
+      }
+    ]
+  },
+  {
+    "slug": "afrique-du-sud-l-offre-de-minerais-aux-etats-unis-n-avait-pas-l-aval-de-pretoria",
+    "title": "Afrique du Sud : l'offre de minerais aux États-Unis n'avait pas l'aval de Pretoria",
+    "summary": "Le 11 décembre 2026, le ministre sud-africain des Relations internationales, Ronald Lamola, a déclaré que l'ambassadeur à Washington, Roelf Meyer, n'avait aucun mandat formel pour proposer aux États-Unis un droit de premier achat sur le chrome, le manganèse, le vanadium et les platinoïdes, assorti d'achats de gaz naturel liquéfié américain. L'offre visait à retarder la sortie du pays de l'accord commercial AGOA, prévue le 1er janvier 2027. Faits révélés par le Financial Times et rapportés par Business Day et Nairametrics.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le Financial Times, l'ambassadeur Roelf Meyer a proposé aux États-Unis un droit de premier achat sur les exportations sud-africaines de chrome, de manganèse, de vanadium et de platinoïdes.",
+      "La lettre prévoyait aussi l'achat de jusqu'à 3 millions de tonnes de gaz naturel liquéfié américain par an pendant 20 ans, soit environ 31 milliards de dollars, et un report de six mois de l'exclusion de l'AGOA.",
+      "Le ministre Ronald Lamola affirme que l'ambassadeur n'avait pas de mandat formel ; il n'écarte pas un accord sur les minerais, à condition qu'il respecte la transformation locale des minerais."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une lettre révélée par le Financial Times",
+        "text": "Selon le Financial Times, qui a consulté le document, l'ambassadeur d'Afrique du Sud aux États-Unis, Roelf Meyer, a adressé à Washington une proposition destinée à apaiser les relations entre les deux pays. Elle offrait aux États-Unis un droit de premier achat sur les exportations sud-africaines de chrome, de manganèse, de vanadium et de métaux du groupe du platine. Elle prévoyait aussi l'achat de jusqu'à 3 millions de tonnes de gaz naturel liquéfié américain par an pendant 20 ans, pour environ 31 milliards de dollars, ainsi que des concessions sur les importations de volaille et de porc, selon Nairametrics."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pretoria désavoue la méthode",
+        "text": "Le 11 décembre 2026, lors d'un point presse, le ministre des Relations internationales, Ronald Lamola, a déclaré que l'initiative de l'ambassadeur n'avait pas de mandat formel de négociation, rapporte Business Day. Selon lui, toute discussion lancée par l'ambassade doit passer par son ministère avant un engagement, et Roelf Meyer s'est engagé à obtenir une approbation officielle. Le ministre a renouvelé sa confiance à l'ambassadeur et n'a pas exclu un accord sur les minerais, à condition qu'il respecte la politique du gouvernement, notamment la transformation des minerais en Afrique du Sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'enjeu commercial de l'AGOA",
+        "text": "Washington a annoncé en novembre 2026 l'exclusion de l'Afrique du Sud de l'AGOA, la loi américaine qui accorde un accès sans droits de douane à des produits africains, à compter du 1er janvier 2027. La lettre demandait un report de six mois. Selon Business Day, les exportations sud-africaines au titre de l'AGOA ont atteint environ 1,7 milliard de dollars en 2025, soit environ 10 % des ventes aux États-Unis. Le pays a fourni 49 % des importations américaines de platine et 37 % de celles de palladium sur la période 2021-2024, selon l'Institut d'études géologiques des États-Unis, cité par le journal."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des minerais au cœur de la négociation",
+        "text": "L'Afrique du Sud est le premier producteur mondial de platine, de minerai de chrome et de minerai de manganèse, selon le site spécialisé Mining SEE. Proposer un accès prioritaire à ces métaux revient à utiliser des ressources jugées critiques par les États-Unis comme monnaie d'échange commerciale. Business Day note toutefois que les platinoïdes bruts entrent déjà aux États-Unis sans droit de douane ordinaire, indépendamment de l'AGOA."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Business Day — Roelf Meyer's minerals proposal to the US awaits Pretoria's approval",
+        "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/"
+      },
+      {
+        "label": "Nairametrics — South Africa says $31 billion US LNG offer lacked president's approval",
+        "url": "https://nairametrics.com/2026/12/11/south-africa-says-31-billion-us-lng-offer-lacked-presidents-approval/"
+      },
+      {
+        "label": "Mining SEE — South Africa letter offers US first call on chrome, manganese and platinum metals",
+        "url": "https://www.miningsee.eu/south-africa-letter-offers-us-first-call-on-chrome-manganese-and-platinum-metals/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-11",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'AGOA ?",
+        "answer": "Une loi américaine qui accorde un accès sans droits de douane à des produits africains ; l'Afrique du Sud doit en être exclue à partir du 1er janvier 2027."
+      },
+      {
+        "question": "Quels minerais l'ambassadeur sud-africain proposait-il d'offrir en priorité aux États-Unis ?",
+        "answer": "Le chrome, le manganèse, le vanadium et les métaux du groupe du platine, via un droit de premier achat sur leurs exportations."
+      }
+    ]
+  },
+  {
+    "slug": "fusion-nucleaire-le-tokamak-west-du-cea-maintient-un-plasma-pendant-39-minutes",
+    "title": "Fusion nucléaire : le tokamak WEST du CEA maintient un plasma pendant 39 minutes",
+    "summary": "Le 10 décembre 2026, le tokamak WEST du CEA, à Cadarache, a maintenu un plasma pendant 2 322 secondes, soit environ 39 minutes, a annoncé le CEA le 14 décembre. Ce nouveau record de durée améliore de 75 % celui que la même machine avait établi en février 2025, à 1 337 secondes. Faits tirés de dépêches publiées sur Boursorama, dont une de l'AFP, d'après le communiqué du CEA ; un record de durée ne signifie pas que la machine produit de l'énergie.",
+    "topic": "energie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le tokamak WEST, exploité par le CEA à Cadarache, dans les Bouches-du-Rhône, a maintenu un plasma pendant 2 322 secondes, soit environ 39 minutes, le 10 décembre 2026.",
+      "Le précédent record de la machine, établi le 12 février 2025, était de 1 337 secondes ; le nouveau résultat l'améliore de 75 %, selon le CEA.",
+      "La fusion suppose de créer et de confiner un plasma à au moins 100 millions de degrés ; le réacteur international ITER, également à Cadarache, n'attend pas son premier plasma avant 2033 au plus tôt."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un record annoncé le 14 décembre",
+        "text": "Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) a annoncé le lundi 14 décembre 2026 que son tokamak WEST, installé à Cadarache, dans les Bouches-du-Rhône, avait maintenu un plasma pendant 2 322 secondes, soit environ 39 minutes, le 10 décembre. Selon le CEA, cité par l'AFP, ce résultat améliore de 75 % le précédent record de la machine. L'administratrice générale du CEA, Anne-Isabelle Étienvre, y voit la preuve de « l'excellence des équipes du CEA »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un précédent record en février 2025",
+        "text": "Le 12 février 2025, WEST avait déjà tenu un plasma pendant 1 337 secondes, soit environ 22 minutes, selon le CEA. Ce résultat dépassait alors de 25 % le record établi quelques semaines plus tôt par le tokamak chinois EAST. Un tokamak est une chambre en forme d'anneau où de puissants aimants confinent un gaz porté à très haute température, le plasma, dans lequel des noyaux légers peuvent fusionner."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que mesure ce record",
+        "text": "Tenir un plasma longtemps est l'une des conditions d'un futur réacteur à fusion, qui devrait fonctionner en continu. Ce record porte sur la durée : les dépêches consultées ne donnent ni la température atteinte par le plasma de WEST, ni sa densité, et WEST n'est pas conçu pour produire plus d'énergie qu'il n'en consomme. La fusion exige de créer et de confiner un plasma à au moins 100 millions de degrés."
+      },
+      {
+        "kind": "fait",
+        "heading": "ITER, le grand projet voisin, en retard",
+        "text": "Le réacteur international ITER, construit lui aussi à Cadarache, n'attend pas son premier plasma avant 2033 au plus tôt, selon l'un des articles. Le ministre de la Recherche, Philippe Baptiste, a présenté le 16 novembre une stratégie nationale sur la fusion."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boursorama, avec l'AFP — Fusion nucléaire : un nouveau record de durée de plasma établi en France",
+        "url": "https://boursorama.com/actualite-economique/actualites/fusion-nucleaire-un-nouveau-record-de-duree-de-plasma-etabli-en-france-02c590877b9c3d3751fda54538d44340"
+      },
+      {
+        "label": "Boursorama avec Media Services — Un « jalon » inédit vers la fusion nucléaire",
+        "url": "https://boursorama.com/actualite-economique/actualites/un-jalon-inedit-vers-la-fusion-nucleaire-le-soleil-artificiel-du-projet-iter-signe-un-nouveau-record-21cca7cc567144f948b0384e4dc6d8c1"
+      },
+      {
+        "label": "CEA — Nuclear fusion: WEST beats the world record for plasma duration (février 2025)",
+        "url": "https://cea.fr/english/Pages/News/nuclear-fusion-west-beats-the-world-record-for-plasma-duration.aspx"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un tokamak ?",
+        "answer": "Une chambre en forme d'anneau où de puissants aimants confinent un gaz porté à très haute température, le plasma, dans lequel des noyaux légers peuvent fusionner."
+      },
+      {
+        "question": "Combien de temps le tokamak WEST a-t-il maintenu un plasma le 10 décembre 2026 ?",
+        "answer": "2 322 secondes, soit environ 39 minutes, un record de durée annoncé par le CEA le 14 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "bidons-d-huile-moteur-leur-recyclage-entre-dans-la-filiere-des-huiles-au-1er",
+    "title": "Bidons d'huile moteur : leur recyclage entre dans la filière des huiles au 1er janvier",
+    "summary": "À partir du 1er janvier 2027, les contenants d'huiles lubrifiantes, comme les bidons d'huile moteur, relèvent de la filière de responsabilité élargie du producteur des huiles, en application d'un arrêté du 13 juillet 2026. L'éco-organisme Cyclevia a déposé le 23 novembre 2026 sa demande d'agrément pour ces emballages ; le dossier est en cours d'examen, a rapporté le Journal de l'Automobile le 9 décembre.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'arrêté du 13 juillet 2026, publié au Journal officiel du 24 juillet, ajoute les contenants d'huiles au champ de la filière des huiles ; ses dispositions principales s'appliquent au 1er janvier 2027.",
+      "L'éco-organisme doit financer la collecte séparée des contenants en déchèterie et les reprendre sans frais auprès des collectivités ; une prime à l'incorporation de plastique recyclé s'applique dès le 1er janvier 2027.",
+      "Cyclevia a déposé sa demande de complément d'agrément le 23 novembre 2026 ; aucun objectif chiffré n'est encore fixé et des études doivent être menées d'ici fin 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que change l'arrêté",
+        "text": "Un arrêté du 13 juillet 2026, publié au Journal officiel n° 171 du 24 juillet 2026, étend le cahier des charges des éco-organismes de la filière des huiles minérales ou synthétiques, lubrifiantes ou industrielles, à la prévention et à la gestion des contenants d'huiles usagés. Il s'appuie sur le décret n° 2025-1081 du 17 novembre 2025. L'éco-organisme doit financer la collecte séparée de ces contenants en déchèterie, reprendre sans frais ceux que les collectivités collectent séparément et former leurs agents. Une prime à l'incorporation de plastique recyclé s'applique à partir du 1er janvier 2027, date d'entrée en vigueur de ses dispositions principales."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cyclevia attend son agrément",
+        "text": "Selon le Journal de l'Automobile du 9 décembre 2026, Cyclevia, éco-organisme de la filière des huiles et lubrifiants, a déposé sa demande de complément d'agrément le 23 novembre 2026 ; le dossier est en cours d'examen par les pouvoirs publics. Le dispositif doit entrer en vigueur le 1er janvier 2027, avec effet rétroactif si la décision arrive plus tard. L'agrément serait valable un an et les premières déclarations des metteurs sur le marché sont visées pour avril 2027. Le montant de l'écocontribution n'était pas encore annoncé à cette date."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des objectifs encore à fixer",
+        "text": "Aucun objectif chiffré n'est fixé à ce stade : selon le Journal de l'Automobile, des études et expérimentations doivent être menées d'ici fin 2027. L'arrêté prévoit plusieurs études et plans en 2027, et un objectif de recyclage des contenants d'huiles à l'horizon du 31 décembre 2030. Dans les outre-mer, les soutiens financiers sont multipliés par 2,25 tant que la collecte par habitant n'atteint pas la moyenne métropolitaine. Le succès dépendra de la façon dont garagistes, particuliers et déchèteries trieront ces bidons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aida (Ineris), arrêté du 13 juillet 2026 relatif aux contenants d'huiles relevant de la filière à responsabilité élargie du producteur",
+        "url": "https://aida.ineris.fr/reglementation/arrete-130726-relatif-contenants-dhuiles-relevant-filiere-a-responsabilite-elargie"
+      },
+      {
+        "label": "Le Journal de l'Automobile, « Cyclevia veut structurer la filière circulaire des huiles automobiles », 9 décembre 2026",
+        "url": "https://journalauto.com/services/cyclevia-veut-structurer-la-filiere-circulaire-des-huiles-automobiles/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "À partir de quand les contenants d'huiles lubrifiantes relèvent-ils de la filière REP des huiles ?",
+        "answer": "À partir du 1er janvier 2027, en application d'un arrêté du 13 juillet 2026 publié au Journal officiel du 24 juillet 2026."
+      }
+    ]
+  },
+  {
+    "slug": "quantique-psiquantum-prolonge-de-trois-ans-son-pacte-de-puces-avec",
+    "title": "Quantique : PsiQuantum prolonge de trois ans son pacte de puces avec GlobalFoundries",
+    "summary": "Le 9 décembre 2026, la start-up américaine PsiQuantum et le fondeur GlobalFoundries ont annoncé l'extension pour trois ans de leur partenariat dans la photonique sur silicium, entamé en 2019. PsiQuantum prévoit d'investir environ 360 millions de dollars dans ce programme d'ici fin 2029, dont la fabrication de ses puces dans l'usine de GlobalFoundries à Malta, dans l'État de New York.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le partenariat, lancé en 2019, est prolongé et élargi pour trois ans ; PsiQuantum prévoit un investissement total d'environ 360 millions de dollars dans le programme d'ici fin 2029.",
+      "Les plaquettes de 300 mm sont fabriquées depuis 2022 à Malta, dans l'État de New York ; des milliers de plaquettes, soit des centaines de milliers de puces, ont déjà été produites, et l'accord en prévoit des millions de plus.",
+      "PsiQuantum, qui conçoit des puces photoniques quantiques, vise un premier ordinateur quantique à l'échelle industrielle dans le Queensland, en Australie ; aucune date de mise en service n'est donnée dans les annonces."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un partenariat prolongé jusqu'en 2029",
+        "text": "Le 9 décembre 2026, PsiQuantum, fondée en 2016 et installée à Palo Alto, en Californie, et le fondeur GlobalFoundries ont annoncé une extension et un élargissement de trois ans de leur collaboration dans la photonique sur silicium, entamée en 2019. PsiQuantum prévoit d'investir au total environ 360 millions de dollars dans ce programme d'ici fin 2029, y compris le développement et la fabrication sur le site de GlobalFoundries dans l'État de New York. Le montant exact du contrat n'a pas été rendu public."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des puces fabriquées en grande série",
+        "text": "La production des plaquettes de 300 mm est centralisée depuis 2022 dans l'usine de GlobalFoundries à Malta, dans l'État de New York. Selon le site spécialisé The Quantum Insider, des milliers de plaquettes photoniques quantiques ont déjà été fabriquées, soit des centaines de milliers de puces ; l'accord élargi prévoit des milliers de plaquettes et des millions de puces supplémentaires. Les systèmes de test intermédiaires doivent être installés à Milpitas, en Californie, et dans le parc Illinois Quantum and Microelectronics Park, à Chicago."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le pari de la lumière",
+        "text": "PsiQuantum mise sur des puces photoniques quantiques, fabriquées avec les procédés et les usines de l'industrie des semi-conducteurs plutôt que dans des laboratoires dédiés. Pour Nicholas Sergeant, vice-président de GlobalFoundries chargé des technologies quantiques, passer à l'échelle exige une grande précision et une production constante. La société vise un premier ordinateur quantique à l'échelle industrielle dans le Queensland, en Australie, mais aucun calendrier de mise en service n'est donné dans les annonces consultées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Quantum Insider, « PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership », 9 décembre 2026",
+        "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/"
+      },
+      {
+        "label": "Silicon Saxony, « GlobalFoundries expands partnership with PsiQuantum… », 9 décembre 2026",
+        "url": "https://silicon-saxony.de/en/globalfoundries-expands-partnership-with-psiquantum-as-part-of-the-silicon-photonics-program-to-advance-quantum-computing-on-an-industrial-scale/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Dans quelle usine sont fabriquées les puces photoniques de PsiQuantum ?",
+        "answer": "Dans l'usine de GlobalFoundries à Malta, dans l'État de New York, qui produit leurs plaquettes de 300 mm depuis 2022."
+      }
+    ]
+  },
+  {
+    "slug": "kenya-la-banque-centrale-garde-son-taux-a-8-75-malgre-une-inflation-a-7-6",
+    "title": "Kenya : la banque centrale garde son taux à 8,75 % malgré une inflation à 7,6 %",
+    "summary": "Le 9 décembre 2026, le comité de politique monétaire de la Banque centrale du Kenya a maintenu son taux directeur à 8,75 %. L'inflation a atteint 7,6 % en novembre, juste au-dessus du plafond de la fourchette cible, mais le comité la juge largement temporaire et liée à l'offre. Prochaine réunion en février 2027.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux directeur de la Banque centrale du Kenya reste à 8,75 % : le comité estime que la hausse de l'inflation tient surtout aux prix du lait, des produits à base de maïs et des vols internationaux.",
+      "L'inflation globale est passée de 7,3 % en octobre à 7,6 % en novembre 2026 ; l'inflation sous-jacente, hors éléments volatils, est de 4,6 %.",
+      "La croissance a atteint 5,1 % en moyenne au premier semestre 2026 ; la banque centrale prévoit 5,0 % pour 2026 et 5,3 % pour 2027, et ses réserves de change couvrent 5,34 mois d'importations."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un statu quo malgré une inflation en hausse",
+        "text": "Réuni le 9 décembre 2026, le comité de politique monétaire de la Banque centrale du Kenya a laissé son taux directeur, le Central Bank Rate, à 8,75 %. Selon son communiqué, l'inflation globale a atteint 7,6 % en novembre 2026, contre 7,3 % en octobre, légèrement au-dessus de la borne haute de la fourchette cible, que le site kényan Kenyans.co.ke situe à 7,5 %. L'inflation sous-jacente est passée de 4,3 % à 4,6 %, tandis que l'inflation des produits non sous-jacents, comme l'alimentation et l'énergie, atteint 15,5 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Croissance, crédit et réserves",
+        "text": "La banque centrale indique une croissance moyenne de 5,1 % au premier semestre 2026 et prévoit 5,0 % pour l'ensemble de l'année puis 5,3 % en 2027, contre 4,6 % en 2025. Le crédit au secteur privé a progressé de 10,6 % sur un an en novembre, après 9,5 % en octobre. Les réserves de change s'élèvent à 13 617 millions de dollars, soit 5,34 mois d'importations. Le comité se réunira de nouveau en février 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le pari d'une hausse passagère",
+        "text": "Le comité juge la hausse récente des prix largement temporaire et liée à l'offre : produits laitiers, produits à base de maïs et coût des vols internationaux. Il s'attend à un retour de l'inflation dans la fourchette cible à court terme et estime que les anticipations restent ancrées. Il dit toutefois surveiller les prix mondiaux du pétrole et d'éventuels effets de second tour, c'est-à-dire une diffusion de la hausse aux salaires et aux autres prix. Si ce scénario ne se confirmait pas, le taux pourrait être revu lors des prochaines réunions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale du Kenya, communiqué du comité de politique monétaire, réunion du 9 décembre 2026",
+        "url": "https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf"
+      },
+      {
+        "label": "Kenyans.co.ke, « CBK Retains Central Bank Rate at 8.75% as Inflation Rises to 7.6% », 9 décembre 2026",
+        "url": "https://kenyans.co.ke/news/130148-cbk-retains-central-bank-rate-875-inflation-rises-76"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "flashcards": [
+      {
+        "question": "Quel est le taux directeur de la Banque centrale du Kenya après la réunion du 9 décembre 2026 ?",
+        "answer": "8,75 % : le comité de politique monétaire l'a maintenu malgré une inflation de 7,6 % en novembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "alimentation-contaminants-et-colorants-associes-a-plus-d-hypertension-selon-l",
+    "title": "Alimentation : contaminants et colorants associés à plus d'hypertension, selon l'Inserm",
+    "summary": "Deux études de la cohorte française NutriNet-Santé, présentées par l'Inserm le 8 décembre 2026, associent une exposition élevée à certains contaminants alimentaires et à des colorants à un risque plus élevé d'hypertension, de diabète de type 2 ou de maladies cardiovasculaires. Il s'agit d'associations statistiques, observées chez plus de 100 000 volontaires suivis environ huit ans, pas d'une preuve de causalité.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Chez 108 758 participants, les plus exposés à l'acrylamide et aux retardateurs de flamme bromés présentent un risque d'hypertension supérieur de 12 % ; les plus exposés aux HBCD, 20 % de risque de diabète de type 2 en plus.",
+      "Chez 112 395 participants, les plus gros consommateurs de colorants alimentaires présentent un risque d'hypertension supérieur de 39 % et de maladies cardiovasculaires supérieur de 18 % par rapport aux moins exposés.",
+      "Les chercheurs soulignent les limites : associations sans preuve de causalité, estimations d'exposition incertaines et volontaires surtout féminins, plus attentifs à leur alimentation que la moyenne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux études sur la même cohorte",
+        "text": "Le 8 décembre 2026, l'Inserm a présenté deux études menées par l'équipe Cress-Eren, qui associe l'Inserm, INRAE, le Cnam, l'Université Sorbonne Paris Nord et l'Université Paris Cité. Elles reposent sur la cohorte NutriNet-Santé, lancée en 2009 et qui compte plus de 184 000 volontaires, avec des données recueillies entre 2009 et 2024. La première, parue dans PLOS Medicine, porte sur 51 contaminants : l'acrylamide, 20 hydrocarbures aromatiques polycycliques, 16 PFAS et 14 retardateurs de flamme bromés. La seconde, parue dans The Lancet Regional Health – Europe, porte sur 34 colorants alimentaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres",
+        "text": "Parmi 108 758 participants suivis environ huit ans, les plus exposés à l'acrylamide et à l'ensemble des retardateurs de flamme bromés ont un risque d'hypertension supérieur de 12 % à celui des moins exposés. Pour les HBCD, une famille de retardateurs de flamme, le risque de diabète de type 2 est supérieur de 20 % et celui de maladies cardiovasculaires de 17 %. Parmi 112 395 participants, les plus gros consommateurs de colorants ont un risque d'hypertension supérieur de 39 %, de maladies cardiovasculaires de 18 % et de maladies coronariennes de 19 %. Selon l'Inserm, huit colorants sont associés à l'hypertension, dont le caramel E150a, le bêta-carotène E160a et la curcumine E100. Le site médical Vidal précise que ces résultats tiennent compte de l'âge, de la corpulence, du tabagisme, de l'activité physique et de la qualité de l'alimentation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des signaux, pas encore des preuves",
+        "text": "Les auteurs rappellent qu'une étude observationnelle établit des associations, pas une relation de cause à effet. Les expositions sont estimées à partir de ce que les participants déclarent manger, ce qui laisse une part d'incertitude, et la cohorte compte surtout des femmes plus attentives à leur alimentation que la population générale. Les études ne distinguent pas non plus l'origine des contaminants, emballages, cuisson ou ustensiles, et les résultats sur les colorants ajoutés ne s'appliquent pas directement aux aliments qui contiennent naturellement les mêmes molécules."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Inserm, communiqué « Food contaminants and colourant additives: new links to type 2 diabetes, high blood pressure and cardiovascular disease », 8 décembre 2026",
+        "url": "https://presse.inserm.fr/en/food-contaminants-and-colourant-additives-new-links-to-type-2-diabetes-high-blood-pressure-and-cardiovascular-disease/73843/"
+      },
+      {
+        "label": "Vidal, « Contaminants et colorants alimentaires : les liens se renforcent avec le diabète de type 2, l'HTA et les maladies cardiovasculaires », 8 décembre 2026",
+        "url": "https://www.vidal.fr/actualites/38695-contaminants-et-colorants-alimentaires-les-liens-se-renforcent-avec-le-diabete-de-type-2-l-hta-et-les-maladies-cardiovasculaires.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-08",
+    "flashcards": [
+      {
+        "question": "Une étude observationnelle comme NutriNet-Santé prouve-t-elle qu'un colorant cause l'hypertension ?",
+        "answer": "Non : elle établit une association statistique entre exposition et maladie, pas une relation de cause à effet."
+      }
+    ]
+  },
+  {
     "slug": "ue-chine-a-miami-bruxelles-reclame-a-xi-des-resultats-tangibles-sur-le-commerce",
     "title": "UE-Chine : à Miami, Bruxelles réclame à Xi des résultats « tangibles » sur le commerce",
     "summary": "Le 13 décembre 2026, en marge du sommet du G20 à Miami, Ursula von der Leyen et António Costa ont rencontré le président chinois Xi Jinping. Selon le compte rendu conjoint publié par la Commission européenne, les deux dirigeants européens ont demandé que les progrès des consultations commerciales se traduisent en résultats sur l'accès au marché et les chaînes d'approvisionnement. Selon l'agence Xinhua, citée par le South China Morning Post, Xi a promis un « équilibre dynamique » des échanges. Aucun accord chiffré n'a été annoncé.",

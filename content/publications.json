@@ -1,5 +1,936 @@
 [
   {
+    "slug": "cesariennes-chypre-en-tete-de-l-ue-avec-628-9-naissances-sur-1-000",
+    "title": "Césariennes : Chypre en tête de l'UE, avec 628,9 naissances sur 1 000",
+    "summary": "Selon des données d'Eurostat publiées le 9 décembre 2026, environ 1,07 million de césariennes ont été pratiquées dans l'UE en 2024, soit 301,6 pour 1 000 naissances vivantes. Chypre arrive en tête avec 628,9, devant la Roumanie et la Grèce ; les Pays-Bas ferment la marche avec 159,6. Le taux a augmenté dans 21 pays depuis 2014. Chiffres d'Eurostat, repris par The Brussels Times et le Cyprus Mail ; des ruptures de séries existent pour plusieurs pays.",
+    "topic": "economie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2024, l'UE a compté environ 1,07 million de césariennes, soit 301,6 pour 1 000 naissances vivantes, selon Eurostat.",
+      "Chypre (628,9), la Roumanie (571,5) et la Grèce (513,8) ont les taux les plus élevés ; les Pays-Bas (159,6), la Suède (190,2) et la Finlande (201,1) les plus bas.",
+      "Depuis 2014, le taux a progressé dans 21 pays ayant des données comparables, surtout en Roumanie (+166,9), et reculé dans cinq, dont l'Italie (-49,7)."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accouchement sur trois environ",
+        "text": "L'office statistique européen Eurostat a publié le 9 décembre 2026 ses données sur les césariennes en 2024. Environ 1,07 million de ces interventions ont été réalisées dans l'UE, ce qui représente 301,6 césariennes pour 1 000 naissances vivantes. L'indicateur rapporte le nombre d'interventions au nombre d'enfants nés vivants la même année dans le pays."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du simple au quadruple selon les pays",
+        "text": "Chypre affiche le taux le plus élevé, avec 628,9 césariennes pour 1 000 naissances vivantes, devant la Roumanie (571,5) et la Grèce (513,8). À l'autre extrémité, les Pays-Bas comptent 159,6 césariennes pour 1 000 naissances, la Suède 190,2 et la Finlande 201,1. Dans la base de données d'Eurostat, la France se situe à 216,09 en 2024 et l'Allemagne à 322,07."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une hausse dans la plupart des pays depuis 2014",
+        "text": "Parmi les pays disposant de données pour 2014 et 2024, le taux a augmenté dans 21 pays. Les plus fortes hausses concernent la Roumanie (+166,9 pour 1 000 naissances), l'Irlande (+105,2) et la Croatie (+89,0). Il a baissé dans cinq pays : l'Italie (-49,7), le Luxembourg (-19,2), le Danemark (-11,0), l'Espagne (-6,1) et les Pays-Bas (-4,2). Eurostat signale des ruptures de séries pour l'Irlande, les Pays-Bas, l'Espagne et le Danemark, ce qui invite à la prudence sur ces évolutions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À Chypre, un objectif public",
+        "text": "Selon le Cyprus Mail, le ministère chypriote de la Santé s'est fixé pour objectif de ramener sous 60 % en 2026 le taux de césariennes chez les femmes qui accouchent pour la première fois. Les écarts entre pays tiennent à des pratiques médicales, à l'organisation des maternités et à la part des cliniques privées, mais les données d'Eurostat ne permettent pas, à elles seules, de départager ces facteurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Highest caesarean section rates in Cyprus and Romania (9 décembre 2026)",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261209-3"
+      },
+      {
+        "label": "Eurostat — Base de données hlth_co_ces, césariennes",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_co_ces/default/table"
+      },
+      {
+        "label": "The Brussels Times — Caesarean section rates soar across EU",
+        "url": "https://www.brusselstimes.com/2442731/caesarean-section-rates-soar-across-eu-with-cyprus-leading-the-surge"
+      },
+      {
+        "label": "Cyprus Mail — Cyprus records highest number of C-sections in EU",
+        "url": "https://cyprus-mail.com/2026/12/10/cyprus-records-highest-number-of-c-sections-in-eu"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-09",
+    "dataCards": [
+      {
+        "id": "extremes-cesariennes-ue",
+        "kind": "comparaison",
+        "headline": "Plus de 600 césariennes pour 1 000 naissances à Chypre, moins de 160 aux Pays-Bas",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261209-3"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "hospital maternity ward",
+        "items": [
+          {
+            "value": 628.9,
+            "unit": "césariennes",
+            "label": "Chypre",
+            "scope": "Chypre",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 1
+          },
+          {
+            "value": 571.5,
+            "unit": "césariennes",
+            "label": "Roumanie",
+            "scope": "Roumanie",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 1
+          },
+          {
+            "value": 301.6,
+            "unit": "césariennes",
+            "label": "Moyenne de l'UE",
+            "scope": "Union européenne",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 1
+          },
+          {
+            "value": 159.6,
+            "unit": "césariennes",
+            "label": "Pays-Bas",
+            "scope": "Pays-Bas",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "france-allemagne-cesariennes",
+        "kind": "comparaison",
+        "headline": "La France sous la moyenne de l'UE, l'Allemagne au-dessus",
+        "source": {
+          "label": "Eurostat, base hlth_co_ces",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_co_ces/default/table"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "surgical instruments tray",
+        "items": [
+          {
+            "value": 216.09,
+            "unit": "césariennes",
+            "label": "France",
+            "scope": "France",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 2
+          },
+          {
+            "value": 322.07,
+            "unit": "césariennes",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2024",
+            "denominator": "pour 1 000 naissances vivantes",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de césariennes pour 1 000 naissances vivantes l'UE comptait-elle en 2024 ?",
+        "answer": "Selon Eurostat, l'UE comptait 301,6 césariennes pour 1 000 naissances vivantes en 2024, soit environ 1,07 million d'interventions."
+      },
+      {
+        "question": "Quel pays de l'UE avait le taux de césariennes le plus élevé en 2024 ?",
+        "answer": "Chypre, avec 628,9 césariennes pour 1 000 naissances vivantes, devant la Roumanie et la Grèce."
+      }
+    ]
+  },
+  {
+    "slug": "fukushima-11-mars-2011-la-vague-de-15-metres-qui-a-prive-trois-reacteurs-de",
+    "title": "Fukushima, 11 mars 2011 : la vague de 15 mètres qui a privé trois réacteurs de courant",
+    "summary": "Le 11 mars 2011, un séisme de magnitude 9,0 puis un tsunami frappent la centrale japonaise de Fukushima Daiichi. Privés d'alimentation électrique, trois réacteurs voient leur cœur fondre en trois jours. Classé au niveau 7, le plus élevé de l'échelle internationale, l'accident pèse encore sur le débat nucléaire, du démantèlement du site aux règles de sûreté.",
+    "topic": "energie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 11 mars 2011 à 14 h 46, heure locale, un séisme de magnitude 9,0 se produit à 130 km au large de Sendai ; la vague atteint environ 15 mètres à Fukushima Daiichi, selon la World Nuclear Association.",
+      "Le tsunami met hors service 12 des 13 groupes électrogènes de secours du site ; les cœurs des réacteurs 1, 2 et 3 fondent en grande partie dans les trois premiers jours.",
+      "L'AIEA classe l'accident au niveau 7, « accident majeur », de l'échelle INES ; plus de 100 000 personnes sont évacuées et le démantèlement complet est attendu dans 30 à 40 ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un séisme, puis une vague plus haute que prévu",
+        "text": "Le 11 mars 2011, le Japon est secoué par le grand séisme de l'Est du Japon, de magnitude 9,0, selon l'Agence internationale de l'énergie atomique (AIEA). D'après la World Nuclear Association, l'épicentre se situe à 130 km au large de la ville de Sendai et la secousse survient à 14 h 46, heure locale. Onze réacteurs en fonctionnement dans quatre centrales s'arrêtent automatiquement. À Fukushima Daiichi, les unités 1 à 3 tournaient, les unités 4 à 6 étaient à l'arrêt. Le tsunami qui suit atteint environ 15 mètres sur le site, alors que la hauteur de référence retenue à la conception était de 3,1 mètres, relevée à 5,7 mètres en 2002 puis à 6,1 mètres en 2009. En 2008, l'exploitant Tepco avait pourtant calculé qu'une vague de 15,7 mètres était possible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois cœurs fondus en trois jours",
+        "text": "À 15 h 42, l'eau met hors service 12 des 13 groupes électrogènes de secours de la centrale, qui perd son alimentation électrique et donc le refroidissement des réacteurs. Selon la World Nuclear Association, les trois cœurs en fonctionnement fondent en grande partie dans les trois premiers jours. Des explosions d'hydrogène se produisent dans les bâtiments du réacteur 1 le 12 mars, du réacteur 3 le 14 mars et du réacteur 4 le 15 mars. L'AIEA classe l'accident au niveau 7, « accident majeur », de l'échelle internationale des événements nucléaires (INES)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Évacuations, bilan et démantèlement",
+        "text": "Plus de 100 000 personnes sont évacuées autour de la centrale, selon la World Nuclear Association, qui note qu'environ 27 000 restaient déplacées en novembre 2025. L'organisation indique qu'aucun décès ni aucun cas de mal des rayons n'a été attribué à l'accident nucléaire lui-même, alors que le séisme et le tsunami ont tué environ 19 500 personnes ; elle recense aussi 2 313 décès liés à l'évacuation chez les habitants de Fukushima en septembre 2020. Le rejet en mer de l'eau traitée a commencé le 24 août 2023, sous examen de l'AIEA. Le démantèlement complet est attendu dans 30 à 40 ans ; environ 880 tonnes de débris de combustible restent à retirer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Au moment où plusieurs pays européens relancent ou prolongent des réacteurs, Fukushima reste l'exemple d'un risque sous-estimé : la menace d'une grande vague avait été calculée, mais les protections n'avaient pas suivi. C'est une lecture de MUNDI : l'accident rappelle qu'une centrale arrêtée doit encore être refroidie, et que la sûreté dépend autant des alimentations de secours que du réacteur. Le bilan sanitaire de l'évacuation, lourd chez les personnes âgées, alimente aussi un débat sur la façon de protéger la population sans l'exposer à d'autres dangers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIEA – Fukushima Daiichi Nuclear Accident",
+        "url": "https://www.iaea.org/topics/response/fukushima-daiichi-nuclear-accident"
+      },
+      {
+        "label": "World Nuclear Association – Fukushima Daiichi Accident",
+        "url": "https://world-nuclear.org/Information-Library/Safety-and-Security/Safety-of-plants/Fukushima-Daiichi-Accident"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle hauteur la vague a-t-elle atteinte à Fukushima Daiichi le 11 mars 2011 ?",
+        "answer": "Environ 15 mètres, alors que la hauteur de référence retenue à la conception de la centrale était de 3,1 mètres, relevée ensuite à 6,1 mètres en 2009."
+      },
+      {
+        "question": "Pourquoi les réacteurs de Fukushima Daiichi ont-ils fondu malgré leur arrêt automatique ?",
+        "answer": "Le tsunami a mis hors service 12 des 13 groupes électrogènes de secours : privés d'électricité, les réacteurs 1 à 3 n'étaient plus refroidis et leurs cœurs ont fondu en grande partie."
+      },
+      {
+        "question": "À quel niveau de l'échelle INES l'accident de Fukushima est-il classé ?",
+        "answer": "Au niveau 7, « accident majeur », le plus élevé de l'échelle internationale des événements nucléaires."
+      },
+      {
+        "question": "Combien de temps doit durer le démantèlement complet de Fukushima Daiichi ?",
+        "answer": "De 30 à 40 ans ; environ 880 tonnes de débris de combustible restent à retirer des réacteurs."
+      }
+    ]
+  },
+  {
+    "slug": "oregon-1971-la-premiere-loi-de-consigne-des-etats-unis-nee-d-un-degout-des",
+    "title": "Oregon, 1971 : la première loi de consigne des États-Unis, née d'un dégoût des déchets",
+    "summary": "Le 2 juillet 1971, le gouverneur de l'Oregon signe la première loi américaine imposant une consigne sur les bouteilles et canettes. Portée par un randonneur excédé par les déchets, adoptée malgré l'opposition des industriels, elle a fait chuter la part des contenants dans les déchets en bord de route. Son histoire éclaire la consigne que l'Europe généralise aujourd'hui.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La loi HB 1036, signée par le gouverneur Tom McCall le 2 juillet 1971, est la toute première loi de consigne des États-Unis ; elle visait d'abord les boissons gazeuses et la bière.",
+      "L'idée vient de Richard Chambers, un randonneur dégoûté par les déchets ; une première version est battue en 1969 sous la pression des industries de l'aluminium et de l'embouteillage.",
+      "La part des contenants de boisson dans les déchets en bord de route passe de 40 % avant la loi à 10,8 % en 1973 puis 6 % en 1979 ; le taux de retour dépasse 90 % pendant les 15 premières années."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un randonneur et une idée venue du Canada",
+        "text": "Selon l'Oregon Encyclopedia, publiée par l'Oregon Historical Society, le vrai père de la loi est Richard Chambers, que les déchets croisés en randonnée exaspéraient. En 1968, il découvre le système de consigne de la Colombie-Britannique voisine et contacte le représentant Paul Hanneman, qui dépose un projet de loi en 1969. Le texte échoue : les industries de l'aluminium et de l'embouteillage, avec leurs syndicats, font pression contre lui, et le gouverneur Tom McCall, d'abord favorable, écrit que le moment n'est pas venu."
+      },
+      {
+        "kind": "fait",
+        "heading": "1971 : la loi passe malgré les pressions",
+        "text": "En 1971, le projet revient. Les lobbyistes, nombreux à venir d'autres États, craignent que l'idée se répande dans tout le pays ; leurs pressions, qualifiées par l'encyclopédie de « corruption à peine voilée », deviennent publiques et facilitent l'adoption. La loi passe par 54 voix contre 6 à la Chambre et 22 contre 8 au Sénat. Selon le département de la Qualité de l'environnement de l'Oregon (DEQ), la loi HB 1036 est signée par Tom McCall le 2 juillet 1971 : c'est la toute première loi de consigne des États-Unis. Elle ne concerne alors que les boissons gazeuses et la bière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des résultats, puis une loi élargie",
+        "text": "Selon l'Oregon Encyclopedia, la part des contenants de boisson dans les déchets en bord de route passe de 40 % avant la loi à 10,8 % en 1973 et 6 % en 1979. Le DEQ indique que le taux de retour dépasse 90 % pendant les 15 premières années, avant de tomber à 75 % en 2009. La loi est élargie à l'eau en 2009, puis à la plupart des boissons non gazeuses ; le vin, les alcools forts et le lait restent exclus. Depuis le 1er janvier 2018, la consigne est de 10 cents par contenant. Dix États ont adopté une loi de ce type depuis 1971, dont le Michigan et le Maine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Alors que l'Union européenne impose la consigne des bouteilles et canettes à ses États membres, l'exemple de l'Oregon montre à la fois l'efficacité du système et sa fragilité : le taux de retour a fini par baisser, et la loi de 2011 a prévu de doubler la consigne s'il restait sous 80 % deux années de suite. C'est une lecture de MUNDI : la réussite d'une consigne tient autant au montant rendu qu'au principe lui-même."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oregon DEQ – Bottle Bill",
+        "url": "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx"
+      },
+      {
+        "label": "Oregon Encyclopedia – Beverage Container Act (Bottle Bill)",
+        "url": "https://oregonencyclopedia.org/articles/beverage_container_act_bottle_bill/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "dechets-bord-de-route",
+        "kind": "comparaison",
+        "headline": "La part des bouteilles et canettes dans les déchets en bord de route a fondu après la loi",
+        "source": {
+          "label": "Oregon Encyclopedia – Bottle Bill",
+          "url": "https://oregonencyclopedia.org/articles/beverage_container_act_bottle_bill/"
+        },
+        "asOf": "1979-12-31",
+        "imageQuery": "roadside litter cleanup",
+        "items": [
+          {
+            "value": 40,
+            "unit": "%",
+            "label": "Avant la loi",
+            "scope": "Oregon",
+            "period": "avant 1971",
+            "denominator": "déchets ramassés en bord de route"
+          },
+          {
+            "value": 10.8,
+            "unit": "%",
+            "label": "En 1973",
+            "scope": "Oregon",
+            "period": "1973",
+            "denominator": "déchets ramassés en bord de route",
+            "decimals": 1
+          },
+          {
+            "value": 6,
+            "unit": "%",
+            "label": "En 1979",
+            "scope": "Oregon",
+            "period": "1979",
+            "denominator": "déchets ramassés en bord de route"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "taux-de-retour",
+        "kind": "comparaison",
+        "headline": "Le taux de retour des contenants consignés est passé de plus de 90 % à 75 % en 2009",
+        "source": {
+          "label": "Oregon DEQ – Bottle Bill",
+          "url": "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx"
+        },
+        "asOf": "2009-12-31",
+        "imageQuery": "reverse vending machine",
+        "items": [
+          {
+            "value": 90,
+            "unit": "%",
+            "label": "Plus de 90 % les 15 premières années",
+            "scope": "Oregon",
+            "period": "15 premières années",
+            "denominator": "contenants consignés vendus"
+          },
+          {
+            "value": 75,
+            "unit": "%",
+            "label": "En 2009",
+            "scope": "Oregon",
+            "period": "2009",
+            "denominator": "contenants consignés vendus"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "montant-consigne",
+        "kind": "stat",
+        "headline": "Depuis 2018, chaque bouteille ou canette consignée en Oregon rapporte 10 cents",
+        "source": {
+          "label": "Oregon DEQ – Bottle Bill",
+          "url": "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx"
+        },
+        "asOf": "2018-01-01",
+        "imageQuery": "aluminium cans crate",
+        "measure": {
+          "value": 10,
+          "unit": "cents",
+          "label": "Consigne par contenant",
+          "scope": "Oregon",
+          "period": "depuis le 1er janvier 2018"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel État américain a adopté la première loi de consigne des États-Unis, et quand ?",
+        "answer": "L'Oregon, avec la loi HB 1036 signée par le gouverneur Tom McCall le 2 juillet 1971."
+      },
+      {
+        "question": "Qui est à l'origine de l'idée de la loi de consigne de l'Oregon ?",
+        "answer": "Richard Chambers, un randonneur exaspéré par les déchets, qui s'était inspiré du système de consigne de la Colombie-Britannique."
+      },
+      {
+        "question": "Quel effet la consigne de l'Oregon a-t-elle eu sur les déchets en bord de route ?",
+        "answer": "La part des contenants de boisson dans ces déchets est passée de 40 % avant la loi à 10,8 % en 1973 puis 6 % en 1979."
+      },
+      {
+        "question": "Pourquoi l'Oregon a-t-il porté sa consigne à 10 cents ?",
+        "answer": "Le taux de retour, supérieur à 90 % pendant 15 ans, était tombé à 75 % en 2009 ; la consigne a été portée à 10 cents le 1er janvier 2018."
+      }
+    ]
+  },
+  {
+    "slug": "amoco-cadiz-16-mars-1978-223-000-tonnes-de-brut-sur-les-cotes-bretonnes",
+    "title": "Amoco Cadiz, 16 mars 1978 : 223 000 tonnes de brut sur les côtes bretonnes",
+    "summary": "Le 16 mars 1978, le pétrolier Amoco Cadiz, privé de gouvernail, s'échoue devant Portsall, dans le Finistère, avec 223 000 tonnes de pétrole brut. La marée noire souille 360 km de côtes bretonnes. Il faudra un procès de 14 ans aux États-Unis pour obtenir réparation, et la catastrophe a fait naître le Cedre et un dispositif de séparation du trafic au large d'Ouessant.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 16 mars 1978, l'Amoco Cadiz s'échoue près de Portsall (Finistère) chargé de 223 000 tonnes de pétrole brut, après une défaillance de son appareil à gouverner, selon l'agence américaine NOAA.",
+      "Le pétrole pollue 360 km de côtes entre Brest et Saint-Brieuc ; entre 19 000 et 37 000 oiseaux meurent et 6 400 tonnes d'huîtres sont perdues, selon le Cedre.",
+      "Après un procès de 14 ans contre Amoco aux États-Unis, 1 257 millions de francs d'indemnités sont obtenus en 1992, moins de la moitié des demandes ; le Cedre est créé et le plan Polmar renforcé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pétrolier sans gouvernail devant Portsall",
+        "text": "Le 16 mars 1978, le pétrolier Amoco Cadiz s'échoue sur les roches de Portsall, à environ trois milles de la côte bretonne. Selon l'Agence américaine d'observation océanique et atmosphérique (NOAA), l'échouement est dû à une défaillance de l'appareil à gouverner, dans une mer agitée. Le navire transporte 223 000 tonnes de pétrole brut, selon le Centre de documentation, de recherche et d'expérimentations sur les pollutions accidentelles des eaux (Cedre) ; la NOAA indique que toute la cargaison s'est déversée."
+      },
+      {
+        "kind": "fait",
+        "heading": "360 km de côtes souillées",
+        "text": "D'après le Cedre, la nappe pollue 360 km de littoral entre Brest et Saint-Brieuc ; la NOAA recense 76 communes bretonnes dont les plages sont touchées. Environ 7 000 bénévoles et militaires participent au nettoyage. Le bilan pour la faune est lourd : entre 19 000 et 37 000 oiseaux morts et 6 400 tonnes d'huîtres perdues. Selon le Cedre, il faut six à sept ans aux écosystèmes pour se rétablir, et trente ans plus tard les effets écologiques résiduels sont jugés mineurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un procès de 14 ans et des règles nouvelles",
+        "text": "Les collectivités et l'État français poursuivent la compagnie Amoco devant la justice américaine. Selon le Cedre, le procès dure 14 ans et aboutit en 1992 à 1 257 millions de francs d'indemnités, moins de la moitié des sommes réclamées au départ. La catastrophe entraîne aussi la refonte et le renforcement du plan Polmar de lutte contre les pollutions marines, la mise en place d'un dispositif de séparation du trafic au large d'Ouessant et la création du Cedre lui-même, centre d'expertise sur les pollutions accidentelles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "La Manche reste l'une des routes maritimes les plus fréquentées du monde, et chaque avarie de pétrolier au large de la Bretagne ravive le souvenir de 1978. C'est une lecture de MUNDI : l'Amoco Cadiz a montré qu'une marée noire se combat autant par la prévention en mer, avec la séparation du trafic, que par la préparation à terre et par le droit, qui doit permettre aux victimes d'obtenir réparation sans attendre des années."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cedre – Amoco Cadiz",
+        "url": "https://cedre.fr/resources/accident-reports/amoco-cadiz"
+      },
+      {
+        "label": "NOAA IncidentNews – Amoco Cadiz",
+        "url": "https://incidentnews.noaa.gov/incident/6241"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "cargaison-brut",
+        "kind": "stat",
+        "headline": "L'Amoco Cadiz transportait 223 000 tonnes de pétrole brut quand il s'est échoué",
+        "source": {
+          "label": "Cedre – Amoco Cadiz",
+          "url": "https://cedre.fr/resources/accident-reports/amoco-cadiz"
+        },
+        "asOf": "1978-03-16",
+        "imageQuery": "crude oil tanker",
+        "measure": {
+          "value": 223000,
+          "unit": "tonnes",
+          "label": "Pétrole brut à bord",
+          "scope": "Amoco Cadiz",
+          "period": "16 mars 1978"
+        }
+      },
+      {
+        "id": "cotes-polluees",
+        "kind": "stat",
+        "headline": "La nappe a souillé 360 km de côtes entre Brest et Saint-Brieuc",
+        "source": {
+          "label": "Cedre – Amoco Cadiz",
+          "url": "https://cedre.fr/resources/accident-reports/amoco-cadiz"
+        },
+        "asOf": "1978-03-16",
+        "imageQuery": "oil covered rocky shore",
+        "measure": {
+          "value": 360,
+          "unit": "km",
+          "label": "Littoral pollué",
+          "scope": "Bretagne",
+          "period": "mars 1978"
+        }
+      },
+      {
+        "id": "indemnites",
+        "kind": "stat",
+        "headline": "Quatorze ans de procès pour 1 257 millions de francs d'indemnités, moins de la moitié des demandes",
+        "source": {
+          "label": "Cedre – Amoco Cadiz",
+          "url": "https://cedre.fr/resources/accident-reports/amoco-cadiz"
+        },
+        "asOf": "1992-12-31",
+        "imageQuery": "courthouse columns",
+        "measure": {
+          "value": 1257,
+          "unit": "millions de francs",
+          "label": "Indemnités obtenues",
+          "scope": "procès contre Amoco aux États-Unis",
+          "period": "1992"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Où et quand l'Amoco Cadiz s'est-il échoué ?",
+        "answer": "Le 16 mars 1978, sur les roches de Portsall, dans le Finistère, chargé de 223 000 tonnes de pétrole brut."
+      },
+      {
+        "question": "Quelle longueur de côtes la marée noire de l'Amoco Cadiz a-t-elle polluée ?",
+        "answer": "360 km de littoral breton, entre Brest et Saint-Brieuc."
+      },
+      {
+        "question": "Combien de temps a duré le procès de l'Amoco Cadiz et qu'a-t-il rapporté ?",
+        "answer": "Quatorze ans, aux États-Unis ; il a abouti en 1992 à 1 257 millions de francs d'indemnités, moins de la moitié des sommes demandées."
+      },
+      {
+        "question": "Quel organisme est né de la catastrophe de l'Amoco Cadiz ?",
+        "answer": "Le Cedre, centre d'expertise sur les pollutions accidentelles des eaux, créé après la marée noire."
+      }
+    ]
+  },
+  {
+    "slug": "bug-de-l-an-2000-deux-chiffres-pour-l-annee-et-une-course-mondiale-contre-la",
+    "title": "Bug de l'an 2000 : deux chiffres pour l'année, et une course mondiale contre la montre",
+    "summary": "Pendant des décennies, les logiciels ont stocké l'année sur deux chiffres. À l'approche du 1er janvier 2000, le risque de voir « 00 » lu comme 1900 a déclenché un chantier mondial évalué à environ 300 milliards de dollars. Le passage s'est fait sans catastrophe, ce qui a nourri l'idée d'un canular ; les spécialistes y voient au contraire la preuve que les correctifs ont fonctionné.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les programmes notaient l'année avec deux chiffres, « 80 » pour 1980 : au passage à l'an 2000, « 00 » risquait d'être lu comme 1900, faussant calculs d'intérêts, surveillance ou navigation.",
+      "La préparation aurait coûté environ 300 milliards de dollars dans le monde, selon The Conversation ; l'armée de l'air américaine a mené à elle seule un programme de 345 millions de dollars, selon Computerworld.",
+      "Le 1er janvier 2000 n'a provoqué que des problèmes mineurs ; un problème proche attend certains systèmes le 19 janvier 2038, quand des dates codées sur 32 bits déborderont."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une économie de mémoire devenue un piège",
+        "text": "Pendant des décennies, les programmes ont enregistré l'année avec seulement deux chiffres : « 80 » pour 1980. Selon un article de The Conversation, au passage du 31 décembre 1999 au 1er janvier 2000, « 00 » risquait d'être interprété comme 1900 et non 2000. Les conséquences possibles allaient du mauvais calcul d'intérêts à la panne de logiciels de surveillance ou de navigation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un chantier mondial",
+        "text": "Entreprises et administrations ont passé les années précédant 2000 à inventorier et corriger leurs programmes. The Conversation estime à environ 300 milliards de dollars le coût de la préparation dans le monde, soit environ 460 milliards en dollars d'aujourd'hui, plus quelques milliards dépensés après le passage. Selon Computerworld, l'armée de l'air américaine a conduit à elle seule un programme de 345 millions de dollars. Le 1er janvier 2000, le monde passe le cap « relativement indemne » : un responsable chargé de vérifier la conformité des systèmes de la Chambre des représentants américaine se souvient de quelques systèmes défaillants après coup, mais d'aucune panne grave."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Canular ou succès ?",
+        "text": "L'absence de catastrophe a fait dire à certains que le danger avait été exagéré. The Conversation soutient l'inverse : cette lecture ignore que des correctifs ont été déployés dans le monde entier, et sans eux l'impact aurait été bien plus important. Ce débat reste en partie impossible à trancher, puisqu'on ne peut pas observer ce qui se serait passé sans les correctifs. Dix ans plus tard, un analyste du cabinet Gartner interrogé par Computerworld doutait que les organisations aient retenu beaucoup de leçons."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Selon Computerworld, des langages et systèmes anciens comme C, C++ et Unix stockent les dates d'une façon qui débordera des 32 bits le 19 janvier 2038, un problème jugé moins vaste que celui de l'an 2000. C'est une lecture de MUNDI : à l'heure où l'on s'inquiète de la sécurité de logiciels anciens et de la migration vers le chiffrement post-quantique, l'an 2000 reste le grand exemple d'une échéance technique connue d'avance, coûteuse à traiter, et dont le succès se mesure à ce qui n'arrive pas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation – If you think the millennium bug was a hoax, here comes a history lesson",
+        "url": "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042"
+      },
+      {
+        "label": "Computerworld – Y2K: 10 years later",
+        "url": "https://www.computerworld.com/article/1593044/y2k-10-years-later.html"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle était l'origine du bug de l'an 2000 ?",
+        "answer": "Les programmes stockaient l'année sur deux chiffres, si bien qu'au 1er janvier 2000, « 00 » risquait d'être lu comme 1900 et non 2000."
+      },
+      {
+        "question": "Combien la préparation au bug de l'an 2000 aurait-elle coûté dans le monde ?",
+        "answer": "Environ 300 milliards de dollars, soit environ 460 milliards en dollars d'aujourd'hui, selon une estimation citée par The Conversation."
+      },
+      {
+        "question": "Pourquoi certains disent-ils que le bug de l'an 2000 n'était pas un canular ?",
+        "answer": "Parce que l'absence de catastrophe s'explique par les correctifs déployés dans le monde entier ; sans eux, l'impact aurait été bien plus important."
+      },
+      {
+        "question": "Quel problème de date attend certains systèmes informatiques en 2038 ?",
+        "answer": "Le 19 janvier 2038, des dates codées sur 32 bits dans des systèmes anciens comme Unix ou des programmes en C déborderont."
+      }
+    ]
+  },
+  {
+    "slug": "enron-2-decembre-2001-la-faillite-qui-a-revele-une-fraude-comptable-geante",
+    "title": "Enron, 2 décembre 2001 : la faillite qui a révélé une fraude comptable géante",
+    "summary": "Le 2 décembre 2001, le groupe énergétique texan Enron se place sous la protection de la loi sur les faillites. Son action, qui valait 90,75 dollars en août 2000, ne vaut plus que 26 cents. L'enquête fédérale qui suit, menée pendant cinq ans, aboutit à 22 condamnations, dont celles de ses deux principaux dirigeants, et emporte son auditeur Arthur Andersen.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Enron dépose son bilan le 2 décembre 2001 devant un tribunal de New York ; son action est passée de 90,75 dollars en août 2000 à 0,26 dollar le 30 novembre 2001, selon History.com.",
+      "Le groupe employait 21 000 personnes en 2000 ; environ 5 600 emplois disparaissent avant la fin de 2001 et beaucoup de salariés perdent leur retraite.",
+      "L'Enron Task Force réunit le FBI, le fisc américain, la SEC et des procureurs fédéraux ; après cinq ans d'enquête, 22 personnes sont condamnées et plus de 105 millions de dollars confisqués pour indemniser les victimes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De la vedette boursière à la faillite",
+        "text": "Selon History.com, Enron, groupe énergétique de Houston, employait 21 000 personnes en 2000 et son action valait 90,75 dollars en août de cette année-là. À la clôture du 30 novembre 2001, elle ne valait plus que 26 cents. Le 2 décembre 2001, l'entreprise se place sous la protection du chapitre 11 de la loi américaine sur les faillites devant un tribunal de New York. Environ 5 600 emplois disparaissent avant la fin de l'année, et History.com qualifie l'affaire de l'un des plus grands scandales d'entreprise de l'histoire des États-Unis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une enquête hors norme",
+        "text": "Selon le FBI, son bureau de Houston affecte d'abord deux agents au dossier ; en quelques semaines, 45 agents et personnels de soutien y travaillent. L'Enron Task Force réunit le FBI, la division d'enquêtes criminelles du fisc (IRS), le gendarme de la Bourse (SEC) et des procureurs du ministère de la Justice. En cinq ans, les enquêteurs mènent plus de 1 800 entretiens, réunissent plus de 3 000 cartons de preuves et analysent plus de quatre téraoctets de données. Plus de 168 millions de dollars d'avoirs sont saisis et plus de 105 millions confisqués pour indemniser les victimes. Un responsable du FBI résume le sort des salariés : ils ont perdu leur retraite, leur assurance santé et leur gagne-pain."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dirigeants condamnés, auditeur emporté",
+        "text": "Vingt-deux personnes sont condamnées, selon le FBI, dont le PDG, le président, le directeur financier, le trésorier et le directeur comptable. En mai 2006, Kenneth Lay, président et ancien PDG, est reconnu coupable de 10 chefs d'accusation, mais il meurt deux mois plus tard et un juge annule ces condamnations, selon History.com. Jeffrey Skilling, PDG de février à août 2001, est reconnu coupable de 19 chefs et condamné en octobre 2006 à plus de 24 ans de prison, peine ramenée ensuite à 168 mois. Le cabinet d'audit Arthur Andersen est reconnu coupable d'avoir détruit des documents, condamnation annulée plus tard par la justice."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Vingt-cinq ans plus tard, Enron reste la référence dès qu'une entreprise cotée s'effondre après des comptes trompeurs ou qu'un auditeur est mis en cause. C'est une lecture de MUNDI : l'affaire a montré qu'une comptabilité opaque peut porter une valorisation boursière très haut avant de la faire disparaître en quelques semaines, et que les salariés, dont l'épargne retraite était placée en actions de leur employeur, en ont été les premières victimes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FBI – Famous Cases: Enron",
+        "url": "https://www.fbi.gov/history/famous-cases/enron"
+      },
+      {
+        "label": "History.com – Enron files for bankruptcy",
+        "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand Enron s'est-il déclaré en faillite ?",
+        "answer": "Le 2 décembre 2001, sous la protection du chapitre 11 de la loi américaine sur les faillites, devant un tribunal de New York."
+      },
+      {
+        "question": "Comment a évolué le cours de l'action Enron avant la faillite ?",
+        "answer": "Il est passé de 90,75 dollars en août 2000 à 26 cents à la clôture du 30 novembre 2001."
+      },
+      {
+        "question": "Combien de personnes ont été condamnées à la suite de l'enquête sur Enron ?",
+        "answer": "Vingt-deux, dont le PDG, le président, le directeur financier, le trésorier et le directeur comptable, selon le FBI."
+      },
+      {
+        "question": "Qu'est-il arrivé à Arthur Andersen, l'auditeur d'Enron ?",
+        "answer": "Le cabinet a été reconnu coupable d'avoir détruit des documents, une condamnation ensuite annulée par la justice."
+      }
+    ]
+  },
+  {
+    "slug": "lac-nyos-21-aout-1986-le-nuage-de-gaz-carbonique-qui-a-tue-1-700-camerounais",
+    "title": "Lac Nyos, 21 août 1986 : le nuage de gaz carbonique qui a tué 1 700 Camerounais",
+    "summary": "Le soir du 21 août 1986, le lac Nyos, un lac de cratère du nord-ouest du Cameroun, libère brutalement un nuage de dioxyde de carbone. Plus lourd que l'air, le gaz dévale les vallées et asphyxie au moins 1 700 personnes et des milliers de têtes de bétail. Les scientifiques américains dépêchés sur place recommandent de dégazer le lac pour éviter une nouvelle catastrophe.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 21 août 1986 au soir, le lac Nyos libère un nuage de gaz composé à 98 à 99 % de dioxyde de carbone, qui s'élève d'environ 100 m au-dessus du cratère puis descend dans les vallées.",
+      "Au moins 1 700 personnes et 3 000 têtes de bétail meurent jusqu'à 10 km au nord du lac, selon l'USGS ; la NASA évoque près de 1 800 morts, le bilan exact restant incertain.",
+      "Le gaz, venu du magma, s'était accumulé dans les eaux profondes du lac ; l'élément déclencheur reste inconnu, et les experts ont recommandé un dégazage contrôlé par tuyaux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un soir calme, un grondement",
+        "text": "Le 21 août 1986, vers 21 h 30, le temps est calme autour du lac Nyos, un lac de cratère du nord-ouest du Cameroun. Selon le rapport de l'Institut d'études géologiques des États-Unis (USGS), des habitants entendent un grondement qui dure peut-être 15 à 20 secondes. Un nuage de gaz s'élève d'environ 100 mètres au-dessus du bord du cratère, puis se déverse dans les terres basses. Selon la NASA, il dévale la vallée à plus de 100 kilomètres par heure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan lourd et incertain",
+        "text": "Plus lourd que l'air, le gaz carbonique chasse l'oxygène et asphyxie tout sur son passage. L'USGS fait état d'au moins 1 700 morts et de 3 000 têtes de bétail tuées autour du lac et le long des vallées jusqu'à 10 km au nord, sur environ 29 km². Le même rapport estime ailleurs le nombre de victimes entre 1 500 et 2 000 ; la NASA parle de près de 1 800 personnes et 3 500 têtes de bétail. Les villages de Nyos, Subum, Cha, Fang et Fungam, ainsi que des campements d'éleveurs peuls, sont touchés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un lac chargé de gaz venu des profondeurs",
+        "text": "Selon l'USGS, le gaz dissous dans le lac est composé à 98 à 99 % de dioxyde de carbone. Il provient du magma, sous le lac : la NASA situe une poche de magma à 80 km sous la surface. Le CO2 arrive dissous dans des eaux souterraines et s'accumule dans les eaux profondes, très stratifiées, d'un lac qui atteint 208 m de profondeur. Ce qui a déclenché la libération reste inconnu : une vague interne, une secousse sismique ou un glissement de terrain ont été envisagés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Les experts de l'USGS recommandaient dès 1987 de surveiller le gaz dissous, d'étudier les autres lacs de cratère du Cameroun et d'abaisser les concentrations par un dégazage contrôlé, en remontant l'eau du fond par des tuyaux. C'est une lecture de MUNDI : la catastrophe de Nyos rappelle que certains risques naturels sont invisibles jusqu'au dernier moment, et que leur prévention repose sur une surveillance scientifique durable, souvent coûteuse pour des États qui manquent de moyens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Open-File Report 87-97 sur la catastrophe du lac Nyos",
+        "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+      },
+      {
+        "label": "NASA Science – Lake Nyos, Cameroon",
+        "url": "https://science.nasa.gov/earth-science/programs/research-analysis/lake-nyos-cameroon/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel gaz a été libéré par le lac Nyos le 21 août 1986 ?",
+        "answer": "Du dioxyde de carbone, qui représentait 98 à 99 % du gaz dissous dans le lac ; plus lourd que l'air, il a asphyxié les habitants des vallées."
+      },
+      {
+        "question": "Combien de personnes sont mortes lors de la catastrophe du lac Nyos ?",
+        "answer": "Au moins 1 700 selon l'USGS, près de 1 800 selon la NASA : le bilan exact reste incertain."
+      },
+      {
+        "question": "D'où venait le gaz accumulé au fond du lac Nyos ?",
+        "answer": "Du magma situé sous le lac ; le CO2 arrivait dissous dans des eaux souterraines et s'accumulait dans les eaux profondes."
+      },
+      {
+        "question": "Quelle mesure les experts ont-ils recommandée pour éviter une nouvelle catastrophe au lac Nyos ?",
+        "answer": "Un dégazage contrôlé, en remontant l'eau du fond du lac par des tuyaux pour abaisser la concentration de gaz."
+      }
+    ]
+  },
+  {
+    "slug": "14-decembre-1900-max-planck-decoupe-l-energie-en-paquets-et-ouvre-l-ere-des",
+    "title": "14 décembre 1900 : Max Planck découpe l'énergie en paquets et ouvre l'ère des quanta",
+    "summary": "Le 14 décembre 1900, devant la Société allemande de physique à Berlin, Max Planck présente l'explication de sa loi du rayonnement du corps noir : l'énergie ne s'échange que par quantités discrètes. Lui-même parlera d'un « acte de désespoir ». Ce récit éclaire l'actualité des technologies quantiques, qui reposent toutes sur cette idée née d'un problème de fours et de lumière.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En octobre 1900, Planck trouve une formule qui décrit le rayonnement du corps noir ; il la juge d'abord comme une simple « supposition heureuse », selon l'American Physical Society.",
+      "Le 14 décembre 1900, il présente à la Société de physique de Berlin une justification fondée sur des quantités d'énergie discrètes, les quanta, liées à une nouvelle constante.",
+      "Planck reçoit le prix Nobel de physique 1918, remis en 1919, « pour la découverte des quanta d'énergie », selon la Fondation Nobel."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un problème de rayonnement",
+        "text": "À la fin du XIXe siècle, les physiciens cherchent à décrire la lumière émise par un corps chauffé, le « corps noir ». Selon la Fondation Nobel, les calculs de la physique classique aboutissaient à une absurdité : un rayonnement infini aux hautes fréquences. Max Planck, né à Kiel le 23 avril 1858, travaille à Berlin sur ce problème."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une formule, puis une explication",
+        "text": "Selon l'American Physical Society, Planck présente en octobre 1900 une formule qui colle aux mesures et qui est saluée comme correcte, mais qu'il considère lui-même comme une simple « supposition heureuse ». Il cherche alors à la déduire de principes. Le 14 décembre 1900, il expose devant la Société de physique de Berlin son explication : les oscillateurs qui émettent et absorbent le rayonnement ne peuvent le faire que par quantités discrètes d'énergie, et non de façon continue, rapporte l'université de St Andrews."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une constante devenue fondamentale",
+        "text": "La taille de ces paquets d'énergie dépend d'une nouvelle constante fondamentale, aujourd'hui appelée constante de Planck, indique la Fondation Nobel. Planck reçoit le prix Nobel de physique 1918, remis l'année suivante, « pour la découverte des quanta d'énergie ». L'American Physical Society rappelle qu'Einstein s'est ensuite appuyé sur les quanta pour expliquer l'effet photoélectrique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un révolutionnaire malgré lui",
+        "text": "Planck lui-même a décrit son travail comme « un acte de désespoir », parce qu'il fallait trouver à tout prix une interprétation théorique, selon la biographie de l'université de St Andrews. Il a longtemps tenté de faire entrer la constante dans la physique classique, sans y parvenir, et n'a joué qu'un rôle mineur dans le développement ultérieur de la théorie quantique, mené par d'autres, dont Einstein et Bohr."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit compte aujourd'hui",
+        "text": "Les débats actuels sur les ordinateurs quantiques, la cryptographie post-quantique ou les investissements publics dans ces technologies renvoient tous à la physique quantique. Son point de départ n'est pas une ambition technologique, mais un désaccord entre une théorie et des mesures de lumière, tranché par une hypothèse que son auteur jugeait provisoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Physical Society, This Month in Physics History",
+        "url": "https://www.aps.org/apsnews/2002/10/this-month-in-physics-history"
+      },
+      {
+        "label": "Université de St Andrews, MacTutor : biographie de Max Planck",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Planck/"
+      },
+      {
+        "label": "Fondation Nobel : Max Planck, prix Nobel de physique 1918",
+        "url": "https://www.nobelprize.org/prizes/physics/1918/planck/facts/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel problème Max Planck cherchait-il à résoudre en 1900 ?",
+        "answer": "Il cherchait à expliquer le rayonnement du corps noir, que la physique classique décrivait mal en prévoyant un rayonnement infini aux hautes fréquences."
+      },
+      {
+        "question": "Que présente Max Planck le 14 décembre 1900 à Berlin ?",
+        "answer": "Une explication de sa loi du rayonnement selon laquelle l'énergie n'est absorbée et émise que par quantités discrètes, les quanta."
+      },
+      {
+        "question": "Comment s'appelle la constante introduite par Planck en 1900 ?",
+        "answer": "La constante de Planck, qui fixe la taille des paquets d'énergie."
+      },
+      {
+        "question": "Pour quoi Max Planck a-t-il reçu le prix Nobel de physique 1918 ?",
+        "answer": "Pour la découverte des quanta d'énergie ; le prix lui a été remis en 1919."
+      }
+    ]
+  },
+  {
+    "slug": "18-decembre-1971-l-accord-du-smithsonian-derniere-tentative-de-sauver-les",
+    "title": "18 décembre 1971 : l'accord du Smithsonian, dernière tentative de sauver les changes fixes",
+    "summary": "Quatre mois après la suspension de la convertibilité du dollar en or, les pays du Groupe des Dix s'accordent le 18 décembre 1971 à Washington sur de nouvelles parités centrées sur un dollar dévalué. Richard Nixon parle de l'accord monétaire le plus important de l'histoire ; il ne tiendra qu'environ quinze mois. Ce récit éclaire les débats actuels sur la valeur du dollar et la stabilité des changes.",
+    "topic": "finance",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 18 décembre 1971, au Smithsonian Institution de Washington, le Groupe des Dix fixe de nouvelles parités autour d'un dollar dévalué, selon le service historique du département d'État.",
+      "Le dollar est dévalué d'environ 8,5 % par rapport à l'or, à 38 dollars l'once, et d'environ 10,7 % en moyenne face aux autres grandes monnaies, selon la Réserve fédérale.",
+      "En février 1973, le dollar est de nouveau dévalué de 10 %, à 42 dollars l'once ; en mars, les grandes monnaies flottent et le système de Bretton Woods est abandonné."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Après le choc d'août 1971",
+        "text": "En août 1971, Richard Nixon ferme le « guichet de l'or » : les autorités étrangères ne peuvent plus convertir leurs dollars en or, et une surtaxe de 10 % frappe les importations taxables, rappelle le service historique du département d'État. Les monnaies flottent alors dans le désordre, et les grandes économies cherchent un nouvel arrangement."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'accord du 18 décembre",
+        "text": "Les autorités monétaires du Groupe des Dix se réunissent en décembre 1971 au Smithsonian Institution, à Washington, sous la présidence du secrétaire américain au Trésor John Connally, indique la Réserve fédérale. Selon elle, les États-Unis dévaluent le dollar d'environ 8,5 % par rapport à l'or, à 38 dollars l'once, et d'environ 10,7 % en moyenne face aux autres monnaies clés ; les marges de fluctuation autour des parités sont élargies. Le 18 décembre 1971, Richard Nixon salue « l'accord monétaire le plus important de l'histoire du monde », d'après la transcription de l'American Presidency Project, qui mentionne aussi la suppression de la surtaxe de 10 % sur les importations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quinze mois de répit",
+        "text": "Les nouvelles parités ne durent pas. Selon la Réserve fédérale, l'once d'or se négocie autour de 60 dollars à la mi-1972 et de 90 dollars début 1973. Le 12 février 1973, le dollar est dévalué de 10 % supplémentaires, à 42 dollars l'once. En mars 1973, le Groupe des Dix approuve un dispositif dans lequel six pays de la Communauté européenne flottent ensemble face au dollar, ce qui marque selon le département d'État l'abandon des changes fixes de Bretton Woods."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'accord a échoué",
+        "text": "La Réserve fédérale résume : en quinze mois, le système de Bretton Woods s'est effondré. Un ajustement des parités ne réglait pas les tensions de fond, notamment l'inflation américaine, passée selon elle de moins de 2 % début 1965 à 6 % fin 1969. L'épisode montre la limite d'un accord de changes lorsque les politiques économiques des pays restent divergentes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il éclaire aujourd'hui",
+        "text": "Les débats récurrents sur un dollar jugé trop fort ou trop faible, et les appels à une coordination des grandes banques centrales, rappellent que les changes flottants actuels sont nés de cet échec. Quatorze ans avant les accords du Plaza, le Smithsonian était déjà une tentative de corriger la valeur du dollar par un accord entre pays."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History : The Smithsonian Agreement",
+        "url": "https://www.federalreservehistory.org/essays/smithsonian-agreement"
+      },
+      {
+        "label": "Département d'État américain, Office of the Historian : Nixon and the End of the Bretton Woods System",
+        "url": "https://history.state.gov/milestones/1969-1976/nixon-shock"
+      },
+      {
+        "label": "American Presidency Project (UC Santa Barbara) : remarques de Richard Nixon, 18 décembre 1971",
+        "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-monetary-agreement-following-meeting-the-group-ten"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'accord du Smithsonian de décembre 1971 ?",
+        "answer": "Un accord du Groupe des Dix fixant de nouvelles parités de change centrées sur un dollar dévalué, après la suspension de sa convertibilité en or."
+      },
+      {
+        "question": "À quel prix l'once d'or a-t-elle été fixée par l'accord du Smithsonian ?",
+        "answer": "À 38 dollars l'once, soit une dévaluation du dollar d'environ 8,5 % par rapport à l'or."
+      },
+      {
+        "question": "Combien de temps l'accord du Smithsonian a-t-il tenu ?",
+        "answer": "Environ quinze mois : le dollar est de nouveau dévalué en février 1973 et les grandes monnaies flottent dès mars 1973."
+      },
+      {
+        "question": "Comment Richard Nixon a-t-il qualifié l'accord du Smithsonian ?",
+        "answer": "D'accord monétaire le plus important de l'histoire du monde."
+      }
+    ]
+  },
+  {
+    "slug": "gallium-1875-le-metal-predit-par-mendeleiev-et-trouve-par-un-chimiste-francais",
+    "title": "Gallium, 1875 : le métal prédit par Mendeleïev et trouvé par un chimiste français",
+    "summary": "En 1875, le chimiste français Paul-Émile Lecoq de Boisbaudran détecte au spectroscope un élément inconnu, le gallium, dont Dmitri Mendeleïev avait prédit l'existence en 1871 sous le nom d'« éka-aluminium ». Longtemps curiosité de laboratoire, ce métal est devenu indispensable aux puces électroniques, et la Chine en a restreint les exportations à partir d'août 2023.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Mendeleïev prédit en 1871 un élément manquant, l'« éka-aluminium », proche de l'aluminium ; Lecoq de Boisbaudran découvre le gallium en 1875 dans la sphalérite, un minerai de zinc, selon l'USGS.",
+      "Le poids atomique mesuré, environ 69, est très proche des 68 prévus par Mendeleïev, ce qui fait du gallium une confirmation de la classification périodique, selon la bibliothèque Linda Hall.",
+      "Aux États-Unis, 73 % du gallium consommé sert aux circuits intégrés ; la Chine, premier producteur, a instauré des contrôles à l'exportation en août 2023, selon l'USGS."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une case vide dans le tableau",
+        "text": "En 1871, Dmitri Mendeleïev prédit l'existence d'un élément encore inconnu, qu'il appelle « éka-aluminium » et qui doit ressembler chimiquement à l'aluminium, rappelle l'Institut d'études géologiques des États-Unis (USGS). Sa classification laisse des cases vides pour des éléments à découvrir."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des raies inconnues",
+        "text": "En 1875, Paul-Émile Lecoq de Boisbaudran repère au spectroscope des raies qu'aucun élément connu n'explique, dans la sphalérite, un minerai de sulfure de zinc, selon l'USGS. Il isole le métal la même année, indique la bibliothèque Linda Hall. Il le baptise gallium, d'après le nom latin de la France ; certains ont soupçonné un jeu de mots sur son propre nom, « coq » se disant gallus en latin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une querelle de densité",
+        "text": "Le poids atomique du nouvel élément, environ 69, est très proche des 68 annoncés par Mendeleïev pour l'éka-aluminium, selon la bibliothèque Linda Hall. Mendeleïev revendique alors une part de la découverte, estimant que ses propriétés prédites, notamment la densité, étaient plus justes que les premières mesures du chimiste français, ce que celui-ci accepte mal. Lecoq de Boisbaudran découvre ensuite d'autres éléments, dont le samarium et l'europium."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'une curiosité à un métal critique",
+        "text": "Le gallium fond vers 29 °C. Ses premiers usages furent les thermomètres à haute température et les alliages à bas point de fusion ; la mise au point dans les années 1960 de semi-conducteurs à base de gallium l'a fait entrer dans les smartphones et les réseaux de données, selon l'USGS. Selon le résumé 2026 de l'USGS, le gallium primaire est surtout récupéré comme sous-produit du traitement de la bauxite, parfois du zinc ; la Chine en a produit 839 000 kg en 2024. Elle a instauré des contrôles à l'exportation en août 2023, interdit toute exportation vers les États-Unis en décembre 2024, puis levé cette interdiction pour un an en novembre 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que raconte cette histoire",
+        "text": "Le gallium a d'abord été une preuve scientifique : la confirmation qu'une classification des éléments pouvait prédire l'inconnu. Un siècle et demi plus tard, sa production concentrée et sa place dans l'électronique en font un enjeu de dépendance, ce qui explique sa présence dans les débats actuels sur les métaux critiques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bibliothèque Linda Hall, Scientist of the Day : Paul-Émile Lecoq de Boisbaudran",
+        "url": "https://www.lindahall.org/about/news/scientist-of-the-day/paul-emile-lecoq-de-boisbaudran/"
+      },
+      {
+        "label": "USGS : Gallium, a smart metal",
+        "url": "https://www.usgs.gov/node/84070"
+      },
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026 : gallium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Sous quel nom Mendeleïev avait-il prédit le gallium ?",
+        "answer": "Sous le nom d'éka-aluminium, un élément qui devait ressembler à l'aluminium."
+      },
+      {
+        "question": "Qui a découvert le gallium, et en quelle année ?",
+        "answer": "Le chimiste français Paul-Émile Lecoq de Boisbaudran, en 1875, grâce au spectroscope."
+      },
+      {
+        "question": "D'où vient le nom du gallium ?",
+        "answer": "Du nom latin de la France ; certains y ont vu un jeu de mots sur le nom de son découvreur, « coq » se disant gallus en latin."
+      },
+      {
+        "question": "Comment le gallium primaire est-il surtout obtenu ?",
+        "answer": "Comme sous-produit du traitement de la bauxite, parfois du zinc."
+      },
+      {
+        "question": "Pourquoi le gallium est-il aujourd'hui un métal critique ?",
+        "answer": "Il est indispensable aux circuits intégrés et la Chine, premier producteur, en a restreint les exportations à partir d'août 2023."
+      }
+    ]
+  },
+  {
     "slug": "obligations-vertes-de-l-ue-88-milliards-leves-21-8-millions-de-tonnes-de-co2",
     "title": "Obligations vertes de l'UE : 88 milliards levés, 21,8 millions de tonnes de CO2 évitées",
     "summary": "Le 10 décembre 2026, la Commission européenne a publié son rapport annuel sur les obligations vertes NextGenerationEU : 88 milliards d'euros émis depuis 2021, et des émissions évitées estimées à 21,8 millions de tonnes d'équivalent CO2 par an, contre 14 millions un an plus tôt. Deux semaines plus tôt, la Cour des comptes européenne jugeait surestimées d'environ 10 % les dépenses vertes déclarées par sept pays. Faits tirés de la Commission, de The Brussels Times et d'Eunews ; les émissions évitées sont des estimations.",

@@ -1,5 +1,473 @@
 [
   {
+    "slug": "les-menages-de-l-ue-ont-envoye-55-6-milliards-d-euros-hors-de-l-union-en-2025",
+    "title": "Les ménages de l'UE ont envoyé 55,6 milliards d'euros hors de l'Union en 2025",
+    "summary": "Selon Eurostat, qui a publié ces chiffres le 14 décembre 2026, les ménages résidant dans l'UE ont envoyé 55,6 milliards d'euros de transferts personnels à des ménages hors de l'Union en 2025, soit 4,1 % de plus qu'en 2024. Dans l'autre sens, ils ont reçu 15,5 milliards. Le solde négatif atteint 40,2 milliards, contre 27,7 milliards en 2021. La Banque mondiale publie une série voisine mais plus large, qui inclut les flux entre pays de l'UE et la rémunération des salariés.",
+    "topic": "economie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2025, les ménages résidant dans l'UE ont envoyé 55,6 milliards d'euros à des ménages hors de l'Union, contre 53,4 milliards en 2024, soit une hausse de 4,1 %, selon Eurostat.",
+      "Les transferts reçus de l'extérieur de l'UE ont atteint 15,5 milliards d'euros (+0,4 %) ; le solde négatif est passé de 27,7 milliards en 2021 à 40,2 milliards en 2025.",
+      "Rapporté au PIB, le déficit le plus marqué est celui de Chypre (-0,8 %), devant la Grèce, l'Espagne et la France (-0,6 % chacune) ; la Croatie affiche l'excédent le plus élevé (4,4 %)."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "55,6 milliards envoyés hors de l'Union",
+        "text": "Eurostat, l'office statistique de l'Union européenne, a publié le 14 décembre 2026 ses données sur les transferts personnels, c'est-à-dire l'argent que des ménages envoient à d'autres ménages, souvent des proches restés dans un autre pays. En 2025, les ménages résidant dans l'UE ont envoyé 55,6 milliards d'euros à des ménages situés hors de l'Union, contre 53,4 milliards en 2024, une hausse de 4,1 %. Les flux inverses, de l'extérieur vers les ménages de l'UE, ont atteint 15,5 milliards d'euros, en hausse de 0,4 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un écart qui se creuse depuis 2021",
+        "text": "Sur cinq ans, les transferts sortant de l'UE ont progressé de 39,3 %, plus vite que les transferts entrants (+26,2 %). Le solde négatif entre ce qui sort et ce qui entre est donc passé de 27,7 milliards d'euros en 2021 à 40,2 milliards en 2025. Eurostat note que 17 pays de l'UE ont enregistré un déficit en 2025 : le plus élevé rapporté au PIB est celui de Chypre (-0,8 % du PIB), suivi de la Grèce, de l'Espagne et de la France (-0,6 % chacune). À l'inverse, 9 pays sont excédentaires, dont la Croatie (4,4 % du PIB), la Bulgarie et le Portugal (1,1 % chacun)."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux séries à ne pas confondre",
+        "text": "La Banque mondiale publie aussi des « envois de fonds personnels » payés par pays. Sa série est plus large : elle additionne les transferts personnels et la rémunération des salariés travaillant hors de leur pays de résidence, et elle compte pour l'UE les flux entre pays membres. Elle est exprimée en dollars courants : pour la France, elle passe d'environ 21,4 milliards de dollars en 2024 à environ 22,7 milliards en 2025. Les deux sources vont dans le même sens, une hausse en 2025, mais leurs montants ne sont pas comparables entre eux. Par ailleurs, Eurostat avait annoncé fin 2025 un montant de 52,1 milliards pour 2024, désormais révisé à 53,4 milliards : ces séries de balance des paiements sont régulièrement corrigées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — EU households sent €55.6 billion outside EU in 2025, 14 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261214-2"
+      },
+      {
+        "label": "Banque mondiale (API, données 2021-2025) — Personal remittances, paid (current US$), Union européenne",
+        "url": "https://api.worldbank.org/v2/country/EUU/indicator/BM.TRF.PWKR.CD.DT?format=json&mrv=5"
+      },
+      {
+        "label": "Banque mondiale (API, données 2021-2025) — Personal remittances, paid (current US$), France",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/BM.TRF.PWKR.CD.DT?format=json&mrv=5"
+      },
+      {
+        "label": "Banque mondiale — définition de l'indicateur Personal remittances, paid (BM.TRF.PWKR.CD.DT)",
+        "url": "https://api.worldbank.org/v2/indicator/BM.TRF.PWKR.CD.DT?format=json"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "dataCards": [
+      {
+        "id": "transferts-sortants-2025",
+        "kind": "stat",
+        "headline": "Les ménages de l'UE ont envoyé 55,6 milliards d'euros hors de l'Union en 2025",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261214-2"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "money transfer office",
+        "measure": {
+          "value": 55.6,
+          "unit": "milliards d'euros",
+          "label": "Transferts personnels envoyés hors de l'UE",
+          "scope": "Ménages résidant dans l'UE",
+          "period": "2025",
+          "decimals": 1
+        },
+        "context": "Contre 53,4 milliards d'euros en 2024, soit une hausse de 4,1 %."
+      },
+      {
+        "id": "excedent-croatie-2025",
+        "kind": "stat",
+        "headline": "La Croatie reçoit plus qu'elle n'envoie : un excédent de 4,4 % du PIB en 2025",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261214-2"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "Zagreb bank building",
+        "measure": {
+          "value": 4.4,
+          "unit": "% du PIB",
+          "label": "Solde des transferts personnels",
+          "scope": "Croatie",
+          "period": "2025",
+          "denominator": "PIB",
+          "decimals": 1
+        },
+        "context": "Excédents supérieurs à 1 % du PIB aussi en Bulgarie et au Portugal (1,1 %)."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on un transfert personnel dans les statistiques d'Eurostat ?",
+        "answer": "L'argent qu'un ménage envoie à un autre ménage, souvent à des proches restés dans un autre pays."
+      },
+      {
+        "question": "Quel était le solde des transferts personnels entre l'UE et le reste du monde en 2025 ?",
+        "answer": "Un solde négatif de 40,2 milliards d'euros : 55,6 milliards sont sortis de l'UE et 15,5 milliards y sont entrés."
+      }
+    ]
+  },
+  {
+    "slug": "ormuz-un-nageur-de-l-onu-alerte-sur-les-marees-noires-causees-par-la-guerre",
+    "title": "Ormuz : un nageur de l'ONU alerte sur les marées noires causées par la guerre",
+    "summary": "Le nageur d'endurance britannique Lewis Pugh, parrain des océans des Nations unies, a nagé 15 kilomètres dans le détroit d'Ormuz en trois jours, en novembre 2026, pour attirer l'attention sur les dégâts que le conflit au Moyen-Orient inflige à la mer. Le Programme des Nations unies pour l'environnement (PNUE) a publié son témoignage le 25 novembre ; ONU Info l'a repris le 12 décembre. Il décrit des marées noires après des attaques contre des pétroliers et des méthaniers. Le PNUE rappelle que le Golfe, peu profond et semi-fermé, retient longtemps les hydrocarbures.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lewis Pugh a nagé 15 kilomètres dans le détroit d'Ormuz en trois jours en novembre 2026 ; il dit avoir vu un pétrolier attaqué le premier jour et un méthanier le lendemain.",
+      "Selon son témoignage, le pétrole atteint les côtes, les mangroves et les récifs coralliens, et les contaminants remontent la chaîne alimentaire jusqu'aux poissons et aux humains.",
+      "Le PNUE souligne que le Golfe est un bassin peu profond et semi-fermé, qui ne communique avec l'océan que par le détroit, et que les hydrocarbures y persistent souvent pendant des années."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois jours de nage au milieu des attaques",
+        "text": "Lewis Pugh, nageur d'endurance et parrain des océans des Nations unies, a nagé en novembre 2026 15 kilomètres dans le détroit d'Ormuz, en trois jours. Son objectif : montrer les effets sur la nature du conflit qui oppose les États-Unis et Israël à l'Iran. Dans un entretien publié le 25 novembre par le Programme des Nations unies pour l'environnement (PNUE), puis repris par ONU Info le 12 décembre, il raconte avoir vu un pétrolier attaqué le premier jour et un méthanier le lendemain, avec un incendie qui a duré toute la journée. Il affirme que des dizaines de navires sont visés chaque semaine ; ce chiffre est son estimation et n'a pas été vérifié de façon indépendante."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la pollution fait au Golfe",
+        "text": "Selon son témoignage, les attaques ont provoqué des marées noires dont les effets dureront des années : le pétrole s'échoue sur les côtes, pénètre dans les mangroves et atteint les récifs coralliens, des oiseaux sont mazoutés, et des dauphins et des tortues ingèrent des contaminants qui remontent jusqu'aux poissons et aux humains. Il redoute que des métaux lourds et des produits chimiques toxiques contaminent la mer pendant des décennies. Le PNUE rappelle que le Golfe est un bassin peu profond et semi-fermé, qui ne communique avec l'océan que par l'étroit détroit d'Ormuz, et que les hydrocarbures y persistent souvent pendant de nombreuses années. ONU Info ajoute que ces eaux chaudes et très salées souffrent déjà de décennies d'activités pétrolières et gazières, d'industrie et d'usines de dessalement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pas de nettoyage pendant les combats",
+        "text": "Pour Lewis Pugh, aucun nettoyage ne peut commencer tant que les combats continuent ; il appelle à leur arrêt et à la réouverture du détroit. Ni ONU Info ni le PNUE ne donnent de mesure chiffrée de la pollution : l'ampleur réelle des dégâts reste à établir par des relevés scientifiques, impossibles à mener sereinement en zone de guerre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Détroit d'Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre, 12 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1159986"
+      },
+      {
+        "label": "PNUE — Lewis Pugh, UN Patron of the Oceans, swims through the Strait of Hormuz, 25 novembre 2026",
+        "url": "https://www.unep.org/en/news-and-stories/story/lewis-pugh-un-patron-oceans-swims-through-strait-hormuz-highlight"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-11-25",
+    "flashcards": [
+      {
+        "question": "Pourquoi une marée noire dure-t-elle longtemps dans le Golfe ?",
+        "answer": "Parce que le Golfe est un bassin peu profond et semi-fermé, qui ne communique avec l'océan que par le détroit d'Ormuz : les hydrocarbures y persistent souvent pendant des années."
+      }
+    ]
+  },
+  {
+    "slug": "obesite-rare-astrazeneca-rachete-l-americain-rhythm-pour-10-1-milliards-de",
+    "title": "Obésité rare : AstraZeneca rachète l'américain Rhythm pour 10,1 milliards de dollars",
+    "summary": "Le 15 décembre 2026, le groupe pharmaceutique AstraZeneca a annoncé un accord pour racheter Rhythm Pharmaceuticals, laboratoire de Boston spécialisé dans les formes rares d'obésité, à 128 dollars par action en numéraire, soit environ 10,1 milliards de dollars. Un complément pouvant atteindre 14 dollars par action, lié à des étapes réglementaires, porterait le total à environ 11,2 milliards. La clôture est attendue au premier semestre 2027, sous réserve du vote des actionnaires de Rhythm et des autorisations.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "AstraZeneca paiera 128 dollars par action Rhythm en numéraire, soit une valeur d'environ 10,1 milliards de dollars, plus un droit conditionnel pouvant atteindre 14 dollars par action, soit environ 1,1 milliard.",
+      "Le prix comptant représente une prime de 48 % sur le cours de clôture du 3 novembre 2026 (86,44 dollars), avant les premières informations de presse sur l'opération.",
+      "Rhythm commercialise l'Imcivree (setmélanotide), approuvé notamment pour l'obésité hypothalamique acquise et le syndrome de Bardet-Biedl ; la clôture est attendue au premier semestre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rachat à 128 dollars par action",
+        "text": "Le 15 décembre 2026, AstraZeneca et Rhythm Pharmaceuticals ont annoncé un accord de rachat approuvé à l'unanimité par les conseils d'administration des deux sociétés. Les actionnaires de Rhythm recevront 128 dollars par action en numéraire, ce qui valorise les fonds propres du laboratoire à environ 10,1 milliards de dollars. Chaque action donne aussi droit à un certificat de valeur conditionnelle, non négociable, qui peut rapporter jusqu'à 14 dollars de plus si certaines étapes réglementaires sont franchies, soit environ 1,1 milliard de dollars au total. Le prix comptant représente une prime de 48 % sur le cours de clôture du 3 novembre 2026, à 86,44 dollars, et de 41 % sur le cours moyen pondéré des 30 jours précédents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que vend Rhythm",
+        "text": "Rhythm, installé à Boston, ne vise pas l'obésité courante mais des formes rares d'origine génétique ou cérébrale. Son médicament commercialisé, l'Imcivree (setmélanotide), est approuvé aux États-Unis pour réduire l'excès de poids chez des patients atteints d'obésité hypothalamique acquise, à partir de 4 ans, et chez des patients atteints du syndrome de Bardet-Biedl ou de certains déficits génétiques (POMC, PCSK1, LEPR) confirmés par un test, à partir de 2 ans. Le laboratoire développe aussi le bivamelagon, une molécule orale, et RM-718, une injection sous-cutanée. Selon BNN Bloomberg, son chiffre d'affaires a progressé d'environ 69 %, à environ 223 millions de dollars, sur les neuf mois à fin septembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Financement et calendrier",
+        "text": "AstraZeneca financera l'achat par une nouvelle dette, adossée à un crédit-relais entièrement engagé. Le groupe prévoit une baisse de quelques points de pourcentage de son bénéfice par action ajusté (dit « core ») jusqu'en 2029, puis une hausse à partir de 2030. La clôture est attendue au premier semestre 2027 ; elle dépend du vote des actionnaires de Rhythm et des autorisations réglementaires, et n'est donc pas acquise. Selon BNN Bloomberg, il s'agit de la plus grosse acquisition d'AstraZeneca depuis le rachat d'Alexion pour 39 milliards de dollars en 2021. Ce marché de niche se distingue de celui des traitements de l'obésité courante, dominé par Eli Lilly et Novo Nordisk."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AstraZeneca — communiqué déposé auprès de la SEC (formulaire 6-K), 15 décembre 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
+      },
+      {
+        "label": "Rhythm Pharmaceuticals — communiqué déposé auprès de la SEC (formulaire 8-K), 15 décembre 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+      },
+      {
+        "label": "BNN Bloomberg — AstraZeneca strikes US$11B deal for obesity drugmaker Rhythm, 15 décembre 2026",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/astrazeneca-strikes-us11b-deal-for-obesity-drugmaker-rhythm/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "dataCards": [
+      {
+        "id": "prime-rachat-rhythm",
+        "kind": "stat",
+        "headline": "Le prix comptant offert pour Rhythm dépasse de 48 % son cours de clôture du 3 novembre",
+        "source": {
+          "label": "AstraZeneca — formulaire 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
+        },
+        "asOf": "2026-11-03",
+        "imageQuery": "stock ticker screen",
+        "measure": {
+          "value": 48,
+          "unit": "%",
+          "label": "Prime sur le cours de clôture",
+          "scope": "Action Rhythm Pharmaceuticals",
+          "period": "Clôture du 3 novembre 2026",
+          "denominator": "Cours de clôture du 3 novembre 2026, 86,44 dollars"
+        }
+      },
+      {
+        "id": "etapes-rachat-rhythm",
+        "kind": "explication",
+        "headline": "Du feu vert des conseils à la clôture : ce qui reste à franchir",
+        "source": {
+          "label": "Rhythm Pharmaceuticals — formulaire 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+        },
+        "asOf": "2026-12-15",
+        "imageQuery": "shareholder meeting hall",
+        "steps": [
+          {
+            "label": "15 décembre 2026",
+            "text": "Les conseils d'administration des deux sociétés approuvent l'accord à l'unanimité.",
+            "nature": "fait"
+          },
+          {
+            "label": "Vote et autorisations",
+            "text": "Les actionnaires de Rhythm doivent voter, et les autorités doivent donner leur accord.",
+            "nature": "fait"
+          },
+          {
+            "label": "Premier semestre 2027",
+            "text": "Clôture attendue, si les conditions sont remplies.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel médicament commercialisé AstraZeneca obtient-il en rachetant Rhythm Pharmaceuticals ?",
+        "answer": "L'Imcivree (setmélanotide), un traitement de formes rares d'obésité, dont l'obésité hypothalamique acquise et le syndrome de Bardet-Biedl."
+      }
+    ]
+  },
+  {
+    "slug": "koko-1988-des-futs-toxiques-italiens-au-nigeria-a-l-origine-d-un-scandale",
+    "title": "Koko, 1988 : des fûts toxiques italiens au Nigeria, à l'origine d'un scandale mondial",
+    "summary": "En 1988, plus de 2 000 fûts, sacs et conteneurs de déchets dangereux, déversés illégalement par des hommes d'affaires italiens, sont découverts dans le village de pêcheurs de Koko, dans le sud du Nigeria. Les fuites rendent malades les habitants et 500 d'entre eux sont évacués. Le scandale s'inscrit dans l'indignation qui, selon le secrétariat de la convention de Bâle, a conduit à l'adoption de ce traité le 22 mars 1989. Il éclaire les débats actuels sur l'exportation de déchets et de matières à recycler hors d'Europe.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1988, plus de 2 000 fûts, sacs et conteneurs de déchets dangereux déversés illégalement par des hommes d'affaires italiens sont découverts à Koko, village de pêcheurs du sud du Nigeria, selon le PNUE.",
+      "Les conteneurs fuient, des habitants tombent malades et 500 sont évacués ; le Nigeria rappelle son ambassadeur à Rome et l'Italie affrète le Karin-B pour rapatrier les déchets.",
+      "La convention de Bâle, adoptée le 22 mars 1989 et entrée en vigueur le 5 mai 1992, répond selon son secrétariat à l'indignation suscitée par les déchets toxiques découverts en Afrique dans les années 1980."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un village de pêcheurs transformé en dépôt",
+        "text": "En 1988, plus de 2 000 fûts, sacs et conteneurs de déchets dangereux sont découverts à Koko, un village de pêcheurs du sud du Nigeria. Selon le Programme des Nations unies pour l'environnement (PNUE), des hommes d'affaires italiens les y avaient déversés illégalement, en les faisant passer pour des matériaux de construction ; le marchand prétendait qu'il s'agissait d'engrais destinés à aider des agriculteurs pauvres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des fûts qui fuient",
+        "text": "Plusieurs conteneurs ont fui. Le PNUE rapporte des maux d'estomac, des maux de tête, des troubles de la vue et des décès parmi les habitants, ainsi que l'évacuation de 500 personnes d'une zone rendue inhabitable. Au village, on parle encore des « fûts de la mort »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bras de fer diplomatique",
+        "text": "Selon le Journal de l'année 1989 de Larousse, le Nigeria emploie la manière forte : il rappelle son ambassadeur à Rome, emprisonne quinze personnes impliquées dans le scandale et menace d'exécuter les trafiquants. L'Italie affrète alors le porte-conteneurs allemand Karin-B pour rapporter les déchets, mais les autorités portuaires près de Ravenne refusent le débarquement. Durant l'été, l'Espagne, la France, la Grande-Bretagne et la RFA déclarent tour à tour le navire indésirable ; il faut attendre l'automne pour qu'il termine son voyage dans un port italien."
+      },
+      {
+        "kind": "fait",
+        "heading": "Bâle puis Bamako",
+        "text": "Selon le secrétariat de la convention de Bâle, le texte est né de l'indignation provoquée dans les années 1980 par la découverte de déchets toxiques importés en Afrique et dans d'autres pays en développement : des règles plus strictes dans les pays industrialisés avaient renchéri l'élimination, poussant certains opérateurs à chercher des destinations moins réglementées. La convention est adoptée à l'unanimité le 22 mars 1989 à Bâle, lors d'une conférence réunissant 116 États, et entre en vigueur le 5 mai 1992. En janvier 1991, douze pays de l'Organisation de l'unité africaine négocient à Bamako une convention propre au continent, entrée en vigueur en 1998, selon le PNUE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'histoire compte encore",
+        "text": "Le secrétariat de la convention de Bâle ne cite pas Koko nommément : il évoque plus largement les scandales africains des années 1980. Le PNUE, lui, cite Koko parmi les incidents que les traités sur les déchets dangereux, dont celui de Bâle, doivent empêcher de se reproduire. Cette histoire éclaire les débats actuels : l'Union européenne encadre aujourd'hui l'exportation de déchets et de matières destinées au recyclage, précisément pour éviter que la fin de vie de ses produits ne soit reportée sur des pays moins armés pour la traiter."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNUE – Convention de Bamako",
+        "url": "https://www.unep.org/news-and-stories/press-release/bamako-convention-preventing-africa-becoming-dumping-ground-toxic"
+      },
+      {
+        "label": "Secrétariat de la convention de Bâle – Historique",
+        "url": "https://www.basel.int/TheConvention/Overview/History/Overview/tabid/3405/Default.aspx"
+      },
+      {
+        "label": "Larousse – Journal de l'année, édition 1989 : « L'invasion des déchets »",
+        "url": "https://www.larousse.fr/archives/journaux_annee/1989/137/l_invasion_des_dechets"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a-t-on découvert à Koko, au Nigeria, en 1988 ?",
+        "answer": "Plus de 2 000 fûts, sacs et conteneurs de déchets dangereux déversés illégalement par des hommes d'affaires italiens dans ce village de pêcheurs."
+      },
+      {
+        "question": "Quand la convention de Bâle sur les déchets dangereux a-t-elle été adoptée ?",
+        "answer": "Le 22 mars 1989, à Bâle ; elle est entrée en vigueur le 5 mai 1992."
+      },
+      {
+        "question": "Quelle convention africaine a suivi celle de Bâle sur les déchets dangereux ?",
+        "answer": "La convention de Bamako, négociée en janvier 1991 par douze pays de l'Organisation de l'unité africaine et entrée en vigueur en 1998."
+      },
+      {
+        "question": "Pourquoi des déchets dangereux étaient-ils envoyés vers des pays en développement dans les années 1980 ?",
+        "answer": "Des règles plus strictes dans les pays industrialisés avaient renchéri leur élimination, poussant des opérateurs vers des pays moins réglementés."
+      }
+    ]
+  },
+  {
+    "slug": "janvier-1994-le-franc-cfa-perd-la-moitie-de-sa-valeur-face-au-franc-francais",
+    "title": "Janvier 1994 : le franc CFA perd la moitié de sa valeur face au franc français",
+    "summary": "En janvier 1994, les pays de la zone franc dévaluent le franc CFA de 50 % : il faut désormais 100 francs CFA pour un franc français, contre 50 depuis 1960. La décision s'accompagne de l'adoption des traités fondateurs de deux unions économiques et monétaires, l'UEMOA à l'ouest et la CEMAC au centre. La Banque de France date la dévaluation du 11 janvier 1994, la BCEAO du 12. Un épisode qui éclaire les débats actuels sur l'avenir de la monnaie en Afrique de l'Ouest.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En janvier 1994, le franc CFA est dévalué de 50 % et le franc comorien de 33 %, selon la Banque de France ; la parité passe de 50 à 100 francs CFA pour un franc français, selon la BCEAO.",
+      "La dévaluation s'accompagne de l'adoption des traités fondateurs de l'UEMOA, à Dakar le 10 janvier 1994, et de la CEMAC, à N'Djamena le 16 mars 1994.",
+      "Le franc CFA, créé le 26 décembre 1945, signifiait alors « franc des Colonies françaises d'Afrique » ; il est arrimé à l'euro depuis le 1er janvier 1999, à 655,957 francs CFA pour un euro."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une monnaie née en 1945",
+        "text": "Selon la Banque centrale des États de l'Afrique de l'Ouest (BCEAO), le franc CFA est créé le 26 décembre 1945, le jour où la France ratifie les accords de Bretton Woods ; le sigle signifie alors « franc des Colonies françaises d'Afrique ». Le 1er janvier 1960, avec l'instauration du nouveau franc français, la parité est fixée à 0,02 franc français pour un franc CFA. Elle reste inchangée pendant plus de trois décennies."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une dévaluation de moitié",
+        "text": "En janvier 1994, le franc CFA est dévalué de 50 % et le franc comorien, monnaie des Comores, de 33 %, selon la Banque de France, qui date la décision du 11 janvier 1994. Le tableau historique de la BCEAO indique le 12 janvier 1994, date de la nouvelle parité de 0,01 franc français pour un franc CFA : il faut désormais 100 francs CFA pour un franc français, au lieu de 50."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux unions économiques",
+        "text": "Selon la Banque de France, la dévaluation s'est accompagnée d'un approfondissement des unions monétaires, avec l'adoption des traités fondateurs de deux unions économiques et monétaires. L'Union économique et monétaire ouest-africaine (UEMOA) est fondée à Dakar le 10 janvier 1994, dans le contexte de la dévaluation, et la Communauté économique et monétaire de l'Afrique centrale (CEMAC) le 16 mars 1994 à N'Djamena. Le 1er janvier 1999, le franc CFA est arrimé à l'euro, à 655,957 francs CFA pour un euro."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un souvenir qui pèse sur les débats",
+        "text": "Les deux sources consultées ne détaillent pas les raisons économiques de la dévaluation ni ses effets sur les prix et les revenus, qui restent débattus par les économistes. L'épisode demeure néanmoins une référence dans les discussions sur l'avenir monétaire de l'Afrique de l'Ouest, où le projet de monnaie commune Eco est toujours à l'agenda de la Cédéao."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCEAO – Histoire du franc CFA",
+        "url": "https://www.bceao.int/fr/content/histoire-du-Franc-cfa"
+      },
+      {
+        "label": "Banque de France – Coopérations monétaires Afrique-France (« Un peu d'histoire »)",
+        "url": "https://www.banque-france.fr/fr/banque-de-france/gouvernance-forte-et-transparente/ecosysteme-mondial/partenariat-afrique-france"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "De combien le franc CFA a-t-il été dévalué en janvier 1994 ?",
+        "answer": "De 50 % : il a fallu 100 francs CFA pour un franc français, au lieu de 50."
+      },
+      {
+        "question": "Que signifiait le sigle CFA à la création de la monnaie en 1945 ?",
+        "answer": "Franc des Colonies françaises d'Afrique."
+      },
+      {
+        "question": "Quelles unions économiques et monétaires ont été fondées en 1994 dans la zone franc ?",
+        "answer": "L'UEMOA, fondée à Dakar le 10 janvier 1994, et la CEMAC, fondée à N'Djamena le 16 mars 1994."
+      },
+      {
+        "question": "Quelle est la parité du franc CFA avec l'euro depuis 1999 ?",
+        "answer": "655,957 francs CFA pour un euro, depuis le 1er janvier 1999."
+      }
+    ]
+  },
+  {
+    "slug": "azf-21-septembre-2001-l-explosion-de-nitrate-d-ammonium-qui-a-devaste-toulouse",
+    "title": "AZF, 21 septembre 2001 : l'explosion de nitrate d'ammonium qui a dévasté Toulouse",
+    "summary": "Le 21 septembre 2001 à 10 h 17, un stock de nitrate d'ammonium explose dans l'usine d'engrais AZF de Grande Paroisse, filiale de TotalFinaElf, à Toulouse. Bilan : 31 morts, des milliers de blessés et plus de 25 000 logements endommagés, selon la base ARIA du ministère de l'Écologie. La catastrophe a relancé le débat sur les usines à risque proches des villes, toujours d'actualité.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 21 septembre 2001 à 10 h 17, entre 20 et 120 tonnes de nitrate d'ammonium déclassé explosent dans le bâtiment 221, l'équivalent de 20 à 40 tonnes de TNT.",
+      "La base ARIA recense 31 morts, plus de 30 blessés graves, 2 442 blessés comptés au 17 octobre 2001 et 25 550 logements endommagés, dont plus de 1 000 détruits.",
+      "La cause reste débattue ; en appel, en 2012, Grande Paroisse et son ancien directeur sont reconnus coupables d'homicides involontaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "10 h 17, le hangar 221",
+        "text": "Selon la fiche de la base ARIA, tenue par le ministère de l'Écologie, l'explosion se produit le 21 septembre 2001 à 10 h 17 dans le bâtiment 221 de l'usine d'engrais AZF, à Toulouse. Entre 20 et 120 tonnes de nitrate d'ammonium déclassé détonent, soit l'équivalent de 20 à 40 tonnes de TNT. La secousse est mesurée à 3,4 sur l'échelle de Richter et laisse un cratère ovale de 65 mètres sur 45, profond de 7 mètres. Le rapport sanitaire de l'Institut de veille sanitaire indique que 300 à 400 tonnes de ce produit étaient stockées dans le bâtiment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan humain et matériel considérable",
+        "text": "La base ARIA recense 31 morts, dont 21 sur le site, plus de 30 blessés graves et 2 442 blessés comptés par les autorités au 17 octobre 2001. Plus de 8 000 personnes consultent un médecin pour un stress post-traumatique aigu dans les semaines suivantes. 25 550 logements sont endommagés, dont 11 180 gravement et plus de 1 000 détruits ; 82 écoles, 19 collèges et 15 lycées sont touchés. Les assureurs estiment les dommages entre 1,5 et 2,3 milliards d'euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une cause toujours débattue",
+        "text": "Un rapport d'experts de mai 2006 attribue l'explosion à quelques dizaines de kilogrammes de dichloroisocyanurate de sodium mélangés à 500 kg de nitrate d'ammonium, une vingtaine de minutes avant la détonation, mais la cause reste contestée. En 2009, le tribunal correctionnel relaxe les prévenus au bénéfice du doute. Le 24 septembre 2012, la cour d'appel déclare Grande Paroisse et son ancien directeur coupables d'homicides et blessures involontaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La ville au contact de l'usine",
+        "text": "AZF a montré ce qu'il en coûte quand une usine classée à haut risque se retrouve entourée de logements et d'écoles. La fiche ARIA rappelle qu'une loi sur les risques technologiques a suivi, le 30 juillet 2003, avec des outils de délaissement et d'expropriation autour des sites. La question de la cohabitation entre sites industriels dangereux et habitants reste posée à chaque projet de réindustrialisation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique, base ARIA (BARPI) : fiche de l'accident AZF de Toulouse",
+        "url": "https://www.aria.developpement-durable.gouv.fr/wp-content/files_mf/A21329_ips21329_008.pdf"
+      },
+      {
+        "label": "Institut de veille sanitaire (archives de Santé publique France) : conséquences sanitaires de l'explosion à l'usine Grande Paroisse, rapport intermédiaire, mai 2002",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/79537_10057-ps.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel produit a explosé à l'usine AZF de Toulouse le 21 septembre 2001 ?",
+        "answer": "Du nitrate d'ammonium déclassé, entre 20 et 120 tonnes, stocké dans le bâtiment 221."
+      },
+      {
+        "question": "Combien de morts la catastrophe d'AZF a-t-elle faits ?",
+        "answer": "31 morts, dont 21 sur le site, selon la base ARIA."
+      },
+      {
+        "question": "Combien de logements ont été endommagés par l'explosion d'AZF ?",
+        "answer": "25 550 logements, dont 11 180 gravement et plus de 1 000 détruits."
+      }
+    ]
+  },
+  {
     "slug": "volkswagen-18-septembre-2015-le-logiciel-truqueur-qui-a-coute-des-milliards-au",
     "title": "Volkswagen, 18 septembre 2015 : le logiciel truqueur qui a coûté des milliards au groupe",
     "summary": "Le 18 septembre 2015, l'Agence américaine de protection de l'environnement accuse Volkswagen d'avoir équipé ses diesels d'un logiciel qui détecte les tests d'émissions. Environ 590 000 véhicules sont concernés aux États-Unis. En janvier 2017, le constructeur plaide coupable et accepte 4,3 milliards de dollars de sanctions pénales et civiles. Une affaire qui éclaire la place prise par la conformité réglementaire dans la vie des entreprises.",

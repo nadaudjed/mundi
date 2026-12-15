@@ -1,5 +1,604 @@
 [
   {
+    "slug": "billets-en-euros-la-bce-choisit-des-rivieres-et-des-oiseaux-pour-sa-future-serie",
+    "title": "Billets en euros : la BCE choisit des rivières et des oiseaux pour sa future série",
+    "summary": "Le 14 décembre 2026, la Banque centrale européenne a retenu le thème « Rivières et oiseaux : la résilience dans la diversité », conçu par l'Atelier Goppel-Toperngpong, pour la prochaine série de billets en euros. Le choix s'est fait parmi dix propositions dévoilées en juillet 2026, après deux enquêtes publiques. Les premières coupures sont attendues au début des années 2030 ; les billets actuels garderont leur valeur. Faits tirés du communiqué de la BCE et du site irlandais TheJournal.ie ; le graphisme peut encore évoluer avant la production.",
+    "topic": "economie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil des gouverneurs de la BCE a choisi, le 14 décembre 2026, la proposition fondée sur le thème « Rivières et oiseaux : la résilience dans la diversité », créée par l'Atelier Goppel-Toperngpong.",
+      "Selon la BCE, ce projet a reçu le plus d'avis favorables dans une enquête en ligne qui a réuni près de 10 millions de réponses et dans une enquête auprès d'un échantillon représentatif de 21 000 citoyens de la zone euro.",
+      "Les premières coupures de la nouvelle série devraient entrer en circulation au début des années 2030 ; les billets des séries précédentes conserveront leur valeur et continueront de circuler."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un thème retenu parmi dix propositions",
+        "text": "La Banque centrale européenne a annoncé le 14 décembre 2026 que la proposition H, fondée sur le thème « Rivières et oiseaux : la résilience dans la diversité », servira de base à la prochaine série de billets en euros. Le graphisme a été conçu par l'Atelier Goppel-Toperngpong. Le Conseil des gouverneurs l'a choisi parmi les dix propositions dévoilées en juillet 2026 à l'issue d'un concours ouvert dans toute l'Union européenne, en tenant compte des conclusions d'un jury indépendant et des résultats de deux enquêtes publiques. L'autre thème en lice, consacré à la culture européenne, aurait fait figurer des personnalités comme Maria Callas, Ludwig van Beethoven ou Marie Curie, rappelle le site irlandais TheJournal.ie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des oiseaux, des cours d'eau et des institutions",
+        "text": "Le projet associe des oiseaux et des paysages d'eau européens à des institutions de l'Union. Selon TheJournal.ie, le billet de 5 euros montrerait un tichodrome échelette et le Parlement européen, celui de 10 euros un martin-pêcheur et la Commission européenne, celui de 20 euros des guêpiers et la BCE, celui de 50 euros une cigogne blanche et la Cour de justice de l'UE, celui de 100 euros une avocette et le Conseil européen ainsi que le Conseil de l'UE, et celui de 200 euros un fou de Bassan et la Cour des comptes européenne. La présidente de la BCE, Christine Lagarde, estime que rivières et oiseaux symbolisent la liberté et le lien avec la nature."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à faire",
+        "text": "Le choix d'un thème n'est pas la fin du processus. Selon la BCE, le graphisme doit encore être développé avant d'être transformé en billets réels et de passer en production ; la nouvelle série intégrera des signes de sécurité améliorés et devrait avoir un moindre impact environnemental. Le calendrier reste indicatif : la banque centrale parle d'une entrée en circulation des premières coupures au début des années 2030, sans date précise. D'ici là et ensuite, les billets actuels restent valables et circuleront en parallèle. La BCE présente cette nouvelle série comme un moyen de garder l'argent liquide sûr, accessible et efficace."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale européenne — ECB selects design for new euro banknotes, 14 décembre 2026",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+      },
+      {
+        "label": "TheJournal.ie — Birds beat Beethoven: Here's the new look chosen for euro banknotes, 14 décembre 2026",
+        "url": "https://www.thejournal.ie/new-euro-notes-central-bank-7258443-Dec2026/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "dataCards": [
+      {
+        "id": "echantillon-enquete-billets",
+        "kind": "stat",
+        "headline": "21 000 citoyens de la zone euro interrogés dans l'enquête représentative sur les futurs billets",
+        "source": {
+          "label": "Banque centrale européenne",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "survey questionnaire form",
+        "measure": {
+          "value": 21000,
+          "unit": "personnes",
+          "label": "Taille de l'échantillon représentatif",
+          "scope": "Citoyens de la zone euro",
+          "period": "2026"
+        },
+        "context": "Une enquête en ligne ouverte à tous a, en parallèle, réuni près de 10 millions de réponses."
+      },
+      {
+        "id": "etapes-nouveaux-billets",
+        "kind": "explication",
+        "headline": "Du concours à la circulation : les étapes de la future série de billets",
+        "source": {
+          "label": "Banque centrale européenne",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "banknote printing press",
+        "steps": [
+          {
+            "label": "Juillet 2026",
+            "text": "Dix propositions issues d'un concours européen sont dévoilées.",
+            "nature": "fait"
+          },
+          {
+            "label": "Enquêtes",
+            "text": "Deux enquêtes publiques recueillent l'avis des citoyens.",
+            "nature": "fait"
+          },
+          {
+            "label": "14 décembre 2026",
+            "text": "Le Conseil des gouverneurs retient le thème « Rivières et oiseaux ».",
+            "nature": "fait"
+          },
+          {
+            "label": "Début des années 2030",
+            "text": "Les premières coupures doivent entrer en circulation, après développement du graphisme et production.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel thème la BCE a-t-elle retenu en décembre 2026 pour sa future série de billets en euros ?",
+        "answer": "Le thème « Rivières et oiseaux : la résilience dans la diversité », conçu par l'Atelier Goppel-Toperngpong."
+      },
+      {
+        "question": "Quand les premiers billets de la nouvelle série en euros doivent-ils entrer en circulation ?",
+        "answer": "Au début des années 2030, selon la BCE ; les billets actuels conserveront leur valeur."
+      }
+    ]
+  },
+  {
+    "slug": "pakistan-la-banque-centrale-garde-son-taux-a-12-l-inflation-reflue-a-9-7",
+    "title": "Pakistan : la banque centrale garde son taux à 12 %, l'inflation reflue à 9,7 %",
+    "summary": "Le 14 décembre 2026, le comité de politique monétaire de la Banque d'État du Pakistan a maintenu à l'unanimité son taux directeur à 12 %. L'inflation est revenue à 9,7 % sur un an en novembre, contre 10,3 % en septembre, mais reste loin de la cible de 5 à 7 % visée à moyen terme. Les réserves de change atteignaient environ 21,8 milliards de dollars au 11 décembre. Faits tirés de Business Recorder, The Nation et Radio Pakistan, qui reprennent le communiqué de la banque centrale.",
+    "topic": "finance",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque d'État du Pakistan a laissé son taux directeur inchangé à 12 % le 14 décembre 2026, lors de la dernière réunion de l'année de son comité de politique monétaire.",
+      "L'inflation a reculé à 9,7 % sur un an en novembre, après 10,3 % en septembre ; la banque centrale vise une fourchette de 5 à 7 % à moyen terme.",
+      "Les réserves de change de la banque centrale ont atteint environ 21,8 milliards de dollars au 11 décembre, et la croissance est attendue près du milieu de la fourchette de 3,5 à 4,5 % pour l'exercice 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un taux inchangé, à l'unanimité",
+        "text": "Le comité de politique monétaire de la Banque d'État du Pakistan a décidé le lundi 14 décembre 2026 de maintenir son taux directeur à 12 %, une décision prise à l'unanimité selon le quotidien économique Business Recorder. La radio publique Radio Pakistan a annoncé la décision le jour même. C'est la dernière réunion de l'année du comité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit la banque centrale",
+        "text": "Selon le communiqué repris par Business Recorder et The Nation, l'inflation globale est revenue à 9,7 % sur un an en novembre, contre 10,3 % en septembre. La banque centrale veut la ramener dans sa fourchette cible de 5 à 7 % à moyen terme. Ses réserves de change ont progressé à environ 21,8 milliards de dollars au 11 décembre. Elle s'attend à une croissance du PIB réel proche du milieu de la fourchette de 3,5 à 4,5 % prévue pour l'exercice 2027, qui court de juillet 2026 à juin 2027. Le comité note que les prix mondiaux du pétrole ont légèrement baissé mais restent élevés et volatils."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi attendre",
+        "text": "Avec un taux de 12 % et une inflation de 9,7 %, le taux d'intérêt reste supérieur à la hausse des prix, ce qui maintient une politique plutôt restrictive. L'inflation a commencé à reculer, mais elle dépasse encore nettement la cible, et le prix du pétrole reste une source d'incertitude. La banque centrale préfère donc observer avant de bouger. Le communiqué ne donne pas d'indication précise sur sa prochaine décision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Business Recorder — SBP maintains key policy rate at 12pc, 15 décembre 2026",
+        "url": "https://www.brecorder.com/news/40453679/sbp-maintains-key-policy-rate-at-12pc"
+      },
+      {
+        "label": "The Nation — SBP keeps policy rate unchanged at 12pc amid volatile global oil prices, 15 décembre 2026",
+        "url": "https://www.nation.com.pk/15-Dec-2026/sbp-keeps-policy-rate-unchanged-12pc-amid-volatile-global"
+      },
+      {
+        "label": "Radio Pakistan — SBP decides to keep policy rate unchanged at 12%, 14 décembre 2026",
+        "url": "https://www.radio.gov.pk/14-12-2026/sbp-decides-to-keep-policy-rate-unchanged-at-12"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quelle fourchette d'inflation la Banque d'État du Pakistan vise-t-elle à moyen terme ?",
+        "answer": "Une inflation comprise entre 5 et 7 %."
+      }
+    ]
+  },
+  {
+    "slug": "stellantis-va-arreter-neuf-usines-nord-americaines-jusqu-a-huit-semaines-debut",
+    "title": "Stellantis va arrêter neuf usines nord-américaines jusqu'à huit semaines début 2027",
+    "summary": "Le 14 décembre 2026, Stellantis a annoncé des arrêts de production au premier trimestre 2027 dans neuf usines d'assemblage aux États-Unis, au Canada et au Mexique, pour réduire les stocks de véhicules et adapter la production à la demande. L'usine de Windsor, en Ontario, est la plus touchée avec huit semaines d'arrêt ; toutes les usines concernées s'arrêtent la semaine du 4 janvier. Faits tirés des sites spécialisés Motor Illustrated et Mopar Insiders ; le calendrier au-delà de janvier peut encore changer.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Stellantis arrêtera neuf usines d'assemblage nord-américaines au premier trimestre 2027 ; toutes s'arrêtent la semaine du 4 janvier, selon Motor Illustrated et Mopar Insiders.",
+      "Windsor, au Canada, perd huit semaines, dont six consécutives en début d'année ; Toluca au Mexique et Mack à Detroit perdent six semaines chacune.",
+      "Le groupe dit vouloir ramener ses stocks à des niveaux plus gérables, réduire ses coûts et soulager ses concessionnaires, dans le cadre de son plan FaSTLAne 2030."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Neuf usines à l'arrêt en janvier",
+        "text": "Stellantis a annoncé le lundi 14 décembre 2026 un programme d'arrêts de production pour le premier trimestre 2027 dans neuf usines d'assemblage d'Amérique du Nord. Toutes s'arrêtent la semaine du 4 janvier. L'usine de Windsor, en Ontario, qui produit la Chrysler Pacifica et la Dodge Charger, est la plus touchée : six semaines consécutives à partir du 4 janvier, puis deux semaines prévues en mars. Au Mexique, l'usine de Toluca, qui assemble notamment la Jeep Compass, s'arrête six semaines, de janvier à la semaine du 8 février. À Detroit, l'usine Mack, qui produit la Jeep Grand Cherokee, perd six semaines réparties entre janvier, février et mars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les autres sites concernés",
+        "text": "Aux États-Unis, l'usine de Warren Truck, dans le Michigan, s'arrête deux semaines en janvier et deux en mars. Toledo North, dans l'Ohio, qui produit la Jeep Wrangler, s'arrête tout le mois de janvier et la semaine du 15 mars. Toledo South s'arrête la première semaine de janvier, puis à partir de la semaine du 15 février pour adapter ses chaînes au futur Ram Dakota, jusqu'à la semaine du 29 mars. Jefferson et Sterling Heights, dans le Michigan, s'arrêtent une semaine en janvier, comme les trois ateliers de Saltillo, au Mexique. Les activités d'emboutissage et de motorisation adapteront aussi leurs horaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des stocks trop élevés",
+        "text": "Selon les deux sites spécialisés, Stellantis justifie ces arrêts par les conditions actuelles du marché et par la volonté de ramener les stocks de véhicules à des niveaux plus gérables. Le groupe y voit un moyen de réduire ses coûts et d'améliorer la santé financière de son réseau de concessionnaires, dans le cadre de son plan stratégique FaSTLAne 2030. Mopar Insiders rappelle qu'en juin, les stocks des concessionnaires américains étaient en hausse de 43 % sur un an. Le calendrier au-delà de janvier peut encore changer, et le nombre de salariés concernés n'est pas précisé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Motor Illustrated — Stellantis Slashes North American Production with Windsor Among Hardest Hit, 14 décembre 2026",
+        "url": "https://motorillustrated.com/stellantis-slashes-north-american-production-with-windsor-among-hardest-hit/204754/"
+      },
+      {
+        "label": "Mopar Insiders — Stellantis Production Cuts: Q1 2027 Plant Shutdown Schedule, 14 décembre 2026",
+        "url": "https://moparinsiders.com/stellantis-production-cuts-2027-plant-shutdown-schedule/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Pourquoi Stellantis arrête-t-il neuf usines nord-américaines début 2027 ?",
+        "answer": "Pour ramener ses stocks de véhicules à des niveaux plus gérables et adapter la production à la demande, selon le groupe."
+      }
+    ]
+  },
+  {
+    "slug": "gabon-eramet-comilog-reserve-un-terrain-a-nkok-pour-son-usine-d-oxyde-de",
+    "title": "Gabon : Eramet Comilog réserve un terrain à Nkok pour son usine d'oxyde de manganèse",
+    "summary": "Le 14 décembre 2026, Eramet Comilog a réservé un terrain de 3 hectares dans la zone économique spéciale de Nkok, près de Libreville, pour une future usine de 60 000 tonnes d'oxyde de manganèse par an, destinée aux batteries et aux aciers à haute performance. L'investissement est estimé à environ 24 milliards de francs CFA ; la décision finale est attendue au premier semestre 2027. Faits tirés des quotidiens gabonais L'Union et Gabon Media Time ; le projet reste au stade des études.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Eramet Comilog a réservé 3 hectares dans la zone d'investissement spéciale de Nkok, à moins de 30 km de Libreville, pour une usine de transformation du manganèse.",
+      "L'usine produirait 60 000 tonnes d'oxyde de manganèse par an pour les batteries et les aciers à haute performance, pour un investissement d'environ 24 milliards de francs CFA et une centaine d'emplois.",
+      "Le projet est en phase d'études d'ingénierie détaillées ; la décision finale d'investissement pourrait intervenir au premier semestre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un terrain réservé à Nkok",
+        "text": "La filiale gabonaise du groupe minier français Eramet, Eramet Comilog, a réservé un terrain de 3 hectares dans la zone d'investissement spéciale de Nkok, dans la province de l'Estuaire, à moins de 30 kilomètres de Libreville, ont rapporté le 14 décembre 2026 les quotidiens L'Union et Gabon Media Time. Un protocole d'accord a été signé à cet effet avec la Zone économique spéciale du Gabon, selon Gabon Media Time. Le site doit accueillir une unité de transformation du minerai de manganèse en oxyde de manganèse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Capacité, coût et calendrier",
+        "text": "L'usine aurait une capacité de 60 000 tonnes d'oxyde de manganèse par an, pour un investissement d'environ 24 milliards de francs CFA, et créerait une centaine d'emplois. La production viserait les marchés des batteries et des aciers à haute performance. Le projet en est aux études d'ingénierie détaillées, dernière étape avant la décision finale d'investissement, qui pourrait être prise au premier semestre 2027. Gabon Media Time évoque une mise en service au second semestre 2028. Des travaux préparatoires doivent commencer dans les prochaines semaines. Cette étape intervient moins de cinq mois après le protocole d'accord signé le 20 juillet 2026 entre l'État gabonais, Eramet et Eramet Comilog sur la transformation locale du manganèse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Transformer sur place plutôt qu'exporter le minerai",
+        "text": "Ce projet vise à transformer une partie du minerai dans le pays plutôt que de l'exporter brut. Le procédé prévu remplace le coke par du charbon de bois local, le site étant proche d'un bassin de production de charbon de bois. Plusieurs étapes restent à franchir : tant que la décision finale d'investissement n'est pas prise, la capacité, le coût et le calendrier sont des objectifs, pas des engagements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "L'Union (Gabon) — Industrie : Eramet Comilog va construire une usine de production d'oxyde de manganèse à Nkok, 14 décembre 2026",
+        "url": "https://www.union.sonapresse.com/fr/industrie-eramet-comilog-va-construire-une-usine-de-production-doxyde-de-manganese-nkok"
+      },
+      {
+        "label": "Gabon Media Time — Nkok : Eramet Comilog avance sur sa future usine d'oxyde de manganèse de 60 000 tonnes/an, 14 décembre 2026",
+        "url": "https://gabonmediatime.com/nkok-eramet-comilog-avance-sur-sa-future-usine-doxyde-de-manganese-de-60-000-tonnes-an/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quelle matière l'usine prévue par Eramet Comilog à Nkok doit-elle produire, et pour quels usages ?",
+        "answer": "De l'oxyde de manganèse, environ 60 000 tonnes par an, destiné aux batteries et aux aciers à haute performance."
+      }
+    ]
+  },
+  {
+    "slug": "epr2-edf-prend-sa-decision-finale-d-investissement-pour-les-six-premiers",
+    "title": "EPR2 : EDF prend sa décision finale d'investissement pour les six premiers réacteurs",
+    "summary": "Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision finale d'investissement pour les six premiers réacteurs EPR2, à Penly, Gravelines et Bugey, sur la base d'un coût estimé à 72,8 milliards d'euros de 2020. Un prêt public couvrira 60 % du coût et un contrat pour différence garantira environ 100 euros par mégawattheure pendant 40 ans par réacteur. Le premier réacteur, à Penly, est visé pour 2038. Faits tirés du communiqué d'EDF, de l'American Nuclear Society et de la Société française d'énergie nucléaire ; le financement doit encore être approuvé par la Commission européenne.",
+    "topic": "energie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le conseil d'administration d'EDF a autorisé le 10 décembre 2026 la décision finale d'investissement pour six réacteurs EPR2, deux à Penly, deux à Gravelines et deux au Bugey.",
+      "Le coût est estimé à 72,8 milliards d'euros de 2020 ; un prêt public, à 0 % pendant la construction puis 3 % en exploitation, en couvrira 60 %, et EDF financera le reste.",
+      "Un contrat pour différence garantira environ 100 euros par mégawattheure, en euros de 2024, pendant 40 ans par réacteur ; la mise en service du premier, à Penly, est visée en 2038."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le feu vert d'EDF",
+        "text": "Le conseil d'administration d'EDF a autorisé le 10 décembre 2026 la décision finale d'investissement pour la première phase du programme EPR2 : six réacteurs à eau sous pression, construits par paires à Penly, Gravelines et Bugey. La décision repose sur un coût estimé à 72,8 milliards d'euros de 2020. Selon l'American Nuclear Society, qui cite Reuters, ce coût dépasse 90 milliards d'euros une fois l'inflation prise en compte. Le PDG d'EDF, Bernard Fontana, y voit une étape décisive de la politique énergétique française."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment le programme sera financé",
+        "text": "Selon EDF, un prêt public couvrira 60 % du coût estimé du projet, avec un taux d'intérêt de 0 % pendant la construction et un taux fixe de 3 % pendant l'exploitation ; EDF financera les 40 % restants, précise la Société française d'énergie nucléaire. Un contrat pour différence assurera un soutien de 40 ans par réacteur, à un prix d'environ 100 euros par mégawattheure en euros de 2024. Ce schéma doit encore être approuvé par la Commission européenne, à laquelle il a été soumis le 19 novembre 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Calendrier et suite du programme",
+        "text": "EDF confirme l'objectif d'une mise en service du premier réacteur à Penly en 2038, les suivants devant entrer en service tous les 12 à 18 mois. Le conseil a aussi lancé les études pour huit réacteurs supplémentaires, à Chinon, Nogent-sur-Seine, Creys-Mépieu et au Blayais, avec l'objectif de préparer une décision finale d'investissement en 2030."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les incertitudes",
+        "text": "Une décision finale d'investissement engage l'entreprise, mais ne garantit ni le coût ni le calendrier. Les chiffres sont exprimés en euros de 2020 pour le coût et en euros de 2024 pour le prix garanti, ce qui empêche de les comparer directement à des prix d'aujourd'hui. L'accord européen sur l'aide publique reste à obtenir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDF (GlobeNewswire) — The EDF Board of Directors authorises the final investment decision for the first 6 reactors of the EPR2 programme, 10 décembre 2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+      },
+      {
+        "label": "American Nuclear Society — EDF approves final investment decision for six new reactors, 14 décembre 2026",
+        "url": "https://www.ans.org/news/2026-12-14/article-8661/edf-approves-final-investment-decision-for-six-new-reactors/"
+      },
+      {
+        "label": "Sfen, Revue générale nucléaire — EPR2 : avec la décision finale d'investissement, EDF entre dans le temps de la réalisation, 11 décembre 2026",
+        "url": "https://www.sfen.org/rgn/epr2-avec-la-decision-finale-dinvestissement-edf-entre-dans-le-temps-de-la-realisation/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "dataCards": [
+      {
+        "id": "cout-six-epr2",
+        "kind": "stat",
+        "headline": "72,8 milliards d'euros de 2020 : le coût estimé des six premiers EPR2",
+        "source": {
+          "label": "EDF",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+        },
+        "asOf": "2026-12-10",
+        "note": "Coût en euros constants de 2020, hors inflation.",
+        "imageQuery": "nuclear construction site crane",
+        "measure": {
+          "value": 72.8,
+          "unit": "milliards d'euros (euros de 2020)",
+          "label": "Coût estimé de construction",
+          "scope": "Six réacteurs EPR2 à Penly, Gravelines et Bugey",
+          "period": "Programme EPR2, phase 1",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "part-pret-public-epr2",
+        "kind": "stat",
+        "headline": "Un prêt public couvrira 60 % du coût estimé du programme",
+        "source": {
+          "label": "EDF",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "government treasury building",
+        "measure": {
+          "value": 60,
+          "unit": "%",
+          "label": "Part du coût couverte par le prêt public",
+          "scope": "Six premiers EPR2",
+          "period": "Programme EPR2, phase 1",
+          "denominator": "coût estimé du projet"
+        },
+        "context": "Taux de 0 % pendant la construction, puis 3 % pendant l'exploitation."
+      },
+      {
+        "id": "prix-garanti-epr2",
+        "kind": "stat",
+        "headline": "Un prix garanti d'environ 100 euros par mégawattheure pendant 40 ans",
+        "source": {
+          "label": "EDF",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+        },
+        "asOf": "2026-12-10",
+        "imageQuery": "electricity meter",
+        "measure": {
+          "value": 100,
+          "unit": "€/MWh (euros de 2024)",
+          "label": "Prix du contrat pour différence, environ",
+          "scope": "Chaque réacteur EPR2 de la phase 1",
+          "period": "40 ans par réacteur"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que prévoit le contrat pour différence accordé aux six premiers EPR2 ?",
+        "answer": "Un soutien de 40 ans par réacteur, à un prix d'environ 100 euros par mégawattheure en euros de 2024."
+      },
+      {
+        "question": "Où seront construits les six premiers réacteurs EPR2 d'EDF ?",
+        "answer": "Par paires à Penly, Gravelines et Bugey ; le premier, à Penly, est visé pour 2038."
+      }
+    ]
+  },
+  {
+    "slug": "luxembourg-82-des-appareils-electroniques-deposes-par-social-reuse-retrouvent",
+    "title": "Luxembourg : 82 % des appareils électroniques déposés par Social ReUse retrouvent une vie",
+    "summary": "Le 14 décembre 2026, la Commission européenne a présenté en exemple Social ReUse, dispositif luxembourgeois de l'éco-organisme Ecotrel : sur plus de 12 000 appareils électriques et électroniques collectés en 2025, près de 10 000 ont été préparés au réemploi, soit un taux de 82 %. Réparés par des structures de l'économie sociale, ils sont revendus à bas prix ou donnés.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Social ReUse s'appuie sur des « points de diagnostic » installés dans 18 centres de collecte municipaux, où chaque appareil déposé est évalué sur place.",
+      "Les appareils réutilisables sont confiés à des organisations de l'économie sociale qui les réparent ; les données des équipements informatiques sont effacées conformément au RGPD.",
+      "Le dispositif est passé de 84 appareils collectés la première année à plus de 12 000 en 2025, selon la Commission européenne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trier avant de recycler",
+        "text": "Dans un article publié le 14 décembre 2026, la direction générale de l'environnement de la Commission européenne décrit Social ReUse, mis en place au Luxembourg par Ecotrel, association d'entreprises qui mettent sur le marché des équipements électriques et électroniques. Dans 18 points de collecte municipaux, chaque appareil déposé passe un premier diagnostic. Ceux qui peuvent resservir sont inspectés, réparés ou remis à neuf par des structures de l'économie sociale, puis vendus à prix abordables ou distribués à des personnes dans le besoin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des volumes en forte hausse",
+        "text": "Selon la Commission, 84 appareils avaient été collectés la première année ; en 2025, plus de 12 000 l'ont été et près de 10 000 ont été préparés au réemploi, soit 82 %. L'Administration de l'environnement du Luxembourg citait en février 2025 deux réparateurs sociaux associés au projet, Nei Aarbecht et Digital Inclusion, et une enquête selon laquelle 72 % des résidents gardaient au moins un appareil inutilisé chez eux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le réemploi avant le recyclage",
+        "text": "Ces filières relèvent de la directive européenne 2012/19/UE sur les déchets d'équipements électriques et électroniques et de la responsabilité élargie des producteurs, qui fait financer la fin de vie des produits par ceux qui les vendent. Réparer un appareil qui fonctionne encore évite de le démanteler pour en récupérer les matières. La Commission relie l'exemple à sa future loi sur l'économie circulaire. Les chiffres proviennent du dispositif lui-même, sans évaluation indépendante publiée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement, 14 décembre 2026",
+        "url": "https://environment.ec.europa.eu/news/social-reuse-scheme-puts-82-electronic-devices-it-collects-back-action-2026-12-14_en"
+      },
+      {
+        "label": "Gouvernement du Luxembourg, Administration de l'environnement, 19 février 2025",
+        "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/02-fevrier/19-appareils-electroniques.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quel taux de réemploi le dispositif luxembourgeois Social ReUse a-t-il atteint en 2025 ?",
+        "answer": "82 % : près de 10 000 appareils préparés au réemploi sur plus de 12 000 collectés."
+      }
+    ]
+  },
+  {
+    "slug": "burundi-les-pluies-d-el-nino-menacent-plus-de-deux-millions-d-enfants-alerte-l",
+    "title": "Burundi : les pluies d'El Niño menacent plus de deux millions d'enfants, alerte l'UNICEF",
+    "summary": "Selon l'UNICEF, cité par ONU Info le 14 décembre 2026, plus de deux millions d'enfants burundais sont exposés aux conséquences d'El Niño, et près de 4,8 millions de personnes risquent des inondations en 2026-2027 d'après une évaluation des autorités et de l'ONU. L'agence demande 7,55 millions de dollars. Les sites de réfugiés congolais ont déjà subi des dégâts en octobre, selon le HCR.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Près de 4,8 millions de personnes risquent des inondations liées à El Niño en 2026-2027 au Burundi, dont près de la moitié d'enfants, selon une évaluation des autorités burundaises et de l'ONU relayée par ONU Info.",
+      "Les intempéries récentes ont touché plus de 61 000 personnes et en ont déplacé plus de 9 200 ; plus de 3 700 habitations ont été endommagées ou détruites dans 33 communes, selon un bilan de l'OIM du 28 novembre.",
+      "L'UNICEF a bâti un plan de 7,55 millions de dollars pour aider 200 000 personnes, dont 120 000 enfants, de décembre 2026 à juin 2027 ; il pourrait viser 450 000 personnes dans un scénario extrême."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pays déjà fragilisé",
+        "text": "Le Burundi aborde la saison des pluies en cumulant plusieurs crises : l'arrivée de réfugiés fuyant l'est de la République démocratique du Congo, une épidémie de choléra et la menace d'Ebola, rappelle ONU Info. L'Institut géographique du Burundi prévoit des pluies supérieures à la normale, surtout en novembre et décembre 2026, puis de mars à mai 2027. Selon un bilan de l'Organisation internationale pour les migrations daté du 28 novembre, les intempéries récentes ont déjà touché plus de 61 000 personnes et en ont déplacé plus de 9 200."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les camps de réfugiés en première ligne",
+        "text": "Le Haut Commissariat des Nations unies pour les réfugiés a signalé en octobre de fortes pluies, des vents violents et des éclairs sur les sites de Busuma et de Musenyi. À Busuma, 510 tentes ont été touchées et environ 2 000 personnes devaient être relocalisées. Le rapport de situation de l'UNICEF du 30 octobre indique que plus de 33 000 réfugiés vivent encore à Busuma et que le pays accueille environ 156 000 réfugiés et demandeurs d'asile."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un précédent récent",
+        "text": "Lors de l'épisode El Niño de 2023-2024, plus de 297 000 personnes avaient été touchées et plus de 47 000 déplacées, selon ONU Info. Le plan de l'UNICEF réserve 3,03 millions de dollars à la préparation et 4,51 millions à l'aide d'urgence, en priorité pour les réfugiés, les déplacés internes, les personnes rapatriées et les personnes handicapées. Christine Jaulmes, représentante par intérim de l'agence au Burundi, appelle à des financements rapides et flexibles. Ces chiffres sont des projections et des besoins estimés, pas des dégâts constatés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info, 14 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1160006"
+      },
+      {
+        "label": "HCR, mise à jour El Niño à Busuma et Musenyi, 3 novembre 2026",
+        "url": "https://data.unhcr.org/fr/documents/details/124744"
+      },
+      {
+        "label": "UNICEF, rapport de situation humanitaire Burundi n° 25, 30 octobre 2026",
+        "url": "https://www.unicef.org/media/185981/file/Burundi-Humanitarian-Situation-Report-No.25,30-October-2026.pdf.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Combien de personnes risquent des inondations liées à El Niño au Burundi en 2026-2027 ?",
+        "answer": "Près de 4,8 millions, dont près de la moitié d'enfants, selon une évaluation des autorités burundaises et de l'ONU."
+      }
+    ]
+  },
+  {
+    "slug": "stockage-de-gaz-engie-cede-30-de-storengy-france-a-la-caisse-des-depots",
+    "title": "Stockage de gaz : Engie cède 30 % de Storengy France à la Caisse des Dépôts",
+    "summary": "Le 14 décembre 2026, Engie a signé un accord pour vendre 30 % de Storengy France, premier opérateur français de stockage souterrain de gaz, à la Caisse des Dépôts, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros. L'opération réduit la dette nette du groupe de 1,3 milliard ; Engie garde 70 % et le contrôle exclusif. Finalisation attendue avant la fin du premier semestre 2027.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La valeur d'entreprise retenue, 4,9 milliards d'euros, représente une prime de 7,5 % sur la base d'actifs régulés de Storengy France, selon les éléments rapportés par Ideal Investisseur.",
+      "Storengy France exploite plus de 75 % des capacités françaises de stockage souterrain de gaz naturel, réparties sur 11 sites régulés.",
+      "La banque Citi juge cette prime de 7,5 % nettement inférieure aux environ 30 % qu'elle retenait dans sa propre valorisation du groupe, tout en maintenant son opinion « achat »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'accord",
+        "text": "Engie a annoncé le 14 décembre 2026 la cession, par sa filiale Storengy SAS, de 30 % de Storengy France à la Caisse des Dépôts. La valeur d'entreprise retenue est de 4,9 milliards d'euros. Après l'opération, Engie détiendra 70 % et conservera le contrôle exclusif. La dette financière nette du groupe baisse de 1,3 milliard d'euros, et la finalisation est attendue avant la fin du premier semestre 2027. Les deux groupes sont déjà associés dans NaTran, pour le transport de gaz, et dans Elengy, pour les terminaux méthaniers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi vendre une infrastructure régulée",
+        "text": "Stockage, transport et terminaux de gaz sont des activités régulées : leur rémunération dépend d'une base d'actifs fixée par le régulateur, d'où une valorisation exprimée en prime sur cette base. La vente s'inscrit dans un programme de cessions de 6 milliards d'euros prévu pour 2026-2028 ; Cécile Prévieu, directrice générale adjointe chargée des infrastructures, le relie au financement de l'achat de UK Power Networks. Engie indique que l'opération ne change pas ses objectifs de résultat net récurrent à moyen terme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un prix discuté",
+        "text": "Pour Citi, l'écart entre la prime de 7,5 % et celle d'environ 30 % qu'elle retenait suggère que la Bourse pourrait valoriser les actifs régulés plus cher que les transactions privées. Le même jour, Engie et Electrabel ont repoussé au 30 juin 2027 la date limite pour conclure un protocole d'accord avec l'État belge sur leurs activités nucléaires, à la suite de la démission du Premier ministre Bart De Wever."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ideal Investisseur, 14 décembre 2026",
+        "url": "https://ideal-investisseur.fr/actions-b/engie-signe-un-accord-pour-ceder-30-de-storengy-france-et-reduire-sa-dette-de-13-md/31604.html"
+      },
+      {
+        "label": "Zonebourse, 14 décembre 2026",
+        "url": "https://www.zonebourse.com/actualite-bourse/engie-citi-juge-neutre-le-report-en-belgique-mais-tique-sur-le-prix-de-storengy-ce7850dedb88ff25"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quelle part de Storengy France Engie cède-t-il à la Caisse des Dépôts ?",
+        "answer": "30 %, Engie conservant 70 % et le contrôle exclusif de l'opérateur de stockage de gaz."
+      }
+    ]
+  },
+  {
+    "slug": "espace-le-starliner-de-boeing-retournera-vers-la-station-spatiale-sans-equipage",
+    "title": "Espace : le Starliner de Boeing retournera vers la station spatiale sans équipage en 2027",
+    "summary": "Le 14 décembre 2026, la NASA a ouvert les accréditations presse pour Starliner-1, vol sans équipage de la capsule de Boeing vers la Station spatiale internationale, prévu au plus tôt en janvier 2027 depuis la Floride. Boeing évoquait en septembre une fenêtre décembre 2026-janvier 2027. Aucune date précise n'est encore fixée ; les vols avec astronautes ne reprendraient pas avant 2028.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NASA indique que Starliner-1 décollera au plus tôt en janvier 2027 sur une fusée Atlas V de United Launch Alliance, depuis le pas de tir 41 de Cape Canaveral.",
+      "Ce vol sans astronautes est présenté comme une mission d'ingénierie : il doit évaluer le système et livrer du fret et des fournitures à la Station spatiale internationale.",
+      "Les enseignements serviront aux modifications du vaisseau nécessaires aux rotations d'équipages, envisagées au plus tôt en 2028 selon la NASA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un vol sans astronautes",
+        "text": "Dans un communiqué du 14 décembre 2026 invitant les médias à couvrir le lancement, la NASA précise que Starliner-1 partira du Space Launch Complex-41 de la Cape Canaveral Space Force Station, en Floride, à bord d'une fusée Atlas V de United Launch Alliance. Le lancement est visé au plus tôt en janvier 2027, sans date officielle à ce stade. La capsule CST-100 Starliner emportera du fret et des fournitures pour la Station spatiale internationale."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un calendrier qui glisse",
+        "text": "La page de mission de Boeing, mise à jour le 28 septembre 2026, situait ce vol dans une fenêtre allant de décembre 2026 à janvier 2027. Le communiqué de la NASA retient désormais janvier 2027 comme date la plus précoce. L'agence décrit Starliner-1 comme une mission d'ingénierie destinée à évaluer les performances techniques du système et à préparer les modifications nécessaires aux futures rotations d'équipages, pas avant 2028."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste incertain",
+        "text": "Ni la durée de la mission ni la date exacte de lancement ne sont publiées. Les dates « au plus tôt » de la NASA peuvent encore évoluer selon la préparation du vaisseau, du lanceur et le planning de la station."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, communiqué du 14 décembre 2026",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+      },
+      {
+        "label": "Boeing, page de mission Starliner-1",
+        "url": "https://www.boeing.com/space/starliner/starliner-1"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Quelle fusée doit lancer la mission Starliner-1 ?",
+        "answer": "Une fusée Atlas V de United Launch Alliance, depuis Cape Canaveral, en Floride."
+      }
+    ]
+  },
+  {
     "slug": "cesariennes-chypre-en-tete-de-l-ue-avec-628-9-naissances-sur-1-000",
     "title": "Césariennes : Chypre en tête de l'UE, avec 628,9 naissances sur 1 000",
     "summary": "Selon des données d'Eurostat publiées le 9 décembre 2026, environ 1,07 million de césariennes ont été pratiquées dans l'UE en 2024, soit 301,6 pour 1 000 naissances vivantes. Chypre arrive en tête avec 628,9, devant la Roumanie et la Grèce ; les Pays-Bas ferment la marche avec 159,6. Le taux a augmenté dans 21 pays depuis 2014. Chiffres d'Eurostat, repris par The Brussels Times et le Cyprus Mail ; des ruptures de séries existent pour plusieurs pays.",

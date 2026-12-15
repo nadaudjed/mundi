@@ -1,5 +1,527 @@
 [
   {
+    "slug": "volkswagen-18-septembre-2015-le-logiciel-truqueur-qui-a-coute-des-milliards-au",
+    "title": "Volkswagen, 18 septembre 2015 : le logiciel truqueur qui a coûté des milliards au groupe",
+    "summary": "Le 18 septembre 2015, l'Agence américaine de protection de l'environnement accuse Volkswagen d'avoir équipé ses diesels d'un logiciel qui détecte les tests d'émissions. Environ 590 000 véhicules sont concernés aux États-Unis. En janvier 2017, le constructeur plaide coupable et accepte 4,3 milliards de dollars de sanctions pénales et civiles. Une affaire qui éclaire la place prise par la conformité réglementaire dans la vie des entreprises.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 18 septembre 2015, l'EPA notifie à Volkswagen une infraction pour des diesels 2,0 litres des années 2009 à 2015, équipés d'un logiciel qui ne pollue « proprement » que pendant les tests.",
+      "En conduite normale, les 2,0 litres émettent jusqu'à 40 fois la norme d'oxydes d'azote, et les 3,0 litres jusqu'à neuf fois, selon l'EPA ; environ 590 000 véhicules sont concernés aux États-Unis.",
+      "Le 11 janvier 2017, Volkswagen accepte de plaider coupable de trois crimes fédéraux et de payer 4,3 milliards de dollars de sanctions ; six dirigeants et salariés sont inculpés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un logiciel qui reconnaît les tests",
+        "text": "Le 18 septembre 2015, l'Agence américaine de protection de l'environnement (EPA) adresse à Volkswagen un avis d'infraction pour ses voitures diesel 2,0 litres des années modèles 2009 à 2015. Elle reproche au constructeur un « dispositif d'invalidation » : un logiciel qui détecte les tests d'émissions et n'active pleinement le contrôle de la pollution que pendant ceux-ci. Le 2 novembre 2015, un second avis vise les 3,0 litres de 2014 à 2016 ; le 19 novembre, Volkswagen reconnaît que le dispositif équipe tous ses 3,0 litres diesel vendus aux États-Unis depuis 2009."
+      },
+      {
+        "kind": "fait",
+        "heading": "Jusqu'à 40 fois la norme",
+        "text": "Selon l'EPA, en conduite normale, les 2,0 litres rejettent jusqu'à 40 fois la norme d'oxydes d'azote (NOx), et les 3,0 litres jusqu'à neuf fois. Environ 590 000 véhicules diesel des années modèles 2009 à 2016 sont concernés aux États-Unis. Le département de la Justice dépose plainte au nom de l'EPA le 4 janvier 2016."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des transactions par milliards",
+        "text": "En juin 2016, un premier accord de 14,7 milliards de dollars est annoncé pour les 2,0 litres, selon le département de la Justice ; un second accord porte en décembre 2016 sur les 3,0 litres. Le 11 janvier 2017, Volkswagen accepte de plaider coupable de trois chefs d'accusation fédéraux et de payer 2,8 milliards de dollars d'amende pénale, plus 1,5 milliard de dollars de sanctions civiles, soit 4,3 milliards. Six dirigeants et salariés sont inculpés. Le groupe est placé trois ans sous probation et sous la surveillance d'un contrôleur indépendant de conformité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un projet conçu dès 2006",
+        "text": "Selon le département de la Justice, les ingénieurs de Volkswagen ont commencé à concevoir le moteur en cause en 2006, et le département qualifie l'affaire de complot de près de dix ans. Les accords prévoient aussi près de 3 milliards de dollars pour compenser les dégâts environnementaux, gérés par un fonds dont le fiduciaire a été désigné en mars 2017, et un plan d'investissement dans les véhicules zéro émission approuvé par l'EPA en avril 2017."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La conformité, un risque d'entreprise",
+        "text": "L'affaire est devenue un cas d'école : un choix technique destiné à contourner une norme a fini par exposer le groupe à des sanctions pénales, à des rachats de véhicules et à la mise sous tutelle de sa conformité. Elle rappelle que, pour une entreprise, la réglementation environnementale n'est pas un simple coût, mais un risque juridique et financier majeur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA – Learn About Volkswagen Violations",
+        "url": "https://epa.gov/vw/learn-about-volkswagen-violations"
+      },
+      {
+        "label": "Département de la Justice des États-Unis – Volkswagen AG plaide coupable",
+        "url": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "sanctions-penales-civiles",
+        "kind": "stat",
+        "headline": "Volkswagen a accepté de payer 4,3 milliards de dollars de sanctions pénales et civiles aux États-Unis",
+        "source": {
+          "label": "Département de la Justice des États-Unis – Volkswagen AG plaide coupable",
+          "url": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six"
+        },
+        "asOf": "2017-01-11",
+        "imageQuery": "federal courthouse building",
+        "measure": {
+          "value": 4.3,
+          "unit": "milliards de dollars",
+          "label": "Sanctions pénales et civiles",
+          "scope": "Volkswagen AG, États-Unis",
+          "period": "Accord du 11 janvier 2017"
+        }
+      },
+      {
+        "id": "vehicules-concernes",
+        "kind": "stat",
+        "headline": "Environ 590 000 voitures diesel vendues aux États-Unis équipées du logiciel truqueur",
+        "source": {
+          "label": "EPA – Learn About Volkswagen Violations",
+          "url": "https://epa.gov/vw/learn-about-volkswagen-violations"
+        },
+        "asOf": "2017-01-11",
+        "imageQuery": "diesel car exhaust pipe",
+        "measure": {
+          "value": 590000,
+          "unit": "véhicules",
+          "label": "Véhicules diesel concernés",
+          "scope": "États-Unis",
+          "period": "Années modèles 2009 à 2016"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le « dispositif d'invalidation » reproché à Volkswagen ?",
+        "answer": "Un logiciel qui détecte les tests d'émissions et n'active pleinement le contrôle de la pollution que pendant ces tests."
+      },
+      {
+        "question": "Quand l'EPA a-t-elle accusé Volkswagen de tricher sur ses diesels ?",
+        "answer": "Le 18 septembre 2015, par un avis d'infraction visant ses diesels 2,0 litres de 2009 à 2015."
+      },
+      {
+        "question": "Combien Volkswagen a-t-il accepté de payer en janvier 2017 aux États-Unis ?",
+        "answer": "4,3 milliards de dollars : 2,8 milliards d'amende pénale et 1,5 milliard de sanctions civiles."
+      },
+      {
+        "question": "Combien de véhicules étaient concernés aux États-Unis ?",
+        "answer": "Environ 590 000 véhicules diesel des années modèles 2009 à 2016."
+      }
+    ]
+  },
+  {
+    "slug": "4-octobre-1957-spoutnik-la-petite-sphere-sovietique-qui-ouvre-l-ere-spatiale",
+    "title": "4 octobre 1957 : Spoutnik, la petite sphère soviétique qui ouvre l'ère spatiale",
+    "summary": "Le 4 octobre 1957, l'Union soviétique place en orbite Spoutnik 1, une sphère de 83,6 kg qui fait le tour de la Terre en environ 98 minutes. Le choc est immense aux États-Unis, qui créent la NASA l'année suivante et misent sur l'enseignement scientifique. Un épisode fondateur, à l'heure où la course à la Lune reprend avec le programme Artemis.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 4 octobre 1957, l'URSS lance Spoutnik 1, une sphère de 58 cm de diamètre et de 83,6 kg qui boucle une orbite en environ 98 minutes, selon la NASA.",
+      "Ses signaux radio, sur 20 et 40 MHz, sont captés par des radioamateurs ; le lancement est mené par l'ingénieur Sergueï Korolev, dont le nom reste secret jusqu'à sa mort en 1966.",
+      "Choqués, les États-Unis lancent Explorer 1 le 31 janvier 1958 et créent la NASA par une loi signée le 29 juillet 1958 ; l'agence ouvre le 1er octobre 1958."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une sphère de la taille d'un ballon",
+        "text": "Le 4 octobre 1957, l'Union soviétique place en orbite Spoutnik 1, le premier satellite artificiel. Selon la NASA, il pèse 83,6 kg, mesure 58 cm de diamètre, à peu près la taille d'un ballon de plage, et fait le tour de la Terre en environ 98 minutes sur une orbite elliptique. Selon la Société américaine de physique (APS), ses signaux, émis sur 20 et 40 MHz, sont faciles à capter pour les radioamateurs, et il tourne autour de la Terre jusqu'en janvier 1958."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un projet né de l'Année géophysique internationale",
+        "text": "Le lancement s'inscrit dans l'Année géophysique internationale, une période de 18 mois, de juillet 1957 à décembre 1958, choisie parce que l'activité solaire devait être forte ; les scientifiques avaient appelé à y placer des satellites en orbite, rappelle l'APS. Côté soviétique, l'effort est dirigé par Sergueï Korolev, dont le nom est tenu secret jusqu'à sa mort en 1966."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le choc américain",
+        "text": "Le public américain est pris de court et craint que la capacité de lancement soviétique ne signifie des missiles nucléaires, selon la NASA. Le 3 novembre 1957, Spoutnik 2 emporte la chienne Laïka. Environ deux mois après Spoutnik, la fusée américaine Vanguard explose sur son pas de tir, selon l'APS. Les États-Unis réussissent leur premier satellite, Explorer 1, le 31 janvier 1958 ; il découvre les ceintures de radiation de Van Allen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Naissance de la NASA",
+        "text": "Le 13 novembre 1957, le président Eisenhower appelle à créer une agence spatiale civile. Le Congrès vote le National Aeronautics and Space Act en juillet 1958 ; Eisenhower le signe le 29 juillet 1958 et la NASA ouvre ses portes le 1er octobre 1958. Selon l'APS, les États-Unis augmentent aussi le financement de la science et renforcent son enseignement dans les écoles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Spoutnik parle encore",
+        "text": "Spoutnik a montré qu'une démonstration technique pouvait devenir un enjeu de puissance et de politique éducative. La rivalité spatiale actuelle, avec le retour vers la Lune et la multiplication des pays signataires des accords Artemis, s'inscrit dans cette histoire, même si les acteurs et les enjeux ont changé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA – Sputnik and the Origins of the Space Age",
+        "url": "https://www.nasa.gov/history/sputnik/index.html"
+      },
+      {
+        "label": "American Physical Society – October 1957: Soviets launch first artificial satellite",
+        "url": "https://www.aps.org/apsnews/2007/10/soviets-launch-first-satellite-orbit"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le premier satellite artificiel a-t-il été lancé ?",
+        "answer": "Le 4 octobre 1957 : c'était Spoutnik 1, lancé par l'Union soviétique."
+      },
+      {
+        "question": "Quelles étaient la masse et la taille de Spoutnik 1 ?",
+        "answer": "83,6 kg pour 58 cm de diamètre, à peu près la taille d'un ballon de plage."
+      },
+      {
+        "question": "Quel premier satellite les États-Unis ont-ils réussi après Spoutnik ?",
+        "answer": "Explorer 1, lancé le 31 janvier 1958, qui a découvert les ceintures de radiation de Van Allen."
+      },
+      {
+        "question": "Quand la NASA a-t-elle ouvert ses portes ?",
+        "answer": "Le 1er octobre 1958, après la signature de sa loi fondatrice le 29 juillet 1958."
+      }
+    ]
+  },
+  {
+    "slug": "camp-david-septembre-1978-treize-jours-pour-une-paix-entre-l-egypte-et-israel",
+    "title": "Camp David, septembre 1978 : treize jours pour une paix entre l'Égypte et Israël",
+    "summary": "Du 5 au 17 septembre 1978, le président américain Jimmy Carter réunit à Camp David le président égyptien Anouar el-Sadate et le Premier ministre israélien Menahem Begin. Il en sort deux accords-cadres, puis, le 26 mars 1979, le traité de paix israélo-égyptien. L'épisode éclaire les médiations actuelles au Proche-Orient : un accord bilatéral peut aboutir quand la question palestinienne, elle, reste en suspens.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 30 juillet 1978, Jimmy Carter décide de convoquer un sommet ; la Maison Blanche l'annonce le 8 août, et Sadate comme Begin acceptent de venir en septembre.",
+      "Le sommet dure du 5 au 17 septembre 1978 et produit deux accords-cadres : l'un pose les principes d'une paix bilatérale, l'autre une formule d'autonomie palestinienne à Gaza et en Cisjordanie.",
+      "Le texte du traité est arrêté le 13 mars 1979 et signé le 26 mars 1979 ; Sadate et Begin reçoivent conjointement le prix Nobel de la paix 1978."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un sommet décidé à l'été 1978",
+        "text": "Selon le bureau de l'historien du département d'État américain, Jimmy Carter décide le 30 juillet 1978 d'appeler à un sommet. Le 8 août, la Maison Blanche l'annonce : le président égyptien Anouar el-Sadate et le Premier ministre israélien Menahem Begin acceptent de se retrouver en septembre à Camp David, la résidence présidentielle du Maryland."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux semaines de face-à-face",
+        "text": "Le sommet se tient du 5 au 17 septembre 1978. Les positions de départ sont éloignées : l'Égypte réclame un retrait israélien sur les frontières du 4 juin 1967, en échange d'arrangements de sécurité et de modifications mineures. Israël refuse ce retrait, en particulier de la Cisjordanie et de Gaza, et propose une autonomie palestinienne pour une période transitoire de cinq ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux accords-cadres, puis un traité",
+        "text": "Le sommet aboutit à deux documents dits « accords-cadres ». Le premier fixe les principes d'un accord de paix bilatéral entre l'Égypte et Israël. Le second propose une formule d'autonomie palestinienne à Gaza et en Cisjordanie. Les négociateurs s'entendent sur le texte du traité le 13 mars 1979, et le traité de paix israélo-égyptien est officiellement signé le 26 mars 1979."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix Nobel partagé",
+        "text": "Le comité Nobel norvégien attribue le prix Nobel de la paix 1978 conjointement à Anouar el-Sadate et à Menahem Begin, chacun pour moitié, « pour avoir négocié ensemble la paix entre l'Égypte et Israël en 1978 »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode éclaire aujourd'hui",
+        "text": "Camp David montre qu'un médiateur extérieur peut arracher un accord entre deux États en guerre depuis des décennies, en traitant d'abord ce qui est négociable entre eux. Mais le second accord-cadre, sur l'autonomie palestinienne, reposait sur des positions de départ très éloignées. C'est une clé de lecture pour les médiations actuelles au Proche-Orient, où la question palestinienne reste au cœur des blocages."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Département d'État des États-Unis, bureau de l'historien : Camp David Accords and the Arab-Israeli Peace Process",
+        "url": "https://history.state.gov/milestones/1977-1980/camp-david"
+      },
+      {
+        "label": "Fondation Nobel : prix Nobel de la paix 1978",
+        "url": "https://www.nobelprize.org/prizes/peace/1978/summary/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelles sont les dates du sommet de Camp David entre l'Égypte et Israël ?",
+        "answer": "Du 5 au 17 septembre 1978, à l'invitation du président américain Jimmy Carter."
+      },
+      {
+        "question": "Quels sont les deux accords-cadres issus de Camp David ?",
+        "answer": "L'un pose les principes d'une paix bilatérale entre l'Égypte et Israël, l'autre une formule d'autonomie palestinienne à Gaza et en Cisjordanie."
+      },
+      {
+        "question": "Quand le traité de paix israélo-égyptien est-il signé ?",
+        "answer": "Le 26 mars 1979, après accord sur le texte le 13 mars 1979."
+      },
+      {
+        "question": "Qui reçoit le prix Nobel de la paix 1978 ?",
+        "answer": "Anouar el-Sadate et Menahem Begin, conjointement, pour avoir négocié la paix entre l'Égypte et Israël."
+      }
+    ]
+  },
+  {
+    "slug": "zollverein-1er-janvier-1834-18-etats-allemands-suppriment-leurs-douanes",
+    "title": "Zollverein, 1er janvier 1834 : 18 États allemands suppriment leurs douanes intérieures",
+    "summary": "Le 1er janvier 1834 entre en vigueur le Zollverein, l'union douanière allemande conduite par la Prusse : 18 États, environ 423 000 km² et 23,5 millions d'habitants abandonnent leurs droits de douane entre eux. L'Autriche en reste exclue, et l'union précède l'unité politique de 1871. Un précédent souvent cité pour comprendre l'union douanière européenne et les débats actuels sur les tarifs.",
+    "topic": "economie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les traités du Zollverein entrent en vigueur le 1er janvier 1834 avec 18 États membres, environ 423 000 km² et environ 23,5 millions d'habitants, selon l'historien William Otto Henderson.",
+      "L'union naît de la fusion, en 1833, des unions douanières bavaro-wurtembergeoise et prusso-hessoise, rejointes par la Saxe et la Thuringe ; les droits de douane intérieurs sont supprimés.",
+      "L'Autriche n'en fait jamais partie ; après 1867, le Zollverein se dote d'un parlement douanier, puis il est repris en 1871 par le nouvel Empire allemand."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le modèle prussien de 1818",
+        "text": "Selon l'historien William Otto Henderson, dans un article publié par l'Agence fédérale allemande pour l'éducation civique (bpb), un édit prussien de 1818 instaure un tarif douanier, bientôt unifié pour tout le royaume. Ce tarif, dit de Maaßen, du nom du haut fonctionnaire Karl Georg Maaßen, compte parmi les plus libéraux d'Europe : les matières premières entrent en général sans droit. La Prusse signe ensuite des traités avec ses voisins, la Hesse-Darmstadt en 1828 puis la Hesse-Cassel en 1831."
+      },
+      {
+        "kind": "fait",
+        "heading": "1er janvier 1834 : l'union entre en vigueur",
+        "text": "D'après le glossaire d'histoire économique de l'université de Münster, les unions douanières bavaro-wurtembergeoise et prusso-hessoise s'unissent en 1833 avec la Saxe et la Thuringe pour former le Zollverein, en vigueur le 1er janvier 1834. Les droits de douane intérieurs sont supprimés. Henderson précise que l'union compte alors 18 États, environ 423 000 km² et environ 23,5 millions d'habitants. Bade, Nassau et Francfort la rejoignent dès 1836."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sans l'Autriche, vers l'Empire",
+        "text": "Les décisions exigent l'unanimité, ce qui donne un droit de veto au plus petit État. Les traités sont renouvelés pour 12 ans en 1842, puis en 1853 et en 1865. L'Autriche n'adhère jamais : un projet d'union douanière de 70 millions d'habitants l'incluant est rejeté. En 1867, un nouveau Zollverein se dote d'un parlement douanier, le Zollparlament, et en 1871 il est repris par le nouvel Empire allemand."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'économie avant la politique",
+        "text": "Le glossaire de Münster souligne que la suppression des douanes intérieures a fortement fait avancer l'intégration économique allemande. L'épisode est une référence classique pour lire l'union douanière européenne : un marché commun peut précéder l'union politique, mais celui qui fixe le tarif extérieur pèse lourd. La question revient aujourd'hui avec les débats sur les droits de douane entre grandes puissances commerciales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundeszentrale für politische Bildung, APuZ 51-52/1983 : William Otto Henderson, Der Deutsche Zollverein",
+        "url": "https://www.bpb.de/shop/zeitschriften/apuz/archiv/532901/der-deutsche-zollverein/"
+      },
+      {
+        "label": "Université de Münster, glossaire d'histoire économique et sociale : Zollverein",
+        "url": "https://www.uni-muenster.de/Geschichte/SWG-Online/wirtschaftswachstum/glossar_zollverein.htm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le Zollverein, l'union douanière allemande, entre-t-il en vigueur ?",
+        "answer": "Le 1er janvier 1834."
+      },
+      {
+        "question": "Combien d'États comptait le Zollverein à sa création ?",
+        "answer": "18 États, pour environ 423 000 km² et environ 23,5 millions d'habitants."
+      },
+      {
+        "question": "Quel grand État germanique est resté hors du Zollverein ?",
+        "answer": "L'Autriche, qui n'en a jamais fait partie."
+      },
+      {
+        "question": "Que devient le Zollverein en 1871 ?",
+        "answer": "Il est repris par le nouvel Empire allemand."
+      }
+    ]
+  },
+  {
+    "slug": "tulipomanie-fevrier-1637-le-krach-des-bulbes-plus-modeste-que-sa-legende",
+    "title": "Tulipomanie, février 1637 : le krach des bulbes, plus modeste que sa légende",
+    "summary": "Aux Provinces-Unies, les prix des bulbes de tulipe s'envolent pendant l'hiver 1636-1637, puis le marché s'effondre en février 1637. Longtemps présenté comme la première bulle spéculative ruineuse, l'épisode a été réévalué par l'historienne Anne Goldgar dans « Tulipmania » (2007) : peu de participants, presque pas de faillites. Une leçon utile quand on parle de bulle sur les marchés actuels.",
+    "topic": "finance",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les prix montent surtout en janvier 1637, après les plantations de l'automne 1636 ; les premiers doutes apparaissent à Haarlem début février, puis le marché s'effondre.",
+      "Anne Goldgar a retrouvé environ 285 acheteurs à Haarlem, 60 à Amsterdam et 25 à Enkhuizen, surtout des marchands et des maîtres artisans, et presque aucune faillite liée aux tulipes.",
+      "Le récit d'un krach dévastateur vient de pamphlets et de chansons de 1637, repris en 1841 par Charles Mackay ; Goldgar le juge très exagéré."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un hiver de hausse",
+        "text": "Selon l'article de la revue History Today consacré aux travaux d'Anne Goldgar, les prix des bulbes montent fortement après les plantations de l'automne 1636, et surtout en janvier 1637. Un acheteur, Joost van Cuyck, s'engage à payer 1 100 florins pour une livre de bulbes de la variété Switser, une somme que l'autrice compare au prix d'une maison correcte, soit environ trois ans de salaire d'un maître charpentier d'Alkmaar."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le retournement de février 1637",
+        "text": "Les premiers doutes apparaissent à Haarlem au début de février 1637, puis le marché s'effondre. Les bulbes ne devaient être payés qu'à leur arrachage, en juin, et beaucoup d'acheteurs refusent alors de payer. Selon la recension publiée par l'Institute of Historical Research, les recours auprès des autorités municipales et provinciales donnent peu de résultats : acheteurs et vendeurs s'arrangent entre eux, et les pertes réelles sont sans doute bien inférieures aux sommes promises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui spéculait vraiment",
+        "text": "Anne Goldgar a identifié environ 285 participants à Haarlem, une ville d'environ 42 000 habitants, 60 à Amsterdam et 25 à Enkhuizen. Ce sont surtout des marchands, des brasseurs et des maîtres artisans, souvent liés par la famille, le voisinage ou la religion, notamment mennonite ; très peu de tisserands. Elle ne trouve presque aucune faillite attribuable aux seules tulipes : le peintre Jan van Goyen, souvent cité, meurt failli en 1656, près de vingt ans plus tard, après des spéculations immobilières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Naissance d'une légende",
+        "text": "Goldgar fait remonter le récit d'un krach ruineux à des chansons et pamphlets moralisateurs de 1637. Charles Mackay le popularise dans un livre de 1841 en écrivant que des marchands solides furent réduits presque à la mendicité. L'historienne rejette aussi l'idée d'une dépression prolongée. L'épisode rappelle qu'avant de parler de bulle, il faut regarder qui détient les actifs, comment ils sont payés et ce que coûte réellement la chute."
+      }
+    ],
+    "sources": [
+      {
+        "label": "History Today : Tulipmania, an Overblown Crisis?",
+        "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
+      },
+      {
+        "label": "Institute of Historical Research, Reviews in History n° 666 : recension de Tulipmania d'Anne Goldgar",
+        "url": "https://reviews.history.ac.uk/review/666"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le marché des bulbes de tulipe s'effondre-t-il aux Provinces-Unies ?",
+        "answer": "En février 1637, après une forte hausse des prix surtout en janvier 1637."
+      },
+      {
+        "question": "Que montrent les recherches d'Anne Goldgar sur les faillites liées à la tulipomanie ?",
+        "answer": "Elle ne trouve presque aucune faillite attribuable aux seules tulipes."
+      },
+      {
+        "question": "Qui a popularisé en 1841 le récit d'un krach ruineux des tulipes ?",
+        "answer": "Charles Mackay, dans un livre paru en 1841."
+      },
+      {
+        "question": "Qui étaient surtout les spéculateurs sur les tulipes en 1636-1637 ?",
+        "answer": "Des marchands, des brasseurs et des maîtres artisans, peu nombreux, et très peu de tisserands."
+      }
+    ]
+  },
+  {
+    "slug": "oppau-1913-la-premiere-usine-qui-tire-l-azote-de-l-air-pour-faire-de-l-ammoniac",
+    "title": "Oppau, 1913 : la première usine qui tire l'azote de l'air pour faire de l'ammoniac",
+    "summary": "En 1913, BASF met en service à Oppau, au nord de Ludwigshafen, la première usine de synthèse de l'ammoniac. Le procédé, mis au point par Fritz Haber puis industrialisé par l'équipe de Carl Bosch, permet de fabriquer des engrais azotés à grande échelle. Il rappelle qu'une matière stratégique peut changer de statut quand une technique la rend abondante.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1913, BASF met en service à Oppau, près de Ludwigshafen, la première usine de synthèse de l'ammoniac, selon la chronologie du groupe.",
+      "Le procédé part des travaux de laboratoire de Fritz Haber à Karlsruhe ; l'équipe de Carl Bosch travaille dès 1908 à son passage à l'échelle industrielle, avec la haute pression.",
+      "Fritz Haber reçoit le prix Nobel de chimie 1918 « pour la synthèse de l'ammoniac à partir de ses éléments », l'azote et l'hydrogène."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du laboratoire de Karlsruhe à l'usine",
+        "text": "Selon la chronologie historique de BASF, les procédés de laboratoire de Fritz Haber, partenaire du groupe à Karlsruhe, sont le point de départ. À partir de 1908, une équipe dirigée par Carl Bosch travaille à les transposer à l'échelle industrielle. BASF devient ainsi la première entreprise à employer la technique de la haute pression."
+      },
+      {
+        "kind": "fait",
+        "heading": "1913, la mise en service d'Oppau",
+        "text": "En 1913, la première usine de synthèse de l'ammoniac entre en service sur un site nouvellement construit à Oppau, au nord de Ludwigshafen. BASF souligne qu'à partir de là, les engrais peuvent être produits industriellement, et que le procédé Haber-Bosch assure aujourd'hui l'alimentation de milliards de personnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix Nobel pour l'azote de l'air",
+        "text": "La Fondation Nobel attribue à Fritz Haber le prix Nobel de chimie 1918, reçu en 1919, « pour la synthèse de l'ammoniac à partir de ses éléments ». Elle explique que les plantes ne peuvent utiliser l'azote que lorsqu'il est engagé dans des composés chimiques : le procédé forme de l'ammoniac à partir d'azote et d'hydrogène, en contrôlant température, pression et débit, avec un catalyseur."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Quand une technique rebat les cartes",
+        "text": "L'azote de l'air est inépuisable, mais il fallait un procédé pour le rendre utilisable : une fois ce verrou levé, une ressource rare devient une production industrielle. Le cas éclaire les débats actuels sur les matières critiques, où l'enjeu tient souvent moins au gisement qu'à la maîtrise d'une technique de transformation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BASF, chronologie historique : 1913, première usine de synthèse de l'ammoniac",
+        "url": "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913"
+      },
+      {
+        "label": "Fondation Nobel : Fritz Haber, prix Nobel de chimie 1918",
+        "url": "https://www.nobelprize.org/prizes/chemistry/1918/haber/facts/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où et quand est mise en service la première usine de synthèse de l'ammoniac ?",
+        "answer": "À Oppau, au nord de Ludwigshafen, en 1913, par BASF."
+      },
+      {
+        "question": "Pour quoi Fritz Haber reçoit-il le prix Nobel de chimie 1918 ?",
+        "answer": "Pour la synthèse de l'ammoniac à partir de ses éléments, l'azote et l'hydrogène."
+      },
+      {
+        "question": "Quel rôle joue Carl Bosch dans le procédé Haber-Bosch ?",
+        "answer": "Il dirige l'équipe de BASF qui, dès 1908, transpose le procédé de Haber à l'échelle industrielle."
+      },
+      {
+        "question": "Pourquoi faut-il transformer l'azote de l'air pour fertiliser les sols ?",
+        "answer": "Les plantes ne peuvent utiliser l'azote que lorsqu'il est engagé dans des composés chimiques, comme l'ammoniac."
+      }
+    ]
+  },
+  {
+    "slug": "exxon-valdez-24-mars-1989-11-millions-de-gallons-de-brut-en-alaska",
+    "title": "Exxon Valdez, 24 mars 1989 : 11 millions de gallons de brut en Alaska",
+    "summary": "Peu après minuit, le 24 mars 1989, le pétrolier Exxon Valdez heurte le récif de Bligh, dans le détroit du Prince-William, en Alaska. Environ 11 millions de gallons de brut s'échappent : la plus grande marée noire dans les eaux côtières américaines jusqu'à Deepwater Horizon en 2010. Elle a conduit le Congrès à voter l'Oil Pollution Act de 1990, rappel utile alors que le transport maritime de pétrole reste un risque.",
+    "topic": "energie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 24 mars 1989, peu après minuit, l'Exxon Valdez heurte le récif de Bligh, dans le détroit du Prince-William, et sa coque se déchire.",
+      "Environ 11 millions de gallons de brut s'échappent, la plus grande marée noire dans les eaux côtières des États-Unis jusqu'à Deepwater Horizon en 2010.",
+      "Le Congrès vote l'Oil Pollution Act de 1990 ; un règlement civil de 900 millions de dollars finance ensuite la restauration de la zone."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le récif de Bligh",
+        "text": "Selon l'Agence américaine de protection de l'environnement (EPA), le pétrolier Exxon Valdez heurte le récif de Bligh, dans le détroit du Prince-William, en Alaska, peu après minuit le 24 mars 1989. L'Agence océanique et atmosphérique américaine (NOAA) précise que la coque se déchire et laisse échapper près de 11 millions de gallons de brut de Prudhoe Bay."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une marée noire record",
+        "text": "Pour la NOAA, il s'agit, jusqu'à l'explosion de Deepwater Horizon en 2010, de la plus grande marée noire survenue dans les eaux côtières des États-Unis. L'EPA indique que dix millions d'oiseaux migrateurs, de limicoles et d'oiseaux d'eau, des centaines de loutres de mer et des dizaines d'autres espèces sont menacés, et que de nombreux oiseaux et mammifères meurent."
+      },
+      {
+        "kind": "fait",
+        "heading": "La riposte et la loi",
+        "text": "La NOAA conseille le coordinateur fédéral sur place, avec des prévisions de dérive de la nappe et un inventaire des ressources menacées, puis étudie l'efficacité des techniques de nettoyage. Après la catastrophe, le Congrès vote l'Oil Pollution Act de 1990, qui oblige les garde-côtes à renforcer leurs règles pour les pétroliers et leurs exploitants. Selon le département de l'Environnement de l'Alaska, un conseil de fiduciaires gère la restauration grâce à un règlement civil de 900 millions de dollars."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un risque qui suit le pétrole",
+        "text": "L'Exxon Valdez a montré qu'un seul accident de navigation peut souiller une côte pour des années et forcer une réforme des règles du transport maritime. Tant que le pétrole circule massivement par la mer, la prévention des marées noires reste une condition de l'approvisionnement énergétique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA, Office of Response and Restoration : Exxon Valdez Oil Spill",
+        "url": "https://response.restoration.noaa.gov/exxonvaldez"
+      },
+      {
+        "label": "EPA (archive) : Exxon Valdez",
+        "url": "https://archive.epa.gov/emergencies/content/learning/web/html/exxon.html"
+      },
+      {
+        "label": "Département de la Conservation environnementale de l'Alaska : Exxon Valdez",
+        "url": "https://dec.alaska.gov/spar/ppr/response-resources/publications-conferences/exxon-valdez"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Où l'Exxon Valdez s'est-il échoué le 24 mars 1989 ?",
+        "answer": "Sur le récif de Bligh, dans le détroit du Prince-William, en Alaska."
+      },
+      {
+        "question": "Quelle quantité de brut l'Exxon Valdez a-t-il déversée ?",
+        "answer": "Près de 11 millions de gallons de brut de Prudhoe Bay."
+      },
+      {
+        "question": "Quelle loi américaine a suivi la marée noire de l'Exxon Valdez ?",
+        "answer": "L'Oil Pollution Act de 1990, qui oblige les garde-côtes à renforcer leurs règles pour les pétroliers."
+      }
+    ]
+  },
+  {
     "slug": "passeurs-trafics-de-drogue-et-d-armes-l-ue-se-dote-d-un-regime-de-sanctions",
     "title": "Passeurs, trafics de drogue et d'armes : l'UE se dote d'un régime de sanctions dédié",
     "summary": "Le 14 décembre 2026, le Conseil de l'UE a créé un cadre de sanctions visant les réseaux criminels organisés hors de l'Union : trafic de migrants, traite des êtres humains, trafic de drogue et d'armes à feu. Il permet de geler des avoirs et d'interdire l'entrée dans l'UE aux personnes inscrites sur une liste. Aucune n'y figure encore. Faits tirés du communiqué de la Commission européenne, de l'agence Agence Europe, du quotidien chypriote Politis et de l'agence WAM reprise par Sharjah 24.",

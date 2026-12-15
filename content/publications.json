@@ -1,5 +1,861 @@
 [
   {
+    "slug": "responsabilite-elargie-du-producteur-quand-celui-qui-vend-paie-la-fin-de-vie-du",
+    "title": "Responsabilité élargie du producteur : quand celui qui vend paie la fin de vie du produit",
+    "summary": "La responsabilité élargie du producteur, ou REP, oblige les entreprises qui mettent certains produits sur le marché à financer et organiser la gestion de leurs déchets. C'est une application du principe pollueur-payeur. La France compte 21 filières de ce type ; la plupart des entreprises s'en acquittent en versant une éco-contribution à un éco-organisme.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le ministère de la Transition écologique, les filières REP sont une application du principe pollueur-payeur : les personnes qui mettent sur le marché certains produits doivent prendre en charge les déchets qui en sont issus.",
+      "Les producteurs peuvent transférer leur obligation à un éco-organisme, structure collective à but non lucratif, en lui versant une contribution financière appelée éco-contribution.",
+      "Le site officiel Entreprendre.Service-Public indique qu'il existe 21 filières REP ; l'éco-contribution peut être modulée par une prime ou une pénalité selon la performance environnementale du produit."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le principe : le pollueur paie",
+        "text": "La responsabilité élargie du producteur repose sur une idée simple : ceux qui mettent sur le marché certains produits, qu'ils les fabriquent, les importent ou les distribuent, doivent assumer la gestion des déchets que ces produits deviendront. Le ministère de la Transition écologique présente les filières REP comme une application du principe pollueur-payeur. La loi relative à la lutte contre le gaspillage et à l'économie circulaire, dite AGEC, a fait évoluer leur fonctionnement et créé de nouvelles filières, comme celles des gommes à mâcher et des textiles sanitaires à usage unique en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Éco-organismes et éco-contribution",
+        "text": "Dans la plupart des cas, les producteurs ne collectent pas eux-mêmes leurs déchets. Ils adhèrent à une structure collective à but non lucratif, l'éco-organisme, et lui versent une éco-contribution. Selon Entreprendre.Service-Public, ce transfert se fait par contrat. Les éco-organismes doivent être agréés par l'État, pour six ans au maximum. Les entreprises qui le souhaitent peuvent aussi mettre en place un système individuel, lui aussi agréé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une contribution qui récompense l'écoconception",
+        "text": "L'éco-contribution n'est pas uniforme. Elle peut être modulée sous la forme d'une prime ou d'une pénalité, fixée de manière transparente et non discriminatoire, selon des critères de performance environnementale du produit. Les producteurs soumis à une filière doivent aussi établir un plan de prévention et d'écoconception, révisé tous les cinq ans. En cas de manquement, le ministère indique qu'un producteur s'expose à une amende pouvant atteindre 7 500 euros par unité ou tonne de produit mis sur le marché."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un exemple : les emballages ménagers",
+        "text": "L'ADEME publie chaque année les bilans des filières. Pour les emballages ménagers, environ 5,5 millions de tonnes ont été mises sur le marché en 2023 et environ 4,1 millions de tonnes ont été recyclées, ce qui porte le taux de recyclage à 75,2 %, selon l'agence. D'autres filières suivies par l'ADEME concernent notamment les piles et batteries, les médicaments non utilisés, les jouets ou les articles de sport et de loisirs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le dispositif ne garantit pas",
+        "text": "La REP déplace le coût de la gestion des déchets du contribuable vers le producteur, puis vers le prix payé par le consommateur. Elle ne garantit pas à elle seule que les objectifs de collecte ou de recyclage soient atteints : c'est pourquoi la loi prévoit des sanctions contre les éco-organismes défaillants, jusqu'à 10 % des éco-contributions perçues, et des plans de rattrapage financés à 150 % des moyens manquants."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique, cadre général des filières REP",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/cadre-general-filieres-responsabilite-elargie-producteurs"
+      },
+      {
+        "label": "Entreprendre.Service-Public, filières à responsabilité élargie du producteur",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37937?profil=tout"
+      },
+      {
+        "label": "ADEME, rapports annuels des filières REP",
+        "url": "https://librairie.ademe.fr/img/cms/ADEME-publications-REP-0425.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "nombre-filieres-rep",
+        "kind": "stat",
+        "headline": "21 filières de responsabilité élargie du producteur existent en France",
+        "source": {
+          "label": "Entreprendre.Service-Public",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37937?profil=tout"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "recycling collection bins",
+        "measure": {
+          "value": 21,
+          "unit": "filières",
+          "label": "Filières REP",
+          "scope": "France",
+          "period": "2026",
+          "decimals": 0
+        },
+        "context": "Les gommes à mâcher et les textiles sanitaires à usage unique font partie des filières créées en 2024."
+      },
+      {
+        "id": "circuit-eco-contribution",
+        "kind": "explication",
+        "headline": "Du producteur à l'éco-organisme : comment circule l'éco-contribution",
+        "source": {
+          "label": "Entreprendre.Service-Public",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37937?profil=tout"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "waste sorting conveyor",
+        "steps": [
+          {
+            "label": "Mise sur le marché",
+            "text": "L'entreprise qui met un produit concerné sur le marché devient responsable de ses futurs déchets.",
+            "nature": "fait"
+          },
+          {
+            "label": "Contrat",
+            "text": "Elle peut transférer cette obligation à un éco-organisme agréé, par contrat.",
+            "nature": "fait"
+          },
+          {
+            "label": "Éco-contribution",
+            "text": "Elle verse une contribution financière, modulée par une prime ou une pénalité selon la performance environnementale du produit.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "recyclage-emballages-menagers",
+        "kind": "stat",
+        "headline": "75,2 % des emballages ménagers recyclés en France en 2023",
+        "source": {
+          "label": "ADEME, rapports annuels des filières REP",
+          "url": "https://librairie.ademe.fr/img/cms/ADEME-publications-REP-0425.pdf"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "crushed plastic bottles bale",
+        "measure": {
+          "value": 75.2,
+          "unit": "%",
+          "label": "Taux de recyclage des emballages ménagers",
+          "scope": "France",
+          "period": "2023",
+          "denominator": "emballages ménagers mis sur le marché, environ 5,5 millions de tonnes",
+          "decimals": 1
+        },
+        "context": "Environ 4,1 millions de tonnes recyclées."
+      },
+      {
+        "id": "amende-producteur",
+        "kind": "stat",
+        "headline": "Jusqu'à 7 500 € d'amende par unité ou tonne mise sur le marché pour un producteur en faute",
+        "source": {
+          "label": "Ministère de la Transition écologique",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/cadre-general-filieres-responsabilite-elargie-producteurs"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "official stamp document",
+        "measure": {
+          "value": 7500,
+          "unit": "euros par unité ou tonne",
+          "label": "Amende maximale d'un producteur",
+          "scope": "France",
+          "period": "Régime en vigueur",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Sur quel principe repose la responsabilité élargie du producteur ?",
+        "answer": "Sur le principe pollueur-payeur : celui qui met un produit sur le marché prend en charge la gestion de ses déchets."
+      },
+      {
+        "question": "Qu'est-ce qu'un éco-organisme ?",
+        "answer": "Une structure collective à but non lucratif, agréée par l'État, à laquelle les producteurs transfèrent leur obligation contre une éco-contribution."
+      },
+      {
+        "question": "Combien de filières REP existent en France ?",
+        "answer": "21 filières, selon le site officiel Entreprendre.Service-Public."
+      },
+      {
+        "question": "Quel taux de recyclage la filière des emballages ménagers a-t-elle atteint en 2023 ?",
+        "answer": "75,2 %, selon l'ADEME, avec environ 4,1 millions de tonnes recyclées sur 5,5 millions mises sur le marché."
+      },
+      {
+        "question": "Comment l'éco-contribution encourage-t-elle l'écoconception ?",
+        "answer": "Elle peut être modulée par une prime ou une pénalité selon la performance environnementale du produit."
+      }
+    ]
+  },
+  {
+    "slug": "pergelisol-le-sol-gele-en-permanence-qui-stocke-du-carbone-et-se-met-a-degeler",
+    "title": "Pergélisol : le sol gelé en permanence qui stocke du carbone et se met à dégeler",
+    "summary": "Le pergélisol, ou permafrost, désigne un sol, un sédiment ou une roche qui reste à 0 °C ou moins pendant au moins deux ans d'affilée. Il occupe une grande partie des terres de l'hémisphère Nord et renferme de grandes quantités de carbone organique. Son dégel libère du dioxyde de carbone et du méthane et fragilise routes et bâtiments. Les estimations de sa surface varient selon les organismes.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le centre américain NSIDC, le pergélisol est un sol, du sable, un sédiment ou une roche qui reste à 0 °C ou moins pendant au moins deux ans.",
+      "Au-dessus se trouve la couche active, qui dégèle et regèle chaque année ; la NASA indique qu'elle ne mesure que 10 à 15 centimètres dans les régions les plus froides.",
+      "La NASA rappelle que les sols du pergélisol contiennent beaucoup de carbone organique et que leur dégel libère du dioxyde de carbone et du méthane, deux gaz à effet de serre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition fondée sur la durée",
+        "text": "Le pergélisol n'est pas défini par la présence de glace mais par la température. Le National Snow and Ice Data Center (NSIDC), centre de recherche américain spécialisé dans les régions froides, le définit comme un sol, du sable, un sédiment ou une roche qui reste à 0 °C ou moins pendant au moins deux ans. La NASA retient la même durée : un sol complètement gelé pendant au moins deux années consécutives. On le trouve surtout aux hautes latitudes et en haute montagne."
+      },
+      {
+        "kind": "fait",
+        "heading": "La couche active, au-dessus",
+        "text": "La partie supérieure du sol dégèle en été et regèle en hiver. Le NSIDC appelle couche active la profondeur maximale de ce dégel saisonnier. Dans les régions les plus froides, selon la NASA, cette couche est très mince, de 10 à 15 centimètres seulement. Le sol gelé en permanence commence en dessous."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des estimations de surface qui diffèrent",
+        "text": "Le NSIDC estime que le pergélisol couvre environ 25 % des terres émergées de l'hémisphère Nord, soit environ 23 millions de kilomètres carrés, et qu'environ 50 % de ces terres connaissent un gel saisonnier. La page pédagogique de la NASA avance plutôt environ 15 % des terres de l'hémisphère Nord. Ces deux chiffres ne reposent pas sur la même estimation ; mieux vaut retenir un ordre de grandeur qu'une valeur précise."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi son dégel inquiète",
+        "text": "La NASA souligne que les sols du pergélisol, près de la surface, contiennent de grandes quantités de carbone organique. Quand ce sol dégèle, il libère du dioxyde de carbone et du méthane, deux gaz à effet de serre : un sol gelé qui gardait son carbone devient une source d'émissions. Le dégel peut aussi endommager les bâtiments et les routes construits dessus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NSIDC, Frozen Ground & Permafrost",
+        "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost"
+      },
+      {
+        "label": "NASA Science, What Is Permafrost?",
+        "url": "https://science.nasa.gov/kids/earth/what-is-permafrost"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le pergélisol ?",
+        "answer": "Un sol, un sédiment ou une roche qui reste à 0 °C ou moins pendant au moins deux ans d'affilée."
+      },
+      {
+        "question": "Qu'appelle-t-on la couche active du pergélisol ?",
+        "answer": "La partie supérieure du sol qui dégèle en été et regèle en hiver, au-dessus du sol gelé en permanence."
+      },
+      {
+        "question": "Pourquoi le dégel du pergélisol inquiète-t-il pour le climat ?",
+        "answer": "Il libère du dioxyde de carbone et du méthane issus du carbone organique stocké dans le sol gelé."
+      },
+      {
+        "question": "Quelle part des terres de l'hémisphère Nord le pergélisol couvre-t-il selon le NSIDC ?",
+        "answer": "Environ 25 % des terres émergées, soit environ 23 millions de kilomètres carrés ; la NASA avance plutôt environ 15 %."
+      }
+    ]
+  },
+  {
+    "slug": "loi-de-moore-la-prediction-de-1965-qui-a-rythme-l-essor-des-puces-electroniques",
+    "title": "Loi de Moore : la prédiction de 1965 qui a rythmé l'essor des puces électroniques",
+    "summary": "En avril 1965, Gordon Moore prévoit que le nombre de composants sur une puce doublera chaque année pendant dix ans. Il ramène ce rythme à un doublement tous les deux ans en 1975. Ce n'est pas une loi de la nature mais une observation devenue objectif pour toute l'industrie des semi-conducteurs.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 19 avril 1965, la revue Electronics publie l'article de Gordon Moore « Cramming more components onto integrated circuits », qui prévoit un doublement annuel du nombre de composants par circuit intégré.",
+      "Moore extrapole jusqu'en 1975 et annonce environ 65 000 composants par puce ; selon Intel, une puce mémoire de 65 536 transistors sort cette année-là. En 1975, il révise son rythme à un doublement tous les deux ans.",
+      "Le nom de « loi de Moore » vient de l'ingénieur Carver Mead ; Moore lui-même n'employait pas le mot « loi ». Il s'agit d'une observation empirique, pas d'une loi physique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq points sur un graphique",
+        "text": "Selon le Computer History Museum, Gordon Moore trace en 1964 une droite à travers cinq points représentant le nombre de composants par circuit intégré entre 1959 et 1964. Il prolonge cette droite jusqu'en 1975 et en déduit que le nombre de composants par puce atteindrait 65 000, soit un doublement tous les douze mois. Il expose cette projection dans l'article « Cramming more components onto integrated circuits », paru dans la revue Electronics le 19 avril 1965."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une prévision confirmée puis révisée",
+        "text": "Intel, que Gordon Moore a fondé en 1968 avec Robert Noyce, rappelle que la puce mémoire sortie en 1975 comptait 65 536 transistors, très près de la prévision faite dix ans plus tôt. Cette même année, lors de la conférence IEDM, Moore modifie son estimation : le doublement aurait lieu tous les deux ans, et non plus chaque année. C'est l'ingénieur Carver Mead qui donne à l'observation le nom de « loi de Moore »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une observation devenue calendrier",
+        "text": "La loi de Moore ne décrit pas un phénomène physique : elle constate un rythme de progrès industriel. Elle a pourtant servi de repère aux fabricants, qui ont organisé leurs programmes de recherche pour suivre ce tempo. Le Computer History Museum note qu'un processeur Pentium d'Intel de 1995 comptait près de 5 millions de transistors, et que des puces de plus d'un milliard de transistors existent désormais. Le rythme dépend de choix d'investissement et de limites techniques, ce qui explique les débats récurrents sur sa fin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum, « 1965 : Moore's Law Predicts the Future of Integrated Circuits »",
+        "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+      },
+      {
+        "label": "Intel, archives historiques, « Moore's Law »",
+        "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/moores-law.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que prévoyait Gordon Moore dans son article de 1965 ?",
+        "answer": "Que le nombre de composants sur un circuit intégré doublerait chaque année pendant environ dix ans."
+      },
+      {
+        "question": "Comment Gordon Moore a-t-il révisé sa prévision en 1975 ?",
+        "answer": "Il a ramené le rythme à un doublement tous les deux ans au lieu de chaque année."
+      },
+      {
+        "question": "Qui a donné son nom à la « loi de Moore » ?",
+        "answer": "L'ingénieur Carver Mead ; Moore lui-même n'employait pas le mot « loi »."
+      },
+      {
+        "question": "La loi de Moore est-elle une loi physique ?",
+        "answer": "Non, c'est une observation empirique du rythme de progrès de l'industrie des puces, devenue un repère pour les fabricants."
+      }
+    ]
+  },
+  {
+    "slug": "micro-pme-eti-grandes-entreprises-les-quatre-tailles-d-entreprise-en-france",
+    "title": "Micro, PME, ETI, grandes entreprises : les quatre tailles d'entreprise en France",
+    "summary": "Depuis un décret du 18 décembre 2008, la statistique française classe les entreprises en quatre catégories selon leur effectif, leur chiffre d'affaires et leur total de bilan. Les derniers chiffres de l'Insee, pour 2024 et publiés en décembre 2026, montrent un tissu très concentré : 335 grandes entreprises emploient davantage de salariés que les 5 088 980 microentreprises.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le décret n° 2008-1354, pris en application de la loi de modernisation de l'économie, définit quatre catégories : microentreprises, petites et moyennes entreprises (PME), entreprises de taille intermédiaire (ETI) et grandes entreprises (GE).",
+      "Trois critères comptent, calculés sur le dernier exercice clôturé : l'effectif, le chiffre d'affaires et le total du bilan. Une PME occupe moins de 250 personnes, une ETI moins de 5 000.",
+      "Selon l'Insee, en 2024, 335 grandes entreprises emploient 4 342 milliers de salariés en équivalent temps plein, contre 2 626 milliers pour les 5 088 980 microentreprises."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un décret de 2008 fixe les règles",
+        "text": "Le décret n° 2008-1354 du 18 décembre 2008 précise les critères qui permettent de déterminer la catégorie d'une entreprise « pour les besoins de l'analyse statistique et économique ». Il applique la loi de modernisation de l'économie. L'Insee s'en sert pour toutes ses statistiques d'entreprises. Trois données, afférentes au dernier exercice comptable clôturé et calculées sur une base annuelle, sont utilisées : l'effectif, le chiffre d'affaires et le total du bilan."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les seuils de chaque catégorie",
+        "text": "Les microentreprises occupent moins de 10 personnes et ont un chiffre d'affaires annuel ou un total de bilan n'excédant pas 2 millions d'euros. Les PME occupent moins de 250 personnes et ont un chiffre d'affaires annuel n'excédant pas 50 millions d'euros ou un total de bilan n'excédant pas 43 millions d'euros ; les microentreprises en font partie. Les ETI n'appartiennent pas aux PME, occupent moins de 5 000 personnes et ont un chiffre d'affaires annuel n'excédant pas 1 500 millions d'euros ou un total de bilan n'excédant pas 2 000 millions d'euros. Toutes les autres sont des grandes entreprises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres de 2024",
+        "text": "Dans ses chiffres-clés publiés le 2 décembre 2026, l'Insee décompte, hors activités agricoles, financières et d'assurances, 5 269 213 entreprises en 2024. Parmi elles, 335 grandes entreprises, 7 408 ETI, 172 490 PME hors microentreprises et 5 088 980 microentreprises. Les grandes entreprises emploient 4 342 milliers de salariés en équivalent temps plein, les ETI 4 063 milliers, les PME hors microentreprises 4 597 milliers et les microentreprises 2 626 milliers. Les grandes entreprises réalisent 1 829 milliards d'euros de chiffre d'affaires, sur un total de 5 074 milliards."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une entreprise n'est pas une société",
+        "text": "La catégorie s'applique à l'entreprise au sens économique, pas à chaque société juridique. Un groupe compte souvent de nombreuses unités légales : l'Insee recense 29 116 unités légales situées en France pour les 335 grandes entreprises de 2024. Lire une statistique par taille d'entreprise suppose donc de savoir qu'une filiale de grand groupe est rangée avec son groupe, et non parmi les PME, même si elle emploie peu de monde."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition « Catégorie d'entreprise »",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1057"
+      },
+      {
+        "label": "Insee, Caractéristiques des entreprises par catégorie, données annuelles 2024 (décembre 2026)",
+        "url": "https://www.insee.fr/fr/statistiques/2016091"
+      },
+      {
+        "label": "Légifrance, décret n° 2008-1354 du 18 décembre 2008",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000019961059"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "seuils-categories",
+        "kind": "explication",
+        "headline": "Trois seuils d'effectif séparent les quatre catégories d'entreprises",
+        "source": {
+          "label": "Légifrance, décret n° 2008-1354",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000019961059"
+        },
+        "asOf": "2008-12-18",
+        "imageQuery": "office building facade",
+        "steps": [
+          {
+            "label": "Microentreprise",
+            "text": "Moins de 10 personnes, chiffre d'affaires annuel ou total de bilan n'excédant pas 2 millions d'euros.",
+            "nature": "fait"
+          },
+          {
+            "label": "PME",
+            "text": "Moins de 250 personnes, chiffre d'affaires n'excédant pas 50 millions d'euros ou total de bilan n'excédant pas 43 millions d'euros.",
+            "nature": "fait"
+          },
+          {
+            "label": "ETI",
+            "text": "Moins de 5 000 personnes, chiffre d'affaires n'excédant pas 1 500 millions d'euros ou bilan n'excédant pas 2 000 millions d'euros.",
+            "nature": "fait"
+          },
+          {
+            "label": "Grande entreprise",
+            "text": "Toute entreprise qui n'entre dans aucune des catégories précédentes.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "effectifs-par-categorie",
+        "kind": "comparaison",
+        "headline": "Les 335 grandes entreprises emploient plus de salariés que les 5 088 980 microentreprises",
+        "source": {
+          "label": "Insee, entreprises par catégorie en 2024",
+          "url": "https://www.insee.fr/fr/statistiques/2016091"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "factory workers assembly line",
+        "items": [
+          {
+            "value": 4342,
+            "unit": "milliers de salariés en EQTP",
+            "label": "Grandes entreprises",
+            "scope": "France, hors activités agricoles, financières et d'assurances",
+            "period": "2024",
+            "decimals": 0
+          },
+          {
+            "value": 4063,
+            "unit": "milliers de salariés en EQTP",
+            "label": "ETI",
+            "scope": "France, hors activités agricoles, financières et d'assurances",
+            "period": "2024",
+            "decimals": 0
+          },
+          {
+            "value": 4597,
+            "unit": "milliers de salariés en EQTP",
+            "label": "PME hors microentreprises",
+            "scope": "France, hors activités agricoles, financières et d'assurances",
+            "period": "2024",
+            "decimals": 0
+          },
+          {
+            "value": 2626,
+            "unit": "milliers de salariés en EQTP",
+            "label": "Microentreprises",
+            "scope": "France, hors activités agricoles, financières et d'assurances",
+            "period": "2024",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "chiffre-affaires-ge",
+        "kind": "stat",
+        "headline": "1 829 milliards d'euros de chiffre d'affaires pour les grandes entreprises en 2024",
+        "source": {
+          "label": "Insee, entreprises par catégorie en 2024",
+          "url": "https://www.insee.fr/fr/statistiques/2016091"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "cash register receipt",
+        "measure": {
+          "value": 1829,
+          "unit": "milliards d'euros",
+          "label": "Chiffre d'affaires des grandes entreprises",
+          "scope": "France, hors activités agricoles, financières et d'assurances",
+          "period": "2024",
+          "decimals": 0
+        },
+        "context": "Sur un total de 5 074 milliards d'euros pour l'ensemble des entreprises."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel texte définit les catégories d'entreprises utilisées par la statistique française ?",
+        "answer": "Le décret n° 2008-1354 du 18 décembre 2008, pris en application de la loi de modernisation de l'économie."
+      },
+      {
+        "question": "Quels sont les trois critères qui déterminent la catégorie d'une entreprise ?",
+        "answer": "L'effectif, le chiffre d'affaires et le total du bilan, pris sur le dernier exercice comptable clôturé."
+      },
+      {
+        "question": "Quel effectif maximal une PME peut-elle avoir ?",
+        "answer": "Une PME occupe moins de 250 personnes, avec un chiffre d'affaires n'excédant pas 50 millions d'euros ou un bilan n'excédant pas 43 millions d'euros."
+      },
+      {
+        "question": "Qu'est-ce qu'une ETI ?",
+        "answer": "Une entreprise de taille intermédiaire, qui n'est pas une PME et occupe moins de 5 000 personnes, avec des plafonds de chiffre d'affaires et de bilan."
+      },
+      {
+        "question": "Combien de grandes entreprises l'Insee compte-t-il en France en 2024 ?",
+        "answer": "335 grandes entreprises, qui emploient 4 342 milliers de salariés en équivalent temps plein."
+      }
+    ]
+  },
+  {
+    "slug": "systeme-international-d-unites-sept-unites-de-base-toutes-fixees-par-des",
+    "title": "Système international d'unités : sept unités de base, toutes fixées par des constantes",
+    "summary": "Le Système international d'unités, ou SI, est le système de mesure adopté dans le monde entier. Il repose sur sept unités de base, du mètre au candela. Depuis le 20 mai 2019, toutes ses unités sont définies en fixant la valeur de sept constantes de la nature : le kilogramme ne dépend plus d'un objet conservé près de Paris.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le Bureau international des poids et mesures (BIPM), le SI comprend sept unités de base : seconde, mètre, kilogramme, ampère, kelvin, mole et candela.",
+      "Le 16 novembre 2018 à Versailles, des délégués représentant 60 pays ont voté la redéfinition du kilogramme, de l'ampère, du kelvin et de la mole, rapporte l'institut américain de métrologie NIST.",
+      "Depuis le 20 mai 2019, Journée mondiale de la métrologie, toutes les unités du SI sont définies en fixant la valeur numérique de sept constantes, dont la constante de Planck pour le kilogramme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sept unités pour tout mesurer",
+        "text": "Le Bureau international des poids et mesures définit le SI comme le système de mesure convenu au niveau international. Il comprend sept unités de base, chacune associée à une grandeur fondamentale : la seconde pour le temps, le mètre pour la longueur, le kilogramme pour la masse, l'ampère pour le courant électrique, le kelvin pour la température thermodynamique, la mole pour la quantité de matière et la candela pour l'intensité lumineuse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le vote de Versailles",
+        "text": "Le 16 novembre 2018, à Versailles, lors de la 26e Conférence générale des poids et mesures, des délégués représentant 60 pays ont adopté à l'unanimité une résolution redéfinissant le kilogramme, l'ampère, le kelvin et la mole, selon le NIST. Jusque-là, le kilogramme était défini par un objet, un étalon surnommé « le Grand K » et conservé dans un coffre près de Paris. Les nouvelles définitions sont entrées en vigueur le 20 mai 2019, Journée mondiale de la métrologie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des constantes à la place des objets",
+        "text": "Depuis cette date, toutes les unités du SI sont définies en fixant la valeur numérique de sept constantes, indique le BIPM. Le kilogramme repose sur la constante de Planck, l'ampère sur la charge élémentaire, le kelvin sur la constante de Boltzmann et la mole sur la constante d'Avogadro."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce changement compte",
+        "text": "Un objet peut s'user, se salir ou varier légèrement ; une constante de la nature ne change pas. En liant les unités à des constantes, le SI devient reproductible partout, à condition de disposer des instruments adaptés, sans avoir à comparer un étalon à un original unique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BIPM, Measurement units",
+        "url": "https://www.bipm.org/en/measurement-units"
+      },
+      {
+        "label": "BIPM, SI base units",
+        "url": "https://www.bipm.org/en/measurement-units/si-base-units"
+      },
+      {
+        "label": "NIST, « Historic Vote Ties Kilogram and Other Units to Natural Constants » (16 novembre 2018)",
+        "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "vote-versailles",
+        "kind": "stat",
+        "headline": "60 pays représentés au vote de Versailles qui a redéfini quatre unités du SI",
+        "source": {
+          "label": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
+        },
+        "asOf": "2018-11-16",
+        "imageQuery": "versailles conference hall",
+        "measure": {
+          "value": 60,
+          "unit": "pays",
+          "label": "Pays représentés lors du vote",
+          "scope": "Conférence générale des poids et mesures, Versailles",
+          "period": "16 novembre 2018",
+          "decimals": 0
+        },
+        "context": "La résolution a été adoptée à l'unanimité ; elle est entrée en vigueur le 20 mai 2019."
+      },
+      {
+        "id": "quatre-unites-redefinies",
+        "kind": "explication",
+        "headline": "Quatre unités de base rattachées en 2019 à une constante de la nature",
+        "source": {
+          "label": "BIPM, SI base units",
+          "url": "https://www.bipm.org/en/measurement-units/si-base-units"
+        },
+        "asOf": "2019-05-20",
+        "imageQuery": "laboratory precision balance",
+        "steps": [
+          {
+            "label": "Kilogramme",
+            "text": "Défini à partir de la constante de Planck.",
+            "nature": "fait"
+          },
+          {
+            "label": "Ampère",
+            "text": "Défini à partir de la charge élémentaire.",
+            "nature": "fait"
+          },
+          {
+            "label": "Kelvin",
+            "text": "Défini à partir de la constante de Boltzmann.",
+            "nature": "fait"
+          },
+          {
+            "label": "Mole",
+            "text": "Définie à partir de la constante d'Avogadro.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      },
+      {
+        "id": "unites-de-base",
+        "kind": "stat",
+        "headline": "Le Système international repose sur 7 unités de base",
+        "source": {
+          "label": "BIPM, Measurement units",
+          "url": "https://www.bipm.org/en/measurement-units"
+        },
+        "asOf": "2019-05-20",
+        "imageQuery": "measuring tape ruler",
+        "measure": {
+          "value": 7,
+          "unit": "unités de base",
+          "label": "Unités de base du SI",
+          "scope": "Système international d'unités",
+          "period": "Depuis le 20 mai 2019",
+          "decimals": 0
+        },
+        "context": "Seconde, mètre, kilogramme, ampère, kelvin, mole et candela."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les sept unités de base du Système international ?",
+        "answer": "La seconde, le mètre, le kilogramme, l'ampère, le kelvin, la mole et la candela."
+      },
+      {
+        "question": "Depuis quand toutes les unités du SI sont-elles définies par des constantes ?",
+        "answer": "Depuis le 20 mai 2019, Journée mondiale de la métrologie."
+      },
+      {
+        "question": "Sur quelle constante repose aujourd'hui le kilogramme ?",
+        "answer": "Sur la constante de Planck."
+      },
+      {
+        "question": "Qu'était « le Grand K » ?",
+        "answer": "L'objet conservé près de Paris qui servait de définition au kilogramme avant la réforme."
+      },
+      {
+        "question": "Quelles unités ont été redéfinies par le vote de Versailles en 2018 ?",
+        "answer": "Le kilogramme, l'ampère, le kelvin et la mole."
+      }
+    ]
+  },
+  {
+    "slug": "deficit-excessif-comment-l-ue-surveille-les-budgets-avec-les-seuils-de-3-et-60",
+    "title": "Déficit excessif : comment l'UE surveille les budgets avec les seuils de 3 % et 60 %",
+    "summary": "Le traité européen fixe deux valeurs de référence pour les finances publiques : un déficit de 3 % du PIB et une dette de 60 % du PIB. Quand un État les dépasse, la procédure de déficit excessif peut s'ouvrir. Eurostat, le Conseil de l'UE et la Commission décrivent ses étapes, ses données et ses limites.",
+    "topic": "economie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon Eurostat, les États de l'UE doivent garder un déficit public ne dépassant pas la valeur de référence de 3 % du PIB et une dette ne dépassant pas 60 % du PIB.",
+      "Les États transmettent leurs données de déficit et de dette à Eurostat deux fois par an, fin mars et fin septembre ; la Commission les utilise pour ses rapports.",
+      "Le Conseil de l'UE décide d'ouvrir la procédure sur proposition de la Commission, puis fixe une trajectoire de correction ; l'État doit agir dans un délai de six mois au plus."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux valeurs de référence",
+        "text": "Le traité sur le fonctionnement de l'Union européenne et son protocole sur la procédure de déficit excessif fixent deux repères pour les finances publiques. Selon Eurostat, un État doit maintenir un déficit public ne dépassant pas la valeur de référence de 3 % du produit intérieur brut, et une dette publique ne dépassant pas 60 % du PIB. Ces deux ratios rapportent le solde et l'endettement des administrations publiques à la richesse produite dans l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des chiffres harmonisés",
+        "text": "La procédure repose sur des statistiques comparables entre pays. Les États envoient leurs données de déficit et de dette à Eurostat deux fois par an, fin mars et fin septembre, en application du règlement 479/2009. Au sein de la Commission européenne, Eurostat fournit ces données et a seul la main sur la méthode de calcul ; la direction générale des affaires économiques et financières rédige ensuite les rapports et avis de la Commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les étapes de la procédure",
+        "text": "Quand un État dépasse, ou risque de dépasser, les valeurs de référence, la Commission prépare un rapport. Elle peut ensuite proposer au Conseil de l'UE une décision constatant l'existence d'un déficit excessif. Le Conseil se prononce après avoir entendu l'État, puis adopte une recommandation qui fixe une trajectoire de correction et une échéance. L'État concerné doit prendre les mesures nécessaires dans un délai de six mois au plus. Pour les pays de la zone euro, le Conseil prévoit des amendes en cas de manquement persistant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la réforme de 2024 a changé",
+        "text": "La réforme de la gouvernance économique adoptée en 2024 a modifié le fonctionnement de la procédure. Selon le Conseil, chaque État prépare désormais un plan budgétaire et structurel national à moyen terme, qui comporte une trajectoire de dépenses nettes. Selon le Conseil et la Commission, dix États faisaient l'objet d'une procédure en cours : l'Autriche, la Belgique, la Bulgarie, la Finlande, la France, la Hongrie, l'Italie, la Pologne, la Roumanie et la Slovaquie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un repère, pas une règle mécanique",
+        "text": "Les seuils de 3 % et 60 % ne déclenchent pas automatiquement une sanction. L'histoire du pacte de stabilité le montre : selon Vie-publique.fr, le Conseil a rejeté en 2003 une proposition de la Commission de soumettre la France et l'Allemagne à la procédure, et la France en est sortie en mai 2018, après neuf ans sans sanctions. La procédure passe par des rapports de la Commission et des décisions des ministres réunis au Conseil, ce qui laisse une place à l'appréciation politique et au contexte économique. Elle sert surtout de cadre de surveillance commun : des données comparables, un calendrier et une trajectoire de retour sous les valeurs de référence."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat : statistiques de la procédure de déficit excessif",
+        "url": "https://ec.europa.eu/eurostat/web/government-finance-statistics/excessive-deficit-procedure"
+      },
+      {
+        "label": "Conseil de l'Union européenne : procédure concernant les déficits excessifs",
+        "url": "https://www.consilium.europa.eu/en/policies/excessive-deficit-procedure/"
+      },
+      {
+        "label": "Commission européenne : vue d'ensemble des procédures de déficit excessif en cours",
+        "url": "https://economy-finance.ec.europa.eu/economic-governance-framework/stability-and-growth-pact/corrective-arm-excessive-deficit-procedure/excessive-deficit-procedures-overview_en"
+      },
+      {
+        "label": "Vie-publique.fr : les réformes du pacte de stabilité et de croissance",
+        "url": "https://www.vie-publique.fr/fiches/21802-reformes-du-pacte-de-stabilite-et-de-croissance-psc"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les deux valeurs de référence de la procédure de déficit excessif ?",
+        "answer": "Un déficit public de 3 % du PIB et une dette publique de 60 % du PIB."
+      },
+      {
+        "question": "À quel rythme les États de l'UE transmettent-ils leurs données de déficit et de dette à Eurostat ?",
+        "answer": "Deux fois par an, fin mars et fin septembre."
+      },
+      {
+        "question": "Qui décide d'ouvrir une procédure de déficit excessif ?",
+        "answer": "Le Conseil de l'UE, sur proposition de la Commission européenne, après avoir entendu l'État concerné."
+      },
+      {
+        "question": "De combien de temps dispose un État pour agir après la recommandation du Conseil ?",
+        "answer": "Six mois au plus pour prendre les mesures nécessaires."
+      }
+    ]
+  },
+  {
+    "slug": "fonds-propres-cet1-le-coussin-qui-permet-a-une-banque-d-absorber-ses-pertes",
+    "title": "Fonds propres CET1 : le coussin qui permet à une banque d'absorber ses pertes",
+    "summary": "Le ratio CET1 rapporte les fonds propres les plus solides d'une banque à ses actifs pondérés par les risques. Les normes de Bâle III, publiées par le Comité de Bâle de la Banque des règlements internationaux, fixent un minimum de 4,5 %, complété par des coussins. Le superviseur bancaire canadien rappelle de quoi ces fonds propres sont faits.",
+    "topic": "finance",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le CET1, ou fonds propres de base de catégorie 1, réunit surtout les actions ordinaires et les bénéfices mis en réserve, c'est-à-dire l'argent capable d'absorber des pertes.",
+      "Selon le cadre de Bâle, le CET1 doit atteindre au moins 4,5 % des actifs pondérés par les risques, les fonds propres de catégorie 1 au moins 6 % et le total des fonds propres au moins 8 %.",
+      "Un coussin de conservation de 2,5 % en CET1 s'y ajoute, ainsi qu'un coussin contracyclique de 0 à 2,5 % : une banque qui puise dedans voit ses dividendes et rachats d'actions limités."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des fonds propres de la meilleure qualité",
+        "text": "Une banque finance ses prêts surtout avec l'argent des déposants et des prêteurs. Ses fonds propres, apportés par ses actionnaires ou accumulés au fil des années, servent à encaisser les pertes avant que les déposants ne soient touchés. Selon l'Institut pour la stabilité financière de la Banque des règlements internationaux (BRI), le CET1 est la catégorie de fonds propres réglementaires de la plus haute qualité, composée surtout d'actions et de bénéfices non distribués capables d'absorber des pertes. Le Bureau du surintendant des institutions financières du Canada (BSIF) précise : les actions ordinaires, l'argent que les investisseurs ont placé dans la banque, et les bénéfices que la banque a conservés au lieu de les verser en dividendes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'on retire du calcul",
+        "text": "Certains éléments du bilan ne peuvent pas servir à absorber des pertes en cas de difficulté. La BRI cite parmi les déductions importantes l'écart d'acquisition, ou goodwill, les autres actifs incorporels, les actifs d'impôt différé et les participations dans d'autres entités financières."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un ratio rapporté aux risques",
+        "text": "Le BSIF définit le ratio CET1 comme les fonds propres CET1 divisés par les actifs pondérés par les risques. Le dénominateur ne compte pas chaque euro prêté de la même façon : un actif jugé plus risqué pèse davantage. Le cadre de Bâle fixe trois minimums : 4,5 % des actifs pondérés pour le CET1, 6 % pour les fonds propres de catégorie 1 et 8,0 % pour le total des fonds propres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des coussins au-dessus du minimum",
+        "text": "S'y ajoute un coussin de conservation des fonds propres de 2,5 %, constitué de CET1. Les autorités peuvent aussi exiger un coussin contracyclique compris entre zéro et 2,5 % des actifs pondérés. Une banque dont les fonds propres tombent dans la zone de ces coussins n'est pas en faillite, mais elle subit des restrictions sur ses distributions : dividendes, rachats d'actions et primes discrétionnaires. Au Canada, le BSIF indique pour sa part une cible de ratio CET1 de 11 %, au-dessus de ces minimums."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le chiffre est suivi de près",
+        "text": "Le ratio CET1 est souvent publié par les banques et cité lors des tests de résistance, car il résume leur capacité à encaisser un choc. Il a toutefois ses limites : il dépend de la façon dont les risques sont pondérés, et une banque peut afficher un ratio solide tout en manquant de liquidités à court terme, une autre exigence de la réglementation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Comité de Bâle sur le contrôle bancaire (BRI) : cadre de Bâle, normes RBC",
+        "url": "https://www.bis.org/committees/bcbs/basel-framework/RBC/standard.pdf"
+      },
+      {
+        "label": "Institut pour la stabilité financière (BRI) : définition des fonds propres dans Bâle III",
+        "url": "https://www.bis.org/fsi/fsisummaries/defcap_b3.htm"
+      },
+      {
+        "label": "Bureau du surintendant des institutions financières du Canada : Common Equity Tier 1",
+        "url": "https://www.osfi-bsif.gc.ca/index%2Ephp/en/about-osfi/osfi-knowledge-centre/common-equity-tier-1-cet1"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De quoi se composent principalement les fonds propres CET1 d'une banque ?",
+        "answer": "D'actions ordinaires et de bénéfices conservés au lieu d'être versés en dividendes."
+      },
+      {
+        "question": "Comment se calcule le ratio CET1 ?",
+        "answer": "En divisant les fonds propres CET1 par les actifs pondérés par les risques."
+      },
+      {
+        "question": "Quel est le minimum de CET1 fixé par le cadre de Bâle ?",
+        "answer": "4,5 % des actifs pondérés par les risques, avant les coussins."
+      },
+      {
+        "question": "Que se passe-t-il quand une banque puise dans son coussin de conservation ?",
+        "answer": "Ses distributions sont limitées : dividendes, rachats d'actions et primes discrétionnaires."
+      }
+    ]
+  },
+  {
+    "slug": "haut-fourneau-ou-four-electrique-les-deux-grandes-facons-de-fabriquer-l-acier",
+    "title": "Haut fourneau ou four électrique : les deux grandes façons de fabriquer l'acier",
+    "summary": "L'acier mondial sort surtout de deux filières : le haut fourneau associé au convertisseur à oxygène, qui part du minerai de fer et du charbon, et le four à arc électrique, qui fond surtout de la ferraille. Les chiffres 2024 de l'association mondiale de l'acier et les données d'émissions 2023 de l'IRENA montrent pourquoi ce choix pèse sur le climat.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2024, la production mondiale d'acier brut a atteint 1 884,6 millions de tonnes, dont 70,4 % par la filière à oxygène et 29,1 % au four électrique, selon worldsteel.",
+      "La filière haut fourneau-convertisseur utilise le charbon et le coke pour réduire le minerai de fer ; le four électrique fond de la ferraille ou du fer préréduit.",
+      "Selon l'IRENA, une tonne d'acier émettait en 2023 environ 2,3 tonnes de CO2 par haut fourneau, environ 1,43 tonne par fer préréduit et four électrique, environ 0,7 tonne par ferraille au four électrique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Première filière : du minerai à l'acier",
+        "text": "La voie la plus répandue part du minerai de fer. Dans le haut fourneau, le coke, issu du charbon, sert à la fois de combustible et d'agent qui retire l'oxygène du minerai : l'Agence internationale pour les énergies renouvelables (IRENA) indique que cette filière repose sur le charbon, le coke et ses dérivés comme principal réducteur et source d'énergie. On obtient de la fonte, transformée ensuite en acier dans un convertisseur à oxygène. Selon l'association mondiale de l'acier (worldsteel), le monde a produit 1 293,5 millions de tonnes de fonte en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deuxième filière : le four à arc électrique",
+        "text": "Le four à arc électrique fait fondre la matière grâce à l'électricité. Il est alimenté surtout par de la ferraille recyclée, mais aussi par du fer préréduit, obtenu en retirant l'oxygène du minerai sans le fondre. Worldsteel distingue ainsi trois voies : haut fourneau-convertisseur, four électrique à ferraille et four électrique au fer préréduit. La production mondiale de fer préréduit a atteint 144,1 millions de tonnes en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un partage très différent selon les pays",
+        "text": "En 2024, la production mondiale d'acier brut s'est élevée à 1 884,6 millions de tonnes : 70,4 % par la filière à oxygène, 29,1 % au four électrique et 0,5 % par d'autres procédés, selon worldsteel. Les écarts sont forts : la Chine, premier producteur avec 1 005,1 millions de tonnes selon une estimation, produit 89,8 % de son acier par la filière à oxygène, tandis que les États-Unis en produisent 71,8 % au four électrique selon une estimation. Dans l'Union européenne, le four électrique pèse 44,4 %, et en Inde 58,8 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des émissions qui varient du simple au triple",
+        "text": "L'IRENA estime pour 2023 l'intensité d'émission de la filière haut fourneau-convertisseur à environ 2,3 tonnes de CO2 par tonne d'acier brut, celle du fer préréduit au four électrique à environ 1,43 tonne, et celle de la ferraille au four électrique à environ 0,7 tonne. Toujours selon l'IRENA, la sidérurgie représentait environ 7 % des émissions mondiales de CO2 liées à l'énergie et aux procédés industriels."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi on ne passe pas tout au four électrique",
+        "text": "Le four électrique émet moins, mais il dépend de la ferraille disponible, de sa qualité et du prix de l'électricité. La ferraille recyclée ne représente qu'environ 30 % des matières métalliques utilisées dans le monde, selon l'IRENA. Le fer préréduit permet de se passer en partie de ferraille, mais il dépend encore du gaz naturel ou du charbon pour réduire le minerai. La décarbonation de l'acier passe donc par plusieurs leviers à la fois."
+      }
+    ],
+    "sources": [
+      {
+        "label": "worldsteel, World Steel in Figures 2025",
+        "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf"
+      },
+      {
+        "label": "IRENA, Décarboner les secteurs difficiles : fer et acier",
+        "url": "https://www.irena.org/Decarbonising-hard-to-abate-sectors-with-renewables-Enablers-and-recommendations/Industry-sector/Iron-and-steel"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel rôle joue le coke dans un haut fourneau ?",
+        "answer": "Il sert de combustible et d'agent qui retire l'oxygène du minerai de fer pour produire de la fonte."
+      },
+      {
+        "question": "Avec quoi est surtout alimenté un four à arc électrique ?",
+        "answer": "Avec de la ferraille recyclée, et aussi avec du fer préréduit."
+      },
+      {
+        "question": "Quelle part de l'acier mondial a été produite au four électrique en 2024 ?",
+        "answer": "29,1 %, contre 70,4 % par la filière à oxygène, selon worldsteel."
+      },
+      {
+        "question": "Combien de CO2 émet environ une tonne d'acier issue de ferraille au four électrique ?",
+        "answer": "Environ 0,7 tonne en 2023, contre environ 2,3 tonnes par haut fourneau, selon l'IRENA."
+      }
+    ]
+  },
+  {
     "slug": "billets-en-euros-la-bce-choisit-des-rivieres-et-des-oiseaux-pour-sa-future-serie",
     "title": "Billets en euros : la BCE choisit des rivières et des oiseaux pour sa future série",
     "summary": "Le 14 décembre 2026, la Banque centrale européenne a retenu le thème « Rivières et oiseaux : la résilience dans la diversité », conçu par l'Atelier Goppel-Toperngpong, pour la prochaine série de billets en euros. Le choix s'est fait parmi dix propositions dévoilées en juillet 2026, après deux enquêtes publiques. Les premières coupures sont attendues au début des années 2030 ; les billets actuels garderont leur valeur. Faits tirés du communiqué de la BCE et du site irlandais TheJournal.ie ; le graphisme peut encore évoluer avant la production.",

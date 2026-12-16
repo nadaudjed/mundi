@@ -1,5 +1,222 @@
 [
   {
+    "slug": "gps-comment-un-telephone-trouve-sa-position-en-mesurant-le-temps",
+    "title": "GPS : comment un téléphone trouve sa position en mesurant le temps",
+    "summary": "Un récepteur GPS ne « voit » pas les satellites : il chronomètre leurs signaux. Le site officiel du GPS américain et l'Agence spatiale européenne, qui conçoit Galileo, expliquent le principe : des horloges atomiques en orbite, des signaux à la vitesse de la lumière, et au moins quatre satellites pour situer un point en trois dimensions.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les États-Unis s'engagent à maintenir au moins 24 satellites GPS opérationnels, à environ 20 200 km d'altitude ; chacun fait deux fois le tour de la Terre par jour, sur six plans orbitaux régulièrement espacés.",
+      "Chaque satellite émet un signal qui indique l'heure de son émission, donnée par une horloge atomique, et sa position ; ce signal voyage à la vitesse de la lumière, et le temps de trajet donne la distance.",
+      "Il faut au moins quatre satellites : trois pour la latitude, la longitude et l'altitude, et un quatrième pour corriger l'écart entre l'horloge à quartz du récepteur et les horloges des satellites."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une constellation et un réseau au sol",
+        "text": "Selon le site officiel du gouvernement américain consacré au GPS, les États-Unis s'engagent à maintenir au moins 24 satellites opérationnels, qui volent en orbite moyenne à environ 20 200 km d'altitude. Chacun fait deux fois le tour de la Terre par jour. Ils sont répartis sur six plans orbitaux régulièrement espacés, avec quatre emplacements par plan : cette disposition permet de voir au moins quatre satellites depuis pratiquement n'importe quel point de la planète. Au sol, des stations de surveillance suivent les satellites et transmettent leurs observations à une station de contrôle principale, qui calcule leur position précise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mesurer une distance avec une horloge",
+        "text": "Selon l'Agence spatiale européenne (ESA), chaque satellite embarque une horloge atomique très précise et émet un signal qui indique l'heure à laquelle il a été envoyé et la position du satellite sur son orbite. Ces signaux voyagent à la vitesse de la lumière. Le récepteur, dans un téléphone ou une voiture, compare l'heure d'émission à son heure de réception : cet écart lui donne la distance parcourue par le signal, donc sa distance au satellite. Avec les distances de plusieurs satellites, il calcule sa position en trois dimensions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi un quatrième satellite",
+        "text": "L'Agence spatiale européenne (ESA) précise le rôle de ce quatrième signal. Trois suffiraient en théorie pour la latitude, la longitude et l'altitude, mais le récepteur n'a pas d'horloge atomique, trop encombrante : il utilise un oscillateur à quartz, précis sur de courtes durées mais qui dérive. Le quatrième satellite sert à corriger l'écart entre cette horloge bon marché et celles des satellites ; le récepteur se recale ainsi sans cesse. Davantage de signaux améliorent la précision, mais quatre est le minimum."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Galileo, le même principe à l'européenne",
+        "text": "Le système européen Galileo applique la même méthode. Selon l'ESA, ses satellites circulent en orbite moyenne à 23 222 km. Les récepteurs GNSS des smartphones offrent une précision de l'ordre du mètre ; des récepteurs spécialisés sont nécessaires pour atteindre le centimètre. Les récepteurs bifréquence comparent l'arrivée de deux fréquences pour mesurer le retard que l'ionosphère, la haute atmosphère, impose aux signaux. Toute la précision dépend donc du temps : les horloges atomiques des satellites sont ajustées en permanence sur une horloge maîtresse au sol, qui garde l'heure à une seconde près en 30 millions d'années."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GPS.gov, Space Segment",
+        "url": "https://www.gps.gov/node/198"
+      },
+      {
+        "label": "GPS.gov, Control Segment",
+        "url": "https://www.gps.gov/node/199"
+      },
+      {
+        "label": "ESA, How satellite navigation works",
+        "url": "https://www.esa.int/Applications/Satellite_navigation/How_satellite_navigation_works"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment un récepteur GPS calcule-t-il sa distance à un satellite ?",
+        "answer": "Il mesure l'écart entre l'heure d'émission du signal et son heure de réception : le signal voyageant à la vitesse de la lumière, cet écart donne la distance."
+      },
+      {
+        "question": "Combien de satellites faut-il au minimum pour une position GPS en trois dimensions ?",
+        "answer": "Quatre : trois pour la latitude, la longitude et l'altitude, et un quatrième pour corriger l'horloge du récepteur."
+      },
+      {
+        "question": "Pourquoi le récepteur a-t-il besoin d'une correction d'horloge ?",
+        "answer": "Parce qu'il utilise un oscillateur à quartz, qui dérive, alors que les satellites embarquent des horloges atomiques très précises."
+      },
+      {
+        "question": "À quelle altitude circulent les satellites GPS ?",
+        "answer": "En orbite moyenne, à environ 20 200 km d'altitude."
+      }
+    ]
+  },
+  {
+    "slug": "ipc-et-ipch-pourquoi-la-france-publie-deux-mesures-de-l-inflation",
+    "title": "IPC et IPCH : pourquoi la France publie deux mesures de l'inflation",
+    "summary": "Chaque mois, l'Insee calcule deux indices des prix à la consommation : l'IPC, l'indice national qui sert à indexer le Smic ou les pensions alimentaires, et l'IPCH, l'indice harmonisé européen que suit la Banque centrale européenne. Leurs champs diffèrent, surtout pour la santé et l'éducation. Chiffres de novembre 2026 : résultats définitifs publiés par l'Insee le 11 décembre 2026.",
+    "topic": "economie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'IPC et l'IPCH mesurent tous deux la variation des prix des biens et services consommés par les ménages, à qualité constante, mais sur des champs un peu différents.",
+      "Selon l'Insee, la différence essentielle tient à la santé et à l'éducation : dans l'IPCH, seule la part payée par le consommateur après remboursement est prise en compte.",
+      "L'IPC, publié au Journal officiel, sert à indexer des contrats privés, des pensions alimentaires ou le Smic ; l'IPCH est l'indicateur majeur de la politique monétaire de la BCE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux indices pour une même question",
+        "text": "L'indice des prix à la consommation (IPC) et l'indice des prix à la consommation harmonisé (IPCH) sont deux instruments de mesure de l'inflation, explique l'Insee dans sa note de méthode de février 2026. Tous deux estiment, entre deux périodes, la variation du niveau général des prix des biens et des services consommés par les ménages sur le territoire français, à qualité constante. Les deux sont des indices de Laspeyres chaînés annuellement : on suit le prix d'un panier de consommation dont la composition et les poids sont mis à jour chaque année. L'IPC existe depuis 1914 ; l'IPCH a été mis en place en 1997."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui les sépare : le champ couvert",
+        "text": "L'IPCH est conçu pour comparer les pays de l'Union européenne, dont les indices nationaux reposent sur des méthodes différentes. Selon l'Insee, la différence essentielle avec l'indice national tient au traitement de la protection sociale et de l'enseignement : dans l'IPCH, seule la part à la charge du consommateur, après remboursement, est prise en compte. L'IPCH inclut ainsi l'éducation et la santé non marchandes, que l'IPC ne couvre pas. Aucun des deux n'intègre les loyers imputés aux propriétaires qui occupent leur logement. La Banque centrale européenne précise que les dépenses d'achat et d'entretien d'un logement occupé par son propriétaire ne sont pas encore incluses dans l'IPCH."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des usages différents",
+        "text": "L'IPC, publié chaque mois au Journal officiel, sert à indexer des contrats privés, des pensions alimentaires, des rentes viagères ou le Smic, indique l'Insee. Il sert aussi à calculer des évolutions en euros constants. L'IPCH est, lui, l'indicateur majeur de la politique monétaire de la BCE dans la zone euro. La BCE souligne qu'il couvre tous les ménages présents sur le territoire, y compris les touristes étrangers, et que des normes juridiquement contraignantes encadrent son calcul dans chaque pays."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux chiffres qui ne coïncident pas",
+        "text": "Parce que leurs champs et leurs pondérations diffèrent, les deux indices peuvent donner des rythmes d'inflation différents. Selon les résultats définitifs publiés par l'Insee le 11 décembre 2026, les prix à la consommation ont augmenté de 2,8 % sur un an en novembre 2026 au sens de l'IPC, après 3,4 % en octobre, et de 3,1 % au sens de l'IPCH, après 3,7 %. L'Insee publie d'abord une estimation provisoire, en fin de mois ; elle peut être révisée et ne doit pas servir aux revalorisations contractuelles : c'est l'indice définitif, publié autour du 13 du mois suivant, qui fait foi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee : indice des prix à la consommation, la méthode en bref, février 2026",
+        "url": "https://www.insee.fr/fr/statistiques/documentation/IPC_Note_methodologique_en_bref_2026.pdf"
+      },
+      {
+        "label": "Insee : définition de l'indice des prix à la consommation harmonisé",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1126"
+      },
+      {
+        "label": "Insee : prix à la consommation, résultats provisoires de novembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9161375"
+      },
+      {
+        "label": "Insee : prix à la consommation, résultats définitifs de novembre 2026 (11 décembre 2026)",
+        "url": "https://www.insee.fr/fr/statistiques/9189458"
+      },
+      {
+        "label": "Banque centrale européenne : l'indice des prix à la consommation harmonisé",
+        "url": "https://www.ecb.europa.eu/stats/macroeconomic_and_sectoral/hicp/more/html/index.fr.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est la différence essentielle entre l'IPC et l'IPCH selon l'Insee ?",
+        "answer": "Le traitement de la santé et de l'enseignement : dans l'IPCH, seule la part payée par le consommateur après remboursement est prise en compte."
+      },
+      {
+        "question": "À quoi sert l'IPC, l'indice national des prix publié au Journal officiel ?",
+        "answer": "À indexer des contrats privés, des pensions alimentaires, des rentes viagères ou le Smic, et à calculer des évolutions en euros constants."
+      },
+      {
+        "question": "Quel indice des prix la BCE utilise-t-elle pour sa politique monétaire ?",
+        "answer": "L'indice des prix à la consommation harmonisé, l'IPCH, commun aux pays de l'Union européenne."
+      },
+      {
+        "question": "Pourquoi ne faut-il pas utiliser l'indice provisoire de l'Insee pour revaloriser un contrat ?",
+        "answer": "Parce qu'il peut être révisé : c'est l'indice définitif, publié autour du 13 du mois suivant, qui sert aux revalorisations."
+      }
+    ]
+  },
+  {
+    "slug": "lithium-roche-ou-saumure-deux-familles-de-gisements-pour-un-meme-metal",
+    "title": "Lithium : roche ou saumure, deux familles de gisements pour un même métal",
+    "summary": "Le lithium des batteries provient de deux grandes familles de gisements : des minéraux, surtout le spodumène des pegmatites, et des saumures salées. L'Australie domine la première, le Chili et l'Argentine la seconde. Chiffres de production pour 2025 : bilan annuel de l'Institut d'études géologiques des États-Unis (USGS) publié en 2026 ; la description des gisements vient du profil du British Geological Survey de 2016.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon le British Geological Survey, le lithium provient de deux grandes catégories de gisements : les minéraux, dont le spodumène est le plus abondant, et les saumures.",
+      "D'après l'USGS, la production minière mondiale de lithium a atteint 290 000 tonnes de lithium contenu en 2025 hors États-Unis, dont 92 000 en Australie, 62 000 en Chine et 56 000 au Chili.",
+      "L'USGS estime que les batteries absorbent 88 % de la consommation de lithium et recense des projets sur saumures et sur minéraux dans de nombreux pays."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux familles de gisements",
+        "text": "Le lithium provient de deux grandes catégories de gisements, explique le British Geological Survey (BGS), le service géologique britannique, dans son profil de 2016 : les minéraux et les saumures. Le spodumène est le minéral porteur de lithium le plus abondant dans les gisements exploités, et il se trouve dans des roches appelées pegmatites, comme à Greenbushes, en Australie-Occidentale. Quatre pays tiraient alors du lithium de saumures : le Chili, l'Argentine, la Chine et les États-Unis, la Chine étant le seul à exploiter les deux types de gisements. L'Institut d'études géologiques des États-Unis (USGS) cite d'autres ressources encore : argiles, saumures géothermales et saumures de champs pétroliers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui produit quoi",
+        "text": "Selon le bilan annuel de l'USGS publié en 2026, la production minière mondiale a atteint 290 000 tonnes de lithium contenu en 2025, sans compter les États-Unis. L'Australie arrive en tête avec 92 000 tonnes, devant la Chine (62 000), le Chili (56 000), le Zimbabwe (28 000) et l'Argentine (23 000). L'USGS recense notamment quatre exploitations sur saumures en Argentine et sept exploitations minérales en Australie. Les réserves mondiales sont estimées à 37 millions de tonnes. Le prix de référence du minerai australien est celui d'un concentré de spodumène à 6 % d'oxyde de lithium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du minerai au produit chimique",
+        "text": "Le minerai ne sert pas tel quel : il doit être transformé en produits chimiques, carbonate ou hydroxyde de lithium. Selon le BGS, la saumure riche en lithium est traitée au carbonate de sodium, qui fait précipiter du carbonate de lithium ensuite filtré, lavé et séché. Le spodumène est d'abord grillé vers 1 050 °C puis lessivé pour donner du carbonate de lithium ; une autre voie produit de l'hydroxyde de lithium. En 2016, l'essentiel du spodumène australien était exporté sous forme de concentré, en grande partie vers la Chine, pour y être transformé en carbonate de lithium. Selon l'USGS, les batteries représentent 88 % des usages finaux du lithium."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la distinction compte",
+        "text": "La géographie des deux familles n'est pas la même : les minéraux dominent en Australie, les saumures au Chili et en Argentine. L'USGS recense des projets sur saumures en développement ou en exploration en Argentine, en Bolivie, au Canada, au Chili et en Chine, et des projets minéraux en Australie, en Autriche, au Brésil et au Canada, entre autres. Pour un pays ou un industriel qui cherche à sécuriser son approvisionnement, le type de gisement détermine donc les fournisseurs possibles, mais aussi la chaîne de transformation nécessaire avant d'obtenir un produit utilisable dans une batterie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS : Mineral Commodity Summaries 2026, lithium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf"
+      },
+      {
+        "label": "British Geological Survey : Lithium, mineral profile, 2016",
+        "url": "https://nora.nerc.ac.uk/id/eprint/534440/1/lithium_profile.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les deux grandes familles de gisements de lithium ?",
+        "answer": "Les minéraux, dont le spodumène des pegmatites est le plus abondant, et les saumures."
+      },
+      {
+        "question": "Quel pays a été le premier producteur minier de lithium en 2025 selon l'USGS ?",
+        "answer": "L'Australie, avec 92 000 tonnes de lithium contenu sur 290 000 tonnes produites dans le monde hors États-Unis."
+      },
+      {
+        "question": "Quels pays tiraient du lithium de saumures selon le British Geological Survey ?",
+        "answer": "Le Chili, l'Argentine, la Chine et les États-Unis ; la Chine exploitait aussi des gisements minéraux."
+      },
+      {
+        "question": "Quelle part de la consommation de lithium va aux batteries selon l'USGS ?",
+        "answer": "88 % des usages finaux du lithium."
+      }
+    ]
+  },
+  {
     "slug": "maroc-bank-al-maghrib-garde-son-taux-a-2-25-et-releve-sa-prevision-d-inflation",
     "title": "Maroc : Bank Al-Maghrib garde son taux à 2,25 % et relève sa prévision d'inflation 2027",
     "summary": "Lors de son dernier conseil de l'année, le 15 décembre 2026, la banque centrale du Maroc a laissé son taux directeur à 2,25 %. Elle prévoit une inflation de 0,7 % en 2026 puis de 2 % en 2027, contre 1,5 % annoncé en septembre, et une croissance qui ralentirait de 4,3 % en 2026 à 3 % en 2027 si la récolte de céréales revient à la normale. Le communiqué complet de Bank Al-Maghrib est publié en PDF ; les chiffres sont ici tirés de Telquel et de Financial Afrik, qui en rendent compte.",

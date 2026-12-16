@@ -1,5 +1,610 @@
 [
   {
+    "slug": "espace-l-europe-prepare-son-propre-vaisseau-pour-envoyer-des-astronautes-en",
+    "title": "Espace : l'Europe prépare son propre vaisseau pour envoyer des astronautes en orbite",
+    "summary": "Réunis à Rome le 15 décembre 2026, les ministres des États membres de l'Agence spatiale européenne (ESA) ont adopté une résolution qui charge l'agence de préparer une capacité européenne autonome de transport d'astronautes vers l'orbite basse. 260 millions d'euros sont réaffectés, dont 100 millions pour ces études. Rien n'est encore construit : les grandes décisions de financement sont renvoyées à la réunion ministérielle de 2028. Faits tirés du communiqué de l'ESA et du site spécialisé SpacePolicyOnline.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 15 décembre 2026 à Rome, les États membres de l'ESA ont adopté la résolution « Boosting European Space Exploration », qui donne à l'agence le mandat de développer des capacités européennes autonomes d'exploration spatiale.",
+      "Selon SpacePolicyOnline, 260 millions d'euros sont réaffectés depuis la station lunaire Gateway et des programmes liés : 100 millions pour préparer un transport d'astronautes, 100 millions pour des activités lunaires robotiques et 60 millions pour les modules de service européens 7 et 8 du vaisseau Orion de la NASA.",
+      "La résolution n'approuve pas l'ensemble du futur programme : les décisions principales de programme, de financement et de souscription seront examinées lors de la réunion ministérielle de 2028."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une résolution adoptée à Rome",
+        "text": "La réunion ministérielle intermédiaire de l'ESA s'est tenue le 15 décembre 2026 à Rome. Les États membres y ont adopté la résolution « Boosting European Space Exploration ». Selon le communiqué de l'agence, l'ESA va commencer à préparer une capacité européenne autonome de transport humain vers l'orbite basse terrestre et retour, avec Ariane 6 comme lanceur de référence. Elle doit aussi étudier les options d'une future présence européenne en orbite basse, y compris un éventuel avant-poste visité par des équipages et dirigé par l'Europe. « Aujourd'hui, l'Europe a pris une décision historique », a déclaré son directeur général, Josef Aschbacher. Le commissaire européen Andrius Kubilius a prononcé une déclaration d'ouverture lors de la réunion."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où va l'argent",
+        "text": "D'après SpacePolicyOnline, 260 millions d'euros sont réaffectés depuis Gateway et des programmes liés. 100 millions financent des études préparatoires et des technologies pour le transport d'équipages. 100 millions vont à des activités lunaires robotiques, dont le projet Luna Bridge, et à la réorientation d'un élément d'habitation de Gateway. 60 millions servent aux modules de service européens 7 et 8, qui propulsent la capsule Orion de la NASA, dans le cadre d'un accord global avec l'agence américaine sur le programme Artemis. Pour Mars, l'ESA donne la priorité à la mission Rosalind Franklin, dont le lancement est prévu en 2028, et prépare des études pour un futur orbiteur puis un atterrisseur de précision."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'Europe veut son propre accès à l'orbite",
+        "text": "SpacePolicyOnline replace la décision dans son contexte : la Station spatiale internationale doit cesser ses opérations vers 2030, la NASA a « mis en pause » cette année la station lunaire Gateway, dans laquelle l'ESA avait beaucoup investi, et l'invasion de l'Ukraine par la Russie en février 2022 a privé l'agence des lancements Soyouz. Josef Aschbacher y évoque l'objectif d'une capacité propre à lancer des astronautes d'ici dix ans. La portée reste limitée : la résolution finance des travaux préparatoires, pas un vaisseau, un lanceur habité ou un atterrisseur. Les choix de fond sont renvoyés à la réunion ministérielle de 2028, prévue en Italie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence spatiale européenne — ESA Member States make historic decision for Europe's future in space exploration, 15 décembre 2026",
+        "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+      },
+      {
+        "label": "Agence spatiale européenne — ESA Intermediate Ministerial Meeting 2026",
+        "url": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"
+      },
+      {
+        "label": "SpacePolicyOnline — ESA Makes \"Historic Decision\" For Future Spaceflight",
+        "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+      },
+      {
+        "label": "Commission européenne — Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quel mandat l'ESA a-t-elle reçu de ses États membres le 15 décembre 2026 à Rome ?",
+        "answer": "Préparer une capacité européenne autonome de transport d'astronautes vers l'orbite basse terrestre, avec Ariane 6 comme lanceur de référence."
+      },
+      {
+        "question": "Quand l'ESA prendra-t-elle les grandes décisions de financement de ce programme ?",
+        "answer": "Lors de la réunion ministérielle de l'ESA de 2028 : la résolution de Rome ne finance que des travaux préparatoires."
+      }
+    ]
+  },
+  {
+    "slug": "ia-un-tiers-des-entreprises-de-l-ue-l-utilisent-en-2026-contre-20-un-an-plus-tot",
+    "title": "IA : un tiers des entreprises de l'UE l'utilisent en 2026, contre 20 % un an plus tôt",
+    "summary": "Selon Eurostat, qui a publié ces chiffres le 15 décembre 2026, 32,5 % des entreprises de l'UE comptant au moins 10 salariés utilisaient en 2026 au moins une technologie d'intelligence artificielle, contre 20,0 % en 2025 et 13,5 % en 2024. La France est à 31,3 %. Les données viennent de l'enquête européenne annuelle sur l'usage des TIC dans les entreprises ; le passage à une nouvelle nomenclature d'activités en 2026 rend les chiffres de 2025 en partie estimés. L'Insee décrit la même dynamique pour la France jusqu'en 2025.",
+    "topic": "economie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2026, 32,5 % des entreprises de l'UE de 10 salariés ou plus utilisaient au moins une technologie d'IA, contre 20,0 % en 2025 et 13,5 % en 2024, selon Eurostat.",
+      "Les taux les plus élevés sont relevés au Danemark et aux Pays-Bas (58,8 % chacun), les plus bas en Roumanie (12,0 %) et en Bulgarie (17,2 %) ; la France atteint 31,3 % dans la base de données d'Eurostat.",
+      "L'usage le plus répandu est l'analyse du langage écrit (20,8 % des entreprises), devant la génération d'images, de vidéos ou de sons (18,6 %), qui a le plus progressé en un an."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une adoption qui s'accélère",
+        "text": "Eurostat a publié le 15 décembre 2026 les résultats de son enquête annuelle sur l'usage des technologies de l'information et de la communication dans les entreprises. En 2026, 32,5 % des entreprises de l'UE employant au moins 10 personnes utilisaient au moins une technologie d'intelligence artificielle, contre 20,0 % en 2025 et 13,5 % en 2024. Dans quatre pays, plus de la moitié des entreprises y avaient recours : le Danemark et les Pays-Bas (58,8 % chacun), la Finlande (55,1 %) et la Belgique (50,3 %). À l'autre bout, la Roumanie (12,0 %), la Bulgarie (17,2 %), la Pologne et la Hongrie (17,5 % chacune). L'usage a progressé dans tous les pays ; la plus forte hausse est celle des Pays-Bas, de 25,5 points en un an."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quelles technologies, et où en est la France",
+        "text": "Les entreprises utilisent surtout l'IA pour analyser du langage écrit (20,8 %), générer des images, des vidéos ou des sons (18,6 %), produire du texte, de la parole ou du code (15,2 %) et transcrire la parole (12,1 %). La génération d'images, de vidéos ou de sons est l'usage qui a le plus progressé, de 9,1 points par rapport à 2025. Pour la France, la base de données d'Eurostat indique 31,3 % en 2026, après 18,2 % en 2025 et 9,9 % en 2024, un niveau proche de la moyenne de l'Union. L'Insee, qui mène l'enquête en France, soulignait déjà pour 2025 un taux d'usage multiplié par trois depuis 2023 et un écart marqué selon la taille : 58 % des entreprises de 250 salariés ou plus utilisaient l'IA en 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que mesurent ces chiffres",
+        "text": "L'indicateur compte une entreprise dès qu'elle déclare utiliser au moins une des huit familles de technologies d'IA retenues par Eurostat, de l'analyse de texte aux robots autonomes : il ne dit rien de l'intensité de l'usage ni du nombre de salariés concernés. L'Insee rappelait ainsi que les entreprises utilisatrices regroupent 59 % de l'emploi du champ en 2025, sans que 59 % des salariés utilisent eux-mêmes l'IA. Le champ exclut le secteur financier et l'agriculture. Enfin, l'adoption en 2026 d'une nouvelle nomenclature d'activités (NACE Rév. 2.1) conduit Eurostat à présenter les chiffres de 2025 comme des estimations, d'où de légers écarts entre publications, par exemple 20,0 % ou 19,9 % pour l'UE en 2025."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — 1 in 3 EU businesses used AI in 2026, 15 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261215-2"
+      },
+      {
+        "label": "Eurostat — base de données isoc_e_aits, entreprises utilisant des technologies d'IA",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+      },
+      {
+        "label": "Insee Première n° 2120 — Les technologies de l'information et de la communication dans les entreprises en 2025",
+        "url": "https://www.insee.fr/fr/statistiques/9025878"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quelle part des entreprises de l'UE de 10 salariés ou plus utilisait l'IA en 2026 selon Eurostat ?",
+        "answer": "32,5 %, contre 20,0 % en 2025 et 13,5 % en 2024."
+      }
+    ]
+  },
+  {
+    "slug": "un-quart-des-autobus-et-autocars-neufs-immatricules-dans-l-ue-en-2025-sont-a",
+    "title": "Un quart des autobus et autocars neufs immatriculés dans l'UE en 2025 sont à zéro émission",
+    "summary": "Selon Eurostat, qui a publié ces chiffres le 15 décembre 2026, 24,8 % des autobus et autocars neufs immatriculés dans l'UE en 2025 étaient à zéro émission, contre 17,8 % en 2024 et 0,8 % en 2015. C'est la catégorie de véhicules routiers la plus avancée, devant les voitures particulières (17,3 %). L'association des constructeurs ACEA, qui mesure un champ voisin, donnait déjà 23,8 % de bus électriques rechargeables fin 2025, tandis que le diesel gardait 62,1 % du marché.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2025, 24,8 % des autobus et autocars neufs immatriculés dans l'UE étaient à zéro émission, contre 17,8 % en 2024 et 0,8 % en 2015, selon Eurostat.",
+      "Les écarts entre pays sont très larges : 71,9 % aux Pays-Bas, 71,5 % au Danemark et 56,7 % en Roumanie, contre 0 % à Chypre, 0,9 % en Estonie et 1,1 % à Malte.",
+      "Les autres catégories restent derrière : 17,3 % pour les voitures particulières, 9,5 % pour les camionnettes, 7,6 % pour les poids lourds et 1,5 % pour les tracteurs routiers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Les bus en tête de l'électrification",
+        "text": "Eurostat a publié le 15 décembre 2026 ses données sur les immatriculations de véhicules neufs à zéro émission. En 2025, les autobus et autocars constituaient la catégorie où leur part était la plus forte : 24,8 %, contre 17,8 % en 2024. Dix ans plus tôt, en 2015, elle n'était que de 0,8 %. Les voitures particulières suivent avec 17,3 %, puis les camionnettes (9,5 %), les poids lourds (7,6 %) et les tracteurs routiers (1,5 %). En 2015, la part était de 0,4 % pour les voitures, de 0,6 % pour les camionnettes et nulle pour les poids lourds et les tracteurs routiers."
+      },
+      {
+        "kind": "fait",
+        "heading": "De 0 % à plus de 70 % selon les pays",
+        "text": "La part des bus et autocars neufs à zéro émission varie énormément d'un État membre à l'autre. Les Pays-Bas arrivent en tête avec 71,9 %, devant le Danemark (71,5 %) et la Roumanie (56,7 %). À l'opposé, elle est de 0 % à Chypre, 0,9 % en Estonie et 1,1 % à Malte. Les chiffres de l'association des constructeurs européens ACEA, publiés en janvier 2026, vont dans le même sens : le marché européen des bus neufs a progressé de 7,5 % en 2025, à 38 238 unités, et la part des bus électriques rechargeables a atteint 23,8 % fin 2025, tandis que le diesel conservait 62,1 % du marché, contre 63,2 % un an plus tôt."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il faut garder en tête",
+        "text": "Les deux séries ne mesurent pas exactement la même chose. Eurostat compte les véhicules à zéro émission dans la catégorie autobus et autocars ; l'ACEA parle de bus « électriquement rechargeables », selon sa propre définition et son propre champ. Les ordres de grandeur concordent pourtant : environ un bus neuf sur quatre se passe désormais de moteur thermique, alors que la part reste bien plus faible pour les camions. La moyenne européenne masque toutefois un marché à deux vitesses, entre les pays où l'électrique est devenu la norme et ceux où il reste marginal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — A quarter of new buses in the EU are zero-emission, 15 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261215-1"
+      },
+      {
+        "label": "ACEA — New commercial vehicle registrations: vans -8.8%, trucks -6.2%, buses +7.5% in 2025",
+        "url": "https://www.acea.auto/cv-registrations/new-commercial-vehicle-registrations-vans-8-8-trucks-6-2-buses-7-5-in-2025/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quelle part des autobus et autocars neufs immatriculés dans l'UE en 2025 était à zéro émission ?",
+        "answer": "24,8 %, contre 17,8 % en 2024 et 0,8 % en 2015, selon Eurostat."
+      }
+    ]
+  },
+  {
+    "slug": "defense-le-canada-dresse-sa-premiere-liste-de-18-mineraux-critiques-pour-ses",
+    "title": "Défense : le Canada dresse sa première liste de 18 minéraux critiques pour ses armées",
+    "summary": "Le 14 décembre 2026 à Sudbury, en Ontario, le ministre canadien de la Défense nationale, David McGuinty, a présenté le premier cadre des minéraux critiques pour la défense. Il désigne 18 minéraux indispensables aux Forces armées canadiennes, de l'aluminium au tungstène, et fixe six priorités pour sécuriser leur approvisionnement. Il s'agit d'un cadre d'analyse : les besoins, les stocks et les achats restent à évaluer. Faits tirés du gouvernement du Canada et du site spécialisé The Defense Post.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le gouvernement du Canada a présenté le 14 décembre 2026 à Sudbury son premier cadre des minéraux critiques pour la défense, qui relève de la Stratégie industrielle de défense lancée en février 2026.",
+      "La liste compte 18 minéraux : aluminium, antimoine, arsenic, béryllium, bismuth, chrome, cobalt, cuivre, gallium, germanium, graphite, lithium, manganèse, nickel, terres rares, tantale, titane et tungstène.",
+      "Selon Ottawa, le Canada produit 10 des 12 matières premières critiques pour la défense recensées par l'OTAN ; 2 millions de dollars financeront un centre d'innovation de défense au Cambrian College de Sudbury."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une liste de 18 minéraux",
+        "text": "Le ministre de la Défense nationale, David J. McGuinty, a annoncé le 14 décembre 2026 à Sudbury, en Ontario, le premier cadre des minéraux critiques pour la défense du Canada. Le document établit une liste de 18 minéraux jugés indispensables aux capacités actuelles et futures des Forces armées canadiennes : aluminium, antimoine, arsenic, béryllium, bismuth, chrome, cobalt, cuivre, gallium, germanium, graphite, lithium, manganèse, nickel, terres rares, tantale, titane et tungstène. Les critères retenus sont le rôle du matériau dans les équipements militaires, la vulnérabilité des chaînes d'approvisionnement mondiales, notamment la concentration de l'offre et du raffinage, l'exposition aux risques géopolitiques et la difficulté à substituer ces matériaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six priorités et un centre à Sudbury",
+        "text": "Le cadre fixe six priorités : quantifier la demande de la défense, cartographier les chaînes d'approvisionnement, évaluer les lacunes de capacité industrielle, examiner des mesures de résilience, étudier les outils d'action disponibles, dont le stockage et les contrats d'achat anticipé, et renforcer la coopération avec les alliés. Ottawa annonce aussi 2 millions de dollars pour créer le Northern Defence Innovation Centre (NORDIC) au Cambrian College de Sudbury. Le gouvernement rappelle que le Canada produit 10 des 12 matières premières critiques pour la défense recensées par l'OTAN, dont l'aluminium, le gallium, le germanium, le graphite et le tungstène. Selon The Defense Post, le cadre s'inscrit dans la Stratégie industrielle de défense lancée en février 2026."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un inventaire plus qu'un plan d'achat",
+        "text": "Le texte présente surtout une méthode : il désigne les matériaux à surveiller et les chantiers à ouvrir, sans chiffrer la demande militaire ni annoncer de stocks ou de contrats. Ces points figurent parmi les priorités à développer. Le document se réfère aux listes de minéraux critiques de l'OTAN et du Canada, mais l'approche est propre aux armées : elle part des équipements à faire fonctionner et des goulets d'étranglement, souvent situés au stade du raffinage plus que de l'extraction. Pour un pays producteur de nombreux métaux, l'enjeu est de transformer ces ressources en approvisionnement sûr pour son industrie de défense et ses alliés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement du Canada, Défense nationale — Government of Canada announces first-ever Defence Critical Minerals Framework, 14 décembre 2026",
+        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/government-of-canada-announces-first-ever-defence-critical-minerals-framework.html"
+      },
+      {
+        "label": "Gouvernement du Canada, Défense nationale — Defence Critical Minerals Framework",
+        "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/industrial-strategy/engage-defence-critical-minerals-framework/defence-critical-minerals-framework.html"
+      },
+      {
+        "label": "The Defense Post — Canada Names 18 Critical Minerals for Its Military in First Defense Framework, 15 décembre 2026",
+        "url": "https://thedefensepost.com/2026/12/15/canada-critical-minerals-military/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Combien de minéraux compte la première liste canadienne des minéraux critiques pour la défense ?",
+        "answer": "18 minéraux, dont le gallium, le germanium, le graphite, les terres rares et le tungstène."
+      }
+    ]
+  },
+  {
+    "slug": "gaz-l-ue-se-dit-prete-pour-l-hiver-malgre-des-stocks-plus-bas-que-les-annees",
+    "title": "Gaz : l'UE se dit prête pour l'hiver malgré des stocks plus bas que les années passées",
+    "summary": "Réuni le 15 décembre 2026, le groupe de coordination pour le gaz a confirmé que l'Union est prête pour l'hiver, tout en notant des niveaux de stockage plus bas que les années précédentes. Selon les données GIE AGSI+ reprises par le comparateur Selectra, les stockages de l'UE étaient remplis à 57,2 % le 14 décembre, une valeur encore provisoire, contre 69,7 % un an plus tôt ; la France était à 54,3 %.",
+    "topic": "energie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 15 décembre 2026, le groupe de coordination pour le gaz a confirmé que l'UE est prête pour l'hiver, malgré des niveaux de stockage plus bas que les années précédentes, selon la Commission européenne.",
+      "La Commission souligne un système gazier capable d'absorber d'importantes importations supplémentaires de gaz naturel liquéfié, qui ont été très élevées ces dernières semaines.",
+      "Selon les données GIE AGSI+ citées par Selectra, les stockages de l'UE étaient remplis à 57,2 % le 14 décembre, valeur provisoire, contre 69,7 % un an plus tôt ; ceux de la France à 54,3 %, contre 73,9 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un diagnostic rassurant, avec une réserve",
+        "text": "Le groupe de coordination pour le gaz de l'Union européenne s'est réuni le 15 décembre 2026, alors que l'Union entre dans le pic de la saison de chauffage. Selon la Commission, il a confirmé que l'UE est préparée pour l'hiver, même si les niveaux de stockage sont plus bas que les années précédentes. Elle met en avant un système gazier flexible et résilient, capable d'accueillir d'importantes importations supplémentaires de gaz naturel liquéfié (GNL), qui ont été très élevées ces dernières semaines. Le groupe mettra à jour son analyse après la réunion des ministres de l'Énergie du 10 décembre et se réunira de nouveau vers la mi-janvier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des stocks qui baissent vite",
+        "text": "Lors de sa réunion du 20 novembre 2026, le même groupe indiquait que les stockages de l'UE étaient remplis à environ 70 %. D'après les données de la plateforme GIE AGSI+ reprises par le comparateur Selectra, ils n'étaient plus qu'à 57,2 % le 14 décembre, une valeur pas encore confirmée par les opérateurs, contre 69,7 % un an plus tôt. En France, le taux de remplissage était de 54,3 % le 14 décembre, contre 77,0 % le 14 novembre et 73,9 % un an plus tôt. Ce jour-là, selon Selectra, la consommation française a atteint 1 466 gigawattheures et les arrivées de GNL 890 gigawattheures."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui fera la différence",
+        "text": "Des stocks plus bas ne signifient pas une pénurie : ils servent de tampon, et la Commission compte sur la capacité des terminaux méthaniers à faire venir davantage de GNL. Le risque dépend surtout de la météo des prochaines semaines, qui fixe le rythme de soutirage, et du prix auquel l'Europe devra attirer ces cargaisons face aux autres acheteurs. La Commission prévoit d'ailleurs de mettre à jour son analyse en janvier. Les chiffres quotidiens de remplissage restent provisoires et peuvent être révisés par les opérateurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Énergie — Gas Coordination Group confirms preparedness for winter, 15 décembre 2026",
+        "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en"
+      },
+      {
+        "label": "Commission européenne, DG Énergie — Gas Coordination Group confirms EU's winter preparedness, importance of gas storage through the winter, 20 novembre 2026",
+        "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en"
+      },
+      {
+        "label": "Selectra — Le prix du gaz touche son plancher du mois sur le marché ce 15 décembre, données GIE AGSI+",
+        "url": "https://selectra.info/energie/actualites/prix-gaz/2026-12-15"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quel organe a confirmé le 15 décembre 2026 que l'UE est prête pour l'hiver gazier ?",
+        "answer": "Le groupe de coordination pour le gaz de l'Union européenne, malgré des stocks plus bas que les années précédentes."
+      }
+    ]
+  },
+  {
+    "slug": "loi-sur-l-economie-circulaire-bruxelles-veut-garder-ses-dechets-precieux-en",
+    "title": "Loi sur l'économie circulaire : Bruxelles veut garder ses déchets précieux en Europe",
+    "summary": "Le 15 décembre 2026, la Commission européenne a adopté sa proposition de règlement sur l'économie circulaire (Circular Economy Act). Elle veut créer un véritable marché unique des matières recyclées, simplifier la responsabilité élargie des producteurs, mieux collecter les déchets électroniques et pouvoir restreindre l'exportation de certains déchets contenant des matières premières critiques. Le texte doit encore être examiné par le Parlement européen et les États membres.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Adoptée le 15 décembre 2026 par la Commission, la proposition vise à faire de l'Union un leader mondial de l'économie circulaire d'ici à 2030.",
+      "Selon la Commission, 60 % des matières premières critiques de l'Europe sont importées et 30 % des déchets finissent encore en décharge.",
+      "Le texte permettrait à l'Union de restreindre l'exportation de certains déchets contenant des matières premières critiques, et renforcerait la collecte des déchets électroniques."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que la Commission a adopté",
+        "text": "Le collège des commissaires a adopté le 15 décembre 2026 le paquet de la loi sur l'économie circulaire, présenté en conférence de presse à Strasbourg, rapporte le site Eunews. Trois membres de la Commission le portent : Teresa Ribera, Stéphane Séjourné et Jessika Roswall, commissaire à l'environnement. Le même jour, la Commission a adopté des critères européens de fin de statut de déchet pour les plastiques recyclés et lancé une consultation sur la circularité du textile."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché unique pour les matières recyclées",
+        "text": "La Commission constate qu'il existe 27 règles nationales différentes sur les déchets et que le statut juridique de certaines matières reste incertain, ce qui renchérit le commerce entre pays. Elle évalue ces inefficacités à l'équivalent d'un droit de douane de 45 % sur les biens circulaires. La proposition prévoit des règles communes sur les déchets et les sous-produits, une base de données européenne des critères nationaux de fin de statut de déchet, et des règles de responsabilité élargie du producteur plus simples et numériques, avec un guichet unique pour l'enregistrement et les déclarations des producteurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Décharges, biodéchets, chantiers",
+        "text": "Le texte encourage la tarification incitative des ordures ménagères, durcit les restrictions de mise en décharge et rend obligatoires des contrôles avant les grands chantiers de démolition et de rénovation. Selon Eunews, les États devraient utiliser au moins 40 % des biodéchets municipaux collectés séparément pour produire du biogaz, du biométhane ou d'autres produits biosourcés d'ici à 2035, puis 65 % d'ici à 2045. Les achats publics d'équipements informatiques et de mobilier devraient intégrer des critères de circularité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Garder les déchets électroniques en Europe",
+        "text": "Pour les déchets d'équipements électriques et électroniques, la Commission prévoit une meilleure collecte et un meilleur traitement, des objectifs plus précis et la remise obligatoire à des installations agréées. Les règles seraient étendues à d'autres produits contenant des matières premières critiques, comme les éoliennes. L'Union pourrait aussi restreindre l'exportation de certains déchets contenant de telles matières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les gains annoncés et ce qui reste à faire",
+        "text": "La Commission chiffre la baisse des charges administratives à 3,8 milliards d'euros par an. Elle estime que ces mesures pourraient fournir jusqu'à 8,2 % des matières premières critiques nécessaires à l'Union d'ici à 2050 et réduire les émissions de gaz à effet de serre de 41 millions de tonnes à cet horizon. Ce sont des estimations de la Commission, pas des résultats. Comme toute proposition législative, le texte sera discuté et pourra être modifié par le Parlement européen et le Conseil avant d'entrer en vigueur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Circular Economy Act",
+        "url": "https://environment.ec.europa.eu/circular-economy-act_en"
+      },
+      {
+        "label": "Eunews — Circular economy: the EU regards waste as a strategic resource (15 décembre 2026)",
+        "url": "https://www.eunews.it/en/2026/12/15/the-eu-commission-is-focusing-on-waste-to-reduce-dependence-on-imports/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Que permettrait la loi européenne sur l'économie circulaire pour certains déchets contenant des matières premières critiques ?",
+        "answer": "Elle permettrait à l'Union européenne de restreindre l'exportation de certains déchets contenant des matières premières critiques, pour garder ces ressources en Europe."
+      }
+    ]
+  },
+  {
+    "slug": "plastique-recycle-l-ue-fixe-quand-un-dechet-plastique-cesse-d-etre-un-dechet",
+    "title": "Plastique recyclé : l'UE fixe quand un déchet plastique cesse d'être un déchet",
+    "summary": "Le 15 décembre 2026, la Commission européenne a adopté un règlement d'exécution qui fixe, pour toute l'Union, les critères permettant à un plastique recyclé de perdre son statut de déchet et d'être vendu comme un produit. Les États membres avaient approuvé ces critères en comité début novembre. Le texte s'appliquera le premier jour du mois qui suit un délai de six mois après sa publication au Journal officiel.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission a adopté le 15 décembre 2026 des critères européens de fin de statut de déchet pour les plastiques, en application de la directive-cadre sur les déchets.",
+      "Les plastiques recyclés qui respectent ces exigences cessent d'être des déchets et peuvent être mis sur le marché européen comme des produits.",
+      "La fédération européenne FEAD estime que l'absence de tels critères coûte 120 millions d'euros par an aux recycleurs de plastique de l'Union."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été adopté",
+        "text": "La Commission européenne a adopté le 15 décembre 2026 un règlement d'exécution qui fixe des critères communs de fin de statut de déchet pour les déchets plastiques, sur la base de la directive-cadre sur les déchets de 2008. Les critères portent sur les déchets plastiques admis en entrée du recyclage, sur le recyclage mécanique et le recyclage par solvant, sur la qualité du plastique recyclé, sur les systèmes de management de la qualité et sur les déclarations de conformité. Un plastique recyclé qui les respecte n'est plus un déchet et peut être mis sur le marché européen comme un produit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Calendrier",
+        "text": "Le règlement entre en vigueur le vingtième jour après sa publication au Journal officiel de l'Union européenne. Il s'applique directement dans tous les États membres le premier jour du mois qui suit un délai de six mois après la publication. Le projet avait été publié en décembre 2025 ; selon le site Packaging Insights, les États membres l'ont approuvé lors d'un vote en comité d'adaptation technique au début de novembre 2026."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est attendu par les recycleurs",
+        "text": "Jusqu'ici, chaque pays pouvait appliquer sa propre approche, ce qui fragmentait le marché. La Commission met en avant la sécurité juridique, la baisse des charges administratives et la circulation plus facile des plastiques recyclés dans le marché unique. Selon Packaging Insights, la FEAD, fédération européenne de la gestion des déchets, estime que l'absence de critères communs coûtait 120 millions d'euros par an aux recycleurs de plastique. Les représentants du secteur interrogés par le même site jugent toutefois que le principal obstacle demeure : le plastique vierge reste souvent moins cher, et les objectifs de contenu recyclé ne créent pas encore assez de demande."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un volet d'un paquet plus large",
+        "text": "Ces critères ont été adoptés le même jour que la proposition de loi européenne sur l'économie circulaire, présentée par la Commission. La Commission indique qu'elle suivra la mise en œuvre avec les États membres et les industriels."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Commission adopts EU end-of-waste criteria for plastic waste (15 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/commission-adopts-eu-end-waste-criteria-plastic-waste-2026-12-15_en"
+      },
+      {
+        "label": "Packaging Insights — EU countries back harmonized end-of-waste criteria for recycled plastics (6 novembre 2026)",
+        "url": "https://www.packaginginsights.com/news/eu-harmonizes-end-of-waste-rules-recycled-plastics.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Que signifie la fin du statut de déchet pour un plastique recyclé dans l'UE ?",
+        "answer": "Un plastique recyclé qui respecte les critères européens cesse d'être un déchet et peut être mis sur le marché européen comme un produit."
+      }
+    ]
+  },
+  {
+    "slug": "whatsapp-le-regulateur-britannique-oblige-meta-a-garder-les-assistants-d-ia",
+    "title": "WhatsApp : le régulateur britannique oblige Meta à garder les assistants d'IA rivaux",
+    "summary": "Le 14 décembre 2026, l'Autorité britannique de la concurrence et des marchés (CMA) a imposé des mesures provisoires à Meta : le groupe doit laisser les assistants et agents d'intelligence artificielle concurrents continuer à fonctionner sur WhatsApp au Royaume-Uni, aux conditions en vigueur le 8 décembre. La CMA enquête depuis le 9 décembre sur un possible abus de position dominante ; elle souligne qu'aucune infraction n'est présumée.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La CMA a ouvert le 9 décembre 2026 une enquête pour abus présumé de position dominante de Meta envers les assistants d'IA tiers sur WhatsApp.",
+      "Le 14 décembre, elle a ordonné à Meta de laisser ces assistants opérer et envoyer des messages aux utilisateurs britanniques, aux conditions du 8 décembre.",
+      "Ces mesures provisoires ne préjugent pas de l'issue de l'enquête et peuvent être modifiées ou retirées par la CMA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une injonction en urgence",
+        "text": "L'Autorité de la concurrence et des marchés du Royaume-Uni a ouvert le 9 décembre 2026 une enquête sur Meta, au titre de l'interdiction des abus de position dominante prévue par la loi sur la concurrence de 1998. Elle examine le traitement réservé par le groupe aux assistants et agents d'intelligence artificielle tiers sur sa messagerie WhatsApp. Cinq jours plus tard, le 14 décembre, elle a adressé à Meta des directions de mesures provisoires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que Meta doit faire",
+        "text": "Meta doit permettre aux assistants et agents d'IA concurrents de continuer à fonctionner sur WhatsApp et à envoyer des messages aux utilisateurs britanniques. Les conditions, frais compris, ne peuvent pas être moins favorables que celles appliquées aux autres entreprises de la plateforme WhatsApp Business au 8 décembre 2026, veille de la notification de l'enquête. Selon le site Verdict, la directrice générale de la CMA, Sarah Cardell, a justifié la décision par la menace imminente de voir Meta retirer les agents d'IA rivaux de WhatsApp."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'enquête doit établir",
+        "text": "La CMA devra déterminer si Meta occupe une position dominante sur un ou plusieurs marchés britanniques et, si oui, si son comportement constitue un abus. Elle précise qu'aucune infraction au droit de la concurrence ne doit être présumée à ce stade. Selon Verdict, l'enquête porte aussi sur la place donnée par Meta à ses propres produits d'IA, dont Meta AI. Les mesures resteront réexaminées et pourront être modifiées, remplacées ou retirées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Competition and Markets Authority — page de l'affaire Meta / WhatsApp",
+        "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+      },
+      {
+        "label": "Verdict, repris par Yahoo Finance — CMA orders Meta to allow rival AI agents on WhatsApp (15 décembre 2026)",
+        "url": "https://finance.yahoo.com/news/cma-orders-meta-allow-rival-112526185.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une mesure provisoire en droit de la concurrence au Royaume-Uni ?",
+        "answer": "Une décision prise par l'autorité de la concurrence pendant une enquête pour éviter un dommage, sans préjuger de l'issue ; elle peut être modifiée, remplacée ou retirée."
+      }
+    ]
+  },
+  {
+    "slug": "missiles-patriot-un-contrat-de-2-42-milliards-d-euros-pour-la-coentreprise",
+    "title": "Missiles Patriot : un contrat de 2,42 milliards d'euros pour la coentreprise COMLOG",
+    "summary": "Le 15 décembre 2026, l'agence d'achats de l'OTAN (NSPA) a attribué à COMLOG, coentreprise de l'allemand MBDA Deutschland et de l'américain Raytheon, un contrat de 2,42 milliards d'euros pour produire des intercepteurs Patriot GEM-T destinés à l'Allemagne, aux Pays-Bas, à l'Espagne et à la Suède. C'est la première commande d'un nouvel accord-cadre de cinq ans. Ni le nombre de missiles ni le calendrier de livraison n'ont été publiés.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NSPA a attribué le 15 décembre 2026 à COMLOG un contrat de 2,42 milliards d'euros pour des intercepteurs Patriot GEM-T.",
+      "Les missiles sont destinés à l'Allemagne, aux Pays-Bas, à l'Espagne et à la Suède et seront produits à Schrobenhausen, en Allemagne.",
+      "C'est la première commande passée dans le cadre d'un accord-cadre de cinq ans entre la NSPA et COMLOG, qui fixe des conditions communes aux pays acheteurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le contrat",
+        "text": "L'Agence OTAN de soutien et d'acquisition (NSPA), basée au Luxembourg, a attribué le 15 décembre 2026 à COMLOG un contrat de 2,42 milliards d'euros pour produire des intercepteurs Patriot GEM-T. Les commandes viennent de quatre pays : l'Allemagne, les Pays-Bas, l'Espagne et la Suède. Les missiles seront fabriqués dans la nouvelle installation de COMLOG à Schrobenhausen, en Bavière. Les entreprises n'ont précisé ni le nombre d'intercepteurs ni les dates de livraison."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est COMLOG",
+        "text": "COMLOG est une coentreprise détenue à parts égales par MBDA Deutschland et Raytheon, filiale du groupe américain RTX. Fondée en 1987 et installée à Schrobenhausen, elle assure l'entretien des missiles Patriot PAC-2 et a ajouté la production de GEM-T en 2023. Selon RTX, le site agrandi de MBDA à Schrobenhausen abrite la première ligne de production de GEM-T en Europe, et 24 partenaires industriels européens participent au programme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un achat groupé, sur un cadre de cinq ans",
+        "text": "Ce contrat est le premier passé au titre d'un nouvel accord-cadre de cinq ans entre la NSPA et COMLOG, qui fixe des conditions standard pour les pays qui achètent des GEM-T. Selon Army Technology, l'agence de l'OTAN y voit un moyen de simplifier les achats groupés et de soutenir des volumes de production plus élevés. Pour les industriels, l'enjeu est la visibilité : un cadre pluriannuel justifie plus facilement les investissements dans les capacités de production. Le système Patriot équipe 19 pays, selon les entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RTX — NSPA awards COMLOG a €2.42 billion contract for Patriot GEM-T interceptors (15 décembre 2026)",
+        "url": "https://www.rtx.com/news/news-center/2026/12/15/nspa-awards-comlog-a-2-42-billion-contract-for-patriot-gem-t-interceptors"
+      },
+      {
+        "label": "Army Technology — NSPA awards $2.6bn Patriot GEM-T interceptor contract to COMLOG (15 décembre 2026)",
+        "url": "https://www.army-technology.com/news/nspa-patriot-gem-t-interceptor/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un accord-cadre dans les achats de défense de l'OTAN ?",
+        "answer": "Un accord pluriannuel qui fixe à l'avance des conditions communes, sous lesquelles plusieurs pays peuvent ensuite passer leurs commandes."
+      }
+    ]
+  },
+  {
+    "slug": "soudan-du-sud-l-onu-reclame-un-cessez-le-feu-avant-les-premieres-elections-du",
+    "title": "Soudan du Sud : l'ONU réclame un cessez-le-feu avant les premières élections du pays",
+    "summary": "En visite au Soudan du Sud, le chef des opérations de paix de l'ONU, Jean-Pierre Lacroix, a jugé un cessez-le-feu « absolument essentiel » et appelé à un dialogue politique inclusif avant les élections générales prévues les 11 et 12 février 2027, rapporte ONU Info le 14 décembre 2026. Ce seront les premières depuis l'indépendance de 2011 ; le scrutin, d'abord fixé au 22 décembre, a été reporté en novembre.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Jean-Pierre Lacroix, secrétaire général adjoint de l'ONU aux opérations de paix, a jugé un cessez-le-feu « absolument essentiel » lors de sa visite au Soudan du Sud.",
+      "Les élections générales, les premières depuis l'indépendance de 2011, ont été repoussées du 22 décembre 2026 au mois de février 2027.",
+      "Une représentante de la société civile dénonce une part de femmes d'environ 18 % dans l'exécutif, loin du quota de 35 % prévu par l'accord de paix."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'appel de l'ONU",
+        "text": "Selon ONU Info, Jean-Pierre Lacroix, secrétaire général adjoint des Nations unies aux opérations de paix, s'est rendu à Juba et à Abyei. Il a appelé à un cessez-le-feu, qu'il a jugé « absolument essentiel », et à un dialogue politique inclusif, alors que les tensions, l'insécurité et la crise humanitaire s'aggravent. Un dialogue entre partis s'est conclu par l'engagement d'appliquer les dispositions restantes de l'accord de paix, et un groupe de travail conjoint de l'Union africaine, de l'IGAD et de l'ONU a été lancé pour mieux coordonner le soutien international. L'ONU rappelle que la décision sur les élections appartient aux Sud-Soudanais."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un scrutin déjà reporté",
+        "text": "La commission électorale nationale a annoncé à la mi-novembre le report des élections présidentielle et législatives, prévues le 22 décembre 2026, au 11 février 2027, en invoquant le temps nécessaire à l'enregistrement des électeurs et à la logistique, rapporte TimesLIVE d'après Reuters. ONU Info évoque des élections générales les 11 et 12 février 2027. Ce sera le premier scrutin depuis l'indépendance du pays en 2011. Un accord de paix signé en 2018 a officiellement mis fin à cinq ans de guerre civile, mais les violences entre communautés rivales restent fréquentes."
+      },
+      {
+        "kind": "fait",
+        "heading": "La place des femmes",
+        "text": "Jackline Nasiwa, représentante de la société civile citée par ONU Info, dénonce le recul de la représentation des femmes : l'accord de paix prévoit un quota de 35 %, mais leur part tourne autour de 18 % en moyenne, et plus de six États et trois zones administratives n'ont aucune femme dans leur exécutif."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une mission de l'ONU sous contrainte",
+        "text": "La Mission des Nations unies au Soudan du Sud (MINUSS) doit accompagner cette période avec des moyens réduits : ONU Info cite les coupes budgétaires, les restrictions d'accès et les inondations. En septembre, la commission de l'ONU sur les droits de l'homme au Soudan du Sud avait jugé que le pays ne réunissait pas les garanties d'élections pacifiques et crédibles, selon TimesLIVE. Le report de février laisse quelques semaines de plus pour préparer le vote, sans lever ces doutes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Soudan du Sud : l'ONU appelle à un dialogue inclusif avant les premières élections (14 décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1160009"
+      },
+      {
+        "label": "TimesLIVE (Reuters) — South Sudan delays election to February 2027 (16 novembre 2026)",
+        "url": "https://www.timeslive.co.za/news/africa/2026-11-16-south-sudan-delays-election-to-february-2027/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Pourquoi les élections prévues en 2027 sont-elles une première au Soudan du Sud ?",
+        "answer": "Ce seront les premières élections générales depuis l'indépendance du pays en 2011."
+      }
+    ]
+  },
+  {
+    "slug": "telescope-roman-les-premieres-images-du-nouvel-observatoire-spatial-de-la-nasa",
+    "title": "Télescope Roman : les premières images du nouvel observatoire spatial de la NASA",
+    "summary": "Le 7 décembre 2026, la NASA a publié les sept premières images du télescope spatial Nancy Grace Roman, lancé le 30 août et placé à 1,5 million de kilomètres de la Terre. Nébuleuses d'Orion et de la Carène, cœur de la Voie lactée, Grand Nuage de Magellan : ces vues testent un champ de vision environ 100 fois plus large que celui de Hubble. Les opérations scientifiques doivent commencer le 1er janvier 2027.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NASA a publié le 7 décembre 2026 les sept premières images du télescope Roman, lancé le 30 août et placé au point de Lagrange L2.",
+      "Son instrument grand champ couvre une zone du ciel environ 100 fois plus large que celle de Hubble, avec un miroir de même taille, 2,4 mètres.",
+      "Les opérations scientifiques doivent commencer le 1er janvier 2027 ; le télescope étudiera notamment l'énergie noire, la matière noire et les exoplanètes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sept premières vues",
+        "text": "Le Jet Propulsion Laboratory de la NASA a annoncé le 7 décembre 2026 la publication des sept premières images du télescope spatial Nancy Grace Roman. Selon la Société Max-Planck, six viennent de la caméra infrarouge grand champ et la septième est une séquence du coronographe montrant l'étoile Beta Carinae, à environ 113 années-lumière. Parmi elles : la nébuleuse d'Orion, à environ 1 500 années-lumière, assemblée à partir de huit champs en 10 heures, là où des télescopes plus anciens auraient demandé des semaines ; une mosaïque de 28 champs du cœur de la Voie lactée qui montre environ 300 millions d'étoiles ; et le Grand Nuage de Magellan, qui a demandé 27 heures d'observation et produit 2,5 téraoctets de données."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un champ de vision géant",
+        "text": "Roman a été lancé le 30 août et se trouve au point de Lagrange L2 du système Soleil-Terre, à environ 1,5 million de kilomètres de la Terre. Son miroir principal mesure 2,4 mètres, comme celui de Hubble, mais le champ de vision de son instrument grand champ est environ 100 fois plus grand. La Société Max-Planck indique que le télescope devrait produire plus de 500 téraoctets de données par an. L'Institut Max-Planck d'astronomie a fourni des éléments clés du coronographe, l'instrument qui masque la lumière d'une étoile pour voir ce qui l'entoure."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À quoi serviront ces relevés",
+        "text": "La NASA présente Roman comme un outil pour explorer l'énergie noire, la matière noire et les mondes situés hors du système solaire. Ces premières images servent surtout à démontrer la capacité du télescope à cartographier rapidement de grandes portions du ciel en haute résolution, et à tester la technologie de l'imagerie directe d'exoplanètes. Les opérations scientifiques doivent commencer le 1er janvier 2027 : les résultats scientifiques viendront ensuite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA / JPL — NASA Releases First Images From Nancy Grace Roman Space Telescope (7 décembre 2026)",
+        "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "label": "Société Max-Planck — First images from the Nancy Grace Roman Space Telescope (9 décembre 2026)",
+        "url": "https://www.mpg.de/27130570/first-images-from-the-nancy-grace-roman-space-telescope"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-07",
+    "flashcards": [
+      {
+        "question": "Quel est l'atout principal du télescope Roman par rapport à Hubble ?",
+        "answer": "Avec un miroir de même taille, 2,4 mètres, son instrument grand champ couvre une zone du ciel environ 100 fois plus large que celle de Hubble."
+      }
+    ]
+  },
+  {
     "slug": "les-menages-de-l-ue-ont-envoye-55-6-milliards-d-euros-hors-de-l-union-en-2025",
     "title": "Les ménages de l'UE ont envoyé 55,6 milliards d'euros hors de l'Union en 2025",
     "summary": "Selon Eurostat, qui a publié ces chiffres le 14 décembre 2026, les ménages résidant dans l'UE ont envoyé 55,6 milliards d'euros de transferts personnels à des ménages hors de l'Union en 2025, soit 4,1 % de plus qu'en 2024. Dans l'autre sens, ils ont reçu 15,5 milliards. Le solde négatif atteint 40,2 milliards, contre 27,7 milliards en 2021. La Banque mondiale publie une série voisine mais plus large, qui inclut les flux entre pays de l'UE et la rémunération des salariés.",

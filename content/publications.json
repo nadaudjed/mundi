@@ -1,5 +1,678 @@
 [
   {
+    "slug": "ue-inde-l-accord-de-libre-echange-signe-a-bruxelles-place-au-parlement-europeen",
+    "title": "UE-Inde : l'accord de libre-échange signé à Bruxelles, place au Parlement européen",
+    "summary": "Le 16 décembre 2026 à Bruxelles, le commissaire européen au Commerce Maroš Šefčovič et le ministre indien du Commerce Piyush Goyal ont signé l'accord de libre-échange entre l'UE et l'Inde, en présence de Narendra Modi, d'Ursula von der Leyen et d'António Costa. Conclu en janvier 2026, il doit encore recevoir l'approbation du Parlement européen. Faits tirés des communiqués de la Commission européenne ; le déroulé de la visite est rapporté par l'agence indienne ANI.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'accord de libre-échange UE-Inde a été signé le 16 décembre 2026 à Bruxelles par Maroš Šefčovič et Piyush Goyal, lors d'une réunion des dirigeants de l'UE et de l'Inde.",
+      "Selon la Commission, il supprime ou réduit les droits de douane sur 96,6 % des exportations de biens de l'UE vers l'Inde et ferait économiser environ 4 milliards d'euros de droits par an aux produits européens.",
+      "Après la signature, l'accord doit obtenir l'approbation du Parlement européen avant de pouvoir s'appliquer ; les dirigeants ont aussi signé l'association de l'Inde au programme de recherche Horizon Europe."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une signature moins d'un an après la conclusion",
+        "text": "L'Union européenne et l'Inde ont signé leur accord de libre-échange le 16 décembre 2026 à Bruxelles, lors d'une réunion entre le Premier ministre indien Narendra Modi, la présidente de la Commission Ursula von der Leyen et le président du Conseil européen António Costa. Le texte a été paraphé par le commissaire au Commerce Maroš Šefčovič et par le ministre indien du Commerce Piyush Goyal. Les négociations, ouvertes en 2007, suspendues en 2013 puis relancées en 2022, avaient été conclues à New Delhi le 27 janvier 2026 ; les deux parties s'étaient alors engagées à signer dans l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoit le texte, selon Bruxelles",
+        "text": "La Commission présente l'accord comme l'ouverture de marché la plus ambitieuse jamais accordée par l'Inde à un partenaire. L'UE et l'Inde échangent déjà plus de 180 milliards d'euros de biens et de services par an. L'accord supprime ou réduit les droits de douane sur 96,6 % des exportations de biens de l'UE vers l'Inde, et ferait économiser environ 4 milliards d'euros de droits par an. La Commission attend une hausse de 54 % des exportations européennes vers l'Inde d'ici 2037 par rapport au scénario de référence. Le vin, les spiritueux, l'huile d'olive et les aliments transformés sont concernés, tandis que le sucre, le riz, le bœuf, le poulet et le miel restent protégés. Selon le communiqué commun, l'accord libéralise aussi plus de 99 % des exportations indiennes vers l'UE."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'autres accords le même jour",
+        "text": "Les dirigeants ont salué la signature de l'association de l'Inde à Horizon Europe, le programme européen de recherche : selon Ursula von der Leyen, les chercheurs indiens pourront demander des financements dès janvier. Ils ont aussi lancé un paquet financier européen de 500 millions d'euros pour la décarbonation de l'Inde et décidé de renforcer le Conseil du commerce et des technologies UE-Inde. Selon l'agence ANI, Narendra Modi a également rencontré le Premier ministre belge Bart De Wever, avec qui il a convenu d'élever la relation entre les deux pays au rang de partenariat stratégique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à faire",
+        "text": "La signature n'ouvre pas encore les frontières. Côté européen, l'accord doit maintenant obtenir l'approbation du Parlement européen, et Ursula von der Leyen a appelé à le faire entrer en application le plus vite possible. Les chiffres d'exportations et d'économies de droits sont des estimations de la Commission, partie prenante de l'accord. D'autres négociations restent ouvertes, sur la protection des investissements et sur les indications géographiques, que les dirigeants ont appelé à faire avancer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — EU and India sign landmark Free Trade Agreement, 16 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+      },
+      {
+        "label": "Commission européenne — Joint press release following the EU-India Leaders' Meeting, 16 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
+      },
+      {
+        "label": "Commission européenne — Statement by President von der Leyen with President Costa and Indian Prime Minister Modi, 16 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
+      },
+      {
+        "label": "Greater Kashmir, d'après l'agence ANI — India, EU sign landmark Free Trade Agreement in Brussels",
+        "url": "https://www.greaterkashmir.com/world/india-eu-sign-landmark-free-trade-agreement-in-brussels-12916757"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "dataCards": [
+      {
+        "id": "exportations-ue-couvertes",
+        "kind": "stat",
+        "headline": "L'accord supprime ou réduit les droits de douane sur 96,6 % des exportations de biens de l'UE vers l'Inde",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "container ship port cranes",
+        "measure": {
+          "value": 96.6,
+          "unit": "%",
+          "label": "Exportations de biens de l'UE vers l'Inde concernées",
+          "scope": "UE vers Inde",
+          "period": "À l'application de l'accord",
+          "denominator": "Exportations de biens de l'UE vers l'Inde",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "droits-economises",
+        "kind": "stat",
+        "headline": "Environ 4 milliards d'euros de droits de douane économisés chaque année sur les produits européens",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        "asOf": "2026-12-16",
+        "note": "Estimation de la Commission.",
+        "imageQuery": "customs office stamp",
+        "measure": {
+          "value": 4,
+          "unit": "milliards d'euros",
+          "label": "Droits de douane économisés par an",
+          "scope": "Produits européens exportés vers l'Inde",
+          "period": "Par an",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "hausse-exportations-2037",
+        "kind": "stat",
+        "headline": "La Commission attend 54 % d'exportations européennes en plus vers l'Inde d'ici 2037",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        "asOf": "2026-12-16",
+        "note": "Projection de la Commission, par rapport au scénario sans accord.",
+        "imageQuery": "wine bottles export crates",
+        "measure": {
+          "value": 54,
+          "unit": "%",
+          "label": "Hausse attendue des exportations de l'UE vers l'Inde",
+          "scope": "UE vers Inde",
+          "period": "D'ici 2037",
+          "denominator": "Exportations par rapport au scénario de référence",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle étape reste-t-il côté européen après la signature de l'accord UE-Inde du 16 décembre 2026 ?",
+        "answer": "L'approbation du Parlement européen, nécessaire avant que l'accord puisse s'appliquer."
+      },
+      {
+        "question": "Quelle part des exportations de biens de l'UE vers l'Inde voit ses droits de douane supprimés ou réduits par l'accord ?",
+        "answer": "96,6 %, selon la Commission européenne."
+      }
+    ]
+  },
+  {
+    "slug": "agriculture-la-productivite-du-travail-chuterait-de-15-dans-l-ue-en-2026",
+    "title": "Agriculture : la productivité du travail chuterait de 15 % dans l'UE en 2026",
+    "summary": "Selon les premières estimations d'Eurostat publiées le 16 décembre 2026, la productivité du travail agricole dans l'UE reculerait de 14,8 % en 2026, après une baisse du revenu réel des facteurs de 15,8 %. Le même jour, l'Insee publiait son compte prévisionnel de l'agriculture française : les vagues de chaleur de l'été et la hausse des prix des intrants feraient reculer la valeur ajoutée de la branche de 9,1 %. Ces chiffres sont provisoires et seront révisés en 2027.",
+    "topic": "economie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Eurostat estime que l'indice de productivité du travail agricole de l'UE baisserait de 14,8 % en 2026, sous l'effet d'une chute de 15,8 % du revenu réel des facteurs et d'une baisse de 1,2 % du volume de travail.",
+      "La productivité reculerait dans 22 pays, surtout en Slovénie (-49,9 %), en Hongrie (-48,7 %) et en Lituanie (-43,9 %), et progresserait dans 5 pays dont la Bulgarie (+17,1 %).",
+      "En France, selon l'Insee, la production végétale baisserait de 11,2 % en volume après les canicules de l'été, et la valeur ajoutée de la branche agricole se contracterait de 9,1 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un net recul à l'échelle de l'Union",
+        "text": "Eurostat a publié le 16 décembre 2026 ses premières estimations des comptes économiques de l'agriculture. L'indice de productivité du travail agricole de l'UE diminuerait de 14,8 % en 2026 par rapport à 2025. Ce recul vient d'une baisse estimée de 15,8 % du revenu réel des facteurs dégagé par les exploitations, alors que le volume de travail agricole ne baisserait que de 1,2 %. La valeur ajoutée brute de l'agriculture européenne chuterait de 11,4 % : la production baisserait de 3,3 % tandis que les consommations intermédiaires augmenteraient de 3,2 %. La productivité reculerait dans 22 pays, avec les plus fortes baisses en Slovénie (-49,9 %), en Hongrie (-48,7 %) et en Lituanie (-43,9 %). Elle progresserait dans 5 pays : Bulgarie (+17,1 %), Chypre (+5,0 %), Suède (+2,1 %), Finlande (+1,1 %) et Portugal (+0,8 %)."
+      },
+      {
+        "kind": "fait",
+        "heading": "En France, des récoltes amputées par la chaleur",
+        "text": "Le même jour, l'Insee a publié le compte prévisionnel de l'agriculture française pour 2026. La valeur de la production agricole hors subventions diminuerait de 0,4 % : les prix augmenteraient de 5,6 %, mais les volumes reculeraient. La production végétale chuterait de 11,2 % en volume sous l'effet des vagues de chaleur de l'été, tandis que les prix des végétaux grimperaient de 13,3 %. La production animale reculerait de 2,5 % en valeur, surtout à cause de la baisse des prix (-2,6 %). Les consommations intermédiaires augmenteraient de 5,4 % en valeur, leurs prix bondissant de 8,5 %. Au total, la valeur ajoutée de la branche agricole se contracterait de 9,1 %, et la valeur ajoutée brute au coût des facteurs par emploi, en termes réels, baisserait de 6,1 %, après une hausse de 10,4 % en 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que mesurent ces chiffres, et ce qu'ils ne disent pas",
+        "text": "La productivité du travail agricole d'Eurostat est un revenu réel des facteurs de production rapporté à chaque équivalent temps plein : elle ne mesure ni le revenu des ménages agricoles ni celui d'un agriculteur. L'Insee prévient de même que son compte décrit l'agriculture comme activité économique. Sur une plus longue période, la tendance reste différente : selon Eurostat, la productivité du travail agricole de l'UE en 2026 serait encore supérieure de 24,2 % à son niveau de 2015, car le volume de travail a reculé de 19,7 % depuis. Ces premières estimations reposent sur des informations partielles ; Eurostat publiera des données révisées à la mi-mai 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — EU agricultural labour productivity down by 15% in 2026, 16 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261216-4"
+      },
+      {
+        "label": "Insee — Le compte prévisionnel de l'agriculture en 2026, Insee Première n° 2142, 16 décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9200790?sommaire=9193589"
+      },
+      {
+        "label": "Terre-net — Compte de l'agriculture : 6 Md€ de pertes, volumes en baisse et prix en hausse",
+        "url": "https://www.terre-net.fr/revenus-agricoles/article/907510/compte-de-l-agriculture-6-md-de-pertes-volumes-en-baisse-et-prix-en-hausse"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Que mesure l'indice de productivité du travail agricole publié par Eurostat ?",
+        "answer": "Le revenu réel des facteurs de production de l'agriculture rapporté à chaque équivalent temps plein ; ce n'est pas le revenu des ménages agricoles."
+      },
+      {
+        "question": "De combien la valeur ajoutée de la branche agricole française reculerait-elle en 2026 selon l'Insee ?",
+        "answer": "De 9,1 %, après les vagues de chaleur de l'été et la hausse des prix des consommations intermédiaires."
+      }
+    ]
+  },
+  {
+    "slug": "suede-la-riksbank-garde-son-taux-a-2-et-repousse-une-hausse-un-peu-dans-2027",
+    "title": "Suède : la Riksbank garde son taux à 2 % et repousse une hausse « un peu » dans 2027",
+    "summary": "Le 16 décembre 2026, la banque centrale suédoise a laissé son taux directeur à 2 %, avec effet au 23 décembre. Elle juge que l'économie plus forte, la hausse des coûts des entreprises et la faiblesse de la couronne vont pousser l'inflation, et prévoit de relever son taux un peu plus tard dans 2027, une hausse en début d'année étant jugée un peu moins probable. Faits tirés du communiqué de la Riksbank et du site suédois Finanstid.",
+    "topic": "finance",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Riksbank a laissé son taux directeur inchangé à 2 % le 16 décembre 2026 ; la décision s'applique à partir du 23 décembre.",
+      "Si les perspectives se confirment, elle prévoit de relever son taux un peu plus loin dans 2027 ; sa trajectoire moyenne passe de 2,01 % au premier trimestre à 2,38 % au quatrième.",
+      "Elle prévoit une inflation CPIF de 1,5 % en 2026 et 2,2 % en 2027, et une croissance de 2,9 % en 2026 puis 2,5 % en 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Statu quo avant les fêtes",
+        "text": "Le directoire de la Riksbank, la banque centrale de Suède, a décidé le 16 décembre 2026 de laisser son taux directeur à 2 %. La décision s'applique à partir du 23 décembre 2026, et le compte rendu de la réunion est attendu le 22 décembre. Selon la banque, une conjoncture plus forte, des coûts plus élevés pour les entreprises et la faiblesse de la couronne cette année devraient accroître les pressions inflationnistes. Les prix élevés de l'énergie ont poussé l'inflation CPIF plus haut que prévu, mais l'inflation sous-jacente, hors énergie et mesures fiscales temporaires, a été plus faible qu'attendu. La banque juge donc le risque d'une inflation trop forte un peu moins élevé qu'auparavant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une hausse annoncée, mais plus tardive",
+        "text": "La Riksbank estime que sa politique monétaire doit être un peu resserrée à mesure que l'inflation remonte. Si les perspectives se confirment, le taux devrait être relevé de nouveau un peu plus loin dans 2027, et la probabilité d'une hausse dès le début de l'année est jugée un peu plus faible qu'avant. Sa trajectoire prévoit un taux moyen de 2,01 % au premier trimestre 2027, contre 2,07 % dans la prévision de septembre, puis 2,16 %, 2,33 % et 2,38 % aux trimestres suivants. Pour l'inflation CPIF, elle prévoit 1,5 % en 2026, 2,2 % en 2027 et 2,5 % en 2028 ; pour la croissance du PIB, 2,9 % en 2026 et 2,5 % en 2027 ; le chômage passerait de 8,6 % en 2026 à 8,1 % en 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change",
+        "text": "Selon le site suédois Finanstid, la décision ne donne aux banques aucune raison directe de relever les taux variables des crédits immobiliers dans l'immédiat, mais la trajectoire de la Riksbank implique une hausse d'environ 0,25 point en 2027, que les taux fixes peuvent anticiper. La banque centrale cite plusieurs risques susceptibles de modifier ce scénario : chocs d'offre liés aux guerres, dynamique de l'inflation intérieure, activité, taux de change de la couronne et développement de l'intelligence artificielle. Ses prévisions ne sont pas des engagements et seront revues aux prochaines réunions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sveriges Riksbank — Monetary policy decision: Policy rate unchanged at 2 per cent, 16 décembre 2026",
+        "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-unchanged-at-2-per-cent"
+      },
+      {
+        "label": "Finanstid — Riksbanken lämnar räntan på 2 procent, 16 décembre 2026",
+        "url": "https://finanstid.se/riksbanken-rantebesked-16-december-2026-styrrantan-2-procent-bolan"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "À quel niveau la Riksbank a-t-elle laissé son taux directeur le 16 décembre 2026 ?",
+        "answer": "À 2 %, inchangé, avec effet au 23 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "lithium-et-cuivre-washington-et-buenos-aires-s-allient-sur-les-technologies",
+    "title": "Lithium et cuivre : Washington et Buenos Aires s'allient sur les technologies minières",
+    "summary": "Le 14 décembre 2026 à Doral, en Floride, en marge du G20, les États-Unis et l'Argentine ont signé un protocole d'accord dit « Technology Prosperity Deal ». Il prévoit des recherches et des essais communs sur le cuivre et le lithium, de la cartographie des gisements jusqu'à la récupération, ainsi qu'une coopération nucléaire, pétrolière et spatiale. Le texte, publié par la Maison Blanche, n'est pas contraignant et n'engage aucun financement. Réactions argentines rapportées par le Buenos Aires Herald.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Signé le 14 décembre 2026 à Doral par le ministre argentin des Affaires étrangères Pablo Quirno et le conseiller scientifique de la Maison Blanche Michael Kratsios, le protocole couvre minerais critiques, nucléaire, hydrocarbures, espace et IA.",
+      "Sur les minerais, les deux pays comptent mener des recherches et des essais communs sur le cuivre et le lithium, de la cartographie et de l'exploration jusqu'à l'extraction, au traitement et à la récupération.",
+      "Le texte ne crée aucune obligation juridique et n'engage aucun fonds ; selon le Buenos Aires Herald, c'est le sixième accord de ce type signé par Washington et le premier sur le continent américain."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un protocole signé en marge du G20",
+        "text": "Les États-Unis et l'Argentine ont signé le 14 décembre 2026 à Doral, en Floride, un protocole d'accord baptisé « Technology Prosperity Deal ». Selon le Buenos Aires Herald, il a été signé par le ministre argentin des Affaires étrangères Pablo Quirno et par Michael Kratsios, directeur du bureau de la politique scientifique et technologique de la Maison Blanche, pendant le sommet du G20. La Maison Blanche en a publié le texte. Pablo Quirno y voit une étape importante et dit vouloir transformer les capacités de son pays en investissements et en projets concrets."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cuivre, lithium et fonds marins",
+        "text": "Le volet minerais critiques prévoit des recherches et des essais communs sur les technologies du cuivre et du lithium, à toutes les étapes : cartographie, détection, caractérisation, exploration, extraction, traitement et récupération. Les deux pays envisagent aussi de travailler sur l'extraction et le traitement des minerais des fonds marins dans les zones sous juridiction nationale, et sur l'usage de l'intelligence artificielle dans les mines. Le texte couvre encore le nucléaire civil, avec la négociation d'un nouvel accord avant l'expiration de l'actuel en octobre 2027 et le déploiement de petits réacteurs modulaires, les hydrocarbures de Vaca Muerta et le gaz naturel liquéfié, l'espace et les télécommunications. Selon le site spécialisé SMM, il prolonge un cadre d'approvisionnement en minerais critiques conclu entre les deux pays en février 2026."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une déclaration d'intention plus qu'un contrat",
+        "text": "Le protocole ne crée aucune obligation juridique et n'engage aucun financement : chaque coopération devra respecter le droit des deux pays, et la propriété intellectuelle sera réglée par des accords séparés. Il est coordonné par le département d'État américain et par le secrétariat juridique et technique de la présidence argentine, et chacun peut y mettre fin avec un préavis écrit. Sa portée dépendra donc des projets qui suivront. Aucun montant ni calendrier de projet n'a été publié."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maison Blanche — Memorandum of Understanding between the United States and Argentina regarding the Technology Prosperity Deal, décembre 2026",
+        "url": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/"
+      },
+      {
+        "label": "Buenos Aires Herald — Argentina signs technology cooperation agreement with US, 15 décembre 2026",
+        "url": "https://buenosairesherald.com/world/argentina-signs-technology-cooperation-agreement-with-us"
+      },
+      {
+        "label": "SMM (Shanghai Metals Market) — US and Argentina sign tech MOU covering lithium and copper mining technology, 15 décembre 2026",
+        "url": "https://news.metal.com/newscontent/IQJKFST7Q7TCDFUYY4DWYL7ZZ4LCUETB5LJ5YUQ-smm-lithium-flash-us-and-argentina-sign-tech-mou-covering-lithium-and-copper-mining-technology"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Sur quels métaux porte le volet minier du protocole États-Unis-Argentine du 14 décembre 2026 ?",
+        "answer": "Sur le cuivre et le lithium, de la cartographie des gisements jusqu'à la récupération."
+      }
+    ]
+  },
+  {
+    "slug": "energie-la-consommation-de-l-ue-repart-a-la-hausse-en-2025-loin-de-l-objectif",
+    "title": "Énergie : la consommation de l'UE repart à la hausse en 2025, loin de l'objectif 2030",
+    "summary": "Selon Eurostat, qui a publié ces chiffres le 16 décembre 2026, la consommation d'énergie primaire de l'UE a atteint 1 213 millions de tonnes équivalent pétrole en 2025, en hausse de 0,9 % sur un an, et dépasse de 22,2 % l'objectif fixé pour 2030. La consommation finale a progressé de 0,2 %. Eurostat attribue une partie de la hausse à la nouvelle comptabilisation de l'hydrogène. L'Agence européenne pour l'environnement, dans une estimation antérieure, jugeait déjà l'UE en retard sur ses objectifs.",
+    "topic": "energie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La consommation d'énergie primaire de l'UE a atteint 1 213 Mtep en 2025, en hausse de 0,9 % par rapport à 2024 ; l'écart avec l'objectif 2030 de 992,5 Mtep s'est creusé à 22,2 %, contre 21,0 % un an plus tôt.",
+      "La consommation finale d'énergie, celle des utilisateurs, a atteint 897 Mtep, en hausse de 0,2 %, soit 17,6 % au-dessus de l'objectif contraignant de 763 Mtep pour 2030.",
+      "Selon Eurostat, la hausse s'explique au moins en partie par la nouvelle méthode de comptabilisation de l'hydrogène dans le bilan énergétique ; l'Agence européenne pour l'environnement juge l'UE hors trajectoire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une légère hausse après plusieurs années de baisse",
+        "text": "Eurostat a publié le 16 décembre 2026 ses données annuelles sur l'efficacité énergétique. En 2025, la consommation d'énergie primaire de l'UE, qui mesure toute la demande intérieure d'énergie, a atteint 1 213 millions de tonnes équivalent pétrole (Mtep), soit 0,9 % de plus qu'en 2024. C'est le deuxième niveau le plus bas depuis 1990, première année disponible ; le pic avait été atteint en 2006, avec 1 511 Mtep. La consommation finale, c'est-à-dire l'énergie effectivement utilisée par les ménages, les entreprises et les transports, a atteint 897 Mtep, en hausse de 0,2 % ; son point bas date de 2020, avec 892 Mtep. Selon les données détaillées d'Eurostat, la consommation primaire de la France est restée stable, à 213,27 Mtep en 2025 contre 213 un an plus tôt, tandis que celle de l'Allemagne est passée de 227,54 à 234,2 Mtep."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des objectifs 2030 qui s'éloignent",
+        "text": "La directive européenne sur l'efficacité énergétique, révisée en 2023, fixe pour 2030 un plafond de 992,5 Mtep pour l'énergie primaire et de 763 Mtep pour l'énergie finale. En 2025, la consommation primaire dépassait ce plafond de 22,2 %, contre 21,0 % en 2024 ; la consommation finale était 17,6 % au-dessus de son objectif, contre 17,3 % l'année précédente. Dans son indicateur publié le 9 novembre 2026, à partir d'estimations provisoires, l'Agence européenne pour l'environnement (AEE) jugeait déjà que l'UE n'était pas sur la bonne trajectoire et que les économies d'énergie devraient s'accélérer par rapport au rythme moyen observé depuis 2005."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une hausse en partie comptable",
+        "text": "Eurostat précise que la hausse de 2025 est au moins en partie liée à la méthode de comptabilisation de l'hydrogène, nouvellement introduite dans le bilan énergétique : une partie de l'augmentation ne reflète donc pas forcément une demande plus forte. Les estimations provisoires de l'AEE donnaient un ordre de grandeur proche, avec une hausse de 0,8 % de l'énergie primaire, mais des niveaux un peu différents, car calculés avant les données définitives. Avec cinq ans pour réduire la consommation primaire d'environ un cinquième, l'objectif 2030 paraît difficile à atteindre au rythme actuel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — EU primary energy consumption increased by 1% in 2025, 16 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261216-1"
+      },
+      {
+        "label": "Eurostat — Consommation d'énergie primaire et finale (nrg_ind_eff), mise à jour du 9 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_eff?geo=EU27_2020&geo=FR&geo=DE&lastTimePeriod=2&lang=fr"
+      },
+      {
+        "label": "Agence européenne pour l'environnement — Primary and final energy consumption in the European Union, 9 novembre 2026",
+        "url": "https://www.eea.europa.eu/en/analysis/indicators/primary-and-final-energy-consumption"
+      },
+      {
+        "label": "The Brussels Times — EU energy use climbs, widening gap to 2030 goals, 16 décembre 2026",
+        "url": "https://www.brusselstimes.com/eu-affairs/2453155/eu-energy-use-climbs-widening-gap-to-2030-emissions-goals/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Quelle différence y a-t-il entre consommation d'énergie primaire et consommation finale ?",
+        "answer": "L'énergie primaire mesure toute la demande intérieure d'énergie ; l'énergie finale est celle effectivement utilisée par les ménages, les entreprises et les transports."
+      },
+      {
+        "question": "Quel plafond de consommation d'énergie primaire l'UE s'est-elle fixé pour 2030 ?",
+        "answer": "992,5 millions de tonnes équivalent pétrole, selon la directive sur l'efficacité énergétique révisée en 2023."
+      }
+    ]
+  },
+  {
+    "slug": "demolition-des-navires-l-ue-agree-pour-la-premiere-fois-deux-chantiers-indiens",
+    "title": "Démolition des navires : l'UE agrée pour la première fois deux chantiers indiens",
+    "summary": "Le 16 décembre 2026, la Commission européenne a adopté la 16e liste européenne des installations de recyclage de navires. Elle y ajoute deux chantiers d'Alang, en Inde, les premiers situés hors des pays de l'OCDE, malgré l'objection votée le 25 novembre par le Parlement européen. La liste compte désormais 40 installations. La décision doit paraître au Journal officiel avant la fin de 2026.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission européenne a adopté le 16 décembre 2026 la 16e édition de la liste européenne des installations de recyclage de navires, après un vote favorable des États membres le 11 décembre.",
+      "Deux chantiers indiens, YSI Recyclers et Shree Ram Vessel Scrap, à Alang, deviennent les premières installations hors OCDE de la liste, qui en compte désormais 40.",
+      "Le Parlement européen avait adopté le 25 novembre une objection, par 377 voix contre 214 et 24 abstentions, en raison de la méthode d'échouage des navires sur la plage."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été décidé",
+        "text": "La Commission européenne a adopté le 16 décembre 2026 la 16e édition de la liste européenne des installations de recyclage de navires, prévue par le règlement (UE) n° 1257/2013. Le comité des États membres avait voté la mise à jour le 11 décembre. Deux installations indiennes y entrent, les premières situées dans un pays hors OCDE : YSI Recyclers et Shree Ram Vessel Scrap, à Alang. Selon la Commission, des évaluations indépendantes avec inspections sur place ont porté sur la performance environnementale, la santé et la sécurité des travailleurs, la gestion des matières dangereuses et le traitement des déchets, et ont conclu que les deux chantiers remplissent les conditions. La décision doit être publiée au Journal officiel avant la fin de 2026 et entrer en vigueur le troisième jour suivant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une liste remaniée",
+        "text": "La même mise à jour renouvelle cinq installations : une au Danemark, deux aux Pays-Bas, une en Espagne et une en Norvège. Elle en retire trois : une en France, en cours de réorganisation et sans permis national pour l'instant, et deux en Turquie. Après ces changements, la liste compte 40 installations : 29 en Europe (Union européenne, Norvège et Royaume-Uni), 8 en Turquie, 1 aux États-Unis et 2 en Inde. Depuis le 31 décembre 2018, les grands navires de mer battant pavillon d'un État membre doivent être démantelés dans une installation de cette liste."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le sujet divise",
+        "text": "Le Parlement européen avait adopté le 25 novembre une objection, par 377 voix contre 214 et 24 abstentions. Son principal reproche visait l'échouage : la méthode qui consiste à démanteler les navires sur l'estran, la zone que la marée couvre et découvre, avec selon la résolution un confinement insuffisant des hydrocarbures et des substances dangereuses. L'ONG Shipbreaking Platform a dénoncé une décision avalisée sans examen suffisant. Les organisations d'armateurs, dont BIMCO et la Chambre internationale de la marine marchande, soutenaient au contraire l'ajout, faute de capacités agréées suffisantes face au vieillissement de la flotte. La Commission prévoit des pics de plus de 200 grands navires sous pavillon européen arrivant en fin de vie chaque année au cours des dix prochaines années. Une limite demeure : un navire qui devient un déchet dans les eaux européennes ne peut pas être exporté pour recyclage vers un pays hors OCDE."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement — Ship recycling: updated list includes first facilities located in non-OECD country (16 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en"
+      },
+      {
+        "label": "gCaptain — EU States Back Indian Shipbreaking Yards After Months of Opposition (15 décembre 2026)",
+        "url": "https://gcaptain.com/eu-states-back-indian-shipbreaking-yards-after-months-of-opposition/"
+      },
+      {
+        "label": "Splash247 — Indian ship recycling wins landmark EU backing (14 décembre 2026)",
+        "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'échouage dans la démolition des navires ?",
+        "answer": "C'est la méthode qui consiste à démanteler les navires sur l'estran, la zone que la marée couvre et découvre."
+      },
+      {
+        "question": "Depuis quand les grands navires sous pavillon européen doivent-ils être démantelés dans une installation de la liste européenne ?",
+        "answer": "Depuis le 31 décembre 2018."
+      }
+    ]
+  },
+  {
+    "slug": "empreinte-environnementale-bruxelles-consulte-pour-reviser-ses-methodes-de",
+    "title": "Empreinte environnementale : Bruxelles consulte pour réviser ses méthodes de calcul",
+    "summary": "Le 16 décembre 2026, la Commission européenne a lancé deux consultations sur la révision des méthodes d'empreinte environnementale, qui servent de référence européenne pour mesurer l'impact d'un produit (PEF) ou d'une organisation (OEF) sur tout son cycle de vie. Un appel à contributions ouvert à tous court jusqu'au 11 janvier 2027, délai qui doit être prolongé quand toutes les langues seront disponibles ; une consultation technique ciblée court jusqu'au 12 février 2027.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission européenne a lancé le 16 décembre 2026 deux consultations pour réviser les méthodes d'empreinte environnementale des produits (PEF) et des organisations (OEF).",
+      "L'appel à contributions, ouvert à tous, court jusqu'au 11 janvier 2027 ; la consultation technique ciblée, destinée aux utilisateurs des méthodes comme les industriels, jusqu'au 12 février 2027.",
+      "La révision vise à intégrer les progrès scientifiques et à simplifier les règles, sans changer les grands principes de la recommandation (UE) 2021/2279."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux consultations ouvertes",
+        "text": "La direction générale de l'environnement de la Commission européenne a annoncé le 16 décembre 2026 deux consultations parallèles sur la révision des méthodes d'empreinte environnementale (Environmental Footprint, EF). La première est un appel à contributions ouvert à tous sur le portail « Donnez votre avis », pour l'instant en anglais seulement ; il porte en particulier sur la simplification et la compétitivité et court jusqu'au 11 janvier 2027, une date que la Commission prolongera quand toutes les versions linguistiques seront disponibles, début janvier 2027. La seconde est une consultation ciblée, plus technique, destinée aux acteurs qui utilisent déjà ces méthodes, dont les représentants de l'industrie ; elle court jusqu'au 12 février 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que mesurent ces méthodes",
+        "text": "Les méthodes d'empreinte environnementale servent à calculer et à communiquer les impacts environnementaux d'un produit ou d'une organisation sur l'ensemble de son cycle de vie. Elles sont aujourd'hui fixées par la recommandation (UE) 2021/2279. La révision porte surtout sur les annexes techniques des deux méthodes, celle des produits (PEF) et celle des organisations (OEF) ; les grands principes et le champ de la recommandation sont conservés. Selon LexisNexis, le projet prévoit une nouvelle recommandation non contraignante qui remplacerait celle de 2021."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Plus de science, moins de complexité",
+        "text": "La Commission affiche deux objectifs. Le premier est méthodologique : intégrer les derniers progrès scientifiques et corriger les faiblesses repérées. Le second est la simplification : raccourcir les règles, alléger les procédures, fournir des outils et des consignes plus claires. Selon le résumé publié par LexisNexis, les points à améliorer comprennent le carbone fossile et biogénique, la biodiversité, les rejets de microplastiques, la rareté de l'eau, la toxicité et la fin de vie des produits, ainsi qu'une meilleure prise en compte des pratiques agricoles extensives, dont l'agriculture biologique. Le contenu de la future méthode dépendra des contributions reçues : rien n'est encore arrêté."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement — Commission seeks input on Environmental Footprint methods (16 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/commission-seeks-input-environmental-footprint-methods-2026-12-16_en"
+      },
+      {
+        "label": "LexisNexis — Commission launches call for evidence on Environmental Footprint methods update (15 décembre 2026)",
+        "url": "https://www.lexisnexis.co.uk/legal/news/commission-launches-call-for-evidence-on-environmental-footprint-methods-update"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Que désignent les sigles PEF et OEF dans la méthode européenne d'empreinte environnementale ?",
+        "answer": "PEF est l'empreinte environnementale d'un produit et OEF celle d'une organisation ; les deux mesurent les impacts sur tout le cycle de vie."
+      }
+    ]
+  },
+  {
+    "slug": "conduite-assistee-les-etats-de-l-ue-donnent-un-premier-feu-vert-au-systeme-de",
+    "title": "Conduite assistée : les États de l'UE donnent un premier feu vert au système de Tesla",
+    "summary": "Le 15 décembre 2026, les États membres de l'Union européenne ont approuvé, sans vote contre selon Engadget, l'extension à toute l'Union de l'homologation du système d'aide à la conduite de Tesla, accordée à titre provisoire par l'autorité néerlandaise RDW. Il s'agit d'un système de niveau 2 : le conducteur doit surveiller en permanence. L'approbation définitive, qui passe par un acte de la Commission, est attendue fin janvier.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les États membres ont approuvé le 15 décembre 2026 l'homologation européenne de Tesla Assisted Driving, nouveau nom en Europe du système auparavant appelé Full Self-Driving (Supervised) ; aucun pays n'a voté contre, selon Engadget.",
+      "Le système reste une aide à la conduite de niveau 2 : le conducteur doit surveiller en permanence et pouvoir reprendre la main ; la marge de vitesse réglable est plafonnée à 10 % au-dessus de la limite, contre 50 % auparavant.",
+      "La Commission européenne doit encore adopter un acte d'exécution ; l'approbation complète est attendue fin janvier, et la diffusion se fera par mise à jour à distance pour les voitures dotées du matériel HW4."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le vote du 15 décembre",
+        "text": "Le Comité technique des véhicules à moteur (TCMV), où siègent les États membres, devait se prononcer le 15 décembre 2026 sur l'extension à toute l'Union de l'homologation de Tesla Assisted Driving ; la séance, prévue d'abord le 1er décembre, avait été reportée. L'approbation exigeait une majorité qualifiée d'au moins 15 États sur 27 représentant au moins 65 % de la population. Selon Engadget, qui cite un porte-parole, les pays de l'Union ont approuvé la mesure et aucun n'a voté contre. Cette approbation reste préliminaire : la Commission européenne doit adopter un acte d'exécution, et l'approbation complète est attendue d'ici la fin janvier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une homologation partie des Pays-Bas",
+        "text": "L'autorité néerlandaise des véhicules, la RDW, avait accordé en avril 2026 une homologation provisoire au titre de l'article 39 du règlement (UE) 2018/858. Le 3 novembre 2026, elle a approuvé des modifications : le système s'appelle désormais Tesla Assisted Driving, s'applique aux modèles équipés du matériel HW4 ou plus récent, et la marge de vitesse que le conducteur peut régler passe de +50 % à +10 % au maximum, avec une valeur de 0 % au démarrage. La RDW précise que le conducteur reste responsable. Selon electrive, le système était déjà disponible dans douze pays de l'Union, dont la Belgique, la Finlande et l'Italie, où il est proposé par abonnement à 99 euros par mois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une aide, pas une conduite autonome",
+        "text": "Malgré son ancien nom, le système est classé au niveau 2 : il assiste le conducteur, qui doit garder l'attention sur la route et être prêt à intervenir. Selon electrive, l'Allemagne a lié son soutien à des modifications, dont la limite de marge de vitesse et la désignation explicite comme aide à la conduite ; la France, qui avait exprimé des inquiétudes de sécurité, a levé son opposition début décembre après des essais sur route. Selon Engadget, le Conseil européen pour la sécurité des transports, une organisation à but non lucratif, a critiqué le manque de transparence de la procédure. Les voitures équipées du matériel plus ancien HW3 restent exclues pour l'instant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "electrive — Tesla Assisted Driving set to gain EU-wide approval (15 décembre 2026)",
+        "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/"
+      },
+      {
+        "label": "Engadget — Tesla wins preliminary approval to deploy assisted driving in the EU (15 décembre 2026)",
+        "url": "https://engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu"
+      },
+      {
+        "label": "RDW (autorité néerlandaise des véhicules) — RDW approves changes to Tesla driver assistance system (3 novembre 2026)",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-approves-changes-to-tesla-driver-assistance-system"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Que signifie qu'une aide à la conduite est de niveau 2 ?",
+        "answer": "Le système assiste le conducteur, qui doit garder l'attention sur la route, surveiller en permanence et être prêt à intervenir."
+      }
+    ]
+  },
+  {
+    "slug": "publicite-en-ligne-applovin-fait-une-offre-ferme-de-1-5-milliard-de-dollars-sur",
+    "title": "Publicité en ligne : AppLovin fait une offre ferme de 1,5 milliard de dollars sur Criteo",
+    "summary": "Le 16 décembre 2026, l'américain AppLovin a annoncé une offre ferme pour racheter Criteo, spécialiste de la publicité en ligne pour le commerce, à 27,50 dollars par action en numéraire, soit environ 1,5 milliard de dollars. Criteo ne pourra l'accepter qu'après avoir consulté son comité d'entreprise en France et transféré son siège juridique aux États-Unis. Si un accord définitif est signé, la clôture est attendue mi-2027.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "AppLovin propose 27,50 dollars par action en numéraire pour Criteo, ce qui valorise ses titres à environ 1,5 milliard de dollars, ou 1,2 milliard une fois déduits sa trésorerie et ses placements au 30 septembre 2026.",
+      "Le prix représente une prime d'environ 55 % sur le cours moyen pondéré de Criteo sur 30 jours jusqu'au 2 juillet 2026, dernier jour de Bourse avant les premières informations de presse sur une possible opération.",
+      "L'offre prend la forme d'une promesse d'achat : Criteo pourra l'accepter après la consultation de son comité d'entreprise français et son transfert de domicile aux États-Unis ; aucun accord définitif n'est garanti."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'offre",
+        "text": "AppLovin et Criteo ont annoncé le 16 décembre 2026 qu'AppLovin avait remis une offre ferme pour racheter Criteo à 27,50 dollars par action, payés en numéraire. L'opération valorise les actions de Criteo à environ 1,5 milliard de dollars, ou environ 1,2 milliard une fois déduits la trésorerie et les titres de placement de Criteo au 30 septembre 2026. AppLovin la financera avec ses liquidités. Le prix représente une prime d'environ 55 % sur le cours moyen pondéré par les volumes sur 30 jours jusqu'au 2 juillet 2026, dernier jour de cotation avant que la presse n'évoque un rachat possible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier sous conditions",
+        "text": "Les deux entreprises ont signé une promesse d'achat (put option agreement). Criteo ne pourra accepter l'offre qu'après avoir mené la procédure d'information et de consultation de son comité d'entreprise en France et achevé le transfert de son domicile juridique aux États-Unis, déjà annoncé. Les communiqués précisent qu'il n'est pas certain qu'un accord définitif soit conclu. Si c'est le cas, la clôture est attendue mi-2027, après les examens réglementaires, l'approbation des actionnaires de Criteo et d'autres conditions habituelles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cherche AppLovin",
+        "text": "AppLovin veut accélérer sa publicité destinée aux consommateurs, au-delà de son métier d'origine. Son directeur général, Adam Foroughi, met en avant l'expérience européenne de Criteo et son réseau d'annonceurs, alors qu'AppLovin prévoit de lancer son offre de publicité grand public dans l'Union européenne. Criteo revendique environ 17 000 annonceurs. Son directeur général, Michael Komasinski, estime que l'offre reconnaît la valeur créée par ses équipes et apporte une prime importante aux actionnaires. Le transfert de domicile de Criteo, qui doit être approuvé par ses actionnaires, reste une étape dont dépend toute la suite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Criteo, communiqué déposé auprès de la SEC — AppLovin binding offer to acquire Criteo (16 décembre 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001576427/000119312526498526/d169843dex991.htm"
+      },
+      {
+        "label": "AppLovin, communiqué déposé auprès de la SEC — AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash (16 décembre 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+      },
+      {
+        "label": "Best Media Info — AppLovin offers $27.50 a share for Criteo in $1.5 billion cash bid (17 décembre 2026)",
+        "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/applovin-offers-2750-a-share-for-criteo-in-15-billion-cash-bid-12917064"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une prime de rachat dans une offre sur une société cotée ?",
+        "answer": "C'est l'écart entre le prix proposé par l'acheteur et un cours de référence ; pour Criteo, environ 55 % au-dessus du cours moyen sur 30 jours jusqu'au 2 juillet 2026."
+      }
+    ]
+  },
+  {
+    "slug": "cerveau-plus-de-25-000-neurones-de-souris-reconstitues-un-par-un-dans-un-atlas",
+    "title": "Cerveau : plus de 25 000 neurones de souris reconstitués un par un dans un atlas inédit",
+    "summary": "Le 16 décembre 2026, la revue Nature a publié la carte des circuits neuronaux de la souris la plus détaillée à ce jour, selon les instituts nationaux de santé américains (NIH) et l'Institut Allen. Plus de 25 000 neurones y sont reconstitués individuellement, avec leurs ramifications, dans près de 100 régions du cerveau. Le travail, financé par l'initiative américaine BRAIN, met au jour des règles d'organisation non aléatoires du câblage cérébral. Données et outils sont en libre accès.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un consortium financé par les NIH a reconstitué numériquement plus de 25 000 neurones de souris, dont 10 000 vérifiés à la main, provenant de près de 100 régions du cerveau.",
+      "L'étude, publiée le 16 décembre 2026 dans Nature, décrit le câblage de neurones individuels à l'intérieur des régions cérébrales et entre elles, et identifie une nouvelle aire fonctionnelle dans le cortex viscéromoteur.",
+      "Un modèle d'apprentissage automatique prédit des connexions non tracées et fait apparaître des motifs d'organisation récurrents ; toutes les données sont librement accessibles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été publié",
+        "text": "Le 16 décembre 2026, la revue Nature a publié « The Neuronal Circuit Architecture of Mouse Brains », une étude menée par le réseau BICCN (BRAIN Initiative Cell Census Network), un consortium de plusieurs institutions soutenu par les instituts nationaux de santé américains (NIH). Les chercheurs ont reconstitué numériquement plus de 25 000 neurones de souris de laboratoire, en suivant leurs prolongements : les dendrites, qui reçoivent les signaux, et l'axone, qui les transmet. Parmi ces reconstitutions, 10 000, issues de près de 100 régions du cerveau, ont été vérifiées manuellement. Selon l'Institut Allen, qui a participé au travail avec notamment le laboratoire de Cold Spring Harbor et l'université de Californie du Sud, environ 100 000 neurones supplémentaires pourraient être reconstitués à partir des données publiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montre la carte",
+        "text": "Selon les NIH, l'atlas décrit comment le cortex visuel est relié au reste du cerveau et identifie une nouvelle aire fonctionnelle dans le cortex viscéromoteur, qui commande des fonctions corporelles involontaires. Un modèle d'apprentissage automatique a prédit des connexions qui n'avaient pas été tracées et révélé des motifs d'organisation récurrents, non aléatoires ; la position des neurones semble suivre les profils d'expression des gènes. Les neurones de projection du présubiculum se répartissent en cinq classes distinctes selon leur fonction et leur emplacement. Les noyaux du thalamus se révèlent très complexes, ce qui pourrait aider à comprendre les amnésies provoquées par des lésions de cette région."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une ressource plus qu'une conclusion",
+        "text": "La portée principale du travail est de fournir une base commune : toutes les données et les outils sont accessibles librement, ce qui permet à d'autres équipes de vérifier, compléter ou réutiliser les reconstitutions. Les résultats concernent la souris ; le lien avec les amnésies humaines liées au thalamus reste une piste évoquée par les NIH, pas une démonstration. L'Institut Allen inscrit cette étude dans un ensemble de 26 publications parues dans les revues du groupe Nature."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIH — Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture (16 décembre 2026)",
+        "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+      },
+      {
+        "label": "Institut Allen, via EurekAlert! — The largest, most detailed 3D wiring diagram of the mouse brain to date reconstructs around 25,000 neurons (16 décembre 2026)",
+        "url": "https://www.eurekalert.org/news-releases/1156088"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "dataCards": [
+      {
+        "id": "neurones-reconstitues",
+        "kind": "stat",
+        "headline": "Plus de 25 000 neurones de souris reconstitués un par un, avec leurs ramifications",
+        "source": {
+          "label": "NIH",
+          "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "laboratory mouse",
+        "measure": {
+          "value": 25000,
+          "unit": "neurones",
+          "label": "Neurones reconstitués numériquement",
+          "scope": "Cerveau de souris de laboratoire, consortium BICCN",
+          "period": "Étude publiée le 16 décembre 2026"
+        },
+        "context": "Dont 10 000 reconstitutions vérifiées à la main, issues de près de 100 régions du cerveau."
+      },
+      {
+        "id": "neurones-possibles",
+        "kind": "stat",
+        "headline": "Environ 100 000 neurones de plus pourraient être reconstitués à partir des données publiques",
+        "source": {
+          "label": "Institut Allen",
+          "url": "https://www.eurekalert.org/news-releases/1156088"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "confocal microscope laboratory",
+        "measure": {
+          "value": 100000,
+          "unit": "neurones",
+          "label": "Neurones supplémentaires reconstituables",
+          "scope": "Données publiques du projet",
+          "period": "Décembre 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel rôle jouent les dendrites et l'axone d'un neurone ?",
+        "answer": "Les dendrites reçoivent les signaux et l'axone les transmet."
+      },
+      {
+        "question": "Que commande le cortex viscéromoteur ?",
+        "answer": "Des fonctions corporelles involontaires."
+      }
+    ]
+  },
+  {
     "slug": "ebola-en-rdc-la-pire-epidemie-de-l-histoire-du-pays-depasse-13-000-cas-confirmes",
     "title": "Ebola en RDC : la pire épidémie de l'histoire du pays dépasse 13 000 cas confirmés",
     "summary": "Selon les dernières données du ministère congolais de la Santé rapportées le 11 décembre 2026 par Euronews, l'épidémie d'Ebola en République démocratique du Congo compte 13 037 cas confirmés et 6 495 décès, soit une létalité de 49,8 %. Elle est due au virus Bundibugyo, contre lequel aucun vaccin n'est homologué. L'Organisation mondiale de la santé, citée par ONU Info le 8 décembre, prévient que les violences dans l'est du pays privent des zones entières de riposte.",

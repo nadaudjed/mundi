@@ -1,5 +1,833 @@
 [
   {
+    "slug": "italie-stellantis-arrete-son-usine-de-melfi-du-21-decembre-au-10-fevrier",
+    "title": "Italie : Stellantis arrête son usine de Melfi du 21 décembre au 10 février",
+    "summary": "Le 15 décembre 2026, Stellantis a annoncé aux syndicats italiens l'arrêt de son usine de Melfi, dans le sud du pays, du 21 décembre au 10 février, pour « aligner les volumes de production sur l'organisation du travail ». La veille, le groupe avait placé la ligne de la 500 à Mirafiori, à Turin, en chômage partiel jusqu'au 31 décembre. Faits rapportés par les agences ANSA et Teleborsa et par le site MotorsActu, d'après les syndicats ; aucun communiqué de Stellantis n'a été trouvé.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'usine Stellantis de Melfi, en Basilicate, sera à l'arrêt du 21 décembre au 10 février, selon les syndicats Fim, Fiom, Uilm, Fismic, Uglm et Aqcf reçus par la direction le 15 décembre.",
+      "Selon MotorsActu, le site, qui produit notamment la Jeep Compass et la Lancia Gamma, finirait 2026 avec un peu moins de 60 000 véhicules ; les syndicats se disent fortement inquiets.",
+      "À Mirafiori, la ligne de la 500 est en chômage partiel du 21 au 31 décembre ; selon les syndicats, environ 51 000 voitures y ont été produites en 2026, contre plus de 100 000 prévues."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sept semaines d'arrêt à Melfi",
+        "text": "Le 15 décembre 2026, la direction de Stellantis a réuni à Melfi, en Basilicate, les syndicats de la métallurgie Fim, Fiom, Uilm, Fismic, Uglm et Aqcf pour parler du programme de production 2027. Elle leur a annoncé un arrêt de l'usine du 21 décembre au 10 février, justifié, selon la citation rapportée par les agences ANSA et Teleborsa, par la nécessité d'aligner les volumes de production sur l'organisation du travail. Selon le site MotorsActu, la direction a aussi évoqué, d'après les syndicats, des difficultés d'approvisionnement. Les syndicats disent prendre acte, mais se déclarent fortement inquiets des répercussions sur les salariés et sur toute la zone industrielle de Melfi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une usine loin de son potentiel",
+        "text": "Melfi assemble des modèles de la plateforme STLA Medium : la Jeep Compass, les DS N°7 et N°8 et la Lancia Gamma, présentée le 26 mai 2026, selon MotorsActu. Le même site indique que l'usine devrait terminer 2026 avec un peu moins de 60 000 véhicules produits, et que les syndicats rapportent la volonté du groupe d'augmenter la production en 2027. Selon Teleborsa, Stellantis avait annoncé la veille la mise en chômage partiel de la ligne de la 500 à Mirafiori, à Turin, du 21 au 31 décembre ; d'après les syndicats, environ 51 000 voitures y ont été fabriquées en 2026, contre plus de 100 000 prévues au départ, et le travail reprendra après le 6 janvier sur une seule équipe."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un signal sur l'automobile italienne",
+        "text": "Ces arrêts touchent deux des principales usines italiennes du groupe au moment où il prépare son programme 2027. Les chiffres de production cités viennent des syndicats et de la presse, et non d'un communiqué de Stellantis, qui n'a pas été trouvé. L'écart entre les volumes prévus et réalisés à Mirafiori, et l'arrêt de Melfi en pleine montée en cadence de nouveaux modèles, alimentent les inquiétudes syndicales ; à Mirafiori, la Fim et la Fiom critiquent aussi le non-renouvellement de 330 intérimaires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "L'Adige, d'après l'agence ANSA — Alla Stellantis di Melfi fermo produttivo dal 21 dicembre al 10 febbraio, 15 décembre 2026",
+        "url": "https://www.ladige.it/attualita/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio-er7joesj"
+      },
+      {
+        "label": "Teleborsa, via Borsa Italiana — Stellantis di Melfi, fermo produttivo dal 21 dicembre al 10 febbraio, 15 décembre 2026",
+        "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio-241_2026-12-15_TLB.html?lang=it"
+      },
+      {
+        "label": "MotorsActu — Stellantis met son usine italienne de Melfi à l'arrêt pendant sept semaines, 16 décembre 2026",
+        "url": "https://motorsactu.com/stellantis-melfi-arret-21-decembre-10-fevrier-jeep-compass-lancia-gamma/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quand l'usine Stellantis de Melfi sera-t-elle à l'arrêt selon l'annonce du 15 décembre 2026 ?",
+        "answer": "Du 21 décembre au 10 février, soit environ sept semaines."
+      }
+    ]
+  },
+  {
+    "slug": "double-authentification-deux-preuves-de-nature-differente-pour-proteger-un",
+    "title": "Double authentification : deux preuves de nature différente pour protéger un compte",
+    "summary": "L'authentification multifacteur demande, en plus d'un mot de passe, une preuve d'une autre nature : un objet que l'on possède ou une caractéristique physique. La CNIL en a précisé les règles dans une recommandation publiée le 1er avril 2025 ; l'agence américaine de cybersécurité CISA et le site officiel Service public invitent à l'activer.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la CNIL, l'authentification multifacteur combine des preuves appartenant à au moins deux des trois catégories : connaissance (mot de passe, code PIN), possession (carte à puce, clé, appareil enrôlé) et inhérence (empreinte, visage).",
+      "Deux preuves de même catégorie, comme un mot de passe suivi d'un code reçu par courriel, ne forment pas une authentification multifacteur mais une simple vérification en deux étapes, précise la CNIL.",
+      "Le code par SMS reste plus sûr qu'un mot de passe seul, mais il est déconseillé par les autorités car ce canal est difficile à sécuriser ; l'agence américaine CISA affirme que la MFA rend un compte 99 % moins susceptible d'être piraté."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois familles de preuves",
+        "text": "Pour la CNIL, qui a publié le 1er avril 2025 une recommandation adoptée par délibération le 20 mars 2025, l'authentification multifacteur repose sur des preuves appartenant à au moins deux de trois catégories. La connaissance est un secret à mémoriser : mot de passe, phrase de passe ou code PIN. La possession est un secret qu'on ne mémorise pas, comme une clé cryptographique, contenu dans un objet unique : carte à puce, clé USB, générateur de codes à usage unique ou application liée à un appareil enrôlé. L'inhérence est une caractéristique physique de la personne, comme l'empreinte digitale ou le visage. Deux facteurs de catégories distinctes forment une authentification à deux facteurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux étapes ne font pas toujours deux facteurs",
+        "text": "La CNIL insiste sur une nuance : deux preuves de la même catégorie ne constituent pas une authentification multifacteur, mais une vérification en deux étapes. Son exemple : un mot de passe suivi d'un code reçu par courriel, car un tel code ne peut pas être considéré comme un facteur de possession. Le code envoyé par SMS peut, lui, être un facteur de possession, mais son niveau de confiance s'évalue au cas par cas : les autorités le déconseillent, le canal étant difficile à sécuriser et les SMS pouvant être lus depuis un autre terminal. Il reste plus sûr qu'une authentification par mot de passe seul."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un conseil répété par les autorités",
+        "text": "L'agence américaine de cybersécurité CISA définit l'authentification multifacteur comme un système qui exige une combinaison d'au moins deux justificatifs pour vérifier l'identité de l'utilisateur, et affirme qu'elle rend un compte 99 % moins susceptible d'être piraté. En France, le site officiel Service public recommande d'activer la double authentification quand c'est possible : si quelqu'un se connecte depuis un appareil non identifié, le site prévient alors l'utilisateur par SMS ou par courriel."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des limites à connaître",
+        "text": "La double authentification ne rend pas un compte invulnérable. La CNIL décrit la « lassitude liée à la MFA » : un attaquant qui connaît déjà le mot de passe multiplie les notifications de validation sur le téléphone de la victime, en espérant qu'elle finisse par accepter. Elle recommande d'afficher le contexte de la demande, de limiter la fréquence des notifications et de faire saisir un numéro de correspondance. Pour la biométrie, elle rappelle que ces données sont sensibles au sens du RGPD et que leur usage suppose en principe le consentement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNIL : authentification multifacteur, les recommandations pour mieux protéger les données (1er avril 2025)",
+        "url": "https://www.cnil.fr/fr/recommandation-mfa"
+      },
+      {
+        "label": "CNIL : recommandation relative à l'authentification multifacteur (délibération n° 2025-019)",
+        "url": "https://cnil.fr/sites/cnil/files/2025-05/recommandation_relative_a_l_authentification_multifacteur.pdf"
+      },
+      {
+        "label": "CISA : multifactor authentication",
+        "url": "https://cisa.gov/topics/cybersecurity-best-practices/multifactor-authentication"
+      },
+      {
+        "label": "Service public : actualité « Sécurité numérique » du 28 août 2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19052"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les trois catégories de facteurs d'authentification ?",
+        "answer": "La connaissance (mot de passe, code PIN), la possession (carte à puce, clé, appareil enrôlé) et l'inhérence (empreinte digitale, visage)."
+      },
+      {
+        "question": "Un mot de passe suivi d'un code reçu par courriel est-il une authentification multifacteur ?",
+        "answer": "Non : selon la CNIL, c'est une vérification en deux étapes, car le code par courriel n'est pas un facteur de possession."
+      },
+      {
+        "question": "Pourquoi le code par SMS est-il déconseillé par les autorités ?",
+        "answer": "Parce que ce canal est difficile à sécuriser ; il reste toutefois plus sûr qu'un mot de passe seul."
+      },
+      {
+        "question": "Qu'est-ce que la « lassitude liée à la MFA » ?",
+        "answer": "Un attaquant qui connaît le mot de passe multiplie les demandes de validation sur le téléphone de la victime, en espérant qu'elle finisse par accepter."
+      }
+    ]
+  },
+  {
+    "slug": "sarl-ou-sas-deux-societes-a-responsabilite-limitee-deux-degres-de-liberte",
+    "title": "SARL ou SAS : deux sociétés à responsabilité limitée, deux degrés de liberté",
+    "summary": "La SARL et la SAS sont les deux formes de société les plus courantes pour entreprendre à plusieurs. Dans les deux cas, les associés ne risquent en principe que leurs apports, mais la loi encadre de près la SARL, alors que la SAS laisse les statuts organiser presque tout. Explication d'après les fiches du ministère de la Justice et de Bpifrance Création, mises à jour en 2026.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans une SARL comme dans une SAS, les associés ne sont responsables qu'à hauteur de leurs apports ; le capital est fixé librement, avec 1 euro au minimum pour une SAS selon le ministère de la Justice.",
+      "La SARL compte de 2 à 100 associés et est dirigée par un ou plusieurs gérants, obligatoirement des personnes physiques ; la vente de parts à un tiers exige l'agrément des associés.",
+      "La SAS offre une grande liberté dans la rédaction des statuts et doit avoir un président, qui peut être une personne morale ; elle peut n'avoir qu'un seul associé, et devient alors une SASU."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un point commun : la responsabilité limitée",
+        "text": "La SARL, société à responsabilité limitée, et la SAS, société par actions simplifiée, sont deux sociétés commerciales. Dans les deux, les associés ne sont responsables financièrement qu'à hauteur de leurs apports, rappelle le ministère de la Justice : en cas de dettes, leurs biens personnels sont en principe protégés. Bpifrance Création précise que, pour la SAS, cette protection vaut sauf si la responsabilité du dirigeant est engagée. Il n'y a pas de capital minimum imposé à la création d'une SARL ; pour une SAS, le capital est fixé librement par les associés, avec un minimum de 1 euro."
+      },
+      {
+        "kind": "fait",
+        "heading": "La SARL, une forme très encadrée",
+        "text": "La SARL doit compter au moins 2 et au plus 100 associés. Elle est dirigée par un ou plusieurs gérants, associés ou non, qui sont obligatoirement des personnes physiques. Son capital est divisé en parts sociales, et leur cession à une personne extérieure est soumise à l'agrément des associés. Bpifrance Création souligne que la loi encadre plus rigoureusement le fonctionnement de la SARL. Le régime social du gérant dépend de sa part du capital : un gérant minoritaire ou égalitaire relève du régime général de la sécurité sociale, comme un salarié, un gérant majoritaire de la sécurité sociale des indépendants."
+      },
+      {
+        "kind": "fait",
+        "heading": "La SAS, une forme à la carte",
+        "text": "Dans la SAS, les associés sont libres de fixer dans les statuts les règles de fonctionnement de la société. Toute SAS doit avoir un président qui la représente face aux tiers ; selon Bpifrance Création, il est unique, associé ou non, et peut être une personne physique ou une personne morale. Le capital est divisé en actions et non en parts sociales. Le président, comme les éventuels directeurs généraux, relève du régime général de la sécurité sociale, en tant qu'assimilé salarié. La SAS peut ne compter qu'un seul associé : elle prend alors le nom de SASU."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment choisir",
+        "text": "Le choix tient moins à la protection des associés, comparable dans les deux formes, qu'à l'organisation voulue. La SARL offre un cadre prêt à l'emploi, fixé par la loi, qui protège les associés contre l'arrivée d'inconnus au capital. La SAS demande de rédiger des statuts plus soignés, mais permet d'adapter la gouvernance, d'accueillir des investisseurs ou de confier la présidence à une autre société. Le statut social du dirigeant pèse aussi dans la décision, puisqu'il diffère pour un gérant majoritaire de SARL."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Justice, justice.fr : société par actions simplifiée (SAS), ce qu'il faut savoir",
+        "url": "https://www.justice.fr/fiche/societe-actions-simplifiee-sas-faut-savoir"
+      },
+      {
+        "label": "Ministère de la Justice, justice.fr : société à responsabilité limitée (SARL), ce qu'il faut savoir",
+        "url": "https://www.justice.fr/fiche/societe-responsabilite-limitee-sarl-faut-savoir"
+      },
+      {
+        "label": "Bpifrance Création : comparatif des structures pluripersonnelles les plus courantes",
+        "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-a-plusieurs/comparatif-structures-pluripersonnelles"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'ont en commun la SARL et la SAS pour la responsabilité des associés ?",
+        "answer": "Dans les deux, les associés ne sont responsables qu'à hauteur de leurs apports."
+      },
+      {
+        "question": "Combien d'associés peut compter une SARL ?",
+        "answer": "Au moins 2 et au plus 100."
+      },
+      {
+        "question": "Qui peut être président d'une SAS ?",
+        "answer": "Une personne associée ou non, physique ou morale ; la SAS n'a qu'un seul président."
+      },
+      {
+        "question": "Comment appelle-t-on une SAS qui n'a qu'un seul associé ?",
+        "answer": "Une SASU."
+      },
+      {
+        "question": "Quel est le régime social d'un gérant majoritaire de SARL ?",
+        "answer": "Il relève de la sécurité sociale des indépendants, alors qu'un gérant minoritaire ou égalitaire est assimilé salarié."
+      }
+    ]
+  },
+  {
+    "slug": "acces-a-l-electricite-pourquoi-l-afrique-subsaharienne-reste-le-grand-retard",
+    "title": "Accès à l'électricité : pourquoi l'Afrique subsaharienne reste le grand retard mondial",
+    "summary": "Plus de 9 humains sur 10 ont l'électricité, mais à peine plus d'un habitant sur deux en Afrique subsaharienne. Selon l'Agence internationale de l'énergie, plus de 560 millions de personnes y vivent sans courant. Chiffres de la Banque mondiale pour 2024, mis à jour le 16 décembre 2026, et rapport Tracking SDG7 publié en juin 2026.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon la Banque mondiale, 55,1 % de la population d'Afrique subsaharienne avait accès à l'électricité en 2024, contre 91,9 % de la population mondiale.",
+      "L'Agence internationale de l'énergie indique que 655 millions de personnes dans le monde n'ont toujours pas l'électricité, dont plus de 560 millions en Afrique subsaharienne.",
+      "Le retard est d'abord rural : en 2024, l'accès atteignait 82,9 % en ville mais 35,7 % à la campagne dans la région, selon la Banque mondiale ; le coût reste un obstacle majeur, souligne l'AIE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indicateur suivi par l'ONU",
+        "text": "L'accès à l'électricité mesure la part de la population qui dispose du courant. Il sert à suivre l'objectif de développement durable n° 7 de l'ONU, qui vise l'accès universel à l'énergie. Chaque année, le rapport Tracking SDG7 fait le point. Selon l'Agence internationale de l'énergie (AIE), qui a présenté l'édition 2026 le 24 juin 2026, le taux d'accès mondial a stagné à 92 % en 2024, et 655 millions de personnes n'ont toujours pas l'électricité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une région loin derrière",
+        "text": "Les données de la Banque mondiale, mises à jour le 16 décembre 2026, montrent l'écart : en 2024, 55,1 % de la population d'Afrique subsaharienne avait accès à l'électricité, contre 91,9 % de la population mondiale. La région compte plus de 560 millions de personnes sans électricité, selon l'AIE. L'organisation Énergie durable pour tous (SEforALL) relève que 22 pays concentrent 80 % du déficit mondial d'accès, dont 19 en Afrique, et prévoit qu'environ 92 % de la population mondiale sans électricité vivra en Afrique en 2030."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les campagnes, cœur du problème",
+        "text": "L'écart se creuse surtout hors des villes. En 2024, selon la Banque mondiale, 82,9 % des citadins d'Afrique subsaharienne avaient l'électricité, contre 35,7 % des habitants des zones rurales. SEforALL donne le même ordre de grandeur, avec un accès de 83 % en ville contre 33 % dans les communautés rurales. Les deux sources décrivent un accès rural plus de deux fois plus faible qu'en ville."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le coût, obstacle principal",
+        "text": "Selon l'AIE, les progrès en Afrique subsaharienne ont nettement ralenti, et le prix de l'électricité reste un obstacle majeur à l'extension de l'accès. Les contraintes de financement freinent aussi les pays les plus pauvres. Les projections de SEforALL vont dans le même sens : si rien ne change, l'Afrique concentrera en 2030 l'immense majorité des personnes privées de courant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque mondiale : accès à l'électricité, Afrique subsaharienne (EG.ELC.ACCS.ZS)",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SSF"
+      },
+      {
+        "label": "Banque mondiale : accès à l'électricité, monde (EG.ELC.ACCS.ZS)",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=WLD"
+      },
+      {
+        "label": "Banque mondiale : accès à l'électricité en zone rurale, Afrique subsaharienne",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS?locations=SSF"
+      },
+      {
+        "label": "Banque mondiale : accès à l'électricité en zone urbaine, Afrique subsaharienne",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS?locations=SSF"
+      },
+      {
+        "label": "Agence internationale de l'énergie : 655 millions de personnes toujours sans électricité (24 juin 2026)",
+        "url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target"
+      },
+      {
+        "label": "SEforALL : Tracking SDG7, la route vers 2030 passe par 22 pays (8 juillet 2026)",
+        "url": "https://www.seforall.org/index.php/news/tracking-sdg7-the-road-to-2030-runs-through-22-countries"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "acces-electricite-afrique-subsaharienne",
+        "kind": "stat",
+        "headline": "En 2024, à peine plus d'un habitant d'Afrique subsaharienne sur deux avait accès à l'électricité",
+        "source": {
+          "label": "Banque mondiale : accès à l'électricité, Afrique subsaharienne",
+          "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SSF"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "electricity pylons savanna",
+        "measure": {
+          "value": 55.1103542559001,
+          "unit": "%",
+          "label": "Part de la population ayant accès à l'électricité",
+          "scope": "Afrique subsaharienne",
+          "period": "2024",
+          "denominator": "population totale",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "acces-electricite-rural",
+        "kind": "stat",
+        "headline": "À la campagne, un peu plus d'un habitant sur trois a l'électricité en Afrique subsaharienne",
+        "source": {
+          "label": "Banque mondiale : accès à l'électricité en zone rurale, Afrique subsaharienne",
+          "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS?locations=SSF"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "solar panel village hut",
+        "measure": {
+          "value": 35.6988497074766,
+          "unit": "%",
+          "label": "Part de la population rurale ayant accès à l'électricité",
+          "scope": "Afrique subsaharienne",
+          "period": "2024",
+          "denominator": "population rurale",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "sans-electricite-afrique",
+        "kind": "stat",
+        "headline": "Plus de 560 millions de personnes vivent sans électricité en Afrique subsaharienne",
+        "source": {
+          "label": "Agence internationale de l'énergie, 24 juin 2026",
+          "url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target"
+        },
+        "asOf": "2026-06-24",
+        "imageQuery": "kerosene lamp night",
+        "measure": {
+          "value": 560,
+          "unit": "millions de personnes",
+          "label": "Personnes sans accès à l'électricité (plus de)",
+          "scope": "Afrique subsaharienne",
+          "period": "Rapport Tracking SDG7 2026"
+        },
+        "context": "Sur 655 millions dans le monde."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle part de la population d'Afrique subsaharienne avait accès à l'électricité en 2024 ?",
+        "answer": "55,1 % selon la Banque mondiale, contre 91,9 % de la population mondiale."
+      },
+      {
+        "question": "Combien de personnes vivent sans électricité en Afrique subsaharienne selon l'AIE ?",
+        "answer": "Plus de 560 millions, sur 655 millions dans le monde."
+      },
+      {
+        "question": "Où le manque d'électricité est-il le plus fort en Afrique subsaharienne ?",
+        "answer": "À la campagne : en 2024, 35,7 % des ruraux avaient l'électricité, contre 82,9 % des citadins."
+      },
+      {
+        "question": "Quel obstacle principal freine l'accès à l'électricité selon l'AIE ?",
+        "answer": "Le coût de l'électricité, auquel s'ajoutent les contraintes de financement des pays les plus pauvres."
+      }
+    ]
+  },
+  {
+    "slug": "magnitude-et-intensite-deux-facons-de-mesurer-un-meme-seisme",
+    "title": "Magnitude et intensité : deux façons de mesurer un même séisme",
+    "summary": "Un tremblement de terre n'a qu'une magnitude, qui mesure sa taille, mais il a autant d'intensités que de lieux où il est ressenti. L'institut géologique américain, l'USGS, explique la différence ; le service statistique du ministère français de la Transition écologique l'illustre avec le séisme du Teil, en Ardèche, en 2019.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'USGS, la magnitude est la taille du séisme et chaque séisme n'en a qu'une ; l'intensité mesure la secousse en chaque lieu et varie d'un endroit à l'autre.",
+      "Chaque hausse d'une unité de magnitude correspond à une amplitude dix fois plus grande sur un sismogramme et à 32 fois plus d'énergie libérée, indique l'USGS.",
+      "Le séisme du Teil, le 11 novembre 2019, n'avait qu'une magnitude de moment de 4,8, mais son foyer peu profond en a fait le plus destructeur depuis 50 ans, selon le ministère."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La magnitude, taille du séisme",
+        "text": "La magnitude décrit la taille du séisme lui-même, explique l'institut d'études géologiques des États-Unis (USGS). Un tremblement de terre n'a donc qu'une seule magnitude. L'échelle est logarithmique : chaque hausse d'une unité correspond à une amplitude dix fois plus grande mesurée sur un sismogramme, et à 32 fois plus d'énergie libérée. Un séisme de magnitude 6 n'est donc pas « un peu » plus fort qu'un séisme de magnitude 5 : il libère 32 fois plus d'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'intensité, secousse ressentie en un lieu",
+        "text": "L'intensité, elle, mesure la secousse en chaque endroit. Un même séisme a donc de nombreuses intensités, qui varient d'un lieu à l'autre. Elle dépend surtout de la distance à la zone de rupture de la faille, mais aussi de la direction de la rupture, de la profondeur et de la nature du sol sous les pieds, précise l'USGS. Elle s'exprime en chiffres romains. En France, le service statistique du ministère de la Transition écologique décrit ainsi une intensité VII comme des dommages significatifs, une intensité VIII comme allant des dommages aux catastrophes, et une intensité IX comme des destructions massives."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le Teil, un séisme modéré mais destructeur",
+        "text": "Le séisme du Teil, en Ardèche, survenu le 11 novembre 2019 en zone de sismicité modérée, avait une magnitude de moment de 4,8, avec un foyer situé à moins de 1 à 2 km de profondeur. Il a pourtant été le plus destructeur depuis 50 ans, selon le ministère : 41 communes reconnues en catastrophe naturelle, 17 blessés, 3 000 habitants sinistrés, environ 12 millions d'euros de dommages aux biens communaux et 200 millions aux biens privés. Le même service rappelle qu'un peu plus de 47 800 séismes ont été enregistrés en métropole entre 1962 et 2020, dont seulement 36 de magnitude supérieure à 4."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la distinction compte",
+        "text": "Confondre les deux mesures conduit à de mauvaises conclusions. Une magnitude élevée loin de toute habitation peut causer peu de dégâts, tandis qu'un séisme de magnitude modérée, très superficiel et proche d'une ville, peut frapper durement, comme au Teil. La magnitude sert à comparer les séismes entre eux ; l'intensité, à décrire ce qu'ont vécu les habitants et les bâtiments d'un lieu donné."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS : magnitude, énergie libérée et intensité des secousses",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+      },
+      {
+        "label": "Ministère de la Transition écologique, SDES : séismes en métropole et en outre-mer, chiffres clés des risques naturels 2023",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/25-seismes-en-metropole-et-en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre la magnitude et l'intensité d'un séisme ?",
+        "answer": "La magnitude mesure la taille du séisme, unique pour chaque séisme ; l'intensité mesure la secousse ressentie en un lieu et varie d'un endroit à l'autre."
+      },
+      {
+        "question": "Combien d'énergie en plus libère un séisme quand sa magnitude augmente d'une unité ?",
+        "answer": "32 fois plus d'énergie, avec une amplitude dix fois plus grande sur un sismogramme."
+      },
+      {
+        "question": "De quoi dépend surtout l'intensité d'un séisme en un lieu ?",
+        "answer": "De la distance à la zone de rupture de la faille, mais aussi de la direction de la rupture, de la profondeur et de la nature du sol."
+      },
+      {
+        "question": "Pourquoi le séisme du Teil de 2019 a-t-il été si destructeur malgré une magnitude de 4,8 ?",
+        "answer": "Son foyer était très peu profond, à moins de 1 à 2 km ; il a été le plus destructeur depuis 50 ans."
+      }
+    ]
+  },
+  {
+    "slug": "cij-et-cpi-deux-cours-a-la-haye-l-une-juge-les-etats-l-autre-les-personnes",
+    "title": "CIJ et CPI : deux cours à La Haye, l'une juge les États, l'autre les personnes",
+    "summary": "La Cour internationale de justice et la Cour pénale internationale siègent toutes deux à La Haye, mais elles n'ont ni la même origine ni les mêmes justiciables. La première, organe des Nations unies, tranche des différends entre États ; la seconde, créée par le statut de Rome, poursuit des individus pour les crimes les plus graves. Explication d'après les sites de la CIJ et de Vie publique.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Cour internationale de justice, créée en juin 1945 par la Charte des Nations unies, est l'organe judiciaire principal de l'ONU ; seuls les États peuvent la saisir dans une procédure contentieuse.",
+      "La Cour pénale internationale, dont le statut a été adopté à Rome le 17 juillet 1998, poursuit les individus responsables de génocide, de crimes contre l'humanité, de crimes de guerre et de crimes d'agression.",
+      "La CIJ précise qu'elle n'est pas compétente pour juger des personnes accusées de crimes de guerre ou de crimes contre l'humanité ; la CPI, elle, n'intervient qu'en dernier recours, quand l'État défaille."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La CIJ, tribunal des États",
+        "text": "La Cour internationale de justice (CIJ) a été instituée en juin 1945 par la Charte des Nations unies et a commencé ses travaux en avril 1946. C'est l'organe judiciaire principal de l'ONU, et le seul de ses six organes principaux à ne pas siéger à New York : elle est installée au Palais de la Paix, à La Haye. Ses 15 juges sont élus pour neuf ans par l'Assemblée générale et le Conseil de sécurité. Elle a deux missions : régler, selon le droit international, les différends juridiques que lui soumettent les États, et donner des avis consultatifs sur les questions juridiques posées par les organes et institutions de l'ONU autorisés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas de particuliers devant la CIJ",
+        "text": "Dans la procédure contentieuse, seuls les États ont qualité pour se présenter devant la Cour, rappelle la CIJ : elle ne traite pas les demandes de particuliers. Ses arrêts ont force obligatoire pour les parties en cause, et ils sont définitifs et sans recours. Les avis consultatifs, eux, ne lient pas de la même manière : il appartient en général aux organes qui les ont demandés de décider de la suite à leur donner."
+      },
+      {
+        "kind": "fait",
+        "heading": "La CPI, tribunal des personnes",
+        "text": "La Cour pénale internationale (CPI) a une autre origine : ses statuts ont été adoptés à Rome le 17 juillet 1998, et elle a été mise en place quatre ans plus tard, après la ratification du statut par 60 États, indique Vie publique. Elle siège aussi à La Haye. Elle poursuit les individus responsables de crimes de génocide, de crimes contre l'humanité, de crimes de guerre et de crimes d'agression. Elle ne remplace pas les tribunaux nationaux : c'est une juridiction de dernier recours, en cas de défaillance de l'État."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi on les confond",
+        "text": "Les deux cours partagent une ville et un vocabulaire, et leurs affaires portent parfois sur les mêmes conflits. Mais la question posée n'est pas la même : devant la CIJ, on demande si un État a violé une obligation envers un autre État ; devant la CPI, on cherche si une personne précise est pénalement responsable d'un crime. La CIJ le souligne elle-même : elle n'est pas compétente pour juger des personnes accusées de crimes de guerre ou de crimes contre l'humanité, et Vie publique met en garde contre la confusion entre les deux juridictions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cour internationale de justice : la Cour",
+        "url": "https://icj-cij.org/fr/cour"
+      },
+      {
+        "label": "Cour internationale de justice : questions fréquemment posées",
+        "url": "https://icj-cij.org/fr/questions-frequemment-posees"
+      },
+      {
+        "label": "Vie publique : qu'est-ce que la Cour pénale internationale (CPI) ?",
+        "url": "https://www.vie-publique.fr/fiches/38306-quest-ce-que-la-cour-penale-internationale-cpi"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui peut saisir la Cour internationale de justice dans une procédure contentieuse ?",
+        "answer": "Seuls les États ; la CIJ ne traite pas les demandes de particuliers."
+      },
+      {
+        "question": "Quels crimes la Cour pénale internationale poursuit-elle ?",
+        "answer": "Le génocide, les crimes contre l'humanité, les crimes de guerre et les crimes d'agression, commis par des individus."
+      },
+      {
+        "question": "Quand le statut de la Cour pénale internationale a-t-il été adopté ?",
+        "answer": "À Rome, le 17 juillet 1998."
+      },
+      {
+        "question": "Combien de juges compte la Cour internationale de justice, et pour quelle durée ?",
+        "answer": "15 juges, élus pour neuf ans par l'Assemblée générale et le Conseil de sécurité de l'ONU."
+      },
+      {
+        "question": "Que signifie que la CPI est une juridiction de dernier recours ?",
+        "answer": "Elle ne remplace pas les tribunaux nationaux et n'intervient qu'en cas de défaillance de l'État."
+      }
+    ]
+  },
+  {
+    "slug": "taux-d-utilisation-des-capacites-la-jauge-qui-dit-si-les-usines-tournent-a-plein",
+    "title": "Taux d'utilisation des capacités : la jauge qui dit si les usines tournent à plein",
+    "summary": "Le taux d'utilisation des capacités de production indique, en pourcentage, à quel point les usines exploitent leurs équipements. Il est mesuré chaque trimestre dans les enquêtes de conjoncture harmonisées de la Commission européenne, menées en France par l'Insee. En juillet 2026, il atteignait 82 % dans l'industrie manufacturière française, juste sous sa moyenne de 83 % depuis 1976. Selon Eurostat, il était de 78,3 % dans l'Union au quatrième trimestre 2026, en données non corrigées des variations saisonnières.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux d'utilisation des capacités fait partie des rares informations quantitatives des enquêtes de conjoncture dans l'industrie, posées chaque trimestre dans le programme harmonisé de la Commission européenne.",
+      "En France, il était de 82 % en juillet 2026, après 81 % en avril, selon l'Insee, juste sous sa moyenne de longue période de 83 % calculée depuis 1976.",
+      "Au quatrième trimestre 2026, selon Eurostat, il atteignait 78,3 % dans l'UE, 82,1 % en France, 79,8 % en Espagne, 78,8 % en Allemagne et 75,2 % en Italie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une question posée chaque trimestre aux industriels",
+        "text": "La Commission européenne, par sa direction générale des affaires économiques et financières, mène des enquêtes mensuelles harmonisées auprès des entreprises et des consommateurs de l'Union, explique Eurostat. L'enquête dans l'industrie est surtout qualitative : les chefs d'entreprise jugent l'évolution de leur production, de leurs carnets de commandes ou de leurs prix. Chaque trimestre, elle fournit aussi deux informations chiffrées absentes des statistiques classiques : le taux d'utilisation des capacités et le nombre de mois de production assurés par les commandes en cours. Les échantillons de l'enquête dans l'industrie comptent environ 38 000 unités dans l'ensemble des pays de l'UE. En France, l'Insee réalise cette enquête, en partie financée par la Commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France juste sous sa moyenne",
+        "text": "Dans sa publication du 23 juillet 2026, l'Insee indique que le taux d'utilisation des capacités de production de l'industrie manufacturière française a atteint 82 % en juillet, après 81 % en avril. Il se situe juste au-dessous de son niveau moyen de 83 %, calculé depuis 1976. Une autre question complète cette mesure : 42 % des entreprises déclarent qu'elles ne pourraient pas accroître leur production avec leurs moyens actuels si elles recevaient davantage de commandes, contre 44 % au trimestre précédent. Cette proportion reste nettement au-dessus de sa moyenne de longue période, 25 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts entre pays européens",
+        "text": "Les données d'Eurostat, non corrigées des variations saisonnières, permettent de comparer les pays. Au quatrième trimestre 2026, le taux d'utilisation des capacités atteignait 78,3 % dans l'Union européenne, contre 77,5 % au premier trimestre. Il était de 82,1 % en France, de 79,8 % en Espagne, de 78,8 % en Allemagne et de 75,2 % en Italie. Ces niveaux reflètent la structure industrielle de chaque pays autant que la conjoncture : une comparaison dans le temps pour un même pays est plus parlante qu'un classement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette jauge est suivie de près",
+        "text": "Un taux élevé signale que les usines approchent de leurs limites : pour produire davantage, il leur faudra investir ou recruter, et des tensions sur les délais ou les prix peuvent apparaître. Un taux bas indique des capacités inemployées. C'est pourquoi l'Insee le publie avec la part d'entreprises qui ne pourraient pas produire plus : en juillet 2026, la France combinait un taux d'utilisation légèrement inférieur à la moyenne et une proportion d'entreprises en butée bien supérieure à la normale. L'indicateur repose sur les réponses des chefs d'entreprise, et non sur une mesure physique des machines."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee : conjoncture dans l'industrie, enquête trimestrielle de juillet 2026",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9030956/IR179_ETI_juil26.pdf"
+      },
+      {
+        "label": "Eurostat : niveau d'utilisation des capacités dans l'industrie manufacturière (teibs070)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/teibs070/default/table"
+      },
+      {
+        "label": "Eurostat : métadonnées des enquêtes de conjoncture auprès des entreprises et des consommateurs",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/ei_bcs_esms.htm"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "tuc-pays-t4-2026",
+        "kind": "comparaison",
+        "headline": "Au quatrième trimestre 2026, les usines françaises plus sollicitées que la moyenne européenne",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/teibs070/default/table"
+        },
+        "asOf": "2026-11-27",
+        "note": "Données non corrigées des variations saisonnières.",
+        "imageQuery": "factory assembly line machines",
+        "items": [
+          {
+            "value": 82.1,
+            "unit": "%",
+            "label": "France",
+            "scope": "Industrie manufacturière, France",
+            "period": "4e trimestre 2026",
+            "denominator": "capacités de production",
+            "decimals": 1
+          },
+          {
+            "value": 78.3,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "Industrie manufacturière, UE à 27",
+            "period": "4e trimestre 2026",
+            "denominator": "capacités de production",
+            "decimals": 1
+          },
+          {
+            "value": 78.8,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Industrie manufacturière, Allemagne",
+            "period": "4e trimestre 2026",
+            "denominator": "capacités de production",
+            "decimals": 1
+          },
+          {
+            "value": 75.2,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Industrie manufacturière, Italie",
+            "period": "4e trimestre 2026",
+            "denominator": "capacités de production",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "tuc-france-juillet-2026",
+        "kind": "stat",
+        "headline": "En France, 82 % des capacités utilisées en juillet 2026, juste sous la moyenne de 83 %",
+        "source": {
+          "label": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9030956/IR179_ETI_juil26.pdf"
+        },
+        "asOf": "2026-07-23",
+        "imageQuery": "cnc machine workshop",
+        "measure": {
+          "value": 82,
+          "unit": "%",
+          "label": "Taux d'utilisation des capacités de production",
+          "scope": "Industrie manufacturière, France",
+          "period": "juillet 2026",
+          "denominator": "capacités de production"
+        },
+        "context": "Moyenne de longue période : 83 %, depuis 1976."
+      },
+      {
+        "id": "goulots-france-juillet-2026",
+        "kind": "stat",
+        "headline": "42 % des industriels ne pourraient pas produire davantage avec leurs moyens actuels",
+        "source": {
+          "label": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9030956/IR179_ETI_juil26.pdf"
+        },
+        "asOf": "2026-07-23",
+        "imageQuery": "warehouse pallets loading dock",
+        "measure": {
+          "value": 42,
+          "unit": "%",
+          "label": "Entreprises qui ne pourraient pas accroître leur production",
+          "scope": "Industrie manufacturière, France",
+          "period": "juillet 2026",
+          "denominator": "entreprises de l'industrie manufacturière"
+        },
+        "context": "Moyenne de longue période : 25 %, depuis 1976."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure le taux d'utilisation des capacités de production ?",
+        "answer": "La part de leurs capacités de production que les usines exploitent, telle que déclarée chaque trimestre par les chefs d'entreprise dans les enquêtes de conjoncture."
+      },
+      {
+        "question": "Quel était le taux d'utilisation des capacités dans l'industrie manufacturière française en juillet 2026 ?",
+        "answer": "82 %, juste au-dessous de sa moyenne de 83 % depuis 1976, selon l'Insee."
+      },
+      {
+        "question": "Quelle part des industriels français ne pouvait pas produire davantage en juillet 2026 ?",
+        "answer": "42 %, contre une moyenne de longue période de 25 %, selon l'Insee."
+      },
+      {
+        "question": "Qui organise les enquêtes de conjoncture harmonisées dans l'Union européenne ?",
+        "answer": "La Commission européenne, par sa direction générale des affaires économiques et financières ; l'Insee les mène en France."
+      }
+    ]
+  },
+  {
+    "slug": "taux-de-circularite-la-part-des-matieres-recyclees-dans-ce-que-l-europe-consomme",
+    "title": "Taux de circularité : la part des matières recyclées dans ce que l'Europe consomme",
+    "summary": "Le taux d'utilisation circulaire des matières, ou taux de circularité, mesure la part des matières consommées par une économie qui proviennent de déchets recyclés. Dans l'Union européenne, il était de 11,8 % en 2025 selon Eurostat, une valeur encore provisoire, contre 12,3 % en 2024. L'Agence européenne pour l'environnement (AEE) juge que l'UE n'est pas en voie de le doubler d'ici 2030, comme elle s'y est engagée. Les écarts entre pays sont considérables, de 1,4 % en Roumanie à 29,4 % aux Pays-Bas en 2024.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Eurostat définit le taux de circularité comme le rapport entre l'utilisation circulaire de matières et l'utilisation totale de matières, cette dernière additionnant la consommation intérieure de matières et l'utilisation circulaire.",
+      "Selon Eurostat, le taux de l'UE a été de 12,3 % en 2024 et de 11,8 % en 2025, une donnée à interpréter avec précaution ; l'AEE rappelle qu'il était de 10,7 % en 2010.",
+      "Le 8e programme d'action pour l'environnement vise 22,4 % en 2030, soit un doublement ; l'AEE estime que l'UE n'est pas sur la bonne trajectoire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure l'indicateur",
+        "text": "Le taux d'utilisation circulaire des matières, aussi appelé taux de circularité, mesure selon Eurostat la contribution des matières recyclées à la demande totale de matières. C'est le rapport entre l'utilisation circulaire de matières et l'utilisation totale de matières. Le dénominateur additionne la consommation intérieure de matières, tirée des comptes de flux de matières, et l'utilisation circulaire. Celle-ci est approchée par les déchets recyclés dans les installations de valorisation du pays, moins les déchets importés pour y être valorisés, plus les déchets exportés pour être valorisés à l'étranger. Les statistiques de déchets n'étant disponibles qu'une année sur deux, Eurostat estime les années manquantes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un peu plus d'une matière sur dix",
+        "text": "Selon la base de données d'Eurostat mise à jour fin novembre 2026, le taux de circularité de l'Union a été de 11,9 % en 2023, de 12,3 % en 2024 et de 11,8 % en 2025, cette dernière valeur étant signalée comme à interpréter avec précaution. L'AEE rappelle qu'il était de 10,7 % en 2010. Les pays sont très éloignés les uns des autres : en 2024, le taux atteignait 29,4 % aux Pays-Bas, 18,4 % en France et 13,5 % en Allemagne, mais 5,7 % en Finlande et 1,4 % en Roumanie. Le service statistique du ministère de la Transition écologique (SDES), qui suit cet indicateur pour la France, relevait qu'en 2022 la France se classait troisième de l'Union, derrière les Pays-Bas et la Belgique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un objectif de doublement hors d'atteinte",
+        "text": "Le 8e programme d'action pour l'environnement de l'UE vise à doubler la part des matières recyclées dans l'utilisation totale de matières, pour atteindre 22,4 % en 2030, rappelle l'AEE. Le plan d'action pour l'économie circulaire présente cet objectif comme un doublement entre 2020 et 2030, et le pacte pour une industrie propre l'a relevé à 24 %. Dans son évaluation publiée le 4 décembre 2026, l'AEE conclut que l'UE n'est actuellement pas en voie de doubler son taux de circularité d'ici 2030."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le taux reste bas",
+        "text": "Toutes les matières ne se recyclent pas de la même façon. L'AEE souligne que les métaux se recyclent plus facilement, alors que les combustibles fossiles sont pour l'essentiel brûlés : leur taux de circularité n'est que de 3,8 %. Les minéraux non métalliques, comme ceux utilisés dans la construction, représentent plus de la moitié de la consommation de matières. L'agence en conclut que le recyclage seul ne suffira pas et qu'il faudra aussi réduire la quantité de matières consommées. Le mode de calcul pèse également : un pays qui extrait ou consomme beaucoup de matières premières voit mécaniquement grossir son dénominateur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat : taux d'utilisation circulaire de matières (cei_srm030)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/cei_srm030/default/table"
+      },
+      {
+        "label": "Eurostat : métadonnées du taux d'utilisation circulaire de matières",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/EN/cei_srm030_esmsip2.htm"
+      },
+      {
+        "label": "SDES : indicateurs clés pour le suivi de l'économie circulaire",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/indicateurs-cles-pour-le-suivi-de-leconomie-circulaire"
+      },
+      {
+        "label": "Agence européenne pour l'environnement : taux d'utilisation circulaire des matières en Europe, 4 décembre 2026",
+        "url": "https://www.eea.europa.eu/en/analysis/indicators/circular-material-use-rate-in-europe"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "circularite-ue-2025",
+        "kind": "stat",
+        "headline": "Dans l'UE, 11,8 % des matières utilisées en 2025 venaient du recyclage",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/cei_srm030/default/table"
+        },
+        "asOf": "2026-11-30",
+        "note": "Valeur 2025 à interpréter avec précaution ; 12,3 % en 2024.",
+        "imageQuery": "recycled material bales",
+        "measure": {
+          "value": 11.8,
+          "unit": "%",
+          "label": "Taux d'utilisation circulaire des matières",
+          "scope": "Union européenne à 27",
+          "period": "2025",
+          "denominator": "utilisation totale de matières",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "circularite-pays-2024",
+        "kind": "comparaison",
+        "headline": "De 1,4 % en Roumanie à 29,4 % aux Pays-Bas : des écarts considérables",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/cei_srm030/default/table"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "scrap metal sorting yard",
+        "items": [
+          {
+            "value": 29.4,
+            "unit": "%",
+            "label": "Pays-Bas",
+            "scope": "Pays-Bas",
+            "period": "2024",
+            "denominator": "utilisation totale de matières",
+            "decimals": 1
+          },
+          {
+            "value": 18.4,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2024",
+            "denominator": "utilisation totale de matières",
+            "decimals": 1
+          },
+          {
+            "value": 13.5,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2024",
+            "denominator": "utilisation totale de matières",
+            "decimals": 1
+          },
+          {
+            "value": 1.4,
+            "unit": "%",
+            "label": "Roumanie",
+            "scope": "Roumanie",
+            "period": "2024",
+            "denominator": "utilisation totale de matières",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "circularite-objectif-2030",
+        "kind": "stat",
+        "headline": "L'objectif européen : 22,4 % de matières recyclées en 2030",
+        "source": {
+          "label": "Agence européenne pour l'environnement",
+          "url": "https://www.eea.europa.eu/en/analysis/indicators/circular-material-use-rate-in-europe"
+        },
+        "asOf": "2026-12-04",
+        "imageQuery": "construction rubble crusher",
+        "measure": {
+          "value": 22.4,
+          "unit": "%",
+          "label": "Objectif de taux d'utilisation circulaire des matières",
+          "scope": "Union européenne",
+          "period": "2030",
+          "denominator": "utilisation totale de matières",
+          "decimals": 1
+        },
+        "context": "Selon l'AEE, l'UE n'est pas en voie d'atteindre ce doublement."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure le taux d'utilisation circulaire des matières ?",
+        "answer": "La part des matières utilisées par une économie qui proviennent de déchets recyclés, rapportée à l'utilisation totale de matières."
+      },
+      {
+        "question": "Quel était le taux de circularité de l'Union européenne en 2024 ?",
+        "answer": "12,3 %, selon Eurostat ; il était de 11,8 % en 2025, valeur à interpréter avec précaution."
+      },
+      {
+        "question": "Quel taux de circularité l'UE vise-t-elle pour 2030 ?",
+        "answer": "22,4 %, soit un doublement, selon le 8e programme d'action pour l'environnement ; l'AEE juge l'UE hors trajectoire."
+      },
+      {
+        "question": "Quel pays de l'UE avait le taux de circularité le plus élevé parmi ceux cités pour 2024 ?",
+        "answer": "Les Pays-Bas, avec 29,4 %, contre 18,4 % pour la France et 1,4 % pour la Roumanie."
+      },
+      {
+        "question": "Pourquoi les combustibles fossiles pèsent-ils sur le taux de circularité ?",
+        "answer": "Parce qu'ils sont pour l'essentiel brûlés : leur taux de circularité n'est que de 3,8 %, selon l'AEE."
+      }
+    ]
+  },
+  {
     "slug": "ue-inde-l-accord-de-libre-echange-signe-a-bruxelles-place-au-parlement-europeen",
     "title": "UE-Inde : l'accord de libre-échange signé à Bruxelles, place au Parlement européen",
     "summary": "Le 16 décembre 2026 à Bruxelles, le commissaire européen au Commerce Maroš Šefčovič et le ministre indien du Commerce Piyush Goyal ont signé l'accord de libre-échange entre l'UE et l'Inde, en présence de Narendra Modi, d'Ursula von der Leyen et d'António Costa. Conclu en janvier 2026, il doit encore recevoir l'approbation du Parlement européen. Faits tirés des communiqués de la Commission européenne ; le déroulé de la visite est rapporté par l'agence indienne ANI.",

@@ -1,5 +1,344 @@
 [
   {
+    "slug": "afrique-du-sud-la-cour-constitutionnelle-ferme-une-faille-de-la-loi-sur-le-viol",
+    "title": "Afrique du Sud : la Cour constitutionnelle ferme une faille de la loi sur le viol",
+    "summary": "Le 15 décembre 2026, la Cour constitutionnelle sud-africaine a jugé inconstitutionnelle la loi sur les infractions sexuelles en ce qu'elle permettait à un accusé d'échapper à une condamnation pour viol en invoquant une croyance sincère mais déraisonnable au consentement de la victime. Elle confirme en partie une décision de la Haute Cour de Pretoria de 2024 et laisse deux ans au Parlement pour corriger le texte, selon Reuters.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Cour constitutionnelle a jugé le 15 décembre 2026 que la loi sud-africaine sur les infractions sexuelles est inconstitutionnelle dans la mesure où elle ne punit pas une pénétration non consentie quand l'auteur croyait, à tort et de façon déraisonnable, au consentement.",
+      "L'affaire a été portée par l'association Embrace Project, qui lutte contre les violences fondées sur le genre, et par une survivante dont l'agresseur présumé avait été acquitté ; la Cour confirme en partie un jugement de la Haute Cour de Pretoria du 30 septembre 2024.",
+      "Selon Reuters, le Parlement dispose de deux ans pour corriger la loi ; la Cour rappelle que la simple soumission ou l'absence de résistance ne valent pas consentement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La décision",
+        "text": "Le 15 décembre 2026, la Cour constitutionnelle d'Afrique du Sud, par la voix de la juge Leona Theron, a confirmé que les articles 3 et 4 de la loi sur les infractions sexuelles (Criminal Law (Sexual Offences and Related Matters) Amendment Act), lus avec les articles 1 et 2, sont inconstitutionnels et invalides dans la mesure où ils ne sanctionnent pas une pénétration sexuelle non consentie lorsque l'auteur croyait, à tort et de façon déraisonnable, que la victime était consentante. Selon Reuters, la Cour a rappelé que « la simple soumission, l'acquiescement ou l'absence de résistance ne constituent pas un consentement » et a donné deux ans au Parlement pour corriger la loi."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'où vient l'affaire",
+        "text": "La procédure a été engagée par l'association Embrace Project, qui fait campagne contre les violences fondées sur le genre, et par une survivante de viol. Son agresseur présumé avait été acquitté parce que l'accusation n'avait pas pu prouver au-delà du doute raisonnable qu'il savait qu'elle ne consentait pas ; elle s'était figée pendant l'agression, sans pouvoir résister ni crier. Le 30 septembre 2024, la Haute Cour de Pretoria avait déclaré plusieurs articles de la loi inconstitutionnels ; la Cour constitutionnelle confirme cette décision en partie. Selon EWN, la Cour a estimé que le cadre actuel créait une distinction inconstitutionnelle entre des victimes ayant subi la même atteinte."
+      },
+      {
+        "kind": "analyse",
+        "heading": "D'une croyance subjective à quelle exigence ?",
+        "text": "Jusqu'ici, une croyance sincère au consentement, même déraisonnable, pouvait suffire à écarter la culpabilité. Selon TimesLive, la Haute Cour de Pretoria avait retenu en 2024, à titre provisoire, l'exigence que l'accusé prenne des mesures objectivement raisonnables pour s'assurer du consentement ; les sources consultées n'indiquent pas si la Cour constitutionnelle a maintenu ce remède en attendant la réforme. Pour la juge Theron, l'état du droit laissait les survivantes exposées à l'interprétation intéressée des faits par l'auteur. La portée concrète dépendra de la loi que votera le Parlement dans le délai fixé. Selon les données de la police citées par Reuters, 9 908 viols ont été enregistrés au deuxième trimestre de cette année, en baisse de 2,4 % sur un an."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TimesLive — ConCourt finds gaps in sexual offences law unconstitutional (15 décembre 2026)",
+        "url": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/"
+      },
+      {
+        "label": "Eyewitness News (EWN) — ConCourt declares subjective consent loophole in SA's rape laws unconstitutional (15 décembre 2026)",
+        "url": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional"
+      },
+      {
+        "label": "Reuters, repris par ThePrint — South Africa's top court strikes down rape law loophole over consent (15 décembre 2026)",
+        "url": "https://theprint.in/world/south-africas-top-court-strikes-down-rape-law-loophole-over-consent/3127484/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Selon la Cour constitutionnelle sud-africaine, l'absence de résistance vaut-elle consentement ?",
+        "answer": "Non : la simple soumission, l'acquiescement ou l'absence de résistance ne constituent pas un consentement."
+      }
+    ]
+  },
+  {
+    "slug": "taux-d-epargne-des-menages-la-part-du-revenu-qui-n-est-pas-consommee",
+    "title": "Taux d'épargne des ménages : la part du revenu qui n'est pas consommée",
+    "summary": "Le taux d'épargne rapporte ce que les ménages ne dépensent pas en consommation à leur revenu disponible. Défini de façon très proche par l'Insee et par Eurostat, il varie fortement d'un pays européen à l'autre. Chiffres d'Eurostat pour 2025, mis à jour le 16 novembre 2026 ; les valeurs de la France et de l'Allemagne sont encore provisoires.",
+    "topic": "economie",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Insee, l'épargne est la part du revenu disponible des ménages qui n'est pas utilisée en dépense de consommation finale ; le taux d'épargne la rapporte au revenu disponible brut.",
+      "Eurostat calcule le taux d'épargne brut des ménages comme l'épargne brute divisée par le revenu disponible brut, ajusté de la variation des droits à pension.",
+      "En 2025, selon Eurostat, le taux d'épargne brut des ménages atteignait 17,41 % en France et 18,86 % en Allemagne, chiffres provisoires, contre 14,31 % dans l'Union européenne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition simple",
+        "text": "Pour l'Insee, la part du revenu disponible des ménages qui n'est pas utilisée en dépense de consommation finale constitue leur épargne. Le taux d'épargne est le rapport entre cette épargne et le revenu disponible brut. Le revenu disponible correspond, pour l'essentiel, aux revenus d'activité, aux revenus du patrimoine et aux prestations sociales reçues, une fois payés les impôts sur le revenu et les cotisations sociales, rappelle le glossaire d'Eurostat."
+      },
+      {
+        "kind": "fait",
+        "heading": "La méthode européenne",
+        "text": "Eurostat publie un taux d'épargne brut des ménages harmonisé pour les pays de l'Union. Il est défini comme l'épargne brute, divisée par le revenu disponible brut ajusté de la variation des droits à pension. L'office européen précise que l'épargne brute est la part du revenu disponible brut qui n'est pas dépensée en consommation finale. Le secteur couvert comprend aussi les institutions sans but lucratif au service des ménages, comme les associations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des écarts nets entre pays",
+        "text": "Selon la table d'Eurostat mise à jour le 16 novembre 2026, le taux d'épargne brut des ménages était en 2025 de 17,41 % en France et de 18,86 % en Allemagne, deux valeurs encore provisoires. Il s'établissait à 11,92 % en Espagne, à 10,78 % en Italie et à 14,31 % pour l'ensemble de l'Union européenne. En 2024, il était de 18,04 % en France, valeur elle aussi provisoire, de 14,67 % dans l'Union."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le chiffre ne dit pas",
+        "text": "Épargner, au sens de la comptabilité nationale, ne veut pas seulement dire placer de l'argent sur un livret : l'épargne finance aussi l'achat de logements. L'Insee publie d'ailleurs un second indicateur, le taux d'épargne financière, qui rapporte la capacité de financement des ménages à leur revenu disponible brut. Eurostat avertit enfin que la comparaison entre pays peut être affectée par la place des entreprises individuelles dans le secteur des ménages, qui influe sur le niveau du taux, mais beaucoup moins sur ses évolutions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat : taux d'épargne des ménages (tec00131), mise à jour du 16 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00131/default/table"
+      },
+      {
+        "label": "Eurostat : métadonnées du taux d'épargne brut des ménages",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/tec00131_esmsip2.htm"
+      },
+      {
+        "label": "Eurostat, Statistics Explained : glossaire, épargne des ménages",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Household_saving"
+      },
+      {
+        "label": "Insee : les ménages en 2025, comptes nationaux annuels",
+        "url": "https://www.insee.fr/fr/statistiques/8988835"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "taux-epargne-pays-2025",
+        "kind": "comparaison",
+        "headline": "Taux d'épargne brut des ménages en 2025 : l'Allemagne et la France au-dessus de l'Italie",
+        "source": {
+          "label": "Eurostat : taux d'épargne des ménages (tec00131)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00131/default/table"
+        },
+        "asOf": "2025-12-31",
+        "note": "Données mises à jour par Eurostat le 16 novembre 2026.",
+        "imageQuery": "piggy bank coins",
+        "items": [
+          {
+            "value": 18.86,
+            "unit": "%",
+            "label": "Allemagne (provisoire)",
+            "scope": "Ménages et ISBLSM",
+            "period": "2025",
+            "denominator": "revenu disponible brut, ajusté de la variation des droits à pension",
+            "decimals": 2
+          },
+          {
+            "value": 17.41,
+            "unit": "%",
+            "label": "France (provisoire)",
+            "scope": "Ménages et ISBLSM",
+            "period": "2025",
+            "denominator": "revenu disponible brut, ajusté de la variation des droits à pension",
+            "decimals": 2
+          },
+          {
+            "value": 11.92,
+            "unit": "%",
+            "label": "Espagne",
+            "scope": "Ménages et ISBLSM",
+            "period": "2025",
+            "denominator": "revenu disponible brut, ajusté de la variation des droits à pension",
+            "decimals": 2
+          },
+          {
+            "value": 10.78,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Ménages et ISBLSM",
+            "period": "2025",
+            "denominator": "revenu disponible brut, ajusté de la variation des droits à pension",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "taux-epargne-ue-2025",
+        "kind": "stat",
+        "headline": "Dans l'Union européenne, les ménages ont épargné 14,31 % de leur revenu disponible en 2025",
+        "source": {
+          "label": "Eurostat : taux d'épargne des ménages (tec00131)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00131/default/table"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "bank branch counter",
+        "measure": {
+          "value": 14.31,
+          "unit": "%",
+          "label": "Taux d'épargne brut des ménages",
+          "scope": "Union européenne à 27",
+          "period": "2025",
+          "denominator": "revenu disponible brut, ajusté de la variation des droits à pension",
+          "decimals": 2
+        },
+        "context": "Il était de 14,67 % en 2024."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on l'épargne des ménages ?",
+        "answer": "La part du revenu disponible des ménages qui n'est pas utilisée en dépense de consommation finale."
+      },
+      {
+        "question": "Comment calcule-t-on le taux d'épargne des ménages ?",
+        "answer": "On rapporte l'épargne des ménages à leur revenu disponible brut."
+      },
+      {
+        "question": "Que mesure le taux d'épargne financière selon l'Insee ?",
+        "answer": "Le rapport entre la capacité de financement des ménages et leur revenu disponible brut."
+      },
+      {
+        "question": "Quel était le taux d'épargne brut des ménages en France en 2025 selon Eurostat ?",
+        "answer": "17,41 %, un chiffre encore provisoire, contre 14,31 % dans l'Union européenne."
+      }
+    ]
+  },
+  {
+    "slug": "matieres-premieres-critiques-les-quatre-seuils-que-l-europe-s-est-fixes-pour",
+    "title": "Matières premières critiques : les quatre seuils que l'Europe s'est fixés pour 2030",
+    "summary": "Le règlement européen sur les matières premières critiques, proposé par la Commission le 16 mars 2023, signé le 11 avril 2024 et entré en vigueur le 23 mai 2024, fixe quatre repères pour 2030 : extraire dans l'UE au moins 10 % de sa consommation annuelle de matières stratégiques, en transformer 40 %, en recycler 25 %, et ne dépendre d'aucun pays tiers pour plus de 65 % de chaque matière stratégique. Ces repères répondent à une dépendance très concentrée : selon la Commission, 97 % du magnésium de l'UE vient de Chine. L'Agence internationale de l'énergie (AIE) qualifie ces objectifs de volontaires.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "D'ici 2030, l'UE vise à couvrir par sa propre production au moins 10 % de sa consommation annuelle pour l'extraction, 40 % pour la transformation et 25 % pour le recyclage des matières premières stratégiques.",
+      "Pas plus de 65 % de la consommation annuelle de chaque matière stratégique, à n'importe quelle étape de transformation, ne devrait provenir d'un seul pays tiers.",
+      "Selon la Commission, 97 % du magnésium et 77 % du gallium de l'UE viennent de Chine, 98 % de son borate vient de Turquie, et la totalité des terres rares utilisées pour les aimants permanents est raffinée en Chine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois étapes de la chaîne, trois objectifs",
+        "text": "Une matière première passe par plusieurs étapes avant d'entrer dans une batterie, un aimant ou une éolienne : on l'extrait d'une mine, on la transforme, puis on peut la recycler en fin de vie. Le règlement européen sur les matières premières critiques fixe un repère pour chacune de ces étapes. D'ici 2030, la production de l'Union devrait couvrir au moins 10 % de sa consommation annuelle pour l'extraction, au moins 40 % pour la transformation et au moins 25 % pour le recyclage, selon la Commission européenne. Le repère de recyclage a été relevé pendant les négociations : la proposition de mars 2023 prévoyait 15 %, porté à 25 % dans l'accord final, selon le Parlement européen. Le règlement a été signé le 11 avril 2024, publié au Journal officiel de l'UE le 3 mai 2024 et est entré en vigueur le 23 mai 2024. Ces objectifs portent sur les matières premières dites stratégiques. L'Agence internationale de l'énergie les décrit comme des objectifs volontaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un plafond de dépendance à 65 %",
+        "text": "Le quatrième repère ne porte pas sur la production européenne mais sur la diversification. Pas plus de 65 % de la consommation annuelle de l'UE de chaque matière stratégique, à n'importe quelle étape de transformation, ne devrait provenir d'un seul pays tiers. Ce plafond répond à une situation que la Commission décrit ainsi : l'Europe dépend fortement des importations, souvent d'un seul pays. Elle cite plusieurs exemples : 97 % de l'approvisionnement de l'UE en magnésium provient de Chine, de même que 77 % de son gallium ; 98 % de son borate est fourni par la Turquie ; et 100 % des terres rares utilisées dans les aimants permanents sont raffinées en Chine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des projets stratégiques aux délais encadrés",
+        "text": "Pour se rapprocher de ces repères, le règlement prévoit des projets stratégiques, qui bénéficient de délais d'autorisation plafonnés : 27 mois pour les permis d'extraction et 15 mois pour ceux de transformation et de recyclage, selon la Commission. Le texte prévoit aussi de renforcer la surveillance des chaînes d'approvisionnement par des tests de résistance et de coordonner la constitution de stocks stratégiques. Les listes de matières stratégiques et critiques sont réexaminées tous les quatre ans, indique l'AIE ; pour la mise à jour de 2023, 87 matières ont été analysées, selon la Commission."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ces seuils comptent",
+        "text": "La demande devrait fortement augmenter : la Commission s'attend à ce que la demande européenne de terres rares soit multipliée par six d'ici 2030, et celle de lithium par douze. Les repères donnent une mesure commune pour suivre la dépendance de l'Union, étape par étape. Ils ne garantissent pas l'approvisionnement : ils ne sont pas des quotas, et la Commission rappelle elle-même que le commerce international reste indispensable pour soutenir la production mondiale et diversifier les sources. L'écart entre le plafond de 65 % et la situation décrite pour le magnésium ou les terres rares montre l'ampleur du chemin à parcourir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne : règlement sur les matières premières critiques",
+        "url": "https://commission.europa.eu/topics/competitiveness/green-deal-industrial-plan/european-critical-raw-materials-act_en"
+      },
+      {
+        "label": "Commission européenne, DG Marché intérieur : matières premières critiques",
+        "url": "https://single-market-economy.ec.europa.eu/node/2053_en"
+      },
+      {
+        "label": "Agence internationale de l'énergie : European Critical Raw Materials Act",
+        "url": "https://www.iea.org/policies/17662-european-critical-raw-materials-act"
+      },
+      {
+        "label": "Parlement européen, Legislative Train : European critical raw materials act",
+        "url": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-european-critical-raw-material-act"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "crma-reperes-2030",
+        "kind": "comparaison",
+        "headline": "Les trois repères de production européenne fixés pour 2030",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://single-market-economy.ec.europa.eu/node/2053_en"
+        },
+        "asOf": "2024-04-11",
+        "note": "Part minimale de la consommation annuelle couverte par la production de l'UE.",
+        "imageQuery": "open pit mine excavator",
+        "items": [
+          {
+            "value": 10,
+            "unit": "%",
+            "label": "Extraction",
+            "scope": "Union européenne",
+            "period": "2030",
+            "denominator": "consommation annuelle de l'UE"
+          },
+          {
+            "value": 40,
+            "unit": "%",
+            "label": "Transformation",
+            "scope": "Union européenne",
+            "period": "2030",
+            "denominator": "consommation annuelle de l'UE"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Recyclage",
+            "scope": "Union européenne",
+            "period": "2030",
+            "denominator": "consommation annuelle de l'UE"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "crma-plafond-pays-tiers",
+        "kind": "stat",
+        "headline": "Au plus 65 % de chaque matière stratégique venant d'un même pays tiers",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://single-market-economy.ec.europa.eu/node/2053_en"
+        },
+        "asOf": "2024-04-11",
+        "imageQuery": "container ship port cranes",
+        "measure": {
+          "value": 65,
+          "unit": "%",
+          "label": "Part maximale venant d'un seul pays tiers",
+          "scope": "Union européenne, chaque matière stratégique",
+          "period": "2030",
+          "denominator": "consommation annuelle de l'UE"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels repères de production l'UE s'est-elle fixés pour 2030 sur les matières stratégiques ?",
+        "answer": "Couvrir au moins 10 % de sa consommation annuelle par l'extraction, 40 % par la transformation et 25 % par le recyclage dans l'UE."
+      },
+      {
+        "question": "Quel plafond de dépendance envers un seul pays tiers le règlement européen fixe-t-il ?",
+        "answer": "Pas plus de 65 % de la consommation annuelle de chaque matière stratégique, à toute étape de transformation."
+      },
+      {
+        "question": "Quelle part du magnésium de l'UE vient de Chine, selon la Commission ?",
+        "answer": "97 % de l'approvisionnement de l'UE en magnésium."
+      },
+      {
+        "question": "Quels délais d'autorisation sont prévus pour les projets stratégiques ?",
+        "answer": "27 mois pour les permis d'extraction et 15 mois pour la transformation et le recyclage."
+      }
+    ]
+  },
+  {
     "slug": "italie-stellantis-arrete-son-usine-de-melfi-du-21-decembre-au-10-fevrier",
     "title": "Italie : Stellantis arrête son usine de Melfi du 21 décembre au 10 février",
     "summary": "Le 15 décembre 2026, Stellantis a annoncé aux syndicats italiens l'arrêt de son usine de Melfi, dans le sud du pays, du 21 décembre au 10 février, pour « aligner les volumes de production sur l'organisation du travail ». La veille, le groupe avait placé la ligne de la 500 à Mirafiori, à Turin, en chômage partiel jusqu'au 31 décembre. Faits rapportés par les agences ANSA et Teleborsa et par le site MotorsActu, d'après les syndicats ; aucun communiqué de Stellantis n'a été trouvé.",

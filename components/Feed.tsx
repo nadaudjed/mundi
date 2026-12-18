@@ -37,6 +37,8 @@ type Props = {
   mix?: boolean;
   /** Sujets du jour, en tête du fil « Pour vous » (le fil complet suit, sans doublon). */
   today?: TodayEdition;
+  /** Édition courte (#146) : le fil ne contient que l'édition ; sa fin mène à Explorer. */
+  edition?: boolean;
 };
 
 /** Position dans le Fil pour le retour arrière (sessionStorage, effacée à la fermeture de l'onglet). */
@@ -75,7 +77,7 @@ function readSeed(mix: boolean): number {
   }
 }
 
-export function Feed({ verified = [], mix = true, today }: Props) {
+export function Feed({ verified = [], mix = true, today, edition = false }: Props) {
   const [filter, setFilter] = useState<TopicSlug | "all">("all");
   const [active, setActive] = useState(0);
   const [topicsOpen, setTopicsOpen] = useState(false);
@@ -203,7 +205,7 @@ export function Feed({ verified = [], mix = true, today }: Props) {
   }, [entries]);
 
   // Tirer vers le bas en haut du Fil : vérifier s'il y a de nouveaux articles.
-  const { pull, status: refresh, showFresh } = usePullToRefresh(scroller, verified, topicsOpen);
+  const { pull, status: refresh, showFresh } = usePullToRefresh(scroller, verified, topicsOpen, edition ? "/edition.json" : "/fil.json");
 
   const goTo = useCallback((index: number) => {
     const root = scroller.current;
@@ -377,7 +379,7 @@ export function Feed({ verified = [], mix = true, today }: Props) {
             </article>
           ) : null,
         )}
-        <TransitionCard index={entries.length} count={verified.length} onRestart={() => goTo(0)} />
+        <TransitionCard index={entries.length} count={verified.length} onRestart={() => goTo(0)} edition={edition} />
       </div>
 
       <p className="sr-only" aria-live="polite" data-testid="feed-announce">{announce}</p>
@@ -445,29 +447,33 @@ function FilterChip({ label, active, onClick }: { label: string; active: boolean
 }
 
 /** Fin du fil : nombre de publications et accès à la liste complète. */
-function TransitionCard({ index, count, onRestart }: { index: number; count: number; onRestart: () => void }) {
+function TransitionCard({ index, count, onRestart, edition = false }: { index: number; count: number; onRestart: () => void; edition?: boolean }) {
   return (
     <article
       data-index={index}
       data-testid="feed-transition"
-      aria-label="Fin du fil"
+      aria-label={edition ? "Fin de l'édition" : "Fin du fil"}
       className="relative flex h-full snap-start snap-always flex-col justify-end overflow-hidden bg-night pt-16 pb-10 text-ivory md:justify-center md:pb-16"
     >
       <div className="feed-column relative px-6">
-        <p className="text-meta font-semibold text-brick-light">Fin du fil</p>
+        <p className="text-meta font-semibold text-brick-light">{edition ? "Fin de l’édition" : "Fin du fil"}</p>
         <h2 className="mt-2 font-display text-[2rem] leading-[1.1] font-semibold text-balance">
-          {count === 0 ? "Les premières publications arrivent bientôt" : "Vous êtes à jour"}
+          {count === 0 ? "Les premières publications arrivent bientôt" : edition ? "Vous avez fait le tour de l’édition" : "Vous êtes à jour"}
         </h2>
         <p className="mt-3 text-[0.95rem] leading-relaxed text-ivory/80">
-          Chaque jour, la rédaction publie des actualités, des récits et des concepts sourcés. Explorer permet de les chercher et de les filtrer par format.
+          {edition
+            ? "Toutes les autres publications restent consultables dans Explorer, la carte du monde et l’archive."
+            : "Chaque jour, la rédaction publie des actualités, des récits et des concepts sourcés. Explorer permet de les chercher et de les filtrer par format."}
         </p>
         <p className="mt-5 text-sm font-medium text-ivory/90" data-testid="verified-count">
           {count === 0
             ? "Aucune publication sourcée pour l'instant."
-            : `${count} publication${count > 1 ? "s" : ""} sourcée${count > 1 ? "s" : ""} disponible${count > 1 ? "s" : ""}.`}
+            : edition
+              ? `${count} publication${count > 1 ? "s" : ""} dans cette édition.`
+              : `${count} publication${count > 1 ? "s" : ""} sourcée${count > 1 ? "s" : ""} disponible${count > 1 ? "s" : ""}.`}
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <Link href="/explorer/" className="btn btn-light">Explorer</Link>
+          <Link href="/explorer/" className="btn btn-light" data-testid="feed-explore-all">{edition ? "Explorer tous les articles" : "Explorer"}</Link>
           <button type="button" onClick={onRestart} className="btn btn-outline-light">
             Revoir depuis le début
           </button>
@@ -493,7 +499,7 @@ type RefreshStatus =
  * le Fil se recharge et repart du début. La même vérification a lieu, sans bruit,
  * quand on revient sur l'onglet : un bouton « N nouveaux articles » apparaît alors.
  */
-function usePullToRefresh(scroller: RefObject<HTMLDivElement | null>, verified: FeedPublication[], paused: boolean) {
+function usePullToRefresh(scroller: RefObject<HTMLDivElement | null>, verified: FeedPublication[], paused: boolean, source = "/fil.json") {
   const [pull, setPull] = useState(0);
   const [status, setStatus] = useState<RefreshStatus>({ state: "idle" });
   const known = useMemo(() => new Set(verified.map((p) => p.slug)), [verified]);
@@ -514,7 +520,8 @@ function usePullToRefresh(scroller: RefObject<HTMLDivElement | null>, verified: 
       window.clearTimeout(timer.current);
       if (manual) setStatus({ state: "checking" });
       try {
-        const res = await fetch("/fil.json", { cache: "no-store" });
+        // Fil de l'édition : /edition.json, quelques centaines d'octets (#146).
+        const res = await fetch(source, { cache: "no-store" });
         const { slugs } = (await res.json()) as { slugs: string[] };
         const count = slugs.filter((s) => !known.has(s)).length;
         if (count > 0) {
@@ -531,7 +538,7 @@ function usePullToRefresh(scroller: RefObject<HTMLDivElement | null>, verified: 
       }
       timer.current = window.setTimeout(() => setStatus({ state: "idle" }), 2200);
     },
-    [known, showFresh],
+    [known, showFresh, source],
   );
 
   // Les écouteurs tactiles restent les mêmes pendant tout le geste : ils lisent la

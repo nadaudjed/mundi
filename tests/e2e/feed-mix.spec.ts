@@ -4,15 +4,7 @@ import { expect, test } from "./fixtures";
 async function feedOrder(page: import("@playwright/test").Page) {
   await page.goto("/fil/");
   await expect(page.locator('[data-index="0"]')).toBeVisible();
-  // Le mélange s'applique juste après le chargement : attendre qu'il soit stable.
-  // Au rechargement, le tirage est déjà en sessionStorage avant que le fil l'applique (#147) :
-  // attendre qu'il soit appliqué, puis que l'ordre ne bouge plus (préférences de lecture).
-  await page.waitForFunction(() => sessionStorage.getItem("mundi:feed-seed") !== null);
-  // Le fil indique le tirage qu'il a réellement appliqué (data-feed-seed).
-  await page.waitForFunction(() => {
-    const el = document.querySelector("[data-feed]");
-    return !!el && el.getAttribute("data-feed-seed") === sessionStorage.getItem("mundi:feed-seed");
-  });
+  // Ordre stable : attendre seulement que les préférences de lecture soient appliquées.
   const read = () => page.locator("[data-index]").evaluateAll((els) =>
     els.map((e) => `${(e as HTMLElement).dataset.testid}:${(e as HTMLElement).dataset.publication}:${(e as HTMLElement).dataset.topic ?? ""}`),
   );
@@ -26,8 +18,9 @@ async function feedOrder(page: import("@playwright/test").Page) {
   return last;
 }
 
-test.describe("Fil un peu aléatoire", () => {
-  test("l'ordre change d'une visite à l'autre, la tête et les cartes de données restent en place", async ({ browser }) => {
+// Édition courte (#146) : le fil ne contient que l'édition et garde son ordre (plus de mélange aléatoire).
+test.describe("Fil de l'édition", () => {
+  test("le même ordre d'une visite à l'autre, la une en tête, les cartes de données à leur place", async ({ browser }) => {
     const a = await browser.newContext();
     const b = await browser.newContext();
     const orderA = await feedOrder(await a.newPage());
@@ -35,21 +28,17 @@ test.describe("Fil un peu aléatoire", () => {
     await a.close();
     await b.close();
 
-    expect(orderA.length).toBe(orderB.length);
-    expect(orderA[0]).toBe(orderB[0]);
-    expect(orderA).not.toEqual(orderB);
-    expect([...orderA].sort()).toEqual([...orderB].sort());
-
-    for (const order of [orderA, orderB]) {
-      const cards = order.filter((e) => e.startsWith("verified-card"));
-      // Deux publications du même sujet ne se suivent jamais.
-      for (let i = 1; i < cards.length; i++) expect(cards[i].split(":")[2]).not.toBe(cards[i - 1].split(":")[2]);
-      // Chaque carte de données suit sa publication (ou une autre carte de la même publication).
-      order.forEach((e, i) => {
-        if (!e.startsWith("data-card")) return;
-        expect(order[i - 1].split(":")[1]).toBe(e.split(":")[1]);
-      });
-    }
+    expect(orderA).toEqual(orderB);
+    const cards = orderA.filter((e) => e.startsWith("verified-card") || e.startsWith("today-card"));
+    // Huit publications au plus dans l'édition, sans doublon.
+    expect(cards.length).toBeLessThanOrEqual(8);
+    expect(new Set(cards.map((e) => e.split(":")[1])).size).toBe(cards.length);
+    // Chaque carte de données suit sa publication (ou une autre carte de la même publication), deux au plus.
+    orderA.forEach((e, i) => {
+      if (!e.startsWith("data-card")) return;
+      expect(orderA[i - 1].split(":")[1]).toBe(e.split(":")[1]);
+    });
+    expect(orderA.filter((e) => e.startsWith("data-card")).length).toBeLessThanOrEqual(6);
   });
 
   test("le même onglet garde le même ordre après un rechargement", async ({ page }) => {

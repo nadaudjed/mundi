@@ -32,7 +32,9 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   /** Sans rubrique choisie, « Pour vous » montre l'édition générale (rien ne disparaît). */
   const personal = interests.length > 0 && (tab ?? "pour-vous") === "pour-vous";
   const [count, setCount] = useState(initial.length);
-  const [allItems, setAllItems] = useState<HomeItem[] | null>(null);
+  /** Édition courte (#146) : la liste reçue est complète, rien à télécharger, même pour « Pour vous ». */
+  const complete = initial.length >= total;
+  const [allItems, setAllItems] = useState<HomeItem[] | null>(complete ? initial : null);
   const ordered = useMemo(() => {
     const base = allItems ?? initial;
     return personal ? personalized(base, interests) : base;
@@ -42,7 +44,7 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   /** Début du dernier lot ajouté par le bouton : seules ces lignes apparaissent en fondu (#139). */
   const [freshFrom, setFreshFrom] = useState<number | null>(null);
   const [added, setAdded] = useState(0);
-  const all = useRef<HomeItem[] | null>(null);
+  const all = useRef<HomeItem[] | null>(complete ? initial : null);
   const list = useRef<HTMLUListElement>(null);
 
   async function load(next: number) {
@@ -121,7 +123,7 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
   return (
     <>
       <div role="group" aria-label="Choisir la sélection" className="mt-3 flex gap-1 border-b border-rule" data-testid="home-tabs">
-        {([["pour-vous", "Pour vous"], ["tout", "Toute l'actualité"]] as const).map(([id, label]) => (
+        {([["pour-vous", "Pour vous"], ["tout", "Toute l'édition"]] as const).map(([id, label]) => (
           <button key={id} type="button" aria-pressed={current === id} onClick={() => chooseTab(id)} data-testid={`home-tab-${id}`}
             className={"-mb-px min-h-11 border-b-[3px] px-2 pb-2 text-base font-semibold transition-colors " + (current === id ? "border-accent text-ink" : "border-transparent text-muted hover:text-ink")}>
             {label}
@@ -133,7 +135,7 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
           {interests.length ? (
             <>Vos rubriques d&apos;abord ({chosenNames.join(", ")}), avec une autre rubrique sur trois. <Link href="/mes-sujets/" className="font-semibold text-accent underline-offset-4 hover:underline">Modifier</Link></>
           ) : (
-            <>Aucune rubrique choisie : voici toute l&apos;actualité. <Link href="/mes-sujets/" className="font-semibold text-accent underline-offset-4 hover:underline">Choisir mes rubriques</Link></>
+            <>Aucune rubrique choisie : voici toute l&apos;édition. <Link href="/mes-sujets/" className="font-semibold text-accent underline-offset-4 hover:underline">Choisir mes rubriques</Link></>
           )}
         </p>
       )}
@@ -148,14 +150,14 @@ export function LatestPublications({ initial, total, exclude }: { initial: HomeI
             {status === "loading" ? "Chargement…" : `Afficher ${Math.min(left, HOME_BATCH)} de plus`}
           </button>
         )}
-        <p className="text-meta text-muted" data-testid="home-latest-count">
+        {!complete && <p className="text-meta text-muted" data-testid="home-latest-count">
           {added > 0 && (
             <span key={items.length} className="motion-pop mr-1 inline-block font-semibold text-ink" data-testid="home-latest-added">
               {added} publication{added > 1 ? "s" : ""} ajoutée{added > 1 ? "s" : ""} ·
             </span>
           )}
           {items.length} sur {total} publication{total > 1 ? "s" : ""}
-        </p>
+        </p>}
         {status === "error" && <p className="w-full text-sm text-ink">Impossible de charger la suite. Vérifiez la connexion, puis réessayez.</p>}
       </div>
     </>

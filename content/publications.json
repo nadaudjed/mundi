@@ -1,5 +1,602 @@
 [
   {
+    "slug": "periode-radioactive-pourquoi-la-moitie-des-atomes-disparait-a-intervalles",
+    "title": "Période radioactive : pourquoi la moitié des atomes disparaît à intervalles réguliers",
+    "summary": "Chaque élément radioactif perd la moitié de sa radioactivité au bout d'une durée qui lui est propre, appelée période ou demi-vie. Elle va de quelques minutes pour l'oxygène 15 à 4,47 milliards d'années pour l'uranium 238, et ne dépend pas de l'environnement. C'est elle qui permet de dater des vestiges grâce au carbone 14. Valeurs tirées des documents du CEA et de l'ASNR, et de Connaissance des Énergies.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La période radioactive, ou demi-vie, est le temps au bout duquel un élément perd la moitié de sa radioactivité : pour un échantillon, c'est la durée nécessaire pour que la moitié de ses atomes se désintègrent.",
+      "Chaque radionucléide a sa propre période : environ 8 jours pour l'iode 131, 5 730 ans pour le carbone 14, 24 100 ans pour le plutonium 239 et 4,47 milliards d'années pour l'uranium 238.",
+      "La période ne dépend pas de l'environnement ; c'est cette régularité qui permet de dater des restes anciens à partir de la disparition progressive du carbone 14."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La moitié, encore et encore",
+        "text": "Un atome radioactif finit par se désintégrer, en émettant un rayonnement. Pour un atome isolé, la demi-vie est la durée à l'issue de laquelle il a une chance sur deux de s'être désintégré, explique Connaissance des Énergies ; pour un échantillon, c'est le temps nécessaire pour que la moitié des atomes se désintègrent. Le CEA la définit comme le temps au bout duquel un élément perd la moitié de sa radioactivité. Au bout d'une deuxième période, il reste la moitié de cette moitié, et ainsi de suite : la radioactivité ne disparaît donc pas d'un coup, elle décroît par divisions successives par deux. L'activité d'une source se mesure en becquerels, c'est-à-dire en nombre de désintégrations par seconde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des minutes ou des milliards d'années",
+        "text": "Chaque radionucléide a sa propre période, et les écarts sont immenses. Selon le CEA, la période de l'oxygène 15 est de 2,02 minutes, celle du radon 222 de 3,82 jours et celle de l'iode 131 de 8,05 jours. Elle atteint 5 730 ans pour le carbone 14, 24 100 ans pour le plutonium 239 et 4,47 milliards d'années pour l'uranium 238. Connaissance des Énergies ajoute que plus la demi-vie d'un élément est longue, moins sa radioactivité est intense, et que cette période ne dépend pas de l'environnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une horloge pour dater le passé",
+        "text": "Parce que la période ne varie pas, la radioactivité sert d'horloge. Le carbone 14, présent dans les êtres vivants, disparaît progressivement après leur mort : la moitié disparaît tous les 5 730 ans, rappelle un document pédagogique de l'Autorité de sûreté nucléaire et de radioprotection (ASNR). Mesurer ce qu'il en reste permet d'estimer l'âge d'un vestige. Le CEA classe le carbone 14 et le potassium 40 du corps humain parmi les sources biologiques de la radioactivité naturelle, à côté des sources telluriques, comme le radon et l'uranium du granit, et des sources cosmiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la période ne dit pas seule",
+        "text": "La période indique la vitesse de décroissance, pas le danger d'une substance, qui dépend aussi de la quantité présente, du type de rayonnement et de la façon dont on y est exposé. Une substance à période courte peut donc être très active sur une brève durée, tandis qu'une substance à période très longue l'est moins, comme le rappelle Connaissance des Énergies : plus la demi-vie est longue, moins la radioactivité est intense."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CEA — Infographie : la radioactivité",
+        "url": "https://www.cea.fr/multimedia/Documents/infographies/posters/affiche_infographie_cea_radioactivite.pdf"
+      },
+      {
+        "label": "Connaissance des Énergies — Combien de temps un atome radioactif reste-t-il radioactif ? (mis à jour le 13 août 2024)",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/combien-de-temps-un-atome-radioactif-reste-t-il-radioactif"
+      },
+      {
+        "label": "ASNR — À la découverte de la radioactivité",
+        "url": "https://www.asnr.fr/sites/asnr/files/2025-08/ASNR_Decouverte-de-la-radioactivite_9.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "periodes-radioactives-cea",
+        "kind": "comparaison",
+        "headline": "De quelques jours à des milliards d'années : la période varie selon l'élément",
+        "source": {
+          "label": "CEA",
+          "url": "https://www.cea.fr/multimedia/Documents/infographies/posters/affiche_infographie_cea_radioactivite.pdf"
+        },
+        "asOf": "2026-11-12",
+        "imageQuery": "geiger counter measurement",
+        "items": [
+          {
+            "value": 8.05,
+            "unit": "jours",
+            "label": "Iode 131",
+            "scope": "période radioactive",
+            "period": "valeur physique",
+            "decimals": 2
+          },
+          {
+            "value": 5730,
+            "unit": "ans",
+            "label": "Carbone 14",
+            "scope": "période radioactive",
+            "period": "valeur physique"
+          },
+          {
+            "value": 24100,
+            "unit": "ans",
+            "label": "Plutonium 239",
+            "scope": "période radioactive",
+            "period": "valeur physique"
+          },
+          {
+            "value": 4.47,
+            "unit": "milliards d'années",
+            "label": "Uranium 238",
+            "scope": "période radioactive",
+            "period": "valeur physique",
+            "decimals": 2
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "demi-vie-etapes",
+        "kind": "explication",
+        "headline": "La radioactivité ne disparaît pas d'un coup : elle est divisée par deux à chaque période",
+        "source": {
+          "label": "Connaissance des Énergies",
+          "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/combien-de-temps-un-atome-radioactif-reste-t-il-radioactif"
+        },
+        "asOf": "2024-08-13",
+        "imageQuery": "radiocarbon dating laboratory",
+        "steps": [
+          {
+            "label": "Au départ",
+            "text": "Un échantillon contient des atomes radioactifs ; chacun a une chance sur deux de se désintégrer pendant une période.",
+            "nature": "fait"
+          },
+          {
+            "label": "Après une période",
+            "text": "La moitié des atomes s'est désintégrée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Après deux périodes",
+            "text": "Il reste la moitié de la moitié, et la décroissance continue ainsi, période après période.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la période radioactive, ou demi-vie ?",
+        "answer": "Le temps au bout duquel un élément radioactif perd la moitié de sa radioactivité, c'est-à-dire la moitié de ses atomes s'est désintégrée."
+      },
+      {
+        "question": "Quelle est la période du carbone 14 ?",
+        "answer": "5 730 ans : la moitié du carbone 14 disparaît tous les 5 730 ans, ce qui sert à dater des vestiges."
+      },
+      {
+        "question": "Quelle est la période de l'iode 131 ?",
+        "answer": "Environ 8 jours : 8,05 jours selon le CEA."
+      },
+      {
+        "question": "La période d'un élément radioactif dépend-elle de son environnement ?",
+        "answer": "Non, elle ne dépend pas de l'environnement : c'est une caractéristique propre à chaque radionucléide."
+      },
+      {
+        "question": "Que mesure le becquerel ?",
+        "answer": "L'activité d'une source radioactive, en nombre de désintégrations par seconde."
+      }
+    ]
+  },
+  {
+    "slug": "agences-de-notation-ce-que-disent-les-notes-de-aaa-a-d-et-qui-les-paie",
+    "title": "Agences de notation : ce que disent les notes de AAA à D, et qui les paie",
+    "summary": "Les agences de notation sont des entreprises privées qui évaluent la capacité d'un État ou d'une entreprise à rembourser ses dettes, sur une échelle qui va schématiquement de AAA à D. Elles sont payées par les émetteurs qu'elles notent et, dans l'Union européenne, encadrées depuis 2009 par un règlement et surveillées par l'Autorité européenne des marchés financiers. Faits tirés de l'Institut pour l'éducation financière du public, d'EUR-Lex, de l'AEMF (rapport du 15 décembre 2026) et de la Banque de France.",
+    "topic": "finance",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une note mesure la capacité d'un émetteur de dette à rembourser : AAA signale une bonne solvabilité, BBB une solvabilité moyenne, CCC un risque très important de non-remboursement et D un défaut de paiement.",
+      "Depuis les années 1970, les agences sont rémunérées essentiellement par les émetteurs qu'elles notent, le principe de « l'émetteur-payeur », un conflit d'intérêts potentiel au cœur des critiques depuis la crise des subprimes.",
+      "Dans l'UE, le règlement n° 1060/2009 encadre les agences ; l'AEMF les enregistre et les surveille depuis juillet 2011. Selon elle, S&P détenait 49,77 % du marché européen, Moody's 28,73 % et Fitch 12,73 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une opinion sur la capacité à rembourser",
+        "text": "Les agences de notation sont des entreprises privées qui évaluent le risque qu'un emprunteur, État, collectivité ou entreprise, ne rembourse pas ses dettes, rappelle l'Institut pour l'éducation financière du public. Les agences présentent elles-mêmes leurs notes comme des opinions prospectives sur la qualité de crédit relative des émetteurs, selon un bulletin de la Banque de France. Schématiquement, les notes vont de A à D avec des échelons intermédiaires, explique le même institut : AAA correspond à une bonne solvabilité, BBB à une solvabilité moyenne, CCC à un risque très important de non-remboursement, et D traduit un défaut de paiement. Dans la grille utilisée par la Banque de France, la catégorie dite spéculative commence à BB+ (Ba1 chez Moody's)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois agences dominent, payées par ceux qu'elles notent",
+        "text": "Trois agences sont les plus connues : Standard & Poor's, Moody's et Fitch. Selon le calcul publié le 15 décembre 2026 par l'Autorité européenne des marchés financiers (AEMF), à partir des comptes de 2025, S&P Global Ratings Europe détenait 49,77 % du marché de la notation dans l'Union, Moody's 28,73 % et Fitch Ratings Ireland 12,73 %. Depuis les années 1970, les agences ne sont plus payées par les investisseurs mais, pour l'essentiel, par les émetteurs de dette qu'elles notent : c'est le principe de « l'émetteur-payeur ». Payées par ceux qu'elles notent, les agences pourraient être tentées d'être indulgentes : selon l'Institut pour l'éducation financière du public, ce risque de conflit d'intérêts est au cœur des critiques qui leur sont adressées depuis la crise des subprimes de 2008."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les règles européennes depuis 2009",
+        "text": "L'Union européenne encadre les agences par le règlement (CE) n° 1060/2009 du 16 septembre 2009, applicable depuis le 7 décembre 2009. Depuis juillet 2011, l'AEMF est chargée de leur enregistrement et dispose d'un pouvoir de surveillance exclusif. Le règlement interdit à un analyste de noter une organisation dans laquelle il détient une participation et impose un rapport de transparence annuel. Les États membres doivent être notés au moins tous les six mois, selon un calendrier fixé à l'avance, et ces notes ne peuvent être publiées qu'après la fermeture des bourses de l'UE et au moins une heure avant leur réouverture. Une agence peut être tenue responsable des dommages causés à un investisseur ou à un émetteur si elle enfreint le règlement intentionnellement ou par négligence grave. Pour favoriser la concurrence, un émetteur qui choisit au moins deux agences doit envisager d'en retenir une qui détient moins de 10 % du marché européen, et justifier par écrit s'il ne le fait pas, précise l'AEMF."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi une note pèse autant",
+        "text": "Une note influence le coût auquel un émetteur peut emprunter, puisque les investisseurs exigent en général une rémunération plus élevée quand le risque de non-remboursement paraît plus grand. Les notes servent aussi aux autorités : selon la Banque de France, les banques centrales et les superviseurs de l'Union ont recours aux notations externes pour la politique monétaire et la régulation des banques. Après la crise financière, le législateur européen a voulu limiter cette dépendance : une directive de 2013 demande aux établissements financiers et aux investisseurs d'évaluer eux-mêmes leurs risques de crédit, sans se fier uniquement ou mécaniquement aux notations externes. Une note reste une opinion, non une garantie de remboursement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institut pour l'éducation financière du public (La finance pour tous) — Fonctionnement des agences de notation",
+        "url": "https://www.lafinancepourtous.com/decryptages/marches-financiers/acteurs-de-la-finance/agences-de-notation/fonctionnement-agences-notation/"
+      },
+      {
+        "label": "EUR-Lex — Synthèse : agences de notation de crédit, règlement (CE) n° 1060/2009",
+        "url": "https://eur-lex.europa.eu/FR/legal-content/summary/credit-rating-agencies.html"
+      },
+      {
+        "label": "AEMF (ESMA) — CRA Market Share Calculation 2026, 15 décembre 2026",
+        "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA84-900617762-2729_CRA_Market_Share_Calculation_2026.pdf"
+      },
+      {
+        "label": "Banque de France — Bulletin n° 245/1 : Les notations de crédit sont-elles procycliques ?, mars-avril 2023",
+        "url": "https://www.banque-france.fr/system/files/2023-03/bdf245-1_notations-de-credit_web.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure la note d'une agence de notation ?",
+        "answer": "La capacité d'un émetteur de dette, État ou entreprise, à rembourser ce qu'il emprunte ; c'est une opinion, pas une garantie."
+      },
+      {
+        "question": "Que signifie une note D attribuée par une agence de notation ?",
+        "answer": "Elle traduit une situation de défaut de paiement, alors que AAA correspond à une bonne solvabilité."
+      },
+      {
+        "question": "Qu'est-ce que le principe de « l'émetteur-payeur » ?",
+        "answer": "Depuis les années 1970, les agences de notation sont payées essentiellement par les émetteurs de dette qu'elles notent, et non par les investisseurs."
+      },
+      {
+        "question": "Quelle autorité enregistre et surveille les agences de notation dans l'UE ?",
+        "answer": "L'Autorité européenne des marchés financiers (AEMF), depuis juillet 2011, en application du règlement n° 1060/2009."
+      },
+      {
+        "question": "Quelle part du marché européen de la notation détenait S&P selon l'AEMF en 2026 ?",
+        "answer": "49,77 %, devant Moody's (28,73 %) et Fitch (12,73 %), d'après les comptes de 2025."
+      }
+    ]
+  },
+  {
+    "slug": "graphite-naturel-ou-synthetique-le-carbone-de-l-anode-des-batteries",
+    "title": "Graphite : naturel ou synthétique, le carbone de l'anode des batteries",
+    "summary": "Le graphite, une forme de carbone, sert dans les batteries, les réfractaires, la sidérurgie ou les garnitures de frein. Il existe à l'état naturel, extrait de mines, et sous forme synthétique, fabriquée en usine ; les deux se concurrencent dans les batteries. Selon l'Institut d'études géologiques des États-Unis (USGS), la Chine a extrait 1,4 million de tonnes de graphite naturel en 2025, sur une estimation mondiale de 1,8 million. L'Agence internationale de l'énergie (AIE) prévoit qu'elle fournira encore environ 80 % du graphite de qualité batterie en 2035.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le graphite naturel sert surtout dans les batteries, les garnitures de frein, les lubrifiants, les réfractaires et la sidérurgie ; dans les batteries, il est en concurrence avec la poudre de graphite synthétique.",
+      "Selon les estimations de l'USGS pour 2025, la production mondiale de graphite naturel atteint 1,8 million de tonnes, dont 1,4 million en Chine ; les réserves mondiales sont estimées à 310 millions de tonnes.",
+      "L'AIE prévoit que la Chine fournira environ 80 % du graphite de qualité batterie en 2035 et juge cette concentration très vulnérable : sans elle, l'offre restante ne couvrirait que 35 à 40 % de la demande restante."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un carbone, deux origines",
+        "text": "Le graphite est une forme de carbone. L'USGS indique que le graphite naturel sert surtout dans les batteries, les garnitures de frein, les lubrifiants, les métaux en poudre, les réfractaires et la sidérurgie. Il a un concurrent fabriqué : le graphite synthétique. Dans les batteries, la poudre de graphite synthétique est en concurrence avec le graphite naturel ; en sidérurgie, le graphite naturel est concurrencé par la poudre de graphite synthétique, le graphite récupéré lors de l'usinage de pièces et le coke de pétrole calciné. L'AIE compte d'ailleurs les deux ensemble lorsqu'elle évalue l'offre future de graphite de qualité batterie, qui comprend le graphite sphérique et le graphite synthétique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une extraction dominée par la Chine",
+        "text": "D'après les estimations de l'USGS publiées en 2026, la production mondiale de graphite naturel a atteint 1,8 million de tonnes en 2025, contre 1,55 million en 2024. La Chine en a extrait 1,4 million de tonnes. Suivent, de loin, Madagascar (80 000 tonnes), la Tanzanie (75 000 tonnes), le Brésil (65 000 tonnes) et le Mozambique (60 000 tonnes) ; la Tanzanie a plus que doublé sa production en 2025. Les réserves mondiales sont estimées à 310 millions de tonnes, dont 100 millions en Chine et 74 millions au Brésil. Les États-Unis n'ont pas eu de production minière en 2025 ; l'USGS ne publie pas de chiffre séparé pour leurs réserves, qu'il inclut dans le total mondial."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'anode des batteries inquiète les importateurs",
+        "text": "Pour l'AIE, la concentration de l'offre de graphite est une vulnérabilité majeure. Dans son scénario fondé sur les politiques annoncées, la demande de graphite double à peu près d'ici 2040, et la Chine fournirait encore environ 80 % du graphite de qualité batterie en 2035. Si l'on retire le premier fournisseur, l'offre restante ne couvrirait que 35 à 40 % de la demande restante en 2035, une proportion que l'agence juge tout à fait insuffisante. Les États-Unis cherchent à réagir : l'USGS signale que le ministère américain du Commerce a fixé, à titre préliminaire, des droits antidumping de 93,50 % sur les matériaux d'anode venant de Chine."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Diversifier prendra du temps",
+        "text": "L'AIE cite Madagascar et le Mozambique parmi les nouveaux pays miniers du graphite pour la prochaine décennie, et l'USGS mentionne des projets miniers aux États-Unis, notamment en Alaska et dans l'État de New York. Ces projets ne suffiraient pas à eux seuls à changer l'équilibre : selon l'AIE, la Chine garderait la plus grande part du graphite de qualité batterie en 2035."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS : Mineral Commodity Summaries 2026, graphite naturel",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf"
+      },
+      {
+        "label": "AIE : Global Critical Minerals Outlook 2025, perspectives des principaux minerais",
+        "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/outlook-for-key-minerals"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "graphite-production-chine-2025",
+        "kind": "stat",
+        "headline": "La Chine a extrait 1,4 million de tonnes de graphite naturel en 2025, sur 1,8 million dans le monde",
+        "source": {
+          "label": "USGS : Mineral Commodity Summaries 2026, graphite naturel",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "graphite flake mineral",
+        "measure": {
+          "value": 1400000,
+          "unit": "tonnes",
+          "label": "Production de graphite naturel de la Chine",
+          "scope": "Chine",
+          "period": "2025, estimation"
+        },
+        "context": "Production mondiale estimée : 1 800 000 tonnes en 2025."
+      },
+      {
+        "id": "graphite-reserves-mondiales",
+        "kind": "comparaison",
+        "headline": "Réserves de graphite naturel : la Chine et le Brésil en tête",
+        "source": {
+          "label": "USGS : Mineral Commodity Summaries 2026, graphite naturel",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Réserves mondiales estimées : 310 000 000 tonnes.",
+        "imageQuery": "open pit graphite mine",
+        "items": [
+          {
+            "value": 100000000,
+            "unit": "tonnes",
+            "label": "Chine",
+            "scope": "réserves",
+            "period": "2025"
+          },
+          {
+            "value": 74000000,
+            "unit": "tonnes",
+            "label": "Brésil",
+            "scope": "réserves",
+            "period": "2025"
+          },
+          {
+            "value": 27000000,
+            "unit": "tonnes",
+            "label": "Madagascar",
+            "scope": "réserves",
+            "period": "2025"
+          },
+          {
+            "value": 25000000,
+            "unit": "tonnes",
+            "label": "Mozambique",
+            "scope": "réserves",
+            "period": "2025"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les deux origines du graphite utilisé dans les batteries ?",
+        "answer": "Le graphite naturel, extrait de mines, et le graphite synthétique, fabriqué ; les deux se concurrencent dans les batteries."
+      },
+      {
+        "question": "Combien de graphite naturel la Chine a-t-elle extrait en 2025 selon l'USGS ?",
+        "answer": "Environ 1,4 million de tonnes, sur une production mondiale estimée à 1,8 million."
+      },
+      {
+        "question": "À combien l'USGS estime-t-il les réserves mondiales de graphite naturel ?",
+        "answer": "À 310 millions de tonnes, dont 100 millions en Chine."
+      },
+      {
+        "question": "Quelle part du graphite de qualité batterie la Chine fournirait-elle en 2035 selon l'AIE ?",
+        "answer": "Environ 80 %, dans le scénario des politiques annoncées."
+      },
+      {
+        "question": "Que montre le test de l'AIE qui retire la Chine de l'offre de graphite ?",
+        "answer": "Sans elle, l'offre restante ne couvrirait que 35 à 40 % de la demande restante en 2035."
+      }
+    ]
+  },
+  {
+    "slug": "hierarchie-des-dechets-l-ordre-de-priorite-de-la-prevention-a-la-decharge",
+    "title": "Hiérarchie des déchets : l'ordre de priorité, de la prévention à la décharge",
+    "summary": "Ne pas produire de déchet vaut mieux que le réemployer, qui vaut mieux que le recycler, qui vaut mieux que le brûler pour produire de l'énergie, l'enfouissement venant en dernier. Cet ordre, appelé hiérarchie des déchets, figure à l'article 4 de la directive-cadre européenne 2008/98/CE et, en France, à l'article L. 541-1 du code de l'environnement. Les États peuvent s'en écarter pour certains flux lorsqu'une analyse du cycle de vie le justifie.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La directive-cadre 2008/98/CE fixe cinq priorités dans cet ordre : prévention, préparation en vue du réemploi, recyclage, autre valorisation, notamment énergétique, et élimination.",
+      "Les États membres peuvent s'écarter de cet ordre pour des flux de déchets précis lorsque l'analyse du cycle de vie montre un meilleur résultat global pour l'environnement.",
+      "En France, l'article L. 541-1 du code de l'environnement fait de la prévention la priorité, puis impose de privilégier, dans l'ordre, la préparation en vue de la réutilisation, le recyclage, les autres valorisations et l'élimination."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq marches, de la meilleure à la pire",
+        "text": "L'article 4 de la directive-cadre européenne sur les déchets, adoptée le 19 novembre 2008, impose une hiérarchie qui s'applique comme ordre de priorité dans la législation et la politique de prévention et de gestion des déchets. Elle compte cinq niveaux : la prévention, la préparation en vue du réemploi, le recyclage, les autres formes de valorisation, par exemple la valorisation énergétique, et enfin l'élimination. Selon la synthèse publiée sur EUR-Lex, ces options sont classées de la plus à la moins prioritaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une règle qui admet des exceptions",
+        "text": "La même directive demande aux États membres d'encourager les options qui donnent le meilleur résultat global pour l'environnement. Ils peuvent s'écarter de la hiérarchie pour des flux de déchets précis lorsque l'analyse du cycle de vie le justifie. Ils doivent aussi tenir compte des principes de précaution et de durabilité, de la faisabilité technique et économique, de la protection des ressources et des effets sur l'environnement, la santé et la société, et associer citoyens et parties prenantes. Selon EUR-Lex, des redevances sur la mise en décharge et l'incinération font partie des mesures qui incitent à respecter cet ordre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des objectifs chiffrés autour de la hiérarchie",
+        "text": "La hiérarchie s'accompagne d'autres règles européennes. Selon la synthèse d'EUR-Lex, le producteur initial des déchets doit supporter le coût de leur gestion, en vertu du principe pollueur-payeur, et la directive de 2018 a fixé des exigences minimales pour la responsabilité élargie des producteurs. Elle a aussi fixé des objectifs de recyclage des déchets municipaux : 55 % d'ici 2025, 60 % d'ici 2030 et 65 % d'ici 2035."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sa traduction en France",
+        "text": "En France, l'article L. 541-1 du code de l'environnement, dans sa rédaction en vigueur depuis le 25 août 2021, fixe comme priorité de prévenir et de réduire la production et la nocivité des déchets, notamment en agissant sur la conception, la fabrication et la distribution des produits et en favorisant le réemploi. Il impose ensuite de privilégier, dans l'ordre, la préparation en vue de la réutilisation, le recyclage, toute autre valorisation, notamment énergétique, et enfin l'élimination."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le recyclage n'est pas en haut",
+        "text": "La place du recyclage surprend souvent : il ne vient qu'en troisième position. Le raisonnement de la hiérarchie est que le meilleur déchet est celui qui n'existe pas, puis celui dont l'objet sert encore tel quel. Le recyclage, lui, suppose de collecter, trier et transformer la matière, ce qui consomme des ressources. Les leviers que cite le code de l'environnement pour la prévention, agir sur la conception et la fabrication des produits ou favoriser le réemploi, visent donc les deux premières marches."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Directive 2008/98/CE, article 4 (texte publié par les Archives nationales britanniques)",
+        "url": "https://www.legislation.gov.uk/eudr/2008/98/article/4"
+      },
+      {
+        "label": "EUR-Lex : synthèse de la législation européenne sur la gestion des déchets",
+        "url": "https://eur-lex.europa.eu/FR/legal-content/summary/eu-waste-management-law.html"
+      },
+      {
+        "label": "Légifrance : article L. 541-1 du code de l'environnement (version en vigueur depuis le 25 août 2021)",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042176062/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les cinq marches de la hiérarchie européenne des déchets ?",
+        "answer": "Prévention, préparation en vue du réemploi, recyclage, autre valorisation (notamment énergétique), puis élimination."
+      },
+      {
+        "question": "Quel texte européen fixe la hiérarchie des déchets ?",
+        "answer": "L'article 4 de la directive-cadre 2008/98/CE, adoptée le 19 novembre 2008."
+      },
+      {
+        "question": "Quand un État peut-il s'écarter de la hiérarchie des déchets ?",
+        "answer": "Pour des flux de déchets précis, lorsque l'analyse du cycle de vie montre un meilleur résultat global pour l'environnement."
+      },
+      {
+        "question": "Quel objectif de recyclage des déchets municipaux l'UE fixe-t-elle pour 2035 ?",
+        "answer": "65 %, après 55 % en 2025 et 60 % en 2030."
+      },
+      {
+        "question": "Quel article français reprend la hiérarchie des déchets ?",
+        "answer": "L'article L. 541-1 du code de l'environnement, qui fait de la prévention la priorité."
+      }
+    ]
+  },
+  {
+    "slug": "acidification-des-oceans-quand-le-co2-absorbe-par-la-mer-fait-baisser-son-ph",
+    "title": "Acidification des océans : quand le CO2 absorbé par la mer fait baisser son pH",
+    "summary": "L'océan absorbe environ un quart du CO2 émis par les activités humaines, ce qui freine le réchauffement mais change la chimie de l'eau de mer. Selon le service européen Copernicus Marine, le pH moyen de surface est passé de 8,11 en 1985 à 8,04 en 2024, soit une acidité accrue d'environ 18 %. L'Agence américaine d'observation océanique et atmosphérique (NOAA) évalue la baisse à 0,1 unité depuis la révolution industrielle. Coquillages, coraux et ptéropodes en subissent les effets.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'océan absorbe environ un quart des émissions humaines de CO2 ; dissous dans l'eau de mer, ce gaz fait baisser le pH et la quantité d'ions carbonate disponibles.",
+      "Selon Copernicus Marine, le pH moyen de surface est passé de 8,11 en 1985 à 8,04 en 2024 ; la NOAA estime la baisse à 0,1 unité depuis la révolution industrielle, soit une acidité accrue d'environ 30 %.",
+      "L'échelle du pH étant logarithmique, de petites variations comptent ; si les émissions suivent leur tendance, la NOAA envisage un pH de surface d'environ 7,8 à la fin du siècle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un puits de carbone qui change de chimie",
+        "text": "Selon Copernicus Marine, le service d'observation des océans de l'Union européenne, l'océan absorbe environ un quart du CO2 émis par les activités humaines. Une fois dissous dans l'eau de mer, ce CO2 forme de l'acide carbonique, qui libère des ions hydrogène, explique la NOAA : le pH baisse, et les ions carbonate se lient à cet hydrogène en excès, si bien qu'il en reste moins de disponibles. C'est ce qu'on appelle l'acidification des océans. Avec un pH moyen d'environ 8,1, l'eau de mer reste basique : le mot désigne un déplacement vers l'acidité, pas une mer devenue acide."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les mesures",
+        "text": "L'échelle du pH va de 0 à 14 et elle est logarithmique : une petite baisse correspond à une forte hausse de l'acidité. La NOAA estime que le pH de surface a baissé de 0,1 unité depuis la révolution industrielle, ce qui représente une acidité accrue d'environ 30 %. Copernicus Marine donne des mesures plus récentes : le pH moyen de surface est passé de 8,11 en 1985 à 8,04 en 2024, soit environ 18 % d'acidité en plus en quarante ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des coquilles plus difficiles à construire",
+        "text": "Moins d'ions carbonate, c'est moins de matériau disponible pour les organismes qui fabriquent une coquille ou un squelette calcaire, comme les huîtres et les coraux, qui combinent le calcium et le carbonate de l'eau de mer. Si le pH baisse assez, coquilles et squelettes peuvent même commencer à se dissoudre. La NOAA rapporte que des coquilles de ptéropodes, de petits escargots marins, se sont dissoutes en 45 jours dans une eau aux conditions de pH et de carbonate projetées pour 2100."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une baisse qui dépendra des émissions",
+        "text": "Si les émissions suivent leur tendance actuelle, la NOAA estime que les eaux de surface pourraient avoir un pH d'environ 7,8 à la fin du siècle ; la dernière fois que l'océan a connu un pH aussi bas, c'était au Miocène moyen, il y a 14 à 17 millions d'années. Copernicus Marine, s'appuyant sur le sixième rapport du GIEC, indique que l'acidité de l'océan devrait doubler ou tripler d'ici 2100 si les émissions de CO2 ne sont pas réduites. Tout dépend donc du niveau des émissions futures."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA : ressources pédagogiques sur l'acidification des océans (mise à jour le 7 octobre 2026)",
+        "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"
+      },
+      {
+        "label": "Copernicus Marine Service (Union européenne) : portail climat océanique, acidification des océans",
+        "url": "https://marine.copernicus.eu/ocean-climate-portal/ocean-acidification"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "ph-surface-1985-2024",
+        "kind": "comparaison",
+        "headline": "Le pH moyen de surface de l'océan est passé de 8,11 en 1985 à 8,04 en 2024",
+        "source": {
+          "label": "Copernicus Marine Service (Union européenne) : portail climat océanique, acidification des océans",
+          "url": "https://marine.copernicus.eu/ocean-climate-portal/ocean-acidification"
+        },
+        "asOf": "2024-12-31",
+        "note": "Selon Copernicus Marine, cette baisse correspond à environ 18 % d'acidité en plus.",
+        "imageQuery": "seawater sampling bottle",
+        "items": [
+          {
+            "value": 8.11,
+            "unit": "pH",
+            "label": "1985",
+            "scope": "océan mondial, surface",
+            "period": "1985",
+            "decimals": 2
+          },
+          {
+            "value": 8.04,
+            "unit": "pH",
+            "label": "2024",
+            "scope": "océan mondial, surface",
+            "period": "2024",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "acidite-depuis-revolution-industrielle",
+        "kind": "stat",
+        "headline": "Depuis la révolution industrielle, l'acidité de surface de l'océan a augmenté d'environ 30 %",
+        "source": {
+          "label": "NOAA : ressources pédagogiques sur l'acidification des océans (mise à jour le 7 octobre 2026)",
+          "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"
+        },
+        "asOf": "2026-10-07",
+        "imageQuery": "pteropod sea butterfly",
+        "measure": {
+          "value": 30,
+          "unit": "%",
+          "label": "Hausse de l'acidité de surface de l'océan",
+          "scope": "océan mondial",
+          "period": "depuis la révolution industrielle",
+          "denominator": "acidité de surface avant la révolution industrielle"
+        },
+        "context": "Cela correspond à une baisse du pH de 0,1 unité."
+      },
+      {
+        "id": "acidification-mecanisme",
+        "kind": "explication",
+        "headline": "Du CO2 de l'air aux coquilles fragilisées",
+        "source": {
+          "label": "NOAA : ressources pédagogiques sur l'acidification des océans (mise à jour le 7 octobre 2026)",
+          "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"
+        },
+        "asOf": "2026-10-07",
+        "imageQuery": "coral reef skeleton",
+        "steps": [
+          {
+            "label": "Absorption",
+            "text": "L'eau de mer absorbe du CO2 présent dans l'atmosphère.",
+            "nature": "fait"
+          },
+          {
+            "label": "Réaction chimique",
+            "text": "Le pH baisse et les ions carbonate disponibles diminuent.",
+            "nature": "fait"
+          },
+          {
+            "label": "Effets sur le vivant",
+            "text": "Les organismes qui fabriquent coquilles et squelettes ont plus de mal à les former et à les entretenir.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle part des émissions humaines de CO2 l'océan absorbe-t-il ?",
+        "answer": "Environ un quart, selon le service européen Copernicus Marine."
+      },
+      {
+        "question": "Comment le pH moyen de surface de l'océan a-t-il évolué entre 1985 et 2024 ?",
+        "answer": "Il est passé de 8,11 à 8,04, soit environ 18 % d'acidité en plus selon Copernicus Marine."
+      },
+      {
+        "question": "Pourquoi une petite baisse du pH correspond-elle à une forte hausse de l'acidité ?",
+        "answer": "Parce que l'échelle du pH est logarithmique."
+      },
+      {
+        "question": "Pourquoi l'acidification gêne-t-elle les animaux à coquille ?",
+        "answer": "Elle fait baisser la concentration en ions carbonate, ce qui rend plus difficile la formation des coquilles et des squelettes."
+      },
+      {
+        "question": "Quel pH de surface la NOAA envisage-t-elle à la fin du siècle si les émissions suivent leur tendance ?",
+        "answer": "Environ 7,8, un niveau que l'océan n'a pas connu depuis le Miocène moyen, il y a 14 à 17 millions d'années."
+      }
+    ]
+  },
+  {
     "slug": "groupe-de-societes-comment-une-societe-mere-controle-ses-filiales",
     "title": "Groupe de sociétés : comment une société mère contrôle ses filiales",
     "summary": "Beaucoup d'entreprises ne sont pas une seule société mais un groupe : une société mère qui contrôle d'autres sociétés en détenant la majorité de leurs droits de vote. Fin 2015, l'Insee comptait 123 000 groupes implantés en France, qui employaient la moitié des salariés. Le droit fiscal prévoit deux régimes propres aux groupes, avec des seuils de détention de 5 % et de 95 %. Faits tirés de l'Insee, du Bulletin officiel des finances publiques et de Bpifrance Création.",

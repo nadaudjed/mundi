@@ -1,5 +1,583 @@
 [
   {
+    "slug": "groupe-de-societes-comment-une-societe-mere-controle-ses-filiales",
+    "title": "Groupe de sociétés : comment une société mère contrôle ses filiales",
+    "summary": "Beaucoup d'entreprises ne sont pas une seule société mais un groupe : une société mère qui contrôle d'autres sociétés en détenant la majorité de leurs droits de vote. Fin 2015, l'Insee comptait 123 000 groupes implantés en France, qui employaient la moitié des salariés. Le droit fiscal prévoit deux régimes propres aux groupes, avec des seuils de détention de 5 % et de 95 %. Faits tirés de l'Insee, du Bulletin officiel des finances publiques et de Bpifrance Création.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'Insee, un groupe est formé d'une société qui en contrôle d'autres, c'est-à-dire qui détient, directement ou par des sociétés intermédiaires, la majorité absolue de leurs droits de vote.",
+      "Fin 2015, 123 000 groupes étaient implantés en France ; ils employaient 10,5 millions de salariés en équivalent temps plein, la moitié des salariés du privé et du public, mais seuls 220 avaient 5 000 salariés ou plus.",
+      "Le régime fiscal des sociétés mères vise les participations d'au moins 5 % conservées deux ans ; l'intégration fiscale, réservée aux filiales détenues à au moins 95 %, permet de compenser bénéfices et déficits."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Contrôler, c'est détenir la majorité des voix",
+        "text": "L'Insee définit le groupe de sociétés comme une entité économique formée par une société contrôlante et l'ensemble des sociétés qu'elle contrôle. Contrôler une société, c'est avoir le pouvoir de nommer la majorité de ses dirigeants ; le critère retenu est la majorité absolue des droits de vote. Le contrôle peut être direct, quand la société mère détient elle-même cette majorité, ou indirect, quand elle passe par des sociétés intermédiaires qu'elle contrôle déjà. Au sommet se trouve la tête de groupe, une société qui n'est elle-même majoritairement détenue par aucune autre. L'Insee distingue un contour restreint, le « noyau dur » des sociétés détenues à plus de 50 %, et un contour élargi, qui inclut toutes les participations quel que soit leur taux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des groupes de toutes tailles",
+        "text": "Selon une étude de l'Insee parue le 12 décembre 2017, 123 000 groupes étaient implantés en France fin 2015. Ils employaient 10,5 millions de salariés en équivalent temps plein, soit la moitié de l'ensemble des salariés des secteurs privé et public. Le groupe n'est pas réservé aux grandes entreprises : la moitié de ces groupes étaient, sur le sol français, de petites structures de moins de dix salariés, et seuls 220 comptaient 5 000 salariés ou plus. L'Insee précise que ses données ne couvrent que la partie française des groupes, dont beaucoup s'étendent au-delà des frontières."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux régimes fiscaux propres aux groupes",
+        "text": "Le droit fiscal tient compte de ces liens. Le régime des sociétés mères, prévu par l'article 145 du code général des impôts, s'applique aux participations qui représentent au moins 5 % du capital de la société détenue, conservées pendant deux ans, selon le Bulletin officiel des finances publiques. Les dividendes reçus de la filiale sont alors exonérés, sauf une quote-part de 5 % réintégrée au résultat, précise Bpifrance Création. Le second régime, l'intégration fiscale, va plus loin : si la mère détient au moins 95 % du capital de chaque filiale, de façon continue sur l'exercice, le groupe peut être traité comme une seule entité pour l'impôt sur les sociétés. La mère devient seule redevable de l'impôt, et les déficits d'une société peuvent réduire l'impôt dû sur les bénéfices des autres."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'un groupe change, et ce qu'il ne change pas",
+        "text": "Organiser une activité en groupe permet de séparer des métiers, des pays ou des risques dans des sociétés distinctes tout en gardant la décision au sommet, par le jeu des droits de vote. Les seuils fiscaux montrent aussi que le contrôle n'est pas tout ou rien : une participation de 5 % suffit pour le régime des sociétés mères, alors que l'intégration fiscale exige 95 %. L'intégration est encadrée : les sociétés doivent être soumises à l'impôt sur les sociétés en France et clore leurs exercices de 12 mois aux mêmes dates, et l'option vaut pour 5 exercices, renouvelables tacitement. Les déficits accumulés par une filiale avant son entrée dans le groupe ne peuvent réduire que son propre bénéfice."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee — Définition : groupe de sociétés",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1041"
+      },
+      {
+        "label": "Insee Première n° 1679 — 123 000 groupes implantés en France en 2015, dont seuls 220 ont 5 000 salariés ou plus (12 décembre 2017)",
+        "url": "https://www.insee.fr/fr/statistiques/3285206"
+      },
+      {
+        "label": "Bulletin officiel des finances publiques — BOI-IS-BASE-10-10-10-20 : participations éligibles au régime des sociétés mères",
+        "url": "https://bofip.impots.gouv.fr/bofip/8534-PGP.html"
+      },
+      {
+        "label": "Bpifrance Création — L'intégration fiscale",
+        "url": "https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/fiscalite-transmissionreprise/integration-fiscale"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un groupe de sociétés selon l'Insee ?",
+        "answer": "Une société qui en contrôle d'autres, en détenant directement ou indirectement la majorité absolue de leurs droits de vote, et l'ensemble de ces sociétés."
+      },
+      {
+        "question": "Qu'appelle-t-on la tête de groupe ?",
+        "answer": "La société mère au sommet du groupe, qui n'est elle-même majoritairement détenue par aucune autre société."
+      },
+      {
+        "question": "Combien de groupes étaient implantés en France fin 2015 ?",
+        "answer": "123 000, selon l'Insee ; ils employaient la moitié des salariés, mais seuls 220 avaient 5 000 salariés ou plus."
+      },
+      {
+        "question": "Quelle participation ouvre droit au régime fiscal des sociétés mères ?",
+        "answer": "Au moins 5 % du capital de la société détenue, conservés pendant deux ans."
+      },
+      {
+        "question": "Quel seuil de détention exige l'intégration fiscale ?",
+        "answer": "Au moins 95 % du capital de chaque filiale ; le groupe est alors imposé comme une seule entité, la mère payant l'impôt sur les sociétés pour tous."
+      }
+    ]
+  },
+  {
+    "slug": "seuil-de-pauvrete-pourquoi-on-est-pauvre-en-dessous-de-60-du-niveau-de-vie",
+    "title": "Seuil de pauvreté : pourquoi on est « pauvre » en dessous de 60 % du niveau de vie médian",
+    "summary": "En France comme dans l'Union européenne, la pauvreté monétaire se mesure de façon relative : une personne est comptée comme pauvre si son niveau de vie est inférieur à 60 % du niveau de vie médian de son pays. En 2024, ce seuil valait 1 337 euros par mois pour une personne seule, et 15,4 % de la population vivait en dessous, selon l'Insee. Chiffres de l'Insee parus le 9 juillet 2026, pour la France hors outre-mer ; définitions de l'Insee et d'Eurostat.",
+    "topic": "economie",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le niveau de vie est le revenu disponible du ménage divisé par son nombre d'unités de consommation : 1 pour le premier adulte, 0,5 pour chaque autre personne de 14 ans ou plus, 0,3 pour chaque enfant de moins de 14 ans.",
+      "Le seuil de pauvreté est le plus souvent fixé à 60 % du niveau de vie médian : en 2024, 1 337 euros par mois pour une personne seule et 2 807 euros pour un couple avec deux enfants de moins de 14 ans.",
+      "C'est une mesure relative : selon Eurostat, elle repère un revenu bas par rapport aux autres habitants du pays, ce qui ne signifie pas forcément un niveau de vie bas."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un seuil calculé à partir du revenu « du milieu »",
+        "text": "L'Insee considère qu'un ménage, et chacun de ses membres, est pauvre lorsque son niveau de vie est inférieur au seuil de pauvreté. En France et en Europe, ce seuil correspond le plus souvent à 60 % du niveau de vie médian, celui qui partage la population en deux moitiés égales : la moitié gagne moins, l'autre moitié gagne plus. Eurostat retient la même règle pour son « taux de risque de pauvreté » : la part des personnes dont le revenu disponible équivalent, après transferts sociaux, est inférieur à 60 % du revenu médian national. Les États-Unis ou le Canada retiennent au contraire une approche absolue, rappelle l'Insee."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le niveau de vie tient compte de la taille du foyer",
+        "text": "On ne compare pas directement les revenus des ménages. Le niveau de vie est égal au revenu disponible du ménage divisé par le nombre d'unités de consommation, calculé selon l'échelle dite de l'OCDE modifiée : 1 unité pour le premier adulte, 0,5 pour chaque autre personne de 14 ans ou plus et 0,3 pour chaque enfant de moins de 14 ans. L'idée est qu'un foyer de quatre personnes n'a pas besoin de quatre fois le revenu d'une personne seule, puisqu'il partage le logement et une partie des dépenses. C'est pourquoi le seuil varie avec la composition familiale : en 2024, il correspond à 1 337 euros par mois pour une personne seule, 2 005 euros pour un couple sans enfant et 2 807 euros pour un couple avec deux enfants de moins de 14 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que donnent les chiffres de 2024",
+        "text": "Selon les séries de l'Insee parues le 9 juillet 2026, le seuil de pauvreté à 60 % s'établissait en 2024 à 1 337 euros par mois, contre 1 288 euros courants en 2023. Le taux de pauvreté était de 15,4 % en 2024, comme en 2023. L'Insee publie aussi des taux avec des seuils plus bas ou plus hauts, comme le recommande le Conseil national de l'information statistique : avec un seuil à 50 % du niveau de vie médian, fixé à 1 114 euros par mois, le taux de pauvreté était de 8,8 % en 2024 ; avec un seuil à 40 %, il était de 4,5 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une mesure d'inégalité plus que de privation",
+        "text": "Parce que le seuil dépend du niveau de vie médian, il monte quand la population s'enrichit et peut baisser quand elle s'appauvrit. Le taux de pauvreté mesure donc surtout l'écart entre les revenus les plus bas et ceux du milieu de la distribution. Eurostat le souligne : ce taux ne mesure ni la richesse ni la pauvreté en tant que telles, mais un revenu bas comparé à celui des autres résidents du pays, ce qui ne signifie pas forcément un faible niveau de vie. Il ne tient pas compte non plus du patrimoine. Les comparaisons entre pays doivent ainsi être lues avec prudence : un même pourcentage peut recouvrir des niveaux de revenu très différents d'un pays à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee — Définition : pauvreté monétaire",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1653"
+      },
+      {
+        "label": "Insee — Seuils de pauvreté mensuels, 1975 à 2024 (paru le 9 juillet 2026)",
+        "url": "https://insee.fr/fr/statistiques/2499760"
+      },
+      {
+        "label": "Insee — Taux de pauvreté selon le seuil de pauvreté, 1975 à 2024 (paru le 9 juillet 2026)",
+        "url": "https://www.insee.fr/fr/statistiques/2408282"
+      },
+      {
+        "label": "Insee — Revenu disponible mensuel au seuil de pauvreté selon la composition familiale, 2024",
+        "url": "https://www.insee.fr/fr/statistiques/3564668"
+      },
+      {
+        "label": "Insee — L'essentiel sur… la pauvreté",
+        "url": "https://www.insee.fr/fr/statistiques/5759045"
+      },
+      {
+        "label": "Eurostat — Glossaire : taux de risque de pauvreté",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:At-risk-of-poverty_rate"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "seuil-pauvrete-2024",
+        "kind": "stat",
+        "headline": "En 2024, le seuil de pauvreté valait 1 337 euros par mois pour une personne seule",
+        "source": {
+          "label": "Insee",
+          "url": "https://insee.fr/fr/statistiques/2499760"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "euro banknotes wallet",
+        "measure": {
+          "value": 1337,
+          "unit": "euros par mois",
+          "label": "Seuil de pauvreté à 60 % du niveau de vie médian",
+          "scope": "France hors outre-mer",
+          "period": "2024"
+        },
+        "context": "Il était de 1 288 euros courants en 2023."
+      },
+      {
+        "id": "taux-pauvrete-selon-seuil-2024",
+        "kind": "comparaison",
+        "headline": "Plus le seuil est bas, moins il y a de personnes comptées comme pauvres",
+        "source": {
+          "label": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/2408282"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "food bank shelves",
+        "items": [
+          {
+            "value": 15.4,
+            "unit": "%",
+            "label": "Seuil à 60 %",
+            "scope": "France hors outre-mer",
+            "period": "2024",
+            "denominator": "population",
+            "decimals": 1
+          },
+          {
+            "value": 8.8,
+            "unit": "%",
+            "label": "Seuil à 50 %",
+            "scope": "France hors outre-mer",
+            "period": "2024",
+            "denominator": "population",
+            "decimals": 1
+          },
+          {
+            "value": 4.5,
+            "unit": "%",
+            "label": "Seuil à 40 %",
+            "scope": "France hors outre-mer",
+            "period": "2024",
+            "denominator": "population",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "seuil-pauvrete-composition-familiale",
+        "kind": "comparaison",
+        "headline": "Le seuil de pauvreté dépend de la taille du foyer",
+        "source": {
+          "label": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/3564668"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "family dinner table",
+        "items": [
+          {
+            "value": 1337,
+            "unit": "euros par mois",
+            "label": "Personne seule",
+            "scope": "France hors outre-mer",
+            "period": "2024"
+          },
+          {
+            "value": 2005,
+            "unit": "euros par mois",
+            "label": "Couple sans enfant",
+            "scope": "France hors outre-mer",
+            "period": "2024"
+          },
+          {
+            "value": 2807,
+            "unit": "euros par mois",
+            "label": "Couple, deux enfants de moins de 14 ans",
+            "scope": "France hors outre-mer",
+            "period": "2024"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À partir de quel niveau de revenu est-on compté comme pauvre en France et en Europe ?",
+        "answer": "Le plus souvent, quand son niveau de vie est inférieur à 60 % du niveau de vie médian du pays."
+      },
+      {
+        "question": "Comment calcule-t-on le niveau de vie d'un ménage ?",
+        "answer": "On divise le revenu disponible du ménage par son nombre d'unités de consommation : 1 pour le premier adulte, 0,5 pour chaque autre personne de 14 ans ou plus, 0,3 pour chaque enfant de moins de 14 ans."
+      },
+      {
+        "question": "Combien valait le seuil de pauvreté pour une personne seule en France en 2024 ?",
+        "answer": "1 337 euros par mois, selon l'Insee, soit 60 % du niveau de vie médian."
+      },
+      {
+        "question": "Quel était le taux de pauvreté en France en 2024 ?",
+        "answer": "15,4 % de la population, comme en 2023, avec le seuil à 60 % du niveau de vie médian (France hors outre-mer, Insee)."
+      },
+      {
+        "question": "Pourquoi parle-t-on d'une mesure relative de la pauvreté ?",
+        "answer": "Parce que le seuil dépend du niveau de vie médian du pays : il repère un revenu bas par rapport aux autres habitants, pas forcément un faible niveau de vie."
+      }
+    ]
+  },
+  {
+    "slug": "prix-de-production-l-indice-qui-suit-les-prix-de-vente-des-usines",
+    "title": "Prix de production : l'indice qui suit les prix de vente des usines",
+    "summary": "Avant d'arriver dans les rayons, une hausse de prix passe souvent par les usines. Les indices de prix de production de l'industrie (IPPI en France, PPI dans le vocabulaire d'Eurostat) suivent chaque mois les prix auxquels les entreprises industrielles vendent leurs produits, hors TVA. L'Insee les calcule à partir de relevés sur environ 24 000 produits auprès d'environ 4 200 entreprises. Eurostat y voit un indicateur avancé des tensions inflationnistes. Depuis début 2024, la référence française est l'année 2021.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indice de prix de production suit les prix de vente des biens industriels du point de vue du vendeur, hors TVA ; en France, l'Insee le calcule à partir de relevés mensuels sur environ 24 000 produits auprès d'environ 4 200 entreprises.",
+      "Il distingue le marché français, les marchés extérieurs (prix en euros, qui intègrent donc les effets de change) et l'ensemble des marchés ; l'Insee publie aussi des indices de prix d'importation de produits industriels.",
+      "Eurostat le présente comme un indicateur avancé de l'inflation, car il enregistre les variations de prix avant qu'elles n'atteignent les consommateurs ; certains de ces indices servent aussi à indexer des contrats."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure l'indice",
+        "text": "Les indices de prix de production de l'industrie suivent l'évolution des prix auxquels les entreprises vendent leurs produits industriels. Selon Eurostat, l'indice de prix de production, aussi appelé indice de prix de sortie, mesure chaque mois la variation du prix de transaction des produits du point de vue du vendeur ; le prix est relevé au moment de la commande, et l'indice est une moyenne pondérée des produits concernés. Le prix retenu exclut la TVA et les taxes de même nature liées au chiffre d'affaires. En France, l'Insee le calcule à partir de relevés mensuels portant sur environ 24 000 produits, auprès d'un échantillon d'environ 4 200 entreprises, dans le cadre de l'enquête « Observation des prix de l'industrie et des services aux entreprises »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Marché français, marchés extérieurs et importations",
+        "text": "L'Insee publie plusieurs indicateurs. L'indice du marché français suit les prix des biens vendus en France, hors TVA. Celui des marchés extérieurs suit les prix des biens produits en France et vendus à l'étranger, exprimés en euros et franco à bord : il intègre donc les effets de change. La combinaison des deux donne l'indice de l'ensemble des marchés. S'y ajoutent des indices de prix d'importation de produits industriels. Eurostat définit aussi les marchés selon la résidence de l'acheteur, et sépare les marchés non domestiques entre zone euro et hors zone euro. Selon l'Insee, l'indice du marché français est diffusé depuis 1980, celui des marchés extérieurs depuis 2001 et celui des importations, en général, depuis octobre 2005."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une référence qui change tous les cinq ans",
+        "text": "À la demande d'Eurostat, l'Insee change tous les cinq ans l'année de référence de ses indices de prix de production. Depuis la diffusion des indices de janvier 2024, le 29 février 2024, l'indice de l'industrie est publié en référence 2021, et non plus 2015. L'Insee a écarté 2020 parce que l'activité de l'industrie et des services avait été très perturbée par la crise sanitaire. Pour les indices utilisés dans l'indexation de contrats, l'institut fournit un tableau qui donne l'indice équivalent dans la nouvelle référence et le coefficient de raccord à appliquer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un signal en amont des prix à la consommation",
+        "text": "Eurostat présente cet indice comme un indicateur conjoncturel et un indicateur avancé des pressions inflationnistes, parce qu'il enregistre les variations de prix avant qu'elles n'arrivent aux consommateurs. Il ne mesure pourtant pas la même chose que l'indice des prix à la consommation : il porte sur des biens vendus par les producteurs industriels, souvent à d'autres entreprises, et une hausse en amont ne se répercute pas forcément, ni entièrement, sur les prix payés en magasin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee : définition de l'indice de prix à la production",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1462"
+      },
+      {
+        "label": "Insee : présentation de l'indice des prix de production et d'importation de l'industrie",
+        "url": "https://www.insee.fr/fr/metadonnees/source/indicateur/p1639/presentation"
+      },
+      {
+        "label": "Insee : changement d'année de référence des indices de prix à la production",
+        "url": "https://www.insee.fr/fr/information/7765242"
+      },
+      {
+        "label": "Eurostat : glossaire, indice des prix à la production",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Producer_price_index_(PPI)"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'indice de prix de production de l'industrie ?",
+        "answer": "L'évolution des prix auxquels les entreprises industrielles vendent leurs produits, du point de vue du vendeur, hors TVA."
+      },
+      {
+        "question": "Combien de produits l'Insee relève-t-il chaque mois pour cet indice ?",
+        "answer": "Environ 24 000 produits, auprès d'environ 4 200 entreprises."
+      },
+      {
+        "question": "Pourquoi l'indice des marchés extérieurs intègre-t-il les effets de change ?",
+        "answer": "Parce qu'il suit les prix des biens vendus à l'étranger exprimés en euros."
+      },
+      {
+        "question": "Pourquoi Eurostat voit-il cet indice comme un indicateur avancé de l'inflation ?",
+        "answer": "Parce qu'il enregistre les variations de prix avant qu'elles n'atteignent les consommateurs."
+      },
+      {
+        "question": "Quelle est l'année de référence de l'indice français depuis début 2024 ?",
+        "answer": "L'année 2021, l'année 2020 ayant été très perturbée par la crise sanitaire."
+      }
+    ]
+  },
+  {
+    "slug": "facteur-de-charge-pourquoi-1-gw-solaire-ne-produit-pas-autant-qu-1-gw-nucleaire",
+    "title": "Facteur de charge : pourquoi 1 GW solaire ne produit pas autant qu'1 GW nucléaire",
+    "summary": "La puissance installée d'une centrale ne dit pas combien d'électricité elle produit. Le facteur de charge compare la production réelle à ce que la centrale aurait produit en tournant toute l'année à pleine puissance. Aux États-Unis, selon l'Agence d'information sur l'énergie (EIA), il a atteint 91,1 % pour le nucléaire en 2025, contre 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque des grandes centrales. En France, RTE relève 21,4 % pour l'éolien terrestre et 13,6 % pour le solaire en 2025.",
+    "topic": "energie",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le facteur de charge rapporte l'électricité réellement produite par une installation à la production qu'elle aurait fournie en fonctionnant en permanence à sa puissance disponible.",
+      "Aux États-Unis en 2025, l'EIA mesure 91,1 % pour le nucléaire, 34,4 % pour l'hydroélectricité, 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque des centrales de taille industrielle.",
+      "En France, RTE relève en 2025 un facteur de charge de 21,4 % pour l'éolien terrestre, jugé exceptionnellement faible, de 38,8 % pour les premiers parcs éoliens en mer et de 13,6 % pour le solaire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Puissance installée et production réelle",
+        "text": "Une centrale se décrit d'abord par sa puissance, en gigawatts (GW), mais l'électricité qu'elle livre se compte en énergie, en térawattheures (TWh). Le facteur de charge fait le lien entre les deux : l'EIA le définit comme le rapport entre la production nette d'électricité et la capacité disponible sur la période. Un facteur de 100 % signifierait une installation qui tourne en permanence à pleine puissance. Dans ses tableaux, l'EIA calcule les valeurs annuelles comme des moyennes pondérées dans le temps des valeurs mensuelles, à partir des déclarations des exploitants de centrales."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les chiffres américains",
+        "text": "Pour les grandes centrales américaines, l'EIA mesure en 2025 un facteur de charge de 91,1 % pour le nucléaire, 34,4 % pour l'hydroélectricité classique, 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque. Ces valeurs varient peu d'une année à l'autre : depuis 2015, le nucléaire est resté entre 90,8 % et 93,4 %, l'éolien entre 32,2 % et 35,9 %, et le solaire photovoltaïque entre 23,2 % et 25,6 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas français en 2025",
+        "text": "RTE, le gestionnaire du réseau de transport d'électricité, indique qu'en 2025 le facteur de charge de l'éolien terrestre a été de 21,4 %, un niveau exceptionnellement faible et en baisse par rapport à 2024. Celui des parcs éoliens en mer mis en service avant 2025, à Saint-Nazaire, Fécamp et Saint-Brieuc, a atteint 38,8 %. Le solaire est passé de 12,8 % en 2024 à 13,6 % en 2025, sous sa moyenne de la décennie, de 14,4 %. Fin 2025, la France comptait 30,4 GW de solaire et 23,9 GW d'éolien terrestre, pour 63,0 GW de nucléaire, et le parc nucléaire a produit 373,0 TWh."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comparer des parcs sans se tromper",
+        "text": "Le facteur de charge explique pourquoi deux parcs de même puissance ne produisent pas autant. Un réacteur nucléaire peut fonctionner presque en continu, hors arrêts pour maintenance ou rechargement ; une éolienne dépend du vent, un panneau solaire de l'ensoleillement et de l'alternance du jour et de la nuit. Le facteur de charge n'est pas pour autant une note de qualité : il dépend aussi de la météo de l'année, comme le montre le recul de l'éolien terrestre français en 2025, et du champ retenu par chaque organisme, les chiffres de l'EIA portant sur les centrales de taille industrielle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA : facteurs de charge des centrales américaines hors combustibles fossiles, tableau 4.08.B",
+        "url": "https://eia.gov/electricity/annual/html/epa_04_08_b.html"
+      },
+      {
+        "label": "RTE : Bilan électrique 2025, rapport complet",
+        "url": "https://assets.rte-france.com/analyse-et-donnees/2026-03/BE2025 - Rapport Complet.pdf"
+      },
+      {
+        "label": "RTE : Bilan électrique 2025, principaux résultats",
+        "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "facteur-charge-etats-unis-2025",
+        "kind": "comparaison",
+        "headline": "États-Unis, 2025 : le nucléaire tourne à 91,1 % de sa capacité, le solaire à 24,0 %",
+        "source": {
+          "label": "EIA : facteurs de charge des centrales américaines hors combustibles fossiles, tableau 4.08.B",
+          "url": "https://eia.gov/electricity/annual/html/epa_04_08_b.html"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "nuclear power plant cooling tower",
+        "items": [
+          {
+            "value": 91.1,
+            "unit": "%",
+            "label": "Nucléaire",
+            "scope": "États-Unis, centrales de taille industrielle",
+            "period": "2025",
+            "denominator": "capacité disponible",
+            "decimals": 1
+          },
+          {
+            "value": 34.4,
+            "unit": "%",
+            "label": "Hydroélectricité",
+            "scope": "États-Unis, centrales de taille industrielle",
+            "period": "2025",
+            "denominator": "capacité disponible",
+            "decimals": 1
+          },
+          {
+            "value": 33.8,
+            "unit": "%",
+            "label": "Éolien",
+            "scope": "États-Unis, centrales de taille industrielle",
+            "period": "2025",
+            "denominator": "capacité disponible",
+            "decimals": 1
+          },
+          {
+            "value": 24,
+            "unit": "%",
+            "label": "Solaire photovoltaïque",
+            "scope": "États-Unis, centrales de taille industrielle",
+            "period": "2025",
+            "denominator": "capacité disponible",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "facteur-charge-france-2025",
+        "kind": "comparaison",
+        "headline": "France, 2025 : 38,8 % pour l'éolien en mer, 21,4 % pour l'éolien terrestre, 13,6 % pour le solaire",
+        "source": {
+          "label": "RTE : Bilan électrique 2025, rapport complet",
+          "url": "https://assets.rte-france.com/analyse-et-donnees/2026-03/BE2025 - Rapport Complet.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Le facteur de charge solaire de 2025 reste sous la moyenne de la décennie, 14,4 %.",
+        "imageQuery": "offshore wind turbines sea",
+        "items": [
+          {
+            "value": 38.8,
+            "unit": "%",
+            "label": "Éolien en mer",
+            "scope": "France, parcs mis en service avant 2025",
+            "period": "2025",
+            "denominator": "production maximale possible à pleine puissance",
+            "decimals": 1
+          },
+          {
+            "value": 21.4,
+            "unit": "%",
+            "label": "Éolien terrestre",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "production maximale possible à pleine puissance",
+            "decimals": 1
+          },
+          {
+            "value": 13.6,
+            "unit": "%",
+            "label": "Solaire",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "production maximale possible à pleine puissance",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le facteur de charge d'une centrale ?",
+        "answer": "Le rapport entre l'électricité qu'elle produit réellement et celle qu'elle aurait produite en tournant en permanence à sa puissance disponible."
+      },
+      {
+        "question": "Quel facteur de charge l'EIA mesure-t-elle pour le nucléaire américain en 2025 ?",
+        "answer": "91,1 %, contre 33,8 % pour l'éolien et 24,0 % pour le solaire photovoltaïque."
+      },
+      {
+        "question": "Quel a été le facteur de charge de l'éolien terrestre en France en 2025 selon RTE ?",
+        "answer": "21,4 %, un niveau exceptionnellement faible et en baisse par rapport à 2024."
+      },
+      {
+        "question": "Pourquoi une éolienne a-t-elle un facteur de charge plus bas qu'un réacteur nucléaire ?",
+        "answer": "Parce qu'elle dépend du vent, alors qu'un réacteur peut fonctionner presque en continu hors arrêts de maintenance ou de rechargement."
+      }
+    ]
+  },
+  {
+    "slug": "mots-de-passe-haches-pourquoi-un-site-ne-devrait-jamais-stocker-le-votre-en",
+    "title": "Mots de passe hachés : pourquoi un site ne devrait jamais stocker le vôtre en clair",
+    "summary": "Un site sérieux ne garde pas votre mot de passe : il en conserve une empreinte, calculée par une fonction à sens unique. À la connexion, il recalcule l'empreinte du mot de passe saisi et compare. La Commission nationale de l'informatique et des libertés (CNIL) exige depuis 2022 un stockage jamais en clair, avec une fonction non réversible intégrant un sel ou une clé. L'Institut national des normes et de la technologie américain (NIST) demande aussi un sel d'au moins 32 bits et un coût de calcul aussi élevé que possible.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Hacher un mot de passe, c'est le transformer par une fonction cryptographique à sens unique : le site compare des empreintes, sans avoir besoin de conserver le mot de passe lui-même.",
+      "La CNIL, dans sa recommandation du 21 juillet 2022, interdit le stockage en clair et demande une fonction non réversible et sûre intégrant un sel ou une clé ; elle cite scrypt et Argon2.",
+      "Le NIST exige des mots de passe salés et hachés, avec un sel d'au moins 32 bits et un facteur de coût aussi élevé que possible, et recommande une clé secrète supplémentaire stockée à part."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une empreinte plutôt qu'un secret",
+        "text": "Pour vérifier un mot de passe, un service en ligne n'a pas besoin de le connaître. Il peut conserver seulement le résultat d'une fonction cryptographique non réversible, appelée fonction de hachage : à chaque connexion, il recalcule ce résultat à partir du mot de passe saisi et le compare à celui qu'il a gardé. La CNIL, dans sa délibération n° 2022-100 du 21 juillet 2022, pose une règle simple : les mots de passe ne doivent jamais être stockés en clair. Lorsque l'authentification a lieu sur un serveur distant, ils doivent être transformés par une fonction cryptographique non réversible et sûre, qui intègre un sel ou une clé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le sel, le coût et la clé secrète",
+        "text": "Le NIST, l'organisme fédéral américain de normalisation, détaille ces protections dans ses lignes directrices sur l'authentification. Les mots de passe doivent être salés et hachés pour résister aux attaques hors ligne, c'est-à-dire menées sur une copie volée de la base. Le sel, une valeur aléatoire propre à chaque mot de passe, doit faire au moins 32 bits ; il est conservé avec l'empreinte. La fonction de hachage prend aussi un facteur de coût, à fixer aussi haut que possible sans pénaliser le service et à relever au fil du temps, quand les ordinateurs gagnent en puissance. Le NIST recommande enfin une étape supplémentaire avec une clé secrète connue du seul service et stockée à part, idéalement dans un composant matériel protégé. La CNIL cite, comme fonctions adaptées, scrypt et Argon2, mentionnées par l'Agence nationale de la sécurité des systèmes d'information (ANSSI)."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et du côté de l'utilisateur",
+        "text": "Les deux organismes encadrent aussi la solidité des mots de passe. La CNIL raisonne en entropie : pour un mot de passe utilisé seul, elle fixe un minimum de 80 bits, ce qui correspond par exemple à 12 caractères mêlant majuscules, minuscules, chiffres et caractères spéciaux, ou à une phrase de passe d'au moins 7 mots. Le NIST demande au moins 15 caractères pour un mot de passe utilisé comme seul facteur, et au moins 8 lorsqu'il fait partie d'une authentification à plusieurs facteurs. Il interdit d'imposer d'autres règles de composition, comme le mélange obligatoire de types de caractères, et d'exiger des changements périodiques, sauf en cas de compromission."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela compte en cas de fuite",
+        "text": "Le hachage ne protège pas contre le vol de la base, mais contre son exploitation. Si un pirate copie des mots de passe en clair, il peut s'en servir aussitôt, y compris sur d'autres sites lorsque l'utilisateur les a réutilisés. Avec des empreintes salées et une fonction coûteuse, il doit tester des candidats un par un, compte par compte, ce qui ralentit fortement l'attaque. Un mot de passe faible reste toutefois vulnérable : le hachage complète la longueur du mot de passe, il ne la remplace pas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNIL : mots de passe, recommandations pour maîtriser sa sécurité",
+        "url": "https://cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite"
+      },
+      {
+        "label": "NIST : lignes directrices SP 800-63B, authentificateurs",
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi un site n'a-t-il pas besoin de conserver votre mot de passe ?",
+        "answer": "Il garde une empreinte calculée par une fonction à sens unique et la compare à celle du mot de passe saisi."
+      },
+      {
+        "question": "Que dit la CNIL sur le stockage des mots de passe depuis 2022 ?",
+        "answer": "Ils ne doivent jamais être stockés en clair, mais transformés par une fonction non réversible et sûre intégrant un sel ou une clé."
+      },
+      {
+        "question": "Quelle taille minimale le NIST impose-t-il pour le sel d'un mot de passe ?",
+        "answer": "Au moins 32 bits, conservé avec l'empreinte."
+      },
+      {
+        "question": "À quoi sert le facteur de coût d'une fonction de hachage de mots de passe ?",
+        "answer": "À rendre chaque calcul plus long, pour ralentir les attaques ; il doit être relevé au fil du temps."
+      },
+      {
+        "question": "Quelle entropie minimale la CNIL fixe-t-elle pour un mot de passe utilisé seul ?",
+        "answer": "80 bits, par exemple 12 caractères mêlant quatre types ou une phrase de passe d'au moins 7 mots."
+      }
+    ]
+  },
+  {
     "slug": "defense-l-ue-repartit-les-12-7-derniers-milliards-de-ses-prets-safe-entre-dix",
     "title": "Défense : l'UE répartit les 12,7 derniers milliards de ses prêts SAFE entre dix pays",
     "summary": "Le 17 décembre 2026, la Commission européenne a adopté la répartition provisoire du second appel de SAFE, son instrument de prêts pour la défense : près de 12,7 milliards d'euros pour dix États membres, la Slovaquie en tête avec 3 milliards. Près de 3,2 milliards doivent servir à la coopération de défense avec l'Ukraine. Les pays ont jusqu'au 15 février 2027 pour présenter leurs plans. Faits tirés du communiqué de la Commission et de l'agence de presse Agence Europe.",

@@ -33,12 +33,21 @@ const DOSSIERS = GENRES[4];
 const ALL = GENRES[0];
 const genreOf = (param: string | null) => GENRES.find((g) => g.param === param) ?? GENRES[0];
 
-/** Périodes de publication (#146) : par défaut, tout le catalogue. */
+/**
+ * Périodes de publication (#146). Sans période choisie, les actualités s'ouvrent sur les
+ * 30 derniers jours (édition courte) ; récits, concepts et dossiers restent tous visibles,
+ * et une recherche porte toujours sur tout le catalogue. « Toute période » lève la fenêtre.
+ */
+const NEWS_WINDOW_DAYS = 30;
 const PERIODS = [
   { param: "7j", name: "7 derniers jours", days: 7 },
   { param: "30j", name: "30 derniers jours", days: 30 },
   { param: "12m", name: "12 derniers mois", days: 365 },
+  { param: "tout", name: "Toute période", days: null },
 ] as const;
+const ALL_TIME = PERIODS[3];
+/** Résultats affichés par lot. */
+const RESULTS_BATCH = 24;
 type Period = (typeof PERIODS)[number] | null;
 const periodOf = (param: string | null): Period => PERIODS.find((p) => p.param === param) ?? null;
 const countryOf = (param: string | null) => {
@@ -69,10 +78,25 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
   const [period, setPeriod] = useState<Period>(() => periodOf(params.get("periode")));
   const [recent, setRecent] = useState(params.get("tri") === "recent");
   // Pays et période s'appliquent avant tout le reste : compteurs, formats et rubriques en tiennent compte.
-  const publications = useMemo(() => {
-    const since = period ? parisDayAgo(period.days) : null;
-    return allPublications.filter((p) => (!country || countryIndex[p.slug]?.includes(country)) && (!since || p.publishedAt.slice(0, 10) >= since));
-  }, [allPublications, country, countryIndex, period]);
+  const searchingNow = query.trim().length > 0;
+  /** Fenêtre par défaut des actualités : seulement sans période choisie et hors recherche. */
+  const newsWindow = period === null && !searchingNow;
+  const { publications, olderNews } = useMemo(() => {
+    const since = period?.days ? parisDayAgo(period.days) : null;
+    const newsSince = newsWindow ? parisDayAgo(NEWS_WINDOW_DAYS) : null;
+    let older = 0;
+    const list = allPublications.filter((p) => {
+      if (country && !countryIndex[p.slug]?.includes(country)) return false;
+      const day = p.publishedAt.slice(0, 10);
+      if (since && day < since) return false;
+      if (newsSince && day < newsSince && publicationKind(p) === "actualite") {
+        older++;
+        return false;
+      }
+      return true;
+    });
+    return { publications: list, olderNews: older };
+  }, [allPublications, country, countryIndex, period, newsWindow]);
   const dossiers = useMemo(
     () => (country ? allDossiers.filter((d) => dossierCountries[d.id]?.includes(country)) : allDossiers),
     [allDossiers, country, dossierCountries],
@@ -166,8 +190,13 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
   /** Un format n'apparaît que s'il contient au moins un contenu. */
   const genres = GENRES.filter((g) => g === ALL || g === genre || (g === DOSSIERS ? dossiers.length > 0 : publications.some((p) => publicationKind(p) === g.kind)));
   const filtered = searching || genre !== ALL || topic !== null || country !== null || period !== null;
+  /** Lots de résultats : le premier dans la page, la suite à la demande ; repart au premier lot à chaque filtre. */
+  const filterKey = `${query}|${genre.param}|${topic ?? ""}|${country ?? ""}|${period?.param ?? ""}|${recent}`;
+  const [batch, setBatch] = useState({ key: filterKey, count: RESULTS_BATCH });
+  const visibleCount = batch.key === filterKey ? batch.count : RESULTS_BATCH;
   const selectedTopic = topic ? getTopic(topic) : null;
-  const [lead, ...others] = results;
+  const [lead, ...others] = results.slice(0, visibleCount);
+  const moreResults = results.length - Math.min(results.length, visibleCount);
   useEffect(() => {
     if (consumeSearchFocus()) focusSearchField();
   }, []);
@@ -262,7 +291,7 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
         <label className="flex flex-col gap-1">
           <span className="text-xs font-semibold text-muted">Publication</span>
           <select value={period?.param ?? ""} onChange={(e) => setPeriod(periodOf(e.target.value))} className="h-10 rounded-sm border border-rule bg-page px-2 text-ink" data-testid="explore-period">
-            <option value="">Toute période</option>
+            <option value="">Actualités récentes (30 jours)</option>
             {PERIODS.map((p) => <option key={p.param} value={p.param}>{p.name}</option>)}
           </select>
         </label>
@@ -307,7 +336,7 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
         </section>
       )}
 
-      <section ref={resultsRef} aria-labelledby="publications" className="mt-8 scroll-mt-24">
+      <section ref={resultsRef} aria-labelledby="publications" className="mt-8 scroll-mt-24" data-results={results.length} data-older-news={newsWindow ? olderNews : 0}>
         <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-rule pb-2">
           <h2 id="publications" className="font-display text-intertitre font-semibold text-ink">
             {searching ? (genre === ALL ? "Résultats de votre recherche" : `${genre.name} correspondant à votre recherche`) : selectedTopic ? `${genre === ALL ? "Publications" : genre.name} · ${selectedTopic.name}` : genre.heading}
@@ -323,6 +352,14 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
             )}
           </span>
         </div>
+        {newsWindow && olderNews > 0 && genre !== DOSSIERS && (
+          <p className="mt-3 text-sm leading-relaxed text-muted" data-testid="explore-news-window">
+            Actualités des {NEWS_WINDOW_DAYS} derniers jours : {olderNews} plus ancienne{olderNews > 1 ? "s" : ""} dans l&apos;archive.{" "}
+            <button type="button" onClick={() => setPeriod(ALL_TIME)} className="font-semibold text-accent underline-offset-4 hover:underline" data-testid="explore-all-time">
+              Toute période
+            </button>
+          </p>
+        )}
         {genre === DOSSIERS && dossierResults.length > 0 ? (
           <div className="mt-6 grid gap-4" data-testid="explore-dossiers">
             {dossierResults.map((d) => <DossierTile key={d.id} dossier={d} />)}
@@ -337,6 +374,14 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
                 {others.map((p) => <PublicationTile key={p.slug} publication={p} />)}
               </div>
             )}
+            {moreResults > 0 && (
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-6 lg:col-span-2" aria-live="polite">
+                <button type="button" onClick={() => setBatch({ key: filterKey, count: visibleCount + RESULTS_BATCH })} className="btn btn-secondary min-h-11" data-testid="explore-more">
+                  Afficher {Math.min(moreResults, RESULTS_BATCH)} de plus
+                </button>
+                <p className="text-meta text-muted" data-testid="explore-shown">{visibleCount} sur {results.length}</p>
+              </div>
+            )}
           </div>
         ) : genre === ALL && dossierResults.length > 0 ? null : (
           <div role="status" className="mt-6" data-testid="explore-empty">
@@ -348,8 +393,8 @@ export function ExploreClient({ publications: allPublications, dossiers: allDoss
               {topic && (
                 <button type="button" onClick={() => setTopic(null)} className="btn btn-secondary" data-testid="explore-widen-topic">Toutes les rubriques</button>
               )}
-              {period && (
-                <button type="button" onClick={() => setPeriod(null)} className="btn btn-secondary" data-testid="explore-widen-period">Toute période</button>
+              {period !== ALL_TIME && (period !== null || olderNews > 0) && (
+                <button type="button" onClick={() => setPeriod(ALL_TIME)} className="btn btn-secondary" data-testid="explore-widen-period">Toute période</button>
               )}
               {country && (
                 <button type="button" onClick={() => setCountry(null)} className="btn btn-secondary" data-testid="explore-widen-country">Tous les pays</button>

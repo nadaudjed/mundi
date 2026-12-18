@@ -1,9 +1,10 @@
 import { readFileSync } from "node:fs";
-import { expect, test } from "./fixtures";
+import { expect, expectResults, inNewsWindow, test } from "./fixtures";
 
 /** Carte du monde et filtre pays (#146, PR 2). */
 const pays = JSON.parse(readFileSync("content/pays.json", "utf8")) as { publications: Record<string, { principal: string[]; concernes?: string[]; juridiction?: string }> };
-const live = new Set((JSON.parse(readFileSync("content/publications.json", "utf8")) as { slug: string; status: string }[]).filter((p) => p.status === "published").map((p) => p.slug));
+// Explorer sans période : actualités des 30 derniers jours, tous les autres formats (#146).
+const live = new Set((JSON.parse(readFileSync("content/publications.json", "utf8")) as { slug: string; status: string; kind?: string; publishedAt: string }[]).filter((p) => p.status === "published" && inNewsWindow(p)).map((p) => p.slug));
 const countFor = (code: string) => Object.entries(pays.publications).filter(([slug, e]) => live.has(slug) && [...e.principal, ...(e.concernes ?? []), e.juridiction].includes(code)).length;
 
 test("la carte s'ouvre depuis l'accueil et Explorer", async ({ page }) => {
@@ -46,7 +47,7 @@ test("France : le panneau mène à Explorer filtré, et le sujet UE reste à par
   await expect(page).toHaveURL(/pays=EU/);
   await page.getByTestId("atlas-explorer").click();
   await expect(page).toHaveURL(/\/explorer\/\?pays=EU/);
-  await expect(page.getByTestId("publication-tile")).toHaveCount(countFor("EU"));
+  await expectResults(page, countFor("EU"));
 });
 
 test("zoom, déplacement et retour à la vue du monde", async ({ page }) => {
@@ -61,7 +62,7 @@ test("zoom, déplacement et retour à la vue du monde", async ({ page }) => {
 
 test("Explorer : filtre pays partageable, total filtré, effacement par filtre", async ({ page }) => {
   await page.goto("/explorer/?pays=FR");
-  await expect(page.getByTestId("publication-tile")).toHaveCount(countFor("FR"));
+  await expectResults(page, countFor("FR"));
   await expect(page.getByTestId("explore-country-partial")).toBeVisible();
   await page.getByTestId("genre-actualites").click();
   await expect(page).toHaveURL(/pays=FR/);

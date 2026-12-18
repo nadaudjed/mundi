@@ -23,11 +23,12 @@ for (const width of [320, 390]) {
     test("ouvrir un sujet depuis l'accueil, puis revenir au même endroit", async ({ page }) => {
       await page.goto("/");
       expect(await overflow(page)).toBeLessThanOrEqual(0);
-      const row = page.getByTestId("home-latest-item").nth(5);
+      // Édition courte (#146) : la dernière publication de la suite de l'édition.
+      const row = page.getByTestId("home-latest-item").last();
       await row.scrollIntoViewIfNeeded();
       const slug = await row.getAttribute("data-publication");
       await row.getByRole("link").click();
-      await expect(page).toHaveURL(new RegExp(`/actualites/${slug}/$`));
+      await expect(page).toHaveURL(new RegExp(`/${slug}/$`));
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
       expect(await overflow(page)).toBeLessThanOrEqual(0);
       await page.goBack();

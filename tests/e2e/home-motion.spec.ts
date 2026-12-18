@@ -24,22 +24,18 @@ test.describe("Accueil — une et effets", () => {
     expect(cover!.y).toBeLessThan(title!.y);
   });
 
-  test("dernières publications : date de publication décroissante, même ordre après deux chargements", async ({ page, request }) => {
+  test("suite de l'édition : les publications du jour de l'édition, sans lot à charger", async ({ page, request }) => {
     await page.goto("/");
-    const top = await page.getByTestId("home-topic").evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")));
+    const { edition } = (await (await request.get("/edition.json")).json()) as { edition: string };
     const { items } = (await (await request.get("/accueil.json")).json()) as { items: { slug: string; publishedAt: string }[] };
-    const expected = items.filter((i) => !top.includes(i.slug));
     for (let i = 1; i < items.length; i++) expect(items[i - 1].publishedAt >= items[i].publishedAt).toBe(true);
-    const rows = page.getByTestId("home-latest-item");
-    await page.getByTestId("home-more").click();
-    await expect(page.getByTestId("home-latest-added")).toContainText("ajoutée");
-    await page.getByTestId("home-more").click();
-    await expect(rows).toHaveCount(Math.min(36, expected.length));
-    const shown = await rows.evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")));
-    expect(shown).toEqual(expected.slice(0, shown.length).map((i) => i.slug));
-    // Seules les lignes du dernier lot sont marquées comme nouvelles (fondu) ; le focus va à la première.
-    await expect(page.locator("[data-testid=home-latest-item][data-fresh]")).toHaveCount(Math.min(12, expected.length - 24));
-    await expect(rows.nth(24).getByRole("link")).toBeFocused();
+    const dates = new Map(items.map((i) => [i.slug, i.publishedAt]));
+    const shown = await page.getByTestId("home-latest-item").evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")!));
+    expect(shown.length).toBeGreaterThan(0);
+    // Jour normal : toute la suite date du jour de l'édition (un jour calme la complète avec la veille).
+    const sameDay = shown.filter((s) => dates.get(s)?.slice(0, 10) === edition.slice(0, 10));
+    expect(sameDay.length).toBeGreaterThan(0);
+    await expect(page.getByTestId("home-more")).toHaveCount(0);
   });
 
   test("arrivée : les décors des couvertures entrent avec un décalage, le titre ne bouge pas", async ({ page }) => {

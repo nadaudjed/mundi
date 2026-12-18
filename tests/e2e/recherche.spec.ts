@@ -1,12 +1,14 @@
 import { readFileSync } from "node:fs";
-import { expect, test } from "./fixtures";
+import { expect, expectResults, inNewsWindow, test } from "./fixtures";
 
 /**
  * Recherche fiable (#146, PR 1) : loupe, Entrée, bouton Rechercher, total filtré, retour navigateur.
  */
-type P = { slug: string; title: string; status: string; topic: string; kind?: "actualite" | "concept" | "recit" };
+type P = { slug: string; title: string; status: string; topic: string; publishedAt: string; kind?: "actualite" | "concept" | "recit" };
 const live = (JSON.parse(readFileSync("content/publications.json", "utf8")) as P[]).filter((p) => p.status === "published");
 const kindOf = (p: P) => p.kind ?? "actualite";
+/** Sans recherche ni période : actualités des 30 derniers jours (#146). */
+const byDefault = live.filter(inNewsWindow);
 
 test("la loupe de l'accueil ouvre Explorer avec le champ en évidence et le curseur dedans", async ({ page }) => {
   await page.goto("/");
@@ -46,7 +48,7 @@ test("Entrée et le bouton Rechercher appliquent la recherche (cobalt, accents),
   await page.getByTestId("explore-clear-query").click();
   await expect(box).toHaveValue("");
   await expect(page).toHaveURL(/\/explorer\/$/);
-  await expect(page.getByTestId("publication-tile")).toHaveCount(live.length);
+  await expectResults(page, byDefault.length);
 });
 
 test("le total affiché suit tous les filtres, et changer de format garde une rubrique compatible", async ({ page }) => {
@@ -55,14 +57,14 @@ test("le total affiché suit tous les filtres, et changer de format garde une ru
     live.some((p) => p.topic === t && kindOf(p) === "actualite") && live.some((p) => p.topic === t && kindOf(p) !== "actualite"));
   test.skip(!topic, "Aucune rubrique commune à deux formats");
   await page.goto("/explorer/?genre=actualites&sujet=" + topic);
-  const expected = live.filter((p) => p.topic === topic && kindOf(p) === "actualite").length;
-  await expect(page.getByTestId("publication-tile")).toHaveCount(expected);
+  const expected = byDefault.filter((p) => p.topic === topic && kindOf(p) === "actualite").length;
+  await expectResults(page, expected);
   await expect(page.getByTestId("explore-results-count")).toHaveText(new RegExp(`^${expected} article`));
 
   await page.getByTestId("genre-tous").click();
   await expect(page).toHaveURL(new RegExp("sujet=" + topic));
-  const all = live.filter((p) => p.topic === topic).length;
-  await expect(page.getByTestId("publication-tile")).toHaveCount(all);
+  const all = byDefault.filter((p) => p.topic === topic).length;
+  await expectResults(page, all);
 });
 
 test("une recherche sans résultat propose d'élargir", async ({ page }) => {
@@ -72,7 +74,7 @@ test("une recherche sans résultat propose d'élargir", async ({ page }) => {
   await expect(page.getByTestId("explore-empty")).toBeVisible();
   await expect(page.getByTestId("explore-results-count")).toHaveText(/^0 /);
   await page.getByRole("button", { name: "Tout afficher" }).click();
-  await expect(page.getByTestId("publication-tile")).toHaveCount(live.length);
+  await expectResults(page, byDefault.length);
 });
 
 test("le retour navigateur rétablit la recherche précédente sans être écrasé", async ({ page }) => {

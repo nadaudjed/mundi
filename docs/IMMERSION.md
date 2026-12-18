@@ -67,6 +67,10 @@ sources ; aucun chiffre ni aucune attribution n'a été ajouté.
 Garde-fous : une immersion au plus par semaine ISO (heure de Paris). Les quatre déclenchements du dimanche couvrent
 l'heure d'hiver et l'heure d'été ; un déclenchement avant 18 h ne fait rien ; une relance ou un déclenchement
 concurrent le même dimanche ne republie pas (contrôle sur le `main` le plus récent, file d'attente unique).
+Rattrapage : GitHub retarde parfois les tâches planifiées de plusieurs heures (le 13 décembre 2026, les quatre
+déclenchements ont tourné le lundi matin et la semaine 2026-W50 n'a pas été décidée). Pendant 72 h après l'échéance,
+un déclenchement tardif ou un lancement manuel décide encore pour la semaine de l'échéance (`editionWeek`), sous
+cette semaine-là. La fenêtre se ferme le mercredi 18 h : le dimanche suivant ne rouvre jamais la semaine précédente.
 L'interrupteur `MUNDI_AUTOPUBLISH=off` bloque aussi l'immersion. Le pilote cobalt compte pour la semaine du
 28 novembre 2026 : la première parution automatique possible est le dimanche 6 décembre.
 

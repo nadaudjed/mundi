@@ -57,13 +57,32 @@ export function scheduleFrom(file, env = process.env) {
   return s;
 }
 /**
+ * Délai de rattrapage après l'échéance, en heures. GitHub retarde parfois les tâches planifiées de
+ * plusieurs heures : le 13 décembre 2026, les quatre déclenchements du dimanche soir ont tourné le lundi
+ * matin, en semaine ISO suivante, et la semaine 2026-W50 n'a jamais été décidée. Jusqu'à 72 h après
+ * l'échéance, un déclenchement tardif décide donc encore pour la semaine de l'échéance manquée.
+ * La fenêtre se ferme bien avant l'échéance suivante : jamais deux décisions le même dimanche.
+ */
+export const CATCH_UP_HOURS = 72;
+const shiftDate = (date, days) => {
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+};
+/**
  * Échéance : le jour prévu, à partir de l'heure prévue, en heure locale. Les déclenchements du workflow
  * couvrent les deux décalages UTC de Paris (hiver et été) ; seul celui qui tombe après l'heure locale agit,
  * et la semaine déjà traitée n'est jamais republiée (relance, déclenchements concurrents).
+ * `week` est la semaine ISO en cours (préparation des angles et du brouillon) ; `editionWeek` est la
+ * semaine de la dernière échéance passée, celle que la décision traite, même en retard.
  */
 export function weekStatus(now, schedule) {
   const local = localParts(now, schedule.timeZone);
-  return { ...local, week: isoWeek(local.date), due: local.weekday === schedule.weekday && local.hour >= schedule.hour };
+  let daysBack = (local.weekday - schedule.weekday + 7) % 7;
+  if (daysBack === 0 && local.hour < schedule.hour) daysBack = 7;
+  const hoursLate = daysBack * 24 + local.hour - schedule.hour;
+  const deadlineDate = shiftDate(local.date, -daysBack);
+  return { ...local, week: isoWeek(local.date), editionWeek: isoWeek(deadlineDate), deadlineDate, hoursLate, due: hoursLate < CATCH_UP_HOURS, late: isoWeek(deadlineDate) !== isoWeek(local.date) };
 }
 
 /* ---------- Décision de la semaine (fonction pure) ---------- */
@@ -220,11 +239,13 @@ async function main() {
   }
   if (cmd === "decide") {
     if (!status.due && !flags.force) {
-      write(decisionPath, { week: status.week, outcome: "pas-encore", reasons: [`échéance : jour ${schedule.weekday}, ${schedule.hour} h (${schedule.timeZone})`], local: status });
+      write(decisionPath, { week: status.week, outcome: "pas-encore", reasons: [`échéance : jour ${schedule.weekday}, ${schedule.hour} h (${schedule.timeZone}), rattrapage possible pendant ${CATCH_UP_HOURS} h`], local: status });
       return console.log(`Pas encore l'heure (${status.date}, ${status.hour} h, ${schedule.timeZone}).`);
     }
-    const s = loadStock(stockDir, status.week);
-    const decision = { ...decideWeek({ week: status.week, published, draft: s.draft, reserve: s.reserve, known: knownFrom(repo) }), local: status, decidedAt: now.toISOString(), ranking: s.ranking ? { chosen: s.ranking.chosen, aVerifier: s.ranking.aVerifier ?? [], rejets: (s.ranking.ranking ?? []).filter((r) => r.decision === "rejete").map((r) => ({ id: r.angleId, reasons: r.reasons })) } : null };
+    // Hors fenêtre (--force), on décide pour la semaine en cours ; sinon pour celle de la dernière échéance.
+    const week = status.due ? status.editionWeek : status.week;
+    const s = loadStock(stockDir, week);
+    const decision = { ...decideWeek({ week, published, draft: s.draft, reserve: s.reserve, known: knownFrom(repo) }), local: status, decidedAt: now.toISOString(), ranking: s.ranking ? { chosen: s.ranking.chosen, aVerifier: s.ranking.aVerifier ?? [], rejets: (s.ranking.ranking ?? []).filter((r) => r.decision === "rejete").map((r) => ({ id: r.angleId, reasons: r.reasons })) } : null };
     write(decisionPath, decision);
     return console.log(`${decision.week} : ${decision.outcome}${decision.studyId ? ` (${decision.studyId})` : ""}`);
   }

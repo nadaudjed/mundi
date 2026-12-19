@@ -1,5 +1,646 @@
 [
   {
+    "slug": "assouan-21-juillet-1970-le-haut-barrage-qui-a-dompte-la-crue-du-nil",
+    "title": "Assouan, 21 juillet 1970 : le haut barrage qui a dompté la crue du Nil",
+    "summary": "Commencé le 9 janvier 1960 avec l'aide de l'Union soviétique, le haut barrage d'Assouan est achevé le 21 juillet 1970. Il retient le lac Nasser, produit de l'électricité et met fin aux crues annuelles, au prix du déplacement de dizaines de milliers de Nubiens. Ce récit éclaire les tensions actuelles autour du partage des eaux du Nil, ravivées par le grand barrage éthiopien de la Renaissance.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La construction du haut barrage d'Assouan commence le 9 janvier 1960 et s'achève le 21 juillet 1970 ; la production d'électricité a débuté dès 1967.",
+      "Après le retrait des États-Unis, du Royaume-Uni et de la Banque mondiale en 1956, l'Union soviétique finance le projet et ses ingénieurs supervisent le chantier.",
+      "Le barrage met fin aux crues mais retient le limon fertile ; les estimations des personnes déplacées vont de plus de 50 000 à 100 000-120 000 selon les sources."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un projet devenu enjeu de guerre froide",
+        "text": "En 1956, les États-Unis, le Royaume-Uni et la Banque mondiale, qui devaient financer le barrage, se retirent après un accord d'armement entre l'Égypte et la Tchécoslovaquie. L'Union soviétique prend le relais : ses crédits, de quelque 425 millions de dollars, couvrent les dépenses en devises, ses ingénieurs supervisent le projet et des entreprises égyptiennes réalisent les travaux. Le chantier commence le 9 janvier 1960."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mur de 111 mètres et un lac géant",
+        "text": "Le barrage mesure 111 mètres de haut et 3 830 mètres de long, pour une base large de 980 mètres. La première phase est terminée en 1964, la production d'électricité commence en 1967 et l'ouvrage est achevé le 21 juillet 1970. Il retient le lac Nasser, d'une capacité totale de 132 kilomètres cubes, que le réservoir n'atteint qu'en 1976. Douze turbines de 175 mégawatts lui donnent une puissance de 2 100 mégawatts ; selon National Geographic, l'électricité du barrage couvrait à l'origine près de la moitié des besoins de l'Égypte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les Nubiens déplacés, les temples déménagés",
+        "text": "La montée des eaux noie une partie de la Nubie, de part et d'autre de la frontière entre l'Égypte et le Soudan. Les chiffres varient : National Geographic évoque plus de 50 000 personnes déplacées, beaucoup d'entre elles nubiennes ; Wikipédia avance 100 000 à 120 000 personnes réinstallées en Égypte et au Soudan. Une campagne de sauvetage de l'Unesco, lancée en 1960, déplace 22 monuments, dont ceux d'Abou Simbel, sur les rives du futur lac."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Fin des crues, fin du limon",
+        "text": "En régulant le fleuve, le barrage protège des crues et des sécheresses, mais il retient aussi les sédiments que les inondations répandaient sur les terres. Les agriculteurs dépendent désormais d'engrais artificiels, jugés coûteux et souvent insuffisants par National Geographic. Plus en amont, la mise en service du grand barrage éthiopien de la Renaissance ravive la question de la maîtrise des eaux du Nil, dont l'Égypte dépend depuis toujours."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en), Aswan Dam",
+        "url": "https://en.wikipedia.org/wiki/Aswan_Dam"
+      },
+      {
+        "label": "National Geographic Education : Aswan Dam Completed",
+        "url": "https://education.nationalgeographic.org/resource/aswan-dam-completed/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "hauteur-barrage",
+        "kind": "stat",
+        "headline": "Le haut barrage d'Assouan s'élève à 111 mètres au-dessus du Nil",
+        "source": {
+          "label": "Wikipédia (en), Aswan Dam",
+          "url": "https://en.wikipedia.org/wiki/Aswan_Dam"
+        },
+        "asOf": "1970-07-21",
+        "imageQuery": "concrete dam crest",
+        "measure": {
+          "value": 111,
+          "unit": "m",
+          "label": "Hauteur du barrage",
+          "scope": "Haut barrage d'Assouan",
+          "period": "1970"
+        },
+        "context": "Long de 3 830 mètres, il est large de 980 mètres à sa base."
+      },
+      {
+        "id": "lac-nasser",
+        "kind": "stat",
+        "headline": "Le lac Nasser peut contenir 132 kilomètres cubes d'eau",
+        "source": {
+          "label": "Wikipédia (en), Aswan Dam",
+          "url": "https://en.wikipedia.org/wiki/Aswan_Dam"
+        },
+        "asOf": "1970-07-21",
+        "note": "Le réservoir n'a atteint sa capacité qu'en 1976.",
+        "imageQuery": "desert lake shoreline",
+        "measure": {
+          "value": 132,
+          "unit": "km³",
+          "label": "Capacité totale du réservoir",
+          "scope": "Lac Nasser",
+          "period": "1976"
+        }
+      },
+      {
+        "id": "puissance-turbines",
+        "kind": "stat",
+        "headline": "Douze turbines de 175 mégawatts pour 2 100 mégawatts au total",
+        "source": {
+          "label": "Wikipédia (en), Aswan Dam",
+          "url": "https://en.wikipedia.org/wiki/Aswan_Dam"
+        },
+        "asOf": "1970-07-21",
+        "imageQuery": "hydroelectric turbine hall",
+        "measure": {
+          "value": 2100,
+          "unit": "MW",
+          "label": "Puissance électrique installée",
+          "scope": "Centrale du haut barrage d'Assouan",
+          "period": "1970"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand le haut barrage d'Assouan a-t-il été achevé ?",
+        "answer": "Le 21 juillet 1970, après un chantier commencé le 9 janvier 1960."
+      },
+      {
+        "question": "Quel pays a financé le haut barrage d'Assouan après le retrait des Occidentaux en 1956 ?",
+        "answer": "L'Union soviétique, dont les ingénieurs ont aussi supervisé le projet."
+      },
+      {
+        "question": "Quel lac le haut barrage d'Assouan a-t-il créé ?",
+        "answer": "Le lac Nasser, d'une capacité totale de 132 kilomètres cubes."
+      },
+      {
+        "question": "Quel inconvénient agricole le barrage d'Assouan a-t-il entraîné ?",
+        "answer": "Il retient le limon fertile que les crues répandaient : les agriculteurs dépendent désormais d'engrais artificiels."
+      }
+    ]
+  },
+  {
+    "slug": "27-decembre-1831-le-beagle-quitte-plymouth-avec-le-jeune-darwin-a-son-bord",
+    "title": "27 décembre 1831 : le Beagle quitte Plymouth avec le jeune Darwin à son bord",
+    "summary": "Le 27 décembre 1831, le navire hydrographique HMS Beagle quitte Plymouth pour cartographier les côtes de l'Amérique du Sud. À bord, Charles Darwin, 22 ans, embarqué comme naturaliste. Prévu pour deux ans, le voyage en dure près de cinq. À l'approche de son anniversaire, ce récit rappelle qu'une grande découverte scientifique est d'abord née d'une mission de cartographie.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le HMS Beagle appareille de Plymouth le 27 décembre 1831 pour une mission de l'Amirauté britannique : relever les côtes du sud et de l'ouest de l'Amérique du Sud.",
+      "Charles Darwin, 22 ans, embarque comme naturaliste et compagnon du capitaine Robert FitzRoy ; la lettre qui lui propose le poste annonce un voyage de deux ans.",
+      "Le navire passe par le Cap-Vert, le Brésil, la Patagonie, la Terre de Feu et les Galápagos avant de rentrer en Angleterre le 2 octobre 1836."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une mission de cartographie",
+        "text": "Le Beagle est un navire de relevés de l'Amirauté. Sa mission principale est hydrographique : cartographier les côtes du sud et de l'ouest de l'Amérique du Sud et fixer les longitudes grâce aux chronomètres, dont le navire emporte 22 exemplaires. Après des retards dus aux travaux de remise en état et au mauvais temps, il quitte Plymouth le 27 décembre 1831."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un naturaliste de 22 ans",
+        "text": "Charles Darwin a 22 ans lorsqu'on lui propose de partir comme naturaliste et compagnon du capitaine, Robert FitzRoy. Son mentor de Cambridge, John Henslow, le décrit dans sa lettre comme un naturaliste « pas encore accompli » mais pleinement capable de collecter, d'observer et de noter. Darwin finance lui-même sa place et expédie ses collections en Angleterre, par lots, à Henslow."
+      },
+      {
+        "kind": "fait",
+        "heading": "Près de cinq ans autour du monde",
+        "text": "Le navire fait escale au Cap-Vert dès le début de janvier 1832, puis au Brésil, à Bahia et Rio de Janeiro. Il passe 1832 et 1833 le long de la Patagonie et atteint la Terre de Feu le 18 décembre 1832. Il arrive aux Galápagos le 15 septembre 1835, à Tahiti le 15 novembre, en Nouvelle-Zélande le 19 décembre et à Sydney le 12 janvier 1836. Le Beagle ne revient en Angleterre que le 2 octobre 1836."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La science par détour",
+        "text": "L'expédition n'avait pas pour but d'étudier le vivant : Darwin y était un passager, et le voyage annoncé pour deux ans en a duré près de cinq. Les lettres qu'il envoyait à Henslow, publiées à son insu, lui ont valu une première notoriété scientifique avant même son retour. Les collections et les observations rapportées deviendront la base de ses travaux ultérieurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en), Second voyage of HMS Beagle",
+        "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+      },
+      {
+        "label": "Darwin Correspondence Project, université de Cambridge : The voyage of HMS Beagle",
+        "url": "https://www.darwinproject.ac.uk/voyage-beagle"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le HMS Beagle a-t-il quitté Plymouth avec Charles Darwin ?",
+        "answer": "Le 27 décembre 1831."
+      },
+      {
+        "question": "Quelle était la mission principale du voyage du Beagle commencé en 1831 ?",
+        "answer": "Une mission de l'Amirauté : cartographier les côtes du sud et de l'ouest de l'Amérique du Sud et fixer les longitudes."
+      },
+      {
+        "question": "Quel âge avait Darwin quand on lui a proposé d'embarquer sur le Beagle ?",
+        "answer": "22 ans."
+      },
+      {
+        "question": "Combien de temps a duré le voyage du Beagle, annoncé pour deux ans ?",
+        "answer": "Près de cinq ans : parti fin décembre 1831, le navire est rentré le 2 octobre 1836."
+      }
+    ]
+  },
+  {
+    "slug": "19-decembre-1984-londres-et-pekin-signent-l-avenir-de-hong-kong-pour-cinquante",
+    "title": "19 décembre 1984 : Londres et Pékin signent l'avenir de Hong Kong pour cinquante ans",
+    "summary": "Le 19 décembre 1984, à Pékin, Margaret Thatcher et Zhao Ziyang signent la déclaration conjointe sur Hong Kong : la Chine reprendra la souveraineté sur le territoire le 1er juillet 1997 et promet d'y maintenir son système pendant cinquante ans. Quarante-deux ans plus tard, Londres et Pékin ne s'accordent même plus sur la valeur juridique du texte.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La déclaration conjointe est signée le 19 décembre 1984 au Grand Palais du peuple de Pékin par Margaret Thatcher et Zhao Ziyang ; elle entre en vigueur le 27 mai 1985.",
+      "La Chine reprend la souveraineté sur Hong Kong le 1er juillet 1997 et s'engage à maintenir pendant 50 ans son système social et économique, avec un haut degré d'autonomie sauf en matière de diplomatie et de défense.",
+      "Depuis 2014, Pékin estime que le traité n'a plus d'effet juridique ; Londres le juge toujours contraignant et parle depuis 2021 d'un « manquement continu »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La fin d'un bail de 99 ans",
+        "text": "En 1898, le Royaume-Uni avait obtenu un bail de 99 ans sur les Nouveaux Territoires, la plus grande partie de la colonie. À l'approche de son échéance, Londres et Pékin négocient. Le 19 décembre 1984, au Grand Palais du peuple de Pékin, la Première ministre britannique Margaret Thatcher et le Premier ministre chinois Zhao Ziyang signent la déclaration conjointe. Les instruments de ratification sont échangés le 27 mai 1985, date de son entrée en vigueur, et le texte est enregistré à l'ONU le 12 juin 1985."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Un pays, deux systèmes »",
+        "text": "La Chine déclare qu'elle reprendra l'exercice de sa souveraineté sur Hong Kong à compter du 1er juillet 1997. La future région administrative spéciale jouira d'un haut degré d'autonomie, sauf pour les affaires étrangères et la défense. Le système social et économique doit rester inchangé, les lois en vigueur demeurer « pour l'essentiel » les mêmes, et ces politiques sont garanties pour 50 ans. Un groupe de liaison conjoint, purement consultatif, accompagne la transition jusqu'au 1er janvier 2000."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un traité dont on dispute la portée",
+        "text": "Depuis 2014, la Chine et le gouvernement de Hong Kong affirment que la déclaration n'a plus d'effet juridique ; en 2017, Pékin l'a qualifiée de « document historique ». Le Royaume-Uni soutient qu'elle reste contraignante : il a jugé la loi sur la sécurité nationale de 2020 contraire au texte et décrit depuis 2021 la Chine comme en « état de manquement continu »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une promesse à horizon 2047",
+        "text": "La garantie de cinquante ans court jusqu'en 2047. Pour Londres, le texte reste la base de ses engagements envers Hong Kong ; pour Pékin, il a été rempli avec la rétrocession de 1997. Ce désaccord de fond explique pourquoi chaque évolution politique ou judiciaire à Hong Kong suscite encore des réactions britanniques, quarante ans après la signature."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en), Sino-British Joint Declaration",
+        "url": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
+      },
+      {
+        "label": "Gouvernement de Hong Kong, Constitutional and Mainland Affairs Bureau : The Joint Declaration",
+        "url": "https://www.cmab.gov.hk/en/issues/joint2.htm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand et où la déclaration conjointe sino-britannique sur Hong Kong a-t-elle été signée ?",
+        "answer": "Le 19 décembre 1984, au Grand Palais du peuple de Pékin, par Margaret Thatcher et Zhao Ziyang."
+      },
+      {
+        "question": "À quelle date la Chine a-t-elle repris la souveraineté sur Hong Kong ?",
+        "answer": "Le 1er juillet 1997."
+      },
+      {
+        "question": "Pendant combien de temps la déclaration de 1984 garantit-elle le système de Hong Kong ?",
+        "answer": "50 ans, avec un haut degré d'autonomie sauf en diplomatie et en défense."
+      },
+      {
+        "question": "Comment Pékin qualifie-t-il la déclaration conjointe depuis 2017 ?",
+        "answer": "De « document historique » : la Chine estime depuis 2014 qu'elle n'a plus d'effet juridique."
+      }
+    ]
+  },
+  {
+    "slug": "union-generale-janvier-1882-le-krach-bancaire-qui-a-fait-vaciller-la-bourse-de",
+    "title": "Union générale, janvier 1882 : le krach bancaire qui a fait vaciller la Bourse de Paris",
+    "summary": "Reprise en 1878 par Paul Eugène Bontoux, l'Union générale voit son action s'envoler, puis s'effondrer en janvier 1882 : de 3 040 à 800 francs en neuf jours. Sa faillite menace les agents de change et la Banque de France doit prêter pour éviter la fermeture de la Bourse. Ce récit éclaire les débats actuels sur le risque de contrepartie et les chambres de compensation.",
+    "topic": "finance",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Banque créée à Lyon en 1875 par des monarchistes catholiques, l'Union générale est reprise en 1878 par Paul Eugène Bontoux, ancien de la banque Rothschild, et multiplie les investissements risqués en Europe centrale.",
+      "L'action passe de 500 francs en 1879 à plus de 3 000 francs, puis chute de 3 040 à 800 francs au comptant entre le 5 et le 14 janvier 1882.",
+      "Sur 60 agents de change, 14 sont menacés et 7 font faillite ; un prêt de la Banque de France évite la fermeture de la Bourse, mais une récession suit."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une banque en pleine ascension",
+        "text": "L'Union générale est fondée à Lyon en 1875 par des monarchistes catholiques. En 1878, elle est reprise par Paul Eugène Bontoux, ancien responsable financier de la banque Rothschild, qui en devient président. Son capital, prévu à 25 millions de francs, est porté à 50 millions. La banque grandit vite par des rachats et des investissements risqués, en particulier en Europe centrale et dans les pays du Danube."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une action multipliée par six, puis effondrée",
+        "text": "Selon la Wikipédia anglophone, l'action passe de 500 francs en 1879 à plus de 3 000 francs à son sommet. Puis, entre le 5 et le 14 janvier 1882, son cours au comptant s'effondre de 3 040 à 800 francs. La banque suspend ses paiements et fait faillite dans l'année. Un fonds de 20 millions de francs, réuni notamment par Moïse de Camondo, James de Rothschild et la Banque de Paris et des Pays-Bas, tente de limiter les dégâts."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Bourse sauvée de justesse",
+        "text": "La chute de l'Union générale met en péril les intermédiaires de la Bourse : sur 60 agents de change, 14 semblent en danger immédiat et 7 sont totalement en faillite. Un prêt de la Banque de France fournit assez de liquidités pour régler les opérations et éviter la fermeture de la Bourse. Bontoux et le directeur Jules Feder sont condamnés à cinq ans de prison, peine qu'ils ne purgent pas après avoir fui à l'étranger."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une crise longue et un poison politique",
+        "text": "Les Bourses de Lyon et de Paris sont ébranlées et la France connaît une récession de plusieurs années, qui touche les mines, la métallurgie et le bâtiment. Bontoux accuse les banques juives allemandes et les francs-maçons ; il est aujourd'hui admis qu'aucun complot n'a existé, mais l'accusation a nourri l'antisémitisme de l'extrême droite française. Zola s'inspire de l'affaire pour son roman « L'Argent », et le peintre Paul Gauguin, alors agent de change, quitte la finance après le krach."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (fr), Union générale",
+        "url": "https://fr.wikipedia.org/wiki/Union_g%C3%A9n%C3%A9rale"
+      },
+      {
+        "label": "Wikipédia (en), Paris Bourse crash of 1882",
+        "url": "https://en.wikipedia.org/wiki/Paris_Bourse_crash_of_1882"
+      },
+      {
+        "label": "Citéco, Cité de l'économie : krach boursier et chute de l'Union générale",
+        "url": "https://www.citeco.fr/10000-years-history-economics/industrial-revolutions/stock-market-crash-and-collapse-of-the-union-generale-in-france"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qui dirigeait l'Union générale lors de son krach de 1882 ?",
+        "answer": "Paul Eugène Bontoux, ancien de la banque Rothschild, qui l'avait reprise en 1878."
+      },
+      {
+        "question": "De combien l'action de l'Union générale a-t-elle chuté début janvier 1882 ?",
+        "answer": "De 3 040 à 800 francs au comptant, entre le 5 et le 14 janvier 1882."
+      },
+      {
+        "question": "Comment la fermeture de la Bourse de Paris a-t-elle été évitée en 1882 ?",
+        "answer": "Par un prêt de la Banque de France qui a fourni assez de liquidités pour régler les opérations."
+      },
+      {
+        "question": "Quel roman de Zola s'inspire du krach de l'Union générale ?",
+        "answer": "« L'Argent »."
+      }
+    ]
+  },
+  {
+    "slug": "taylor-1911-la-fonte-de-bethlehem-steel-et-la-naissance-de-l-organisation",
+    "title": "Taylor, 1911 : la fonte de Bethlehem Steel et la naissance de l'organisation scientifique",
+    "summary": "En 1911, l'ingénieur américain Frederick Winslow Taylor publie « The Principles of Scientific Management ». Son exemple phare : à Bethlehem Steel, un manutentionnaire passe d'environ 12 tonnes et demie de fonte chargées par jour à 47 tonnes et demie, pour un salaire de 1,85 dollar au lieu de 1,15. Ce récit éclaire les débats actuels sur la mesure du travail et l'automatisation des usines.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Frederick Winslow Taylor publie « The Principles of Scientific Management » en 1911 chez Harper & Brothers ; il veut remplacer les méthodes empiriques par une « science » de chaque geste.",
+      "À Bethlehem Steel, une équipe d'environ 75 hommes charge en moyenne 12 tonnes et demie de fonte par homme et par jour ; Taylor estime qu'un bon ouvrier peut en charger 47 à 48.",
+      "L'ouvrier appelé « Schmidt », payé 1,15 dollar par jour, en reçoit 1,85 pour suivre la méthode et charge 47 tonnes et demie ; l'ouvrage est souvent appelé taylorisme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un ingénieur contre la « règle du pouce »",
+        "text": "Frederick Winslow Taylor, directeur d'usine et ingénieur mécanicien devenu consultant, publie en 1911 « The Principles of Scientific Management ». Il y défend quatre principes : établir une science de chaque élément du travail à la place des méthodes empiriques, sélectionner et former les ouvriers, coopérer avec eux pour que le travail suive cette science, et répartir le travail et les responsabilités entre la direction et les ouvriers. Les meilleures méthodes doivent être déterminées par l'étude des temps et des mouvements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les gueuses de fonte de Bethlehem",
+        "text": "Taylor raconte une expérience menée à Bethlehem Steel, qui exploite cinq hauts fourneaux. Une équipe d'environ 75 hommes y charge des gueuses de fonte d'environ 92 livres chacune, à raison de 12 tonnes et demie par homme et par jour en moyenne. Taylor calcule qu'un manutentionnaire de premier ordre devrait en charger 47 à 48 tonnes, à condition de se reposer à intervalles réguliers sous la direction d'un encadrant."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Schmidt » et son salaire",
+        "text": "Un ouvrier que Taylor appelle « Schmidt », payé 1,15 dollar par jour, se voit proposer 1,85 dollar s'il suit exactement les consignes. Il charge 47 tonnes et demie dans la journée. Selon Taylor, les ouvriers passés à ce système gagnent 60 % de plus que les autres."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un modèle admiré et contesté",
+        "text": "En 2001, des membres de l'Academy of Management ont désigné ce livre comme l'ouvrage de gestion le plus influent du XXe siècle. Taylor reconnaissait lui-même que l'application précipitée de sa méthode provoquait souvent des difficultés, des grèves et des échecs. La mesure fine des gestes, au cœur du taylorisme, reste un sujet de discussion à l'heure des capteurs et des logiciels qui chronomètrent le travail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en), The Principles of Scientific Management",
+        "url": "https://en.wikipedia.org/wiki/Principles_of_Scientific_Management"
+      },
+      {
+        "label": "Université de Chicago, ECUIP : extrait de F. W. Taylor, The Principles of Scientific Management",
+        "url": "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/dline/d2/taylor_f.html"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "tonnes-par-jour",
+        "kind": "comparaison",
+        "headline": "De 12,5 à 47,5 tonnes de fonte chargées par homme en une journée",
+        "source": {
+          "label": "Université de Chicago, ECUIP : extrait de F. W. Taylor, The Principles of Scientific Management",
+          "url": "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/dline/d2/taylor_f.html"
+        },
+        "asOf": "1911-01-01",
+        "imageQuery": "pig iron ingots",
+        "items": [
+          {
+            "value": 12.5,
+            "unit": "tonnes longues",
+            "label": "Moyenne de l'équipe avant la méthode",
+            "scope": "Bethlehem Steel, par homme et par jour",
+            "period": "avant l'expérience",
+            "decimals": 1
+          },
+          {
+            "value": 47.5,
+            "unit": "tonnes longues",
+            "label": "Chargement de « Schmidt » avec la méthode",
+            "scope": "Bethlehem Steel, une journée",
+            "period": "pendant l'expérience",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "salaire-journalier",
+        "kind": "comparaison",
+        "headline": "Le salaire journalier de « Schmidt » passe de 1,15 à 1,85 dollar",
+        "source": {
+          "label": "Université de Chicago, ECUIP : extrait de F. W. Taylor, The Principles of Scientific Management",
+          "url": "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/dline/d2/taylor_f.html"
+        },
+        "asOf": "1911-01-01",
+        "imageQuery": "old pay envelope",
+        "items": [
+          {
+            "value": 1.15,
+            "unit": "dollars",
+            "label": "Salaire avant",
+            "scope": "Ouvrier « Schmidt », par jour",
+            "period": "avant l'expérience",
+            "decimals": 2
+          },
+          {
+            "value": 1.85,
+            "unit": "dollars",
+            "label": "Salaire proposé avec la méthode",
+            "scope": "Ouvrier « Schmidt », par jour",
+            "period": "pendant l'expérience",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "methode-taylor",
+        "kind": "explication",
+        "headline": "Les quatre principes de l'organisation scientifique du travail",
+        "source": {
+          "label": "Wikipédia (en), The Principles of Scientific Management",
+          "url": "https://en.wikipedia.org/wiki/Principles_of_Scientific_Management"
+        },
+        "asOf": "1911-01-01",
+        "imageQuery": "factory stopwatch",
+        "steps": [
+          {
+            "label": "Étudier",
+            "text": "Établir une science de chaque élément du travail à la place des méthodes empiriques.",
+            "nature": "fait"
+          },
+          {
+            "label": "Sélectionner",
+            "text": "Choisir et former les ouvriers selon cette science.",
+            "nature": "fait"
+          },
+          {
+            "label": "Coopérer",
+            "text": "Veiller avec eux à ce que le travail suive la méthode établie.",
+            "nature": "fait"
+          },
+          {
+            "label": "Répartir",
+            "text": "Partager le travail et les responsabilités entre direction et ouvriers.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel livre Frederick Winslow Taylor publie-t-il en 1911 ?",
+        "answer": "« The Principles of Scientific Management », à l'origine de ce qu'on appelle le taylorisme."
+      },
+      {
+        "question": "Combien de fonte un ouvrier de Bethlehem Steel chargeait-il par jour avant la méthode de Taylor ?",
+        "answer": "Environ 12 tonnes et demie en moyenne par homme et par jour."
+      },
+      {
+        "question": "Quel salaire journalier « Schmidt » reçoit-il pour suivre la méthode de Taylor ?",
+        "answer": "1,85 dollar au lieu de 1,15 dollar."
+      },
+      {
+        "question": "Par quel moyen Taylor veut-il déterminer la meilleure façon de travailler ?",
+        "answer": "Par l'étude des temps et des mouvements, pour remplacer les méthodes empiriques."
+      }
+    ]
+  },
+  {
+    "slug": "embargo-petrolier-de-1973-le-choc-qui-a-fait-naitre-l-agence-internationale-de-l",
+    "title": "Embargo pétrolier de 1973 : le choc qui a fait naître l'Agence internationale de l'énergie",
+    "summary": "Pendant la guerre israélo-arabe de 1973, des producteurs de l'Opep coupent leurs exportations vers les États-Unis et plusieurs alliés, et le prix du baril double puis quadruple. L'embargo est levé en mars 1974. En novembre 1974, dix-sept pays consommateurs signent à Paris l'accord qui crée l'Agence internationale de l'énergie, toujours chargée de réagir aux chocs pétroliers.",
+    "topic": "energie",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Selon l'Office de l'historien du département d'État américain, l'embargo est décidé pendant la guerre israélo-arabe de 1973, en représailles au réapprovisionnement militaire d'Israël par les États-Unis.",
+      "Les exportations vers les pays visés sont interdites et la production réduite : le prix du pétrole double, puis quadruple ; l'embargo, étendu aux Pays-Bas, au Portugal et à l'Afrique du Sud, est levé en mars 1974.",
+      "Le 18 novembre 1974, dix-sept pays signent l'accord créant l'Agence internationale de l'énergie, hébergée par l'OCDE à Paris, en réponse directe à cette crise."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un embargo né d'une guerre",
+        "text": "D'après l'Office de l'historien du département d'État américain, des membres de l'Organisation des pays exportateurs de pétrole (Opep) imposent un embargo pendant la guerre israélo-arabe de 1973. Il répond au réapprovisionnement de l'armée israélienne par Washington et vise à peser sur les négociations d'après-guerre. Les exportations de pétrole vers les pays visés sont interdites et la production est réduite. L'embargo est étendu aux Pays-Bas, au Portugal et à l'Afrique du Sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix qui double puis quadruple",
+        "text": "Le choc frappe une économie américaine déjà fragilisée par sa dépendance au pétrole importé et par une dévaluation du dollar. Le prix du pétrole, résume l'Office de l'historien, double d'abord, puis quadruple. Le 7 novembre 1973, le président Richard Nixon annonce le « Project Independence », destiné à réduire cette dépendance. Parmi les réponses figurent une limitation nationale de vitesse à 55 miles par heure sur les routes américaines et, plus tard, la Réserve stratégique de pétrole."
+      },
+      {
+        "kind": "fait",
+        "heading": "La diplomatie de Kissinger et la levée de l'embargo",
+        "text": "Le secrétaire d'État Henry Kissinger engage des discussions avec les dirigeants arabes en novembre 1973. Un premier accord de désengagement entre l'Égypte et Israël est signé le 18 janvier 1974. L'embargo est levé en mars 1974, alors que se dessine la perspective d'un accord entre Israël et la Syrie : ses organisateurs avaient lié sa fin aux efforts américains pour la paix."
+      },
+      {
+        "kind": "fait",
+        "heading": "Novembre 1974 : l'agence des pays consommateurs",
+        "text": "Henry Kissinger propose aussi de regrouper les pays consommateurs. L'Agence internationale de l'énergie (AIE) indique avoir été créée en 1974 « en réponse à la crise pétrolière de 1973-1974 », quand un embargo des grands producteurs a porté les prix à des niveaux historiques. L'accord qui l'établit est signé le 18 novembre 1974 ; l'agence est hébergée par l'OCDE à Paris. Ses dix-sept membres fondateurs comprennent notamment l'Allemagne, le Japon, le Royaume-Uni et les États-Unis ; la France n'en fait pas partie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Chaque fois qu'une crise menace l'offre de pétrole, les rapports et les décisions de l'AIE sont scrutés : l'institution est l'héritière directe de 1973. L'Office de l'historien souligne que l'idée d'un front uni des consommateurs n'a été que partiellement couronnée de succès. Le département d'État présente ce récit comme une synthèse officielle ; sa page est archivée et n'est plus mise à jour, ce qui invite à la lire comme un point de vue américain sur l'épisode."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office de l'historien, département d'État des États-Unis : Oil Embargo, 1973–1974",
+        "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+      },
+      {
+        "label": "Agence internationale de l'énergie : History of the IEA",
+        "url": "https://www.iea.org/about/history"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi des producteurs de l'Opep imposent-ils un embargo pétrolier en 1973 ?",
+        "answer": "En représailles au réapprovisionnement militaire d'Israël par les États-Unis pendant la guerre israélo-arabe de 1973, et pour peser sur les négociations d'après-guerre."
+      },
+      {
+        "question": "Comment évolue le prix du pétrole pendant l'embargo de 1973-1974 ?",
+        "answer": "Il double d'abord, puis quadruple."
+      },
+      {
+        "question": "Quand l'embargo pétrolier de 1973 est-il levé ?",
+        "answer": "En mars 1974, alors que se dessine la perspective d'un accord entre Israël et la Syrie."
+      },
+      {
+        "question": "Quelle institution naît le 18 novembre 1974 en réponse à la crise pétrolière ?",
+        "answer": "L'Agence internationale de l'énergie, créée par dix-sept pays consommateurs et hébergée par l'OCDE à Paris."
+      }
+    ]
+  },
+  {
+    "slug": "trou-d-ozone-mai-1985-la-mesure-antarctique-qui-a-conduit-au-protocole-de",
+    "title": "Trou d'ozone, mai 1985 : la mesure antarctique qui a conduit au protocole de Montréal",
+    "summary": "En mai 1985, des chercheurs du British Antarctic Survey publient dans la revue Nature des mesures montrant que l'ozone baisse au-dessus de l'Antarctique à chaque printemps austral. Deux ans plus tard, le 16 septembre 1987, le protocole de Montréal organise la sortie des chlorofluorocarbones. Selon le PNUE, environ 99 % des substances qui appauvrissent la couche d'ozone ont depuis été éliminées.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En mai 1985, le British Antarctic Survey publie dans Nature des mesures des stations Halley et Faraday : l'ozone y baisse depuis le milieu des années 1970, à chaque retour du soleil au printemps.",
+      "Le protocole de Montréal est adopté le 16 septembre 1987, entre en vigueur en 1989 et devient en 2008 le premier accord environnemental de l'ONU ratifié par tous les pays.",
+      "Environ 99 % des substances appauvrissant l'ozone ont été éliminées ; le PNUE attend la fermeture du trou antarctique dans les années 2060."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des alertes dès les années 1970",
+        "text": "Selon le Programme des Nations unies pour l'environnement (PNUE), des scientifiques avertissent dès le milieu des années 1970 que des produits chimiques fabriqués par l'homme, présents dans les aérosols, les mousses, les réfrigérateurs et les climatiseurs, endommagent la couche d'ozone. Il s'agit notamment des chlorofluorocarbones (CFC), utilisés en réfrigération, en climatisation et comme solvants industriels, rappelle la division antarctique du gouvernement australien."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mai 1985 : les mesures de Halley et Faraday",
+        "text": "La surveillance de l'ozone au-dessus de l'Antarctique remonte à l'Année géophysique internationale de 1957-1958. En mai 1985, le British Antarctic Survey publie dans la revue Nature des mesures montrant que l'ozone au-dessus des stations Halley et Faraday baisse régulièrement chaque printemps, au retour du soleil, depuis le milieu des années 1970. La destruction a lieu dans la stratosphère, à environ 20 kilomètres d'altitude."
+      },
+      {
+        "kind": "fait",
+        "heading": "De Vienne à Montréal",
+        "text": "La même année 1985, la convention de Vienne fixe le cadre de la coopération. Le protocole de Montréal est adopté le 16 septembre 1987 et entre en vigueur en 1989. Il organise la fin de la production et de la consommation des CFC, des halons et du tétrachlorure de carbone en 2000, puis du méthylchloroforme en 2005, selon la division antarctique australienne. En 2008, il devient le premier et le seul accord environnemental de l'ONU ratifié par tous les pays du monde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan et une suite",
+        "text": "Le PNUE estime qu'environ 99 % des substances appauvrissant la couche d'ozone ont été éliminées et qu'environ deux millions de personnes sont ainsi préservées chaque année d'un cancer de la peau. L'amendement de Kigali, adopté en 2016 et entré en vigueur en 2019, étend le protocole aux hydrofluorocarbures (HFC), gaz qui ne détruisent pas l'ozone mais réchauffent le climat."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Le protocole de Montréal est souvent cité comme le modèle d'un accord environnemental qui fonctionne, au moment où les négociations climatiques peinent à aboutir. Les dates de rétablissement restent des projections : le PNUE évoque une fermeture du trou antarctique dans les années 2060, tandis que la page australienne de 2010 citait un retour aux niveaux des années 1950 vers 2080. L'écart reflète des estimations faites à des dates et selon des références différentes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNUE : Rebuilding the ozone layer, how the world came together for the ultimate repair job",
+        "url": "https://www.unep.org/en/news-and-stories/story/rebuilding-ozone-layer-how-world-came-together-ultimate-repair-job"
+      },
+      {
+        "label": "Division antarctique australienne : 25th anniversary of the discovery of the ozone hole (7 mai 2010)",
+        "url": "https://www.antarctica.gov.au/news/2010/25th-anniversary-of-the-discovery-of-the-ozone-hole/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel organisme publie en mai 1985 dans Nature les mesures révélant le trou d'ozone ?",
+        "answer": "Le British Antarctic Survey, à partir des mesures des stations Halley et Faraday en Antarctique."
+      },
+      {
+        "question": "Quand le protocole de Montréal est-il adopté ?",
+        "answer": "Le 16 septembre 1987 ; il entre en vigueur en 1989."
+      },
+      {
+        "question": "Quelle particularité le protocole de Montréal atteint-il en 2008 ?",
+        "answer": "Il devient le premier et le seul accord environnemental de l'ONU ratifié par tous les pays du monde."
+      },
+      {
+        "question": "Quelle part des substances qui appauvrissent la couche d'ozone a été éliminée, selon le PNUE ?",
+        "answer": "Environ 99 %."
+      },
+      {
+        "question": "Que vise l'amendement de Kigali au protocole de Montréal ?",
+        "answer": "Les hydrofluorocarbures (HFC), gaz qui ne détruisent pas l'ozone mais réchauffent le climat."
+      }
+    ]
+  },
+  {
     "slug": "acier-bruxelles-fixe-pour-de-bon-le-partage-de-ses-quotas-d-importation-entre",
     "title": "Acier : Bruxelles fixe pour de bon le partage de ses quotas d'importation entre pays",
     "summary": "Le 18 décembre 2026, la Commission européenne a publié un nouvel acte d'exécution qui répartit entre les partenaires commerciaux de l'Union les 18,3 millions de tonnes d'acier importables chaque année sans droit de douane. Il remplace un premier texte adopté en urgence en juin 2026, valable six mois seulement, et s'appliquera à partir du 1er janvier 2027, sans limite de durée. Trois partenaires liés à l'UE par un accord de libre-échange obtiennent un meilleur accès. Faits tirés du communiqué de la Commission et d'une dépêche d'Argus Media sur l'entrée en vigueur du régime le 1er juillet.",

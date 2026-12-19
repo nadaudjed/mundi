@@ -1,5 +1,727 @@
 [
   {
+    "slug": "unite-astronomique-depuis-2012-la-regle-du-systeme-solaire-mesure-149-597-870",
+    "title": "Unité astronomique : depuis 2012, la règle du Système solaire mesure 149 597 870 700 m",
+    "summary": "L'unité astronomique, notée au, sert à exprimer les distances dans le Système solaire. Longtemps calculée à partir d'une constante liée au mouvement de la Terre, elle est fixée depuis août 2012, par une résolution de l'Union astronomique internationale, à 149 597 870 700 mètres exactement. Sources : résolution B2 de 2012, Observatoire de Paris et NIST.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Union astronomique internationale, réunie à Pékin en août 2012, a défini l'unité astronomique comme une unité conventionnelle de longueur égale à 149 597 870 700 mètres exactement, avec le seul symbole « au ».",
+      "L'ancienne définition dépendait de la constante de Gauss, issue d'une ancienne mesure du mouvement moyen de la Terre autour du Soleil, si bien que sa valeur en mètres dépendait des observations et de la théorie utilisées.",
+      "L'unité astronomique figure parmi les unités hors du Système international dont l'usage est accepté avec lui ; le parsec est défini à partir d'elle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une unité pour les distances du Système solaire",
+        "text": "À l'échelle des planètes, le kilomètre devient peu pratique. Les astronomes utilisent donc l'unité astronomique, notée au. Lors de sa XXVIIIe assemblée générale, tenue à Pékin du 20 au 31 août 2012, l'Union astronomique internationale (UAI) a adopté la résolution B2, officiellement le 30 août selon l'Observatoire de Paris. Elle définit l'unité astronomique comme une unité conventionnelle de longueur égale à 149 597 870 700 mètres exactement, et fait de « au » le seul symbole à utiliser. Des chercheurs de l'Observatoire de Paris ont joué un rôle majeur dans le groupe de travail qui a proposé ce texte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la nouvelle définition a remplacé",
+        "text": "Avant 2012, l'unité astronomique n'était pas fixée en mètres. Sa définition passait par la constante gravitationnelle de Gauss, notée k, fixée par convention à 0,017 202 098 95. Selon le SYRTE, laboratoire de l'Observatoire de Paris, ce nombre venait d'une ancienne mesure du mouvement moyen de la Terre autour du Soleil. La longueur de l'unité en mètres devait alors être déterminée par l'expérience, et dépendait de la théorie du mouvement et des observations employées. Cette définition, fondée sur un concept newtonien, était aussi difficile à transposer dans le cadre de la relativité générale, et elle ne donnait pas un accès direct au paramètre de masse du Soleil."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une unité acceptée à côté du Système international",
+        "text": "L'unité astronomique n'est pas une unité du Système international (SI), dont l'unité de longueur est le mètre. Mais elle fait partie des unités dont l'usage est accepté avec le SI : le tableau publié par le NIST, l'institut américain de métrologie, la mentionne avec la valeur 1 au = 149 597 870 700 m, en renvoyant à la résolution B2 de 2012. Le parsec, autre unité des astronomes, en découle : c'est la distance à laquelle une unité astronomique est vue sous un angle d'une seconde d'arc, rappelle l'Observatoire de Paris."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi fixer un nombre plutôt que mesurer",
+        "text": "Le choix de 2012 suit une logique proche de celle du mètre : plutôt que de faire dépendre une unité d'une mesure qui s'affine sans cesse, on la fixe une fois pour toutes. Selon l'Observatoire de Paris, la précision des mesures modernes des distances dans le Système solaire rendait l'ancienne procédure inutile. Avec une valeur exacte en mètres, la même unité sert à tous les calculs, quelle que soit l'échelle de temps utilisée, et il devient plus simple de traiter d'éventuelles variations de la masse du Soleil. Cela ne change rien aux distances réelles : c'est seulement la règle qui sert à les exprimer qui est désormais stable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Union astronomique internationale — Résolution B2 de 2012 sur l'unité astronomique (site du SYRTE, Observatoire de Paris)",
+        "url": "https://syrte.obspm.fr/IAU_resolutions/IAUResol_2012_0.html"
+      },
+      {
+        "label": "SYRTE, Observatoire de Paris — Raisons et conséquences de la redéfinition de l'unité astronomique",
+        "url": "https://syrte.obspm.fr/IAU_resolutions/Sumredef_au.html"
+      },
+      {
+        "label": "Observatoire de Paris — The new definition of the astronomical unit",
+        "url": "https://observatoiredeparis.psl.eu/the-new-definition-of-the-astronomical-unit.html"
+      },
+      {
+        "label": "NIST — Unités hors SI acceptées pour usage avec le SI",
+        "url": "https://www.nist.gov/node/1579591"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien mesure exactement une unité astronomique depuis 2012 ?",
+        "answer": "149 597 870 700 mètres exactement, selon la résolution B2 de l'Union astronomique internationale."
+      },
+      {
+        "question": "Quel est le seul symbole autorisé pour l'unité astronomique ?",
+        "answer": "« au »."
+      },
+      {
+        "question": "Sur quoi reposait l'unité astronomique avant 2012 ?",
+        "answer": "Sur la constante gravitationnelle de Gauss, issue d'une ancienne mesure du mouvement moyen de la Terre autour du Soleil ; sa valeur en mètres dépendait des observations."
+      },
+      {
+        "question": "Comment le parsec est-il défini à partir de l'unité astronomique ?",
+        "answer": "C'est la distance à laquelle une unité astronomique est vue sous un angle d'une seconde d'arc."
+      },
+      {
+        "question": "L'unité astronomique fait-elle partie du Système international d'unités ?",
+        "answer": "Non, mais son usage est accepté avec le SI."
+      }
+    ]
+  },
+  {
+    "slug": "parite-de-pouvoir-d-achat-comparer-les-pays-sans-l-illusion-des-taux-de-change",
+    "title": "Parité de pouvoir d'achat : comparer les pays sans l'illusion des taux de change",
+    "summary": "Pour comparer le PIB ou la consommation de pays qui n'ont ni la même monnaie ni les mêmes prix, les statisticiens n'utilisent pas les taux de change du marché mais des parités de pouvoir d'achat. Dans l'Union européenne, elles servent à exprimer les agrégats en standard de pouvoir d'achat, une monnaie artificielle commune. Définitions d'Eurostat et de l'Insee.",
+    "topic": "economie",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une parité de pouvoir d'achat indique combien d'unités de chaque monnaie il faut pour acheter un même ensemble de biens et de services, représentatif de la consommation de chaque pays.",
+      "Le standard de pouvoir d'achat est une monnaie artificielle : on l'obtient en divisant un agrégat en monnaie nationale à prix courants par la parité de pouvoir d'achat, ce qui gomme les écarts de niveau de prix.",
+      "Le PIB par habitant en standard de pouvoir d'achat est publié par rapport à la moyenne de l'UE, fixée à 100 ; il sert à comparer les pays entre eux, pas à suivre un pays dans le temps."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un taux de conversion fondé sur les prix",
+        "text": "L'Insee décrit la parité de pouvoir d'achat (PPA) comme un taux de conversion monétaire qui permet d'exprimer dans une unité commune les pouvoirs d'achat des différentes monnaies. Eurostat la présente comme un indicateur des écarts de niveau de prix entre pays : elle indique combien d'unités monétaires coûte, dans chaque pays, une même quantité de biens et de services. Ce panier est construit pour représenter la consommation type de chaque pays. Si un même panier coûte plus cher, en monnaie commune, dans un pays que dans un autre, c'est que les prix y sont plus élevés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi pas les taux de change ?",
+        "text": "Convertir un PIB avec le taux de change du marché paraît plus simple, mais Eurostat juge ces taux inadaptés pour comparer des volumes de revenu ou de dépense. Les taux de change reflètent aussi d'autres facteurs, comme les échanges de devises sur les marchés et les anticipations des investisseurs, et non seulement ce qu'une monnaie permet d'acheter sur place. Convertir les dépenses en monnaie nationale avec les PPA permet, selon Eurostat, de gommer les écarts de niveau de prix entre pays dus aux fluctuations des taux de change."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le standard de pouvoir d'achat, une monnaie qui n'existe pas",
+        "text": "Dans les statistiques européennes, les montants convertis avec les PPA sont exprimés en standard de pouvoir d'achat (SPA). L'Insee le définit comme une unité monétaire artificielle qui élimine les différences de niveaux de prix entre les pays. Les agrégats en SPA s'obtiennent en divisant les agrégats en monnaie nationale à prix courants par les PPA. L'indicateur le plus connu est le PIB par habitant en SPA : Eurostat l'exprime par rapport à l'Union européenne, dont la moyenne vaut 100. Un indice supérieur à 100 signifie que le PIB par habitant du pays dépasse la moyenne de l'UE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil de comparaison, avec ses limites",
+        "text": "Les PPA répondent à une question précise : à prix égaux, quel pays produit ou consomme le plus par habitant ? Elles ne servent pas à mesurer la croissance d'un pays au fil des ans : Eurostat précise que l'indice de PIB par habitant en SPA est conçu pour les comparaisons entre pays, et non dans le temps. L'Insee met aussi en garde contre la surinterprétation des écarts entre pays dont les indices sont proches, en raison des incertitudes sur les prix collectés, les données et les méthodes de calcul. Un écart de quelques points entre deux pays voisins dans le classement ne dit donc pas grand-chose ; ce sont les grandes différences qui sont significatives."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Glossaire : parités de pouvoir d'achat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Purchasing_power_parities_(PPPs)"
+      },
+      {
+        "label": "Eurostat — Glossaire : PIB par habitant en standard de pouvoir d'achat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:GDP_per_capita_in_purchasing_power_standards"
+      },
+      {
+        "label": "Eurostat — Parités de pouvoir d'achat, informations sur les données",
+        "url": "https://ec.europa.eu/eurostat/fr/web/purchasing-power-parities/information-data"
+      },
+      {
+        "label": "Insee — Définition : parité de pouvoir d'achat",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1923"
+      },
+      {
+        "label": "Insee — Définition : standard de pouvoir d'achat",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1191"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure une parité de pouvoir d'achat ?",
+        "answer": "Combien d'unités de chaque monnaie il faut pour acheter un même ensemble de biens et de services ; elle reflète les écarts de niveau de prix entre pays."
+      },
+      {
+        "question": "Pourquoi Eurostat juge-t-il les taux de change inadaptés aux comparaisons de PIB ?",
+        "answer": "Parce qu'ils reflètent aussi les échanges de devises et les anticipations des marchés, pas seulement ce qu'une monnaie permet d'acheter."
+      },
+      {
+        "question": "Qu'est-ce que le standard de pouvoir d'achat ?",
+        "answer": "Une unité monétaire artificielle qui élimine les différences de niveaux de prix entre pays ; on divise un agrégat en monnaie nationale par la PPA pour l'obtenir."
+      },
+      {
+        "question": "Que signifie un PIB par habitant en SPA égal à 120 ?",
+        "answer": "Que le PIB par habitant du pays dépasse la moyenne de l'Union européenne, fixée à 100."
+      },
+      {
+        "question": "Peut-on suivre l'évolution d'un pays dans le temps avec son PIB par habitant en SPA ?",
+        "answer": "Non, cet indice est conçu pour comparer les pays entre eux, pas pour suivre un pays dans le temps."
+      }
+    ]
+  },
+  {
+    "slug": "matiere-critique-comment-l-europe-et-les-etats-unis-decident-qu-un-minerai-l-est",
+    "title": "Matière critique : comment l'Europe et les États-Unis décident qu'un minerai l'est",
+    "summary": "Une matière première n'est pas « critique » par nature : elle le devient au terme d'une évaluation officielle, refaite à intervalles réguliers. L'Union européenne croise deux critères, l'importance économique et le risque d'approvisionnement ; sa liste est passée de 14 matières en 2011 à 34 en 2023. Les États-Unis, eux, modélisent l'effet de perturbations commerciales sur leur économie ; leur liste finale de 2025 compte 60 minéraux. Les méthodes diffèrent, et une matière peut figurer sur une liste et pas sur l'autre.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour la Commission européenne, une matière est critique si elle a à la fois une forte importance économique pour l'UE et un risque élevé de rupture d'approvisionnement ; l'évaluation est refaite tous les trois ans.",
+      "La liste européenne a grossi à chaque révision : 14 matières critiques en 2011, 20 en 2014, 27 en 2017, 30 en 2020 et 34 en 2023, sur 70 candidates évaluées cette dernière année.",
+      "Aux États-Unis, l'USGS estime l'effet de plus de 1 200 scénarios de perturbation commerciale sur plus de 400 industries ; la liste finale de 2025 compte 60 minéraux, dont 10 nouveaux comme le cuivre, l'argent et l'uranium."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux critères croisés dans la méthode européenne",
+        "text": "La Commission européenne évalue à l'échelle de l'UE un large éventail de matières premières non énergétiques et non agricoles. Elle retient deux paramètres. L'importance économique mesure le poids d'une matière pour l'économie européenne : on regarde ses usages finaux et la valeur ajoutée des secteurs industriels qui l'emploient, corrigée par un indice de substitution. Le risque d'approvisionnement reflète le risque de rupture : il tient compte de la concentration de la production entre pays, de la gouvernance de ces pays et des échanges commerciaux ; la substitution et le recyclage y comptent comme des facteurs qui réduisent le risque. Une matière n'est déclarée critique que si elle dépasse les seuils sur les deux critères à la fois. Le Centre commun de recherche de la Commission précise que l'exercice, piloté par la direction générale chargée du marché intérieur, a lieu tous les trois ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une liste qui s'allonge à chaque révision",
+        "text": "La première liste européenne, en 2011, retenait 14 matières critiques sur 41 évaluées. Elle en comptait 20 sur 54 en 2014, puis 27 sur 78 en 2017, avec une méthode affinée, et 30 en 2020. La cinquième évaluation, en 2023, a passé en revue 70 matières candidates, soit 67 matières individuelles et trois groupes, et a abouti à 34 matières critiques. Parmi elles, l'UE distingue des matières dites stratégiques, au nombre de 16, jugées essentielles pour les technologies de la transition et de la défense. Le cuivre et le nickel ne franchissent pas les seuils de criticité, mais figurent tout de même parmi les matières stratégiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Aux États-Unis, un modèle de chocs commerciaux",
+        "text": "Le Service géologique des États-Unis (USGS) suit une autre logique. Il a construit un modèle économique qui estime les effets d'une perturbation des échanges de minerais sur l'économie américaine. Quatre-vingt-quatre produits minéraux sont regroupés en chaînes d'approvisionnement, et l'analyse examine plus de 400 industries et plus de 1 200 scénarios de perturbation. La probabilité de chaque scénario est multipliée par son impact pour obtenir un niveau de risque. Si ce risque est élevé, accru ou modéré, le produit est proposé pour la liste ; s'il est limité, l'USGS vérifie encore s'il n'existe qu'un seul producteur national, ce qui suffit à le proposer. La liste finale de 2025, publiée le 6 novembre 2025, compte 60 minéraux : les 50 de la liste de 2022 et 10 nouveaux, dont le bore, le cuivre, le plomb, le charbon métallurgique, la potasse, l'argent et l'uranium."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que dit, et ne dit pas, le mot « critique »",
+        "text": "Ces listes ne classent pas les matières entre elles : elles désignent un ensemble à surveiller, qui oriente ensuite les politiques publiques. Comme chaque méthode repose sur des critères, des données et des seuils propres, les résultats divergent : le cuivre, par exemple, entre dans la liste américaine de 2025 alors qu'il ne franchit pas les seuils européens de criticité. Les listes changent aussi dans le temps, au gré des nouvelles données et des révisions de méthode. Une matière « critique » est donc une matière jugée vulnérable par un pays, à une date donnée, selon une grille donnée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne : matières premières critiques",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+      },
+      {
+        "label": "Centre commun de recherche (JRC) : les matières premières critiques de l'UE",
+        "url": "https://rmis.jrc.ec.europa.eu/eu-critical-raw-materials"
+      },
+      {
+        "label": "USGS : publication de la liste finale 2025 des minéraux critiques",
+        "url": "https://www.usgs.gov/news/science-snippet/interior-department-releases-final-2025-list-critical-minerals"
+      },
+      {
+        "label": "USGS : à propos de la liste 2025 des minéraux critiques",
+        "url": "https://www.usgs.gov/programs/mineral-resources-program/science/about-2025-list-critical-minerals"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "liste-ue-matieres-critiques-evolution",
+        "kind": "comparaison",
+        "headline": "La liste européenne des matières critiques est passée de 14 à 34 matières entre 2011 et 2023",
+        "source": {
+          "label": "Commission européenne : matières premières critiques",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+        },
+        "asOf": "2023-12-31",
+        "note": "La liste de 2014 comptait 20 matières.",
+        "imageQuery": "mineral ore samples",
+        "items": [
+          {
+            "value": 14,
+            "unit": "matières",
+            "label": "Liste de 2011",
+            "scope": "Union européenne",
+            "period": "2011"
+          },
+          {
+            "value": 27,
+            "unit": "matières",
+            "label": "Liste de 2017",
+            "scope": "Union européenne",
+            "period": "2017"
+          },
+          {
+            "value": 30,
+            "unit": "matières",
+            "label": "Liste de 2020",
+            "scope": "Union européenne",
+            "period": "2020"
+          },
+          {
+            "value": 34,
+            "unit": "matières",
+            "label": "Liste de 2023",
+            "scope": "Union européenne",
+            "period": "2023"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "usgs-liste-2025-mineraux",
+        "kind": "stat",
+        "headline": "La liste américaine de 2025 compte 60 minéraux critiques, dont 10 nouveaux",
+        "source": {
+          "label": "USGS : publication de la liste finale 2025 des minéraux critiques",
+          "url": "https://www.usgs.gov/news/science-snippet/interior-department-releases-final-2025-list-critical-minerals"
+        },
+        "asOf": "2025-11-06",
+        "imageQuery": "copper cathode sheets",
+        "measure": {
+          "value": 60,
+          "unit": "minéraux",
+          "label": "Minéraux sur la liste finale de 2025",
+          "scope": "États-Unis",
+          "period": "2025"
+        },
+        "context": "Parmi les ajouts : cuivre, argent, uranium, potasse et charbon métallurgique."
+      },
+      {
+        "id": "deux-criteres-ue",
+        "kind": "explication",
+        "headline": "Méthode européenne : deux critères à franchir en même temps",
+        "source": {
+          "label": "Commission européenne : matières premières critiques",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "mining conveyor belt",
+        "steps": [
+          {
+            "label": "Importance économique",
+            "text": "Usages finaux de la matière et valeur ajoutée des secteurs qui l'emploient, corrigées par un indice de substitution.",
+            "nature": "fait"
+          },
+          {
+            "label": "Risque d'approvisionnement",
+            "text": "Concentration de la production, gouvernance des pays producteurs et échanges ; substitution et recyclage réduisent le risque.",
+            "nature": "fait"
+          },
+          {
+            "label": "Verdict",
+            "text": "Seule une matière qui dépasse les seuils sur les deux critères entre dans la liste des matières critiques.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels sont les deux critères de la méthode européenne pour déclarer une matière critique ?",
+        "answer": "L'importance économique pour l'UE et le risque de rupture d'approvisionnement ; une matière doit franchir les seuils sur les deux à la fois."
+      },
+      {
+        "question": "À quel rythme l'UE refait-elle son évaluation des matières premières critiques ?",
+        "answer": "Tous les trois ans."
+      },
+      {
+        "question": "Combien de matières critiques comptait la liste européenne en 2011, puis en 2023 ?",
+        "answer": "14 matières en 2011 et 34 en 2023."
+      },
+      {
+        "question": "Comment l'USGS juge-t-il qu'un minéral est critique pour les États-Unis ?",
+        "answer": "Il modélise plus de 1 200 scénarios de perturbation commerciale et multiplie leur probabilité par leur impact sur l'économie américaine."
+      },
+      {
+        "question": "Combien de minéraux compte la liste américaine finale de 2025 ?",
+        "answer": "60 minéraux, dont 10 nouveaux par rapport à la liste de 2022, comme le cuivre, l'argent et l'uranium."
+      }
+    ]
+  },
+  {
+    "slug": "merit-order-pourquoi-le-gaz-fixe-souvent-le-prix-de-gros-de-l-electricite",
+    "title": "Merit order : pourquoi le gaz fixe souvent le prix de gros de l'électricité",
+    "summary": "Sur les marchés de gros européens, les centrales sont appelées par ordre de coût marginal croissant : d'abord le solaire, l'éolien et l'hydraulique au fil de l'eau, puis le nucléaire, enfin les centrales thermiques. C'est la logique du « merit order », ou préséance économique. Le prix d'une heure ou d'un quart d'heure est alors tiré par la dernière centrale nécessaire, souvent une centrale à gaz. La Commission de régulation de l'énergie (CRE) relève qu'en 2025 la France a connu 1 807 heures à 100 €/MWh ou plus, et 513 heures à prix négatif.",
+    "topic": "energie",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le coût marginal est le coût supplémentaire de la dernière unité produite : quasi nul pour l'éolien et le solaire, il est élevé pour les centrales qui brûlent du combustible.",
+      "Les centrales sont appelées par coût marginal croissant ; selon le Centre commun de recherche de la Commission, les centrales au gaz sont souvent l'unité marginale qui fixe le prix de gros.",
+      "Selon la CRE, quand une centrale à gaz est nécessaire, le prix dépasse généralement 100 €/MWh ; quand la demande est couverte par le renouvelable ou le nucléaire, il peut être faible, nul, voire négatif."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Appeler d'abord ce qui coûte le moins à produire",
+        "text": "Le coût marginal est le coût supplémentaire induit par la dernière unité produite. Pour l'éolien et le photovoltaïque, il est considéré comme nul : le vent et le soleil ne s'achètent pas. Pour une centrale thermique, il inclut le coût du combustible ; les émissions de CO2 peuvent aussi y être comptées comme un coût variable supplémentaire. Le principe du merit order consiste à faire appel aux moyens de production au fur et à mesure, par coûts marginaux croissants. Le site d'information Connaissance des énergies décrit l'ordre habituel : l'électricité dite fatale, l'hydraulique au fil de l'eau, l'éolien et le solaire, puis le nucléaire, puis les centrales thermiques, et enfin les barrages de retenue."
+      },
+      {
+        "kind": "fait",
+        "heading": "La dernière centrale nécessaire donne le prix",
+        "text": "Dans le couplage journalier des marchés européens, un seul prix émerge pour chaque quart d'heure et chaque zone de marché, rappelle la CRE ; depuis le 1er octobre 2025, ce pas de temps est de 15 minutes. Ce prix repose notamment sur le coût marginal de production qui détermine l'ordre d'appel des centrales. Une étude du Centre commun de recherche de la Commission européenne, publiée en août 2023, souligne que les centrales au gaz naturel sont souvent l'unité marginale du merit order."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des prix très hauts ou négatifs selon les heures",
+        "text": "Selon le rapport de la CRE sur l'économie du système électrique français, publié en septembre 2026, les prix sont faibles, voire nuls ou négatifs, lorsque la demande est couverte par des moyens à faible coût marginal, renouvelables ou nucléaire. Quand une centrale à gaz est nécessaire pour équilibrer le système, ils dépassent son coût marginal, généralement plus de 100 €/MWh. En 2025, la France a compté 1 807 heures à 100 €/MWh ou plus, contre 606 heures en moyenne sur 2010-2020, et 513 heures à prix négatif, contre 179 sur cette même période."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un mécanisme discuté",
+        "text": "Ce lien entre gaz et électricité est discuté : l'étude du Centre commun de recherche, consacrée à 2022 et à 2030, relève que beaucoup ont demandé de découpler les deux prix. Le merit order a aussi des limites connues : il ne prend en compte que les coûts variables et la pénétration des énergies intermittentes tend à faire baisser les prix de gros, ce qui a conduit à créer un mécanisme de capacité. La CRE note toutefois que la hausse de la part des renouvelables réduit la dépendance du prix français au gaz, plus volatil."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CRE : Économie du système électrique français hexagonal (septembre 2026)",
+        "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/CRE_Economie_du_systeme_electrique_francais.pdf"
+      },
+      {
+        "label": "Centre commun de recherche (JRC) : The Merit Order and Price-Setting Dynamics in European Electricity Markets",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC134300"
+      },
+      {
+        "label": "Connaissance des énergies : qu'est-ce que la logique de merit order ?",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/electricite-quest-ce-que-la-logique-de-merit-order"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on le coût marginal d'une centrale électrique ?",
+        "answer": "Le coût supplémentaire induit par la dernière unité d'électricité produite ; il est considéré comme nul pour l'éolien et le solaire."
+      },
+      {
+        "question": "Selon quel principe le merit order appelle-t-il les centrales ?",
+        "answer": "Il les appelle au fur et à mesure, par ordre de coût marginal croissant."
+      },
+      {
+        "question": "Quel type de centrale est souvent l'unité marginale sur les marchés européens de l'électricité ?",
+        "answer": "La centrale au gaz naturel, selon le Centre commun de recherche de la Commission européenne."
+      },
+      {
+        "question": "Combien d'heures à prix négatif la France a-t-elle connues en 2025, selon la CRE ?",
+        "answer": "513 heures, contre 179 en moyenne sur 2010-2020."
+      }
+    ]
+  },
+  {
+    "slug": "pouvoir-de-rechauffement-global-la-regle-qui-compare-le-methane-et-le-co2",
+    "title": "Pouvoir de réchauffement global : la règle qui compare le méthane et le CO2",
+    "summary": "Pour additionner des gaz à effet de serre très différents, les inventaires d'émissions les convertissent en « équivalent CO2 » grâce au pouvoir de réchauffement global (PRG). Le CO2 vaut 1 par définition ; sur 100 ans, le méthane vaut de 27 à 30, le protoxyde d'azote 273 et le gaz SF6 24 300, selon le sixième rapport du GIEC publié en 2021. L'Agence américaine de protection de l'environnement (EPA) rappelle que le résultat dépend de l'horizon choisi : sur 20 ans, le méthane vaut de 81 à 83.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le PRG mesure l'énergie qu'absorbe l'émission d'une tonne d'un gaz sur une période donnée, comparée à celle d'une tonne de CO2, dont le PRG vaut 1 par définition.",
+      "Sur 100 ans, les valeurs du sixième rapport du GIEC sont de 27,0 pour le méthane d'origine non fossile, 29,8 pour le méthane fossile, 273 pour le protoxyde d'azote et 24 300 pour l'hexafluorure de soufre.",
+      "Le choix de l'horizon change le poids des gaz à courte durée de vie : le méthane, qui reste environ une décennie dans l'air, vaut 27 à 30 sur 100 ans mais 81 à 83 sur 20 ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une unité commune pour additionner les gaz",
+        "text": "Un pays ou une entreprise émet du dioxyde de carbone, mais aussi du méthane, du protoxyde d'azote ou des gaz fluorés. Ces gaz ne retiennent pas la chaleur de la même façon et ne restent pas aussi longtemps dans l'atmosphère. Le pouvoir de réchauffement global, ou PRG, sert à les ramener à une même mesure. L'EPA le définit comme la quantité d'énergie qu'absorbera l'émission d'une tonne d'un gaz sur une période donnée, comparée à l'émission d'une tonne de CO2. Le CO2 a, par définition, un PRG de 1, quelle que soit la période. Le PRG fournit ainsi une unité commune qui permet d'additionner les estimations d'émissions des différents gaz : c'est l'équivalent CO2 des inventaires nationaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des valeurs révisées par le GIEC",
+        "text": "La période retenue le plus souvent est de 100 ans. Les valeurs de référence viennent des rapports d'évaluation du GIEC. Dans le sixième, publié en 2021, le méthane d'origine non fossile a un PRG à 100 ans de 27,0 et le méthane fossile de 29,8, d'après le tableau compilé en 2024 par le GHG Protocol. Le rapport précédent donnait 28 et 30. Le protoxyde d'azote atteint 273 ; il reste en moyenne plus de 100 ans dans l'atmosphère. Les gaz fluorés vont beaucoup plus loin : 1 530 pour le HFC-134a et 24 300 pour l'hexafluorure de soufre (SF6). L'EPA note que les PRG de ces gaz peuvent se compter en milliers ou en dizaines de milliers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Vingt ans ou cent ans, un choix qui n'est pas neutre",
+        "text": "Le méthane réchauffe fortement, mais ne reste dans l'air qu'environ une décennie en moyenne. Sur 100 ans, son effet est donc dilué : l'EPA indique un PRG de 27 à 30, contre 81 à 83 sur 20 ans. Mesurer sur 20 ans donne donc plus de poids aux gaz à courte durée de vie comme le méthane ; mesurer sur 100 ans réduit leur part par rapport au CO2. Les deux chiffres sont exacts : ils répondent à des questions différentes. Pour comparer deux bilans en équivalent CO2, il faut donc vérifier quel horizon et quelle édition du GIEC ont servi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA : Understanding Global Warming Potentials",
+        "url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials"
+      },
+      {
+        "label": "GHG Protocol : IPCC Global Warming Potential Values, version 2.0 (août 2024)",
+        "url": "https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "prg-100-ans-quatre-gaz",
+        "kind": "comparaison",
+        "headline": "Sur 100 ans, une tonne de protoxyde d'azote réchauffe autant que 273 tonnes de CO2",
+        "source": {
+          "label": "GHG Protocol : IPCC Global Warming Potential Values, version 2.0 (août 2024)",
+          "url": "https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf"
+        },
+        "asOf": "2024-08-07",
+        "note": "Valeurs du sixième rapport du GIEC ; le PRG du CO2 vaut 1 par définition.",
+        "imageQuery": "electrical substation switchgear",
+        "items": [
+          {
+            "value": 1,
+            "unit": "PRG",
+            "label": "Dioxyde de carbone",
+            "scope": "monde",
+            "period": "horizon 100 ans, AR6"
+          },
+          {
+            "value": 29.8,
+            "unit": "PRG",
+            "label": "Méthane fossile",
+            "scope": "monde",
+            "period": "horizon 100 ans, AR6",
+            "decimals": 1
+          },
+          {
+            "value": 273,
+            "unit": "PRG",
+            "label": "Protoxyde d'azote",
+            "scope": "monde",
+            "period": "horizon 100 ans, AR6"
+          },
+          {
+            "value": 24300,
+            "unit": "PRG",
+            "label": "Hexafluorure de soufre",
+            "scope": "monde",
+            "period": "horizon 100 ans, AR6"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "methane-prg-revision",
+        "kind": "comparaison",
+        "headline": "Méthane non fossile : un PRG à 100 ans de 28 dans l'AR5, de 27,0 dans l'AR6",
+        "source": {
+          "label": "GHG Protocol : IPCC Global Warming Potential Values, version 2.0 (août 2024)",
+          "url": "https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf"
+        },
+        "asOf": "2024-08-07",
+        "imageQuery": "cattle barn interior",
+        "items": [
+          {
+            "value": 28,
+            "unit": "PRG",
+            "label": "Cinquième rapport du GIEC",
+            "scope": "méthane non fossile",
+            "period": "horizon 100 ans, AR5"
+          },
+          {
+            "value": 27,
+            "unit": "PRG",
+            "label": "Sixième rapport du GIEC",
+            "scope": "méthane non fossile",
+            "period": "horizon 100 ans, AR6",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "prg-mode-emploi",
+        "kind": "explication",
+        "headline": "Comment le PRG transforme des tonnes de gaz en équivalent CO2",
+        "source": {
+          "label": "EPA : Understanding Global Warming Potentials",
+          "url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "factory chimney smoke",
+        "steps": [
+          {
+            "label": "Choisir un horizon",
+            "text": "La période la plus utilisée est de 100 ans ; on peut aussi raisonner sur 20 ans.",
+            "nature": "fait"
+          },
+          {
+            "label": "Comparer au CO2",
+            "text": "Le PRG compare l'énergie absorbée par une tonne d'un gaz à celle d'une tonne de CO2, qui vaut 1.",
+            "nature": "fait"
+          },
+          {
+            "label": "Additionner",
+            "text": "Ramenés à cette unité commune, les gaz s'additionnent dans un même bilan d'émissions.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure le pouvoir de réchauffement global (PRG) d'un gaz ?",
+        "answer": "L'énergie qu'absorbe l'émission d'une tonne de ce gaz sur une période donnée, comparée à celle d'une tonne de CO2."
+      },
+      {
+        "question": "Quel est le PRG du dioxyde de carbone ?",
+        "answer": "1, par définition, quelle que soit la période retenue."
+      },
+      {
+        "question": "Quel est le PRG à 100 ans du protoxyde d'azote selon le sixième rapport du GIEC ?",
+        "answer": "273 : une tonne émise pèse autant que 273 tonnes de CO2 sur 100 ans."
+      },
+      {
+        "question": "Pourquoi le PRG du méthane est-il bien plus élevé sur 20 ans que sur 100 ans ?",
+        "answer": "Parce que le méthane ne reste qu'environ une décennie dans l'air : son PRG est de 81 à 83 sur 20 ans, contre 27 à 30 sur 100 ans."
+      }
+    ]
+  },
+  {
+    "slug": "cle-publique-cle-privee-le-chiffrement-a-deux-cles-qui-securise-internet",
+    "title": "Clé publique, clé privée : le chiffrement à deux clés qui sécurise Internet",
+    "summary": "La cryptographie asymétrique, ou à clé publique, repose sur une paire de clés : ce que l'une transforme, seule l'autre peut le défaire. L'une est gardée secrète, l'autre est diffusée à tous. Ce principe sert à chiffrer un message, à signer numériquement et à convenir d'une clé secrète, avec des algorithmes comme RSA ou Diffie-Hellman. Le laboratoire d'innovation de la CNIL rappelle qu'un futur ordinateur quantique menacerait ces systèmes, d'où la transition vers une cryptographie dite post-quantique.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans le chiffrement asymétrique, les clés fonctionnent par paires : la transformation faite par l'une ne peut être inversée que par l'autre ; la clé privée reste secrète, la clé publique est diffusée.",
+      "Pour chiffrer, on utilise la clé publique du destinataire et lui seul déchiffre avec sa clé privée ; pour signer, c'est l'inverse : la clé privée signe et n'importe qui vérifie avec la clé publique.",
+      "Selon la CNIL, l'algorithme quantique de Shor menace les systèmes à clé publique les plus utilisés, comme RSA et Diffie-Hellman, bien plus que les systèmes symétriques, pour lesquels il suffirait de doubler la taille des clés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux clés liées, l'une secrète, l'autre publique",
+        "text": "Dans la cryptographie classique, dite symétrique, la même clé sert à chiffrer et à déchiffrer : les deux correspondants doivent donc la partager à l'avance, sans qu'elle soit interceptée. La cryptographie à clé publique, ou asymétrique, contourne ce problème. La documentation de référence de Mozilla pour les développeurs la décrit comme un système dans lequel les clés fonctionnent par paires : la transformation réalisée par l'une des clés ne peut être inversée que par l'autre. L'une, la clé privée, est gardée secrète ; l'autre est rendue publique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Chiffrer, signer, s'accorder sur une clé",
+        "text": "Pour chiffrer, la clé publique sert à fermer le message et la clé privée à l'ouvrir : n'importe qui peut écrire de façon confidentielle au propriétaire de la clé privée, mais lui seul peut lire. Pour une signature numérique, le sens s'inverse : la clé privée signe et la clé publique vérifie, si bien que tout le monde peut contrôler une signature que seul le détenteur de la clé privée a pu produire. Parmi les systèmes couramment utilisés figurent RSA, pour la signature et le chiffrement, DSA, pour la signature, et Diffie-Hellman, pour l'accord de clé, ainsi que leurs variantes à courbes elliptiques, connues sous les abréviations ECDH et ECDSA."
+      },
+      {
+        "kind": "fait",
+        "heading": "La menace des ordinateurs quantiques",
+        "text": "La sécurité de ces systèmes repose sur des problèmes mathématiques jugés difficiles pour un ordinateur classique, comme la factorisation des grands nombres pour RSA ou le logarithme discret pour Diffie-Hellman et DSA. Dans un dossier publié en mars 2025, le laboratoire d'innovation numérique de la CNIL explique que l'algorithme quantique de Shor sait résoudre ces deux problèmes et menace donc les systèmes à clé publique les plus utilisés. Pour la cryptographie symétrique, il suffirait de doubler la taille des clés ; pour la cryptographie à clé publique, l'impact est bien plus grave. La CNIL signale aussi le risque de données chiffrées collectées dès aujourd'hui pour être déchiffrées plus tard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une transition progressive vers le post-quantique",
+        "text": "La réponse s'appelle cryptographie post-quantique : des algorithmes conçus pour résister aussi bien aux ordinateurs quantiques qu'aux ordinateurs classiques. Selon la CNIL, l'Agence nationale de la sécurité des systèmes d'information (ANSSI) recommande de les combiner, dans un premier temps, avec le chiffrement RSA et la cryptographie à courbes elliptiques, plutôt que de remplacer d'un coup des outils éprouvés. Le principe de la paire de clés, lui, reste au cœur de la sécurité des échanges en ligne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MDN Web Docs (Mozilla) : cryptographie à clé publique",
+        "url": "https://developer.mozilla.org/fr/docs/Glossary/public-key_cryptography/"
+      },
+      {
+        "label": "CNIL, LINC : Les clés pour comprendre la cryptographie (mars 2025)",
+        "url": "https://linc.cnil.fr/sites/linc/files/2025-03/les_cles_pour_comprendre_la_cryptographie_dossier_linc.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Sur quel principe repose la cryptographie asymétrique ?",
+        "answer": "Sur une paire de clés : ce que l'une transforme, seule l'autre peut le défaire ; la clé privée reste secrète, la clé publique est diffusée."
+      },
+      {
+        "question": "Quelle clé sert à chiffrer un message destiné au propriétaire d'une paire de clés ?",
+        "answer": "Sa clé publique ; seul le propriétaire peut ensuite le déchiffrer avec sa clé privée."
+      },
+      {
+        "question": "Dans une signature numérique, quel est le rôle de chaque clé ?",
+        "answer": "La clé privée sert à signer et la clé publique sert à vérifier la signature."
+      },
+      {
+        "question": "Pourquoi l'algorithme quantique de Shor menace-t-il RSA et Diffie-Hellman ?",
+        "answer": "Parce qu'il sait résoudre la factorisation et le logarithme discret, les problèmes mathématiques sur lesquels repose leur sécurité."
+      },
+      {
+        "question": "Qu'est-ce que la cryptographie post-quantique ?",
+        "answer": "Une cryptographie conçue pour résister aussi bien aux ordinateurs quantiques qu'aux ordinateurs classiques."
+      }
+    ]
+  },
+  {
+    "slug": "comite-social-et-economique-l-instance-du-personnel-obligatoire-des-11-salaries",
+    "title": "Comité social et économique : l'instance du personnel obligatoire dès 11 salariés",
+    "summary": "En France, toute entreprise qui atteint au moins 11 salariés pendant 12 mois consécutifs doit mettre en place un comité social et économique (CSE). Cette instance unique a remplacé les délégués du personnel, le comité d'entreprise et le comité d'hygiène, de sécurité et des conditions de travail (CHSCT) ; elle devait exister dans toutes les entreprises concernées au 1er janvier 2020. Ses missions grandissent avec l'effectif : à partir de 50 salariés, il est consulté sur la stratégie, la situation économique et les licenciements collectifs.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le CSE devient obligatoire lorsque l'entreprise compte au moins 11 salariés pendant 12 mois consécutifs ; il comprend l'employeur et une délégation du personnel élue.",
+      "Il a fusionné et remplacé les délégués du personnel, le comité d'entreprise et le CHSCT, et devait être en place dans toutes les entreprises d'au moins 11 salariés au 1er janvier 2020.",
+      "En dessous de 50 salariés, il porte surtout les réclamations des salariés ; à partir de 50, il est informé et consulté sur l'organisation, la stratégie et la situation économique et dispose d'un budget de fonctionnement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une instance unique qui a remplacé trois autres",
+        "text": "Le comité social et économique est l'instance de représentation du personnel dans l'entreprise. Selon un document du ministère du Travail publié en juin 2018, il fusionne et se substitue à toutes les autres instances : les délégués du personnel, le comité d'entreprise et le comité d'hygiène, de sécurité et des conditions de travail (CHSCT). Il devait être mis en place dans toutes les entreprises d'au moins 11 salariés d'ici le 1er janvier 2020. Le site officiel d'information des entreprises, géré par l'administration, précise que sa mise en place devient obligatoire si l'effectif d'au moins 11 salariés est atteint pendant 12 mois consécutifs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui siège et pour combien de temps",
+        "text": "Le CSE comprend l'employeur et une délégation du personnel, composée d'autant de membres titulaires que de suppléants. L'employeur organise tous les quatre ans l'élection de ces membres. Un accord collectif peut fixer une durée de mandat plus courte, comprise entre deux et quatre ans. Les salariés élus disposent d'un crédit d'heures de délégation, qui dépend de l'effectif de l'entreprise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des missions qui grandissent avec l'entreprise",
+        "text": "Dans une entreprise de moins de 50 salariés, la délégation du personnel présente à l'employeur les réclamations individuelles ou collectives sur les salaires, l'application du Code du travail et des accords collectifs. Elle contribue aussi à promouvoir la santé, la sécurité et les conditions de travail. À partir de 50 salariés, le CSE devient l'instance d'expression collective des salariés : il est informé et consulté sur l'organisation, la gestion et la marche générale de l'entreprise, notamment sur ses orientations stratégiques, sa situation économique et financière et les projets de licenciement collectif. Il dispose alors d'un budget de fonctionnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "La santé et la sécurité au travail, mission centrale",
+        "text": "L'Institut national de recherche et de sécurité (INRS), organisme de prévention des risques professionnels, détaille le rôle du CSE en santé et sécurité. Il participe à la prévention des risques, mène des enquêtes après un accident du travail ou une maladie professionnelle et peut alerter l'employeur en cas de danger grave et imminent. Dans les entreprises de 50 salariés et plus s'ajoutent des inspections régulières et la possibilité de recourir à un expert. Dans les entreprises de plus de 300 salariés, et dans certaines entreprises particulièrement dangereuses, ces attributions sont confiées à une commission dédiée, la commission santé, sécurité et conditions de travail (CSSCT)."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un seuil qui structure la vie des PME",
+        "text": "Le passage à 11 puis à 50 salariés change donc concrètement les obligations de l'employeur : organiser des élections, réunir l'instance, l'informer et la consulter avant certaines décisions. Pour un dirigeant comme pour un salarié, connaître ces seuils aide à savoir quels droits d'information et de représentation existent dans son entreprise."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.service-public.gouv.fr : Comité social et économique (CSE)",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F34474"
+      },
+      {
+        "label": "Ministère du Travail (DGT) : Comment mettre en place le CSE au sein de votre entreprise (juin 2018)",
+        "url": "https://grand-est.dreets.gouv.fr/sites/dreets-als-champ/files/files-spip/pdf/plaquette_cse.pdf"
+      },
+      {
+        "label": "INRS : prérogatives et missions du CSE et de la CSSCT en santé et sécurité au travail",
+        "url": "https://www.inrs.fr/actualites/prerogatives-missions-CSE-et-CSSCT.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À partir de quel effectif une entreprise doit-elle mettre en place un CSE ?",
+        "answer": "Lorsqu'elle atteint au moins 11 salariés pendant 12 mois consécutifs."
+      },
+      {
+        "question": "Quelles instances le comité social et économique a-t-il remplacées ?",
+        "answer": "Les délégués du personnel, le comité d'entreprise et le comité d'hygiène, de sécurité et des conditions de travail (CHSCT)."
+      },
+      {
+        "question": "Quelle est la durée normale du mandat des membres du CSE ?",
+        "answer": "Quatre ans ; un accord collectif peut fixer une durée comprise entre deux et quatre ans."
+      },
+      {
+        "question": "Sur quels sujets le CSE est-il consulté dans une entreprise d'au moins 50 salariés ?",
+        "answer": "Sur l'organisation et la marche générale de l'entreprise, ses orientations stratégiques, sa situation économique et financière et les licenciements collectifs."
+      },
+      {
+        "question": "À quelle commission sont confiées les missions santé-sécurité du CSE dans les entreprises de plus de 300 salariés ?",
+        "answer": "À la commission santé, sécurité et conditions de travail (CSSCT)."
+      }
+    ]
+  },
+  {
     "slug": "peche-l-ue-et-le-royaume-uni-fixent-les-quotas-2027-en-hausse-de-25-en-valeur",
     "title": "Pêche : l'UE et le Royaume-Uni fixent les quotas 2027, en hausse de 25 % en valeur",
     "summary": "Le 18 décembre 2026, l'Union européenne et le Royaume-Uni ont fixé les possibilités de pêche de 2027 pour leurs stocks communs de l'Atlantique du Nord-Est. La flotte européenne pourra pêcher environ 337 248 tonnes, d'une valeur estimée à plus de 1,55 milliard d'euros aux prix de gros de l'UE, soit 25 % de plus en valeur et 17 % en tonnage qu'en 2026. Plusieurs stocks restent sous les seuils biologiques critiques. Faits tirés du communiqué de la Commission européenne et d'Agence Europe.",

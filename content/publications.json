@@ -1,5 +1,72 @@
 [
   {
+    "slug": "national-sword-2018-la-chine-ferme-sa-porte-aux-dechets-plastiques-du-monde",
+    "title": "National Sword, 2018 : la Chine ferme sa porte aux déchets plastiques du monde",
+    "summary": "Le 18 juillet 2017, la Chine notifie à l'Organisation mondiale du commerce son intention d'interdire l'importation de 24 sortes de déchets solides. En janvier 2018, la politique dite « National Sword » ferme le principal débouché des déchets plastiques non industriels des pays riches. Une étude de l'université de Géorgie estime que 111 millions de tonnes devront trouver une autre destination d'ici 2030 ; c'est une projection.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 18 juillet 2017, la Chine notifie à l'OMC (référence G/TBT/N/CHN/1211) un projet d'interdiction d'importer 24 sortes de déchets solides, réparties en 4 catégories, d'ici la fin de l'année.",
+      "Depuis 1992, la Chine avait accepté environ 106 millions de tonnes de déchets plastiques, près de la moitié des importations mondiales, selon une étude publiée dans Science Advances.",
+      "La même étude estime à environ 111 millions de tonnes les déchets plastiques déplacés par l'interdiction d'ici 2030, faute de débouché chinois."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une notification à l'OMC en juillet 2017",
+        "text": "Le 18 juillet 2017, la Chine notifie à l'Organisation mondiale du commerce (OMC), sous la référence G/TBT/N/CHN/1211, son intention d'interdire l'importation de 24 sortes de déchets solides, réparties en 4 catégories, d'ici la fin de l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le principal débouché des déchets plastiques",
+        "text": "Selon l'université de Géorgie, qui présente une étude de ses chercheuses Amy Brooks et Jenna Jambeck publiée dans la revue Science Advances le 20 juin 2018, la Chine avait accepté environ 106 millions de tonnes de déchets plastiques depuis 1992, début des relevés, soit près de la moitié des importations mondiales. Avec Hong Kong, elle en importait plus de 72 %. Les pays à revenu élevé d'Europe, d'Asie et des Amériques réalisaient plus de 85 % des exportations mondiales de déchets plastiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Janvier 2018 : la porte se ferme",
+        "text": "La politique « National Sword », adoptée en 2017, interdit de façon permanente l'importation de déchets plastiques non industriels à partir de janvier 2018. Les auteurs de l'étude estiment qu'environ 111 millions de tonnes de déchets plastiques seront déplacées par cette interdiction d'ici 2030. Ils rappellent aussi que seulement 9 % de tout le plastique jamais produit a été recyclé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "L'interdiction chinoise a montré qu'une partie du « recyclage » des pays riches reposait sur l'exportation de leurs déchets. Le chiffre de 111 millions de tonnes est une projection de modèle, pas un bilan mesuré ; il dépend des hypothèses des chercheuses sur l'évolution des flux. Les débats européens actuels sur la façon de garder les déchets recyclables en Europe prolongent cette question."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de Géorgie : Scientists calculate impact of China's ban on plastic waste imports (20 juin 2018)",
+        "url": "https://research.uga.edu/news/scientists-calculate-impact-of-chinas-ban-on-plastic-waste-imports"
+      },
+      {
+        "label": "Organisation mondiale du commerce : notification G/TBT/N/CHN/1211 de la Chine (18 juillet 2017), copie du PNUE",
+        "url": "https://apps1.unep.org/resolutions/uploads/2017-world_trade_organization-chn1211_1.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'interdit la politique chinoise « National Sword » à partir de janvier 2018 ?",
+        "answer": "L'importation de déchets plastiques non industriels, de façon permanente."
+      },
+      {
+        "question": "Quelle part des importations mondiales de déchets plastiques la Chine avait-elle reçue depuis 1992 ?",
+        "answer": "Près de la moitié : environ 106 millions de tonnes, selon une étude publiée dans Science Advances."
+      },
+      {
+        "question": "Combien de tonnes de déchets plastiques l'interdiction chinoise déplacerait-elle d'ici 2030 ?",
+        "answer": "Environ 111 millions de tonnes, selon une projection de chercheuses de l'université de Géorgie."
+      },
+      {
+        "question": "Quand la Chine notifie-t-elle à l'OMC son projet d'interdire 24 sortes de déchets solides ?",
+        "answer": "Le 18 juillet 2017."
+      }
+    ]
+  },
+  {
     "slug": "assouan-21-juillet-1970-le-haut-barrage-qui-a-dompte-la-crue-du-nil",
     "title": "Assouan, 21 juillet 1970 : le haut barrage qui a dompté la crue du Nil",
     "summary": "Commencé le 9 janvier 1960 avec l'aide de l'Union soviétique, le haut barrage d'Assouan est achevé le 21 juillet 1970. Il retient le lac Nasser, produit de l'électricité et met fin aux crues annuelles, au prix du déplacement de dizaines de milliers de Nubiens. Ce récit éclaire les tensions actuelles autour du partage des eaux du Nil, ravivées par le grand barrage éthiopien de la Renaissance.",

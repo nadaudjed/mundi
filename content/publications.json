@@ -1,5 +1,733 @@
 [
   {
+    "slug": "niveau-de-vie-la-consommation-par-habitant-va-de-72-a-138-de-la-moyenne-de-l-ue",
+    "title": "Niveau de vie : la consommation par habitant va de 72 % à 138 % de la moyenne de l'UE",
+    "summary": "Selon Eurostat, qui a publié le 17 décembre 2026 ses estimations pour l'année 2025, la consommation individuelle effective par habitant, mesurée en standards de pouvoir d'achat, allait de 72 % de la moyenne européenne en Hongrie à 138 % au Luxembourg. Neuf pays étaient au niveau de la moyenne ou au-dessus. L'écart est bien plus large pour le PIB par habitant, qui va de 70 % à 242 %. Eurostat juge la consommation plus adaptée que le PIB pour décrire le bien-être matériel des ménages. Faits tirés d'Eurostat, du quotidien The Brussels Times et du Cyprus Mail.",
+    "topic": "economie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2025, la consommation individuelle effective par habitant allait de 72 % de la moyenne de l'UE en Hongrie à 138 % au Luxembourg, selon les estimations publiées par Eurostat le 17 décembre 2026.",
+      "Le Luxembourg, l'Allemagne (123 %) et les Pays-Bas (118 %) arrivent en tête ; la Hongrie, la Lettonie (73 %), l'Estonie et la Bulgarie (75 % chacune) ferment la marche. Neuf pays sont au niveau de la moyenne ou au-dessus.",
+      "Le PIB par habitant varie bien davantage, de 70 % en Lettonie et en Bulgarie à 242 % au Luxembourg et 219 % en Irlande : Eurostat rappelle qu'il mesure surtout l'activité économique, pas le bien-être des ménages."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un indicateur centré sur les ménages",
+        "text": "La consommation individuelle effective, ou CIE, additionne tous les biens et services utilisés par les ménages, qu'ils les aient payés eux-mêmes ou qu'ils aient été financés par l'État ou des associations, comme une partie des soins ou de l'éducation. Eurostat l'exprime en standards de pouvoir d'achat, une unité qui gomme les différences de niveau des prix entre pays, et la rapporte à la moyenne de l'UE, fixée à 100. Pour l'office statistique européen, cet indicateur est mieux adapté que le PIB pour décrire le bien-être matériel des ménages."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du Luxembourg à la Hongrie",
+        "text": "En 2025, la CIE par habitant allait de 72 % à 138 % de la moyenne européenne, et neuf États membres se situaient au niveau de la moyenne ou au-dessus. Le Luxembourg dépassait la moyenne de 38 %, l'Allemagne de 23 % et les Pays-Bas de 18 %. À l'autre bout, la Hongrie était 28 % en dessous, la Lettonie 27 %, l'Estonie et la Bulgarie 25 %. Selon le Cyprus Mail, Chypre atteignait 99 % de la moyenne et la Grèce 83 %. Le PIB par habitant en standards de pouvoir d'achat était supérieur à la moyenne dans onze pays ; il culminait à 242 % au Luxembourg, 219 % en Irlande et 131 % aux Pays-Bas, et tombait à 70 % en Lettonie et en Bulgarie et 71 % en Grèce."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les deux classements diffèrent",
+        "text": "L'écart entre les extrêmes est presque deux fois plus faible pour la consommation que pour le PIB. L'Irlande, deuxième pour le PIB par habitant, ne figure pas parmi les trois premiers pays pour la consommation, ce qui illustre la remarque d'Eurostat : un PIB élevé ne se traduit pas forcément par une consommation des ménages du même niveau. Ces chiffres restent des estimations et peuvent être révisés ; le communiqué consulté ne donne pas la position de la France."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Differences in household material welfare in the EU (17 décembre 2026)",
+        "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261217-2"
+      },
+      {
+        "label": "The Brussels Times — EU living standards reveal disparities from Luxembourg's high to Hungary's low",
+        "url": "https://www.brusselstimes.com/2455126/eu-living-standards-reveal-disparities-from-luxembourgs-high-to-hungarys-low"
+      },
+      {
+        "label": "Cyprus Mail — Cyprus household living standards nearly match EU average",
+        "url": "https://cyprus-mail.com/2026/12/17/cyprus-household-living-standards-nearly-match-eu-average"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "flashcards": [
+      {
+        "question": "Que mesure la consommation individuelle effective utilisée par Eurostat ?",
+        "answer": "Tous les biens et services utilisés par les ménages, qu'ils les paient eux-mêmes ou qu'ils soient financés par l'État ou des associations."
+      },
+      {
+        "question": "Quel pays de l'UE avait la consommation individuelle effective par habitant la plus élevée en 2025 ?",
+        "answer": "Le Luxembourg, à 138 % de la moyenne de l'UE."
+      }
+    ]
+  },
+  {
+    "slug": "russie-la-banque-centrale-garde-son-taux-a-14-et-n-exclut-plus-une-hausse",
+    "title": "Russie : la banque centrale garde son taux à 14 % et n'exclut plus une hausse",
+    "summary": "Le 18 décembre 2026, lors de sa dernière réunion de l'année, la Banque de Russie a maintenu son taux directeur à 14 % par an. Elle constate une accélération de l'inflation ces derniers mois, avec une inflation sous-jacente estimée entre 5 % et 7 %, et prévient qu'elle pourrait envisager une hausse lors de ses prochaines réunions si les prix ne ralentissent pas. Selon l'agence TASS, l'inflation annuelle atteignait 7,8 % au 14 décembre, pour un objectif de 4 %. Faits tirés du communiqué de la Banque de Russie et de l'agence TASS.",
+    "topic": "finance",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque de Russie a laissé son taux directeur inchangé à 14 % par an le 18 décembre 2026, un signal qu'elle qualifie de « modérément restrictif ».",
+      "Selon TASS, l'inflation annuelle atteignait 7,8 % au 14 décembre ; la banque centrale estime la hausse sous-jacente des prix entre 5 % et 7 % en rythme annualisé, loin de sa cible de 4 %.",
+      "La pause dans les baisses de taux est prolongée : si l'inflation ne ralentit pas, il pourrait n'y avoir aucune baisse jusqu'en 2027, voire une hausse ; la prochaine mise à jour des prévisions est attendue en février."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un taux inchangé, un ton plus dur",
+        "text": "La Banque de Russie a maintenu le 18 décembre 2026 son taux directeur à 14 % par an, lors de la dernière réunion de son conseil d'administration de l'année. Elle explique que l'inflation s'est accélérée ces derniers mois : en octobre, les tarifs du logement, des services collectifs et des télécommunications ont augmenté, de même que les prix de la viande et du poisson. La hausse sous-jacente des prix se situerait entre 5 % et 7 % en rythme annualisé, plus près de 5 % si les effets liés à l'offre s'estompent, plus près de 7 % s'ils durent. Selon l'agence TASS, l'inflation annuelle atteignait 7,8 % au 14 décembre et devrait finir l'année près du haut de la fourchette prévue en octobre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la banque centrale annonce pour la suite",
+        "text": "La Banque de Russie indique que si l'inflation ne ralentit pas, il pourrait n'y avoir aucune marge pour baisser le taux jusqu'en 2027, voire qu'il faudrait le relever pour ramener l'inflation à 4 %. Si l'accélération se révèle temporaire, les baisses pourront reprendre, mais la pause est prolongée. Elle prévoit une croissance positive de l'économie en 2026, jusqu'à 1 %, et intégrera en février le projet du gouvernement d'indexer davantage les tarifs du logement et des services collectifs en 2027. D'après TASS, le rouble n'a presque pas réagi : le yuan s'échangeait à 12,355 roubles à 13 h 25, heure de Moscou."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une cible encore lointaine",
+        "text": "Avec une inflation proche du double de sa cible, la banque centrale reste prudente alors qu'elle avait engagé des baisses de taux. Son message est conditionnel : il dépend de l'évolution des prix dans les prochains mois et des hausses de tarifs publics prévues pour 2027. Les chiffres d'inflation cités proviennent de TASS ; le communiqué consulté ne donne pas de chiffre d'inflation annuelle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de Russie — décision sur le taux directeur du 18 décembre 2026",
+        "url": "https://cbr.ru/eng/press/event/?id=33084"
+      },
+      {
+        "label": "TASS — What is known about Bank of Russia's decision to keep key rate at 14%",
+        "url": "https://tass.com/economy/2237755"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "dataCards": [
+      {
+        "id": "taux-directeur-russie",
+        "kind": "stat",
+        "headline": "Le taux directeur de la Banque de Russie reste à 14 % par an",
+        "source": {
+          "label": "Banque de Russie",
+          "url": "https://cbr.ru/eng/press/event/?id=33084"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "ruble banknotes stack",
+        "measure": {
+          "value": 14,
+          "unit": "%",
+          "label": "Taux directeur",
+          "scope": "Russie",
+          "period": "décision du 18 décembre 2026",
+          "denominator": "taux annuel"
+        }
+      },
+      {
+        "id": "inflation-russie",
+        "kind": "stat",
+        "headline": "L'inflation annuelle atteignait 7,8 % au 14 décembre, pour une cible de 4 %",
+        "source": {
+          "label": "Agence TASS",
+          "url": "https://tass.com/economy/2237755"
+        },
+        "asOf": "2026-12-14",
+        "imageQuery": "grocery store price tags",
+        "measure": {
+          "value": 7.8,
+          "unit": "%",
+          "label": "Inflation annuelle",
+          "scope": "Russie",
+          "period": "au 14 décembre 2026",
+          "denominator": "hausse des prix sur un an",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la cible d'inflation de la Banque de Russie ?",
+        "answer": "4 %."
+      }
+    ]
+  },
+  {
+    "slug": "aimants-de-terres-rares-energy-fuels-veut-doubler-la-production-de-vac-en",
+    "title": "Aimants de terres rares : Energy Fuels veut doubler la production de VAC en Allemagne",
+    "summary": "L'américain Energy Fuels a signé, annonce publiée le 15 décembre 2026, un protocole d'accord non contraignant avec les gouvernements allemand et néerlandais et des industriels européens pour étudier le doublement de la production d'aimants permanents en terres rares de l'allemand Vacuumschmelze (VAC), qu'il est en train de racheter. L'usine de Hanau en produit environ 1 000 tonnes par an ; l'objectif est d'en ajouter 1 000 d'ici fin 2029. Berlin envisage jusqu'à 150 millions d'euros de prise de participation. Faits tirés de Mining Technology et de ColoradoBiz.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Energy Fuels a signé un protocole d'accord largement non contraignant avec les gouvernements allemand et néerlandais et plusieurs industriels européens pour étudier l'extension de la production d'aimants permanents en terres rares en Allemagne.",
+      "L'usine de VAC à Hanau produit environ 1 000 tonnes d'aimants par an ; le projet vise 1 000 tonnes de plus, soit 2 000 tonnes par an d'ici fin 2029.",
+      "L'Allemagne envisage une prise de participation allant jusqu'à 150 millions d'euros via son fonds pour les matières premières ; tout dépend de la finalisation du rachat de VAC, encore soumis à des autorisations réglementaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que prévoit le protocole",
+        "text": "Selon ColoradoBiz, qui en a rendu compte le 15 décembre 2026, Energy Fuels, entreprise basée à Denver, a signé un protocole d'accord avec les gouvernements allemand et néerlandais et plusieurs entreprises industrielles européennes. Il s'agit d'étudier le doublement des capacités de production d'aimants permanents en terres rares en Allemagne d'ici fin 2029. L'usine de Vacuumschmelze, ou VAC, à Hanau fabrique aujourd'hui 1 000 tonnes d'aimants par an. Les industriels européens signataires négocieraient des contrats d'achat à long terme pour 1 000 tonnes supplémentaires par an, ce qui porterait la capacité annuelle à 2 000 tonnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un financement public envisagé",
+        "text": "D'après Mining Technology, le gouvernement allemand est prêt à envisager jusqu'à 150 millions d'euros de participation au capital via son fonds pour les matières premières. Le gouvernement néerlandais prévoit aussi une prise de participation, dont le montant n'est pas précisé, et des garanties de crédit soutenues par l'État allemand sont une autre option. Le projet reste soumis à des études de faisabilité technique et commerciale, à son financement et à la signature d'accords contraignants avec les clients, dont les prix, volumes et spécifications restent à négocier."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une condition préalable : le rachat de VAC",
+        "text": "Rien ne pourra se faire tant qu'Energy Fuels n'aura pas finalisé l'acquisition de VAC, qui attend encore des autorisations réglementaires. Le protocole n'engage donc ni les États ni les industriels à ce stade. Il montre toutefois la volonté de l'Allemagne et des Pays-Bas de soutenir une production européenne d'aimants, alors que le projet reste à l'état d'étude."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ColoradoBiz — Energy Fuels plans to double rare earth magnet production in Germany",
+        "url": "https://coloradobiz.com/energy-fuels-double-rare-earth-magnet-production-germany/"
+      },
+      {
+        "label": "Mining Technology — Energy Fuels signs MoU on German rare earth magnet expansion",
+        "url": "https://www.mining-technology.com/news/energy-fuels-german-rare-earth-magnet/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "dataCards": [
+      {
+        "id": "capacite-hanau",
+        "kind": "comparaison",
+        "headline": "La capacité d'aimants visée à Hanau, avant et après l'extension",
+        "source": {
+          "label": "ColoradoBiz",
+          "url": "https://coloradobiz.com/energy-fuels-double-rare-earth-magnet-production-germany/"
+        },
+        "asOf": "2026-12-15",
+        "note": "Objectif soumis à des études de faisabilité et à des contrats d'achat encore à négocier.",
+        "imageQuery": "neodymium magnets close up",
+        "items": [
+          {
+            "value": 1000,
+            "unit": "tonnes par an",
+            "label": "Capacité actuelle de l'usine de Hanau",
+            "scope": "VAC, Allemagne",
+            "period": "2026"
+          },
+          {
+            "value": 2000,
+            "unit": "tonnes par an",
+            "label": "Capacité visée",
+            "scope": "VAC, Allemagne",
+            "period": "fin 2029"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "participation-allemande",
+        "kind": "stat",
+        "headline": "Jusqu'à 150 millions d'euros de participation allemande envisagée",
+        "source": {
+          "label": "Mining Technology",
+          "url": "https://www.mining-technology.com/news/energy-fuels-german-rare-earth-magnet/"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "factory production line Germany",
+        "measure": {
+          "value": 150,
+          "unit": "millions d'euros",
+          "label": "Prise de participation envisagée par l'Allemagne",
+          "scope": "fonds allemand pour les matières premières",
+          "period": "protocole de décembre 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle quantité d'aimants l'usine de VAC à Hanau produit-elle chaque année ?",
+        "answer": "Environ 1 000 tonnes d'aimants permanents en terres rares par an."
+      }
+    ]
+  },
+  {
+    "slug": "cuivre-la-rdc-ordonne-d-annuler-un-appel-d-offres-de-la-mine-geante-de-kamoa",
+    "title": "Cuivre : la RDC ordonne d'annuler un appel d'offres de la mine géante de Kamoa-Kakula",
+    "summary": "Dans une lettre datée du 16 décembre 2026, le régulateur congolais de la sous-traitance, l'ARSP, a ordonné à Kamoa Copper, coentreprise du canadien Ivanhoe Mines et du chinois Zijin Mining, d'annuler son appel d'offres pour l'exploitation à ciel ouvert du complexe de cuivre de Kamoa-Kakula. Il soupçonne des candidats d'utiliser des sociétés écrans pour contourner l'obligation d'un capital majoritairement congolais. Ivanhoe assure respecter la loi. Faits tirés de MiningMX, de Finimize et de The Rio Times, qui citent des agences de presse ; la lettre elle-même n'a pas été consultée.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Autorité de régulation de la sous-traitance dans le secteur privé (ARSP) a ordonné à Kamoa Copper d'annuler son appel d'offres pour des travaux miniers à ciel ouvert et de suspendre toute attribution de contrat, selon une lettre du 16 décembre 2026.",
+      "Le régulateur dit avoir des « indices graves et concordants » que des candidats ne respectent pas l'exigence d'au moins 51 % de capital congolais et de contrôle effectif, imposée par la loi de 2017 sur la sous-traitance, modifiée en juin 2026.",
+      "Kamoa Copper, qui se remet d'inondations dans sa principale mine souterraine, comptait sur ces travaux à ciel ouvert début 2027 ; une semaine plus tôt, l'ARSP lui avait déjà demandé de rompre avec 213 sous-traitants jugés non éligibles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un appel d'offres annulé",
+        "text": "Selon les informations publiées les 17 et 18 décembre 2026 par MiningMX, Finimize et The Rio Times, l'ARSP a adressé le 16 décembre une lettre à Kamoa Copper lui ordonnant d'annuler son appel d'offres pour des contrats d'exploitation à ciel ouvert à Kamoa-Kakula et de suspendre toute attribution. Le régulateur soupçonne des candidats d'avoir utilisé des sociétés écrans pour contourner les règles qui réservent la sous-traitance aux entreprises détenues au moins à 51 % par des Congolais, avec un contrôle effectif de leur gestion. Il demande de reprendre la procédure conformément à la loi. Le 10 décembre, l'ARSP avait déjà ordonné à Kamoa Copper de mettre fin aux contrats de 213 sous-traitants jugés non éligibles et de présenter un plan correctif sous 30 jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mine clé, déjà fragilisée",
+        "text": "Kamoa-Kakula est détenu indirectement à 39,6 % chacun par Ivanhoe Mines et Zijin Mining, à 0,8 % par Crystal River et à 20 % par l'État congolais, selon The Rio Times. Le complexe se remet d'inondations dans sa principale mine souterraine, provoquées par une activité sismique. En novembre, Ivanhoe a abaissé sa prévision de production de cuivre pour 2027 à 300 000 à 350 000 tonnes, contre 380 000 à 420 000 auparavant, d'après Finimize. Les travaux à ciel ouvert devaient commencer début 2027, avec un premier minerai attendu au troisième trimestre 2027. Un porte-parole d'Ivanhoe a assuré que les activités de Kamoa respectent la réglementation et que l'entreprise travaillera avec l'ARSP ; le régulateur n'a pas fait de commentaire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La sous-traitance, levier de la politique minière",
+        "text": "La décision s'inscrit dans un durcissement plus large envers les fournisseurs des mines, destiné à faire davantage profiter les entreprises congolaises des richesses minières du pays, selon MiningMX. Pour l'opérateur, le risque est un retard supplémentaire sur un projet déjà décalé. Les sources consultées ne donnent ni la valeur de l'appel d'offres, ni la liste des candidats, ni le délai d'une nouvelle procédure."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MiningMX — DRC blocks Ivanhoe-Zijin copper expansion tender",
+        "url": "https://miningmx.com/2026-12-18-drc-blocks-ivanhoe-zijin-copper-expansion-tender/"
+      },
+      {
+        "label": "Finimize — Congo's subcontracting watchdog put Ivanhoe's copper plans on pause",
+        "url": "https://finimize.com/content/congos-subcontracting-watchdog-put-ivanhoes-copper-plans-on-pause"
+      },
+      {
+        "label": "The Rio Times — Congo orders Kamoa Copper to cancel mine tender",
+        "url": "https://riotimesonline.com/congo-orders-kamoa-copper-cancel-mine-tender"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Quelle part de capital congolais la loi de la RDC exige-t-elle des sous-traitants éligibles ?",
+        "answer": "Au moins 51 %, avec un contrôle effectif de la gestion par des Congolais."
+      }
+    ]
+  },
+  {
+    "slug": "royaume-uni-londres-gele-les-raccordements-au-reseau-des-projets-prevus-apres",
+    "title": "Royaume-Uni : Londres gèle les raccordements au réseau des projets prévus après 2030",
+    "summary": "Le 18 décembre 2026, le gouvernement britannique a demandé au gestionnaire du système électrique NESO et aux gestionnaires de réseaux de cesser immédiatement d'émettre les offres de raccordement de la « phase 2 », qui concernent surtout les projets à raccorder entre 2031 et 2035. Il juge cette file d'attente largement surdimensionnée par rapport aux besoins. Les offres de la phase 1 sont maintenues. La réforme a déjà ramené la file de plus de 700 à moins de 400 gigawatts ; un calendrier doit être publié début 2027. Faits tirés de la lettre ouverte du ministère britannique de l'Énergie et du cabinet d'avocats Pinsent Masons.",
+    "topic": "energie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans une lettre ouverte du 18 décembre 2026, la ministre britannique de l'Énergie Miatta Fahnbulleh et le ministre Michael Shanks demandent l'arrêt immédiat des offres de raccordement de la phase 2 de la réforme dite « Gate 2 ».",
+      "Les offres de la phase 1, qui visent les projets prioritaires à raccorder d'ici 2030, ne sont pas touchées, même lorsque la date de raccordement tombe après 2030.",
+      "Le gouvernement estime que les projets de production, de stockage et de consommation prévus après 2030 dépassent nettement les besoins du système et feraient courir le risque d'investissements inutiles payés par les consommateurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un arrêt immédiat de la phase 2",
+        "text": "Le ministère britannique de la Sécurité énergétique et de la Neutralité carbone a publié le 18 décembre 2026 une lettre ouverte signée par Miatta Fahnbulleh et Michael Shanks. Elle demande au NESO, l'opérateur du système électrique, aux gestionnaires de réseaux de distribution et aux propriétaires du réseau de transport de cesser, avec effet immédiat, d'émettre les offres de raccordement de la phase 2. Le NESO doit travailler avec le régulateur Ofgem et les gestionnaires de réseaux pour régler les questions réglementaires et de licence que pose cet arrêt. Selon Pinsent Masons, la phase 2 concerne les projets prévus pour un raccordement entre 2031 et 2035, dont le gouvernement veut réordonner la file d'attente en fonction des besoins stratégiques du système."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les raisons avancées",
+        "text": "Le gouvernement rappelle que la réforme des raccordements a déjà réduit la file d'attente de plus de 700 gigawatts à moins de 400, en retirant plus de 300 gigawatts de projets dits « zombies ». Il estime pourtant que les projets de production, de stockage et de consommation prévus après 2030 restent nettement surdimensionnés et mal alignés sur les besoins attendus. Poursuivre exigerait d'importants investissements dans le réseau, avec un risque d'actifs inutiles et de coûts plus élevés pour les consommateurs, et la plupart des projets viables obtiendraient des dates de raccordement très tardives. Le gouvernement compte utiliser les pouvoirs prévus par la loi de 2025 sur l'aménagement et les infrastructures, après consultation, et publier un calendrier de réforme dès que possible en 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une incertitude pour les investisseurs",
+        "text": "Pour les développeurs de projets solaires, éoliens ou de batteries visant la période après 2030, le gel retarde toute visibilité sur leur raccordement. Les avocats cités par Pinsent Masons craignent un nouveau coup porté à la confiance dans le secteur et un déplacement des capitaux vers d'autres pays. Ils rappellent que, selon le NESO, 89 milliards de livres seront nécessaires au cours des années 2030 pour moderniser et étendre le réseau. La date de la prochaine fenêtre de demandes de raccordement est désormais incertaine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement britannique — Open letter on connections reform: Gate 2 Phase 2 reset (18 décembre 2026)",
+        "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset"
+      },
+      {
+        "label": "Pinsent Masons, Out-Law — Grid connection offer reset",
+        "url": "https://www.pinsentmasons.com/out-law/news/grid-connection-offer-reset"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "dataCards": [
+      {
+        "id": "file-attente-raccordement",
+        "kind": "comparaison",
+        "headline": "La file d'attente des raccordements britanniques avant et après la réforme",
+        "source": {
+          "label": "Ministère britannique de la Sécurité énergétique et de la Neutralité carbone",
+          "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset"
+        },
+        "asOf": "2026-12-18",
+        "note": "Plus de 300 GW de projets jugés irréalistes ont été retirés de l'ancienne file.",
+        "imageQuery": "high voltage substation",
+        "items": [
+          {
+            "value": 700,
+            "unit": "GW",
+            "label": "File d'attente avant la réforme (plus de)",
+            "scope": "Grande-Bretagne",
+            "period": "avant la réforme des raccordements"
+          },
+          {
+            "value": 400,
+            "unit": "GW",
+            "label": "File d'attente après la réforme (moins de)",
+            "scope": "Grande-Bretagne",
+            "period": "décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "investissement-reseau",
+        "kind": "stat",
+        "headline": "89 milliards de livres nécessaires dans les années 2030 pour le réseau, selon le NESO",
+        "source": {
+          "label": "Pinsent Masons",
+          "url": "https://www.pinsentmasons.com/out-law/news/grid-connection-offer-reset"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "electricity pylons countryside",
+        "measure": {
+          "value": 89,
+          "unit": "milliards de livres",
+          "label": "Investissements estimés dans le réseau",
+          "scope": "Grande-Bretagne",
+          "period": "années 2030"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles offres de raccordement le Royaume-Uni a-t-il gelées le 18 décembre 2026 ?",
+        "answer": "Celles de la phase 2, qui portent surtout sur les projets à raccorder entre 2031 et 2035 ; la phase 1 est maintenue."
+      }
+    ]
+  },
+  {
+    "slug": "decharges-bruxelles-propose-une-taxe-minimale-de-50-euros-la-tonne-dans-toute-l",
+    "title": "Décharges : Bruxelles propose une taxe minimale de 50 euros la tonne dans toute l'UE",
+    "summary": "Parmi les textes de la loi sur l'économie circulaire présentés le 15 décembre 2026, la Commission européenne propose de refondre la directive sur la mise en décharge. Selon l'analyse du cabinet Mayer Brown, chaque État devrait appliquer une taxe d'au moins 50 euros par tonne de déchets non dangereux enfouis et 20 euros par tonne de déchets inertes, indexée sur l'inflation. Les décharges n'accepteraient plus que des déchets pauvres en carbone organique, sauf stabilisation. Le Parlement européen et le Conseil doivent encore se prononcer.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La refonte de la directive sur la mise en décharge fait partie du paquet sur l'économie circulaire adopté par la Commission le 15 décembre 2026, qui introduit aussi la tarification incitative des ordures ménagères.",
+      "Selon Mayer Brown, la taxe minimale serait d'au moins 50 euros par tonne pour les déchets non dangereux et 20 euros par tonne pour les déchets inertes, indexée sur l'inflation.",
+      "Les décharges de déchets non dangereux n'accepteraient que des déchets dont le carbone organique total ne dépasse pas 10 %, sauf s'ils sont stabilisés, avec un délai supplémentaire pour les sites existants."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prix plancher pour enfouir",
+        "text": "Le 15 décembre 2026, la Commission européenne a présenté son paquet sur l'économie circulaire. Elle y annonce des taxes de mise en décharge et le principe du « pollueur-payeur » appliqué aux ordures ménagères résiduelles, pour inciter ménages et entreprises à produire moins de déchets et rendre le recyclage plus attractif. Le communiqué de la Commission ne chiffre pas ces taxes. Le cabinet d'avocats Mayer Brown, qui a analysé la proposition de refonte de la directive sur la mise en décharge, indique qu'elle fixe un minimum d'au moins 50 euros par tonne pour les déchets non dangereux et 20 euros par tonne pour les déchets inertes, indexé sur l'inflation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins de matière organique dans les décharges",
+        "text": "Selon Mayer Brown, les décharges de déchets non dangereux ne pourraient plus accepter que des déchets dont le carbone organique total est de 10 % ou moins, sauf s'ils ont été stabilisés. Ces règles s'appliqueraient 12 mois après la date limite de transposition, et 15 mois après pour les décharges existantes. Le même paquet prévoit qu'au moins 40 % des biodéchets collectés séparément soient transformés en biogaz, biométhane ou autres produits biosourcés d'ici à 2035, puis 65 % d'ici à 2045, selon la Commission."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un texte encore modifiable",
+        "text": "Il s'agit d'une proposition : le Parlement européen et le Conseil doivent tous deux s'accorder sur les textes, qui peuvent encore changer, rappelle Mayer Brown. Plusieurs États appliquent déjà leur propre taxe de mise en décharge ; l'effet d'un plancher européen dépendra donc des niveaux nationaux actuels et de la version finale adoptée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne",
+        "url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en"
+      },
+      {
+        "label": "Mayer Brown",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-circular-economy-act-what-businesses-need-to-know"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quel plancher de taxe de mise en décharge la Commission propose-t-elle pour les déchets non dangereux ?",
+        "answer": "Au moins 50 euros par tonne, indexés sur l'inflation, selon l'analyse de la proposition de refonte de la directive sur la mise en décharge."
+      }
+    ]
+  },
+  {
+    "slug": "pertes-et-dommages-le-fonds-climatique-approuve-ses-premieres-aides-83-6",
+    "title": "Pertes et dommages : le fonds climatique approuve ses premières aides, 83,6 millions $",
+    "summary": "Réuni à Manille le 17 décembre 2026, le conseil du Fonds pour répondre aux pertes et dommages, créé pour aider les pays vulnérables frappés par des catastrophes climatiques, a approuvé ses premiers financements : 83,6 millions de dollars pour la Jamaïque, la Somalie, la Côte d'Ivoire, le Vanuatu et l'Arménie, selon Al Jazeera. Les demandes déposées atteignent 2,9 milliards de dollars. Les montants promis par les pays riches ne sont qu'en partie versés. Chiffres d'Al Jazeera et d'Inside Climate News.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 17 décembre 2026 à Manille, le conseil du fonds a approuvé 20 millions de dollars pour la Jamaïque, 20 millions pour la Somalie, 19 millions pour la Côte d'Ivoire, 18,2 millions pour le Vanuatu et 6,4 millions pour l'Arménie, selon Al Jazeera.",
+      "Selon Inside Climate News, 181 demandes venues de 119 pays réclament 2,9 milliards de dollars ; le conseil a réservé 342 millions pour ce premier cycle, qui se poursuit l'an prochain.",
+      "Les promesses des pays contributeurs avoisinent 820 millions de dollars selon Al Jazeera, mais le fonds n'en avait reçu qu'environ 486 millions fin juillet, d'après les chiffres de l'ONU cités par le média."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq pays, premiers bénéficiaires",
+        "text": "Le conseil du Fonds pour répondre aux pertes et dommages a approuvé le 17 décembre 2026, à Manille, ses premiers versements, pour un total de 83,6 millions de dollars selon Al Jazeera. La Jamaïque reçoit 20 millions pour se relever de l'ouragan Melissa ; Inside Climate News précise que la somme doit reconstruire des réseaux d'eau desservant 300 000 personnes. La Somalie obtient 20 millions, la Côte d'Ivoire 19 millions, le Vanuatu 18,2 millions et l'Arménie 6,4 millions, pour des crues survenues en 2024. L'argent doit servir à reconstruire des infrastructures, rétablir des moyens de subsistance et réinstaller des personnes déplacées. Le fonds parle d'une « étape opérationnelle historique »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des besoins bien supérieurs",
+        "text": "Selon Inside Climate News, 181 demandes provenant de 119 pays totalisent 2,9 milliards de dollars, et le conseil a réservé 342 millions pour ce premier cycle. Al Jazeera rapporte que les pays riches ont promis environ 820 millions de dollars, mais que le fonds n'en avait reçu qu'environ 486 millions fin juillet. Inside Climate News indique que 27 pays ont signé des accords de contribution pour 744 millions de dollars, dont une partie ne sera versée que plus tard. Environ 20 millions de dollars avaient été réservés en octobre au Népal après une inondation provoquée par un glacier, mais n'ont pas encore été versés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un premier pas jugé modeste",
+        "text": "Pour Brandon Wu, de l'ONG ActionAid USA, cité par Al Jazeera, la décision est « historique » mais reste « une goutte dans l'océan qui monte ». La co-présidente du conseil, Camila Minerva Rodríguez Tavárez, rappelle que le fonds n'est pas un fonds d'intervention d'urgence. Le Japon a contesté l'efficacité du fonds, selon Inside Climate News. Le conseil doit se réunir de nouveau en mars et pourrait alors approuver d'autres projets, dont celui du Népal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+      },
+      {
+        "label": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
+      },
+      {
+        "label": "Carbon Brief — DeBriefed du 18 décembre 2026",
+        "url": "https://www.carbonbrief.org/debriefed-18-december-2026-targets-scrapped-guterres-departs-useless-g20-meeting"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "flashcards": [
+      {
+        "question": "À quoi sert le Fonds pour répondre aux pertes et dommages ?",
+        "answer": "À aider les pays vulnérables frappés par des catastrophes climatiques à reconstruire leurs infrastructures, rétablir des moyens de subsistance et réinstaller des personnes déplacées."
+      }
+    ]
+  },
+  {
+    "slug": "drupal-une-faille-du-module-json-api-deja-exploitee-expose-des-donnees-non",
+    "title": "Drupal : une faille du module JSON:API, déjà exploitée, expose des données non publiques",
+    "summary": "Le 16 décembre 2026, l'équipe de sécurité de Drupal a publié l'avis SA-CORE-2026-020 sur une faille critique (CVE-2026-154269) du module JSON:API, intégré au cœur du logiciel. Elle permet de lire certaines données non publiques et « est exploitée » par des attaquants, selon l'avis. Des correctifs existent pour les versions 10, 11 et 12. Le lendemain, l'agence américaine de cybersécurité CISA l'a ajoutée à son catalogue des vulnérabilités exploitées, selon Security Affairs. Le nombre de sites touchés n'est pas connu.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'avis SA-CORE-2026-020 de Drupal, daté du 16 décembre 2026, classe la faille CVE-2026-154269 comme critique, avec un score de 17 sur 25 sur l'échelle propre au projet.",
+      "Le module JSON:API, qui expose les données d'un site Drupal sous forme de services web, ne vérifie pas assez l'accès aux données restreintes ; les sites où il n'est pas installé ne sont pas vulnérables.",
+      "Les versions corrigées sont 12.0.1, 11.5.1, 11.4.15 et 10.6.24 ; Drupal 10 étant en fin de vie, ses utilisateurs sont invités à passer à la branche 11.4 ou plus récente."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fuite d'informations déjà exploitée",
+        "text": "Drupal est un logiciel libre de gestion de contenu qui fait tourner de nombreux sites publics et institutionnels. Son module JSON:API, livré avec le cœur du logiciel, permet à d'autres applications d'interroger les contenus d'un site. Selon l'avis SA-CORE-2026-020 publié le 16 décembre 2026, ce module « ne vérifie pas suffisamment l'accès aux données et valeurs restreintes ». Un attaquant non authentifié peut ainsi lire certaines données non publiques. L'avis précise que la faille « est exploitée dans la nature ». The Hacker News souligne que l'avis ne fait état ni de modification de données, ni d'exécution de code, ni de prise de contrôle du site."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les correctifs et le calendrier",
+        "text": "Les versions corrigées sont Drupal 12.0.1, 11.5.1, 11.4.15 et, à titre exceptionnel, 10.6.24, car la branche 10 est arrivée en fin de vie. Les sites sans le module JSON:API ne sont pas concernés. Selon Security Affairs, la CISA, l'agence américaine de cybersécurité, a ajouté la faille à son catalogue des vulnérabilités exploitées le 17 décembre 2026, en même temps que deux failles de Barracuda Email Security Gateway et de Ping Identity PingAM, avec une échéance au 20 décembre pour les administrations fédérales américaines."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'on ne sait pas encore",
+        "text": "L'équipe de Drupal n'a pas dit quand les attaques ont commencé, combien de sites ont été visés ni quelles données ont été lues, et ne fournit pas d'indicateurs de compromission, relève The Hacker News. Le même média indique que plus de 128 000 sites utilisaient la branche 10.6 la semaine du 6 décembre, sans que ce chiffre dise combien ont activé JSON:API. L'avis crédite plusieurs chercheurs et indique que la faille a été découverte par l'outil d'analyse de code libre d'Anthropic."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drupal — avis de sécurité SA-CORE-2026-020",
+        "url": "https://classic.drupal.org/sa-core-2026-020"
+      },
+      {
+        "label": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      },
+      {
+        "label": "Security Affairs",
+        "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilit"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Quels sites Drupal sont exposés à la faille CVE-2026-154269 ?",
+        "answer": "Seulement ceux où le module JSON:API, qui expose les données du site sous forme de services web, est installé."
+      }
+    ]
+  },
+  {
+    "slug": "montreal-le-fonds-americain-haveli-rachete-tecsys-pour-897-millions-de-dollars",
+    "title": "Montréal : le fonds américain Haveli rachète Tecsys pour 897 millions de dollars canadiens",
+    "summary": "Le 15 décembre 2026, l'éditeur montréalais de logiciels de chaîne d'approvisionnement Tecsys a annoncé son rachat par une société liée au fonds d'investissement américain Haveli Investments, à 60 dollars canadiens par action en numéraire. L'opération valorise ses fonds propres à environ 897 millions de dollars canadiens, avec une prime d'environ 56 % sur le cours de la veille. Elle doit encore être approuvée par les actionnaires, au premier trimestre 2027, et par la Cour supérieure du Québec. Faits tirés du communiqué de Tecsys et de La Presse canadienne.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Tecsys, coté à la Bourse de Toronto, vend la totalité de ses actions à 60 dollars canadiens chacune, payées en numéraire, soit environ 897 millions de dollars canadiens sur une base entièrement diluée.",
+      "Le prix représente une prime d'environ 56 % sur le cours de clôture du 14 décembre 2026, qui était de 38,44 dollars selon La Presse canadienne.",
+      "L'opération, structurée en plan d'arrangement, exige les deux tiers des voix des actionnaires lors d'une assemblée attendue au premier trimestre 2027 et l'aval de la Cour supérieure du Québec ; la clôture est visée au premier semestre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une prime de 56 %",
+        "text": "Tecsys, entreprise de Montréal qui vend des logiciels infonuagiques de gestion de la chaîne d'approvisionnement aux établissements de santé et aux distributeurs, a signé un accord de rachat avec une société affiliée à Haveli Investments, un fonds de capital-investissement américain spécialisé dans la technologie. Selon le communiqué du 15 décembre 2026, les actionnaires recevront 60 dollars canadiens par action en numéraire, soit environ 897 millions de dollars canadiens pour l'ensemble des fonds propres. La prime atteint environ 56 % sur le cours de clôture du 14 décembre à la Bourse de Toronto, que La Presse canadienne situe à 38,44 dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les étapes avant la clôture",
+        "text": "L'opération prend la forme d'un plan d'arrangement prévu par la loi canadienne sur les sociétés par actions. Elle doit être approuvée par les deux tiers des voix exprimées lors d'une assemblée extraordinaire attendue au premier trimestre 2027, ainsi que par une majorité excluant certains initiés, puis par la Cour supérieure du Québec. Des administrateurs, dirigeants et actionnaires détenant environ 14,3 % des actions se sont engagés à voter pour. Tecsys paierait une indemnité de rupture d'environ 31,4 millions de dollars canadiens dans certains cas, et Haveli une indemnité inverse d'environ 47,1 millions. La clôture est attendue au premier semestre 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que dit l'acheteur",
+        "text": "Selon La Presse canadienne, le président et chef de la direction de Tecsys, Peter Brereton, estime que Haveli partage la vision de l'entreprise, et Tecsys compte profiter de l'expérience du fonds dans les logiciels de chaîne d'approvisionnement et de santé. Le communiqué ne donne ni le chiffre d'affaires ni les effectifs de l'entreprise ; l'effet du rachat sur l'emploi à Montréal n'est pas précisé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tecsys — communiqué (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/tecsys-to-be-acquired-by-haveli-investments-for-c60-00-per-share-in-cash-302967750.html"
+      },
+      {
+        "label": "La Presse canadienne, via BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/15/us-private-equity-firm-haveli-investments-lp-buying-tecsys-inc-for-897m/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une prime de rachat dans une acquisition d'entreprise cotée ?",
+        "answer": "L'écart entre le prix offert par action et le cours de Bourse avant l'annonce ; pour Tecsys, environ 56 % au-dessus de la clôture du 14 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "guinee-les-conseillers-locaux-elisent-les-premiers-senateurs-du-pays",
+    "title": "Guinée : les conseillers locaux élisent les premiers sénateurs du pays",
+    "summary": "Ce dimanche 20 décembre 2026, la Guinée organise ses premières élections sénatoriales. Les citoyens ne votent pas : seuls les conseillers communaux et régionaux élisent les deux tiers des sénateurs, le dernier tiers étant nommé par le président. Selon la Direction générale des élections, citée par Guinéenews, 141 candidatures ont été validées et le vote a lieu dans 46 bureaux répartis dans huit centres. Le nombre total de sièges diffère selon les sources et les résultats ne sont pas encore connus.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le collège électoral se compose des conseillers communaux élus le 31 mai 2026 et des conseillers régionaux élus le 29 novembre, selon The Rio Times ; le président nomme le tiers restant des sénateurs.",
+      "Selon la Direction générale des élections, 223 dossiers ont été reçus et 141 validés, dont 124 pour les sénateurs préfectoraux et 17 pour les sénateurs régionaux, rapporte Guinéenews.",
+      "Le vote se tient dans un centre par région administrative, soit huit centres et 46 bureaux, dont 13 pour les communes de Conakry, réunies dans une seule école du quartier de Yimbaya."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un scrutin indirect",
+        "text": "Le Sénat est une institution nouvelle prévue par la Constitution adoptée par référendum en septembre 2025, selon l'Institut d'études de sécurité (ISS). Ce dimanche 20 décembre 2026, ce sont les conseillers communaux, élus le 31 mai, et les conseillers régionaux, élus le 29 novembre, qui choisissent les deux tiers des sénateurs, indique The Rio Times. Le chef de l'État nomme le tiers restant. Guinéenews, qui rend compte d'un point presse de la Direction générale des élections (DGE), dirigée par Mohamed Aly Condé, évoque un Sénat de 81 membres ; l'ISS mentionnait 87 membres en mai. La DGE n'a pas publié de date pour les résultats."
+      },
+      {
+        "kind": "fait",
+        "heading": "Candidatures et organisation",
+        "text": "Selon la DGE, citée par Guinéenews, 223 dossiers de candidature ont été déposés et 141 validés : 124 sur 195 pour les sénateurs préfectoraux et 17 sur 28 pour les sénateurs régionaux. The Rio Times rapporte que la Cour suprême a rejeté 19 recours contre la liste provisoire. Le vote se tient dans huit centres, un par chef-lieu de région, et 46 bureaux, dont 33 pour les préfectures et 13 pour les communes de Conakry. La DGE prend en charge les frais de transport des conseillers jusqu'aux centres régionaux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La dernière étape de la transition",
+        "text": "Ce scrutin complète les institutions mises en place depuis le coup d'État de 2021 : référendum constitutionnel en 2025, élection présidentielle remportée en décembre 2025 par Mamady Doumbouya avec 86,72 % des voix, puis législatives et communales le 31 mai 2026, rappelle l'ISS. Le même institut note que 40 partis politiques ont été dissous en mars 2026, ce qui pèse sur le pluralisme de ces scrutins."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Guinéenews",
+        "url": "https://guineenews.org/2026/12/16/senatoriales-141-candidatures-validees-46-bureaux-de-vote-deplacements-des-conseillers-pris-en-charge-la-dge-fait-le-point-a-quatre-jours-du-scrutin/"
+      },
+      {
+        "label": "The Rio Times",
+        "url": "https://riotimesonline.com/guinea-senate-vote-eight-centres-46-polling-stations"
+      },
+      {
+        "label": "ISS Africa",
+        "url": "https://issafrica.org/fr/iss-today/en-guinee-la-transition-s-acheve-mais-le-defi-de-la-stabilite-demeure"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-20",
+    "flashcards": [
+      {
+        "question": "Qui élit les sénateurs guinéens lors du scrutin du 20 décembre 2026 ?",
+        "answer": "Les conseillers communaux et régionaux, qui choisissent les deux tiers des sénateurs ; le président nomme le tiers restant."
+      }
+    ]
+  },
+  {
+    "slug": "venus-mars-exoplanetes-la-nasa-finance-11-idees-spatiales-jusqu-a-750-000",
+    "title": "Vénus, Mars, exoplanètes : la NASA finance 11 idées spatiales jusqu'à 750 000 dollars",
+    "summary": "Le 18 décembre 2026, la NASA a retenu onze projets pour la phase II de son programme NIAC, qui finance des concepts spatiaux très en avance sur les technologies actuelles. Chaque projet, déjà passé par une première phase d'étude, peut recevoir jusqu'à 750 000 dollars sur deux ans. La liste comprend un interféromètre optique sur la Lune, un retour d'échantillons des nuages de Vénus et un ballon vénusien maintenu en l'air par électrolyse. Ce sont des études : aucune mission n'est décidée.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La NASA a annoncé le 18 décembre 2026 onze lauréats de la phase II du programme NIAC (NASA Innovative Advanced Concepts), chacun doté d'au plus 750 000 dollars sur deux ans.",
+      "Tous ont déjà achevé la phase I ; à l'issue de la phase II, ils pourront prétendre à la dernière phase du programme.",
+      "Parmi les concepts figurent un interféromètre optique lunaire à longue base, un explorateur aérien et terrestre de Mars (MAGGIE) et une voile solaire sans structure pour observer les pôles du Soleil."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Onze concepts retenus",
+        "text": "Le programme NIAC de la NASA soutient des idées jugées visionnaires pour de futures missions. Le 18 décembre 2026, l'agence a annoncé onze nouveaux financements de phase II, pouvant atteindre 750 000 dollars chacun sur deux ans. Les projets sont : un interféromètre optique lunaire à longue base, un observatoire hybride pour exoplanètes semblables à la Terre, MitoMars, l'explorateur martien MAGGIE, l'exploration de Vénus par électrolyse, un retour d'échantillons de l'atmosphère et des nuages de Vénus pour l'astrobiologie, une voile sans structure pour observer les pôles solaires, un « détecteur de vie agnostique », l'étude de la torpeur animale pour la santé des astronautes, LEAP (exploration à pattes à travers un panache) et ThinkPlatform. « Les découvertes de rupture exigent des idées de rupture », a déclaré John Cavolowsky, responsable du bureau des programmes d'innovation de la NASA."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple du ballon vénusien",
+        "text": "Le concept EVE (Exploring Venus with Electrolysis) avait obtenu une bourse de phase I en 2025, selon l'observatoire Haystack du MIT. Il s'agit de maintenir un ballon dans l'atmosphère de Vénus, entre 50 et 60 km d'altitude, en décomposant le dioxyde de carbone en monoxyde de carbone et en oxygène pour remplacer l'hélium qui fuit. La surface de Vénus avoisine 450 °C, sous une pression environ 90 fois supérieure à celle de la Terre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des études, pas des missions",
+        "text": "Le NIAC finance des études de faisabilité à un stade très précoce. Une bourse de phase II ne garantit ni un développement ultérieur ni un lancement : elle sert à approfondir le concept avant une éventuelle troisième et dernière phase du programme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — NIAC, 18 décembre 2026",
+        "url": "https://nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts"
+      },
+      {
+        "label": "NASA — étude NIAC sur les nuages de Vénus",
+        "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+      },
+      {
+        "label": "MIT Haystack Observatory",
+        "url": "https://www.haystack.mit.edu/news/making-oxygen-from-carbon-dioxide-this-time-on-venus"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Que finance la phase II du programme NIAC de la NASA ?",
+        "answer": "L'approfondissement de concepts spatiaux ayant déjà achevé la phase I, avec jusqu'à 750 000 dollars par projet sur deux ans."
+      }
+    ]
+  },
+  {
     "slug": "mer-noire-trois-navires-frappes-par-des-drones-au-large-de-la-roumanie",
     "title": "Mer Noire : trois navires frappés par des drones au large de la Roumanie",
     "summary": "Le 18 décembre 2026, trois navires de commerce ont été touchés par des drones au large de Sulina, en Roumanie. Le lendemain, le président roumain Nicușor Dan a affirmé que ces drones étaient russes, ce que Moscou dément pour ce type d'incidents, et Ursula von der Leyen a condamné des attaques de la Russie dans les eaux territoriales roumaines. Selon Reuters, l'un des navires a toutefois été touché juste en dehors de ces eaux. Les distances et le sort du capitaine de l'Oris Sofi varient selon les sources. Faits tirés de la déclaration de la présidente de la Commission européenne et des agences AP (reprise par ABC News) et Reuters (reprise par The Star).",

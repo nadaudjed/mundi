@@ -1,5 +1,569 @@
 [
   {
+    "slug": "indice-uv-l-echelle-qui-traduit-la-force-du-soleil-en-risque-pour-la-peau",
+    "title": "Indice UV : l'échelle qui traduit la force du soleil en risque pour la peau",
+    "summary": "L'indice UV résume en un nombre l'intensité du rayonnement ultraviolet qui provoque les coups de soleil. Né au Canada en 1992, devenu une norme internationale en 2002, il va de 0 à 11 et plus. Explications d'Environnement et Changement climatique Canada, de Météo-France et de l'Office fédéral suisse de la santé publique.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indice UV se calcule en multipliant l'intensité du rayonnement UV responsable de l'érythème, le coup de soleil, par un facteur de 40 m²/W, selon l'Office fédéral suisse de la santé publique.",
+      "L'échelle canadienne classe le risque en cinq catégories : faible de 0 à 2, modéré de 3 à 5, élevé de 6 à 7, très élevé de 8 à 10 et extrême à partir de 11.",
+      "En France hexagonale, les valeurs maximales d'été dépassent rarement 9, selon Météo-France, alors que sous les tropiques l'indice dépasse fréquemment 14."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un nombre pour un rayonnement invisible",
+        "text": "Les ultraviolets ne forment qu'une petite partie du rayonnement solaire, rappelle Météo-France, mais l'exposition cumulée aux UV est un facteur majeur de cancers de la peau. L'indice UV sert à rendre ce danger lisible. L'Office fédéral suisse de la santé publique en donne la définition : on prend l'intensité du rayonnement UV qui provoque l'érythème, c'est-à-dire le coup de soleil, et on la multiplie par un facteur de 40 m²/W. Plus le nombre est élevé, plus le risque de lésions de la peau et des yeux augmente, précise Météo-France. La valeur annoncée est en général le maximum de la journée, atteint dans une tranche de 2 à 4 heures autour du midi solaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du Canada à une norme mondiale",
+        "text": "Selon Environnement et Changement climatique Canada, l'indice UV a été mis au point par ce ministère en 1992, avec une échelle d'abord graduée de 0 à 10. En 1994, l'Organisation mondiale de la santé et le Programme des Nations unies pour l'environnement en ont fait un programme international, et une norme internationale fondée sur le modèle canadien a été établie en 2002. L'échelle est désormais ouverte : elle peut dépasser 10. Le ministère canadien la découpe en cinq catégories : faible de 0 à 2, modéré de 3 à 5, élevé de 6 à 7, très élevé de 8 à 10 et extrême à 11 et plus. Météo-France indique aussi cinq classes de risque à nos latitudes tempérées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui fait monter ou baisser l'indice",
+        "text": "La quantité d'UV au sol dépend d'abord de l'épaisseur d'atmosphère traversée : soleil haut, UV importants ; soleil bas, peu ou pas d'UV, explique Météo-France. La couche d'ozone, située vers 30 km d'altitude, en filtre une grande partie, et la météo joue aussi. Le ministère canadien ajoute que les UV traversent les nuages, même si des nuages épais peuvent en réduire la quantité, et que la neige fraîche réfléchit plus de 80 % des rayons UV, ce qui peut presque doubler l'exposition. L'altitude augmente l'exposition. En France hexagonale, les maximums d'été dépassent rarement 9, mais peuvent être plus élevés en montagne et sur les plages ; sous les tropiques, l'indice dépasse fréquemment 14."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil de prévention plus qu'une mesure",
+        "text": "L'intérêt de l'indice tient à sa simplicité : un seul nombre, prévu à l'avance comme la météo, qui permet d'adapter sa protection. Météo-France le calcule avec son modèle de chimie atmosphérique Mocage, et l'Office suisse publie une prévision de l'intensité maximale attendue entre 11 h et 16 h. Il ne dit pas tout pour autant : l'exposition réelle dépend aussi du temps passé au soleil, souligne le ministère canadien. Les UV ont par ailleurs un effet utile, la synthèse de vitamine D, pour laquelle de courtes expositions suffisent selon l'OMS citée par Météo-France."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Environnement et Changement climatique Canada — Au sujet de l'indice UV",
+        "url": "https://www.canada.ca/fr/environnement-changement-climatique/services/meteo-sante/indice-uv-protection-solaire/au-sujet.html"
+      },
+      {
+        "label": "Météo-France — Les ultraviolets",
+        "url": "https://meteofrance.com/comprendre-la-meteo/atmosphere/les-ultraviolets"
+      },
+      {
+        "label": "Office fédéral de la santé publique (Suisse) — Indice UV",
+        "url": "https://www.bag.admin.ch/fr/index-uv"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'indice UV ?",
+        "answer": "L'intensité du rayonnement ultraviolet qui provoque le coup de soleil (érythème), multipliée par un facteur de 40 m²/W."
+      },
+      {
+        "question": "Quelles sont les cinq catégories de l'indice UV au Canada ?",
+        "answer": "Faible de 0 à 2, modéré de 3 à 5, élevé de 6 à 7, très élevé de 8 à 10, extrême à 11 et plus."
+      },
+      {
+        "question": "Quel pays a mis au point l'indice UV, et en quelle année ?",
+        "answer": "Le Canada, en 1992, avec une échelle d'abord graduée de 0 à 10 ; une norme internationale a suivi en 2002."
+      },
+      {
+        "question": "Pourquoi la neige fraîche augmente-t-elle l'exposition aux UV ?",
+        "answer": "Elle réfléchit plus de 80 % des rayons UV, ce qui peut presque doubler l'exposition."
+      }
+    ]
+  },
+  {
+    "slug": "convention-de-geneve-de-1951-qui-est-refugie-et-la-regle-du-non-refoulement",
+    "title": "Convention de Genève de 1951 : qui est réfugié, et la règle du non-refoulement",
+    "summary": "Adoptée en 1951 et entrée en vigueur en 1954, la Convention de Genève définit le réfugié et interdit de le renvoyer là où sa vie ou sa liberté serait menacée. En France, une protection subsidiaire existe pour ceux qui n'entrent pas dans cette définition. D'après vie-publique.fr, le Haut-Commissariat des Nations unies pour les réfugiés (HCR) et service-public.gouv.fr.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Est réfugiée, au sens de la Convention, la personne qui, craignant avec raison d'être persécutée du fait de sa race, de sa religion, de sa nationalité, de son appartenance à un certain groupe social ou de ses opinions politiques, a fui son pays.",
+      "Le principe de non-refoulement interdit de renvoyer un réfugié vers un territoire où sa vie ou sa liberté serait menacée ; selon le HCR, il relève aussi du droit coutumier et s'impose donc à tous les États.",
+      "En France, la protection subsidiaire s'adresse à ceux qui ne remplissent pas les conditions du statut de réfugié ; elle donne droit à une carte de séjour pluriannuelle de 4 ans au plus."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un texte de l'après-guerre",
+        "text": "La Convention relative au statut des réfugiés a été adoptée lors d'une conférence des Nations unies à Genève en 1951 et elle est entrée en vigueur en 1954, rappelle vie-publique.fr, le site d'information publique de l'État. Le HCR la présente comme la « pierre angulaire » du droit des réfugiés, complétée par le Protocole de 1967 relatif au statut des réfugiés. Ce droit comprend à la fois des traités qui fixent des normes de protection et le droit international coutumier, et il s'articule avec le droit international des droits de l'homme et le droit international humanitaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq motifs de persécution",
+        "text": "La Convention définit le réfugié comme une personne qui, craignant avec raison d'être persécutée, a quitté son pays et ne peut pas ou ne veut pas se réclamer de sa protection. Les motifs retenus sont au nombre de cinq : la race, la religion, la nationalité, l'appartenance à un certain groupe social et les opinions politiques. Selon vie-publique.fr, le danger doit être actuel et personnel. Le texte règle aussi le traitement des réfugiés dans le pays d'accueil, notamment leur statut personnel, l'accès au travail et au logement. Dans un État partie aux conventions de 1951 et de 1954, un réfugié a droit à un titre de voyage, précise le HCR."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le non-refoulement, cœur du système",
+        "text": "La règle centrale est le non-refoulement : un État ne peut pas renvoyer un réfugié contre sa volonté vers un territoire où sa vie ou sa liberté serait menacée. Le HCR souligne que ce principe protège aussi les demandeurs d'asile et les autres personnes qui craignent pour leur vie ou leur liberté, et qu'il figure dans d'autres traités de droits de l'homme. Parce qu'il fait partie du droit international coutumier, tous les États doivent le garantir."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une définition étroite, complétée ailleurs",
+        "text": "La définition de 1951 ne couvre pas toutes les personnes en danger : elle exige une persécution liée à l'un des cinq motifs. D'où des protections complémentaires. En France, une protection subsidiaire peut être accordée au demandeur d'asile qui ne remplit pas les critères de la Convention, indique vie-publique.fr. C'est l'Office français de protection des réfugiés et apatrides (Ofpra) qui l'attribue ; la Cour nationale du droit d'asile (CNDA) peut aussi l'accorder, précise service-public.gouv.fr ; elle ouvre droit à une carte de séjour pluriannuelle de 4 ans au plus, avec la possibilité de demander une carte de résident après 4 ans de séjour. Dans l'Union européenne, les États doivent en outre respecter le régime d'asile européen commun."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vie-publique.fr — Comment les réfugiés sont-ils protégés par la Convention de Genève de 1951 ?",
+        "url": "https://www.vie-publique.fr/fiches/271190-comment-les-refugies-sont-ils-proteges-par-la-convention-de-geneve"
+      },
+      {
+        "label": "HCR — Droits et obligations",
+        "url": "https://help.unhcr.org/global/fr/droits-et-obligations/"
+      },
+      {
+        "label": "Service-public.gouv.fr — Protection subsidiaire : statut, titre de séjour et titre de voyage",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34692"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quand la Convention de Genève sur les réfugiés a-t-elle été adoptée et quand est-elle entrée en vigueur ?",
+        "answer": "Adoptée en 1951 lors d'une conférence des Nations unies à Genève, elle est entrée en vigueur en 1954."
+      },
+      {
+        "question": "Quels sont les cinq motifs de persécution retenus par la Convention de 1951 ?",
+        "answer": "La race, la religion, la nationalité, l'appartenance à un certain groupe social et les opinions politiques."
+      },
+      {
+        "question": "Que signifie le principe de non-refoulement ?",
+        "answer": "Un État ne peut pas renvoyer un réfugié contre sa volonté vers un territoire où sa vie ou sa liberté serait menacée."
+      },
+      {
+        "question": "En France, à qui s'adresse la protection subsidiaire ?",
+        "answer": "Au demandeur d'asile qui ne remplit pas les conditions du statut de réfugié ; elle est attribuée par l'Ofpra ou la Cour nationale du droit d'asile."
+      }
+    ]
+  },
+  {
+    "slug": "inflation-sous-jacente-la-tendance-de-fond-des-prix-sans-l-energie-ni-les-a",
+    "title": "Inflation sous-jacente : la tendance de fond des prix, sans l'énergie ni les à-coups",
+    "summary": "L'inflation sous-jacente cherche la tendance profonde des prix en écartant ce qui bouge trop ou dépend de décisions publiques. L'Insee la calcule en retirant prix volatils, tarifs encadrés et effets fiscaux ; les banques centrales utilisent plusieurs variantes. D'après la définition de l'Insee (mise à jour le 10 août 2026) et un article du Bulletin de la Banque de France de juillet 2024.",
+    "topic": "economie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'Insee, l'indice d'inflation sous-jacente est désaisonnalisé et exclut les prix encadrés par l'État, comme l'électricité, le gaz et le tabac, ainsi que des produits à prix volatils comme les produits pétroliers ou les produits frais.",
+      "L'indice de l'Insee est aussi corrigé des mesures fiscales, comme les hausses ou baisses de TVA, pour neutraliser leur effet sur les prix et mieux faire ressortir les tensions inflationnistes.",
+      "La Banque de France décrit plusieurs mesures : l'inflation hors alimentation et énergie, la plus connue, des moyennes tronquées qui écartent les variations extrêmes, et des indices à exclusion fixe des postes historiquement les plus volatils."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Séparer le bruit de la tendance",
+        "text": "L'inflation mesure la hausse générale des prix, mais une partie de ses mouvements est passagère. La Banque de France définit l'inflation sous-jacente comme la tendance de fond de l'inflation, débarrassée des mouvements idiosyncratiques et transitoires, qui reflètent des changements de prix relatifs plutôt qu'une hausse de l'indice général. Les banques centrales s'en servent pour évaluer les pressions inflationnistes à moyen terme. La Banque centrale européenne vise une inflation de 2 % à moyen terme, mesurée par l'indice des prix à la consommation harmonisé (IPCH), rappelle l'article."
+      },
+      {
+        "kind": "fait",
+        "heading": "La recette de l'Insee",
+        "text": "En France, l'Insee publie un indice d'inflation sous-jacente désaisonnalisé, destiné à repérer la tendance de fond des prix. Il doit refléter l'évolution profonde des coûts de production et l'équilibre entre l'offre et la demande. Pour cela, il écarte deux familles de prix : ceux encadrés par l'État, comme l'électricité, le gaz et le tabac, et les produits à prix volatils, comme les produits pétroliers, les produits frais, les produits laitiers, les viandes, les fleurs et les plantes. Il est enfin corrigé des mesures fiscales, telles que les hausses ou baisses de TVA. Selon l'Insee, il convient ainsi mieux à l'analyse des tensions inflationnistes, car il est moins perturbé par des facteurs extérieurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plusieurs façons de mesurer",
+        "text": "Il n'existe pas une seule inflation sous-jacente. L'article du Bulletin de la Banque de France, signé par Matthew Fontes Baptista, Stéphane Lhuissier et Matteo Mogliani, recense des mesures par exclusion. La plus connue, dite « core », retire l'alimentation et l'énergie, les deux composantes les plus volatiles. La moyenne tronquée exclut chaque mois les postes aux variations les plus extrêmes, selon un seuil choisi par l'analyste, par exemple 30 %. L'indice à exclusion fixe écarte les postes historiquement les plus volatils sur une période de référence. Les auteurs notent une limite de ces approches : elles ne permettent pas d'extraire directement la composante transitoire de l'inflation, ce que d'autres indicateurs statistiques tentent de faire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est utile, et ses limites",
+        "text": "Lire l'inflation sous-jacente aide à savoir si une hausse des prix va durer ou s'effacer. L'article de la Banque de France le relie à la poussée de 2021-2023, marquée par une succession de chocs transitoires exceptionnellement élevés : retirer ces chocs aide à voir ce qui persiste. Mais exclure l'énergie ou l'alimentation ne signifie pas que ces dépenses comptent peu pour les ménages : l'indicateur sert à l'analyse, pas à mesurer le coût de la vie réellement subi. Et comme chaque méthode fait ses propres choix, les différentes mesures peuvent diverger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee — Définition : inflation sous-jacente",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1481"
+      },
+      {
+        "label": "Banque de France — Mesurer la composante sous-jacente de l'inflation, Bulletin n° 253, juillet 2024",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/mesurer-la-composante-sous-jacente-de-linflation"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que cherche à mesurer l'inflation sous-jacente ?",
+        "answer": "La tendance de fond de l'inflation, débarrassée des mouvements transitoires de certains prix."
+      },
+      {
+        "question": "Quels prix l'Insee retire-t-il de son indice d'inflation sous-jacente ?",
+        "answer": "Les prix encadrés par l'État, comme l'électricité, le gaz et le tabac, et les produits à prix volatils, comme les produits pétroliers ou les produits frais."
+      },
+      {
+        "question": "Pourquoi l'indice sous-jacent de l'Insee est-il corrigé des mesures fiscales ?",
+        "answer": "Pour neutraliser l'effet sur les prix des hausses ou baisses de taxes, comme la TVA."
+      },
+      {
+        "question": "Qu'est-ce qu'une moyenne tronquée en matière d'inflation ?",
+        "answer": "Une mesure qui exclut chaque mois les postes aux variations de prix les plus extrêmes, selon un seuil choisi par l'analyste."
+      }
+    ]
+  },
+  {
+    "slug": "taux-directeurs-de-la-bce-trois-taux-un-plancher-un-plafond-et-un-taux-qui-guide",
+    "title": "Taux directeurs de la BCE : trois taux, un plancher, un plafond et un taux qui guide",
+    "summary": "La Banque centrale européenne fixe trois taux directeurs, auxquels les banques prêtent ou empruntent auprès d'elle. Ils forment un couloir où évolue le taux interbancaire au jour le jour ; depuis la crise de 2008, c'est le taux de la facilité de dépôt qui sert de boussole, ce que l'Eurosystème a officialisé en mars 2024. D'après la BCE et la Banque de France.",
+    "topic": "finance",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La BCE fixe trois taux : celui des opérations principales de refinancement, pour emprunter de la liquidité pour une semaine, celui de la facilité de prêt marginal, pour 24 heures à un taux plus élevé, et celui de la facilité de dépôt.",
+      "Le taux de la facilité de dépôt rémunère les fonds que les banques placent pour 24 heures à la banque centrale ; il sert de plancher, et le taux de prêt marginal de plafond, au taux interbancaire à 24 heures.",
+      "Après 2008, l'excès de liquidités a rapproché le taux interbancaire du taux de dépôt, devenu de fait le principal taux directeur ; l'Eurosystème a officialisé ce pilotage en mars 2024."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois guichets pour les banques",
+        "text": "Les banques commerciales ont besoin de liquidité, c'est-à-dire de monnaie de banque centrale, pour leurs paiements et leurs réserves. La BCE leur ouvre trois guichets, chacun avec son taux. Le taux des opérations principales de refinancement fixe le coût auquel elles empruntent de la liquidité pour une semaine. Le taux de la facilité de prêt marginal s'applique quand elles se procurent de la liquidité pour vingt-quatre heures, à un taux plus élevé : c'est le recours pour les besoins urgents, explique la Banque de France. Enfin, le taux de la facilité de dépôt est celui que les banques reçoivent quand elles déposent des fonds à la banque centrale pour vingt-quatre heures. Selon la BCE, ces trois taux sont fixés toutes les six semaines par le Conseil des gouverneurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un couloir pour le taux au jour le jour",
+        "text": "La Banque de France décrit le taux de prêt marginal comme le taux « plafond » et le taux de dépôt comme le taux « plancher ». Hors période de stress, le taux auquel les banques se prêtent entre elles à 24 heures, l'€STR depuis fin 2019 et l'Eonia auparavant, se situe entre ces deux bornes. Jusqu'à la crise de 2008, le taux des opérations principales de refinancement était, en temps normal, le principal taux directeur. Selon la BCE, les taux du marché monétaire sont désormais censés évoluer autour du taux de la facilité de dépôt."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le plancher est devenu le guide",
+        "text": "Après 2008, les mesures non conventionnelles, comme les refinancements à long terme et les achats d'actifs, ont créé un fort excédent de liquidités, rappelle la Banque de France. Les banques ayant plus de liquidité que nécessaire, le taux interbancaire s'est rapproché de celui de la facilité de dépôt, devenu de fait le principal taux directeur. En mars 2024, l'Eurosystème a officialisé ce pilotage par le taux de dépôt. Ce taux a été négatif de juin 2014 à juillet 2022 : les banques payaient alors pour laisser des fonds à la banque centrale. Il a ensuite été relevé à dix reprises de juillet 2022 à septembre 2023, puis abaissé à partir de juin 2024."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Du guichet de la BCE au crédit des ménages",
+        "text": "Ces taux ne s'appliquent qu'aux banques, mais ils se diffusent. Quand la banque centrale relève ses taux, le crédit renchérit, ménages et entreprises empruntent et consomment moins, et l'activité et l'inflation ralentissent ; une baisse produit l'effet inverse, résume la Banque de France. C'est pourquoi chaque décision du Conseil des gouverneurs est suivie de près : en déplaçant le plancher du couloir, la BCE déplace le prix de l'argent au jour le jour, puis, de proche en proche, celui des prêts immobiliers et des crédits aux entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE — Qu'est-ce que le taux de la facilité de dépôt ?",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.fr.html"
+      },
+      {
+        "label": "Banque de France — ABC de l'économie : les taux directeurs",
+        "url": "https://banque-france.fr/fr/publications-et-statistiques/publications/les-taux-directeurs"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les trois taux directeurs de la BCE ?",
+        "answer": "Le taux des opérations principales de refinancement, le taux de la facilité de prêt marginal et le taux de la facilité de dépôt."
+      },
+      {
+        "question": "À quoi correspond le taux de la facilité de dépôt ?",
+        "answer": "Au taux que les banques reçoivent quand elles déposent des fonds à la banque centrale pour vingt-quatre heures."
+      },
+      {
+        "question": "Quel taux sert de plafond et quel taux sert de plancher au taux interbancaire à 24 heures ?",
+        "answer": "Le taux de la facilité de prêt marginal sert de plafond, celui de la facilité de dépôt de plancher."
+      },
+      {
+        "question": "Pourquoi le taux de dépôt est-il devenu le principal taux directeur de la BCE ?",
+        "answer": "Après 2008, l'excès de liquidités a rapproché le taux interbancaire du taux de dépôt ; l'Eurosystème a officialisé ce pilotage en mars 2024."
+      }
+    ]
+  },
+  {
+    "slug": "recyclage-des-metaux-deux-taux-qui-ne-mesurent-pas-la-meme-chose",
+    "title": "Recyclage des métaux : deux taux qui ne mesurent pas la même chose",
+    "summary": "Dire qu'un métal « se recycle bien » peut vouloir dire deux choses : la part des produits usagés qui est recyclée, ou la part de la demande couverte par du métal recyclé. Le Programme des Nations unies pour l'environnement a mesuré la première pour une soixantaine de métaux en 2011 ; l'Union européenne suit la seconde. D'après le Panel international des ressources du PNUE et Eurostat.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2011, le Panel international des ressources du PNUE a conclu que moins d'un tiers des quelque 60 métaux étudiés avaient un taux de recyclage en fin de vie supérieur à 50 %, et que 34 éléments étaient recyclés à moins de 1 %.",
+      "L'indicateur européen, le taux d'utilisation de matières recyclées en fin de vie, mesure la part de l'apport d'une matière première au système de production qui vient du recyclage de « vieille ferraille », en excluant les chutes de fabrication.",
+      "Selon Eurostat, cet indicateur européen peut baisser quand la demande augmente même si le recyclage progresse, et ses données, en pourcentage, ne couvrent que l'ensemble de l'UE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un constat mondial en 2011",
+        "text": "Le rapport « Recycling Rates of Metals – A Status Report », publié en 2011 par le Panel international des ressources du Programme des Nations unies pour l'environnement (PNUE), a dressé un bilan sévère pour une soixantaine de métaux. Moins d'un tiers d'entre eux avaient un taux de recyclage en fin de vie supérieur à 50 %, et 34 éléments étaient recyclés à moins de 1 %. Le taux de recyclage en fin de vie regarde les produits arrivés au bout de leur usage et se demande quelle part de leur métal est effectivement récupérée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi tant de métaux se perdent",
+        "text": "Le PNUE souligne qu'un téléphone portable peut contenir plus de 40 éléments, des métaux de base comme le cuivre et l'étain aux métaux précieux et du groupe du platine comme l'argent, l'or et le palladium. Le Panel cite plusieurs freins : une conception des produits qui pourrait davantage faciliter le recyclage, une gestion insuffisante des déchets dans les pays en développement, et l'habitude des ménages des pays développés de garder leurs vieux appareils électroniques dans des tiroirs et des placards."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'autre mesure, celle de l'Europe",
+        "text": "L'Union européenne suit un indicateur différent, le taux d'utilisation de matières recyclées en fin de vie, publié par Eurostat à partir des données de la Commission européenne. Il mesure, pour une matière donnée, la part de son apport au système de production qui provient du recyclage de « vieille ferraille », c'est-à-dire de produits en fin de vie, et exclut les « chutes neuves » issues de la fabrication. Eurostat précise qu'il mesure la contribution du recyclage à la demande de chaque matière, et non la collecte ou le traitement d'un flux de déchets. Les analyses de flux de matières de l'UE sont utilisées en priorité, et les données du PNUE de 2011 servent de solution de repli."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bien lire un chiffre de recyclage",
+        "text": "Les deux taux répondent à deux questions distinctes : que devient le métal des objets jetés, et quelle part de nos besoins le recyclage couvre-t-il ? Un métal peut être bien récupéré en fin de vie tout en ne couvrant qu'une faible part de la demande, si celle-ci croît vite. Eurostat le dit pour son indicateur : une hausse de la demande peut faire baisser la valeur même si le recyclage de vieille ferraille progresse. Il ajoute d'autres limites : quelques points de données seulement entre 2014 et 2020, des changements de méthode vers 2017, aucune ventilation par État membre, et des chiffres que l'office ne considère pas comme des statistiques européennes. Pour les matières critiques, l'écart entre les deux mesures rappelle que le recyclage seul ne suffit pas toujours à couvrir les besoins."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNUE — Communiqué : la demande croissante de métaux appelle à repenser le recyclage",
+        "url": "https://www.unep.org/news-and-stories/press-release/soaring-demand-metals-calls-rethink-recycling-practices-says"
+      },
+      {
+        "label": "Panel international des ressources — Recycling Rates of Metals, 2011",
+        "url": "https://resourcepanel.org/reports/recycling-rates-metals"
+      },
+      {
+        "label": "Eurostat — Métadonnées : taux d'utilisation de matières recyclées en fin de vie (cei_srm010)",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/cei_srm010_esmsip2.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure le taux de recyclage en fin de vie d'un métal ?",
+        "answer": "La part du métal contenu dans les produits arrivés au bout de leur usage qui est effectivement récupérée."
+      },
+      {
+        "question": "Que mesure l'indicateur européen d'utilisation de matières recyclées en fin de vie ?",
+        "answer": "La part de l'apport d'une matière au système de production qui provient du recyclage de produits en fin de vie, hors chutes de fabrication."
+      },
+      {
+        "question": "Combien d'éléments le PNUE jugeait-il recyclés à moins de 1 % en 2011 ?",
+        "answer": "34 éléments, sur une soixantaine de métaux étudiés."
+      },
+      {
+        "question": "Pourquoi l'indicateur européen peut-il baisser alors que le recyclage progresse ?",
+        "answer": "Parce qu'une hausse de la demande réduit la part couverte par le métal recyclé, même si davantage de vieille ferraille est recyclée."
+      }
+    ]
+  },
+  {
+    "slug": "garantie-d-origine-le-certificat-qui-permet-de-vendre-une-electricite-verte",
+    "title": "Garantie d'origine : le certificat qui permet de vendre une électricité « verte »",
+    "summary": "Une fois injectée sur le réseau, l'électricité d'une éolienne se mélange à celle de toutes les autres centrales : impossible de la suivre jusqu'à une prise. Pour vendre une offre « verte », un fournisseur s'appuie donc sur des garanties d'origine, des certificats électroniques délivrés aux producteurs d'électricité renouvelable. En France, chacune correspond à 1 MWh produit au cours d'un mois, et leur registre national est tenu par la bourse européenne EEX pour le compte du ministère chargé de l'énergie.",
+    "topic": "energie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une garantie d'origine est un certificat électronique délivré à un producteur d'électricité renouvelable ; dans le registre français, une garantie représente 1 MWh produit pendant un mois donné.",
+      "Les garanties d'origine peuvent être échangées indépendamment de l'électricité qu'elles certifient : elles assurent une traçabilité administrative, pas physique.",
+      "Le label VertVolt de l'ADEME distingue les offres dont le fournisseur achète vraiment, auprès de producteurs renouvelables français, autant d'électricité qu'il en vend."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un électron n'a pas d'étiquette",
+        "text": "Physiquement, l'électricité livrée à un client n'a pas d'origine identifiable, rappelle le site d'information energie-info.fr, lié au médiateur national de l'énergie : toutes les productions se mélangent sur le réseau. Les garanties d'origine assurent donc, au niveau européen, la traçabilité administrative de l'électricité renouvelable. Ce sont des certificats électroniques délivrés aux producteurs, proportionnellement à leur production d'origine renouvelable."
+      },
+      {
+        "kind": "fait",
+        "heading": "1 MWh, un mois, un an de validité",
+        "text": "En France, le registre national des garanties d'origine est géré par la bourse européenne de l'énergie EEX, sous mandat du ministère chargé de la transition écologique ; EEX a été reconduite comme gestionnaire, selon une communication du 4 octobre 2024. Une garantie représente 1 MWh d'électricité produit pendant un mois donné et contient les informations sur l'installation de production. Elle peut être délivrée jusqu'à cinq mois après la fin de cette période et reste valable un an après celle-ci ; expirée, elle ne peut plus être utilisée ni transférée. Ce dispositif découle de la directive européenne 2009/28/CE sur les énergies renouvelables, transposée dans le code de l'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que promet une offre verte",
+        "text": "Une offre est dite verte si le fournisseur peut prouver qu'une quantité d'électricité renouvelable équivalente à la consommation de ses clients a été injectée sur le réseau. Comme les garanties d'origine s'échangent indépendamment de l'électricité qu'elles certifient, un fournisseur peut les acheter séparément de son électricité. L'ADEME observe que certains fournisseurs achètent ces certificats à des producteurs européens, parfois situés dans des pays qui n'échangent pas d'électricité avec la France."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le label VertVolt pour aller plus loin",
+        "text": "Pour aider à distinguer les offres, l'ADEME a créé le label VertVolt, lancé en 2021 selon energie-info.fr. Au niveau 1, « engagé », le fournisseur achète auprès de producteurs renouvelables français une quantité d'électricité équivalente à celle qu'il vend. Au niveau 2, « très engagé », au moins 30 % de cette électricité provient en plus d'installations portées par des collectivités ou d'autres acteurs, sans subventions de l'État. Le label impose aussi d'indiquer la provenance de l'électricité vendue, par technologie et par région de production. Une garantie d'origine prouve donc qu'un MWh renouvelable a été produit quelque part ; elle ne dit pas, à elle seule, que le fournisseur a financé de nouvelles installations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EEX – Registre des garanties d'origine d'électricité",
+        "url": "https://www.eex.com/fr/markets/energy-certificates/registre-des-garanties-dorigine-delectricite"
+      },
+      {
+        "label": "energie-info.fr (médiateur national de l'énergie) – Qu'est-ce qu'une offre d'électricité verte ?",
+        "url": "https://www.energie-info.fr/pro/fiche_pratique/quest-ce-quune-offre-delectricite-verte/?pdf=594"
+      },
+      {
+        "label": "ADEME – Le label VertVolt",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/vertvolt"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une garantie d'origine d'électricité ?",
+        "answer": "Un certificat électronique délivré à un producteur d'électricité renouvelable, qui assure une traçabilité administrative de cette électricité."
+      },
+      {
+        "question": "À quelle quantité d'électricité correspond une garantie d'origine dans le registre français ?",
+        "answer": "À 1 MWh d'électricité produit pendant un mois donné."
+      },
+      {
+        "question": "Combien de temps une garantie d'origine reste-t-elle valable en France ?",
+        "answer": "Un an après la fin de la période de production ; expirée, elle ne peut plus être utilisée ni transférée."
+      },
+      {
+        "question": "Pourquoi ne peut-on pas suivre l'électricité d'une éolienne jusqu'à une prise ?",
+        "answer": "Parce que toutes les productions se mélangent sur le réseau : l'électricité livrée n'a pas d'origine physique identifiable."
+      },
+      {
+        "question": "Qu'exige le niveau « engagé » du label VertVolt de l'ADEME ?",
+        "answer": "Que le fournisseur achète auprès de producteurs renouvelables français une quantité d'électricité équivalente à celle qu'il vend."
+      }
+    ]
+  },
+  {
+    "slug": "methanisation-comment-des-dechets-organiques-deviennent-biogaz-et-engrais",
+    "title": "Méthanisation : comment des déchets organiques deviennent biogaz et engrais",
+    "summary": "La méthanisation transforme des matières organiques, surtout agricoles, en deux produits : un biogaz composé principalement de méthane et de CO2, et un résidu, le digestat, épandu comme fertilisant. Le biogaz peut produire de la chaleur ou de l'électricité, ou être épuré en biométhane injecté dans le réseau de gaz. Selon le ministère de la Transition écologique, la France comptait fin mars 2024 674 installations injectant du biométhane et 1 065 produisant de l'électricité à partir de biogaz.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La méthanisation est la dégradation biologique de la matière organique dans un milieu sans oxygène ; selon l'ADEME, des bactéries y travaillent sous l'effet de la chaleur, vers 38 °C.",
+      "Elle produit un biogaz, principalement composé de méthane et de CO2, et un digestat utilisé comme fertilisant dans l'agriculture.",
+      "Les cultures principales ne peuvent pas dépasser 15 % de l'approvisionnement d'un méthaniseur, pour que la filière repose d'abord sur des résidus et des déchets."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une digestion sans oxygène",
+        "text": "Le ministère de la Transition écologique définit la méthanisation comme la dégradation biologique de la matière organique dans un milieu sans oxygène. L'ADEME précise qu'en l'absence d'oxygène et sous l'effet de la chaleur, vers 38 °C, des bactéries transforment une partie de cette matière. Il en sort un biogaz, principalement composé de méthane et de dioxyde de carbone, et un résidu appelé digestat. Le biogaz étant potentiellement explosif, son exploitation demande des précautions, note l'agence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui entre dans un méthaniseur",
+        "text": "Selon l'ADEME, les ressources agricoles constituent l'essentiel des matières méthanisées. S'y ajoutent des biodéchets, des boues d'épuration et des sous-produits de l'agroalimentaire. Le ministère distingue aussi la méthanisation des boues et graisses des stations d'épuration, dont le biogaz est particulièrement riche en méthane, et le gaz qui se forme dans les installations de stockage de déchets, appelé gaz de décharge. Les cultures principales sont limitées à 15 % du tonnage brut total des intrants."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux sorties : de l'énergie et un engrais",
+        "text": "Le biogaz peut être brûlé pour produire de la chaleur, de l'électricité, ou les deux à la fois en cogénération. Épuré, il devient du biométhane, qui peut être injecté dans les réseaux de gaz naturel ou servir de carburant pour véhicules, le bioGNV. Le digestat, lui, est utilisé comme fertilisant dans l'agriculture. Fin mars 2024, selon le ministère, 1 065 installations produisaient de l'électricité à partir de biogaz et 674 injectaient du biométhane dans les réseaux, pour une capacité installée de 12,2 TWh PCS par an."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une place à part dans le traitement des déchets",
+        "text": "Pour les déchets organiques, la méthanisation est une manière de valoriser à la fois l'énergie et la matière : le carbone en partie transformé en gaz, les éléments fertilisants restés dans le digestat. Elle ne fait pas disparaître toutes les contraintes : l'ADEME signale que des odeurs peuvent être émises lors du transport et du stockage des matières, et le plafond de 15 % sur les cultures principales vise à éviter que des terres soient cultivées d'abord pour alimenter des méthaniseurs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique – Biogaz",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/biogaz"
+      },
+      {
+        "label": "ADEME – La méthanisation en 10 questions",
+        "url": "https://librairie.ademe.fr/ged/6475/guide-methanisation-en-10-questions.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la méthanisation ?",
+        "answer": "La dégradation biologique de matière organique par des bactéries dans un milieu sans oxygène, qui produit du biogaz et un digestat."
+      },
+      {
+        "question": "De quoi le biogaz est-il principalement composé ?",
+        "answer": "De méthane et de dioxyde de carbone."
+      },
+      {
+        "question": "À quoi sert le digestat issu de la méthanisation ?",
+        "answer": "Il est utilisé comme fertilisant dans l'agriculture."
+      },
+      {
+        "question": "Quelle part des intrants d'un méthaniseur peuvent représenter les cultures principales ?",
+        "answer": "Au plus 15 % du tonnage brut total des intrants."
+      },
+      {
+        "question": "Que peut-on faire du biométhane obtenu en épurant le biogaz ?",
+        "answer": "L'injecter dans les réseaux de gaz naturel ou l'utiliser comme carburant pour véhicules, le bioGNV."
+      }
+    ]
+  },
+  {
+    "slug": "cookies-et-traceurs-pourquoi-un-site-doit-demander-votre-accord-avant-de-vous",
+    "title": "Cookies et traceurs : pourquoi un site doit demander votre accord avant de vous suivre",
+    "summary": "Un cookie ou un traceur, c'est une information qu'un site enregistre dans votre ordinateur ou votre téléphone, ou qu'il vient y lire. Le droit européen, avec l'article 5(3) de la directive ePrivacy de 2002, considère cet appareil comme une partie de la vie privée : sauf exceptions strictement nécessaires, rien ne peut y être stocké ou lu sans consentement. En France, cette règle figure à l'article 82 de la loi Informatique et Libertés, et la CNIL exige que refuser soit aussi simple qu'accepter.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'article 5(3) de la directive européenne 2002/58/CE, dite ePrivacy, encadre le fait de stocker une information dans l'appareil d'un utilisateur ou d'y accéder ; en France, il est transposé par l'article 82 de la loi Informatique et Libertés.",
+      "Tant que la personne n'a pas donné son consentement, les cookies ne peuvent pas être déposés ou lus sur son terminal, sauf pour certains usages comme le panier d'achat ou l'authentification.",
+      "La règle ne vise pas que les cookies HTTP : la CNIL cite aussi les pixels invisibles et le fingerprinting, et le Comité européen de la protection des données l'applique au suivi par URL, par pixel ou par identifiant unique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Votre appareil, une partie de votre vie privée",
+        "text": "L'article 5(3) de la directive 2002/58/CE, dite ePrivacy, vise le stockage d'informations, ou l'accès à des informations déjà stockées, dans l'équipement terminal d'un abonné ou d'un utilisateur, c'est-à-dire son ordinateur, sa tablette ou son téléphone. Selon les lignes directrices du Comité européen de la protection des données (CEPD), ces opérations ne sont permises que sur la base du consentement ou d'une nécessité définie par l'article. Le considérant 24 de la directive justifie cette protection : l'équipement terminal fait partie de la sphère privée des utilisateurs. En France, l'article 82 de la loi Informatique et Libertés transpose ces dispositions, rappelle la CNIL."
+      },
+      {
+        "kind": "fait",
+        "heading": "Bien plus que des cookies",
+        "text": "Les termes de cookie ou de traceur recouvrent, selon la CNIL, les cookies HTTP, les cookies dits « flash », les pixels invisibles, le fingerprinting ou encore d'autres identifiants de terminal. Dans ses lignes directrices adoptées le 7 octobre 2024, le CEPD détaille plusieurs techniques couvertes par l'article 5(3) : le suivi par URL et par pixel, le traitement local de données, le suivi reposant sur la seule adresse IP, les remontées d'objets connectés et les identifiants uniques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le consentement d'abord, avec des exceptions",
+        "text": "Tant que la personne n'a pas donné son consentement, les cookies ne peuvent pas être déposés ou lus sur son terminal, résume la CNIL. La directive prévoit deux exceptions : le stockage ou l'accès technique dont le seul but est de transmettre une communication, et ce qui est strictement nécessaire pour fournir un service expressément demandé par l'utilisateur. La CNIL cite ainsi les traceurs qui conservent le contenu d'un panier sur un site marchand, ceux qui servent à l'authentification auprès d'un service, et certains traceurs de mesure d'audience qui respectent des conditions précises."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Refuser aussi facilement qu'accepter",
+        "text": "La CNIL insiste sur un point qui se voit dans les bandeaux : l'utilisateur doit pouvoir accepter ou refuser le dépôt ou la lecture des cookies avec le même degré de simplicité. Quand des régies publicitaires ou des réseaux sociaux déposent des traceurs sur un site, l'éditeur est souvent le mieux placé pour informer l'utilisateur et recueillir son accord, et tous deux peuvent être responsables conjoints du traitement. Le cas par cas reste la règle : selon le CEPD, il faut examiner pour chaque usage si le consentement est requis ou si une exception s'applique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNIL – Cookies et traceurs : que dit la loi ?",
+        "url": "https://www.cnil.fr/fr/Cookies-traceurs-que-dit-la-loi"
+      },
+      {
+        "label": "Comité européen de la protection des données – Lignes directrices 2/2023 sur la portée technique de l'article 5(3) de la directive ePrivacy",
+        "url": "https://edpb.europa.eu:443/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel texte européen encadre le dépôt de cookies sur l'appareil d'un internaute ?",
+        "answer": "L'article 5(3) de la directive 2002/58/CE, dite ePrivacy, transposé en France par l'article 82 de la loi Informatique et Libertés."
+      },
+      {
+        "question": "Un site peut-il déposer un cookie publicitaire avant votre consentement ?",
+        "answer": "Non : tant que la personne n'a pas consenti, les cookies non exemptés ne peuvent être ni déposés ni lus sur son terminal."
+      },
+      {
+        "question": "Quels traceurs sont dispensés de consentement, selon la CNIL ?",
+        "answer": "Notamment ceux qui gardent le contenu d'un panier d'achat, ceux qui servent à l'authentification et certains traceurs de mesure d'audience."
+      },
+      {
+        "question": "Que doit permettre un bandeau cookies, selon la CNIL ?",
+        "answer": "Accepter ou refuser le dépôt et la lecture des cookies avec le même degré de simplicité."
+      },
+      {
+        "question": "Les règles sur les cookies s'appliquent-elles aussi aux pixels invisibles ?",
+        "answer": "Oui : la CNIL range les pixels invisibles et le fingerprinting parmi les traceurs concernés."
+      }
+    ]
+  },
+  {
     "slug": "defense-310-millions-d-euros-d-aide-de-l-ue-ont-entraine-11-milliards-d-achats",
     "title": "Défense : 310 millions d'euros d'aide de l'UE ont entraîné 11 milliards d'achats communs",
     "summary": "Le 18 décembre 2026, la Commission européenne a publié l'évaluation d'EDIRPA, son premier programme de soutien aux achats d'armement en commun. Selon elle, un budget de 310 millions d'euros a permis environ 11 milliards d'euros d'achats conjoints, en réunissant 18 États membres dans cinq projets sur la défense aérienne et antimissile, les véhicules blindés et les munitions. La Commission y voit des commandes plus prévisibles pour les industriels ; le chiffre de 11 milliards est une estimation. Faits tirés de la Commission et du quotidien The Brussels Times.",

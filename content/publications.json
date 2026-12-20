@@ -1,5 +1,565 @@
 [
   {
+    "slug": "21-decembre-1968-apollo-8-les-premiers-humains-a-faire-le-tour-de-la-lune",
+    "title": "21 décembre 1968 : Apollo 8, les premiers humains à faire le tour de la Lune",
+    "summary": "Le 21 décembre 1968, Frank Borman, Jim Lovell et William Anders décollent de Floride sur la première fusée Saturn V habitée. Trois jours plus tard, ils se placent en orbite lunaire, font dix tours de la Lune et rapportent la photo « Earthrise ». Un récit utile au moment où le retour d'équipages vers la Lune est de nouveau au programme des agences spatiales.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Apollo 8 décolle le 21 décembre 1968 du centre spatial Kennedy, sur la troisième Saturn V jamais lancée et la première à emporter un équipage.",
+      "Le 24 décembre, le vaisseau se place en orbite autour de la Lune ; l'équipage en fait dix tours, à environ 70 milles d'altitude, chaque tour durant environ deux heures.",
+      "Au quatrième tour, William Anders photographie le lever de la Terre au-dessus de l'horizon lunaire ; l'équipage amerrit dans le Pacifique Nord le 27 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un départ sur une fusée encore jamais habitée",
+        "text": "Le 21 décembre 1968, à 12 h 51 UTC, Apollo 8 décolle du pas de tir 39A du centre spatial Kennedy, en Floride. À bord, trois astronautes américains : Frank Borman, Jim Lovell et William Anders. La fusée est une Saturn V, dont c'est le troisième vol et le premier avec un équipage. La mission devient le premier vol habité à quitter l'attraction dominante de la Terre et à atteindre la Lune."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix tours derrière la Lune, sans contact radio",
+        "text": "Le 24 décembre, le contrôle de mission perd le contact quand le vaisseau passe derrière la Lune : c'est là que le moteur s'allume pour l'insertion en orbite. Une première poussée d'un peu plus de quatre minutes place Apollo 8 sur une orbite elliptique de 70 sur 195 milles, qu'une seconde poussée de moins de dix secondes rend circulaire, à 70 milles. L'équipage effectue dix tours, chacun d'environ deux heures, et devient le premier à voir et photographier de ses yeux la face cachée."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Earthrise » et la lecture de la Genèse",
+        "text": "Au début du quatrième tour, William Anders photographie la Terre qui se lève au-dessus de l'horizon lunaire, d'abord en noir et blanc puis en couleur : c'est le cliché « Earthrise ». Le soir du 24 décembre, pendant une retransmission télévisée, les trois hommes lisent à tour de rôle les dix premiers versets de la Genèse ; la NASA estime qu'environ un milliard de personnes dans 64 pays ont suivi l'émission. Le 25 décembre, le moteur les renvoie vers la Terre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Retour dans le Pacifique",
+        "text": "Apollo 8 amerrit le 27 décembre 1968 dans le Pacifique Nord, au sud-ouest d'Hawaï, et l'équipage est récupéré par le porte-avions USS Yorktown. La mission a duré 6 jours, 3 heures et 42 secondes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce vol compte encore",
+        "text": "Apollo 8 n'a pas posé d'humains sur la Lune, mais il a montré qu'un équipage pouvait s'y rendre, s'y placer en orbite et revenir, avec une fusée qui n'avait encore jamais transporté personne. Les projets actuels de retour vers la Lune refont ce même chemin : l'orbite lunaire habitée reste l'étape qui précède l'alunissage. La portée symbolique de la photo « Earthrise », souvent associée à la prise de conscience de la fragilité de la planète, relève en revanche de l'interprétation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia (en), Apollo 8",
+        "url": "https://en.wikipedia.org/wiki/Apollo_8"
+      },
+      {
+        "label": "NASA, 50 Years Ago: Apollo 8 in Lunar Orbit",
+        "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle mission a emmené les premiers humains en orbite autour de la Lune ?",
+        "answer": "Apollo 8, lancée le 21 décembre 1968 avec Frank Borman, Jim Lovell et William Anders."
+      },
+      {
+        "question": "Qu'avait de particulier la fusée Saturn V d'Apollo 8 ?",
+        "answer": "C'était le troisième vol de la Saturn V et le premier avec un équipage à bord."
+      },
+      {
+        "question": "Combien de tours de la Lune l'équipage d'Apollo 8 a-t-il effectués ?",
+        "answer": "Dix tours, chacun d'environ deux heures, à environ 70 milles d'altitude."
+      },
+      {
+        "question": "Qui a pris la photo « Earthrise » et quand ?",
+        "answer": "William Anders, au début du quatrième tour de la Lune, le 24 décembre 1968."
+      }
+    ]
+  },
+  {
+    "slug": "24-decembre-1814-le-traite-de-gand-une-paix-signee-avant-la-derniere-grande",
+    "title": "24 décembre 1814 : le traité de Gand, une paix signée avant la dernière grande bataille",
+    "summary": "Signé à Gand le 24 décembre 1814, le traité met fin à la guerre de 1812 entre les États-Unis et le Royaume-Uni en rétablissant les frontières d'avant-guerre. Mais les combats ne cessent qu'à la ratification : la bataille de La Nouvelle-Orléans a lieu le 8 janvier 1815. Un récit qui rappelle, face aux négociations de paix actuelles, l'écart entre signature et application.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Déclarée en juin 1812 à la demande du président Madison, la guerre oppose les États-Unis au Royaume-Uni, sur fond de blocus maritime et d'enrôlement forcé de marins américains dans la marine britannique.",
+      "Négocié à Gand à partir du 8 août 1814, le traité signé le 24 décembre restitue les territoires pris pendant la guerre, sans un mot sur l'enrôlement forcé qui avait motivé le conflit.",
+      "Les hostilités ne devaient cesser qu'après ratification par les deux pays : la bataille de La Nouvelle-Orléans a lieu le 8 janvier 1815 et l'échange des ratifications le 17 février 1815."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une guerre déclarée en 1812",
+        "text": "Le 1er juin 1812, le président James Madison demande au Congrès de déclarer la guerre au Royaume-Uni, ce qu'il obtient malgré l'opposition des fédéralistes. Les griefs américains portent sur le blocus britannique des pays neutres et sur l'enrôlement forcé de marins américains dans la Royal Navy ; des élus « faucons » comme Henry Clay et John C. Calhoun poussent au conflit. Les 24 et 25 août 1814, les troupes britanniques incendient le Capitole et la résidence présidentielle à Washington."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre mois de négociations à Gand",
+        "text": "Les délégations se réunissent officiellement pour la première fois le 8 août 1814 à Gand. Côté américain siègent notamment John Quincy Adams, Henry Clay et Albert Gallatin ; côté britannique, Lord Gambier, Henry Goulburn et William Adams. Londres réclame d'abord un État tampon amérindien dans le Nord-Ouest, que les Américains refusent ; Washington abandonne de son côté sa demande sur l'enrôlement forcé. Le texte signé le 24 décembre 1814 rétablit les frontières d'avant-guerre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit le traité",
+        "text": "L'article I prévoit une paix « ferme et universelle » et la restitution sans délai des territoires pris pendant la guerre, les hostilités cessant à la ratification. D'autres articles organisent le retour des prisonniers, créent des commissions pour trancher les litiges de frontière, engagent les deux pays à cesser les hostilités avec les nations amérindiennes en leur rendant leurs possessions de 1811, et à œuvrer contre la traite des esclaves."
+      },
+      {
+        "kind": "fait",
+        "heading": "La bataille d'après la paix",
+        "text": "Le Parlement britannique approuve le traité, signé par le prince régent le 30 décembre 1814. Mais les nouvelles circulent lentement, et Londres n'a pas demandé de cessez-le-feu immédiat. Le 8 janvier 1815, les troupes d'Andrew Jackson battent les Britanniques à La Nouvelle-Orléans. Le Sénat américain approuve le traité à l'unanimité le 16 février 1815 et les ratifications sont échangées à Washington le 17 février."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Signer n'est pas encore arrêter la guerre",
+        "text": "Le traité de Gand illustre un problème que l'on retrouve dans les négociations de paix actuelles : tant que la ratification n'est pas acquise, chaque camp garde intérêt à se battre. Il montre aussi qu'une paix peut être conclue sans régler les griefs initiaux. La lecture de la guerre de 1812 comme une victoire ou un match nul reste débattue selon les pays et les historiens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Archives nationales des États-Unis, Treaty of Ghent",
+        "url": "https://www.archives.gov/milestone-documents/treaty-of-ghent"
+      },
+      {
+        "label": "National Park Service, The Treaty of Ghent",
+        "url": "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm"
+      },
+      {
+        "label": "Wikipédia (en), Treaty of Ghent",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Ghent"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel traité a mis fin à la guerre de 1812 entre les États-Unis et le Royaume-Uni ?",
+        "answer": "Le traité de Gand, signé le 24 décembre 1814."
+      },
+      {
+        "question": "Pourquoi la bataille de La Nouvelle-Orléans a-t-elle eu lieu après la paix de Gand ?",
+        "answer": "Les hostilités ne devaient cesser qu'à la ratification, et les nouvelles circulaient lentement ; la bataille a eu lieu le 8 janvier 1815."
+      },
+      {
+        "question": "Quel grief américain le traité de Gand passe-t-il sous silence ?",
+        "answer": "L'enrôlement forcé de marins américains dans la marine britannique."
+      },
+      {
+        "question": "Quelles frontières le traité de Gand rétablit-il ?",
+        "answer": "Les frontières d'avant-guerre, celles de juin 1812."
+      }
+    ]
+  },
+  {
+    "slug": "23-decembre-1913-le-federal-reserve-act-donne-aux-etats-unis-leur-banque",
+    "title": "23 décembre 1913 : le Federal Reserve Act donne aux États-Unis leur banque centrale",
+    "summary": "Après la panique bancaire de 1907, les États-Unis, seule grande puissance financière sans banque centrale, débattent six ans de la forme à lui donner. Le 23 décembre 1913, le Sénat adopte le texte par 43 voix contre 25 et Woodrow Wilson le signe le soir même. Un récit utile alors que l'indépendance de la Réserve fédérale reste un sujet de débat politique.",
+    "topic": "finance",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1907, la panique bancaire oblige l'État à compter sur des banquiers privés comme J. P. Morgan pour stabiliser les banques : les États-Unis n'ont alors pas de banque centrale.",
+      "Le plan du sénateur Nelson Aldrich, préparé en secret à Jekyll Island en 1910, est écarté au profit d'un système de banques régionales porté par Carter Glass et Robert Owen.",
+      "Le 23 décembre 1913, le Sénat adopte le texte final par 43 voix contre 25 et Wilson le signe à 18 h ; le système compte aujourd'hui un conseil à Washington et 12 banques régionales."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La panique de 1907",
+        "text": "En 1907, la Bourse s'effondre, des banques font faillite et le crédit se tarit. Les États-Unis sont alors la seule grande puissance financière sans banque centrale, et l'État doit s'en remettre à des banquiers privés comme J. P. Morgan, qui organise des apports de capitaux et de crédit. Le Congrès adopte le 30 mai 1908 la loi Aldrich-Vreeland et crée une Commission monétaire nationale présidée par le sénateur Nelson Aldrich."
+      },
+      {
+        "kind": "fait",
+        "heading": "Jekyll Island et le plan Aldrich",
+        "text": "En novembre 1910, des banquiers, dont Paul Warburg et Abram Piatt Andrew, se réunissent en secret avec Aldrich sur l'île de Jekyll, en Géorgie. Le plan présenté en janvier 1911 propose une Association nationale de réserve dont le conseil de 46 membres ne compterait que six représentants nommés par le gouvernement. Il ne sera pas adopté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le compromis Glass-Owen",
+        "text": "Le représentant démocrate Carter Glass défend des banques de réserve régionales ; le sénateur Robert L. Owen limite leur nombre à douze au plus. Le texte final prévoit entre huit et douze banques régionales et un Conseil de la Réserve fédérale composé uniquement de membres nommés par le président, avec des mandats décalés de dix ans. Le 23 décembre 1913, le Sénat adopte le rapport de conférence par 43 voix contre 25 ; Woodrow Wilson signe la loi à 18 h, avec quatre stylos."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le système d'aujourd'hui",
+        "text": "La Réserve fédérale se compose d'un Conseil des gouverneurs, agence gouvernementale indépendante installée à Washington, et de 12 banques régionales. Elle conduit la politique monétaire, supervise et réglemente les banques, veille à la stabilité financière et fournit des services financiers aux banques, à l'État fédéral et à des institutions officielles étrangères."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un équilibre délibérément ambigu",
+        "text": "Le Federal Reserve Act est né d'un compromis entre ceux qui voulaient une banque centrale dirigée par les banquiers et ceux qui craignaient leur pouvoir. La structure à deux niveaux, conseil public à Washington et banques régionales, en est la trace. Les débats récurrents sur l'indépendance de la Fed vis-à-vis du pouvoir politique prolongent cette tension d'origine ; leur issue relève de l'interprétation et du contexte de chaque époque."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve History, Federal Reserve Act Signed into Law",
+        "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+      },
+      {
+        "label": "Sénat des États-Unis, Senate Passes the Federal Reserve Act",
+        "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm"
+      },
+      {
+        "label": "Réserve fédérale, centenaire : à propos de la Fed",
+        "url": "https://www.federalreserve.gov/aboutthefed/centennial/about.htm"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle crise a convaincu les États-Unis de se doter d'une banque centrale ?",
+        "answer": "La panique bancaire de 1907, pendant laquelle l'État a dû compter sur des banquiers privés comme J. P. Morgan."
+      },
+      {
+        "question": "Quand le Federal Reserve Act a-t-il été signé ?",
+        "answer": "Le 23 décembre 1913, par le président Woodrow Wilson, le jour même du vote final du Sénat."
+      },
+      {
+        "question": "Que proposait le plan Aldrich de 1911 ?",
+        "answer": "Une Association nationale de réserve dirigée par un conseil de 46 membres, dont six seulement nommés par le gouvernement."
+      },
+      {
+        "question": "Comment est organisée la Réserve fédérale ?",
+        "answer": "Un Conseil des gouverneurs à Washington et 12 banques de réserve régionales."
+      }
+    ]
+  },
+  {
+    "slug": "peninsule-iberique-28-avril-2025-la-surtension-qui-a-eteint-l-espagne-et-le",
+    "title": "Péninsule ibérique, 28 avril 2025 : la surtension qui a éteint l'Espagne et le Portugal",
+    "summary": "Le 28 avril 2025 à 12 h 33, l'Espagne continentale et le Portugal ont subi une panne d'électricité totale. Le gouvernement espagnol, en juin 2025, puis le réseau européen des gestionnaires de transport ENTSO-E, en mars 2026, ont décrit un enchaînement de surtensions, d'oscillations et de déconnexions de centrales, sans cyberattaque. Ce récit éclaire le débat actuel sur la stabilité de réseaux où l'électronique de puissance remplace peu à peu les grosses machines tournantes.",
+    "topic": "energie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 28 avril 2025 à 12 h 33, l'Espagne continentale et le Portugal ont connu un black-out total ; une petite zone du sud-ouest de la France, près de la frontière, a subi de brèves perturbations.",
+      "Le rapport espagnol du 17 juin 2025 décrit une surtension d'origine multifactorielle : contrôle de la tension insuffisant, oscillations et déconnexions de centrales, parfois avant les seuils réglementaires.",
+      "Près de 50 % de la demande espagnole était réalimentée à 22 h le 28 avril et 99,95 % à 7 h le lendemain ; la piste d'une cyberattaque a été écartée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une demi-heure d'oscillations, puis douze secondes fatales",
+        "text": "Selon le comité d'analyse du gouvernement espagnol, le réseau oscille entre 12 h et 12 h 30, dont une oscillation atypique de 0,6 hertz apparue à 12 h 03 et qui dure 4,42 minutes. De 12 h 32 min 57 s à 12 h 33 min 18 s, la tension monte et des pertes de production s'enchaînent. Dans les douze secondes suivantes, des déclenchements en cascade dus à la surtension font chuter la fréquence, la péninsule perd le synchronisme avec la France et l'interconnexion se coupe : c'est le black-out."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trop peu de centrales pour tenir la tension",
+        "text": "Le rapport espagnol, présenté au Conseil des ministres le 17 juin 2025, relève que seules 10 centrales synchrones étaient programmées pour le contrôle de la tension ce jour-là, le nombre finalement couplé étant le plus bas de l'année. Certaines n'ont pas répondu correctement aux consignes, l'une produisant même de la puissance réactive au lieu d'en absorber. Des déconnexions de centrales sont survenues avant les seuils de 380 à 435 kilovolts fixés par la réglementation. Les experts en cybersécurité n'ont trouvé aucune trace d'attaque."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le diagnostic européen de mars 2026",
+        "text": "ENTSO-E, l'association des gestionnaires européens de réseaux de transport, a publié un rapport factuel le 3 octobre 2025 puis son rapport final le 20 mars 2026. Il retient plusieurs facteurs en interaction : des oscillations, des lacunes dans le contrôle de la tension et de la puissance réactive, des pratiques de régulation différentes, des baisses rapides de production et des déconnexions de générateurs en Espagne, et des capacités de stabilisation inégales. Ensemble, ils ont provoqué des hausses rapides de tension et des déconnexions en cascade."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la panne dit des réseaux de demain",
+        "text": "Parmi ses mesures, le gouvernement espagnol a proposé de renforcer la surveillance des obligations des acteurs, de permettre aux installations asynchrones, comme le solaire et l'éolien raccordés par électronique de puissance, de participer au contrôle de la tension, de développer le stockage et la flexibilité de la demande, et d'accroître les interconnexions avec les pays voisins. La répartition des responsabilités entre le gestionnaire de réseau et les producteurs reste un point débattu : les rapports décrivent des défaillances multiples plutôt qu'un seul coupable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ENTSO-E – 28 April 2025 Blackout",
+        "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+      },
+      {
+        "label": "Ministerio para la Transición Ecológica – informe del Comité de análisis de la crisis eléctrica del 28 de abril",
+        "url": "https://www.miteco.gob.es/en/prensa/ultimas-noticias/2025/junio/se-presenta-el-informe-del-comite-de-analisis-de-la-crisis-elect.html"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "retour-du-courant",
+        "kind": "comparaison",
+        "headline": "La demande espagnole réalimentée passe de près de la moitié le soir à presque la totalité le lendemain matin",
+        "source": {
+          "label": "Ministerio para la Transición Ecológica – informe del Comité de análisis de la crisis eléctrica del 28 de abril",
+          "url": "https://www.miteco.gob.es/en/prensa/ultimas-noticias/2025/junio/se-presenta-el-informe-del-comite-de-analisis-de-la-crisis-elect.html"
+        },
+        "asOf": "2025-04-29",
+        "note": "Le premier chiffre est donné comme « près de 50 % ».",
+        "imageQuery": "high voltage substation",
+        "items": [
+          {
+            "value": 50,
+            "unit": "%",
+            "label": "Demande réalimentée à 22 h le 28 avril",
+            "scope": "Espagne",
+            "period": "28 avril 2025, 22 h",
+            "denominator": "demande nationale"
+          },
+          {
+            "value": 99.95,
+            "unit": "%",
+            "label": "Demande réalimentée à 7 h le 29 avril",
+            "scope": "Espagne",
+            "period": "29 avril 2025, 7 h",
+            "denominator": "demande nationale",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "enchainement-black-out",
+        "kind": "explication",
+        "headline": "De l'oscillation au black-out : l'enchaînement décrit par le comité espagnol",
+        "source": {
+          "label": "Ministerio para la Transición Ecológica – informe del Comité de análisis de la crisis eléctrica del 28 de abril",
+          "url": "https://www.miteco.gob.es/en/prensa/ultimas-noticias/2025/junio/se-presenta-el-informe-del-comite-de-analisis-de-la-crisis-elect.html"
+        },
+        "asOf": "2025-06-17",
+        "imageQuery": "electricity control room",
+        "steps": [
+          {
+            "label": "12 h – 12 h 30",
+            "text": "Le réseau oscille, dont une oscillation atypique de 0,6 Hz à 12 h 03.",
+            "nature": "fait"
+          },
+          {
+            "label": "12 h 32 min 57 s",
+            "text": "La tension monte et des pertes de production s'enchaînent.",
+            "nature": "fait"
+          },
+          {
+            "label": "12 h 33 min 18 s",
+            "text": "Déclenchements en cascade par surtension et chute de la fréquence.",
+            "nature": "fait"
+          },
+          {
+            "label": "12 h 33 min 30 s",
+            "text": "Perte du synchronisme avec la France, coupure de l'interconnexion et black-out.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel phénomène électrique le rapport espagnol place-t-il au cœur du black-out ibérique du 28 avril 2025 ?",
+        "answer": "Une surtension d'origine multifactorielle, liée à un contrôle de la tension insuffisant, à des oscillations et à des déconnexions de centrales."
+      },
+      {
+        "question": "Combien de centrales synchrones étaient programmées pour contrôler la tension le 28 avril 2025 en Espagne ?",
+        "answer": "Seulement 10, et le nombre finalement couplé était le plus bas de l'année."
+      },
+      {
+        "question": "Quelle part de la demande espagnole était réalimentée le 29 avril 2025 à 7 h ?",
+        "answer": "99,95 %, contre près de 50 % la veille à 22 h."
+      },
+      {
+        "question": "Quand ENTSO-E a-t-il publié son rapport final sur la panne ibérique ?",
+        "answer": "Le 20 mars 2026, après un rapport factuel publié le 3 octobre 2025."
+      }
+    ]
+  },
+  {
+    "slug": "bakelite-1907-le-premier-plastique-synthetique-solide-mais-impossible-a-refondre",
+    "title": "Bakélite, 1907 : le premier plastique synthétique, solide mais impossible à refondre",
+    "summary": "En 1907, le chimiste d'origine belge Leo Baekeland met au point la bakélite, à partir de phénol et de formaldéhyde. Brevetée aux États-Unis en 1909, vendue comme « le matériau aux mille usages », elle équipe téléphones et radios. Dure, insoluble et infusible, elle annonce l'âge du plastique et l'un de ses casse-tête : des matériaux conçus pour durer, pas pour être refondus. Un récit utile au moment où les États négocient sur la pollution plastique.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Leo Baekeland, chimiste d'origine belge (1863-1944), découvre en 1907 la bakélite, un plastique obtenu à partir de phénol et de formaldéhyde.",
+      "Le brevet du procédé est déposé en juillet 1907 et accordé le 7 décembre 1909 par l'office américain des brevets.",
+      "À la mort de Baekeland en 1944, la production mondiale est estimée à environ 175 000 tonnes, utilisées dans plus de 15 000 produits."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un chimiste déjà riche grâce à la photo",
+        "text": "Né en Belgique en 1863, Leo Baekeland s'installe aux États-Unis. En 1899, Eastman Kodak lui achète son papier photographique Velox, pour une somme réputée de 750 000 dollars selon le Science History Institute. Cette fortune lui permet de poursuivre ses recherches dans son propre laboratoire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Phénol plus formaldéhyde",
+        "text": "En 1907, Baekeland obtient une résine à partir de phénol et de formaldéhyde. Il dépose le brevet de son procédé en juillet 1907 ; l'office américain des brevets l'accorde le 7 décembre 1909. Mélangée à des charges comme le bois ou l'amiante avant pressage, la résine donne un matériau que le Science Museum de Londres décrit comme dur, compact, insoluble et infusible : une fois durci, il ne fond plus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le matériau aux mille usages",
+        "text": "Vendue comme « le matériau aux 1 000 usages », la bakélite sert dans l'automobile et la radio, et donne des téléphones, des boîtiers de radio, des bijoux, des boules de billard ou des boîtes à cigarettes. À la mort de Baekeland, en 1944, la production mondiale est estimée à environ 175 000 tonnes, utilisées dans plus de 15 000 produits. Sa société est finalement vendue à Union Carbide and Carbon Corporation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Durable par conception, difficile à recycler",
+        "text": "La qualité qui a fait le succès de la bakélite, ne plus fondre une fois durcie, est aussi ce qui la distingue des plastiques que l'on peut refondre et remouler. Ce récit rappelle que la question de la fin de vie des plastiques est née avec eux : les premiers matériaux synthétiques ont été conçus pour résister, sans que leur devenir après usage fasse partie du cahier des charges."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science History Institute – Leo Hendrik Baekeland",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/leo-hendrik-baekeland/"
+      },
+      {
+        "label": "Science Museum – Bakelite, the first synthetic plastic",
+        "url": "https://blog.sciencemuseum.org.uk/bakelite-the-first-synthetic-plastic/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "À partir de quelles deux substances Leo Baekeland fabrique-t-il la bakélite ?",
+        "answer": "À partir de phénol et de formaldéhyde."
+      },
+      {
+        "question": "En quelle année Leo Baekeland découvre-t-il la bakélite ?",
+        "answer": "En 1907 ; le brevet est accordé aux États-Unis le 7 décembre 1909."
+      },
+      {
+        "question": "Pourquoi la bakélite ne peut-elle pas être refondue une fois durcie ?",
+        "answer": "Parce qu'elle est infusible : une fois durcie, elle ne fond plus, contrairement aux plastiques que l'on peut refondre et remouler."
+      },
+      {
+        "question": "Quel slogan accompagnait la bakélite ?",
+        "answer": "« Le matériau aux 1 000 usages »."
+      }
+    ]
+  },
+  {
+    "slug": "mer-d-aral-comment-le-quatrieme-lac-du-monde-a-ete-sacrifie-au-coton",
+    "title": "Mer d'Aral : comment le quatrième lac du monde a été sacrifié au coton",
+    "summary": "Dans les années 1960, l'Union soviétique détourne l'Amou-Daria et le Syr-Daria pour irriguer coton et cultures en Asie centrale. La mer d'Aral, jadis quatrième lac du monde, se scinde, puis son bassin oriental disparaît en 2014. Une digue achevée en 2005 a permis à la petite Aral, au nord, de remonter. Une histoire qui éclaire les conflits actuels sur l'eau d'irrigation à l'heure des sécheresses.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La mer d'Aral était jadis le quatrième plus grand lac du monde ; dans les années 1960, l'URSS détourne ses deux fleuves nourriciers, l'Amou-Daria et le Syr-Daria, pour l'irrigation.",
+      "La mer se scinde en une petite Aral au nord et une grande Aral au sud ; en 2014, le lobe oriental de la grande Aral a complètement disparu.",
+      "La digue de Kok-Aral, achevée en 2005 par le Kazakhstan, a fait remonter le niveau de la petite Aral, en moyenne de 4 mètres selon l'ESA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le désert transformé en champs",
+        "text": "Selon l'Observatoire de la Terre de la NASA, l'Union soviétique lance dans les années 1960 un vaste projet de détournement des eaux sur les plaines arides du Kazakhstan, de l'Ouzbékistan et du Turkménistan. Le Syr-Daria et l'Amou-Daria, qui alimentaient la mer d'Aral, sont détournés pour transformer le désert en terres agricoles, consacrées au coton et à d'autres cultures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mer qui se fragmente",
+        "text": "Privée d'eau, la mer recule. L'Agence spatiale européenne situe à la fin des années 1980 sa séparation en deux : la petite Aral au nord, au Kazakhstan, et la grande Aral au sud, partagée entre le Kazakhstan et l'Ouzbékistan. Vers 2000, la grande Aral se divise à son tour en lobes oriental et occidental. Entre 2005 et 2009, une sécheresse limite puis coupe le débit de l'Amou-Daria ; en 2014, le lobe oriental a complètement disparu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un nouveau désert de sel",
+        "text": "Le fond asséché forme un désert, l'Aralkoum, qui couvre 40 000 kilomètres carrés selon l'ESA. Les tempêtes de sable y emportent au moins 150 000 tonnes de sel et de sable par an. Entre ses images de 2006 et de 2009, l'agence a observé que le lobe oriental de la grande Aral avait perdu environ 80 % de son eau."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La petite Aral, un sauvetage partiel",
+        "text": "Le Kazakhstan achève en 2005 la digue de Kok-Aral, qui sépare la petite Aral de la grande. Le niveau de la partie nord remonte nettement dès 2005-2006, en moyenne de 4 mètres selon l'ESA, qui mentionne aussi un prêt de la Banque mondiale obtenu en 2007 pour une deuxième phase. Le sauvetage ne concerne cependant que le nord : il illustre qu'une partie d'un écosystème peut être restaurée, pas l'ensemble, une fois l'eau répartie entre usages agricoles et milieu naturel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Earth Observatory – World of Change: Shrinking Aral Sea",
+        "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/"
+      },
+      {
+        "label": "ESA – Earth from Space: Declining Aral Sea",
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/Earth_from_Space_Declining_Aral_Sea"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quels fleuves l'Union soviétique a-t-elle détournés au détriment de la mer d'Aral ?",
+        "answer": "L'Amou-Daria et le Syr-Daria, détournés dans les années 1960 pour irriguer coton et autres cultures."
+      },
+      {
+        "question": "Quel rang la mer d'Aral occupait-elle parmi les lacs du monde ?",
+        "answer": "Elle était jadis le quatrième plus grand lac du monde."
+      },
+      {
+        "question": "À quoi a servi la digue de Kok-Aral, achevée en 2005 ?",
+        "answer": "À séparer la petite Aral, au nord, de la grande ; le niveau de la partie nord a ensuite remonté, en moyenne de 4 mètres."
+      },
+      {
+        "question": "Quelle partie de la mer d'Aral avait complètement disparu en 2014 ?",
+        "answer": "Le lobe oriental de la grande Aral, au sud."
+      }
+    ]
+  },
+  {
+    "slug": "ghana-6-mars-1957-la-gold-coast-devient-libre-et-ouvre-la-vague-des",
+    "title": "Ghana, 6 mars 1957 : la Gold Coast devient libre et ouvre la vague des indépendances",
+    "summary": "Le 6 mars 1957, à minuit, l'Union Jack est descendu et le drapeau du Ghana hissé : l'ancienne Gold Coast britannique, menée par Kwame Nkrumah, devient indépendante et rejoint le Commonwealth. Des délégations de 72 pays assistent aux cérémonies. Ce récit éclaire les débats actuels sur la souveraineté africaine, nés de ce moment où l'étoile noire est devenue symbole d'émancipation.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 6 mars 1957, la Gold Coast, colonie britannique, devient indépendante sous le nom de Ghana et entre dans le Commonwealth.",
+      "Kwame Nkrumah, Premier ministre, mène le pays à l'indépendance ; il le transforme ensuite en république dont il devient président à vie.",
+      "Le drapeau, dessiné par Theodosia Salome Okoh, porte une étoile noire, symbole du peuple et de l'émancipation africaine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Minuit à Accra",
+        "text": "Selon le récit de l'agence UPI publié le jour même, « au dernier coup de minuit », l'Union Jack est descendu et le drapeau du Ghana hissé. Le pays compte alors 4,7 millions d'habitants. Le Premier ministre Kwame Nkrumah, formé à l'université Lincoln en Pennsylvanie, manque la cérémonie du drapeau pour assister à la dissolution du dernier parlement colonial de la Gold Coast. Des délégués de 72 nations sont présents, dont le vice-président américain Richard Nixon."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une étoile noire sur le drapeau",
+        "text": "Le drapeau rouge, or et vert est dessiné par Theodosia Salome Okoh. Son étoile noire, selon South African History Online, est le symbole du peuple et de l'émancipation africaine. Dans son discours, Nkrumah proclame que le Ghana est « libre pour toujours »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des royaumes anciens à la république",
+        "text": "Avant la colonisation, le territoire réunissait notamment les royaumes Gonja et Dagomba au nord, l'Ashanti à l'intérieur et les États fanti sur la côte. À l'indépendance, le Ghana devient membre du Commonwealth. Nkrumah transforme ensuite le pays en république dont il se fait président à vie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un précédent et ses limites",
+        "text": "South African History Online présente le Ghana comme le premier pays à se libérer du colonialisme européen ; cette formule vaut pour l'Afrique subsaharienne, d'autres pays du continent ayant accédé à l'indépendance auparavant. L'événement a servi de modèle et de symbole, mais l'évolution vers un pouvoir personnel de Nkrumah rappelle que l'indépendance politique n'a pas réglé à elle seule la question des institutions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "South African History Online – Gold Coast (Ghana) gains independence",
+        "url": "https://sahistory.org.za/dated-event/gold-coast-ghana-gains-independence"
+      },
+      {
+        "label": "UPI Archives – 6 mars 1957",
+        "url": "https://www.upi.com/Archives/1957/03/06/Ghana-first-negro-native-colony-born/3671551645801/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel était le nom colonial du Ghana avant son indépendance du 6 mars 1957 ?",
+        "answer": "La Gold Coast, colonie britannique."
+      },
+      {
+        "question": "Qui a mené la Gold Coast à l'indépendance en 1957 ?",
+        "answer": "Kwame Nkrumah, alors Premier ministre."
+      },
+      {
+        "question": "Que symbolise l'étoile noire du drapeau ghanéen ?",
+        "answer": "Le peuple et l'émancipation africaine ; le drapeau a été dessiné par Theodosia Salome Okoh."
+      },
+      {
+        "question": "Combien d'habitants comptait le Ghana à son indépendance selon UPI ?",
+        "answer": "4,7 millions."
+      }
+    ]
+  },
+  {
     "slug": "niveau-de-vie-la-consommation-par-habitant-va-de-72-a-138-de-la-moyenne-de-l-ue",
     "title": "Niveau de vie : la consommation par habitant va de 72 % à 138 % de la moyenne de l'UE",
     "summary": "Selon Eurostat, qui a publié le 17 décembre 2026 ses estimations pour l'année 2025, la consommation individuelle effective par habitant, mesurée en standards de pouvoir d'achat, allait de 72 % de la moyenne européenne en Hongrie à 138 % au Luxembourg. Neuf pays étaient au niveau de la moyenne ou au-dessus. L'écart est bien plus large pour le PIB par habitant, qui va de 70 % à 242 %. Eurostat juge la consommation plus adaptée que le PIB pour décrire le bien-être matériel des ménages. Faits tirés d'Eurostat, du quotidien The Brussels Times et du Cyprus Mail.",

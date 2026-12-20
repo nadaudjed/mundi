@@ -1,5 +1,475 @@
 [
   {
+    "slug": "defense-310-millions-d-euros-d-aide-de-l-ue-ont-entraine-11-milliards-d-achats",
+    "title": "Défense : 310 millions d'euros d'aide de l'UE ont entraîné 11 milliards d'achats communs",
+    "summary": "Le 18 décembre 2026, la Commission européenne a publié l'évaluation d'EDIRPA, son premier programme de soutien aux achats d'armement en commun. Selon elle, un budget de 310 millions d'euros a permis environ 11 milliards d'euros d'achats conjoints, en réunissant 18 États membres dans cinq projets sur la défense aérienne et antimissile, les véhicules blindés et les munitions. La Commission y voit des commandes plus prévisibles pour les industriels ; le chiffre de 11 milliards est une estimation. Faits tirés de la Commission et du quotidien The Brussels Times.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'évaluation publiée le 18 décembre 2026 estime qu'EDIRPA a transformé un budget de 310 millions d'euros en environ 11 milliards d'euros d'achats d'armement en commun.",
+      "Le programme a réuni 18 États membres dans cinq projets multinationaux couvrant la défense aérienne et antimissile, les véhicules blindés et les munitions ; ces projets avaient été retenus le 14 novembre 2024 parmi 12 propositions.",
+      "Selon la Commission, des commandes regroupées et plus prévisibles ont permis aux industriels de maintenir ou d'accroître leurs capacités, parfois en investissant dans de nouvelles installations."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un petit budget pour de gros achats",
+        "text": "EDIRPA, pour European Defence Industry Reinforcement through Common Procurement Act, est un instrument de court terme adopté le 18 octobre 2023 pour aider les pays de l'UE à acheter ensemble des équipements militaires. Son budget total est de 310 millions d'euros. Le 18 décembre 2026, la Commission européenne a transmis au Parlement européen et au Conseil un rapport d'évaluation qui juge l'instrument efficace : il aurait permis environ 11 milliards d'euros d'achats conjoints. Le programme a réuni 18 États membres dans cinq projets multinationaux, consacrés à la défense aérienne et antimissile, aux véhicules blindés et aux munitions. Ces cinq projets transfrontaliers avaient été retenus le 14 novembre 2024, parmi 12 propositions déposées avant le 25 juillet 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la Commission dit de l'effet sur l'industrie",
+        "text": "Selon le rapport, regrouper les commandes a réduit les coûts et accéléré les livraisons, car le soutien européen a abaissé les frais administratifs et les risques des achats en commun. En agrégeant la demande et en donnant à l'industrie des commandes plus prévisibles sur le long terme, le programme aurait permis aux fabricants de maintenir ou d'augmenter leurs capacités de production, par exemple en investissant dans de nouvelles installations. Dans certains cas, la coopération doit se poursuivre après les livraisons, avec des formations et exercices communs, du développement, de la maintenance et d'autres achats conjoints. La Commission poursuit ce soutien avec le programme européen pour l'industrie de la défense (EDIP) et l'instrument de prêts SAFE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les limites du bilan",
+        "text": "Le montant de 11 milliards d'euros est une estimation de la Commission, auteur du programme qu'elle évalue. Ni le communiqué ni The Brussels Times ne détaillent la part de ces achats qui aurait eu lieu sans aide européenne, ni la répartition par projet ou par pays. L'effet d'entraînement annoncé est donc à lire comme un ordre de grandeur. Le rapport d'évaluation complet est publié par la Commission pour qui veut en vérifier la méthode."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Daily News du 18 décembre 2026, rapport sur EDIRPA",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
+      },
+      {
+        "label": "Commission européenne — EDIRPA, addressing capability gaps",
+        "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/edirpa-addressing-capability-gaps_en"
+      },
+      {
+        "label": "The Brussels Times — EU's €310m defence scheme yields €11b boost in joint military procurement",
+        "url": "https://www.brusselstimes.com/eu-affairs/2456855/eus-e310m-defence-scheme-yields-e11b-boost-in-joint-military-procurement"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "dataCards": [
+      {
+        "id": "budget-et-achats",
+        "kind": "comparaison",
+        "headline": "Le budget d'EDIRPA et les achats en commun qu'il aurait permis",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
+        },
+        "asOf": "2026-12-18",
+        "note": "Le montant des achats est une estimation de la Commission.",
+        "imageQuery": "artillery shells warehouse",
+        "items": [
+          {
+            "value": 310,
+            "unit": "millions d'euros",
+            "label": "Budget d'EDIRPA",
+            "scope": "Union européenne",
+            "period": "durée du programme"
+          },
+          {
+            "value": 11,
+            "unit": "milliards d'euros",
+            "label": "Achats conjoints estimés",
+            "scope": "Union européenne",
+            "period": "bilan publié le 18 décembre 2026"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "etats-et-projets",
+        "kind": "stat",
+        "headline": "18 États membres réunis dans cinq projets d'achats en commun",
+        "source": {
+          "label": "Commission européenne",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "armoured vehicle convoy",
+        "measure": {
+          "value": 18,
+          "unit": "États membres",
+          "label": "Pays participant aux projets EDIRPA",
+          "scope": "cinq projets multinationaux : défense aérienne et antimissile, véhicules blindés, munitions",
+          "period": "bilan publié le 18 décembre 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert le programme européen EDIRPA ?",
+        "answer": "À aider les pays de l'Union européenne à acheter ensemble des équipements militaires, avec un budget total de 310 millions d'euros."
+      }
+    ]
+  },
+  {
+    "slug": "lithium-l-alberta-propose-deux-ans-sans-redevance-pour-les-nouveaux-projets-de",
+    "title": "Lithium : l'Alberta propose deux ans sans redevance pour les nouveaux projets de saumure",
+    "summary": "La province canadienne de l'Alberta a présenté le 17 décembre 2026 un nouveau régime de redevances pour les minéraux extraits des saumures souterraines, dont le lithium. Les nouveaux projets ne paieraient rien pendant deux ans, puis 1 % de leurs recettes brutes pendant cinq ans, 5 % pendant trois ans et enfin le taux normal de 9 %. La province veut attirer les investisseurs vers des ressources estimées à 82,5 millions de tonnes d'équivalent carbonate de lithium. Faits tirés de The Northern Miner, de Mining.com.au et de Lethbridge News Now ; le communiqué provincial n'a pas été consulté directement.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le régime proposé le 17 décembre 2026 prévoit deux ans sans redevance pour les nouveaux projets de minéraux de saumure, puis 1 % des recettes brutes pendant cinq ans, 5 % pendant trois ans et 9 % ensuite.",
+      "La province voisine de la Saskatchewan applique une redevance de 3 % sur les ventes de minéraux de saumure pendant toute la vie d'une exploitation, avec une pause de deux ans pour les nouvelles capacités, selon The Northern Miner.",
+      "Le Service géologique de l'Alberta estime à 82,5 millions de tonnes d'équivalent carbonate de lithium les ressources contenues dans les saumures de la province."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un barème progressif",
+        "text": "Selon The Northern Miner, l'Alberta a annoncé le jeudi 17 décembre 2026 une proposition de nouveau régime de redevances pour les projets qui extraient des minéraux de saumures souterraines. Les nouveaux projets ne paieraient aucune redevance pendant deux ans. Viendrait ensuite un taux d'introduction de 1 % des recettes brutes pendant cinq ans, puis 5 % pendant les trois années suivantes, avant le taux normal de 9 %. La province vise une entrée en vigueur au 1er janvier. Mining.com.au, qui rapporte les mêmes taux, cite le ministre de l'Énergie et des Minéraux, Brian Jean, pour qui la modernisation des redevances doit donner plus de certitude aux investisseurs ; les règles actuelles datent de plusieurs décennies."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des ressources encore peu exploitées",
+        "text": "Le Service géologique de l'Alberta estime à 82,5 millions de tonnes d'équivalent carbonate de lithium, l'unité courante pour comparer des gisements, les ressources contenues dans les saumures de la province. Mining.com.au cite plusieurs entreprises qui y développent des projets, dont E3 Lithium, LithiumBank, NeoLithica et Summit Lithium Technologies. En mars 2026, la province avait déjà annoncé un programme d'incitations pour les minéraux critiques, avec un crédit d'impôt non remboursable pour la transformation des minerais, visant un lancement en 2027, selon Lethbridge News Now."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La comparaison avec la Saskatchewan",
+        "text": "La Saskatchewan, province voisine, a instauré l'an dernier une pause de deux ans pour les nouvelles capacités de production et applique une redevance de 3 % sur les ventes de minéraux de saumure pendant toute la vie de l'exploitation. Selon un calcul de The Northern Miner, pour 100 millions de dollars de ventes annuelles et en supposant que le projet obtienne la pause, l'Alberta percevrait 20 millions de dollars sur les dix premières années, contre 24 millions pour la Saskatchewan, mais 29 millions contre 27 millions à la fin de la onzième année. La Saskatchewan autorise aussi la déduction de frais de transport et de certains coûts de transformation, ce que l'Alberta n'a pas précisé. Le texte final pourra encore changer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Northern Miner — Alberta proposes two-year lithium royalty holiday, 18 décembre 2026",
+        "url": "https://www.northernminer.com/news/alberta-proposes-two-year-lithium-royalty-holiday/1003903687/"
+      },
+      {
+        "label": "Mining.com.au — Alberta supercharges lithium with new royalty framework, 18 décembre 2026",
+        "url": "https://mining.com.au/alberta-supercharges-lithium-with-new-royalty-framework/"
+      },
+      {
+        "label": "Lethbridge News Now — Alberta announces incentive program to boost critical minerals sector, 5 mars 2026",
+        "url": "https://lethbridgenewsnow.com/?p=623635"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "flashcards": [
+      {
+        "question": "Quel barème de redevances l'Alberta propose-t-elle pour les nouveaux projets de lithium de saumure ?",
+        "answer": "Deux ans sans redevance, puis 1 % des recettes brutes pendant cinq ans, 5 % pendant trois ans et enfin le taux normal de 9 %."
+      }
+    ]
+  },
+  {
+    "slug": "carburants-d-aviation-durables-bruxelles-consulte-sur-une-revision-de-refueleu",
+    "title": "Carburants d'aviation durables : Bruxelles consulte sur une révision de ReFuelEU",
+    "summary": "Le 18 décembre 2026, la Commission européenne a ouvert jusqu'au 25 janvier 2027 un appel à contributions sur une révision ciblée du règlement ReFuelEU Aviation, qui oblige les fournisseurs à mélanger une part croissante de carburants d'aviation durables (SAF) au kérosène. Elle veut alléger les démarches sans toucher aux objectifs. En 2025, première année d'obligation, ces carburants ont représenté 2,8 % du carburant livré dans les aéroports de l'UE, pour un objectif de 2 %, mais ils viennent surtout d'huiles de cuisson usagées importées. Faits tirés de la Commission, de l'Agence de l'UE pour la sécurité aérienne (EASA) et de l'ONG Transport & Environment.",
+    "topic": "energie",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission a lancé le 18 décembre 2026 un appel à contributions, ouvert jusqu'au 25 janvier 2027, sur une révision ciblée et une simplification du règlement ReFuelEU Aviation, en affirmant vouloir préserver les objectifs de mélange.",
+      "En 2025, 1,1 million de tonnes de carburants d'aviation durables ont été livrées dans les aéroports de l'UE, soit 2,8 % des 39,3 millions de tonnes de carburant, au-delà du minimum de 2 %, selon l'EASA.",
+      "Les huiles de cuisson usagées fournissent 80 % de ces volumes et 85 % des matières premières viennent de l'extérieur de l'UE ; Transport & Environment demande de ne pas affaiblir le règlement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une révision « ciblée » mise en consultation",
+        "text": "Le règlement ReFuelEU Aviation impose aux fournisseurs de carburant d'augmenter la part de carburants d'aviation durables, dits SAF, mélangés au kérosène livré dans les aéroports de l'Union. Le 18 décembre 2026, la Commission européenne a lancé un appel à contributions sur une révision ciblée et une simplification de ce texte. Elle dit vouloir réduire la charge administrative des autorités nationales et des entreprises, faciliter le respect des obligations et rendre le marché des SAF plus transparent, tout en préservant les objectifs. Fournisseurs, compagnies aériennes et aéroports peuvent répondre jusqu'au 25 janvier 2027 ; les réponses nourriront une analyse d'impact. Le même jour, l'EASA a publié un rapport sur un système dit « book and claim », qui permettrait de comptabiliser des achats de SAF séparément de leur livraison physique ; il recommande une mise en place par étapes, avec des garde-fous contre le double comptage et la fraude."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un premier objectif dépassé en 2025",
+        "text": "Selon le rapport technique annuel de l'EASA publié le 17 septembre 2026, 39,3 millions de tonnes de carburant d'aviation ont été livrées dans les aéroports de l'UE en 2025, dont 1,1 million de tonnes de SAF, soit 2,8 %, au-dessus du minimum de 2 % applicable cette année-là. C'est près de six fois plus qu'en 2024, quand 193 000 tonnes avaient été livrées. 121 aéroports ont reçu des SAF, contre 33 un an plus tôt. Les huiles de cuisson usagées représentent 80 % des volumes et 85 % des SAF livrés reposent sur des matières premières venues de l'extérieur de l'UE, mais 86 % ont été produits dans l'Union. L'EASA estime que la production européenne reste sur la trajectoire de l'objectif de 6 % de mélange en 2030."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les points de tension",
+        "text": "L'organisation non gouvernementale Transport & Environment, qui milite pour des transports moins polluants, voit dans ces chiffres la preuve que l'obligation fonctionne et demande de garder le règlement intact, y compris son sous-objectif de carburants de synthèse, les e-SAF. Elle relève qu'environ 60 projets d'e-SAF sont en développement en Europe mais qu'aucun n'a encore reçu de décision finale d'investissement. Elle s'inquiète aussi de la dépendance aux huiles usagées importées, la Chine étant la principale source, et de l'usage croissant de graisses animales et de résidus d'huile de palme. La Commission ne précise pas encore quelles règles elle compte modifier : ce sera l'objet de sa proposition, après la consultation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Daily News du 18 décembre 2026, ReFuelEU Aviation",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
+      },
+      {
+        "label": "EASA — EU sustainable aviation fuel supply exceeds 2025 ReFuelEU Aviation target, 17 septembre 2026",
+        "url": "https://www.easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target"
+      },
+      {
+        "label": "Transport & Environment — ReFuelEU's first year shows the mandate works, 17 septembre 2026",
+        "url": "https://www.transportenvironment.org/articles/refueleus-first-year-shows-the-mandate-works"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Qu'impose le règlement européen ReFuelEU Aviation aux fournisseurs de carburant ?",
+        "answer": "D'augmenter la part de carburants d'aviation durables, les SAF, mélangés au kérosène livré dans les aéroports de l'Union européenne."
+      },
+      {
+        "question": "Quelle part du carburant livré dans les aéroports de l'UE les SAF ont-ils représentée en 2025 ?",
+        "answer": "2,8 %, soit 1,1 million de tonnes, au-dessus du minimum de 2 % applicable en 2025."
+      }
+    ]
+  },
+  {
+    "slug": "bouteilles-en-plastique-bruxelles-publie-un-mode-d-emploi-pour-compter-le-pet",
+    "title": "Bouteilles en plastique : Bruxelles publie un mode d'emploi pour compter le PET recyclé",
+    "summary": "Le 15 décembre 2026, la Commission européenne a publié un manuel pratique, rédigé avec l'université de Gand, pour appliquer les règles de calcul, de vérification et de déclaration du plastique recyclé dans les bouteilles de boisson à usage unique. Il accompagne la décision d'exécution (UE) 2026/1425, entrée en vigueur le 23 juillet 2026, et n'a pas de valeur juridique contraignante. Depuis 2025, les bouteilles en PET doivent contenir en moyenne au moins 25 % de plastique recyclé dans chaque État membre.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le manuel, signé par trois chercheurs de l'université de Gand et la direction générale de l'environnement de la Commission, s'adresse aux recycleurs mécaniques et chimiques, aux fabricants de bouteilles, aux embouteilleurs et marques, aux autorités nationales et aux organismes de vérification.",
+      "Le taux de plastique recyclé ne pouvant pas être mesuré dans la bouteille finie, il est établi à partir des flux de matière et des registres tenus tout au long de la chaîne d'approvisionnement ; le manuel fournit modèles de registres, listes de contrôle et exemples de calcul.",
+      "La décision 2026/1425 est la première à fixer des règles de bilan massique pour le plastique issu du recyclage chimique ; ses utilisateurs doivent se soumettre chaque année à une vérification par un tiers, une fois tous les trois ans pour les PME."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été publié",
+        "text": "La direction générale de l'environnement de la Commission européenne a annoncé le 15 décembre 2026 la publication d'un manuel intitulé « Recycled content in single-use plastic beverage bottles ». Il a été élaboré par l'université de Gand avec la Commission ; ses auteurs sont Marvin Kusenberg, Kevin M. Van Geem et Steven De Meester. La Commission précise que ce document n'est pas juridiquement contraignant. Il doit aider chaque acteur à identifier son rôle dans la chaîne et les actions qui en découlent, décrit des scénarios pour différentes technologies de recyclage, et propose des modèles de registres, des listes de contrôle, des exemples de calcul et les erreurs fréquentes à éviter, afin d'harmoniser l'application entre États membres. Il ne porte que sur les bouteilles de boisson, pas sur le règlement sur les emballages."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle à appliquer",
+        "text": "La directive (UE) 2019/904 sur les plastiques à usage unique impose, à son article 6, paragraphe 5, qu'à partir de 2025 les bouteilles de boisson en PET contiennent au moins 25 % de plastique recyclé, en moyenne sur l'ensemble des bouteilles mises sur le marché de chaque État membre, puis, à partir de 2030, que les bouteilles de boisson concernées en contiennent au moins 30 %. Les règles de calcul figurent dans la décision d'exécution (UE) 2026/1425 du 30 juin 2026, entrée en vigueur le 23 juillet 2026, qui remplace la décision 2023/2683."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas du recyclage chimique",
+        "text": "Selon la Commission, la décision 2026/1425 est la première à fixer des règles de comptabilité par bilan massique pour le plastique issu du recyclage chimique. Comme le résume l'organisme de reprise ERP, cette méthode s'applique quand la part de matière recyclée dans ce qui sort de l'usine ne peut pas être mesurée directement : le poids entrant doit égaler le poids attribué aux produits et aux pertes, les quantités attribuées ne peuvent pas être transférées d'un site ou d'une entreprise à l'autre, et le solde ne peut pas devenir négatif. Les opérateurs qui l'utilisent doivent être vérifiés chaque année par un tiers, les PME une fois tous les trois ans. D'après Packaging Insights, la matière transformée en carburant ou perdue n'est pas comptée comme contenu recyclé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un mode d'emploi",
+        "text": "Le plastique recyclé ne se voit pas dans une bouteille : sa part se reconstitue à partir de documents, depuis le recycleur jusqu'à la marque. Un guide commun vise à ce que tous les États comptent de la même façon, ce qui conditionne la comparaison des résultats nationaux avec l'objectif de 25 %. Le sujet reste disputé : lors de l'adoption de la décision, l'ONG Zero Waste Europe s'était opposée, selon Packaging Insights, à l'ajout d'une nouvelle méthode de comptabilité, tandis que l'association Plastics Recyclers Europe soulignait les difficultés économiques du PET recyclé face au plastique vierge importé bon marché."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, DG Environnement — Commission issues guidance on Single-Use Plastics rules (15 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en"
+      },
+      {
+        "label": "Office des publications de l'UE — Recycled content in single-use plastic beverage bottles, manuel (université de Gand, DG ENV)",
+        "url": "https://op.europa.eu/en/publication-detail/-/publication/55b57079-f449-11f1-a9c0-01aa75ed71a1/language-en"
+      },
+      {
+        "label": "EUR-Lex — Décision d'exécution (UE) 2026/1425 de la Commission du 30 juin 2026",
+        "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1425/oj/eng"
+      },
+      {
+        "label": "legislation.gov.uk — Directive (UE) 2019/904, article 6 (texte de la directive)",
+        "url": "https://www.legislation.gov.uk/eudr/2019/904/article/6"
+      },
+      {
+        "label": "ERP (European Recycling Platform) — SUPD: Recycled content calculation for PET bottles (7 août 2026)",
+        "url": "https://erp-recycling.org/news-and-events/2026/08/supd-recycled-content-calculation-for-pet-bottles/"
+      },
+      {
+        "label": "Packaging Insights — EU sets chemical recycling calculation rules for PET bottles (3 juillet 2026)",
+        "url": "https://www.packaginginsights.com/news/eu-supd-chemical-recycling-pet.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "Quelle part minimale de plastique recyclé les bouteilles en PET doivent-elles contenir dans l'UE depuis 2025 ?",
+        "answer": "Au moins 25 %, en moyenne sur l'ensemble des bouteilles en PET mises sur le marché de chaque État membre, selon la directive sur les plastiques à usage unique."
+      }
+    ]
+  },
+  {
+    "slug": "camping-cars-l-americain-thor-veut-racheter-l-allemand-carthago",
+    "title": "Camping-cars : l'américain Thor veut racheter l'allemand Carthago",
+    "summary": "Le 17 décembre 2026, Thor Industries, présenté comme le premier fabricant mondial de véhicules de loisirs, a signé une lettre d'intention non contraignante pour racheter Carthago Reisemobilbau, fabricant allemand de camping-cars fondé en 1979. Le prix n'a pas été dévoilé. Des contrats définitifs sont attendus début 2027 et la finalisation mi-2027, sous réserve de l'accord des autorités ; rien ne garantit que l'opération aboutisse.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La lettre d'intention signée le 17 décembre n'engage pas les parties : les accords définitifs sont visés pour début 2027 et la clôture pour mi-2027, sous réserve d'une autorisation réglementaire.",
+      "Carthago, fondé en 1979 par Karl-Heinz Schuler et installé à Aulendorf, produit en Allemagne et dans deux usines en Slovénie sous les marques Carthago et Malibu ; il deviendrait une filiale de l'Erwin Hymer Group, branche européenne de Thor.",
+      "Thor paierait avec sa trésorerie et ses lignes de crédit existantes, sans effet notable attendu sur ses résultats de l'exercice 2027 ; il prévoit que l'opération augmente son bénéfice dès la première année pleine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une lettre d'intention, pas encore un rachat",
+        "text": "Thor Industries, coté à la Bourse de New York, a annoncé le 17 décembre 2026 avoir signé une lettre d'intention non contraignante en vue d'acquérir Carthago Reisemobilbau GmbH. Les conditions financières n'ont pas été rendues publiques. Les deux entreprises visent la signature d'accords définitifs début 2027 et une finalisation mi-2027, sous réserve de l'approbation des autorités. Le magazine allemand Promobil souligne que les parties ne garantissent pas que l'opération aille à son terme."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est Carthago",
+        "text": "Fondé en Allemagne en 1979 par Karl-Heinz Schuler, toujours actionnaire, Carthago fabrique des camping-cars et fourgons aménagés haut de gamme sous sa propre marque, et des modèles plus grand public sous la marque Malibu. Son siège et son usine principale se trouvent à Aulendorf, dans le Bade-Wurtemberg, et il dispose de deux sites en Slovénie. Selon Promobil, les entreprises veulent conserver ces sites et le fondateur a préféré Thor après avoir étudié d'autres options."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le montage prévu",
+        "text": "Après la finalisation, Carthago deviendrait une filiale de l'Erwin Hymer Group, l'entité européenne de Thor, que le groupe américain a rachetée en 2019, et garderait son siège à Aulendorf. Thor financerait l'achat avec sa trésorerie et ses lignes de crédit existantes, sans effet notable attendu sur sa liquidité ni sur ses rachats d'actions. Il n'anticipe pas d'impact significatif sur les résultats de son exercice 2027 et prévoit que l'acquisition augmente son bénéfice dès la première année pleine, hors synergies et frais de transaction. Son directeur général, Bob Martin, juge que Carthago s'intègre naturellement dans son portefeuille européen."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux rivaux sous le même toit",
+        "text": "Promobil décrit Hymer comme un concurrent de longue date de Carthago : l'opération réunirait donc dans un même groupe deux grands noms allemands du camping-car. C'est aussi pour cette raison que le feu vert des autorités de la concurrence, prévu dans le calendrier, comptera. Le prix restant secret et les accords n'étant pas signés, l'ampleur réelle de l'opération ne sera connue qu'en 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "THOR Industries, communiqué — THOR Industries signs letter of intent to acquire European RV manufacturer Carthago Reisemobilbau GmbH (17 décembre 2026, via Finviz)",
+        "url": "https://finviz.com/news/434547/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe"
+      },
+      {
+        "label": "Promobil — Übernahme-Hammer: Thor will nach Hymer jetzt Carthago kaufen (17 décembre 2026)",
+        "url": "https://www.promobil.de/neuheiten/paukenschlag-in-der-caravaning-industrie-thor-will-nach-hymer-jetzt-carthago-kaufen/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une lettre d'intention non contraignante dans un projet de rachat ?",
+        "answer": "Un document où les parties annoncent vouloir conclure une opération sans s'y engager : les accords définitifs restent à signer et le rachat peut ne pas aboutir."
+      }
+    ]
+  },
+  {
+    "slug": "somalie-plus-de-30-000-deplaces-par-les-combats-de-baidoa-selon-le-hcr",
+    "title": "Somalie : plus de 30 000 déplacés par les combats de Baidoa, selon le HCR",
+    "summary": "Le 16 décembre 2026, le Haut-Commissariat des Nations unies pour les réfugiés (HCR) a signalé que les affrontements commencés le 6 décembre à Baidoa, dans le sud-ouest de la Somalie, ont déplacé plus de 30 000 personnes, tué neuf civils et en ont blessé 150, selon des estimations préliminaires. Ils opposent les forces fédérales à des troupes fidèles à Abdiaziz Laftagareen, ancien président de l'État du Sud-Ouest. Les bilans militaires circulant depuis le 6 décembre sont contradictoires et invérifiables.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "D'après les estimations préliminaires du HCR rapportées par ONU Info, environ 80 % des plus de 30 000 personnes déplacées sont des femmes et des enfants de moins de 18 ans ; neuf civils ont été tués et 150 blessés.",
+      "Le 6 décembre, des tirs croisés ont touché l'hôpital régional de Bay, soutenu par Médecins sans frontières : un entrepôt et les urgences ont été endommagés, sans blessé parmi le personnel ; 24 blessés y ont été reçus ce jour-là.",
+      "Selon MSF, c'est le quatrième épisode de violence à Baidoa depuis août. Laftagareen, évincé par les troupes fédérales en mars, s'oppose à la réforme constitutionnelle du président Hassan Sheikh Mohamud, rapporte Al Jazeera."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un exode vers les villes voisines",
+        "text": "Selon l'alerte du HCR relayée le 16 décembre par ONU Info, les combats de Baidoa ont déplacé plus de 30 000 personnes, tué neuf civils et fait 150 blessés. Environ 80 % des déplacés seraient des femmes et des enfants de moins de 18 ans ; ces chiffres sont des estimations préliminaires. Les familles ont fui vers des localités proches, comme Goofgaduud Burey, Hobishoole ou Awdiinle, vers les districts de Waajid, Berdale, Xudur, Diinsoor et Qansaxdhere, ainsi que vers Afgoye et la région de Banadir. Les combats ont baissé d'intensité à partir du troisième jour, mais le HCR juge la situation instable et note que les départs continuent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une ville privée de services",
+        "text": "Beaucoup d'habitants se sont abrités dans des bâtiments en béton et des mosquées, d'autres sont restés bloqués chez eux. Le HCR signale une coupure d'électricité de 48 heures sur une grande partie de la ville, un approvisionnement en eau irrégulier et des pénuries de nourriture ; le principal marché a été en partie détruit. Médecins sans frontières indique que, le 6 décembre, des tirs croisés ont touché l'hôpital régional de Bay, qu'elle soutient : un entrepôt de fournitures médicales et les urgences ont été endommagés, un obus de mortier est tombé dans l'enceinte sans exploser, et aucun membre du personnel n'a été blessé. Ce jour-là, l'hôpital a reçu 24 blessés, dont deux enfants et trois femmes, et enregistré un décès."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les racines du conflit",
+        "text": "Les affrontements opposent les forces fédérales à des troupes fidèles à Abdiaziz Laftagareen, ancien président de l'État du Sud-Ouest. D'après Al Jazeera, les troupes gouvernementales l'avaient évincé en mars ; il s'oppose à la réforme constitutionnelle et a plusieurs fois tenté de reprendre Baidoa, notamment en septembre. Le président Hassan Sheikh Mohamud veut remplacer le système de désignation par les anciens des clans par des élections, ce que plusieurs États fédérés contestent. MSF compte quatre épisodes de violence dans la ville depuis août, dont ceux du 17 août et du 3 septembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des bilans qui ne concordent pas",
+        "text": "Le nombre exact de morts reste inconnu. Les chiffres cités par Al Jazeera, venant de sources militaires, médicales, d'habitants ou d'anciens, vont de quelques dizaines à une centaine de tués, et les bilans de soldats morts se contredisent ; le média n'a pas pu les vérifier et aucune autorité n'a publié de bilan pour toute la ville. Les chiffres humanitaires du HCR, eux aussi provisoires, sont pour l'instant la mesure la plus fiable de l'impact sur les civils."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa (16 décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1160025"
+      },
+      {
+        "label": "Médecins sans frontières — Somalia: People and health facilities must be protected amid escalating violence in Baidoa (6 décembre 2026)",
+        "url": "https://www.msf.org/somalia-people-and-health-facilities-must-be-protected-amid-escalating-violence-baidoa"
+      },
+      {
+        "label": "Al Jazeera — Dozens reported killed in second day of clashes in Somalia (7 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Qui s'affronte à Baidoa, en Somalie, depuis le 6 décembre 2026 ?",
+        "answer": "Les forces fédérales somaliennes et des troupes fidèles à Abdiaziz Laftagareen, ancien président de l'État du Sud-Ouest, opposé à la réforme constitutionnelle."
+      }
+    ]
+  },
+  {
+    "slug": "quantique-la-nasa-echange-des-photons-uniques-entre-un-avion-et-le-sol",
+    "title": "Quantique : la NASA échange des photons uniques entre un avion et le sol",
+    "summary": "Le 18 décembre 2026, la NASA a détaillé un essai mené par son centre Glenn, à Cleveland : des particules de lumière envoyées une à une entre un avion Pilatus PC-12 en vol et un télescope installé sur un toit, une première pour des chercheurs américains. C'est la première de trois campagnes de vol, achevée en décembre ; les suivantes doivent tester l'intrication à distance. La NASA n'a pas indiqué la distance ni la durée de la liaison.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le premier vol a eu lieu le 21 octobre 2026 et le centre Glenn l'avait signalé dès le 4 novembre sur le réseau X, selon RedState ; l'article de la NASA du 18 décembre en présente le bilan et la suite du programme.",
+      "L'équipe QUARC de la NASA veut utiliser des avions pour relier des réseaux quantiques, qui passent aujourd'hui surtout par la fibre optique et fonctionnent mieux sur de courtes distances.",
+      "Deux autres campagnes sont prévues : distribuer l'intrication entre des sites éloignés, puis tester l'« échange d'intrication » pour relier des réseaux séparés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'essai",
+        "text": "Selon la NASA, des ingénieurs de son centre de recherche Glenn, à Cleveland (Ohio), ont transmis des photons individuels entre un avion à turbopropulseur Pilatus PC-12 équipé d'un matériel de communication laser et un système de télescope installé sur le toit de l'installation de communications aérospatiales du centre. Le télescope devait garder une ligne de visée précise sur l'avion, suivi en temps réel, pour maintenir la liaison quantique. La NASA présente l'expérience comme une première pour des chercheurs américains. Son ingénieur principal, John Lekki, affirme que l'essai a fonctionné conformément aux attentes et fourni des données utiles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois campagnes de vol",
+        "text": "Le travail de l'équipe QUARC (Quantum Aerospace Communications) comprend trois campagnes. La première, achevée en décembre, a montré qu'un signal quantique pouvait circuler entre un avion et le sol. La deuxième doit distribuer de l'intrication entre des lieux éloignés, la troisième explorer l'échange d'intrication pour relier des réseaux distincts. Le centre Glenn conçoit le matériel, le centre Ames fournit le calcul quantique et l'analyse des données, et le centre Armstrong, en Californie, met l'avion à disposition."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui n'est pas dit",
+        "text": "D'après le site RedState, le vol a eu lieu le 21 octobre 2026 et le centre Glenn en avait annoncé le résultat le 4 novembre dans une série de messages sur X. Le site relève que la NASA n'a pas précisé jusqu'à quelle distance la liaison a fonctionné, combien de temps elle a duré, ni si l'essai a produit une clé de chiffrement. Le média spécialisé The Defense Post, qui a repris l'annonce le 19 décembre, s'appuie lui aussi sur la page de la NASA."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une étape modeste dans une course mondiale",
+        "text": "Les liaisons quantiques par voie aérienne ou spatiale ne sont pas nouvelles : l'Académie chinoise des sciences a lancé dès août 2016 le satellite Micius, qui a notamment servi à un test des inégalités de Bell sur 1 200 km, selon l'encyclopédie Wikipédia. L'intérêt de l'essai américain tient surtout à son usage d'un avion, plus facile à déplacer qu'un satellite, pour combler les trous entre des réseaux en fibre. Sans distance ni débit publiés, il reste difficile de mesurer le chemin parcouru."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — NASA Takes Quantum Communications to Skies (18 décembre 2026)",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      },
+      {
+        "label": "The Defense Post — NASA Links Plane and Ground With Single Light Particles in US Quantum First (19 décembre 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/nasa-links-plane-and-ground-with-single-light-particles-in-us-quantum-first/"
+      },
+      {
+        "label": "RedState — NASA's quantum flight was a US first, but did it produce an encryption key? (12 novembre 2026)",
+        "url": "https://redstate.com/ben-smith/2026/11/12/nasas-quantum-flight-was-a-us-first-but-did-it-produce-an-encryption-key-n2209323"
+      },
+      {
+        "label": "Wikipédia (en anglais) — Quantum Experiments at Space Scale",
+        "url": "https://en.wikipedia.org/wiki/Quantum_Experiments_at_Space_Scale"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Pourquoi la NASA veut-elle utiliser des avions pour les communications quantiques ?",
+        "answer": "Pour relier des réseaux quantiques qui passent surtout par la fibre optique et fonctionnent mieux sur de courtes distances, l'avion servant à combler les trous entre eux."
+      }
+    ]
+  },
+  {
     "slug": "national-sword-2018-la-chine-ferme-sa-porte-aux-dechets-plastiques-du-monde",
     "title": "National Sword, 2018 : la Chine ferme sa porte aux déchets plastiques du monde",
     "summary": "Le 18 juillet 2017, la Chine notifie à l'Organisation mondiale du commerce son intention d'interdire l'importation de 24 sortes de déchets solides. En janvier 2018, la politique dite « National Sword » ferme le principal débouché des déchets plastiques non industriels des pays riches. Une étude de l'université de Géorgie estime que 111 millions de tonnes devront trouver une autre destination d'ici 2030 ; c'est une projection.",

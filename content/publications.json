@@ -1,5 +1,940 @@
 [
   {
+    "slug": "puces-le-texas-aide-tesla-a-hauteur-de-40-millions-pour-une-usine-d-essai-a-8",
+    "title": "Puces : le Texas aide Tesla à hauteur de 40 millions pour une usine d'essai à 8 milliards",
+    "summary": "Le gouverneur du Texas, Greg Abbott, a annoncé le 18 décembre 2026 une subvention de 40 millions de dollars à Tesla, tirée du fonds texan d'innovation dans les semi-conducteurs, pour une installation de recherche et de fabrication de puces sur le site de la Gigafactory Texas, à Austin. Le projet représente 8 milliards de dollars d'investissement, 500 emplois et une extension de 2 millions de pieds carrés. Elon Musk l'estimait à environ 3 milliards au printemps. Faits tirés du bureau du gouverneur du Texas, de Tom's Hardware et de Drive Tesla Canada.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La subvention de 40 millions de dollars vient du Texas Semiconductor Innovation Fund, créé par la loi texane sur les puces signée en 2023 ; elle finance une installation de recherche et de fabrication à Austin.",
+      "Selon le gouverneur, le projet doit créer 500 emplois et représente 8 milliards de dollars d'investissement, contre environ 3 milliards annoncés par Elon Musk en avril, soit 167 % de plus.",
+      "Tesla dit vouloir installer les premières machines au premier semestre 2027, sortir une première puce d'essai vers juin 2027 et produire en volume en 2028."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une subvention texane pour une usine de recherche",
+        "text": "Le 18 décembre 2026, le gouverneur du Texas, Greg Abbott, a annoncé l'attribution à Tesla d'une subvention de 40 millions de dollars par le Texas Semiconductor Innovation Fund, un fonds de l'État destiné aux semi-conducteurs. Elle soutient une installation de recherche et de fabrication de puces, présentée comme un lieu d'apprentissage, sur le campus de la Gigafactory Texas à Austin, qui est aussi le siège mondial du constructeur. Le site servira à la conception de puces, au prototypage, au développement des procédés de fabrication, aux essais et à la validation. Selon le bureau du gouverneur, le projet doit créer 500 emplois et représente 8 milliards de dollars d'investissement, dans une extension de 2 millions de pieds carrés, soit environ 185 800 mètres carrés. Le fonds a été créé par la loi texane sur les puces, signée par Greg Abbott en 2023."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un coût qui a presque triplé",
+        "text": "Tesla a révélé son projet d'usine de puces, surnommée Terafab, en mars 2026. En avril, Elon Musk en estimait le coût à environ 3 milliards de dollars, rappelle le site spécialisé Tom's Hardware : le chiffre de 8 milliards donné par le gouverneur représente une hausse de 167 % en moins de huit mois. Lors de son assemblée des actionnaires, début décembre, Tesla a indiqué que l'installation des machines commencerait au premier semestre 2027, avec une première puce d'essai attendue vers juin 2027, selon Drive Tesla Canada. La production en volume de puces utilisables est visée pour 2028."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une aide modeste au regard de l'enjeu",
+        "text": "La subvention texane couvre une petite part du projet : 40 millions sur 8 milliards de dollars, soit 0,5 %. Pour l'État, l'enjeu affiché par le gouverneur est d'asseoir l'avance du Texas dans le développement de puces avancées ; pour Tesla, selon son porte-parole, il s'agit de bâtir une capacité de fabrication de puces au Texas. Le site reste présenté comme une installation de recherche et d'apprentissage : ni le gouverneur ni Tesla n'ont précisé quelles quantités de puces il pourrait fabriquer, et le calendrier annoncé par l'entreprise n'est qu'un objectif."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau du gouverneur du Texas — Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Tesla, 18 décembre 2026",
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
+      },
+      {
+        "label": "Tom's Hardware — Tesla's R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months, 19 décembre 2026",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+      },
+      {
+        "label": "Drive Tesla Canada — subvention texane de 40 millions de dollars pour Giga Texas, 18 décembre 2026",
+        "url": "https://driveteslacanada.ca/news/tesla-40-million-texas-semiconductor-grant-giga-texas/"
+      },
+      {
+        "label": "Crypto Briefing — Texas awards Tesla $40 million grant for chip research facility at Gigafactory Texas, 18 décembre 2026",
+        "url": "https://cryptobriefing.com/texas-grants-tesla-40-million-chip-facility"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "dataCards": [
+      {
+        "id": "cout-terafab",
+        "kind": "comparaison",
+        "headline": "Le coût annoncé de l'usine de puces de Tesla à Austin a presque triplé",
+        "source": {
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+        },
+        "asOf": "2026-12-19",
+        "note": "L'estimation d'avril était approximative.",
+        "imageQuery": "semiconductor wafer cleanroom",
+        "items": [
+          {
+            "value": 3,
+            "unit": "milliards de dollars",
+            "label": "Estimation d'Elon Musk",
+            "scope": "Usine de puces, Gigafactory Texas",
+            "period": "avril 2026"
+          },
+          {
+            "value": 8,
+            "unit": "milliards de dollars",
+            "label": "Investissement annoncé par le gouverneur du Texas",
+            "scope": "Usine de puces, Gigafactory Texas",
+            "period": "décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "emplois-terafab",
+        "kind": "stat",
+        "headline": "500 emplois attendus sur le site de recherche de puces",
+        "source": {
+          "label": "Bureau du gouverneur du Texas",
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "Austin Texas skyline",
+        "measure": {
+          "value": 500,
+          "unit": "emplois",
+          "label": "Nouveaux emplois prévus",
+          "scope": "Gigafactory Texas, Austin",
+          "period": "annonce du 18 décembre 2026"
+        },
+        "context": "Pour une subvention de 40 millions de dollars du fonds texan pour les semi-conducteurs."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le Texas Semiconductor Innovation Fund ?",
+        "answer": "Un fonds de l'État du Texas destiné aux semi-conducteurs, créé par la loi texane sur les puces signée en 2023 ; il a accordé 40 millions de dollars à Tesla en décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "balance-des-paiements-le-grand-livre-de-compte-d-un-pays-avec-le-reste-du-monde",
+    "title": "Balance des paiements : le grand livre de compte d'un pays avec le reste du monde",
+    "summary": "La balance des paiements retrace, sur une période donnée, toutes les opérations entre les résidents d'un pays et le reste du monde : biens et services vendus ou achetés, revenus, transferts, investissements. Elle se lit en trois comptes, courant, de capital et financier, qui s'équilibrent par construction. La Banque de France l'établit pour la France selon le manuel du FMI, dont la sixième édition date de 2009.",
+    "topic": "economie",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La balance des paiements est un état statistique qui retrace les flux réels, financiers et monétaires entre résidents et non-résidents au cours d'une période.",
+      "Elle comprend le compte des transactions courantes (biens, services, revenus, transferts courants), le compte de capital et le compte financier (investissements directs ou de portefeuille).",
+      "Par construction, solde courant + solde du compte de capital – solde du compte financier + erreurs et omissions = 0 : un déficit courant a pour contrepartie un financement venu de l'étranger."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Résidents et non-résidents",
+        "text": "Selon l'Insee, la balance des paiements est un état statistique qui retrace sous une forme comptable l'ensemble des flux d'actifs réels, financiers et monétaires entre les résidents d'une économie et les non-résidents au cours d'une période déterminée. Le critère n'est pas la nationalité mais la résidence : pour la Banque de France, les résidents sont les personnes physiques ou morales qui ont leur centre d'intérêt économique prédominant en France, et les non-résidents, notamment, les personnes physiques vivant habituellement à l'étranger."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois comptes",
+        "text": "Le compte des transactions courantes enregistre les échanges de biens et de services, les revenus et les transferts courants : c'est là qu'apparaissent les exportations et les importations. Le compte de capital retrace les transferts en capital. Le compte financier décrit les flux financiers, comme les investissements directs à l'étranger, par exemple l'implantation d'une filiale, ou les investissements de portefeuille. La position extérieure, établie en parallèle, ne mesure pas des flux mais des encours : ce que le pays détient sur le reste du monde et ce qu'il lui doit."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une balance toujours équilibrée",
+        "text": "La Banque de France résume la relation comptable ainsi : solde du compte courant + solde du compte de capital – solde du compte financier + solde des erreurs et omissions = 0. Autrement dit, la balance des paiements est équilibrée par construction. Quand un pays achète au reste du monde plus qu'il ne lui vend, son déficit courant trouve une contrepartie dans le compte financier, par exemple des capitaux étrangers qui viennent s'investir ou prêter. Le poste « erreurs et omissions » absorbe les écarts de mesure entre les sources statistiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une norme internationale",
+        "text": "Les statistiques suivent des règles communes, fixées par un manuel du Fonds monétaire international ; sa sixième édition a été publiée en 2009, rappelle la Banque de France. Pour la France, la Banque de France indique un déficit des transactions courantes de 28,1 milliards d'euros en 2023."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que le solde ne dit pas seul",
+        "text": "Un déficit courant n'est pas en soi bon ou mauvais : il peut traduire un pays qui investit plus qu'il n'épargne, financé par l'étranger. Son interprétation dépend de sa durée, de la manière dont il est financé et de l'évolution de la position extérieure."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee – Définition : balance des paiements",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1151"
+      },
+      {
+        "label": "Banque de France – Fiche pédagogique : la balance des paiements (janvier 2025)",
+        "url": "https://www.banque-france.fr/system/files/2025-01/Fiche_Balance_paiements.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que retrace la balance des paiements d'un pays ?",
+        "answer": "L'ensemble des flux réels, financiers et monétaires entre les résidents d'une économie et les non-résidents au cours d'une période donnée."
+      },
+      {
+        "question": "Quels sont les trois comptes de la balance des paiements ?",
+        "answer": "Le compte des transactions courantes, le compte de capital et le compte financier."
+      },
+      {
+        "question": "Qu'enregistre le compte des transactions courantes ?",
+        "answer": "Les échanges de biens et de services, les revenus et les transferts courants."
+      },
+      {
+        "question": "Pourquoi la balance des paiements est-elle toujours équilibrée ?",
+        "answer": "Par construction : solde courant + solde du compte de capital – solde du compte financier + erreurs et omissions = 0."
+      },
+      {
+        "question": "Quelle différence entre balance des paiements et position extérieure ?",
+        "answer": "La balance des paiements mesure des flux sur une période ; la position extérieure mesure des encours, ce qui est détenu et dû à un moment donné."
+      }
+    ]
+  },
+  {
+    "slug": "courbe-des-taux-inversee-ce-que-signale-un-taux-a-2-ans-plus-haut-qu-a-10-ans",
+    "title": "Courbe des taux inversée : ce que signale un taux à 2 ans plus haut qu'à 10 ans",
+    "summary": "La courbe des taux relie le rendement des obligations à leur durée. D'ordinaire, prêter sur dix ans rapporte plus que sur deux ans ; quand c'est l'inverse, on parle de courbe inversée, un signal souvent associé à une récession à venir. Aux États-Unis, le lien est statistiquement régulier ; dans la zone euro, il ne l'est pas, rappellent la Banque de France et la BCE, qui a mesuré en 2023 la plus forte inversion depuis 1992.",
+    "topic": "finance",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La pente de la courbe des taux est l'écart entre rendements à long et à court terme ; elle est en général positive car les investisseurs exigent une compensation pour prêter longtemps.",
+      "On parle d'inversion quand le rendement des obligations d'État à 2 ans dépasse celui à 10 ans ; aux États-Unis, ce signal précède régulièrement les récessions.",
+      "Dans la zone euro, le lien n'est pas systématique : ni la crise des dettes souveraines de 2010-2012 ni la crise sanitaire de 2020 n'avaient été précédées d'une inversion."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pente qui monte d'ordinaire",
+        "text": "La Banque de France définit la pente de la courbe des taux comme l'écart entre les rendements des obligations à long terme et à court terme de la zone euro. Cette pente reste en général positive, parce que les investisseurs demandent une rémunération supplémentaire pour immobiliser leur argent plus longtemps. La courbe est dite inversée lorsque les rendements des obligations d'État à 2 ans passent au-dessus de ceux à 10 ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'inversion inquiète",
+        "text": "La BCE explique que la pente reflète à la fois les anticipations sur la politique monétaire, les perspectives économiques et la rémunération du risque. Une pente négative peut traduire l'idée que la banque centrale baissera ses taux lorsque la croissance ralentira. Les études relevées par la Banque de France montrent une forte régularité statistique entre inversion de la courbe et récession aux États-Unis."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'épisode de 2022-2023 dans la zone euro",
+        "text": "Avec la hausse rapide des taux courts, la zone euro a connu une inversion marquée. La BCE indique, dans son Bulletin économique publié le 7 novembre 2023, que l'écart entre les taux swaps (OIS) à 10 ans et à 2 ans était de -0,4 point de pourcentage en septembre 2023, après être descendu à -0,8 point, son plus bas niveau depuis 1992. Un modèle fondé sur la seule pente plaçait alors la probabilité d'une récession dans l'année proche de 50 % ; un modèle élargi au prix du pétrole et aux tensions financières la ramenait à environ 25 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un signal à manier avec prudence",
+        "text": "Pour la zone euro, la Banque de France souligne que le lien n'est pas systématique et que la corrélation souffre d'exceptions majeures : la crise des dettes souveraines de 2010-2012 et la crise sanitaire de 2020 n'avaient pas été précédées d'une courbe inversée. La BCE ajoute que ses achats d'obligations ont comprimé les primes de terme et peuvent fausser le signal ; corrigée de ces achats, la pente serait restée positive plus longtemps."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France – Que nous dit l'inversion de la courbe des taux ? (Bulletin n° 250, 7 mars 2024)",
+        "url": "https://www.banque-france.fr/index.php/en/publications-and-statistics/publications/what-does-inversion-yield-curve-tell-us"
+      },
+      {
+        "label": "BCE – The inversion of the yield curve and its information content in the euro area and the United States (Bulletin économique 7/2023)",
+        "url": "https://www.ecb.europa.eu//pub/economic-bulletin/focus/2023/html/ecb.ebbox202307_02~78906aa989.en.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la pente de la courbe des taux ?",
+        "answer": "L'écart entre les rendements des obligations à long terme et ceux à court terme."
+      },
+      {
+        "question": "Pourquoi la courbe des taux monte-t-elle en temps normal ?",
+        "answer": "Parce que les investisseurs exigent une rémunération supplémentaire pour prêter sur une longue durée."
+      },
+      {
+        "question": "Quand dit-on qu'une courbe des taux est inversée ?",
+        "answer": "Quand le rendement des obligations d'État à 2 ans dépasse celui des obligations à 10 ans."
+      },
+      {
+        "question": "L'inversion de la courbe annonce-t-elle toujours une récession dans la zone euro ?",
+        "answer": "Non : le lien n'y est pas systématique ; les crises de 2010-2012 et de 2020 n'avaient pas été précédées d'une inversion."
+      }
+    ]
+  },
+  {
+    "slug": "ajustement-carbone-aux-frontieres-le-prix-du-co2-applique-a-l-acier-importe",
+    "title": "Ajustement carbone aux frontières : le prix du CO2 appliqué à l'acier importé",
+    "summary": "Depuis le 1er janvier 2026, le mécanisme d'ajustement carbone aux frontières (MACF) est entré dans sa période définitive : les importateurs européens d'acier, d'aluminium, de ciment, d'engrais azotés, d'hydrogène et d'électricité doivent être déclarants autorisés et acheter des certificats correspondant aux émissions des produits importés. L'objectif est d'éviter que la production ne parte hors de l'Union pour échapper au prix du carbone. Le dispositif doit être pleinement mis en œuvre en 2034.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le MACF vise à contrer la « fuite de carbone », c'est-à-dire le déplacement de productions hors de l'UE pour échapper à sa politique climatique.",
+      "Il couvre l'acier, l'aluminium, les engrais azotés, le ciment, l'hydrogène et l'électricité ; après une période transitoire d'octobre 2023 à fin 2025, il est en période définitive depuis le 1er janvier 2026.",
+      "Les importateurs doivent être déclarants MACF autorisés et acheter des certificats, avec une exemption sous 50 tonnes par an et par importateur, sauf pour l'hydrogène et l'électricité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Éviter la fuite de carbone",
+        "text": "Le mécanisme d'ajustement carbone aux frontières, créé par le règlement (UE) 2023/956, vise, selon la douane française, à contrer les stratégies d'évitement face à la politique climatique européenne, notamment la « fuite de carbone ». Il porte sur les émissions implicites, celles dégagées lors de la fabrication des biens importés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six familles de produits",
+        "text": "Le règlement couvre l'acier, sauf certains ferroalliages, l'aluminium, les engrais azotés, le ciment, l'hydrogène et l'électricité. Du 1er octobre 2023 au 31 décembre 2025, une période transitoire imposait seulement un rapport trimestriel sur les importations. Depuis le 1er janvier 2026, en période définitive, l'importateur doit disposer du statut de déclarant MACF autorisé avant toute importation de marchandise concernée, obtenu auprès de l'autorité nationale compétente."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des certificats miroirs du marché carbone",
+        "text": "Les importateurs autorisés doivent acheter des certificats MACF, que la douane présente comme des quotas miroirs du marché ETS, en quantité correspondant aux émissions des produits importés. Leur prix correspond, selon la Commission, à celui du carbone qui aurait été payé si les biens avaient été produits selon les règles européennes. Les émissions réelles sont contrôlées par un vérificateur accrédité, et une déclaration annuelle est déposée au plus tard le 31 mai pour les importations de l'année précédente. La Commission prévoit une mise en œuvre complète en 2034."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un seuil pour les petits importateurs",
+        "text": "Une exemption s'applique en dessous de 50 tonnes de masse nette cumulée par importateur et par année civile, tous codes de marchandises confondus. Elle ne vaut ni pour l'hydrogène ni pour l'électricité."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil de politique industrielle autant que climatique",
+        "text": "Le MACF cherche à mettre au même niveau le coût du carbone pour un produit fabriqué dans l'Union et pour un produit importé. Pour les usines européennes, il réduit l'avantage de concurrents soumis à des règles climatiques moins strictes ; pour les importateurs, il ajoute une charge administrative et un coût lié aux émissions des fournisseurs étrangers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Douane française – Comprendre le mécanisme d'ajustement carbone aux frontières",
+        "url": "https://www.douane.gouv.fr/fiche/comprendre-le-mecanisme-dajustement-carbone-aux-frontieres"
+      },
+      {
+        "label": "Commission européenne, Access2Markets – Début de la période définitive du MACF dans l'UE (28 janvier 2026)",
+        "url": "https://trade.ec.europa.eu/access-to-markets/fr/news/debut-de-la-periode-definitive-du-macf-dans-lue"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la « fuite de carbone » que le MACF veut éviter ?",
+        "answer": "Le déplacement de productions hors de l'Union européenne pour échapper à sa politique climatique et au prix du carbone."
+      },
+      {
+        "question": "Quels produits sont couverts par le mécanisme d'ajustement carbone aux frontières ?",
+        "answer": "L'acier, l'aluminium, les engrais azotés, le ciment, l'hydrogène et l'électricité."
+      },
+      {
+        "question": "Depuis quand le MACF est-il dans sa période définitive ?",
+        "answer": "Depuis le 1er janvier 2026, après une période transitoire allant du 1er octobre 2023 au 31 décembre 2025."
+      },
+      {
+        "question": "Que doit acheter un importateur soumis au MACF ?",
+        "answer": "Des certificats MACF correspondant aux émissions des produits importés, dont le prix suit celui du carbone dans l'UE."
+      },
+      {
+        "question": "Quel seuil exempte les petits importateurs du MACF ?",
+        "answer": "Moins de 50 tonnes de masse nette cumulée par an, sauf pour l'hydrogène et l'électricité."
+      }
+    ]
+  },
+  {
+    "slug": "terres-rares-dix-sept-elements-des-aimants-et-une-production-dominee-par-la",
+    "title": "Terres rares : dix-sept éléments, des aimants, et une production dominée par la Chine",
+    "summary": "Les terres rares ne sont pas un métal mais une famille de 17 éléments : les 15 lanthanides, plus le scandium et l'yttrium. Leur premier usage mondial est la fabrication d'aimants permanents. Selon l'Institut d'études géologiques des États-Unis (USGS), la Chine a extrait 270 000 tonnes d'équivalent oxyde en 2025, sur une production mondiale estimée à 390 000 tonnes, et détient 44 millions de tonnes de réserves. Les chiffres 2025 sont des estimations publiées en 2026.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les éléments des terres rares forment un groupe de 17 éléments : les 15 lanthanides du tableau périodique, plus le scandium et l'yttrium, aux propriétés voisines.",
+      "Les terres rares légères sont plus abondantes et souvent en surproduction ; les lourdes sont surtout produites en Chine et leurs réserves sont plus limitées.",
+      "Selon l'USGS, la Chine a produit 270 000 tonnes d'équivalent oxyde en 2025, sur environ 390 000 tonnes dans le monde, et a durci en 2025 ses contrôles à l'exportation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une famille, pas un métal",
+        "text": "Ressources naturelles Canada définit les éléments des terres rares comme un groupe de 17 éléments : les 15 lanthanides du tableau périodique, auxquels s'ajoutent le scandium et l'yttrium, dont les propriétés sont proches. On distingue les terres rares légères, naturellement plus abondantes et généralement en surproduction dans le monde, et les terres rares lourdes, principalement produites en Chine, dont les réserves sont plus limitées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des aimants avant tout",
+        "text": "Pour l'organisme canadien, la production d'aimants permanents est l'utilisation la plus vaste et la plus importante des terres rares. Ces éléments entrent aussi dans des technologies dites propres, comme les éoliennes, les piles à combustible, les batteries rechargeables et les véhicules électriques. L'USGS relève que l'usage mondial principal est celui des aimants, alors qu'aux États-Unis le premier usage estimé reste les catalyseurs ; il cite aussi les batteries, la céramique et le verre, la métallurgie et le polissage."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Chine en tête, de loin",
+        "text": "Selon les Mineral Commodity Summaries 2026 de l'USGS, la production minière mondiale de terres rares est estimée à 390 000 tonnes d'équivalent oxyde en 2025, contre 380 000 en 2024. La Chine en a fourni 270 000 tonnes chaque année, un chiffre qui correspond à son quota de production et n'inclut pas la production non déclarée. Suivent les États-Unis, avec 51 000 tonnes estimées en 2025, l'Australie, avec 29 000 tonnes, et la Birmanie, avec 22 000 tonnes. Côté réserves, la Chine détient 44 millions de tonnes sur un total mondial supérieur à 85 millions."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'arme des licences d'exportation",
+        "text": "L'USGS rappelle qu'en avril 2025 la Chine a renforcé ses contrôles à l'exportation sur le samarium, le gadolinium, le terbium, le dysprosium, le lutécium, le scandium et l'yttrium. En octobre 2025, elle les a étendus à l'europium, l'holmium, l'erbium, le thulium et l'ytterbium, avant de suspendre ces derniers pour un an en novembre 2025 ; les contrôles d'avril sont restés en vigueur."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ces éléments sont jugés critiques",
+        "text": "Le poids de la Chine dans l'extraction, sa place encore plus grande pour les terres rares lourdes et son recours aux contrôles à l'exportation font de ces éléments un point de vulnérabilité pour les pays importateurs. Les volumes en jeu restent modestes, quelques centaines de milliers de tonnes par an, mais ils conditionnent des aimants utilisés notamment dans les éoliennes et les véhicules électriques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026 : Rare Earths",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+      },
+      {
+        "label": "Ressources naturelles Canada – Faits sur les éléments des terres rares",
+        "url": "https://ressources-naturelles.canada.ca/mineraux-exploitation-miniere/donnees-statistiques-analyses-exploitation-miniere/faits-mineraux-metaux/faits-elements-terres-rares"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "production-mondiale-2025",
+        "kind": "comparaison",
+        "headline": "La Chine a extrait 270 000 des 390 000 tonnes de terres rares produites dans le monde en 2025",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026 : Rare Earths",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Le chiffre chinois est un quota de production, hors production non déclarée.",
+        "imageQuery": "open pit rare earth mine",
+        "items": [
+          {
+            "value": 270000,
+            "unit": "tonnes d'équivalent oxyde",
+            "label": "Chine",
+            "scope": "production minière",
+            "period": "2025 (estimation)"
+          },
+          {
+            "value": 51000,
+            "unit": "tonnes d'équivalent oxyde",
+            "label": "États-Unis",
+            "scope": "production minière",
+            "period": "2025 (estimation)"
+          },
+          {
+            "value": 29000,
+            "unit": "tonnes d'équivalent oxyde",
+            "label": "Australie",
+            "scope": "production minière",
+            "period": "2025 (estimation)"
+          },
+          {
+            "value": 22000,
+            "unit": "tonnes d'équivalent oxyde",
+            "label": "Birmanie",
+            "scope": "production minière",
+            "period": "2025 (estimation)"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "reserves-chine",
+        "kind": "stat",
+        "headline": "La Chine détient 44 millions de tonnes de réserves de terres rares, sur plus de 85 millions dans le monde",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026 : Rare Earths",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "rare earth oxide powder",
+        "measure": {
+          "value": 44000000,
+          "unit": "tonnes d'équivalent oxyde",
+          "label": "Réserves de la Chine",
+          "scope": "réserves",
+          "period": "2025"
+        },
+        "context": "Total mondial : plus de 85 millions de tonnes."
+      },
+      {
+        "id": "controles-export",
+        "kind": "explication",
+        "headline": "2025 : trois étapes dans les contrôles chinois à l'exportation",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026 : Rare Earths",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+        },
+        "asOf": "2025-11-30",
+        "imageQuery": "cargo containers port",
+        "steps": [
+          {
+            "label": "Avril 2025",
+            "text": "Contrôles renforcés sur le samarium, le gadolinium, le terbium, le dysprosium, le lutécium, le scandium et l'yttrium.",
+            "nature": "fait"
+          },
+          {
+            "label": "Octobre 2025",
+            "text": "Extension à l'europium, l'holmium, l'erbium, le thulium et l'ytterbium.",
+            "nature": "fait"
+          },
+          {
+            "label": "Novembre 2025",
+            "text": "Les contrôles d'octobre sont suspendus pour un an ; ceux d'avril restent en vigueur.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien d'éléments compte la famille des terres rares ?",
+        "answer": "Dix-sept : les 15 lanthanides, plus le scandium et l'yttrium."
+      },
+      {
+        "question": "Quelle différence entre terres rares légères et lourdes ?",
+        "answer": "Les légères sont plus abondantes et souvent en surproduction ; les lourdes sont surtout produites en Chine et leurs réserves sont plus limitées."
+      },
+      {
+        "question": "Quel est le premier usage mondial des terres rares ?",
+        "answer": "La fabrication d'aimants permanents."
+      },
+      {
+        "question": "Quelle part de la production mondiale de terres rares la Chine a-t-elle fournie en 2025 selon l'USGS ?",
+        "answer": "270 000 tonnes d'équivalent oxyde sur environ 390 000 tonnes estimées dans le monde."
+      }
+    ]
+  },
+  {
+    "slug": "valorisation-energetique-quand-bruler-des-dechets-compte-comme-une-recuperation",
+    "title": "Valorisation énergétique : quand brûler des déchets compte comme une récupération",
+    "summary": "Dans le droit européen des déchets, une usine qui incinère des ordures ménagères n'est pas automatiquement une installation de « valorisation ». La directive-cadre de 2008 réserve ce statut, codé R1, aux incinérateurs dont la performance énergétique atteint au moins 0,60 ou 0,65 selon leur date d'autorisation. Sinon, l'incinération reste une simple élimination, un cran plus bas dans la hiérarchie des déchets.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'annexe II de la directive 2008/98/CE définit l'opération R1 comme l'utilisation principale des déchets comme combustible ou autre moyen de produire de l'énergie ; pour les incinérateurs d'ordures ménagères, elle impose un seuil de performance énergétique.",
+      "Le seuil est de 0,60 pour les installations en service et autorisées avant le 1er janvier 2009, et de 0,65 pour celles autorisées après le 31 décembre 2008.",
+      "Selon Eurostat, en 2024, 6,5 % de l'ensemble des déchets traités dans l'UE ont fait l'objet d'une valorisation énergétique, contre 0,4 % incinérés sans valorisation énergétique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Récupérer ou éliminer : une frontière juridique",
+        "text": "La directive-cadre européenne sur les déchets de 2008 classe les traitements en opérations de valorisation, codées R, et en opérations d'élimination. Son annexe II définit l'opération R1 comme l'utilisation principale des déchets « comme combustible ou autre moyen de produire de l'énergie ». Une note précise que les installations d'incinération dédiées au traitement des déchets municipaux solides n'en relèvent que si leur efficacité énergétique atteint un certain seuil. La Commission rappelle que la directive a introduit une hiérarchie en cinq étapes : prévention, préparation en vue du réemploi, recyclage, autre valorisation dont la valorisation énergétique, et enfin élimination en dernier recours."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une formule et deux seuils",
+        "text": "Le seuil est de 0,60 pour les installations en service et autorisées avant le 1er janvier 2009, et de 0,65 pour celles autorisées après le 31 décembre 2008. La formule compare l'énergie produite chaque année sous forme de chaleur ou d'électricité, diminuée de l'énergie apportée par des combustibles d'appoint et de l'énergie importée, à l'énergie contenue dans les déchets traités et les combustibles, multipliée par 0,97 pour tenir compte des pertes dues aux mâchefers et au rayonnement. L'électricité produite est multipliée par 2,6 et la chaleur vendue pour un usage commercial par 1,1. Selon les lignes directrices de la Commission, le facteur 2,6 repose sur le rendement moyen de 38 % des centrales européennes au charbon."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un indicateur, pas un rendement physique",
+        "text": "La Commission souligne que la « formule R1 » n'est pas, à proprement parler, une mesure d'efficacité au sens de la physique, mais un indicateur de performance du niveau de récupération d'énergie dans une usine d'incinération d'ordures ménagères. Elle ne s'applique pas aux installations de co-incinération ni aux incinérateurs dédiés aux déchets dangereux, hospitaliers, aux boues d'épuration ou aux déchets industriels. Pour que la chaleur exportée soit comptée, l'exploitant doit prouver son usage commercial, par exemple par des contrats valides. Ces lignes directrices ne sont pas juridiquement contraignantes : seule la Cour de justice de l'Union européenne peut donner une interprétation définitive."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montrent les statistiques",
+        "text": "Eurostat indique qu'en 2024, sur l'ensemble des déchets traités dans l'UE, y compris les grands déchets minéraux, 42,0 % ont été recyclés, 13,3 % utilisés en remblayage et 6,5 % envoyés en valorisation énergétique ; 29,9 % ont été mis en décharge et 0,4 % incinérés sans valorisation énergétique. Pour les seuls déchets municipaux, l'UE en a incinéré 61 millions de tonnes en 2024, soit 135 kg par habitant contre 70 kg en 1995. Eurostat précise que le critère d'efficacité énergétique de l'annexe II, entré en vigueur le 12 décembre 2010, aide à classer les installations et à rendre les données plus comparables."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne – Lignes directrices sur la formule d'efficacité énergétique R1 de l'annexe II de la directive 2008/98/CE",
+        "url": "https://ec.europa.eu/environment/pdf/waste/framework/guidance.pdf"
+      },
+      {
+        "label": "Directive 2008/98/CE, annexe II – opérations de valorisation (legislation.gov.uk, The National Archives)",
+        "url": "https://www.legislation.gov.uk/eudr/2008/98/annex/II/data.htm"
+      },
+      {
+        "label": "Eurostat – Waste statistics",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Waste_statistics"
+      },
+      {
+        "label": "Eurostat – Municipal waste statistics",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Municipal_waste_statistics"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que désigne le code R1 dans la directive européenne sur les déchets ?",
+        "answer": "L'utilisation principale des déchets comme combustible ou autre moyen de produire de l'énergie, c'est-à-dire la valorisation énergétique."
+      },
+      {
+        "question": "Quel seuil d'efficacité énergétique un incinérateur autorisé après 2008 doit-il atteindre pour relever de R1 ?",
+        "answer": "0,65 pour les installations autorisées après le 31 décembre 2008, contre 0,60 pour celles en service et autorisées avant le 1er janvier 2009."
+      },
+      {
+        "question": "Pourquoi l'électricité produite est-elle multipliée par 2,6 dans la formule R1 ?",
+        "answer": "Ce facteur repose sur le rendement moyen de 38 % des centrales européennes au charbon, d'après les lignes directrices de la Commission."
+      },
+      {
+        "question": "La formule R1 mesure-t-elle un rendement au sens de la physique ?",
+        "answer": "Non : selon la Commission, c'est un indicateur de performance du niveau de récupération d'énergie dans une usine d'incinération d'ordures ménagères."
+      },
+      {
+        "question": "Quelle part des déchets traités dans l'UE en 2024 a été envoyée en valorisation énergétique ?",
+        "answer": "6,5 %, selon Eurostat, contre 0,4 % incinérés sans valorisation énergétique."
+      }
+    ]
+  },
+  {
+    "slug": "liste-rouge-de-l-uicn-comment-on-mesure-le-risque-qu-une-espece-disparaisse",
+    "title": "Liste rouge de l'UICN : comment on mesure le risque qu'une espèce disparaisse",
+    "summary": "La Liste rouge de l'Union internationale pour la conservation de la nature classe les espèces animales, végétales et fongiques selon leur risque d'extinction, en neuf catégories. Les trois catégories « en danger critique », « en danger » et « vulnérable » forment les espèces menacées. Lors de sa mise à jour du 10 octobre 2025, la liste comptait 172 620 espèces, dont 48 646 menacées. La France applique les mêmes critères dans sa liste nationale.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'UICN classe chaque espèce évaluée dans l'une de neuf catégories, d'« éteinte » à « non évaluée » ; les espèces vulnérables, en danger et en danger critique sont considérées comme menacées d'extinction.",
+      "Au 10 octobre 2025, la Liste rouge mondiale comprenait 172 620 espèces, dont 48 646 menacées d'extinction ; 61 % des espèces d'oiseaux avaient des populations en déclin, contre 44 % en 2016.",
+      "En France, la Liste rouge nationale est pilotée par l'OFB, le Muséum national d'Histoire naturelle et le Comité français de l'UICN, selon les critères internationaux de l'UICN."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un baromètre de la biodiversité",
+        "text": "L'UICN présente sa Liste rouge comme la source d'information la plus complète au monde sur le statut de risque d'extinction des espèces animales, fongiques et végétales, et comme un indicateur essentiel de la santé de la biodiversité mondiale. Chaque espèce y est classée dans l'une de neuf catégories : éteinte, éteinte à l'état sauvage, en danger critique, en danger, vulnérable, quasi menacée, préoccupation mineure, données insuffisantes et non évaluée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois catégories pour dire « menacée »",
+        "text": "Selon l'UICN, les espèces vulnérables, en danger et en danger critique sont considérées comme menacées d'extinction. Lors de la mise à jour annoncée le 10 octobre 2025 au Congrès mondial de la nature d'Abou Dhabi, la Liste rouge comprenait 172 620 espèces, dont 48 646 menacées. La même mise à jour indiquait que 61 % des espèces d'oiseaux avaient des populations en déclin, une estimation passée de 44 % en 2016. La page de présentation de l'UICN affiche depuis des totaux plus élevés, 180 090 espèces évaluées et 50 633 menacées, la liste étant actualisée plusieurs fois par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "La déclinaison française",
+        "text": "En France, la Liste rouge des espèces menacées est pilotée par l'Office français de la biodiversité, le Muséum national d'Histoire naturelle et le Comité français de l'UICN, avec plus de 500 experts et 31 organisations partenaires. Elle est établie selon les critères internationaux de l'UICN : des données de terrain, des publications et des collections servent à évaluer la taille et l'évolution des populations, leurs aires de répartition et les menaces, puis le risque d'extinction. À l'échelle nationale s'ajoutent des catégories comme « disparue au niveau régional » ou « non applicable ». L'OFB fait état de 13 842 espèces évaluées depuis la création de la liste, dont 2 430 menacées, soit 17,6 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Lire les totaux avec prudence",
+        "text": "Le nombre d'espèces menacées dépend aussi du nombre d'espèces évaluées : entre la mise à jour d'octobre 2025 et les chiffres affichés aujourd'hui par l'UICN, les deux totaux ont progressé ensemble, de 172 620 à 180 090 espèces évaluées et de 48 646 à 50 633 espèces menacées. Comparer deux totaux successifs revient donc d'abord à mesurer l'élargissement de la liste ; c'est l'évolution des catégories d'une même espèce, ou d'un même groupe comme les oiseaux, qui renseigne sur une dégradation ou une amélioration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UICN – Communiqué du 10 octobre 2025 sur la mise à jour de la Liste rouge",
+        "url": "https://iucn.org/press-release/202510/arctic-seals-threatened-climate-change-birds-decline-globally-iucn-red-list"
+      },
+      {
+        "label": "UICN – The IUCN Red List of Threatened Species",
+        "url": "https://iucn.org/index%2Ephp/resources/iucn-red-list-threatened-species"
+      },
+      {
+        "label": "Office français de la biodiversité – Qu'est-ce que la Liste rouge des espèces menacées en France ?",
+        "url": "https://ofb.gouv.fr/la-liste-rouge-des-especes-menacees-en-france"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "especes-menacees-monde",
+        "kind": "stat",
+        "headline": "48 646 espèces menacées d'extinction sur les 172 620 de la Liste rouge mondiale",
+        "source": {
+          "label": "UICN – Communiqué du 10 octobre 2025",
+          "url": "https://iucn.org/press-release/202510/arctic-seals-threatened-climate-change-birds-decline-globally-iucn-red-list"
+        },
+        "asOf": "2025-10-10",
+        "imageQuery": "herbarium specimen sheets",
+        "measure": {
+          "value": 48646,
+          "unit": "espèces",
+          "label": "Espèces menacées d'extinction",
+          "scope": "Liste rouge mondiale de l'UICN",
+          "period": "Mise à jour d'octobre 2025"
+        },
+        "context": "La liste comprenait alors 172 620 espèces évaluées."
+      },
+      {
+        "id": "oiseaux-en-declin",
+        "kind": "stat",
+        "headline": "61 % des espèces d'oiseaux ont des populations en déclin, contre 44 % en 2016",
+        "source": {
+          "label": "UICN – Communiqué du 10 octobre 2025",
+          "url": "https://iucn.org/press-release/202510/arctic-seals-threatened-climate-change-birds-decline-globally-iucn-red-list"
+        },
+        "asOf": "2025-10-10",
+        "imageQuery": "bird ringing station",
+        "measure": {
+          "value": 61,
+          "unit": "%",
+          "label": "Espèces d'oiseaux aux populations en déclin",
+          "scope": "Monde",
+          "period": "Estimation d'octobre 2025",
+          "denominator": "espèces d'oiseaux"
+        },
+        "context": "L'estimation était de 44 % en 2016."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles catégories de la Liste rouge de l'UICN désignent les espèces menacées d'extinction ?",
+        "answer": "Les catégories « vulnérable », « en danger » et « en danger critique »."
+      },
+      {
+        "question": "Combien de catégories compte la Liste rouge mondiale de l'UICN ?",
+        "answer": "Neuf : éteinte, éteinte à l'état sauvage, en danger critique, en danger, vulnérable, quasi menacée, préoccupation mineure, données insuffisantes et non évaluée."
+      },
+      {
+        "question": "Combien d'espèces la Liste rouge de l'UICN comptait-elle le 10 octobre 2025, et combien de menacées ?",
+        "answer": "172 620 espèces, dont 48 646 menacées d'extinction."
+      },
+      {
+        "question": "Qui pilote la Liste rouge des espèces menacées en France ?",
+        "answer": "L'Office français de la biodiversité, le Muséum national d'Histoire naturelle et le Comité français de l'UICN, selon les critères de l'UICN."
+      },
+      {
+        "question": "Quelle part des espèces d'oiseaux avait des populations en déclin selon la mise à jour d'octobre 2025 ?",
+        "answer": "61 %, contre 44 % estimés en 2016, selon l'UICN."
+      }
+    ]
+  },
+  {
+    "slug": "cloud-louer-de-l-informatique-a-la-demande-plutot-que-posseder-ses-serveurs",
+    "title": "Cloud : louer de l'informatique à la demande plutôt que posséder ses serveurs",
+    "summary": "L'informatique en nuage consiste à utiliser, via le réseau, des serveurs, des logiciels ou du stockage fournis par un tiers, au lieu de les acheter et de les entretenir soi-même. La définition de référence, publiée par l'institut américain NIST en septembre 2011, distingue cinq caractéristiques et trois modèles de service. Selon Eurostat, 52,74 % des entreprises de l'UE d'au moins 10 salariés payaient pour des services de cloud en 2025.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le NIST définit le cloud comme un modèle d'accès réseau, à la demande, à un ensemble partagé de ressources informatiques configurables, fournies et libérées rapidement avec un minimum de gestion.",
+      "Trois modèles de service se distinguent : le logiciel (SaaS), la plateforme (PaaS) et l'infrastructure (IaaS) ; dans l'UE, 96,44 % des entreprises qui paient pour du cloud achètent au moins un service SaaS.",
+      "En 2025, 52,74 % des entreprises de l'UE payaient pour des services de cloud, soit 7,42 points de plus qu'en 2023, avec de forts écarts : 79,21 % en Finlande, 40,41 % en France, 17,83 % en Bulgarie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une définition devenue la référence",
+        "text": "En septembre 2011, l'Institut national des normes et de la technologie des États-Unis (NIST) a publié, sous la signature de Peter Mell et Timothy Grance, la publication spéciale 800-145. Elle définit l'informatique en nuage comme un modèle permettant un accès réseau omniprésent, pratique et à la demande à un ensemble partagé de ressources informatiques configurables, qui peuvent être fournies et libérées rapidement avec un effort de gestion minimal. Elle retient cinq caractéristiques essentielles : libre-service à la demande, large accès par le réseau, mutualisation des ressources, élasticité rapide et service mesuré."
+      },
+      {
+        "kind": "fait",
+        "heading": "Logiciel, plateforme, infrastructure",
+        "text": "Le NIST distingue trois modèles de service : le logiciel en tant que service (SaaS), la plateforme en tant que service (PaaS) et l'infrastructure en tant que service (IaaS), ainsi que quatre modèles de déploiement : nuage privé, communautaire, public et hybride. Eurostat reprend cette logique dans son enquête : le SaaS regroupe par exemple la messagerie, la bureautique ou les logiciels de comptabilité ; l'IaaS l'hébergement de bases de données, le stockage de fichiers ou la puissance de calcul ; le PaaS un environnement hébergé pour développer, tester ou déployer des applications."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que paient les entreprises européennes",
+        "text": "Selon Eurostat, 52,74 % des entreprises de l'UE ont utilisé des services de cloud payants en 2025, soit 7,42 points de plus qu'en 2023. Parmi elles, 85,15 % s'en servaient pour la messagerie, 71,69 % pour la bureautique et 71,53 % pour stocker des fichiers. 96,44 % achetaient au moins un service SaaS, 77,25 % au moins un service IaaS et 26,08 % un service PaaS. La part atteignait 84,67 % dans les grandes entreprises, contre 49,3 % dans les petites."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un usage très inégal, et une dépendance",
+        "text": "Les écarts entre pays restent marqués : 79,21 % des entreprises en Finlande et 75,6 % en Italie paient pour du cloud, contre 40,41 % en France, 24,33 % en Grèce et 17,83 % en Bulgarie. Eurostat mesure aussi une forme de dépendance : 40,89 % de l'ensemble des entreprises de l'UE achetaient en 2025 au moins un service jugé sophistiqué, comme des logiciels de sécurité, l'hébergement de bases de données ou une plateforme de développement, et sont classées comme fortement dépendantes du cloud. Pour une entreprise, le cloud évite d'investir dans des serveurs qui resteraient sous-utilisés, mais confie à un tiers une partie de ses données et de son fonctionnement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST – SP 800-145, The NIST Definition of Cloud Computing (septembre 2011)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+      },
+      {
+        "label": "Eurostat – Cloud computing, statistics on the use by enterprises",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Cloud_computing_-_statistics_on_the_use_by_enterprises"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "cloud-payant-ue",
+        "kind": "stat",
+        "headline": "Plus d'une entreprise européenne sur deux paie pour du cloud",
+        "source": {
+          "label": "Eurostat – Cloud computing, statistics on the use by enterprises",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Cloud_computing_-_statistics_on_the_use_by_enterprises"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "server racks data center",
+        "measure": {
+          "value": 52.74,
+          "unit": "%",
+          "label": "Entreprises utilisant des services de cloud payants",
+          "scope": "Union européenne, entreprises d'au moins 10 salariés",
+          "period": "2025",
+          "denominator": "entreprises",
+          "decimals": 2
+        },
+        "context": "7,42 points de plus qu'en 2023."
+      },
+      {
+        "id": "cloud-ecarts-pays",
+        "kind": "comparaison",
+        "headline": "De 79,21 % en Finlande à 17,83 % en Bulgarie : le cloud payant selon les pays",
+        "source": {
+          "label": "Eurostat – Cloud computing, statistics on the use by enterprises",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Cloud_computing_-_statistics_on_the_use_by_enterprises"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "office laptop desk",
+        "items": [
+          {
+            "value": 79.21,
+            "unit": "%",
+            "label": "Finlande",
+            "scope": "Entreprises d'au moins 10 salariés",
+            "period": "2025",
+            "denominator": "entreprises",
+            "decimals": 2
+          },
+          {
+            "value": 40.41,
+            "unit": "%",
+            "label": "France",
+            "scope": "Entreprises d'au moins 10 salariés",
+            "period": "2025",
+            "denominator": "entreprises",
+            "decimals": 2
+          },
+          {
+            "value": 17.83,
+            "unit": "%",
+            "label": "Bulgarie",
+            "scope": "Entreprises d'au moins 10 salariés",
+            "period": "2025",
+            "denominator": "entreprises",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "cloud-modeles-service",
+        "kind": "comparaison",
+        "headline": "Logiciel, infrastructure, plateforme : ce qu'achètent les entreprises clientes du cloud",
+        "source": {
+          "label": "Eurostat – Cloud computing, statistics on the use by enterprises",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Cloud_computing_-_statistics_on_the_use_by_enterprises"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "network cables patch panel",
+        "items": [
+          {
+            "value": 96.44,
+            "unit": "%",
+            "label": "Au moins un service SaaS",
+            "scope": "UE, entreprises payant pour du cloud",
+            "period": "2025",
+            "denominator": "entreprises utilisant des services de cloud payants",
+            "decimals": 2
+          },
+          {
+            "value": 77.25,
+            "unit": "%",
+            "label": "Au moins un service IaaS",
+            "scope": "UE, entreprises payant pour du cloud",
+            "period": "2025",
+            "denominator": "entreprises utilisant des services de cloud payants",
+            "decimals": 2
+          },
+          {
+            "value": 26.08,
+            "unit": "%",
+            "label": "Un service PaaS",
+            "scope": "UE, entreprises payant pour du cloud",
+            "period": "2025",
+            "denominator": "entreprises utilisant des services de cloud payants",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les cinq caractéristiques essentielles du cloud selon le NIST ?",
+        "answer": "Le libre-service à la demande, le large accès par le réseau, la mutualisation des ressources, l'élasticité rapide et le service mesuré."
+      },
+      {
+        "question": "Que signifient SaaS, PaaS et IaaS ?",
+        "answer": "Logiciel en tant que service, plateforme en tant que service et infrastructure en tant que service : les trois modèles de service du cloud définis par le NIST."
+      },
+      {
+        "question": "Quelle part des entreprises de l'UE payait pour des services de cloud en 2025 ?",
+        "answer": "52,74 %, selon Eurostat, soit 7,42 points de plus qu'en 2023."
+      },
+      {
+        "question": "Quel usage du cloud est le plus répandu parmi les entreprises européennes qui en achètent ?",
+        "answer": "La messagerie, utilisée en cloud par 85,15 % d'entre elles en 2025, devant la bureautique et le stockage de fichiers."
+      },
+      {
+        "question": "Quand le NIST a-t-il publié sa définition de référence du cloud ?",
+        "answer": "En septembre 2011, dans sa publication spéciale 800-145."
+      }
+    ]
+  },
+  {
+    "slug": "solstice-d-hiver-pourquoi-la-nuit-la-plus-longue-tombe-autour-du-21-decembre",
+    "title": "Solstice d'hiver : pourquoi la nuit la plus longue tombe autour du 21 décembre",
+    "summary": "Le solstice d'hiver est l'instant où l'hémisphère Nord est le plus incliné à l'opposé du Soleil, ce qui lui donne la nuit la plus longue de l'année. Tout vient de l'inclinaison de l'axe de la Terre, de 23° 26' par rapport à la perpendiculaire à son orbite. Selon l'Observatoire de Paris, ce moment tombe entre le 20 et le 23 décembre, le plus souvent le 21 ou le 22.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'axe de rotation de la Terre est incliné de 23° 26' par rapport à la perpendiculaire au plan de son orbite : c'est ce qui crée les saisons et fait varier la durée du jour.",
+      "Le solstice d'hiver correspond à une longitude du Soleil de 270° ; les rayons directs du Soleil atteignent alors leur point le plus au sud, sur le tropique du Capricorne.",
+      "Dans le calendrier grégorien, le solstice d'hiver tombe entre le 20 et le 23 décembre, généralement le 21 ou le 22 ; ce n'est pas le jour du coucher de Soleil le plus précoce."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une Terre penchée",
+        "text": "Selon l'Institut de mécanique céleste et de calcul des éphémérides (IMCCE) de l'Observatoire de Paris, l'axe de rotation de la Terre est incliné de 23° 26' par rapport à la perpendiculaire au plan de l'écliptique, le plan dans lequel la Terre tourne autour du Soleil. C'est cette inclinaison qui explique les saisons et la variation de la durée des jours. Les équinoxes correspondent à une longitude du Soleil de 0° et 180°, les solstices à 90° pour celui d'été et 270° pour celui d'hiver, dans l'hémisphère Nord."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le moment où le Nord s'éloigne le plus du Soleil",
+        "text": "L'agence américaine d'observation par satellite NESDIS, rattachée à la NOAA, décrit le solstice de décembre comme le moment où l'hémisphère Nord est incliné au plus loin du Soleil. Les rayons directs du Soleil atteignent alors leur point le plus au sud, le long du tropique du Capricorne. Le pôle Nord est plongé dans l'obscurité 24 heures sur 24, tandis que le pôle Sud connaît le jour permanent ; c'est l'inverse en juin. Dans l'hémisphère Nord, ce jour a la nuit la plus longue et le jour le plus court ; dans l'hémisphère Sud, la situation est opposée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une date qui oscille",
+        "text": "Le solstice est un instant précis, pas une journée entière. Dans le calendrier grégorien, indique l'IMCCE, les saisons restent proches des mêmes dates avec une oscillation de trois jours, exceptionnellement quatre : le solstice d'hiver tombe entre le 20 et le 23 décembre, généralement le 21 ou le 22. Les saisons n'ont pas non plus la même durée : en 1998, l'hiver a duré 89 jours et l'été 93 jours 15 heures, parce que la Terre, plus proche du Soleil début janvier, y avance plus vite sur son orbite."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le soir rallonge déjà",
+        "text": "Le jour le plus court n'est pas celui du coucher de Soleil le plus précoce. La NESDIS précise que, sous les latitudes moyennes, le coucher le plus précoce survient environ deux semaines avant le solstice, et le lever le plus tardif début janvier. Après le 21 décembre, les soirées continuent donc de s'allonger alors que les matins restent sombres quelques semaines encore."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMCCE, Observatoire de Paris – Les saisons",
+        "url": "https://promenade.imcce.fr/fr/pages4/438.html"
+      },
+      {
+        "label": "NOAA NESDIS – The 2017 Winter Solstice Arrives",
+        "url": "https://www.nesdis.noaa.gov/node/907"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De combien l'axe de rotation de la Terre est-il incliné ?",
+        "answer": "De 23° 26' par rapport à la perpendiculaire au plan de son orbite autour du Soleil ; cette inclinaison crée les saisons."
+      },
+      {
+        "question": "À quelle longitude du Soleil correspond le solstice d'hiver ?",
+        "answer": "À 270°, contre 90° pour le solstice d'été et 0° et 180° pour les équinoxes."
+      },
+      {
+        "question": "Au-dessus de quel tropique le Soleil est-il au zénith lors du solstice de décembre ?",
+        "answer": "Le tropique du Capricorne, point le plus au sud atteint par les rayons directs du Soleil."
+      },
+      {
+        "question": "Entre quelles dates tombe le solstice d'hiver dans le calendrier grégorien ?",
+        "answer": "Entre le 20 et le 23 décembre, généralement le 21 ou le 22."
+      },
+      {
+        "question": "Le coucher de Soleil le plus précoce a-t-il lieu le jour du solstice d'hiver ?",
+        "answer": "Non : sous les latitudes moyennes, il survient environ deux semaines avant le solstice."
+      }
+    ]
+  },
+  {
     "slug": "petits-reacteurs-nucleaires-washington-signe-avec-le-kazakhstan-et-l-ouzbekistan",
     "title": "Petits réacteurs nucléaires : Washington signe avec le Kazakhstan et l'Ouzbékistan",
     "summary": "En marge du sommet du G20 à Miami, les États-Unis ont signé le 14 décembre 2026 un protocole d'accord avec le Kazakhstan sur l'étude de petits réacteurs modulaires américains, et une déclaration commune avec l'Ouzbékistan saluant les progrès d'un futur accord de coopération nucléaire civile, dit « accord 123 ». Le département d'État a présenté ces textes le 20 décembre. Aucun réacteur n'est commandé : il s'agit d'études, de formation et d'échanges. Les deux pays travaillent déjà avec le russe Rosatom. Faits tirés de l'agence kazakhe Qazinform, de World Nuclear News, d'Interfax et du Times of Central Asia.",

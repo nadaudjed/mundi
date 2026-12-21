@@ -1,5 +1,447 @@
 [
   {
+    "slug": "services-informatiques-le-canadien-cgi-propose-80-euros-par-action-pour-racheter",
+    "title": "Services informatiques : le canadien CGI propose 80 euros par action pour racheter Aubay",
+    "summary": "Le 17 décembre 2026, le groupe canadien CGI et l'entreprise française de services numériques Aubay ont annoncé un projet d'offre publique d'achat, entièrement en numéraire, à 80 euros par action. Le prix représente une prime de 42,6 % sur le cours de clôture du 16 décembre et valorise Aubay à environ 1 milliard d'euros, selon France Épargne. Les fondateurs et dirigeants se sont engagés à apporter environ 44,3 % du capital ; l'offre doit être déposée auprès de l'AMF au premier trimestre 2027.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "CGI offre 80 euros par action en numéraire, soit une prime de 42,6 % sur la clôture du 16 décembre 2026 et de 56,0 % sur la moyenne des trois derniers mois.",
+      "Les fondateurs et dirigeants d'Aubay ont promis d'apporter 5 563 222 actions, environ 44,3 % du capital ; l'offre ne réussira que si CGI atteint 50 % du capital et des droits de vote.",
+      "Aubay employait 9 530 personnes dans sept pays au 30 septembre 2026 ; CGI compte environ 94 000 consultants et professionnels. La réalisation est visée au deuxième trimestre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'offre",
+        "text": "Dans un communiqué commun daté du 17 décembre 2026, Aubay et CGI annoncent un projet de rapprochement : CGI France déposera une offre publique d'achat volontaire sur toutes les actions d'Aubay, au prix de 80 euros par action, payé en numéraire. Ce prix représente une prime de 42,6 % sur le cours de clôture du 16 décembre, de 50,6 % sur le cours moyen pondéré par les volumes du dernier mois et de 56,0 % sur celui des trois derniers mois. Le communiqué compte 12 547 836 actions sur une base non diluée ; France Épargne en déduit une valorisation d'environ 1,004 milliard d'euros. Le 17 décembre, l'action Aubay cotait 78,50 euros en fin de matinée, en hausse de 39,9 %, selon le même site."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les conditions",
+        "text": "Les fondateurs et principaux dirigeants d'Aubay se sont engagés à apporter 5 563 222 actions, soit environ 44,3 % du capital. L'offre ne réussira que si CGI obtient au moins 50 % du capital et des droits de vote sur une base entièrement diluée ; elle ne comporte aucune condition de financement. Aubay devra verser à CGI une indemnité forfaitaire de 2 % de la valeur de l'offre dans certains cas, par exemple si son conseil recommande une offre concurrente. Les instances représentatives du personnel des deux groupes doivent être informées ou consultées, et le comité social et économique d'Aubay rendra un avis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le calendrier",
+        "text": "CGI France prévoit de déposer l'offre auprès de l'Autorité des marchés financiers au premier trimestre 2027, après l'avis motivé du conseil d'administration d'Aubay. Il faudra aussi obtenir les autorisations réglementaires requises, notamment au titre du contrôle des concentrations et des investissements étrangers, puis la décision de conformité de l'AMF. La réalisation est attendue au deuxième trimestre 2027, et CGI envisage un retrait obligatoire de la cote si les conditions légales sont réunies."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux groupes de taille très différente",
+        "text": "Aubay a réalisé 601,6 millions d'euros de chiffre d'affaires en 2025 et employait 9 530 personnes dans sept pays européens au 30 septembre 2026. CGI compte environ 94 000 consultants et professionnels et a déclaré 16,57 milliards de dollars canadiens de chiffre d'affaires pour son exercice 2026. Selon le communiqué, l'ensemble dépasserait 102 000 personnes, dont plus de 52 000 dans le conseil en Europe. L'opération n'est pas encore faite : elle dépend de l'avis du conseil d'Aubay, des autorisations et du succès de l'offre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Communiqué conjoint Aubay et CGI — Aubay and CGI announce a proposal to combine Aubay operations with CGI (17 décembre 2026)",
+        "url": "https://www.financialcontent.com/article/actus-2026-12-17-aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi"
+      },
+      {
+        "label": "France Épargne — CGI propose 80 euros par action pour racheter Aubay (17 décembre 2026)",
+        "url": "https://www.france-epargne.fr/news/cgi-propose-80-euros-par-action-pour-racheter-aubay-une-offre-dun-milliard-deuros"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "dataCards": [
+      {
+        "id": "prime-offre-aubay",
+        "kind": "stat",
+        "headline": "CGI propose 42,6 % de plus que le dernier cours d'Aubay avant l'annonce",
+        "source": {
+          "label": "Communiqué conjoint Aubay et CGI",
+          "url": "https://www.financialcontent.com/article/actus-2026-12-17-aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "stock market ticker board",
+        "measure": {
+          "value": 42.6,
+          "unit": "%",
+          "label": "Prime de l'offre à 80 euros par action",
+          "scope": "Action Aubay",
+          "period": "Clôture du 16 décembre 2026",
+          "denominator": "cours de clôture d'Aubay le 16 décembre 2026",
+          "decimals": 1
+        },
+        "context": "Sur la moyenne des trois derniers mois, la prime atteint 56,0 %."
+      },
+      {
+        "id": "effectifs-cgi-aubay",
+        "kind": "comparaison",
+        "headline": "Effectifs : Aubay face au groupe canadien CGI",
+        "source": {
+          "label": "Communiqué conjoint Aubay et CGI",
+          "url": "https://www.financialcontent.com/article/actus-2026-12-17-aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi"
+        },
+        "asOf": "2026-09-30",
+        "note": "Le chiffre de CGI est arrondi par le groupe.",
+        "imageQuery": "open plan office desks",
+        "items": [
+          {
+            "value": 9530,
+            "unit": "personnes",
+            "label": "Aubay",
+            "scope": "Sept pays européens",
+            "period": "30 septembre 2026"
+          },
+          {
+            "value": 94000,
+            "unit": "personnes",
+            "label": "CGI",
+            "scope": "Consultants et professionnels, monde",
+            "period": "Selon le communiqué du 17 décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel prix par action CGI propose-t-il pour racheter Aubay ?",
+        "answer": "80 euros par action, payés en numéraire, soit une prime de 42,6 % sur le cours de clôture du 16 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "ebola-en-rdc-a-kinshasa-le-chef-de-l-oms-reclame-une-treve-dans-les-zones",
+    "title": "Ebola en RDC : à Kinshasa, le chef de l'OMS réclame une trêve dans les zones touchées",
+    "summary": "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, était à Kinshasa le 18 décembre 2026 pour sa troisième visite depuis le début de l'épidémie d'Ebola en mai. Il demande une pause des combats dans toutes les zones touchées. Selon l'ONG IRC, l'épidémie, la plus meurtrière de l'histoire du pays, a causé plus de 6 600 décès pour plus de 13 300 infections. Ces chiffres ne sont pas ceux d'un bilan officiel de l'OMS consulté par MUNDI.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 9 décembre, devant le Conseil de sécurité, Tedros a demandé une trêve humanitaire d'au moins six mois, sur le modèle de la pause d'au moins 90 jours votée pendant la pandémie de Covid-19 en 2020.",
+      "Le bilan a continué de grimper : plus de 12 700 cas confirmés et plus de 6 300 décès cités le 9 décembre, puis plus de 13 300 infections et plus de 6 600 décès selon l'IRC le 18 décembre.",
+      "Sur les huit provinces touchées, la transmission est interrompue dans quatre ; dans les quatre autres, où les violences continuent, la maladie se propage encore, et les attaques contre les soins dépassent 130 depuis mai."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une troisième visite à Kinshasa",
+        "text": "Le 18 décembre 2026, Tedros Adhanom Ghebreyesus a rencontré de hauts responsables du gouvernement congolais à Kinshasa, sa troisième visite en République démocratique du Congo depuis le début de l'épidémie en mai, selon Al Jazeera. Il devait ensuite se rendre à Bunia et Beni, dans l'est du pays. Sur les réseaux sociaux, il a écrit qu'une pause des hostilités ou une trêve est nécessaire dans toutes les zones touchées pour arrêter Ebola et protéger les équipes médicales. Le même jour, l'International Rescue Committee (IRC) comptait plus de 6 600 décès et plus de 13 300 infections, ce qui en fait l'épidémie la plus meurtrière de l'histoire du pays. La légende d'une photo publiée par Al Jazeera attribue l'épidémie au virus Bundibugyo."
+      },
+      {
+        "kind": "fait",
+        "heading": "La demande faite au Conseil de sécurité",
+        "text": "Le 9 décembre, Tedros avait déjà pris la parole devant le Conseil de sécurité de l'ONU. Selon ONU Info, il y a demandé une trêve humanitaire d'au moins six mois, en s'appuyant sur la résolution 2532 de 2020, qui prévoyait une pause d'au moins 90 jours pendant la pandémie de Covid-19, et il a demandé aux quinze membres du Conseil d'y travailler. Il comptait alors plus de 12 700 cas confirmés et plus de 6 300 décès. Sur huit provinces touchées, la transmission est interrompue dans quatre ; dans les quatre autres, où les violences continuent, la maladie se propage encore. L'OMS avait vérifié 119 attaques contre des services de santé depuis mai ; le 18 décembre, Tedros parlait de plus de 130."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des soins visés et des malades déplacés",
+        "text": "Le centre de traitement de Médecins sans frontières à Beni a subi deux attaques incendiaires dans la semaine du 18 décembre, rapporte Al Jazeera. En novembre, les violences dans le Nord-Kivu ont déplacé près de 34 000 personnes, dont, selon ONU Info, cinq malades d'Ebola et plus d'un millier de contacts identifiés. Une enquête de l'IRC auprès de 334 ménages de Beni indique que près de 45 % ont reporté ou évité des soins par peur d'Ebola."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que les chiffres ne disent pas",
+        "text": "Les bilans cités viennent de sources différentes : l'OMS devant le Conseil de sécurité le 9 décembre, l'IRC le 18 décembre. Ils ne mesurent pas forcément la même chose, cas confirmés d'un côté, infections de l'autre. Leur progression montre que l'épidémie n'est pas maîtrisée dans les zones de combat. Aucune trêve n'avait été annoncée à la date de ces sources."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Ebola en RDC : l'OMS réclame six mois de trêve (9 décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1159983"
+      },
+      {
+        "label": "Al Jazeera — WHO chief urges end to conflict complicating Congo's bid to beat Ebola (18 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+      },
+      {
+        "label": "Al Jazeera — WHO calls for six-month truce to contain DR Congo Ebola outbreak (10 décembre 2026)",
+        "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Quelle durée de trêve le directeur général de l'OMS a-t-il demandée en RDC face à Ebola ?",
+        "answer": "Une trêve humanitaire d'au moins six mois, demandée au Conseil de sécurité de l'ONU le 9 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "astronomie-du-gaz-autour-de-la-plus-jeune-galaxie-morte-connue",
+    "title": "Astronomie : du gaz autour de la plus jeune galaxie « morte » connue",
+    "summary": "Avec le réseau de radiotélescopes ALMA, une équipe menée par Francesco Valentino a trouvé du gaz froid autour de RUBIES-UDS-QG-z7, la plus jeune galaxie connue à avoir cessé de former des étoiles, vue quand l'Univers avait environ 700 millions d'années. L'Observatoire européen austral (ESO) l'a annoncé le 10 décembre 2026. Ce gaz, situé surtout dans un vaste nuage autour d'elle, n'y relance pas la naissance d'étoiles, ce qui complique l'explication de son extinction.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "RUBIES-UDS-QG-z7, repérée en 2024 grâce au télescope spatial James Webb, a formé ses étoiles très vite puis s'est arrêtée 50 à 100 millions d'années avant l'époque où on l'observe.",
+      "ALMA y détecte l'émission du carbone ionisé : environ 70 % provient d'un halo autour de la galaxie, qui contient à peu près deux fois plus de gaz qu'elle et s'étend, selon l'ESO, environ 40 fois plus loin que ses étoiles.",
+      "Ce gaz semble s'éloigner, comme s'il avait été expulsé, peut-être par le trou noir supermassif central ; il pourrait retomber et relancer un jour la formation d'étoiles, une hypothèse que l'étude ne tranche pas."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une galaxie éteinte très tôt",
+        "text": "Une galaxie est dite « morte », ou quiescente, quand elle ne forme presque plus d'étoiles. RUBIES-UDS-QG-z7 est la plus jeune connue : on la voit telle qu'elle était quand l'Univers avait environ 700 millions d'années, soit environ 5 % de son âge actuel. Son identification, publiée en 2024 par une équipe menée par Andrea Weibel à partir des données du télescope spatial James Webb, indiquait une masse d'étoiles d'environ 10 puissance 10,23 masses solaires, formée en majeure partie très tôt, et un arrêt de la formation d'étoiles 50 à 100 millions d'années avant l'époque observée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du gaz, surtout autour d'elle",
+        "text": "L'équipe de Francesco Valentino, du Cosmic Dawn Center et de DTU Space au Danemark, a observé la galaxie avec ALMA, le grand réseau d'antennes installé au Chili. Elle a détecté la raie du carbone ionisé à 158 micromètres, qui trace le gaz froid. Environ 70 % de ce signal vient d'un halo situé autour de la galaxie, qui renferme à peu près deux fois plus de gaz qu'elle ; selon l'ESO, ce nuage s'étend environ 40 fois plus loin que les étoiles. Dans la galaxie elle-même, la part de gaz atteint au moins 20 % environ, beaucoup moins que dans des galaxies comparables qui forment encore des étoiles. Aucune émission de poussière n'est détectée. L'article est accepté pour publication dans la revue Astronomy & Astrophysics."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Qui a coupé le robinet ?",
+        "text": "Le gaz du halo semble s'éloigner de la galaxie, ce qui suggère qu'une force l'a expulsé ; les auteurs évoquent un trou noir supermassif central, actif dans le passé. Selon l'ESO, ce gaz ne devrait pas échapper à la gravité de la galaxie et pourrait retomber, ce qui relancerait peut-être la formation d'étoiles. Pour les chercheurs, le mécanisme qui maintient la galaxie éteinte doit donc rester très efficace même en présence de beaucoup de gaz, ce que les modèles devront expliquer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESO — communiqué eso2615 (10 décembre 2026)",
+        "url": "https://www.eso.org/public/news/eso2615/"
+      },
+      {
+        "label": "arXiv — Valentino et al., Extended [CII] gas emission in and around a massive quiescent galaxy at z=7.3",
+        "url": "https://arxiv.org/abs/2606.21361"
+      },
+      {
+        "label": "arXiv — Weibel et al., RUBIES Reveals a Massive Quiescent Galaxy at z=7.3",
+        "url": "https://www.arxiv.org/abs/2409.03829"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-10",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on une galaxie « morte » ou quiescente ?",
+        "answer": "Une galaxie qui ne forme presque plus d'étoiles."
+      }
+    ]
+  },
+  {
+    "slug": "18-avril-1951-six-pays-mettent-en-commun-leur-charbon-et-leur-acier",
+    "title": "18 avril 1951 : six pays mettent en commun leur charbon et leur acier",
+    "summary": "Le 18 avril 1951, à Paris, la Belgique, la France, l'Allemagne de l'Ouest, l'Italie, le Luxembourg et les Pays-Bas signent le traité instituant la Communauté européenne du charbon et de l'acier (CECA). Né de la déclaration Schuman du 9 mai 1950, il place deux industries lourdes sous des institutions communes, dont une Haute Autorité présidée d'abord par Jean Monnet. Conclu pour cinquante ans, il expire le 23 juillet 2002. Récit tiré des fiches et des archives historiques du Parlement européen.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le traité instituant la CECA est signé à Paris le 18 avril 1951 par six États et entre en vigueur le 23 juillet 1952.",
+      "Il découle de l'appel lancé le 9 mai 1950 par le ministre français des Affaires étrangères Robert Schuman, présenté dans le salon de l'Horloge du Quai d'Orsay.",
+      "Il crée des institutions communes, dont la Haute Autorité, d'abord présidée par Jean Monnet ; conclu pour cinquante ans, il expire le 23 juillet 2002."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un appel lancé au Quai d'Orsay",
+        "text": "Le 9 mai 1950, dans le salon de l'Horloge du Quai d'Orsay, le ministre français des Affaires étrangères Robert Schuman présente un plan pour placer la production de charbon et d'acier sous une autorité commune. Le Parlement européen voit dans cet appel le point de départ de l'intégration européenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six signatures à Paris",
+        "text": "Le traité instituant la Communauté européenne du charbon et de l'acier (CECA) est signé à Paris le 18 avril 1951 par la Belgique, la République fédérale d'Allemagne, la France, l'Italie, le Luxembourg et les Pays-Bas. Il entre en vigueur le 23 juillet 1952. Il crée des institutions communes : la Haute Autorité, l'Assemblée parlementaire, le Conseil des ministres, la Cour de justice et un comité consultatif. Jean Monnet en devient le premier président en août 1952, selon les archives historiques du Parlement européen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un traité à durée limitée",
+        "text": "Le traité de Paris est conclu pour cinquante ans, en vertu de son article 97. Il expire donc le 23 juillet 2002, selon le Parlement européen."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'acier reste aujourd'hui un sujet central de la politique industrielle et commerciale européenne, de la protection face aux importations au coût du carbone. La CECA rappelle que l'intégration européenne a commencé par une mise en commun industrielle très concrète, avant le marché commun et la monnaie. Le poids respectif des motifs économiques et des motifs politiques, notamment la réconciliation franco-allemande, reste discuté par les historiens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parlement européen – Fiches thématiques : les premiers traités",
+        "url": "https://www.europarl.europa.eu/erpl-app-public/factsheets/pdf/fr/FTU_1.1.1.pdf"
+      },
+      {
+        "label": "Parlement européen, CARDOC – De la déclaration Schuman à la naissance de la CECA : le rôle de Jean Monnet (2010)",
+        "url": "https://historicalarchives.europarl.europa.eu/files/live/sites/historicalarchive/files/03_PUBLICATIONS/02_In-the-past/01_Documents/role_of_jean_monnet_fr.pdf"
+      },
+      {
+        "label": "Maison Jean Monnet (Parlement européen) – L'homme",
+        "url": "https://jean-monnet.europa.eu/jean-monnet/man_fr"
+      },
+      {
+        "label": "Fondation Robert Schuman – La Déclaration du 9 mai 1950",
+        "url": "https://old.robert-schuman.eu//fr/doc/divers/Declaration_du_9_mai_1950.pdf"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand et où le traité instituant la CECA a-t-il été signé ?",
+        "answer": "À Paris, le 18 avril 1951."
+      },
+      {
+        "question": "Quels pays ont fondé la Communauté européenne du charbon et de l'acier ?",
+        "answer": "La Belgique, l'Allemagne de l'Ouest, la France, l'Italie, le Luxembourg et les Pays-Bas."
+      },
+      {
+        "question": "Qui a été le premier président de la Haute Autorité de la CECA ?",
+        "answer": "Jean Monnet."
+      },
+      {
+        "question": "Pourquoi le traité de la CECA a-t-il expiré en 2002 ?",
+        "answer": "Il avait été conclu pour cinquante ans : il a expiré le 23 juillet 2002."
+      }
+    ]
+  },
+  {
+    "slug": "12-juin-1991-l-allemagne-cree-le-point-vert-et-fait-payer-les-emballages-a-l",
+    "title": "12 juin 1991 : l'Allemagne crée le point vert et fait payer les emballages à l'industrie",
+    "summary": "Le 12 juin 1991, l'Allemagne adopte une ordonnance sur les emballages qui oblige les fabricants et les commerçants à reprendre et valoriser leurs emballages, sauf s'ils participent à un système national de collecte : le « système dual », reconnaissable à son point vert. Cette idée, faire payer la fin de vie à celui qui met le produit sur le marché, se retrouve aujourd'hui dans les règles d'emballage d'autres pays.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'ordonnance allemande sur les emballages du 12 juin 1991 vise à éviter et à valoriser les emballages usagés ; pour les emballages de vente, les obligations de reprise et de valorisation ne s'appliquent qu'à partir de janvier 1993.",
+      "Les fabricants et commerçants qui participent au système de Duales System Deutschland, dont la marque est le point vert, sont dispensés de reprendre les emballages en magasin ; cette dispense peut être retirée si les objectifs ne sont pas atteints.",
+      "Le texte a été remplacé en 1998, le monopole de Duales System Deutschland a pris fin en 2003, et une loi sur les emballages l'a supplanté le 1er janvier 2019."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une ordonnance contre les déchets d'emballage",
+        "text": "L'ordonnance sur la prévention des déchets d'emballage du 12 juin 1991 fait de la prévention et de la valorisation des emballages usagés de nouvelles obligations, rappelle le gouvernement fédéral allemand dans une réponse au Bundestag publiée en janvier 1993. Elle s'applique par étapes : pour les emballages de vente, les obligations de reprise et de valorisation n'existent que depuis janvier 1993."
+      },
+      {
+        "kind": "fait",
+        "heading": "La menace de la reprise en magasin, l'invention du point vert",
+        "text": "Le texte oblige en principe les fabricants et les commerçants à reprendre les emballages. Ceux qui participent au système de Duales System Deutschland en sont dispensés : les consommateurs déposent alors leurs emballages de vente usagés dans les conteneurs ou les sacs de ce « système dual », dont la marque est le point vert. Selon la même réponse du gouvernement, si les taux de valorisation ne sont pas atteints, il faut s'attendre à ce que les ministres de l'Environnement des Länder retirent cette dispense, ce qui rétablirait la reprise dans les magasins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une seconde filière à côté des communes",
+        "text": "Le registre central allemand des emballages (ZSVR), créé par la loi de 2017, décrit l'ordonnance de 1991 comme la première à organiser une seconde voie d'élimination pour les emballages des ménages, à côté de la gestion municipale des déchets. Duales System Deutschland est alors créé pour la collecte chez les particuliers. En 2003, l'Office fédéral des ententes met fin à son monopole et ouvre ce marché à la concurrence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Révisions, crise et loi de 2019",
+        "text": "Une nouvelle ordonnance, en 1998, transpose la directive européenne 94/62/CE du 20 décembre 1994 et remplace celle de 1991. Selon le ZSVR, le système frôle l'effondrement en 2014 ; une étude de novembre 2015 chiffre encore les failles à environ 200 millions d'euros par an. La loi sur les emballages, publiée le 12 juillet 2017, entre pleinement en vigueur le 1er janvier 2019 et remplace l'ordonnance."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'épisode éclaire l'actualité",
+        "text": "Le dispositif allemand illustre le principe de responsabilité élargie du producteur : celui qui met un emballage sur le marché finance sa collecte et son recyclage. L'histoire du système dual montre aussi ses fragilités, de la concurrence entre organismes aux failles de financement, des questions qui se reposent partout où ce principe est étendu aux emballages."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundestag, Drucksache 12/4115 (14 janvier 1993) – réponse du gouvernement fédéral : « Der Grüne Punkt und die Abfallpolitik der Bundesregierung »",
+        "url": "https://dserver.bundestag.de/btd/12/041/1204115.pdf"
+      },
+      {
+        "label": "Zentrale Stelle Verpackungsregister – Historique",
+        "url": "https://www.verpackungsregister.org/en/foundation-authority/about-us/history"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand l'Allemagne a-t-elle adopté son ordonnance sur les emballages qui a créé le système dual ?",
+        "answer": "Le 12 juin 1991."
+      },
+      {
+        "question": "Quel signe distingue les emballages du système dual allemand ?",
+        "answer": "Le point vert, marque du système dual qui collecte les emballages de vente usagés."
+      },
+      {
+        "question": "Pourquoi les fabricants allemands rejoignaient-ils le système dual après 1991 ?",
+        "answer": "Pour être dispensés de l'obligation de reprendre eux-mêmes les emballages, notamment en magasin."
+      },
+      {
+        "question": "Quel texte a remplacé l'ordonnance allemande sur les emballages en 2019 ?",
+        "answer": "La loi sur les emballages, entrée pleinement en vigueur le 1er janvier 2019."
+      }
+    ]
+  },
+  {
+    "slug": "26-juillet-1956-nasser-nationalise-le-canal-de-suez-et-declenche-une-crise",
+    "title": "26 juillet 1956 : Nasser nationalise le canal de Suez et déclenche une crise mondiale",
+    "summary": "Le 26 juillet 1956, le président égyptien Gamal Abdel Nasser annonce la nationalisation de la Compagnie du canal de Suez. Le 29 octobre, Israël, le Royaume-Uni et la France attaquent l'Égypte, avant que la pression américaine n'impose un cessez-le-feu de l'ONU. L'épisode rappelle combien ce passage maritime reste stratégique, à l'heure où les routes de la mer Rouge et d'Ormuz sont perturbées.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 26 juillet 1956, Nasser nationalise la Compagnie du canal de Suez, après le refus des États-Unis et du Royaume-Uni de lui accorder une aide économique.",
+      "Le 29 octobre, Israël envahit le Sinaï ; le Royaume-Uni et la France lancent des frappes aériennes, puis débarquent des parachutistes le long du canal le 5 novembre.",
+      "Sous la pression de Washington, un cessez-le-feu de l'ONU entre en vigueur le 7 novembre ; une force de l'ONU arrive le 15 novembre et Anthony Eden démissionne en janvier 1957."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La nationalisation",
+        "text": "Selon le service historique du département d'État américain, Gamal Abdel Nasser annonce le 26 juillet 1956 la nationalisation de la Compagnie du canal de Suez. La revue Origins, de l'université d'État de l'Ohio, situe la décision après le refus des États-Unis et du Royaume-Uni de fournir une aide économique à l'Égypte."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réponse diplomatique",
+        "text": "Le 9 septembre 1956, le secrétaire d'État américain John Foster Dulles propose la création d'une association des usagers du canal de Suez, rappelle le service historique du département d'État."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'attaque et le cessez-le-feu",
+        "text": "Le 29 octobre 1956, les forces israéliennes attaquent à travers le Sinaï. Le Royaume-Uni et la France adressent des ultimatums aux deux camps, que Nasser rejette, puis lancent des frappes aériennes ; le 5 novembre, leurs parachutistes débarquent le long du canal, selon Origins. Pressés par l'administration Eisenhower, les belligérants acceptent le 6 novembre un cessez-le-feu de l'ONU, effectif le 7. Les premiers soldats de la force d'urgence des Nations unies arrivent en Égypte le 15 novembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les conséquences",
+        "text": "Les forces britanniques et françaises quittent l'Égypte en décembre 1956, et les troupes israéliennes se retirent du Sinaï en mars 1957. La condamnation publique de l'invasion par Washington tend les relations avec Londres et Paris et contribue, selon le département d'État, à la démission du Premier ministre britannique Anthony Eden en janvier 1957. Elle débouche aussi sur la doctrine Eisenhower, qui élargit l'aide américaine au Moyen-Orient."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode éclaire",
+        "text": "La crise de Suez est souvent lue comme le moment où un pays africain nouvellement souverain impose son contrôle sur une infrastructure mondiale, et où les anciennes puissances coloniales mesurent les limites de leur influence face aux États-Unis. Cette interprétation est débattue dans ses nuances, mais l'épisode montre durablement que le contrôle des grands passages maritimes est aussi une question de souveraineté."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office of the Historian, département d'État américain – The Suez Crisis, 1956",
+        "url": "https://history.state.gov/milestones/1953-1960/suez"
+      },
+      {
+        "label": "Origins, Ohio State University – The Suez Crisis (1956)",
+        "url": "https://origins.osu.edu/milestones/suez-crisis-1956"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand Nasser a-t-il nationalisé la Compagnie du canal de Suez ?",
+        "answer": "Le 26 juillet 1956."
+      },
+      {
+        "question": "Quels pays ont attaqué l'Égypte pendant la crise de Suez de 1956 ?",
+        "answer": "Israël, qui envahit le Sinaï le 29 octobre, puis le Royaume-Uni et la France."
+      },
+      {
+        "question": "Comment s'est terminée la phase militaire de la crise de Suez ?",
+        "answer": "Par un cessez-le-feu de l'ONU accepté le 6 novembre 1956 sous pression américaine, effectif le 7, puis l'arrivée d'une force de l'ONU le 15 novembre."
+      },
+      {
+        "question": "Quel dirigeant britannique a démissionné après la crise de Suez ?",
+        "answer": "Le Premier ministre Anthony Eden, en janvier 1957."
+      }
+    ]
+  },
+  {
     "slug": "1er-aout-1975-l-acte-final-d-helsinki-quand-35-etats-signent-un-code-de-l-europe",
     "title": "1er août 1975 : l'Acte final d'Helsinki, quand 35 États signent un code de l'Europe",
     "summary": "Le 1er août 1975, à Helsinki, 35 États – toute l'Europe sauf l'Albanie, plus les États-Unis et le Canada – signent l'Acte final de la Conférence sur la sécurité et la coopération en Europe (CSCE). Le texte fixe dix principes de conduite entre États et engage aussi les signataires sur les droits humains. Moscou y cherchait la reconnaissance des frontières d'après-guerre ; des dissidents s'en sont servis pour dénoncer les violations. Récit tiré de l'Office de l'historien du département d'État américain et de l'OSCE.",

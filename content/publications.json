@@ -1,5 +1,490 @@
 [
   {
+    "slug": "pologne-bruxelles-autorise-670-millions-d-euros-d-aide-aux-usines-grosses",
+    "title": "Pologne : Bruxelles autorise 670 millions d'euros d'aide aux usines grosses consommatrices",
+    "summary": "Le 21 décembre 2026, la Commission européenne a annoncé son feu vert à un régime polonais de 670 millions d'euros, soit 2,9 milliards de zlotys, qui allège les prélèvements sur l'électricité des entreprises très consommatrices d'énergie jusqu'en 2036. En échange, elles devront économiser l'énergie, investir dans la baisse de leurs émissions ou utiliser davantage d'électricité sans carbone. Le niveau exact de l'allègement reste à préciser, la décision complète n'étant pas encore publique. Faits tirés de la Commission, de BiznesAlert, d'Energetyka24 et de Lexxion.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission européenne autorise la Pologne à consacrer 670 millions d'euros, soit 2,9 milliards de zlotys, à la baisse des prélèvements sur l'électricité des industries très consommatrices, de 2026 à 2036.",
+      "L'aide vise à éviter que des usines partent hors de l'Union, là où les règles climatiques sont moins strictes ; acier, chimie, ciment, papier et verre sont concernés.",
+      "Chaque entreprise aidée devra remplir une condition au choix : suivre un audit énergétique, investir au moins 50 % de l'aide dans la baisse des émissions, ou utiliser au moins 30 % d'électricité sans carbone."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un régime de dix ans pour l'industrie lourde",
+        "text": "La Commission européenne a annoncé le 21 décembre 2026 avoir autorisé un régime d'aide polonais de 670 millions d'euros, soit 2,9 milliards de zlotys. Il réduit les prélèvements ajoutés au prix de l'électricité pour les entreprises qui en consomment beaucoup. Il couvre la période 2026-2036 et remplace trois dispositifs antérieurs qui avaient le même but. Selon la presse polonaise, il concerne notamment l'acier, l'aluminium, la chimie, le papier, le ciment et le verre. L'aide est accordée sur des fonds nationaux : la Pologne ne reçoit pas d'argent supplémentaire de la Commission, rappelle Energetyka24."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois contreparties possibles",
+        "text": "Les entreprises aidées devront remplir au moins une de ces conditions : appliquer certaines recommandations d'un audit énergétique ; investir au moins 50 % de l'aide dans des projets qui réduisent nettement les émissions de gaz à effet de serre de leur site ; ou couvrir au moins 30 % de leur consommation d'électricité avec des sources sans carbone. Un plancher est prévu : le prélèvement payé après réduction ne pourra pas descendre sous 0,5 euro par mégawattheure."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi aider des usines à payer leur courant",
+        "text": "L'argument est celui de la fuite des usines : si l'électricité coûte trop cher en Europe à cause de prélèvements qui financent la politique climatique, une aciérie ou une cimenterie peut déplacer sa production vers un pays aux règles moins strictes. L'Union perdrait alors l'activité sans que les émissions mondiales baissent. La limite de ce raisonnement est connue : une aide qui rend l'électricité moins chère réduit aussi l'intérêt d'en consommer moins, d'où les conditions imposées. La Commission juge que les effets positifs l'emportent sur les effets possibles sur la concurrence et les échanges dans l'Union."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un point à éclaircir : la taille de l'allègement",
+        "text": "Le communiqué parle d'une réduction de 15 % ou de 25 %, selon l'exposition du secteur au risque. Ces chiffres sont à lire avec prudence. Dans le régime espagnol approuvé en 2023 pour le même type d'entreprises, la Commission annonçait une réduction de 75 % à 85 %. Et l'analyse juridique publiée par Lexxion sur ces règles européennes indique que les entreprises paient au moins 15 % ou 25 % des prélèvements, ce qui revient à la même chose. Il est donc possible que les 15 % et 25 % désignent la part restant à payer. Seule la version publique de la décision, attendue sous le numéro SA.124512, permettra de trancher."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Nouvelles quotidiennes, régime polonais SA.124512, 21 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+      },
+      {
+        "label": "BiznesAlert — Bruksela zatwierdza 670 mln EUR dla polskiego przemysłu, 21 décembre 2026",
+        "url": "https://biznesalert.pl/bruksela-zatwierdza-670-mln-eur-dla-polskiego-przemyslu/"
+      },
+      {
+        "label": "Energetyka24 — Prawie 3 mld zł na tańszy prąd dla energochłonnych, 21 décembre 2026",
+        "url": "https://energetyka24.com/gospodarka/przemysl/polski-przemysl-odetchnie-z-ulga-prawie-3-mld-zl-na-tanszy-prad-dla-energochlonnych"
+      },
+      {
+        "label": "Commission européenne — Régime espagnol pour les entreprises grandes consommatrices d'énergie, 27 mars 2023",
+        "url": "https://energy.ec.europa.eu/news/state-aid-commission-approves-eu396-million-spanish-scheme-support-energy-intensive-companies-2023-03-27_en"
+      },
+      {
+        "label": "Lexxion, StateAidHub — Reduction of an Electricity Levy for Energy-intensive Users",
+        "url": "https://www.lexxion.eu/stateaidpost/state-aid-for-energy-intensive-users/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "aide-pologne-montant",
+        "kind": "stat",
+        "headline": "670 millions d'euros pour alléger la facture des industries polonaises",
+        "source": {
+          "label": "Commission européenne — Nouvelles quotidiennes, régime polonais SA.124512, 21 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "steelworks blast furnace",
+        "measure": {
+          "value": 670,
+          "unit": "millions d'euros",
+          "label": "Montant du régime d'aide autorisé",
+          "scope": "Pologne, entreprises grandes consommatrices d'énergie",
+          "period": "2026-2036",
+          "decimals": 0
+        },
+        "context": "Soit 2,9 milliards de zlotys."
+      },
+      {
+        "id": "aide-pologne-conditions",
+        "kind": "explication",
+        "headline": "Trois contreparties, une au moins est obligatoire",
+        "source": {
+          "label": "Commission européenne — Nouvelles quotidiennes, régime polonais SA.124512, 21 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "electricity meter industrial",
+        "steps": [
+          {
+            "label": "Suivre un audit",
+            "text": "Appliquer certaines recommandations d'un audit énergétique.",
+            "nature": "fait"
+          },
+          {
+            "label": "Investir",
+            "text": "Mettre au moins 50 % de l'aide dans des projets qui réduisent nettement les émissions du site.",
+            "nature": "fait"
+          },
+          {
+            "label": "Changer d'électricité",
+            "text": "Couvrir au moins 30 % de la consommation avec des sources sans carbone.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi des États allègent-ils les prélèvements sur l'électricité de certaines usines ?",
+        "answer": "Pour éviter que des industries très consommatrices déplacent leur production vers des pays aux règles climatiques moins strictes."
+      }
+    ]
+  },
+  {
+    "slug": "dechets-36-incendies-en-novembre-en-amerique-du-nord-un-record-pour-ce-mois",
+    "title": "Déchets : 36 incendies en novembre en Amérique du Nord, un record pour ce mois",
+    "summary": "Un relevé publié le 16 décembre 2026 compte 36 incendies signalés publiquement en novembre dans des installations de déchets et de recyclage aux États-Unis et au Canada, le total le plus élevé pour un mois de novembre depuis le début du suivi en 2016. Sur onze mois, le total recule pourtant de 20 par rapport à 2025. Le décompte est tenu par un consultant de Fire Rover, entreprise qui vend des systèmes anti-incendie, et ne recense que les feux rendus publics.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les 36 incendies de novembre 2026 se comparent à 27 en novembre 2025 et à une moyenne de 22,9 sur les dix mois de novembre précédents ; le record antérieur pour ce mois était de 28, en 2020.",
+      "De janvier à novembre, 399 incendies ont été recensés, contre 419 à la même période de 2025 ; les sites de recyclage électronique en comptent 16, plus que lors de toute année complète précédente.",
+      "Le relevé classe les feux par type de site, pas par cause : il ne dit pas combien sont dus à des batteries, même si les batteries au lithium sont un suspect régulier du secteur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que montre le relevé",
+        "text": "Ryan Fogelman tient depuis février 2016 un journal des incendies rendus publics dans les installations de déchets et de recyclage des États-Unis et du Canada. Pour novembre 2026, il en dénombre 36, dont 31 aux États-Unis et 5 au Canada. La moitié, soit 18, concerne des sites de déchets, papier et plastique. Viennent ensuite les métaux (8), l'électronique (4), les matières organiques (3) et les produits chimiques ou dangereux (3). C'est 33 % de plus qu'en novembre 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mois record, pas une année record",
+        "text": "Sur l'ensemble de l'année, la tendance est différente. Le relevé compte 399 incendies de janvier à novembre, soit 20 de moins qu'à la même période de 2025. L'année 2025 s'était terminée sur un record de 448 incendies : il en faudrait 50 en décembre pour le dépasser. L'exception est le recyclage électronique, avec 16 incendies depuis janvier, au-dessus du précédent maximum annuel de 14, atteint en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "La part des batteries",
+        "text": "Une batterie au lithium écrasée ou percée dans un camion ou sur une chaîne de tri peut prendre feu. Mais le relevé ne chiffre pas cette cause. Ryan Fogelman cite une étude de la fondation de recherche américaine EREF, mise à jour en décembre 2026 et limitée à des centres de tri américains. Selon l'appréciation des exploitants interrogés, les batteries au lithium seraient impliquées dans 48 % des départs de feu. Mais environ 95 % des départs de feu recensés par cette étude sont de simples points chauds ou des feux naissants. Ce chiffre ne peut donc pas être appliqué aux 36 incendies de novembre : il ne porte ni sur les mêmes sites ni sur les mêmes événements."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire ces chiffres",
+        "text": "Trois limites comptent. D'abord, seuls les feux connus du public entrent dans le décompte, donc le total réel est plus élevé. Ensuite, un mois isolé peut varier fortement, surtout avec quelques dizaines de cas. Enfin, l'auteur travaille pour Fire Rover, qui vend des équipements de détection et d'extinction : son relevé est une référence du secteur, mais il ne vient pas d'un organisme public. Le record de novembre décrit donc un mois difficile, pas une tendance annuelle à la hausse."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Waste360 — Rapport de décembre 2026 sur les incendies, par Ryan Fogelman (Fire Rover), 16 décembre 2026",
+        "url": "https://www.waste360.com/industry-insights/dec-2026-fire-report-record-setting-month-for-fires"
+      },
+      {
+        "label": "Resource Recycling — Record number of facility fires seen in November (21 décembre 2026)",
+        "url": "https://resource-recycling.com/e-scrap/2026/12/21/record-number-of-facility-fires-seen-in-november/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "dataCards": [
+      {
+        "id": "novembre-incendies",
+        "kind": "comparaison",
+        "headline": "Novembre 2026 dépasse nettement les mois de novembre précédents",
+        "source": {
+          "label": "Waste360 — Rapport de décembre 2026 sur les incendies, par Ryan Fogelman (Fire Rover), 16 décembre 2026",
+          "url": "https://www.waste360.com/industry-insights/dec-2026-fire-report-record-setting-month-for-fires"
+        },
+        "asOf": "2026-12-16",
+        "note": "Relevé privé tenu par un consultant de Fire Rover.",
+        "imageQuery": "fire truck industrial building",
+        "items": [
+          {
+            "value": 36,
+            "unit": "incendies",
+            "label": "Novembre 2026",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "novembre 2026"
+          },
+          {
+            "value": 27,
+            "unit": "incendies",
+            "label": "Novembre 2025",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "novembre 2025"
+          },
+          {
+            "value": 28,
+            "unit": "incendies",
+            "label": "Ancien record, 2020",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "novembre 2020"
+          },
+          {
+            "value": 22.9,
+            "unit": "incendies",
+            "label": "Moyenne de dix novembres",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "dix mois de novembre précédents",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "incendies-onze-mois",
+        "kind": "comparaison",
+        "headline": "Sur onze mois, le total de 2026 reste sous celui de 2025",
+        "source": {
+          "label": "Waste360 — Rapport de décembre 2026 sur les incendies, par Ryan Fogelman (Fire Rover), 16 décembre 2026",
+          "url": "https://www.waste360.com/industry-insights/dec-2026-fire-report-record-setting-month-for-fires"
+        },
+        "asOf": "2026-12-16",
+        "imageQuery": "scrap metal yard",
+        "items": [
+          {
+            "value": 399,
+            "unit": "incendies",
+            "label": "2026",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "janvier à novembre 2026"
+          },
+          {
+            "value": 419,
+            "unit": "incendies",
+            "label": "2025",
+            "scope": "États-Unis et Canada, feux rendus publics",
+            "period": "janvier à novembre 2025"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi le nombre d'incendies signalés dans les centres de tri est-il inférieur à la réalité ?",
+        "answer": "Parce que ce type de relevé ne compte que les incendies rendus publics ; les feux qui ne sont pas signalés n'y figurent pas."
+      }
+    ]
+  },
+  {
+    "slug": "sfr-bouygues-free-et-orange-signent-le-rachat-a-20-35-milliards-sous-condition",
+    "title": "SFR : Bouygues, Free et Orange signent le rachat à 20,35 milliards, sous condition",
+    "summary": "Bouygues Telecom, Free et Orange ont annoncé le 19 décembre 2026 avoir signé avec Altice France un accord engageant pour racheter ensemble l'essentiel de SFR, valorisé 20,35 milliards d'euros. Un accord social prévoit une garantie d'emploi pour 8 000 salariés. Rien n'est encore acquis : l'opération dépend des autorités, en particulier de l'Autorité de la concurrence. Les acheteurs visent la fin 2027, alors que l'Autorité avait annoncé en juillet au moins 18 mois d'examen.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le prix se répartirait à environ 42 % pour Bouygues Telecom, 31 % pour Free et 27 % pour Orange ; ces parts peuvent évoluer avant la clôture, selon le nombre de clients.",
+      "Les acheteurs versent 750 millions d'euros dès la signature, à titre d'avance sur le prix ou sur d'éventuelles indemnités de rupture.",
+      "L'opération ferait passer le marché français de quatre à trois grands opérateurs ; le président de l'Autorité de la concurrence avait jugé en juin qu'elle « ne va pas de soi »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui est signé",
+        "text": "Le contrat du 19 décembre 2026 fait suite à un projet annoncé le 6 juin. Il engage le vendeur, Altice France, et les trois acheteurs sur une valeur d'entreprise de 20,35 milliards d'euros, qui pourra être ajustée selon les règles prévues au contrat. Les acheteurs reprendraient l'essentiel des actifs de SFR. Restent en dehors les participations dans XP Fibre, UltraEdge, Intelcia et Altice Technical Services, ainsi que les activités outre-mer. SFR a réalisé 9,2 milliards d'euros de chiffre d'affaires en 2025, selon le communiqué commun. Le périmètre racheté en représente 8 milliards, selon l'agence Belga, qui compte quelque 25 millions d'abonnés chez SFR."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le volet social",
+        "text": "Un accord a été signé la veille, le 18 décembre, avec l'UNSA, la CFDT et la CFTC, après six mois de négociation. Il garantit un emploi aux 8 000 salariés concernés, jusqu'à 24 mois après la clôture. Environ 5 000 se verraient proposer un contrat à durée indéterminée chez l'un des trois opérateurs. Environ 3 000 resteraient chez SFR pour gérer le transfert des clients, prévu sur plusieurs années, avec une priorité d'embauche ensuite."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'obstacle de la concurrence",
+        "text": "La Commission européenne a renvoyé le volet Free à l'Autorité française de la concurrence le 15 juillet 2026. Celle-ci examine donc trois opérations distinctes mais liées par contrat. Elle a indiqué que l'examen prendrait « au moins 18 mois ». Son président, Benoît Cœuré, avait déclaré en juin que l'opération « ne va pas de soi », car le marché est déjà très concentré. Le communiqué des acheteurs précise lui-même qu'il n'existe aucune certitude que l'opération aboutisse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change pour les abonnés",
+        "text": "Pour l'instant, rien : SFR continue de fonctionner seul. Le calendrier paraît tendu, puisque 18 mois comptés depuis juillet 2026 mènent à janvier 2028, au-delà de l'objectif de fin 2027. La question centrale sera l'effet du passage de quatre à trois grands opérateurs sur les prix et sur l'investissement dans les réseaux. L'Autorité peut autoriser une opération, l'autoriser avec des engagements ou s'y opposer ; aucune de ces issues n'est connue à ce stade."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bouygues Telecom, Free-Groupe iliad et Orange, via 24matins — communiqué commun (19 décembre 2026)",
+        "url": "https://www.24matins.fr/pr/communique-de-presse-acquisition-de-sfr-bouygues-telecom-free-groupe-iliad-et-orange-signent-un-accord-engageant-avec-altice-france-et-un-accord-social-avec-les-organisations-syndicales"
+      },
+      {
+        "label": "Belga, via La DH — Nouvelle étape dans la vente de SFR, toujours soumise à autorisation (19 décembre 2026)",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/19/nouvelle-etape-dans-la-vente-de-sfr-toujours-soumise-a-autorisation-K4SZ5I7BF5GH3AN2X7O7QLOLEI/"
+      },
+      {
+        "label": "Autorité de la concurrence — examen du rachat d'actifs de SFR (juillet 2026)",
+        "url": "https://www.autoritedelaconcurrence.fr/en/article/telecoms-sfr-autorite-de-la-concurrence-review-acquisition-sfr-altice-france"
+      },
+      {
+        "label": "Next — Rachat de SFR : l'Autorité de la concurrence va en avoir pour « au moins 18 mois » (20 juillet 2026)",
+        "url": "https://next.ink/248031/rachat-de-sfr-lautorite-de-la-concurrence-va-en-avoir-pour-au-moins-18-mois/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-19",
+    "flashcards": [
+      {
+        "question": "Quelle autorité doit se prononcer sur le rachat de SFR par ses trois concurrents ?",
+        "answer": "L'Autorité de la concurrence française, à qui la Commission européenne a renvoyé le volet Free en juillet 2026."
+      }
+    ]
+  },
+  {
+    "slug": "ohada-comment-17-pays-d-afrique-partagent-le-meme-droit-des-affaires",
+    "title": "OHADA : comment 17 pays d'Afrique partagent le même droit des affaires",
+    "summary": "Créée par un traité signé à Port-Louis le 17 octobre 1993, l'OHADA donne à 17 États africains des règles communes pour les sociétés, les garanties, les faillites ou la comptabilité. Ces « actes uniformes » s'appliquent directement et l'emportent sur la loi nationale. Une cour installée à Abidjan veille à leur interprétation.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'OHADA réunit 17 États africains qui appliquent les mêmes règles de droit des affaires, appelées actes uniformes.",
+      "Un acte uniforme s'applique directement dans chaque État membre, même si une loi nationale dit le contraire.",
+      "Les tribunaux nationaux jugent d'abord ; la Cour commune de justice et d'arbitrage, à Abidjan, tranche en dernier ressort."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Rassurer ceux qui investissent",
+        "text": "L'Organisation pour l'harmonisation en Afrique du droit des affaires (OHADA) est née du traité signé à Port-Louis, à Maurice, le 17 octobre 1993, puis révisé à Québec le 17 octobre 2008. L'organisation rappelle le contexte : une crise économique et une forte chute des investissements sur le continent. L'insécurité juridique et judiciaire était alors vue comme une cause majeure de la méfiance des investisseurs. L'idée est simple : si la règle est la même partout, une entreprise sait à quoi s'attendre en passant la frontière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix-sept États membres",
+        "text": "Les membres sont le Bénin, le Burkina Faso, le Cameroun, la Centrafrique, les Comores, le Congo, la Côte d'Ivoire, le Gabon, la Guinée, la Guinée-Bissau, la Guinée équatoriale, le Mali, le Niger, la République démocratique du Congo, le Sénégal, le Tchad et le Togo. La RDC est la dernière arrivée : le traité y est en vigueur depuis le 12 septembre 2012. L'adhésion est ouverte aux autres pays de l'Union africaine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des règles qui s'imposent directement",
+        "text": "Les textes communs s'appellent des actes uniformes. Ils couvrent notamment le droit commercial, les sociétés, les sûretés (les garanties données à un créancier), le recouvrement des dettes, les entreprises en faillite, la comptabilité, le transport routier, les coopératives, l'arbitrage et la médiation. Leur adoption demande l'unanimité des États présents et votants. L'article 10 du traité prévoit qu'ils sont directement applicables et obligatoires, malgré toute disposition contraire du droit national."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une cour commune à Abidjan",
+        "text": "Un litige commence devant les tribunaux du pays, en première instance et en appel. Le recours suivant, la cassation, va devant la Cour commune de justice et d'arbitrage (CCJA), à Abidjan, et non devant la cour suprême nationale. Ses arrêts ont la même force que des décisions nationales. Les sanctions pénales font exception : elles restent du ressort de chaque État. Le secrétariat permanent est à Yaoundé et l'école de formation des magistrats à Porto-Novo."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un droit commun, mais pas complet",
+        "text": "L'harmonisation a des limites. Le rôle de la CCJA a été contesté : dans un article de 2008, les juristes Joseph Issa-Sayegh et Paul-Gérard Pougoué rapportent que l'Association africaine des hautes juridictions francophones recommandait de rendre des compétences aux cours de cassation nationales. Eux-mêmes préféraient les laisser à la CCJA. En 2023, le juriste Étienne Marque relevait un autre manque : l'OHADA n'a pas de règles générales pour désigner la loi applicable ou le tribunal compétent quand une affaire touche plusieurs pays. La langue compte aussi : le traité reconnaît le français, l'anglais, l'espagnol et le portugais, mais la version française fait foi en cas de divergence."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OHADA – Histoire et États membres de l'organisation",
+        "url": "https://www.ohada.org/en/history-of-ohada/"
+      },
+      {
+        "label": "Secrétariat général du gouvernement du Mali – Traité OHADA révisé en 2008",
+        "url": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+      },
+      {
+        "label": "Ohada.com – Présentation de l'OHADA",
+        "url": "https://www.ohada.com/l-ohada/presentation-de-l-ohada.html"
+      },
+      {
+        "label": "Joseph Issa-Sayegh et Paul-Gérard Pougoué, Revue de droit uniforme, 2008 – L'OHADA : défis, problèmes et tentatives de solutions",
+        "url": "https://www.unidroit.org/english/publications/review/articles/2008-1&2/455-476.pdf"
+      },
+      {
+        "label": "Étienne Marque, Les Cahiers de droit, 2023 – L'OHADA et le droit international privé",
+        "url": "https://releve.erudit.org/fr/revues/cd1/2023-v64-n2-cd08170/1101116ar.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que fait l'OHADA ?",
+        "answer": "Elle donne à 17 États africains des règles communes de droit des affaires, pour rendre la vie des entreprises plus prévisible."
+      },
+      {
+        "question": "Qu'est-ce qu'un acte uniforme de l'OHADA ?",
+        "answer": "Un texte commun qui s'applique directement dans tous les États membres, même si une loi nationale dit le contraire."
+      },
+      {
+        "question": "Où siège la Cour commune de justice et d'arbitrage de l'OHADA ?",
+        "answer": "À Abidjan, en Côte d'Ivoire."
+      },
+      {
+        "question": "Quand et où le traité fondateur de l'OHADA a-t-il été signé ?",
+        "answer": "Le 17 octobre 1993 à Port-Louis, à Maurice."
+      }
+    ]
+  },
+  {
+    "slug": "antarctique-le-traite-qui-gele-les-revendications-et-reserve-un-continent-a-la",
+    "title": "Antarctique : le traité qui gèle les revendications et réserve un continent à la science",
+    "summary": "Signé à Washington le 1er décembre 1959, le Traité sur l'Antarctique réserve le continent à des activités pacifiques et met entre parenthèses les revendications de sept pays. Il compte 58 parties, dont 29 seulement participent aux décisions. Un protocole signé en 1991 y interdit l'exploitation minière, sans date d'expiration.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le traité de 1959 réserve l'Antarctique à des activités pacifiques et interdit les explosions nucléaires et le dépôt de déchets radioactifs.",
+      "Sept pays revendiquent une partie du continent ; le traité n'efface pas leurs revendications, mais interdit d'en formuler de nouvelles ou de les étendre.",
+      "Le protocole de Madrid interdit l'exploitation minière. Il n'expire pas en 2048 : à partir de cette date, sa révision pourra seulement être demandée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord en pleine guerre froide",
+        "text": "Le Traité sur l'Antarctique est signé à Washington le 1er décembre 1959 par douze pays, dont les scientifiques avaient travaillé dans la région pendant l'Année géophysique internationale de 1957-1958. Il entre en vigueur le 23 juin 1961. Il s'applique au sud du 60e degré de latitude sud. Son premier article fixe la règle : l'Antarctique est réservé aux activités pacifiques. Des moyens militaires peuvent y servir, mais seulement pour la recherche ou à d'autres fins pacifiques. Les explosions nucléaires et le dépôt de déchets radioactifs y sont interdits."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des revendications mises entre parenthèses",
+        "text": "Sept pays avaient déjà revendiqué une partie du continent : l'Argentine, l'Australie, le Chili, la France, la Norvège, la Nouvelle-Zélande et le Royaume-Uni. Les États-Unis et la Russie estiment avoir de quoi fonder une revendication. L'article IV ne tranche pas. Il n'oblige personne à renoncer, mais interdit toute nouvelle revendication et toute extension tant que le traité est en vigueur. Une activité menée sur place, comme la construction d'une base, ne peut pas non plus servir à fonder un droit."
+      },
+      {
+        "kind": "fait",
+        "heading": "58 parties, 29 voix",
+        "text": "Le traité compte 58 parties, selon son secrétariat. Mais 29 seulement, dites consultatives, prennent part aux décisions : les douze signataires d'origine et dix-sept pays dont l'activité dans la région a été reconnue. Les 29 autres sont invités aux réunions sans participer aux décisions. Pour vérifier le respect des règles, les bases, les installations et les navires qui débarquent sur place peuvent être inspectés à tout moment par des observateurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exploitation minière interdite, sans date de fin",
+        "text": "Le protocole relatif à la protection de l'environnement, signé à Madrid le 4 octobre 1991 et entré en vigueur en 1998, fait de l'Antarctique une réserve naturelle consacrée à la paix et à la science. Son article 7 interdit toute activité liée aux ressources minérales, sauf la recherche scientifique. On lit parfois que cette interdiction expire en 2048. Le secrétariat du traité corrige : ni le traité ni le protocole n'ont de date de fin. Jusqu'en 2048, le protocole ne peut être modifié qu'à l'unanimité des parties consultatives. Ensuite, chacune d'elles pourra demander une conférence de révision."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une paix par le désaccord organisé",
+        "text": "La force du traité est de ne pas régler la question de la propriété. Chaque pays garde sa position, et tous peuvent coopérer. C'est aussi sa fragilité : aucun des sept pays n'a renoncé à sa revendication, et les décisions reposent sur l'entente entre États. L'organisation américaine Nuclear Threat Initiative signale la crainte que des pays réclament des droits miniers autour de 2048. C'est une hypothèse, pas un calendrier prévu par les textes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Secrétariat du Traité sur l'Antarctique – Le traité",
+        "url": "https://www.ats.aq/e/antarctictreaty.html"
+      },
+      {
+        "label": "Secrétariat du Traité sur l'Antarctique – Liste des parties",
+        "url": "https://www.ats.aq/devAS/Parties?lang=e"
+      },
+      {
+        "label": "Secrétariat du Traité sur l'Antarctique – Le protocole de Madrid",
+        "url": "https://www.ats.aq/e/protocol.html"
+      },
+      {
+        "label": "Ministère français des Affaires étrangères – Antarctique",
+        "url": "https://www.diplomatie.gouv.fr/en/information-by-country/antarctica/antarctica"
+      },
+      {
+        "label": "Nuclear Threat Initiative – Antarctic Treaty",
+        "url": "https://www.nti.org/learn/treaties-and-regimes/antarctic-treaty/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi le Traité sur l'Antarctique réserve-t-il le continent ?",
+        "answer": "À des activités pacifiques, en particulier la recherche scientifique."
+      },
+      {
+        "question": "Que fait le traité des revendications territoriales en Antarctique ?",
+        "answer": "Il ne les efface pas, mais interdit d'en formuler de nouvelles ou de les étendre tant qu'il est en vigueur."
+      },
+      {
+        "question": "Combien de parties au traité participent aux décisions sur l'Antarctique ?",
+        "answer": "29 parties, dites consultatives, sur un total de 58."
+      },
+      {
+        "question": "L'interdiction minière en Antarctique expire-t-elle en 2048 ?",
+        "answer": "Non. Le protocole de Madrid n'a pas de date de fin ; à partir de 2048, un pays consultatif pourra demander une conférence de révision."
+      },
+      {
+        "question": "Quel texte interdit l'exploitation minière en Antarctique ?",
+        "answer": "Le protocole de Madrid, signé le 4 octobre 1991 et en vigueur depuis 1998."
+      }
+    ]
+  },
+  {
     "slug": "halo-autour-du-chomage-ceux-qui-veulent-travailler-sans-etre-comptes-chomeurs",
     "title": "Halo autour du chômage : ceux qui veulent travailler sans être comptés chômeurs",
     "summary": "Le taux de chômage ne compte que les personnes sans emploi, disponibles et en recherche active. Celles à qui il manque l'un de ces critères, mais qui souhaitent travailler, forment le « halo autour du chômage » : 1,8 million de personnes en France hors Mayotte en 2025, selon l'Insee. En y ajoutant les chômeurs et le sous-emploi, 5,5 millions de personnes de 15 à 64 ans étaient contraintes dans leur offre de travail. Eurostat calcule un indicateur proche, mais pas identique.",

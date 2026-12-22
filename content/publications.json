@@ -1,5 +1,963 @@
 [
   {
+    "slug": "halo-autour-du-chomage-ceux-qui-veulent-travailler-sans-etre-comptes-chomeurs",
+    "title": "Halo autour du chômage : ceux qui veulent travailler sans être comptés chômeurs",
+    "summary": "Le taux de chômage ne compte que les personnes sans emploi, disponibles et en recherche active. Celles à qui il manque l'un de ces critères, mais qui souhaitent travailler, forment le « halo autour du chômage » : 1,8 million de personnes en France hors Mayotte en 2025, selon l'Insee. En y ajoutant les chômeurs et le sous-emploi, 5,5 millions de personnes de 15 à 64 ans étaient contraintes dans leur offre de travail. Eurostat calcule un indicateur proche, mais pas identique.",
+    "topic": "economie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le halo rassemble des personnes sans emploi qui souhaitent travailler, mais qui ne cherchent pas activement ou ne sont pas disponibles dans les deux semaines : elles ne comptent pas comme chômeuses.",
+      "En 2025, en France hors Mayotte, l'Insee compte 2,4 millions de chômeurs de 15 à 64 ans, 1,8 million de personnes dans le halo et 1,3 million en sous-emploi.",
+      "Eurostat évalue à 11,8 % de la population active élargie la part des 15-74 ans dont la demande d'emploi n'était pas satisfaite dans l'UE en 2025, soit près de 27 millions de personnes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois conditions pour être chômeur",
+        "text": "Au sens du Bureau international du travail (BIT), un chômeur est une personne de 15 ans ou plus qui est sans emploi durant une semaine donnée, disponible pour travailler dans les deux semaines, et qui a cherché activement un emploi au cours des quatre dernières semaines ou en a trouvé un qui commence dans moins de trois mois. Les trois conditions doivent être réunies en même temps. Une personne découragée qui ne cherche plus, ou une personne qui cherche mais ne peut pas commencer tout de suite, sort donc du chômage statistique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui se trouve dans le halo",
+        "text": "L'Insee y range les personnes sans emploi dans deux situations. Les unes recherchent un emploi mais ne sont pas disponibles dans les deux semaines. Les autres n'ont pas fait de démarche active dans le mois précédent mais souhaitent travailler, qu'elles soient disponibles ou non. Toutes sont classées inactives au sens du BIT, tout en restant proches du marché du travail. En 2025, elles étaient 1,8 million parmi les 15-64 ans en France hors Mayotte, soit 5,5 % de la population active élargie, c'est-à-dire l'ensemble des personnes en emploi, au chômage ou dans le halo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le sous-emploi, l'autre frontière",
+        "text": "Le sous-emploi concerne des personnes qui ont un emploi : celles qui travaillent à temps partiel, souhaitent travailler plus et sont disponibles pour le faire, et celles qui ont travaillé moins que d'habitude malgré elles, par exemple en chômage partiel. Elles étaient 1,3 million en 2025. En additionnant chômage, halo et sous-emploi, l'Insee obtient 5,5 millions de personnes contraintes dans leur offre de travail, soit 16,6 % de la population active élargie. C'est un niveau stable par rapport à 2024 et le plus bas depuis le début de la mesure, en 2003."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi regarder au-delà du taux de chômage",
+        "text": "Le printemps 2020 montre l'intérêt de l'indicateur. Au deuxième trimestre, la part du chômage dans la population active élargie est descendue à 6,6 %, alors que l'économie était freinée par la crise sanitaire. Dans le même temps, le halo montait à 8,9 % et le chômage partiel à 9,0 %. Au total, 28,6 % de cette population était contrainte dans son offre de travail. Lu seul, le chômage aurait donné l'image trompeuse d'une amélioration."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une mesure européenne proche, mais pas identique",
+        "text": "Eurostat publie un indicateur voisin, le « labour market slack » : il additionne les chômeurs, les travailleurs à temps partiel en sous-emploi, les personnes disponibles qui ne cherchent pas et celles qui cherchent sans être disponibles immédiatement. Pour la France, il atteint 15,0 % en 2025, contre 11,8 % dans l'UE. Ce chiffre ne se compare pas directement aux 16,6 % de l'Insee : Eurostat observe les 15-74 ans, l'Insee les 15-64 ans, et les catégories retenues ne se recouvrent pas exactement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee – Situations contraintes sur le marché du travail (Insee Références, 2 juillet 2026)",
+        "url": "https://www.insee.fr/fr/statistiques/8733069"
+      },
+      {
+        "label": "Eurostat – Labour market slack: employment supply and demand mismatch (données 2025, extraites en septembre 2026)",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Labour_market_slack_-_employment_supply_and_demand_mismatch"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le halo autour du chômage ?",
+        "answer": "Les personnes sans emploi qui souhaitent travailler mais qui ne cherchent pas activement ou ne sont pas disponibles dans les deux semaines : elles ne sont pas comptées comme chômeuses."
+      },
+      {
+        "question": "Quelles sont les trois conditions pour être chômeur au sens du BIT ?",
+        "answer": "Être sans emploi, être disponible dans les deux semaines, et avoir cherché activement un emploi au cours des quatre dernières semaines ou en avoir trouvé un qui commence bientôt."
+      },
+      {
+        "question": "Combien de personnes étaient dans le halo autour du chômage en France en 2025 ?",
+        "answer": "1,8 million de personnes de 15 à 64 ans, en France hors Mayotte, selon l'Insee."
+      },
+      {
+        "question": "En quoi le sous-emploi diffère-t-il du halo autour du chômage ?",
+        "answer": "Les personnes en sous-emploi ont un emploi mais travaillent moins qu'elles ne le voudraient ; celles du halo n'ont pas d'emploi."
+      }
+    ]
+  },
+  {
+    "slug": "chambre-de-compensation-le-garant-qui-paie-si-l-acheteur-ou-le-vendeur-fait",
+    "title": "Chambre de compensation : le garant qui paie si l'acheteur ou le vendeur fait défaut",
+    "summary": "Entre l'achat et la livraison d'un titre ou d'un produit dérivé, l'une des deux parties peut faire faillite. La chambre de compensation s'intercale entre elles, garantit l'opération et demande en échange des dépôts de garantie à ses membres. Si l'un d'eux fait défaut, le règlement européen EMIR fixe l'ordre dans lequel les pertes sont absorbées : d'abord l'argent du défaillant, puis celui de la chambre, et seulement ensuite celui des autres membres.",
+    "topic": "finance",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Par la novation, la chambre de compensation s'interpose entre acheteur et vendeur : chacun n'a plus affaire qu'à elle, et elle prend sur elle le risque que l'autre partie ne paie pas.",
+      "Elle se protège avec des marges demandées à chaque membre, une part de ses propres ressources et un fonds de défaut commun alimenté par tous les membres.",
+      "Le règlement européen EMIR interdit d'utiliser les marges d'un membre en règle pour couvrir les pertes causées par la défaillance d'un autre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Se placer au milieu de l'échange",
+        "text": "Une chambre de compensation, ou contrepartie centrale, est une infrastructure privée qui intervient après l'achat ou la vente d'instruments financiers. Par un mécanisme juridique appelé novation, elle s'interpose entre l'acheteur et le vendeur. Si l'un des deux ne peut pas tenir son engagement, c'est elle qui apporte l'argent ou les titres attendus. Le risque de contrepartie, celui que l'autre ne paie pas, passe ainsi des participants à la chambre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ne régler que la différence",
+        "text": "Son second rôle lui donne son nom. Pour chaque membre, la chambre calcule le solde net de toutes les opérations de la séance : ce qu'il doit au total, moins ce qu'on lui doit. Il ne livre ou ne reçoit que cette différence. Exemple fictif : un membre qui doit 100 euros et doit en recevoir 90 n'en verse que 10. Cette compensation réduit le nombre de flux entre les membres, et leur besoin de monnaie ou de titres au cours de la journée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des garanties demandées d'avance",
+        "text": "La chambre exige de chaque membre une marge initiale, calculée selon le risque de son portefeuille. Elle doit couvrir la perte qui pourrait survenir entre un défaut et la revente des positions du défaillant. S'y ajoutent chaque jour des marges de variation, qui suivent l'évolution de la valeur de marché des positions. Au-delà, un fonds de défaut mutualisé, alimenté par tous les membres, sert de réserve commune. Celui de LCH SA, chambre surveillée en France par l'ACPR, l'AMF et la Banque de France, s'élevait à 6,3 milliards d'euros pour 105 membres, d'après ses états financiers 2024 cités par la Banque de France."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui perd en premier",
+        "text": "L'article 45 du règlement européen EMIR fixe une « cascade ». Les marges du membre défaillant sont utilisées d'abord, puis sa contribution au fonds de défaut. La chambre engage ensuite une part de ses propres ressources. Les contributions des autres membres au fonds de défaut ne viennent qu'après, et leurs marges ne peuvent pas être touchées. L'article 42 demande que le fonds permette de résister, dans des conditions de marché extrêmes mais plausibles, au défaut du membre envers lequel l'exposition est la plus forte, ou des deuxième et troisième si leur total est plus élevé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un risque déplacé, pas supprimé",
+        "text": "La chambre limite la réaction en chaîne qui pourrait suivre la défaillance d'un acteur. En contrepartie, elle concentre le risque en un seul endroit, ce qui explique une surveillance étroite. La dépendance à une place peut aussi inquiéter : la Banque de France relève que plus de 80 % des dérivés de taux en euros restent compensés chez LCH à Londres, plus de cinq ans après le Brexit. Une révision du règlement, EMIR 3, applicable depuis le 24 décembre 2024, oblige les acteurs dépassant un certain seuil à détenir un compte actif auprès d'une chambre située dans l'UE."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France – Les chambres de compensation (ABC de l'économie, août 2026, mis à jour en septembre 2026)",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-chambres-de-compensation"
+      },
+      {
+        "label": "ESMA – Règlement EMIR, article 45 : cascade de défaillance",
+        "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/emir/article-45-default-waterfall-0"
+      },
+      {
+        "label": "ESMA – Règlement EMIR, article 42 : fonds de défaut",
+        "url": "https://www.esma.europa.eu/lt/publications-and-data/interactive-single-rulebook/emir/article-42-default-fund-0"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert une chambre de compensation ?",
+        "answer": "Elle s'interpose entre l'acheteur et le vendeur d'un instrument financier et garantit l'opération si l'un des deux fait défaut."
+      },
+      {
+        "question": "Qu'est-ce que la novation sur les marchés financiers ?",
+        "answer": "Le mécanisme juridique par lequel la chambre de compensation s'interpose entre l'acheteur et le vendeur."
+      },
+      {
+        "question": "Quel argent sert en premier quand un membre d'une chambre de compensation fait défaut ?",
+        "answer": "Ses propres marges, puis sa contribution au fonds de défaut, selon l'article 45 du règlement européen EMIR."
+      },
+      {
+        "question": "Qu'est-ce qu'une marge initiale ?",
+        "answer": "Une garantie demandée d'avance à chaque membre d'une chambre de compensation, calculée selon le risque de son portefeuille."
+      }
+    ]
+  },
+  {
+    "slug": "clinker-pourquoi-le-ciment-emet-du-co2-meme-avec-un-four-sans-energie-fossile",
+    "title": "Clinker : pourquoi le ciment émet du CO2 même avec un four sans énergie fossile",
+    "summary": "Le ciment doit sa prise au clinker, un produit obtenu en cuisant du calcaire et de l'argile vers 1 450 °C. Or la transformation du calcaire libère elle-même du CO2, quel que soit le combustible. Dans l'UE, le Centre commun de recherche de la Commission chiffre cette part à 526 kg de CO2 par tonne de clinker, contre 282 kg en moyenne pour la chaleur du four. D'où deux grandes pistes : mettre moins de clinker dans le ciment, ou capter le CO2.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Chauffé, le calcaire se transforme en chaux et libère du CO2 : cette émission vient de la matière première, pas du combustible, et changer d'énergie ne la supprime pas.",
+      "Produire une tonne de clinker dans l'UE émet 526 kg de CO2 par réaction chimique et 282 kg en moyenne pour la chaleur, selon le Centre commun de recherche de la Commission européenne.",
+      "Le ciment européen contient en moyenne 74 % de clinker ; le remplacer en partie par des cendres volantes ou du laitier de haut fourneau réduit les émissions."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du calcaire au ciment",
+        "text": "Le ciment est une poudre fabriquée à partir de calcaire, d'argile et d'autres minéraux. Les matières premières sont d'abord portées à environ 900 à 1 250 °C : c'est la calcination, qui transforme le calcaire en chaux. Elles passent ensuite dans un four rotatif, où elles s'agglomèrent en clinker vers 1 450 °C. Refroidi, ce clinker est broyé avec du gypse et d'autres ajouts : on obtient le ciment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un CO2 qui sort de la pierre",
+        "text": "La calcination libère du CO2 contenu dans le calcaire lui-même. Le Centre commun de recherche (JRC) de la Commission européenne l'évalue à 526 kg par tonne de clinker. La chaleur nécessaire sur le site en ajoute 282 kg en moyenne dans l'UE, avec des écarts de 0 à 685 kg selon l'énergie employée. Un four alimenté sans énergie fossile peut donc effacer la seconde part, pas la première."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Attention à la base de calcul",
+        "text": "Les pourcentages varient selon ce que l'on compte. Une fiche du JRC de 2020 attribue 65 % des émissions à la réaction chimique et 35 % aux combustibles. L'Agence internationale pour les énergies renouvelables (Irena) cite 53 % pour la calcination et 35 % pour la chaleur, parce qu'elle inclut aussi l'électricité et les autres opérations, soit les 12 % restants. Dans les deux cas, la chimie pèse plus que le feu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mettre moins de clinker",
+        "text": "Le clinker représente en moyenne 74 % du ciment européen, mais 94 % des émissions du ciment, selon le JRC. Sa part varie de 5 % à 99 % du poids selon le type de ciment. On peut en remplacer une partie par des cendres volantes, du laitier de haut fourneau ou des pouzzolanes naturelles. À l'échelle mondiale, l'Agence internationale de l'énergie estimait ce ratio à 0,71 en 2022 ; son scénario de neutralité carbone publié en 2023 le fait descendre à 0,65 en 2030 et à 0,57 en 2050. Il s'agit d'un scénario, pas d'une prévision."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le captage revient toujours",
+        "text": "Même avec moins de clinker, il en reste, et sa chimie continue d'émettre. C'est pourquoi le JRC attribue au captage du CO2 le plus fort potentiel de réduction, de 50 à 90 %, tout en notant que cette technique est moins mûre que d'autres. L'enjeu est important : l'UE produit environ 170 millions de tonnes de ciment par an, ce qui entraîne autour de 110 millions de tonnes de CO2, plus de 3 % de ses émissions de gaz à effet de serre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "JRC (Commission européenne) – Mapping the transition of the EU cement industry to carbon neutrality (24 février 2026)",
+        "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144123/Cement_factsheet_JRC144123.pdf"
+      },
+      {
+        "label": "JRC / SETIS – Decarbonisation of cement production, fiche technique (2020)",
+        "url": "https://setis.ec.europa.eu/system/files/2021-02/jrc120570_decarbonisation_of_cement_fact_sheet_2.pdf"
+      },
+      {
+        "label": "Irena – Cement, Decarbonising hard-to-abate sectors with renewables",
+        "url": "https://www.irena.org/Decarbonising-hard-to-abate-sectors-with-renewables-Enablers-and-recommendations/Industry-sector/Cement"
+      },
+      {
+        "label": "AIE – Cement, Net Zero Roadmap (26 septembre 2023)",
+        "url": "https://www.iea.org/reports/cement-3"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "clinker-chimie-chaleur",
+        "kind": "comparaison",
+        "headline": "Clinker : la réaction chimique émet plus de CO2 que la chaleur du four",
+        "source": {
+          "label": "JRC (Commission européenne) – Mapping the transition of the EU cement industry to carbon neutrality (24 février 2026)",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144123/Cement_factsheet_JRC144123.pdf"
+        },
+        "asOf": "2026-02-24",
+        "note": "La part de la chaleur varie de 0 à 685 kg selon l'énergie employée.",
+        "imageQuery": "rotary cement kiln",
+        "items": [
+          {
+            "value": 526,
+            "unit": "kg de CO2",
+            "label": "Réaction chimique (calcination)",
+            "scope": "Union européenne",
+            "period": "fiche de février 2026",
+            "denominator": "tonne de clinker",
+            "decimals": 0
+          },
+          {
+            "value": 282,
+            "unit": "kg de CO2",
+            "label": "Chaleur produite sur le site",
+            "scope": "Union européenne, moyenne",
+            "period": "fiche de février 2026",
+            "denominator": "tonne de clinker",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "clinker-etapes",
+        "kind": "explication",
+        "headline": "Du calcaire au ciment, en trois étapes",
+        "source": {
+          "label": "JRC / SETIS – Decarbonisation of cement production, fiche technique (2020)",
+          "url": "https://setis.ec.europa.eu/system/files/2021-02/jrc120570_decarbonisation_of_cement_fact_sheet_2.pdf"
+        },
+        "asOf": "2020-12-31",
+        "imageQuery": "limestone quarry excavator",
+        "steps": [
+          {
+            "label": "Calcination",
+            "text": "Vers 900 à 1 250 °C, le calcaire devient de la chaux et libère du CO2.",
+            "nature": "fait"
+          },
+          {
+            "label": "Cuisson",
+            "text": "Dans un four rotatif, à 1 450 °C, les matières s'agglomèrent en clinker.",
+            "nature": "fait"
+          },
+          {
+            "label": "Broyage",
+            "text": "Le clinker refroidi est broyé et mélangé à d'autres matières pour donner le ciment.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "clinker-part-ciment",
+        "kind": "stat",
+        "headline": "Le ciment européen contient en moyenne 74 % de clinker",
+        "source": {
+          "label": "JRC (Commission européenne) – Mapping the transition of the EU cement industry to carbon neutrality (24 février 2026)",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144123/Cement_factsheet_JRC144123.pdf"
+        },
+        "asOf": "2026-02-24",
+        "imageQuery": "cement bags construction",
+        "measure": {
+          "value": 74,
+          "unit": "%",
+          "label": "Teneur moyenne en clinker du ciment",
+          "scope": "Union européenne",
+          "period": "fiche de février 2026",
+          "denominator": "ciment produit dans l'UE",
+          "decimals": 0
+        },
+        "context": "Selon le type de ciment, la part va de 5 % à 99 % du poids."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le clinker ?",
+        "answer": "Le produit obtenu en cuisant du calcaire et de l'argile vers 1 450 °C ; broyé avec du gypse et d'autres ajouts, il donne le ciment."
+      },
+      {
+        "question": "Pourquoi la fabrication du ciment émet-elle du CO2 même sans combustible fossile ?",
+        "answer": "Parce que la calcination du calcaire, qui le transforme en chaux, libère le CO2 contenu dans la pierre."
+      },
+      {
+        "question": "Combien de CO2 la réaction chimique du clinker émet-elle par tonne ?",
+        "answer": "526 kg de CO2 par tonne de clinker, selon le Centre commun de recherche de la Commission européenne."
+      },
+      {
+        "question": "Par quoi peut-on remplacer une partie du clinker dans le ciment ?",
+        "answer": "Par des cendres volantes, du laitier de haut fourneau ou des pouzzolanes naturelles."
+      }
+    ]
+  },
+  {
+    "slug": "tungstene-le-metal-qui-fond-le-plus-difficilement-au-c-ur-des-outils-de-coupe",
+    "title": "Tungstène : le métal qui fond le plus difficilement, au cœur des outils de coupe",
+    "summary": "Aucun métal ne fond à une température plus élevée que le tungstène : 3 414 °C. Longtemps connu pour les filaments d'ampoules, il sert surtout aujourd'hui, associé au carbone, à fabriquer des pièces très dures pour usiner, forer et creuser. Son extraction est très concentrée : l'institut géologique américain (USGS) estime que la Chine a produit 67 000 des 85 000 tonnes sorties des mines du monde en 2025. L'Union européenne le classe parmi ses matières premières critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le tungstène a le point de fusion le plus élevé de tous les métaux, 3 414 °C, et une densité de 19,3 : il est ajouté à d'autres métaux pour les renforcer.",
+      "Combiné au carbone, il forme le carbure de tungstène, extrêmement dur ; aux États-Unis, environ 60 % de la consommation de tungstène va à des pièces en carbure cémenté.",
+      "La Chine a extrait environ 67 000 tonnes sur 85 000 dans le monde en 2025, selon l'estimation de l'USGS, et a instauré des contrôles à l'exportation sur certains produits en février 2025."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Lourd, et presque impossible à fondre",
+        "text": "Son nom vient du suédois « tung sten », qui signifie pierre lourde. Le tungstène pèse 19,3 grammes par centimètre cube et fond à 3 414 °C, un record parmi les métaux. En 1783, les frères espagnols Juan et Fausto Elhuyar ont été les premiers à en tirer du métal, en chauffant son oxyde avec du carbone. Ses principaux minerais sont la scheelite et la wolframite. L'industrie l'obtient toujours en traitant l'oxyde par de l'hydrogène ou du carbone."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'ampoule à la fraise d'usinage",
+        "text": "Sa résistance à la chaleur en a fait le filament des ampoules à incandescence, aujourd'hui abandonnées dans de nombreux pays parce qu'elles produisent bien plus de chaleur que de lumière. Un autre usage domine désormais. En chauffant des poudres de tungstène et de carbone à 2 200 °C, on obtient du carbure de tungstène, un matériau extrêmement dur, essentiel au travail des métaux, à la mine et au pétrole. Aux États-Unis, l'USGS estime qu'environ 60 % du tungstène consommé finit dans des pièces en carbure cémenté, pour couper ou résister à l'usure. Le reste va notamment à des alliages, des aciers spéciaux, des composants électriques et des produits chimiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une production concentrée",
+        "text": "En 2025, les mines du monde ont fourni environ 85 000 tonnes de tungstène contenu, d'après les estimations de l'USGS. La Chine en représente 67 000, loin devant le Vietnam (3 000) et le Kazakhstan (2 400), dont la production est partie de zéro en 2024 avec le gisement de Boguty. L'Europe n'est pas absente : l'Autriche, l'Espagne et le Portugal ont extrait respectivement 840, 800 et 700 tonnes. La Chine est à la fois le premier producteur, le premier importateur et le premier consommateur de concentrés."
+      },
+      {
+        "kind": "fait",
+        "heading": "2025, l'année de la flambée",
+        "text": "Pékin a ajouté des contrôles à l'exportation sur certains produits du tungstène en février 2025, après le relèvement à 50 % des droits de douane américains sur plusieurs produits chinois, fin 2024. À Rotterdam, le concentré à 65 % est passé de 266 à 551 dollars l'unité au cours de 2025, selon l'USGS. Cette unité correspond à 7,93 kg de tungstène."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Difficile à remplacer, pas toujours à éviter",
+        "text": "La Royal Society of Chemistry juge la substitution du tungstène impossible ou très difficile. L'USGS cite bien des options : carbures de molybdène, de niobium ou de titane, céramiques, aciers à outils. Mais la plupart réduisent la quantité de tungstène sans l'éliminer, et certaines coûtent plus cher ou sont moins performantes. La même fiche britannique situe le taux de recyclage entre 10 et 30 %. Dépendance à un pays dominant, usages industriels difficiles à contourner : ces éléments aident à comprendre sa présence parmi les 34 matières premières critiques de l'Union européenne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026 : Tungsten",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf"
+      },
+      {
+        "label": "Royal Society of Chemistry – Tungsten, tableau périodique",
+        "url": "https://periodic-table.rsc.org/element/74/tungsten"
+      },
+      {
+        "label": "Conseil de l'UE – Critical raw materials (infographie)",
+        "url": "https://consilium.europa.eu/en/infographics/critical-raw-materials/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle propriété distingue le tungstène de tous les autres métaux ?",
+        "answer": "Il a le point de fusion le plus élevé de tous les métaux : 3 414 °C."
+      },
+      {
+        "question": "Qu'est-ce que le carbure de tungstène ?",
+        "answer": "Un matériau extrêmement dur obtenu en chauffant des poudres de tungstène et de carbone à 2 200 °C, utilisé pour travailler les métaux, creuser et forer."
+      },
+      {
+        "question": "Quel pays domine l'extraction de tungstène ?",
+        "answer": "La Chine, avec environ 67 000 tonnes sur 85 000 dans le monde en 2025, selon l'estimation de l'USGS."
+      },
+      {
+        "question": "Que signifie le nom « tungstène » ?",
+        "answer": "Pierre lourde, du suédois « tung sten »."
+      }
+    ]
+  },
+  {
+    "slug": "gnl-refroidi-a-162-c-le-gaz-naturel-tient-dans-un-volume-600-fois-plus-petit",
+    "title": "GNL : refroidi à -162 °C, le gaz naturel tient dans un volume 600 fois plus petit",
+    "summary": "Le gaz naturel liquéfié (GNL) est le même gaz que celui des gazoducs, essentiellement du méthane, mais refroidi à environ -162 °C. Devenu liquide, il occupe environ 600 fois moins de place et peut traverser les océans en navire. Purification, liquéfaction, transport, regazéification : cette chaîne permet de changer de fournisseur sans poser de tuyau. Dans l'Union européenne, la part du GNL dans les importations de gaz est passée de 20 % en 2021 à 45 % en 2025.",
+    "topic": "energie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À environ -162 °C, le gaz naturel devient liquide et son volume est environ 600 fois plus petit qu'à l'état gazeux, ce qui rend possible son transport par bateau.",
+      "La chaîne du GNL compte quatre temps : purifier et refroidir le gaz, le charger sur un méthanier, le stocker à très basse température à l'arrivée, puis le réchauffer pour l'injecter dans le réseau.",
+      "Le GNL représentait 45 % des importations de gaz de l'UE en 2025, contre 20 % en 2021 ; les États-Unis en ont fourni 58 % en 2025, selon la Commission européenne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le même gaz, sous une autre forme",
+        "text": "Le GNL est du gaz naturel, principalement du méthane, converti à l'état liquide pour être stocké ou transporté. Il faut pour cela le refroidir à environ -162 °C (-260 °F). Son volume devient alors environ 600 fois plus petit qu'à l'état gazeux. C'est tout l'intérêt de l'opération : là où aucun gazoduc ne relie le producteur au consommateur, un navire peut prendre le relais. Le procédé n'est pas récent, il a été mis au point au XIXe siècle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Nettoyer, refroidir, charger",
+        "text": "Le gaz extrait du sous-sol est d'abord débarrassé de ses impuretés et de certains liquides, car il doit arriver propre et sec à l'usine de liquéfaction. Une fois refroidi, il est stocké, puis pompé dans des navires à double coque dotés de cuves à très basse température, les méthaniers. Un navire peut emporter l'équivalent de 3 à 3,7 milliards de pieds cubes de gaz, selon le département américain de l'Énergie, soit de l'ordre de 85 à 105 millions de mètres cubes à l'état gazeux."
+      },
+      {
+        "kind": "fait",
+        "heading": "À l'arrivée, revenir au gaz",
+        "text": "Dans le terminal d'importation, le GNL est déchargé dans des réservoirs cryogéniques, conçus pour rester très froids. Il y attend d'être regazéifié : on le réchauffe, il se dilate et retrouve son état gazeux. Il part alors par gazoduc vers les centrales électriques, les usines et les logements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi l'Europe s'y est convertie",
+        "text": "Les importations européennes de gaz russe par gazoduc sont tombées de 137 milliards de mètres cubes en 2021 à 18 milliards en 2025, selon la Commission européenne. Sur la même période, la part du GNL dans les importations de gaz de l'UE est passée de 20 % à 45 %. Les États-Unis ont fourni 58 % de ce GNL en 2025. Il a fallu des installations pour le recevoir : la capacité d'importation a augmenté de 76 milliards de mètres cubes entre 2021 et 2025, pour atteindre 242 milliards par an."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Plus de souplesse, d'autres dépendances",
+        "text": "Un gazoduc attache un vendeur à un acheteur ; un méthanier peut en principe changer de destination. Cette souplesse a une contrepartie : il faut des usines de liquéfaction, des navires et des terminaux, donc des investissements lourds et des étapes supplémentaires. L'acheteur entre aussi en concurrence avec d'autres régions du monde : en 2023, les États-Unis ont vendu leur GNL à 43 pays, des Pays-Bas à la Corée du Sud. Enfin, diversifier la route ne suffit pas à diversifier les fournisseurs, comme le montre le poids américain dans les achats européens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA – Liquefied natural gas (mis à jour le 21 juin 2024)",
+        "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php"
+      },
+      {
+        "label": "Commission européenne – Liquefied natural gas",
+        "url": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/liquefied-natural-gas_en"
+      },
+      {
+        "label": "Département américain de l'Énergie – LNG Value Chain Fact Sheet (octobre 2020)",
+        "url": "https://www.energy.gov/sites/default/files/2021/02/f83/LNG%20Value%20Chain%20Fact%20Sheet%20final%2010-2020.pdf"
+      },
+      {
+        "label": "Département américain de l'Énergie – LNG Basics",
+        "url": "https://www.energy.gov/node/4746004"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que veut dire GNL ?",
+        "answer": "Gaz naturel liquéfié : du gaz naturel, principalement du méthane, refroidi jusqu'à devenir liquide."
+      },
+      {
+        "question": "À quelle température le gaz naturel est-il refroidi pour devenir du GNL ?",
+        "answer": "À environ -162 °C."
+      },
+      {
+        "question": "Pourquoi liquéfier le gaz naturel ?",
+        "answer": "Pour réduire son volume d'environ 600 fois et pouvoir le transporter par navire là où il n'y a pas de gazoduc."
+      },
+      {
+        "question": "Qu'est-ce que la regazéification ?",
+        "answer": "L'étape où le GNL est réchauffé dans un terminal d'importation pour retrouver son état gazeux avant de rejoindre le réseau."
+      },
+      {
+        "question": "Quelle part des importations de gaz de l'UE arrive sous forme de GNL ?",
+        "answer": "45 % en 2025, contre 20 % en 2021, selon la Commission européenne."
+      }
+    ]
+  },
+  {
+    "slug": "pneus-usages-pourquoi-il-est-si-difficile-d-en-refaire-des-pneus-neufs",
+    "title": "Pneus usagés : pourquoi il est si difficile d'en refaire des pneus neufs",
+    "summary": "Le caoutchouc d'un pneu est vulcanisé : du soufre relie ses molécules entre elles, ce qui le rend solide mais empêche de le refondre comme beaucoup de plastiques. Les pneus usagés sont donc surtout réutilisés, rechapés, réduits en granulés ou brûlés, notamment en cimenterie. En France, les producteurs doivent financer cette fin de vie, avec un objectif de recyclage de 40 % en 2024 et un objectif de 5 % en boucle fermée, du pneu au pneu, en 2028.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La vulcanisation crée des liaisons chimiques très solides entre les molécules de caoutchouc : contrairement à un thermoplastique, un pneu ne peut pas être remodelé par simple chauffage.",
+      "Un pneu usagé peut être revendu d'occasion, rechapé, broyé en granulés, décomposé par pyrolyse ou brûlé ; en tirer une gomme capable de remplacer le caoutchouc vierge reste difficile.",
+      "En France, environ 556 000 tonnes de pneus sont mises sur le marché chaque année ; la filière vise 42 % de recyclage et 5 % de recyclage en boucle fermée en 2028."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le soufre qui rend le pneu indestructible",
+        "text": "Pour devenir élastique et résistant, le caoutchouc est vulcanisé, c'est-à-dire durci à chaud avec du soufre. Celui-ci relie les longues molécules entre elles par des liaisons chimiques très fortes. Le matériau obtenu est dit thermodurcissable : à la différence d'un thermoplastique, il ne peut pas être remodelé en le réchauffant. S'y ajoutent des renforts en métal et en textile, collés à la gomme. Le pneu est conçu pour ne pas se défaire, et c'est ce qui complique son recyclage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Prolonger, broyer ou brûler",
+        "text": "La première option est de le garder comme pneu : d'occasion, ou rechapé, en remplaçant la bande de roulement usée. Un pneu de camion est couramment rechapé jusqu'à trois fois, mais la pratique est surtout établie pour les poids lourds et les avions, relève une revue scientifique publiée en janvier 2024 dans Frontiers in Sustainability. Vient ensuite le broyage en granulés, utilisables par exemple dans des enrobés routiers. La pyrolyse décompose le pneu en huile, gaz, acier et résidu carboné. Enfin, il peut servir de combustible, surtout en cimenterie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Brûler un pneu, c'est perdre l'essentiel",
+        "text": "La combustion récupère de l'énergie, mais peu au regard de ce que le pneu a coûté : environ 25 à 30 % de l'énergie nécessaire à sa fabrication, selon la même revue. Les granulés ont aussi leurs limites. L'Union européenne interdit comme remplissage ceux qui dépassent 20 mg/kg de certains hydrocarbures (HAP), et les craintes sanitaires ont pesé sur leur marché."
+      },
+      {
+        "kind": "fait",
+        "heading": "La dévulcanisation, chaînon manquant",
+        "text": "Pour refaire de la gomme de qualité, il faudrait casser les liaisons de soufre sans abîmer les chaînes de carbone, un exercice jugé très difficile. Des projets européens y travaillent. REW-TYRES, mené de 2016 à 2019, partait d'un constat : la gomme récupérée jusque-là ne pouvait pas remplacer le caoutchouc vierge. Il a mis au point un procédé qui casse les liaisons de soufre par cisaillement mécanique, testé sur une machine prototype. À la fin du projet, il restait à le démontrer en conditions réelles, à grande échelle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la France impose",
+        "text": "Depuis 2003, la gestion des pneus usagés relève de la responsabilité élargie des producteurs : ceux qui les mettent sur le marché doivent prendre en charge leur fin de vie. Environ 556 000 tonnes, près de 53 millions de pneus, sont mises sur le marché chaque année. Les objectifs passent de 40 % de recyclage en 2024 à 42 % en 2028, et de 17 à 19 % pour la réutilisation, occasion et rechapage compris. Un objectif distinct vise à refaire des pneus avec des pneus : 5 % de recyclage en boucle fermée en 2028. L'éco-organisme Aliapur déclare avoir collecté 405 384 tonnes et atteint 46,2 % de recyclage en 2024. Mais seuls 3,3 % des pneus de véhicules légers y ont été rechapés, sous l'objectif de 4 %."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère de la Transition écologique – Pneumatiques usagés",
+        "url": "https://www.ecologie.gouv.fr/pneumatiques-usages"
+      },
+      {
+        "label": "D. Goevert, Frontiers in Sustainability – The value of different recycling technologies for waste rubber tires (5 janvier 2024)",
+        "url": "https://www.frontiersin.org/articles/10.3389/frsus.2023.1282805"
+      },
+      {
+        "label": "Aliapur – Indicateurs de la filière (données 2024)",
+        "url": "https://www.aliapur.fr/wp-content/uploads/2026/05/7-indicateurs-daliapur.pdf"
+      },
+      {
+        "label": "CORDIS (Commission européenne) – Projet REW-TYRES (3 avril 2020)",
+        "url": "https://cordis.europa.eu/article/id/415778-innovative-processes-allow-cyclical-tyre-production-and-reuse"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi ne peut-on pas refondre un pneu usagé ?",
+        "answer": "Parce que son caoutchouc est vulcanisé : des liaisons de soufre très fortes relient ses molécules et empêchent de le remodeler par simple chauffage."
+      },
+      {
+        "question": "Qu'est-ce que le rechapage d'un pneu ?",
+        "answer": "Le remplacement de la bande de roulement usée pour réutiliser le pneu ; la pratique est surtout établie pour les poids lourds et les avions."
+      },
+      {
+        "question": "En quoi consiste la dévulcanisation ?",
+        "answer": "À casser les liaisons de soufre du caoutchouc sans abîmer les chaînes de carbone, pour refaire de la gomme de qualité."
+      },
+      {
+        "question": "Quel objectif de recyclage la France fixe-t-elle aux pneus usagés pour 2028 ?",
+        "answer": "42 % de recyclage, avec un objectif distinct de 5 % en boucle fermée, c'est-à-dire du pneu au pneu."
+      }
+    ]
+  },
+  {
+    "slug": "zones-humides-ces-terres-gorgees-d-eau-qui-filtrent-stockent-et-abritent-la-vie",
+    "title": "Zones humides : ces terres gorgées d'eau qui filtrent, stockent et abritent la vie",
+    "summary": "Marais, tourbières, mangroves ou prairies inondées : les zones humides retiennent les crues, épurent l'eau et stockent du carbone. Au moins 400 millions d'hectares ont disparu dans le monde depuis 1970, selon la Convention sur les zones humides. En France, environ la moitié a disparu entre les années 1960 et 1990, selon l'Office français de la biodiversité.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une zone humide est un terrain habituellement inondé ou gorgé d'eau, douce, salée ou saumâtre, de façon permanente ou temporaire.",
+      "Ces milieux retiennent l'eau lors des inondations, épurent l'azote et le phosphore, limitent l'érosion et stockent du carbone.",
+      "Au moins 400 millions d'hectares ont été perdus dans le monde depuis 1970, et près d'un quart de ce qui reste est dégradé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ni tout à fait terre, ni tout à fait eau",
+        "text": "Le Code de l'environnement français définit les zones humides comme des terrains, exploités ou non, habituellement inondés ou gorgés d'eau douce, salée ou saumâtre. L'eau peut y être présente en permanence ou une partie du temps, en surface ou dans le sol. L'Office français de la biodiversité (OFB) range dans cette famille les tourbières, les marais, les prairies inondées, les prés salés, les forêts alluviales et les mangroves. Une zone humide peut donc paraître sèche une partie de l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des services rendus sans machine",
+        "text": "L'OFB en cite plusieurs : ces milieux retiennent l'eau pendant les inondations, aident à préserver la ressource en période de sécheresse, épurent l'eau de l'azote et du phosphore, limitent l'érosion et stockent du carbone. Ils sont aussi un réservoir de vie : près de 40 % des espèces animales et végétales du monde en dépendent, selon la Convention de Ramsar, le traité consacré à ces milieux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un recul mondial depuis 1970",
+        "text": "Le rapport mondial 2025 de la Convention estime qu'au moins 400 millions d'hectares ont été perdus depuis 1970, et que près d'un quart de ce qui reste est dégradé. L'ONG Wetlands International, qui commente ce rapport, parle de 22 % de zones humides disparues depuis 1970 et d'une perte de 0,52 % par an. La Convention réunit 172 pays, qui ont inscrit plus de 2 530 sites d'importance internationale."
+      },
+      {
+        "kind": "fait",
+        "heading": "En France, la moitié perdue en trente ans",
+        "text": "Selon l'OFB, environ la moitié des zones humides françaises a disparu entre les années 1960 et 1990. Près de 3,2 millions d'hectares ont fait l'objet d'un drainage agricole. L'Office cite aussi l'artificialisation des sols, les pollutions, les espèces exotiques envahissantes, l'aménagement des cours d'eau et les prélèvements excessifs. Seuls 6 % des habitats humides étaient en bon état de conservation sur la période 2013-2018. Les zones inventoriées couvraient 2,2 millions d'hectares en décembre 2024, soit 5,7 % du territoire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des chiffres à manier avec prudence",
+        "text": "Les estimations dépendent de ce que l'on compte. Le bilan mondial de 2025 porte sur onze types de milieux, des récifs coralliens aux tourbières, mais laisse de côté les nappes souterraines et les zones humides alpines, faute de données suffisantes, rapporte Inside Climate News. Le périmètre est donc plus large que celui de la loi française, et les deux séries de chiffres ne se comparent pas directement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office français de la biodiversité – Les zones humides",
+        "url": "https://ofb.gouv.fr/les-zones-humides"
+      },
+      {
+        "label": "Convention sur les zones humides – Global Wetland Outlook 2025",
+        "url": "https://www.global-wetland-outlook.ramsar.org/outlook"
+      },
+      {
+        "label": "Convention de Ramsar – Fiche biodiversité et zones humides",
+        "url": "https://ramsar.org/sites/default/files/ramsar_50_factsheet_biodiversity_french_v7.pdf"
+      },
+      {
+        "label": "Wetlands International – Présentation du Global Wetland Outlook 2025",
+        "url": "https://www.wetlands.org/vanishing-wetlands-threaten-39-trillion-in-global-benefits-warns-new-report"
+      },
+      {
+        "label": "Inside Climate News – Le rapport mondial 2025 sur les zones humides",
+        "url": "https://insideclimatenews.org/news/15072025/humans-are-wiping-out-water-bodies-that-life-depends-on-new-report-says/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une zone humide ?",
+        "answer": "Un terrain habituellement inondé ou gorgé d'eau douce, salée ou saumâtre, de façon permanente ou temporaire."
+      },
+      {
+        "question": "Quel rôle joue une zone humide pendant une inondation ?",
+        "answer": "Elle retient une partie de l'eau."
+      },
+      {
+        "question": "Quelle surface de zones humides le monde a-t-il perdue depuis 1970 ?",
+        "answer": "Au moins 400 millions d'hectares, selon le rapport 2025 de la Convention sur les zones humides."
+      },
+      {
+        "question": "Quelle part des zones humides françaises a disparu entre les années 1960 et 1990 ?",
+        "answer": "Environ la moitié, selon l'Office français de la biodiversité."
+      }
+    ]
+  },
+  {
+    "slug": "qr-code-comment-un-carre-de-points-reste-lisible-meme-de-travers-ou-abime",
+    "title": "QR code : comment un carré de points reste lisible même de travers ou abîmé",
+    "summary": "Né au Japon en 1994, le QR code contient bien plus d'informations qu'un code-barres. Trois repères dans ses coins permettent de le lire sous tous les angles, et un code correcteur reconstitue les données si une partie est salie. Mais l'œil ne peut pas savoir où il mène : c'est ce qu'exploite l'arnaque appelée « quishing ».",
+    "topic": "technologie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Trois carrés placés dans les coins indiquent à l'appareil la position et l'orientation du code, quel que soit l'angle de lecture.",
+      "Un code correcteur d'erreurs permet de retrouver les données même si 7 %, 15 %, 25 % ou 30 % de la surface est abîmée, selon le niveau choisi.",
+      "Un QR code ne montre pas l'adresse qu'il contient : des escrocs collent de faux codes sur les vrais pour voler des données ou de l'argent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un code-barres trop court",
+        "text": "Un code-barres classique n'enregistre qu'une vingtaine de caractères, rappelle l'Office japonais des brevets. En 1994, l'entreprise japonaise DENSO met au point le QR code, dont l'activité a ensuite été confiée à DENSO WAVE. Il se lit dans deux dimensions, en largeur et en hauteur, et peut contenir environ 200 fois plus d'informations qu'un code à une dimension. L'ingénieur Masahiro Hara, qui a raconté ce travail dans une revue scientifique, donne la limite haute : 7 089 chiffres ou 4 296 caractères alphanumériques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois carrés pour se repérer",
+        "text": "Les grands carrés placés dans trois des coins servent de repères. Leur alternance de noir et de blanc suit toujours les mêmes proportions, 1:1:3:1:1, quel que soit le sens de lecture. L'appareil les reconnaît vite, en déduit où se trouve le code et comment il est tourné, puis lit les petits modules noirs et blancs. C'est pourquoi un QR code peut être scanné de travers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des données de secours contre les taches",
+        "text": "Le QR code embarque des données supplémentaires, calculées avec une méthode mathématique appelée code de Reed-Solomon, adaptée aux dégâts groupés comme une salissure. Quatre niveaux existent : ils permettent de retrouver le contenu quand environ 7 %, 15 %, 25 % ou 30 % de la surface est illisible. Cette sécurité a un prix : plus le niveau est élevé, plus le code est grand. DENSO WAVE conseille les niveaux hauts pour les usines, où les codes se salissent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un brevet laissé libre",
+        "text": "DENSO a permis d'utiliser son brevet sans autorisation ni redevance, tout en gardant « QR Code » comme marque déposée. Le format est devenu une norme internationale ISO en 2000."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le point faible : on ne voit pas où il mène",
+        "text": "Le code correcteur protège contre les taches, pas contre la fraude : un faux QR code est techniquement un code parfaitement valable. La Gendarmerie nationale appelle « quishing » l'hameçonnage par QR code. Le procédé le plus simple consiste à coller un faux code sur un vrai, par exemple sur une borne de recharge. En janvier 2024, elle faisait état de plus de 800 affaires en cours impliquant des QR codes. Elle conseille de vérifier qu'un autocollant n'a pas été ajouté, puis de contrôler que l'adresse affichée est bien celle du site attendu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office japonais des brevets (JPO) – L'invention du QR code",
+        "url": "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html"
+      },
+      {
+        "label": "Masahiro Hara, revue Synthesiology (AIST) – Développement du QR code",
+        "url": "https://www.aist.go.jp/pdf/aist_e/synthesiology_e/vol12_no1/vol12_01_p19_p28.pdf"
+      },
+      {
+        "label": "DENSO WAVE – La correction d'erreurs du QR code",
+        "url": "https://www.qrcode.com/en/about/error_correction.html"
+      },
+      {
+        "label": "Gendarmerie nationale, Gendinfo – Campagne de prévention contre le quishing",
+        "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2024/les-cyber-gendarmes-menent-une-campagne-de-prevention-contre-le-quishing"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi servent les trois grands carrés d'un QR code ?",
+        "answer": "À indiquer à l'appareil la position et l'orientation du code, pour le lire sous n'importe quel angle."
+      },
+      {
+        "question": "Pourquoi un QR code taché peut-il rester lisible ?",
+        "answer": "Il contient des données supplémentaires, calculées avec un code de Reed-Solomon, qui permettent de reconstituer la partie abîmée."
+      },
+      {
+        "question": "Où et quand le QR code a-t-il été inventé ?",
+        "answer": "Au Japon en 1994, par l'entreprise DENSO."
+      },
+      {
+        "question": "Qu'est-ce que le quishing ?",
+        "answer": "Un hameçonnage par QR code : un faux code mène la victime vers un site qui vole ses données ou son argent."
+      }
+    ]
+  },
+  {
+    "slug": "participation-et-interessement-deux-facons-de-partager-les-resultats-avec-les",
+    "title": "Participation et intéressement : deux façons de partager les résultats avec les salariés",
+    "summary": "En France, la participation redistribue une part des bénéfices et devient obligatoire à partir de 50 salariés. L'intéressement, facultatif, récompense des résultats ou des objectifs fixés par accord. Les deux primes peuvent être touchées tout de suite ou placées, avec un traitement fiscal différent. Règles vérifiées pour l'année 2026.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La participation est une part des bénéfices : elle est obligatoire dans les entreprises d'au moins 50 salariés, facultative dans les autres.",
+      "L'intéressement est une prime facultative liée à des performances ou à des objectifs, prévue par un accord d'une durée de 1 à 5 ans.",
+      "Une prime touchée tout de suite est soumise à l'impôt sur le revenu ; placée sous 15 jours, elle en est exonérée dans la limite d'un plafond."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La participation : une part du bénéfice",
+        "text": "La participation distribue aux salariés une prime calculée à partir des bénéfices de l'entreprise. Selon Service Public, le site officiel de l'administration, elle est obligatoire dans les entreprises qui emploient au moins 50 salariés. Les plus petites peuvent la mettre en place volontairement. Comme elle dépend du bénéfice, son montant change d'une année à l'autre."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'intéressement : une prime sur objectifs",
+        "text": "L'intéressement est facultatif et ouvert à toutes les entreprises, quels que soient leur taille ou leur statut. Sa formule repose sur des résultats ou des objectifs, et son montant n'est pas connu à l'avance. Il est en principe fixé par un accord collectif, conclu pour 1 à 5 ans. S'il existe, il concerne tous les salariés ; l'entreprise peut seulement exiger jusqu'à 3 mois d'ancienneté. Le total des primes ne peut pas dépasser 20 % des salaires bruts versés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Toucher la prime ou la placer",
+        "text": "Pour les deux dispositifs, le salarié peut demander le versement immédiat : la somme est alors soumise à l'impôt sur le revenu. S'il la place dans les 15 jours sur un plan d'épargne salariale, elle en est exonérée, dans une limite annuelle. En contrepartie, l'argent est bloqué : cinq ans sur un plan d'épargne entreprise (PEE), en principe jusqu'à la retraite sur un plan d'épargne retraite d'entreprise. Des cas de déblocage anticipé existent. En 2026, le plafond individuel est de 36 045 euros pour chacune des deux primes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et entre 11 et 49 salariés ?",
+        "text": "Depuis les exercices ouverts à partir du 1er janvier 2025, certaines entreprises de 11 à moins de 50 salariés, sous conditions de bénéfice, doivent choisir au moins un dispositif de partage de la valeur. Cette obligation vient d'une loi du 29 novembre 2023. L'intéressement est une option, comme la prime de partage de la valeur ou un versement de l'employeur sur un plan d'épargne salariale."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des sommes importantes, mais jamais garanties",
+        "text": "Un document du Sénat, qui cite la Dares, le service statistique du ministère du Travail, chiffre les montants de 2023 à 11,5 milliards d'euros pour la participation et 11,6 milliards pour l'intéressement. Ces primes ne remplacent pas une hausse de salaire : elles dépendent des résultats et peuvent baisser, voire disparaître une mauvaise année. Avant de choisir entre versement et placement, il faut donc comparer l'avantage fiscal et le besoin de disposer de son argent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Service Public – Participation",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2141?lang=fr"
+      },
+      {
+        "label": "Service Public – Intéressement",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13291"
+      },
+      {
+        "label": "Code du travail numérique (ministère du Travail) – Participation",
+        "url": "https://code.travail.gouv.fr/fiche-service-public/participation"
+      },
+      {
+        "label": "Sénat – L'essentiel : renforcer l'attractivité de l'épargne salariale, 2026",
+        "url": "https://www.senat.fr/lessentiel/ppl25-325.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À partir de quel effectif la participation est-elle obligatoire en France ?",
+        "answer": "À partir de 50 salariés. En dessous, elle est facultative."
+      },
+      {
+        "question": "Quelle est la différence entre participation et intéressement ?",
+        "answer": "La participation est une part des bénéfices. L'intéressement est une prime facultative liée à des résultats ou à des objectifs."
+      },
+      {
+        "question": "Combien de temps une prime placée sur un PEE est-elle bloquée ?",
+        "answer": "Cinq ans, sauf cas de déblocage anticipé."
+      },
+      {
+        "question": "Que se passe-t-il côté impôt si le salarié touche sa prime tout de suite ?",
+        "answer": "Elle est soumise à l'impôt sur le revenu. Placée dans les 15 jours, elle en est exonérée dans la limite d'un plafond."
+      }
+    ]
+  },
+  {
+    "slug": "groupes-sanguins-pourquoi-on-ne-peut-pas-donner-n-importe-quel-sang-a-n-importe",
+    "title": "Groupes sanguins : pourquoi on ne peut pas donner n'importe quel sang à n'importe qui",
+    "summary": "A, B, AB ou O, positif ou négatif : ces huit groupes dépendent de marqueurs présents sur les globules rouges. Si le sang reçu porte un marqueur inconnu du corps, les anticorps peuvent l'attaquer. En France, A+ et O+ sont les plus fréquents. Le groupe O négatif, rare, sert en urgence quand le groupe du patient est inconnu.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le groupe ABO dépend de marqueurs, A et B, présents ou non à la surface des globules rouges ; le rhésus dépend d'un autre marqueur, l'antigène D.",
+      "En France, 38 % des habitants sont A+ et 36 % O+, contre 6 % de O- et 1 % de AB-, selon le site Planet-Vie de l'École normale supérieure.",
+      "Pour les globules rouges, le groupe O- est dit donneur universel et AB+ receveur universel ; pour le plasma, c'est le groupe AB qui convient à tous."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une découverte de 1901",
+        "text": "Les premières transfusions tournaient souvent mal, sans que l'on sache pourquoi. Karl Landsteiner observe que mélanger le sang de deux personnes peut faire s'agglutiner les globules rouges. En 1901, il montre que les humains ont des groupes sanguins différents. Entre groupes compatibles, la transfusion devient bien plus sûre. Il reçoit pour cela le prix Nobel de médecine en 1930."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des marqueurs à la surface des globules rouges",
+        "text": "Le système ABO repose sur deux marqueurs, les antigènes A et B. Une personne du groupe A porte le premier, une personne du groupe B le second, le groupe AB porte les deux et le groupe O aucun. Le plasma contient des anticorps dirigés contre les marqueurs que l'on n'a pas : une personne O possède des anti-A et des anti-B, une personne AB n'en a aucun. Une transfusion incompatible dans ce système provoque un accident grave, avec destruction massive des globules rouges. Le rhésus ajoute un autre marqueur, l'antigène D, présent (+) ou absent (-). La combinaison donne huit groupes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui peut donner à qui",
+        "text": "En général, on transfuse des globules rouges du même groupe que le patient. Ceux du groupe O- ne portent ni A, ni B, ni D : ils peuvent aller à tout le monde. Ils sont précieux dans une urgence vitale, quand le groupe du patient n'est pas connu. Mais une personne O- ne peut recevoir que des globules O-. À l'inverse, une personne AB+ peut recevoir des globules rouges de tous ces groupes. Pour le plasma, qui contient les anticorps, la logique s'inverse : ce sont les personnes AB qui sont donneuses universelles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le rhésus et la grossesse",
+        "text": "Le rhésus compte aussi quand une femme Rh- attend un enfant Rh+. La première grossesse pose rarement problème. Lors d'une deuxième, certaines femmes ont déjà des anticorps anti-D, qui traversent le placenta et peuvent détruire les globules rouges du fœtus. Une injection d'anticorps anti-D permet de prévenir ce risque, et des analyses de contrôle sont prévues pendant la grossesse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bien plus de huit groupes",
+        "text": "ABO et rhésus D ne disent pas tout. L'Établissement français du sang (EFS) comptait 390 groupes sanguins en 2024, dont 250 considérés comme rares, c'est-à-dire présents chez moins de 4 personnes sur 1 000 en France. Leur fréquence varie selon les origines : le rhésus négatif est très fréquent en Europe et presque absent en Asie. C'est pourquoi l'EFS cherche des donneurs de toutes origines, en particulier pour des malades de la drépanocytose, transfusés régulièrement. La répartition française donnée ici vient d'une synthèse de 2003 : c'est un ordre de grandeur, et elle varie d'une région à l'autre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Planet-Vie (École normale supérieure) – Groupes sanguins et conséquences médicales",
+        "url": "https://planet-vie.ens.fr/node/1263/download/pdf"
+      },
+      {
+        "label": "Établissement français du sang – Don de sang et diversité, 22 janvier 2024",
+        "url": "https://presse.efs.sante.fr/download-pdf/65ae474d4b2f0cb78603df91"
+      },
+      {
+        "label": "Hopital.fr (Fédération hospitalière de France) – Les groupes sanguins",
+        "url": "https://www.hopital.fr/Vos-dossiers-sante/Ethique-et-bioethique/Don-de-sang/Les-groupes-sanguins"
+      },
+      {
+        "label": "Prix Nobel – Karl Landsteiner, faits",
+        "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts"
+      },
+      {
+        "label": "EFS Nouvelle-Aquitaine – Communiqué sur le groupe O négatif, 22 avril 2021",
+        "url": "https://www.cambolesbains.fr/wp-content/uploads/2021/04/cp_groupe-o-rhesus-negatif_vfranaais.pdf"
+      },
+      {
+        "label": "Manuel MSD – Présentation de la transfusion sanguine",
+        "url": "https://www.msdmanuals.com/fr/accueil/troubles-du-sang/transfusion-sanguine/pr%C3%A9sentation-de-la-transfusion-sanguine"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "frequences-groupes",
+        "kind": "comparaison",
+        "headline": "En France, A+ et O+ dominent largement",
+        "source": {
+          "label": "Planet-Vie (ENS)",
+          "url": "https://planet-vie.ens.fr/node/1263/download/pdf"
+        },
+        "asOf": "2003-06-01",
+        "note": "Quatre groupes sur huit sont montrés ici.",
+        "imageQuery": "blood bags refrigerator",
+        "items": [
+          {
+            "value": 38,
+            "unit": "%",
+            "label": "Groupe A+",
+            "scope": "France",
+            "period": "synthèse publiée en 2003",
+            "denominator": "population française"
+          },
+          {
+            "value": 36,
+            "unit": "%",
+            "label": "Groupe O+",
+            "scope": "France",
+            "period": "synthèse publiée en 2003",
+            "denominator": "population française"
+          },
+          {
+            "value": 6,
+            "unit": "%",
+            "label": "Groupe O-",
+            "scope": "France",
+            "period": "synthèse publiée en 2003",
+            "denominator": "population française"
+          },
+          {
+            "value": 1,
+            "unit": "%",
+            "label": "Groupe AB-",
+            "scope": "France",
+            "period": "synthèse publiée en 2003",
+            "denominator": "population française"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "groupes-rares",
+        "kind": "stat",
+        "headline": "250 groupes sanguins sont considérés comme rares",
+        "source": {
+          "label": "Établissement français du sang",
+          "url": "https://presse.efs.sante.fr/download-pdf/65ae474d4b2f0cb78603df91"
+        },
+        "asOf": "2024-01-22",
+        "note": "Un groupe est rare s'il concerne moins de 4 personnes sur 1 000 en France.",
+        "imageQuery": "blood donation arm",
+        "measure": {
+          "value": 250,
+          "unit": "groupes sanguins",
+          "label": "Groupes considérés comme rares",
+          "scope": "France",
+          "period": "janvier 2024"
+        },
+        "context": "Sur 390 groupes sanguins existants, selon l'EFS."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "De quoi dépend le groupe sanguin A, B, AB ou O ?",
+        "answer": "De la présence ou de l'absence des antigènes A et B à la surface des globules rouges."
+      },
+      {
+        "question": "Pourquoi les globules rouges O- peuvent-ils être donnés à tout le monde ?",
+        "answer": "Parce qu'ils ne portent ni l'antigène A, ni le B, ni le D du rhésus."
+      },
+      {
+        "question": "Qui a découvert les groupes sanguins humains ?",
+        "answer": "Karl Landsteiner, en 1901. Il a reçu le prix Nobel de médecine en 1930."
+      },
+      {
+        "question": "Quels sont les deux groupes sanguins les plus fréquents en France ?",
+        "answer": "A+ (38 %) et O+ (36 %)."
+      },
+      {
+        "question": "Quand parle-t-on de groupe sanguin rare en France ?",
+        "answer": "Quand il est présent chez moins de 4 personnes sur 1 000."
+      }
+    ]
+  },
+  {
     "slug": "gaza-jean-noel-barrot-entre-brievement-a-kerem-shalom-avec-sept-camions-d-aide",
     "title": "Gaza : Jean-Noël Barrot entre brièvement à Kerem Shalom avec sept camions d'aide",
     "summary": "Le 21 décembre 2026, le ministre français des Affaires étrangères Jean-Noël Barrot a franchi pendant quelques minutes le point de passage de Kerem Shalom, une première pour un chef de la diplomatie étranger depuis le début de la guerre. Il accompagnait sept camions de tentes et annonce près de 90 tonnes d'aide française dans les prochains jours. Paris parle d'un blocus levé, Israël répond qu'il n'y en avait pas. L'ONU compte environ 1,4 million de personnes sous des tentes ou des abris de fortune. Faits tirés de l'AFP, du Times of Israel, d'Euronews et de l'OCHA.",

@@ -1,5 +1,700 @@
 [
   {
+    "slug": "assignats-1789-1796-la-monnaie-de-la-revolution-qui-a-fini-par-ne-plus-rien",
+    "title": "Assignats, 1789-1796 : la monnaie de la Révolution qui a fini par ne plus rien valoir",
+    "summary": "Pour rembourser la dette de l'État, la Révolution française émet en 1789 des billets garantis par les biens confisqués au clergé. Devenus une monnaie, imprimés par milliards pour financer la guerre, les assignats ne valent plus que 1/280e de leur valeur initiale en février 1796. Le Directoire fait alors détruire les planches en public.",
+    "topic": "finance",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les assignats naissent en décembre 1789 comme des titres portant intérêt, garantis par les biens de l'Église mis à la disposition de la nation.",
+      "Ils deviennent une monnaie à cours légal en avril 1790 ; le plafond passe de 400 millions de livres en 1789 à 1 200 millions en 1790, puis les émissions s'enchaînent.",
+      "En février 1796, un assignat ne vaut plus que 1/280e de sa valeur initiale selon Citéco, et les planches d'impression sont brisées place Vendôme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une dette et des terres",
+        "text": "Le 2 novembre 1789, l'Assemblée constituante met les biens du clergé à la disposition de la nation pour rembourser la dette. Mais vendre des terres prend du temps. En décembre, elle crée donc des titres assignés sur ces biens, d'où leur nom : les assignats. La première émission est de 400 millions de livres. Ces titres rapportent un intérêt et servent à acheter les biens mis en vente. En principe, ils doivent être détruits à mesure que les terres trouvent preneur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le titre devient monnaie",
+        "text": "En avril 1790, l'assignat prend cours légal, aux côtés des pièces d'or et d'argent. À l'automne, il cesse de rapporter un intérêt et le plafond des émissions est porté à 1 200 millions de livres. Le débat a été vif. Talleyrand prévient : « Si vous faites circuler du papier, ce sera du papier. » Le ministre des Finances, Necker, démissionne en septembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "La guerre et la planche à billets",
+        "text": "À partir d'avril 1792, il faut financer la guerre. En juin, selon l'Encyclopædia Universalis, l'assignat est déjà déprécié à 43 %. Le pouvoir tente la contrainte : en septembre 1793, refuser un assignat devient passible de mort. Une loi, le maximum général, plafonne aussi des prix. S'y ajoutent des millions de faux billets fabriqués à Londres. En avril 1794, 8 milliards de livres circulent ; au total, environ 1,2 milliard de billets seront émis jusqu'en 1795."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le bûcher de la place Vendôme",
+        "text": "En décembre 1795, le Directoire décide d'arrêter les émissions. Le 18 février 1796, selon Citéco, presque toutes les planches et matrices sont brisées en public place Vendôme, à Paris ; Universalis donne la date du 19. Le remplaçant, le mandat territorial, s'effondre à son tour et est démonétisé le 4 février 1797. La France revient à la monnaie métallique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Qui a gagné, qui a perdu",
+        "text": "L'effondrement n'a pas ruiné tout le monde. Ceux qui ont payé des biens nationaux en billets dépréciés ont acquis des terres bien au-dessous de leur valeur réelle : Universalis y voit l'enrichissement d'une classe aisée, bourgeoise et paysanne. On peut en déduire que les détenteurs de billets, à l'inverse, ont supporté la perte."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Quand les banques centrales défendent leur indépendance ou relèvent leurs taux, elles protègent la confiance dans la monnaie. Les assignats rappellent qu'une garantie réelle, ici des terres, ne suffit pas si l'émetteur peut imprimer sans limite pour payer ses dépenses. La comparaison a ses limites : la France de 1793 est en guerre et n'a pas de banque centrale."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Citéco, Cité de l'économie – An assignat press from the French Revolution",
+        "url": "https://www.citeco.fr/en/assignat-press-french-revolution"
+      },
+      {
+        "label": "Encyclopædia Universalis – Assignats",
+        "url": "https://www.universalis.fr/encyclopedie/assignats/"
+      },
+      {
+        "label": "World History Encyclopedia – Assignat",
+        "url": "https://www.worldhistory.org/trans/fr/1-20940/assignat/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qui garantissait les assignats à leur création en 1789 ?",
+        "answer": "Les biens du clergé, mis à la disposition de la nation et destinés à être vendus."
+      },
+      {
+        "question": "Quand l'assignat est-il devenu une monnaie à cours légal ?",
+        "answer": "En avril 1790, aux côtés des pièces d'or et d'argent."
+      },
+      {
+        "question": "Que valait un assignat en février 1796 par rapport à sa valeur initiale ?",
+        "answer": "1/280e de sa valeur initiale, selon Citéco."
+      },
+      {
+        "question": "Pourquoi les assignats se sont-ils effondrés malgré leur garantie en terres ?",
+        "answer": "Parce que l'État pouvait en imprimer sans limite, notamment pour financer la guerre."
+      }
+    ]
+  },
+  {
+    "slug": "luddites-1811-1813-pourquoi-des-ouvriers-anglais-ont-brise-les-machines",
+    "title": "Luddites, 1811-1813 : pourquoi des ouvriers anglais ont brisé les machines",
+    "summary": "À partir de 1811, des ouvriers du textile anglais détruisent des métiers à tricoter, puis des machines à tondre le drap, au nom d'un chef légendaire, Ned Ludd. Londres envoie la troupe et punit de mort le bris de machines. Derrière le mot « luddite », les archives montrent moins une peur de la technique qu'un conflit sur les salaires.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le mouvement part du Nottinghamshire en 1811, puis gagne le Yorkshire et le Lancashire en 1812, sous la signature d'un personnage légendaire, Ned Ludd.",
+      "En février 1812, le ministre de l'Intérieur évoque près de 1 000 métiers brisés à Nottingham ; la même année, le bris de machines devient un crime passible de mort.",
+      "À Nottingham, les ouvriers s'en prennent surtout aux patrons qui paient au-dessous du tarif, selon une lettre d'époque conservée aux Archives nationales britanniques."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une lettre signée Ned Ludd",
+        "text": "Les troubles commencent en 1811 dans le Nottinghamshire, pays du bas et du tricot. Des ouvriers y brisent des métiers à tricoter. Leurs menaces sont signées Ned Ludd, un chef légendaire. Une proclamation conservée aux Archives nationales britanniques, datée de décembre 1811, promet la mort à quiconque dénoncerait les briseurs de métiers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que voulaient les ouvriers",
+        "text": "Le contexte est rude : guerre contre Napoléon, commerce perturbé, blé cher. Dans une lettre du 6 février 1812, un certain Robert Baker écrit de Nottingham que le ressentiment vise d'abord les fabricants qui paient au-dessous du prix. Les métiers plus larges attisent aussi la colère. Dans le Yorkshire, en revanche, les ouvriers s'attaquent aux nouvelles machines qu'ils accusent de créer du chômage."
+      },
+      {
+        "kind": "fait",
+        "heading": "La troupe et la peine de mort",
+        "text": "Le 14 février 1812, le ministre de l'Intérieur, Richard Ryder, déclare aux Communes que près de 1 000 métiers ont été brisés à Nottingham et que 900 cavaliers et 1 000 fantassins y ont été envoyés en quelques semaines. Le délit était puni de 14 ans de déportation ; il demande la mort. Le 27 février, à la Chambre des lords, Lord Byron consacre son premier discours à combattre le texte : il attribue les émeutes à la misère. Le bris de machines devient pourtant un crime capital."
+      },
+      {
+        "kind": "fait",
+        "heading": "Rawfolds, puis York",
+        "text": "Le 11 avril 1812, une centaine d'hommes attaquent l'usine textile de William Cartwright à Rawfolds, dans le Yorkshire. En janvier 1813, une commission spéciale siège à York : 17 hommes sont pendus. L'essentiel de la vague était retombé dès décembre 1812, même si des sabotages isolés se produisent jusqu'en 1816."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un mot plus simple que l'histoire",
+        "text": "« Luddite » désigne aujourd'hui quelqu'un qui refuse la technologie. L'historien Eric Hobsbawm y voyait plutôt une « négociation collective par l'émeute » : casser la machine était un moyen de pression sur l'employeur. Les motifs variaient toutefois d'une région à l'autre, et certains ouvriers rejetaient bel et bien les nouvelles machines."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "L'intelligence artificielle et les robots relancent la même question : qui profite des gains d'une machine, et qui en paie le coût ? L'épisode de 1812 ne prédit rien sur l'emploi d'aujourd'hui, mais il montre que le conflit porte souvent autant sur le partage que sur l'outil."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The National Archives (Royaume-Uni) – The proclamation of Ned Ludd",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-proclamation-of-ned-ludd/"
+      },
+      {
+        "label": "The National Archives (Royaume-Uni) – Why did the Luddites protest?",
+        "url": "https://www.nationalarchives.gov.uk/education/resources/why-did-the-luddites-protest/"
+      },
+      {
+        "label": "Hansard, Chambre des communes – débat du 14 février 1812",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1812/feb/14/frame-breaking-and-nottingham-peace-bills"
+      },
+      {
+        "label": "Hansard, Chambre des lords – débat du 27 février 1812",
+        "url": "https://api.parliament.uk/historic-hansard/lords/1812/feb/27/frame-work-bill"
+      },
+      {
+        "label": "EBSCO Research Starters – Luddites Destroy Industrial Machines",
+        "url": "https://www.ebsco.com/research-starters/history/luddites-destroy-industrial-machines"
+      },
+      {
+        "label": "JSTOR Daily – Luddites on Trial",
+        "url": "https://daily.jstor.org/luddites-on-trial"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "metiers-brises",
+        "kind": "stat",
+        "headline": "Près de 1 000 métiers à tricoter brisés à Nottingham, selon le ministre de l'Intérieur",
+        "source": {
+          "label": "Hansard, Chambre des communes – débat du 14 février 1812",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1812/feb/14/frame-breaking-and-nottingham-peace-bills"
+        },
+        "asOf": "1812-02-14",
+        "note": "Ordre de grandeur donné aux Communes, pas un décompte précis.",
+        "imageQuery": "stocking frame knitting machine",
+        "measure": {
+          "value": 1000,
+          "unit": "métiers",
+          "label": "Métiers brisés (« près de »)",
+          "scope": "Nottingham",
+          "period": "jusqu'au 14 février 1812"
+        }
+      },
+      {
+        "id": "escalade-1811-1813",
+        "kind": "explication",
+        "headline": "De la menace anonyme à la potence, en un peu plus d'un an",
+        "source": {
+          "label": "The National Archives (Royaume-Uni) – The proclamation of Ned Ludd",
+          "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-proclamation-of-ned-ludd/"
+        },
+        "asOf": "1813-01-31",
+        "imageQuery": "York Castle prison",
+        "steps": [
+          {
+            "label": "1811",
+            "text": "Les troubles commencent dans le Nottinghamshire.",
+            "nature": "fait"
+          },
+          {
+            "label": "1812",
+            "text": "Ils gagnent surtout le Yorkshire et le Lancashire.",
+            "nature": "fait"
+          },
+          {
+            "label": "Janvier 1813",
+            "text": "Une commission spéciale siège à York : 17 hommes sont pendus.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui était Ned Ludd ?",
+        "answer": "Un chef légendaire, au nom duquel les ouvriers anglais signaient leurs menaces à partir de 1811."
+      },
+      {
+        "question": "Quelle peine le bris de machines entraînait-il au Royaume-Uni à partir de 1812 ?",
+        "answer": "La peine de mort, au lieu de 14 ans de déportation auparavant."
+      },
+      {
+        "question": "À qui les luddites de Nottingham en voulaient-ils d'abord ?",
+        "answer": "Aux fabricants qui payaient au-dessous du prix, selon une lettre envoyée de Nottingham en février 1812."
+      },
+      {
+        "question": "Comment l'historien Eric Hobsbawm interprétait-il le bris de machines ?",
+        "answer": "Comme une « négociation collective par l'émeute », c'est-à-dire un moyen de pression sur l'employeur."
+      }
+    ]
+  },
+  {
+    "slug": "cryolite-le-minerai-du-groenland-que-les-americains-ont-garde-avec-des-canons",
+    "title": "Cryolite : le minerai du Groenland que les Américains ont gardé avec des canons",
+    "summary": "La seule mine de cryolite exploitée au monde se trouvait à Ivittuut, au Groenland. Ce minerai servait à fabriquer l'aluminium. Quand l'Allemagne occupe le Danemark en 1940, les États-Unis protègent le site. La mine a fermé, remplacée par un produit de synthèse : un récit utile au moment où le Groenland redevient un enjeu.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À Ivittuut, dans le sud du Groenland, environ 3,7 millions de tonnes de minerai ont été extraites, contenant en moyenne 58 % de cryolite, selon le service géologique danois.",
+      "Après l'occupation du Danemark en 1940, les États-Unis ont protégé la mine, dont le minerai servait à produire l'aluminium des avions alliés.",
+      "La cryolite naturelle a été remplacée par un produit de synthèse, mais le site a laissé du plomb et du zinc dans le fjord d'Arsuk."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pierre qui ressemble à la glace",
+        "text": "Les Inuits connaissaient ce minéral bien avant les Européens et en faisaient notamment des poids de pêche. En 1799, un minéralogiste portugais le nomme cryolite, la « pierre de glace ». En 1853, le chimiste danois Julius Thomsen obtient un brevet pour en tirer de la soude, et l'exploitation démarre dans les années qui suivent à Ivittuut, dans le sud du Groenland."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'ingrédient discret de l'aluminium",
+        "text": "À partir de 1887, la cryolite trouve son grand usage : elle sert de fondant dans la fabrication de l'aluminium. Ivittuut devient indispensable, car, selon le service géologique du Danemark et du Groenland, c'est la seule mine de cryolite exploitée au monde. L'entreprise américaine Pennsalt achète le minerai pendant plus de cent ans pour fournir les producteurs d'aluminium."
+      },
+      {
+        "kind": "fait",
+        "heading": "1940 : des canons devant la mine",
+        "text": "En 1940, l'Allemagne occupe le Danemark, dont dépend le Groenland. Le premier canon est installé en septembre 1940, avant l'entrée en guerre des États-Unis. Un accord de défense suit en 1941 et des centaines de soldats américains gardent le site : environ 400 selon l'encyclopédie danoise Lex, 500 selon un historien cité par le magazine du Smithsonian. En 1942, 86 000 tonnes partent vers les États-Unis et le Canada."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mine s'épuise, la chimie prend le relais",
+        "text": "Le gisement s'épuise après la guerre. Selon Lex, l'extraction cesse en 1962 et les expéditions des stocks durent jusqu'en 1987, date de la fermeture définitive ; d'autres sources retiennent simplement 1987 comme fin de la mine. Depuis, l'industrie utilise de la cryolite de synthèse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la mine a laissé",
+        "text": "Des minerais de rebut, utilisés pour remblayer la côte, contiennent du plomb et du zinc que les marées entraînent dans le fjord d'Arsuk. En 1982, 32 km de côte étaient touchés, selon l'université d'Aarhus. L'étude de 2013 n'en comptait plus que 5 km."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "En 2026, le Groenland a signé une déclaration de coopération sur les minéraux critiques avec le Canada, en mars, et les États-Unis ont annoncé en septembre un accord de sécurité avec le Danemark sur l'île. L'histoire d'Ivittuut suggère deux leçons prudentes : un minerai obscur peut devenir stratégique en quelques mois, et cette valeur peut disparaître quand la chimie trouve un substitut."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GEUS, service géologique du Danemark et du Groenland – Early mining activities in Greenland",
+        "url": "https://data.geus.dk/pure-pdf/2002_Fact_Sheet_02_Early_mining_activities.pdf"
+      },
+      {
+        "label": "Lex.dk, encyclopédie nationale danoise – Kryolitminen i Ivittuut",
+        "url": "https://lex.dk/kryolitminen_i_Ivittuut"
+      },
+      {
+        "label": "Smithsonian Magazine – How an abandoned mining town in Greenland helped win World War II",
+        "url": "https://www.smithsonianmag.com/travel/how-abandoned-mining-town-greenland-helped-win-world-war-ii-180973835/"
+      },
+      {
+        "label": "Université d'Aarhus – Ivittuut cryolite mine",
+        "url": "https://ecos.au.dk/en/researchconsultancy/themes/mining-and-environment/ivittuut-cryolite-mine"
+      },
+      {
+        "label": "Gouvernement du Canada – Déclaration d'intention conjointe entre le Canada et le Groenland, mars 2026",
+        "url": "https://www.canada.ca/fr/ressources-naturelles-canada/nouvelles/2026/03/declaration-dintention-conjointe-entre-le-canada-et-le-groenland-sur-la-cooperation-en-matiere-de-mineraux-critiques-et-denergie.html"
+      },
+      {
+        "label": "Euronews – Les États-Unis et le Danemark concluent un accord sur la sécurité du Groenland",
+        "url": "https://fr.euronews.com/2026/09/19/les-etats-unis-et-le-danemark-concluent-un-accord-sur-la-securite-du-groenland"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "minerai-extrait",
+        "kind": "stat",
+        "headline": "Ivittuut a fourni 3,7 millions de tonnes de minerai en plus d'un siècle",
+        "source": {
+          "label": "GEUS, service géologique du Danemark et du Groenland – Early mining activities in Greenland",
+          "url": "https://data.geus.dk/pure-pdf/2002_Fact_Sheet_02_Early_mining_activities.pdf"
+        },
+        "asOf": "2002-01-01",
+        "imageQuery": "cryolite mineral specimen",
+        "measure": {
+          "value": 3.7,
+          "unit": "millions de tonnes",
+          "label": "Minerai extrait",
+          "scope": "Mine d’Ivittuut, Groenland",
+          "period": "1854-1987",
+          "decimals": 1
+        },
+        "context": "Le minerai contenait en moyenne 58 % de cryolite."
+      },
+      {
+        "id": "cote-polluee",
+        "kind": "comparaison",
+        "headline": "La côte touchée par le plomb et le zinc est passée de 32 à 5 km",
+        "source": {
+          "label": "Université d'Aarhus – Ivittuut cryolite mine",
+          "url": "https://ecos.au.dk/en/researchconsultancy/themes/mining-and-environment/ivittuut-cryolite-mine"
+        },
+        "asOf": "2013-12-31",
+        "imageQuery": "blue mussels rocky shore",
+        "items": [
+          {
+            "value": 32,
+            "unit": "km",
+            "label": "Études de 1982",
+            "scope": "Fjord d'Arsuk",
+            "period": "1982"
+          },
+          {
+            "value": 5,
+            "unit": "km",
+            "label": "Étude de 2013",
+            "scope": "Fjord d'Arsuk",
+            "period": "2013"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi servait surtout la cryolite à partir de 1887 ?",
+        "answer": "De fondant dans la fabrication de l'aluminium."
+      },
+      {
+        "question": "Où se trouvait la seule mine de cryolite exploitée au monde ?",
+        "answer": "À Ivittuut, dans le sud du Groenland."
+      },
+      {
+        "question": "Pourquoi les États-Unis ont-ils protégé Ivittuut dès 1940 ?",
+        "answer": "Parce que l'Allemagne occupait le Danemark et que le minerai servait à produire l'aluminium des avions alliés."
+      },
+      {
+        "question": "Qu'est-ce qui a remplacé la cryolite naturelle ?",
+        "answer": "De la cryolite de synthèse."
+      }
+    ]
+  },
+  {
+    "slug": "larderello-1904-cinq-ampoules-allumees-par-la-vapeur-de-la-terre",
+    "title": "Larderello, 1904 : cinq ampoules allumées par la vapeur de la Terre",
+    "summary": "En 1904, en Toscane, le prince Piero Ginori Conti allume cinq ampoules grâce à la vapeur qui sort du sol. Neuf ans plus tard, une centrale de 250 kilowatts démarre au même endroit : c'est la naissance de l'électricité géothermique. Le site produit toujours, mais la géothermie reste une énergie marginale dans le monde.",
+    "topic": "energie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1904, à Larderello, en Toscane, Piero Ginori Conti allume cinq ampoules avec un moteur actionné par la vapeur naturelle du sous-sol.",
+      "En 1913, une centrale de 250 kilowatts y démarre et lance la production commerciale d'électricité géothermique.",
+      "La Toscane compte aujourd'hui 34 centrales géothermiques, mais la géothermie couvre moins de 1 % de la demande mondiale d'énergie, selon l'AIE."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une vallée qui fume",
+        "text": "Près de Pise, le sol laisse échapper des jets de vapeur et des sources brûlantes. En 1777, on découvre que ces eaux sont riches en bore. À partir de 1818, l'entrepreneur d'origine française François de Larderel en extrait du borax. En 1827, il remplace en partie le combustible par la vapeur du sol elle-même. Le village prendra son nom : Larderello."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq ampoules",
+        "text": "Au début du XXe siècle, le prince Piero Ginori Conti dirige l'affaire. Il a l'idée d'utiliser cette vapeur pour produire du courant. En 1904, il couple un moteur à une dynamo et allume cinq ampoules. La puissance est infime, mais l'idée est démontrée : la chaleur de la Terre peut produire du courant."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'expérience à la centrale",
+        "text": "En 1913, une centrale de 250 kilowatts est installée. La vapeur pose des problèmes : le sulfure d'hydrogène qu'elle contient corrode le cuivre, remplacé par de l'aluminium dans les connexions électriques. La puissance atteint 130 mégawatts dans les années 1940. Les installations sont détruites à la fin de la Seconde Guerre mondiale, puis reconstruites."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un siècle plus tard",
+        "text": "L'énergéticien Enel exploite aujourd'hui 34 centrales en Toscane, dans les provinces de Pise, Grosseto et Sienne. Il annonce une production annuelle de 5,5 à 6 milliards de kilowattheures, soit environ un tiers des besoins en électricité de la région. Ce sont les chiffres de l'exploitant."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'idée ne s'est pas répandue partout",
+        "text": "Larderello avait une chance rare : de la vapeur utilisable, tout près de la surface. L'usage de la géothermie reste concentré dans quelques pays, dont les États-Unis, l'Islande, l'Indonésie, la Turquie, le Kenya et l'Italie. Selon l'Agence internationale de l'énergie, elle répond à moins de 1 % de la demande mondiale d'énergie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Les réseaux cherchent des sources peu carbonées qui produisent aussi la nuit et sans vent. La géothermie a cet atout : son taux d'utilisation dépassait 75 % en 2023, contre moins de 30 % pour l'éolien et moins de 15 % pour le solaire. L'AIE estime que de nouvelles techniques pourraient couvrir jusqu'à 15 % de la hausse de la demande d'électricité d'ici 2050. C'est un potentiel, pas une prévision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EBSCO Research Starters – First Geothermal Power Plant Begins Operation",
+        "url": "https://www.ebsco.com/research-starters/history/first-geothermal-power-plant-begins-operation"
+      },
+      {
+        "label": "Enel – Geothermal energy, a story of innovation and sustainability",
+        "url": "https://www.enel.it/en-us/blog/sostenibilita/geotermia"
+      },
+      {
+        "label": "ThinkGeoEnergy – Larderello celebrates 120 years of geothermal electricity generation",
+        "url": "https://www.thinkgeoenergy.com/larderello-italy-celebrates-120-years-of-geothermal-electricity-generation/"
+      },
+      {
+        "label": "INGV, institut italien de géophysique et de volcanologie – article sur l'histoire de la géothermie",
+        "url": "https://pulse.ingv.it/en/?p=2582"
+      },
+      {
+        "label": "AIE – The Future of Geothermal Energy, résumé exécutif",
+        "url": "https://www.iea.org/reports/the-future-of-geothermal-energy/executive-summary"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "centrale-1913",
+        "kind": "stat",
+        "headline": "La première centrale géothermique démarre avec 250 kilowatts",
+        "source": {
+          "label": "EBSCO Research Starters – First Geothermal Power Plant Begins Operation",
+          "url": "https://www.ebsco.com/research-starters/history/first-geothermal-power-plant-begins-operation"
+        },
+        "asOf": "1913-12-31",
+        "imageQuery": "vintage steam turbine generator",
+        "measure": {
+          "value": 250,
+          "unit": "kW",
+          "label": "Puissance installée",
+          "scope": "Larderello, Italie",
+          "period": "1913"
+        }
+      },
+      {
+        "id": "centrales-toscane",
+        "kind": "stat",
+        "headline": "La Toscane compte 34 centrales géothermiques",
+        "source": {
+          "label": "ThinkGeoEnergy – Larderello celebrates 120 years of geothermal electricity generation",
+          "url": "https://www.thinkgeoenergy.com/larderello-italy-celebrates-120-years-of-geothermal-electricity-generation/"
+        },
+        "asOf": "2024-07-05",
+        "imageQuery": "geothermal cooling towers Tuscany",
+        "measure": {
+          "value": 34,
+          "unit": "centrales",
+          "label": "Centrales exploitées par Enel",
+          "scope": "Toscane, Italie",
+          "period": "2024"
+        }
+      },
+      {
+        "id": "vapeur-en-courant",
+        "kind": "explication",
+        "headline": "De la vapeur du sol au courant : trois étapes en un siècle",
+        "source": {
+          "label": "EBSCO Research Starters – First Geothermal Power Plant Begins Operation",
+          "url": "https://www.ebsco.com/research-starters/history/first-geothermal-power-plant-begins-operation"
+        },
+        "asOf": "1913-12-31",
+        "imageQuery": "steam vent fumarole",
+        "steps": [
+          {
+            "label": "1818",
+            "text": "François de Larderel extrait du borax des sources chaudes.",
+            "nature": "fait"
+          },
+          {
+            "label": "1827",
+            "text": "La vapeur du sol sert aussi de source de chaleur.",
+            "nature": "fait"
+          },
+          {
+            "label": "1913",
+            "text": "Une centrale de 250 kilowatts lance la production commerciale.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé à Larderello en 1904 ?",
+        "answer": "Piero Ginori Conti a allumé cinq ampoules grâce à la vapeur naturelle du sous-sol."
+      },
+      {
+        "question": "Quelle était la puissance de la centrale géothermique de Larderello en 1913 ?",
+        "answer": "250 kilowatts."
+      },
+      {
+        "question": "Quel avantage la géothermie a-t-elle sur l'éolien et le solaire ?",
+        "answer": "Elle peut produire la nuit et sans vent : son taux d'utilisation dépassait 75 % en 2023."
+      },
+      {
+        "question": "Quelle part de la demande mondiale d'énergie la géothermie couvre-t-elle ?",
+        "answer": "Moins de 1 %, selon l'Agence internationale de l'énergie."
+      }
+    ]
+  },
+  {
+    "slug": "dust-bowl-14-avril-1935-le-dimanche-noir-qui-poussa-washington-a-proteger-ses",
+    "title": "Dust Bowl, 14 avril 1935 : le « dimanche noir » qui poussa Washington à protéger ses sols",
+    "summary": "Le 14 avril 1935, un mur de poussière traverse les Grandes Plaines américaines et plonge des villes dans le noir en plein jour. Sécheresse et labours avaient mis la terre à nu. Treize jours plus tard, le Congrès crée un service permanent de conservation des sols. Récit tiré du service météorologique américain, du ministère de l'Agriculture et du centre national sur la sécheresse de l'université du Nebraska.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 14 avril 1935, un front froid soulève une tempête de poussière géante sur les Grandes Plaines ; à Dodge City, au Kansas, le nuage arrive à 14 h 49.",
+      "La catastrophe a deux causes mêlées : une sécheresse longue et des pratiques agricoles qui avaient retiré la végétation protégeant le sol du vent.",
+      "Le 27 avril 1935, le Congrès adopte une loi qui fait de la lutte contre l'érosion une mission permanente de l'État fédéral."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un nuage noir en plein après-midi",
+        "text": "Le dimanche 14 avril 1935, un front froid descend sur les plaines centrales des États-Unis. À Dodge City, dans le Kansas, la poussière arrive à 14 h 49. Le service météorologique américain décrit un nuage haut de 500 à 600 pieds, soit environ 150 à 180 mètres, avançant à 50 ou 60 miles à l'heure (80 à 97 km/h environ), et une obscurité totale en milieu de journée. La tempête touche aussi les bandes de terre de l'ouest de l'Oklahoma et du nord du Texas, les « panhandles », où les conditions sont les pires. Le lendemain, une dépêche de l'agence Associated Press parle du « dust bowl », littéralement le « bol de poussière ». C'est probablement le premier emploi connu de l'expression, attribuée au reporter Robert Geiger."
+      },
+      {
+        "kind": "fait",
+        "heading": "La sécheresse, mais aussi la charrue",
+        "text": "Le centre national américain sur la sécheresse décrit plusieurs épisodes successifs dans les années 1930 : 1930-1931, 1934, 1936 et 1939-1940. Mais le manque de pluie n'explique pas tout. Dans les années 1920, des prix agricoles bas et des machines coûteuses poussent les fermiers à cultiver des terres médiocres. Beaucoup abandonnent aussi les pratiques de conservation pour réduire leurs dépenses. Privée des herbes qui la retenaient, la terre sèche s'envole dès que le vent se lève."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un savant du sol devant le Congrès",
+        "text": "Hugh Hammond Bennett, spécialiste des sols au ministère de l'Agriculture, alerte depuis des années. En 1928, une publication restée célèbre qualifie déjà l'érosion de « menace nationale ». En mars 1935, des nuages de poussière coïncident avec les auditions du Congrès, et il s'en sert pour réclamer une agence permanente. La loi est adoptée le 27 avril 1935, treize jours après le dimanche noir. Elle crée le Soil Conservation Service, au sein du ministère de l'Agriculture. En 1937 naît en Caroline du Nord le premier district local de conservation des sols."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan humain difficile à résumer",
+        "text": "Le service météorologique relève au Kansas 17 morts par pneumonie liée à la poussière et trois par suffocation. Il estime que jusqu'à 2,5 millions de personnes avaient quitté les Grandes Plaines en 1940. Ces départs ont plusieurs causes : la poussière, la sécheresse et la crise économique se sont additionnées, et les séparer reste délicat."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 17 décembre 2026, la Commission européenne a publié un premier guide pour aider les États à surveiller la santé de leurs sols. Elle cite l'érosion parmi les causes de dégradation et vise des sols en bonne santé d'ici 2050. L'Europe d'aujourd'hui n'est pas l'Oklahoma de 1935. Le point commun est ailleurs : un sol s'use lentement, sans bruit, et l'action publique attend souvent que les dégâts se voient. Le centre américain sur la sécheresse rappelle d'ailleurs que beaucoup ont oublié les bonnes pratiques une fois la pluie revenue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Weather Service (Dodge City) – Black Sunday, 14 avril 1935",
+        "url": "https://www.weather.gov/ddc/BlackSunday1935"
+      },
+      {
+        "label": "National Weather Service (Norman) – The Black Sunday Dust Storm of April 14, 1935",
+        "url": "https://www.weather.gov/oun/events-19350414"
+      },
+      {
+        "label": "Ministère américain de l'Agriculture, NRCS – A Brief History of NRCS",
+        "url": "https://www.nrcs.usda.gov/about/history/brief-history-nrcs"
+      },
+      {
+        "label": "National Drought Mitigation Center, université du Nebraska – The Dust Bowl",
+        "url": "https://drought.unl.edu/dustbowl/"
+      },
+      {
+        "label": "Commission européenne – Commission adopts guidance to help monitor soil health (17 décembre 2026)",
+        "url": "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé dans les Grandes Plaines américaines le 14 avril 1935 ?",
+        "answer": "Le « dimanche noir » : une gigantesque tempête de poussière a plongé des villes dans l'obscurité en pleine journée."
+      },
+      {
+        "question": "Quelles sont les deux grandes causes du Dust Bowl ?",
+        "answer": "Une longue sécheresse et des pratiques agricoles qui avaient retiré les herbes protégeant le sol du vent."
+      },
+      {
+        "question": "Quelle agence le Congrès américain crée-t-il le 27 avril 1935 ?",
+        "answer": "Le Soil Conservation Service, chargé de la conservation des sols au ministère de l'Agriculture."
+      },
+      {
+        "question": "Qui était Hugh Hammond Bennett ?",
+        "answer": "Un spécialiste des sols du ministère américain de l'Agriculture, qui a réclamé une agence permanente contre l'érosion."
+      }
+    ]
+  },
+  {
+    "slug": "mars-climate-orbiter-1999-la-sonde-perdue-pour-une-confusion-entre-livres-et",
+    "title": "Mars Climate Orbiter, 1999 : la sonde perdue pour une confusion entre livres et newtons",
+    "summary": "Le 23 septembre 1999, la NASA perd le contact avec Mars Climate Orbiter au moment où la sonde arrive près de Mars. Un logiciel au sol donnait la poussée des moteurs en unités anglo-saxonnes, un autre l'attendait en unités métriques. L'enquête a aussi pointé des alertes négligées et des contrôles défaillants. Récit tiré du rapport d'enquête de la NASA, du magazine IEEE Spectrum et de la revue Physics Today.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 23 septembre 1999, après neuf mois de voyage, Mars Climate Orbiter disparaît en arrivant à Mars et brûle probablement dans son atmosphère.",
+      "Une livre-force vaut 4,45 newtons : l'effet des petites poussées était sous-estimé de ce facteur dans le calcul de la trajectoire.",
+      "La commission d'enquête a retenu huit causes contributives : l'erreur d'unité a tué la sonde parce que personne ne l'a repérée ni corrigée à temps."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rendez-vous manqué",
+        "text": "Mars Climate Orbiter décolle le 11 décembre 1998 de Floride. Elle doit étudier le climat de Mars, l'eau, l'ozone et les tempêtes de poussière, et servir de relais radio à un autre engin, Mars Polar Lander. Le 23 septembre 1999, elle allume son moteur pour se mettre en orbite. Le signal est aperçu pour la dernière fois vers 9 h 05, temps universel. La sonde ne donnera plus jamais signe de vie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux unités pour une même poussée",
+        "text": "Pendant le trajet, la sonde devait souvent allumer de petits propulseurs pour contrôler son orientation. Chaque allumage la déviait très légèrement. Un logiciel au sol, nommé « Small Forces » (petites forces), calculait cet effet. Il fournissait ses résultats en unités anglo-saxonnes, alors que le logiciel de navigation attendait des unités métriques. Or une livre-force vaut 4,45 newtons. L'effet des allumages était donc sous-estimé de ce facteur. L'équipe de la sonde était dans le Colorado, celle de navigation en Californie, et l'erreur est passée de l'une à l'autre sans être vue."
+      },
+      {
+        "kind": "fait",
+        "heading": "226 kilomètres prévus, 57 en réalité",
+        "text": "Après la dernière correction de trajectoire, la sonde devait passer à 226 kilomètres de la surface de Mars. Le calcul refait après la perte donne 57 kilomètres. À cette altitude, elle a rencontré une atmosphère bien trop dense pour elle. Elle a très probablement été détruite."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'erreur derrière l'erreur",
+        "text": "La commission d'enquête de la NASA nomme l'unité non convertie comme cause première, puis ajoute huit causes contributives. Parmi elles : une équipe de navigation en sous-effectif et connaissant mal la sonde, une communication insuffisante entre les groupes, une dernière correction de trajectoire possible qui n'a pas été faite, et un logiciel au sol mal vérifié. Selon le magazine IEEE Spectrum, les navigateurs avaient des doutes depuis des semaines, mais on leur demandait de prouver que quelque chose n'allait pas. L'auteur estime qu'il aurait fallu exiger l'inverse : prouver que la trajectoire était bonne. Edward Weiler, alors responsable des sciences spatiales à la NASA, l'a résumé ainsi : les gens font parfois des erreurs, le problème était de ne pas les avoir détectées."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 7 décembre 2026, la NASA a mis fin à la mission de Mars Odyssey, une autre sonde martienne, lancée en 2001 et arrivée en bout de course, presque à court de carburant. Une longue réussite d'un côté, une perte en quelques minutes de l'autre : l'exploration de Mars tient souvent à des détails. La leçon de 1999 dépasse l'espace. Un nombre sans son unité ne veut rien dire, et un système sûr n'est pas celui où personne ne se trompe, mais celui où l'erreur est rattrapée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA – Mars Climate Orbiter Mishap Investigation Board, rapport de phase I (novembre 1999)",
+        "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+      },
+      {
+        "label": "NASA/JPL – Mars Climate Orbiter Team Finds Likely Cause of Loss (30 septembre 1999)",
+        "url": "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/"
+      },
+      {
+        "label": "IEEE Spectrum – Why the Mars Probe went off course",
+        "url": "https://spectrum.ieee.org/why-the-mars-probe-went-off-course"
+      },
+      {
+        "label": "Physics Today (American Institute of Physics) – Mars Climate Orbiter lost",
+        "url": "https://physicstoday.aip.org/news/mars-climate-orbiter-lost"
+      },
+      {
+        "label": "NASA Science – Mars Climate Orbiter",
+        "url": "https://science.nasa.gov/mission/mars-climate-orbiter"
+      },
+      {
+        "label": "NASA Science – NASA's 2001 Mars Odyssey Ceases Operations (8 décembre 2026)",
+        "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quelle confusion a causé la perte de Mars Climate Orbiter en 1999 ?",
+        "answer": "Un logiciel au sol donnait la poussée en unités anglo-saxonnes alors que la navigation attendait des unités métriques."
+      },
+      {
+        "question": "Combien de newtons vaut une livre-force ?",
+        "answer": "4,45 newtons."
+      },
+      {
+        "question": "À quelle altitude Mars Climate Orbiter est-elle passée au lieu des 226 km prévus ?",
+        "answer": "À environ 57 km de la surface de Mars, selon le calcul refait après la perte."
+      },
+      {
+        "question": "Pourquoi l'erreur d'unité n'explique-t-elle pas tout dans la perte de la sonde ?",
+        "answer": "Parce que l'enquête a retenu huit autres causes, dont une équipe en sous-effectif, une mauvaise communication et un logiciel mal vérifié."
+      }
+    ]
+  },
+  {
     "slug": "onu-faute-d-accord-le-conseil-de-securite-propose-catherine-pollard-pour-deux",
     "title": "ONU : faute d'accord, le Conseil de sécurité propose Catherine Pollard pour deux mois",
     "summary": "Le 21 décembre 2026, le Conseil de sécurité a recommandé de confier la direction de l'ONU à la Guyanienne Catherine Pollard, du 1er janvier au 28 février 2027. Le mandat d'António Guterres s'achève le 31 décembre et onze votes informels n'ont pas permis de lui trouver un successeur. L'Assemblée générale doit encore approuver ce choix. L'intéressée ne pourra pas être candidate au poste permanent. Faits tirés d'ONU Info, d'Al Jazeera et de The National.",

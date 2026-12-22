@@ -1,5 +1,1090 @@
 [
   {
+    "slug": "onu-faute-d-accord-le-conseil-de-securite-propose-catherine-pollard-pour-deux",
+    "title": "ONU : faute d'accord, le Conseil de sécurité propose Catherine Pollard pour deux mois",
+    "summary": "Le 21 décembre 2026, le Conseil de sécurité a recommandé de confier la direction de l'ONU à la Guyanienne Catherine Pollard, du 1er janvier au 28 février 2027. Le mandat d'António Guterres s'achève le 31 décembre et onze votes informels n'ont pas permis de lui trouver un successeur. L'Assemblée générale doit encore approuver ce choix. L'intéressée ne pourra pas être candidate au poste permanent. Faits tirés d'ONU Info, d'Al Jazeera et de The National.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil de sécurité recommande Catherine Pollard comme secrétaire générale par intérim, du 1er janvier au 28 février 2027.",
+      "Onze votes informels ont échoué à désigner un successeur à António Guterres, dont le mandat s'achève le 31 décembre.",
+      "L'Assemblée générale et ses 193 États membres doivent encore se prononcer ; l'étendue des pouvoirs de l'intérimaire n'est pas précisée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une résolution adoptée sans vote",
+        "text": "Réuni en privé le lundi 21 décembre 2026, le Conseil de sécurité a adopté la résolution 2846. Elle recommande à l'Assemblée générale de nommer Catherine Pollard secrétaire générale par intérim pour deux mois, du 1er janvier au 28 février 2027. Le texte est passé par acclamation, c'est-à-dire sans vote, a annoncé l'ambassadeur du Liberia, Lewis Brown, qui préside le Conseil en décembre. António Guterres quitte ses fonctions le 31 décembre, après dix ans en poste."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est Catherine Pollard",
+        "text": "Âgée de 66 ans, la Guyanienne travaille à l'ONU depuis 1989. Elle y est aujourd'hui secrétaire générale adjointe chargée de la gestion et supervise le budget de l'organisation. Si l'Assemblée générale la nomme, elle sera la première femme à diriger l'ONU. La résolution l'écarte en revanche de la course au poste permanent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le Conseil est bloqué",
+        "text": "Le secrétaire général est nommé par l'Assemblée générale, mais sur recommandation du Conseil, où chacun des cinq membres permanents peut bloquer un nom. Onze votes informels ont eu lieu en cinq mois, sans résultat. Les divisions entre membres permanents ont notamment empêché la Costaricienne Rebeca Grynspan et l'Émirienne Lana Nusseibeh de réunir les soutiens nécessaires. Selon des sources citées par Al Jazeera, Londres s'oppose à cette dernière en raison du rôle prêté à Abou Dhabi dans la guerre au Soudan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une direction provisoire aux pouvoirs flous",
+        "text": "Il faut remonter à 1961 pour trouver un intérim comparable : le Birman U Thant avait alors été nommé après la mort de Dag Hammarskjöld. Cette fois, ni la Charte ni la résolution ne détaillent ce que l'intérimaire pourra faire. L'ambassadeur du Pakistan dit qu'il est entendu qu'elle gérera les affaires courantes, mais on ignore si elle pourra nommer de hauts responsables ou lancer des initiatives diplomatiques. L'organisation traverse aussi une crise budgétaire : les États-Unis lui doivent plus de 3 milliards de dollars de contributions, selon Al Jazeera."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut changer en janvier",
+        "text": "L'intérim donne deux mois de plus au Conseil pour s'entendre. Sa composition change le 1er janvier : cinq membres non permanents partent et cinq autres arrivent, dont l'Autriche et le Portugal. Cela peut modifier le décompte des voix, mais pas le droit de blocage des cinq permanents. Rien ne garantit donc qu'un nom sorte avant le 28 février. À court terme, l'étape à suivre est le vote de l'Assemblée générale, que des diplomates attendaient vers le jeudi 24 décembre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Security Council recommends Catherine Pollard as Caretaker UN Secretary-General, 21 décembre 2026",
+        "url": "https://news.un.org/en/story/2026/12/1169042"
+      },
+      {
+        "label": "Al Jazeera — Who is Catherine Pollard, the interim UN chief, and what happens next?, 22 décembre 2026",
+        "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+      },
+      {
+        "label": "Al Jazeera, via Yahoo News — UN Security Council recommends Catherine Pollard as interim chief, 22 décembre 2026",
+        "url": "https://www.yahoo.com/news/world/articles/un-security-council-recommends-catherine-030314923.html"
+      },
+      {
+        "label": "The National — UN Security Council picks Catherine Pollard as interim chief, 21 décembre 2026",
+        "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "onze-votes-onu",
+        "kind": "stat",
+        "headline": "Onze votes informels, aucun successeur pour António Guterres",
+        "source": {
+          "label": "Al Jazeera — Who is Catherine Pollard, the interim UN chief, and what happens next?, 22 décembre 2026",
+          "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "Security Council chamber table",
+        "measure": {
+          "value": 11,
+          "unit": "votes informels",
+          "label": "Tours de vote sans résultat",
+          "scope": "Conseil de sécurité de l'ONU",
+          "period": "en cinq mois, jusqu'en décembre 2026",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "etapes-interim-onu",
+        "kind": "explication",
+        "headline": "De la recommandation à la prise de fonction, trois étapes",
+        "source": {
+          "label": "ONU Info — Security Council recommends Catherine Pollard as Caretaker UN Secretary-General, 21 décembre 2026",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "UN General Assembly hall",
+        "steps": [
+          {
+            "label": "Le Conseil recommande",
+            "text": "La résolution 2846 propose Catherine Pollard pour deux mois.",
+            "nature": "fait"
+          },
+          {
+            "label": "L'Assemblée décide",
+            "text": "Les 193 États membres ont le pouvoir de procéder à la nomination.",
+            "nature": "fait"
+          },
+          {
+            "label": "L'intérim commence",
+            "text": "Si elle est nommée, son mandat court du 1er janvier au 28 février 2027.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui nomme le secrétaire général de l'ONU ?",
+        "answer": "L'Assemblée générale, sur recommandation du Conseil de sécurité, où chacun des cinq membres permanents peut bloquer un candidat."
+      },
+      {
+        "question": "Quel est le précédent d'un secrétaire général de l'ONU par intérim ?",
+        "answer": "Le Birman U Thant, nommé en 1961 après la mort de Dag Hammarskjöld."
+      }
+    ]
+  },
+  {
+    "slug": "royaume-uni-croissance-d-ete-abaissee-a-0-6-le-revenu-reel-par-habitant-stagne",
+    "title": "Royaume-Uni : croissance d'été abaissée à 0,6 %, le revenu réel par habitant stagne",
+    "summary": "L'économie britannique a progressé de 0,6 % au troisième trimestre 2026, et non de 0,7 % comme estimé en novembre, selon l'Office national des statistiques (ONS), qui a publié ses comptes révisés le 22 décembre. Le Royaume-Uni fait mieux que la France ou l'Allemagne, porté par les services informatiques. Mais le revenu disponible réel par habitant n'a pas augmenté et l'activité a stagné en octobre. Faits tirés de l'ONS et de l'agence dpa via Yahoo Finance.",
+    "topic": "economie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le PIB britannique a augmenté de 0,6 % entre juillet et septembre 2026, contre 0,7 % en première estimation, et de 1,8 % sur un an.",
+      "Les services informatiques et le conseil associé bondissent de 4,4 %, alors que la construction recule de 1,3 %.",
+      "Le revenu disponible réel par habitant stagne, après une hausse de 0,8 % au deuxième trimestre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une révision légère",
+        "text": "Le 22 décembre 2026, l'ONS a publié ses comptes détaillés du troisième trimestre. Le PIB, qui mesure la production du pays, a progressé de 0,6 % par rapport au trimestre précédent, après 0,5 % au deuxième. La première estimation, le 12 novembre, donnait 0,7 %. Sur un an, la hausse est de 1,8 %. La croissance de l'année 2025 reste fixée à 1,2 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les services tirent, le bâtiment recule",
+        "text": "Les services gagnent 0,8 %. Leur premier moteur est l'informatique et le conseil associé, en hausse de 4,4 %. L'ONS y voit en partie l'effet de l'intelligence artificielle et du stockage de données en ligne, sans pouvoir le chiffrer précisément. La construction, elle, chute de 1,3 %, bien plus que les 0,7 % annoncés en novembre. Les exportations ont aussi changé de signe : elles baissent de 0,4 % en volume, alors que l'ONS estimait d'abord leur hausse à 1,6 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les ménages ne s'enrichissent pas",
+        "text": "Le revenu disponible réel par habitant, c'est-à-dire ce qui reste après impôts une fois l'inflation retirée, est resté stable au troisième trimestre. Les salaires ont progressé, mais la hausse des prix et des impôts a absorbé le gain. Les ménages ont pourtant augmenté leurs dépenses de 0,6 %. Leur taux d'épargne est de 7,9 % de leur revenu."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire ce chiffre",
+        "text": "Un dixième de point de révision est banal : depuis 2000, l'écart moyen entre la première estimation et la version finale, trois ans plus tard, est de 0,27 point, à la hausse ou à la baisse. Le Royaume-Uni se classe deuxième du G7 sur le trimestre, derrière les États-Unis (1,1 %), quand l'Allemagne progresse de 0,1 % et que la France recule de 0,2 %. Cette bonne place ne dit rien du niveau de vie : la production peut croître sans que le revenu réel de chacun augmente, et c'est ce qui s'est passé cet été."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une fin d'année plus incertaine",
+        "text": "Le PIB d'octobre est resté stable par rapport à septembre. La Banque d'Angleterre a laissé son taux directeur à 4 % la semaine dernière, après une hausse en novembre, et beaucoup d'observateurs jugent une nouvelle hausse probable en février. Des crédits plus chers pourraient freiner l'activité. La banque centrale prévoit 1,3 % de croissance en 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office for National Statistics — GDP quarterly national accounts, UK: July to September 2026, 22 décembre 2026",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/latest"
+      },
+      {
+        "label": "Office for National Statistics — GDP first quarterly estimate, UK: July to September 2026, 12 novembre 2026",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/julytoseptember2026"
+      },
+      {
+        "label": "dpa, via Yahoo Finance — UK economy grows 0.6% in third quarter, down from estimate, 22 décembre 2026",
+        "url": "https://finance.yahoo.com/economy/articles/uk-economy-grows-0-6-083333311.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le revenu disponible réel des ménages ?",
+        "answer": "Ce qui reste aux ménages après impôts, une fois l'effet de l'inflation retiré."
+      }
+    ]
+  },
+  {
+    "slug": "credit-auto-la-banque-capital-one-rachete-cars-com-pour-993-millions-de-dollars",
+    "title": "Crédit auto : la banque Capital One rachète Cars.com pour 993 millions de dollars",
+    "summary": "La banque américaine Capital One a annoncé le 21 décembre 2026 le rachat du site de vente de voitures Cars.com, à 17 dollars par action, soit environ 993 millions de dollars en numéraire. Elle met la main sur une place de marché visitée par plus de 24 millions de personnes par mois, un moyen d'atteindre les acheteurs avant qu'ils choisissent leur crédit. L'opération doit aboutir au premier trimestre 2027, si les autorités de la concurrence l'acceptent. Faits tirés de Capital One, de Yahoo Finance, de Stock Analysis et de Quartz.",
+    "topic": "finance",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Capital One propose 17 dollars par action Cars.com, soit une prime de 32,5 % sur le cours de clôture du vendredi précédent.",
+      "Cars.com attire plus de 24 millions de visiteurs par mois et compte près de 20 000 concessionnaires clients.",
+      "Le rachat suppose l'apport de plus de la moitié des actions et l'accord des autorités américaines et canadiennes de la concurrence."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une offre à 17 dollars par action",
+        "text": "Capital One et Cars.com ont annoncé le 21 décembre 2026 un accord définitif. La banque paiera 17 dollars par action, entièrement en numéraire, ce qui valorise le capital de Cars.com à environ 993 millions de dollars. En comptant la dette et la trésorerie de fin septembre, la valeur de l'entreprise atteint environ 1,37 milliard. La prime est de 32,5 % sur le cours du vendredi précédent. Le titre Cars.com a bondi de 32 % dans la journée de lundi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la banque achète",
+        "text": "Cars.com publie des annonces de voitures et vend des logiciels et de la publicité aux concessionnaires. Le site revendique plus de 24 millions de visiteurs par mois et près de 20 000 concessionnaires clients. Au troisième trimestre, son chiffre d'affaires est resté presque stable, à 181,9 millions de dollars. Capital One est déjà un grand prêteur automobile : l'encours de ces crédits atteignait 92,9 milliards de dollars fin septembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi une banque veut un site d'annonces",
+        "text": "Aux États-Unis, le crédit auto se joue souvent chez le concessionnaire, qui met les prêteurs en concurrence. En possédant le site où l'acheteur compare les voitures, Capital One peut lui proposer un financement plus tôt. Elle dispose déjà d'un outil de ce type, Auto Navigator. L'intérêt pour le client dépendra d'un point que l'annonce ne tranche pas : la place laissée, sur le site, aux offres des prêteurs concurrents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une banque habituée aux rachats",
+        "text": "L'opération est modeste à l'échelle de Capital One, qui affichait 672,9 milliards de dollars d'actifs fin septembre. La banque a annoncé en 2024 le rachat de Discover, spécialiste des cartes de paiement, pour 35,3 milliards de dollars, et l'a finalisé en 2025. En avril 2026, elle a acheté Brex, une jeune entreprise de cartes professionnelles, pour 5 milliards."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut encore bloquer",
+        "text": "L'offre publique doit démarrer dans les quinze jours ouvrés et rester ouverte au moins jusqu'au 29 janvier. Il faut que plus de la moitié des actions soient apportées et que les autorités américaines et canadiennes de la concurrence donnent leur feu vert. Une offre supérieure reste possible ; si Cars.com l'acceptait, il devrait verser 30 millions de dollars à Capital One. La finalisation est attendue au premier trimestre 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Capital One — Capital One to Acquire Cars.com, communiqué du 21 décembre 2026",
+        "url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/"
+      },
+      {
+        "label": "Stock Analysis — Capital One to pay $993M in cash for Cars.com, 21 décembre 2026",
+        "url": "https://stockanalysis.com/news/capital-one-cars-com-acquisition"
+      },
+      {
+        "label": "Yahoo Finance — Capital One makes a $993 million bet it can change how Americans buy cars, 21 décembre 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
+      },
+      {
+        "label": "Quartz — A timeline of Capital One's deals, from Hibernia to Discover to Cars.com, 21 décembre 2026",
+        "url": "https://qz.com/a-timeline-of-capital-ones-deals-from-hibernia-to-discover-to-cars-com"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "prime-cars-com",
+        "kind": "stat",
+        "headline": "Capital One paie Cars.com un tiers de plus que son cours de Bourse",
+        "source": {
+          "label": "Stock Analysis — Capital One to pay $993M in cash for Cars.com, 21 décembre 2026",
+          "url": "https://stockanalysis.com/news/capital-one-cars-com-acquisition"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "used car dealership lot",
+        "measure": {
+          "value": 32.5,
+          "unit": "%",
+          "label": "Prime offerte aux actionnaires",
+          "scope": "Cars.com, offre à 17 dollars par action",
+          "period": "21 décembre 2026",
+          "denominator": "cours de clôture du vendredi précédent",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "rachats-capital-one",
+        "kind": "comparaison",
+        "headline": "De Hibernia à Cars.com, vingt ans de rachats de tailles très inégales",
+        "source": {
+          "label": "Quartz — A timeline of Capital One's deals, from Hibernia to Discover to Cars.com, 21 décembre 2026",
+          "url": "https://qz.com/a-timeline-of-capital-ones-deals-from-hibernia-to-discover-to-cars-com"
+        },
+        "asOf": "2026-12-21",
+        "note": "Montants en dollars de l'époque ; Cars.com est exprimé en millions, les deux autres en milliards.",
+        "imageQuery": "credit cards wallet closeup",
+        "items": [
+          {
+            "value": 4.9,
+            "unit": "milliards de dollars",
+            "label": "Hibernia, banque régionale",
+            "scope": "Capital One",
+            "period": "novembre 2005",
+            "decimals": 1
+          },
+          {
+            "value": 35.3,
+            "unit": "milliards de dollars",
+            "label": "Discover, cartes de paiement",
+            "scope": "Capital One",
+            "period": "accord de février 2024",
+            "decimals": 1
+          },
+          {
+            "value": 993,
+            "unit": "millions de dollars",
+            "label": "Cars.com, annonces de voitures",
+            "scope": "Capital One",
+            "period": "accord de décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "etapes-offre-cars-com",
+        "kind": "explication",
+        "headline": "Trois étapes avant que Cars.com change de mains",
+        "source": {
+          "label": "Capital One — Capital One to Acquire Cars.com, communiqué du 21 décembre 2026",
+          "url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "signing contract desk pen",
+        "steps": [
+          {
+            "label": "L'offre publique",
+            "text": "Une filiale de Capital One propose 17 dollars pour chaque action.",
+            "nature": "fait"
+          },
+          {
+            "label": "Les conditions",
+            "text": "La majorité des actions doit être apportée et la concurrence donner son accord aux États-Unis et au Canada.",
+            "nature": "fait"
+          },
+          {
+            "label": "La fusion",
+            "text": "Les actions restantes seraient rachetées, pour une clôture prévue au premier trimestre 2027.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi Capital One rachète-t-elle le site Cars.com ?",
+        "answer": "Pour atteindre les acheteurs de voitures en ligne et leur proposer un crédit avant qu'ils ne le choisissent chez le concessionnaire."
+      }
+    ]
+  },
+  {
+    "slug": "refroidissement-trane-rachete-baltimore-aircoil-pour-6-75-milliards-de-dollars",
+    "title": "Refroidissement : Trane rachète Baltimore Aircoil pour 6,75 milliards de dollars",
+    "summary": "Le fabricant de climatisation Trane Technologies a annoncé le 21 décembre 2026 le rachat de Baltimore Aircoil Company (BAC), spécialiste américain des tours de refroidissement, pour 6,75 milliards de dollars. BAC emploie plus de 3 500 personnes et attend 61 % de ses ventes de l'exercice 2027 des centres de données. L'opération, soumise aux autorités de la concurrence, doit aboutir vers la fin du deuxième trimestre 2027. Faits tirés de documents de Trane déposés auprès du gendarme boursier américain, d'ACHR News et de Cooling Post.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Trane Technologies achète Baltimore Aircoil à Amsted Industries, un groupe détenu par ses salariés, pour 6,75 milliards de dollars.",
+      "Les ventes de BAC ont augmenté de 29 % sur l'exercice 2026, à environ 1,2 milliard de dollars ; 1,8 milliard est attendu pour 2027.",
+      "Les centres de données représenteraient 61 % des ventes de BAC en 2027, ce qui rend le pari dépendant de leur essor."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un achat à 6,75 milliards",
+        "text": "Trane Technologies a signé le 19 décembre 2026, puis annoncé le 21, un accord pour acheter la totalité de Baltimore Aircoil Company à Amsted Industries, groupe américain détenu par ses salariés. Le prix est de 6,75 milliards de dollars, payés en numéraire grâce à la trésorerie et à de la dette. Trane retient plutôt 6,23 milliards, une fois déduits les avantages fiscaux attendus. Cela représente 16,3 fois le résultat brut d'exploitation ajusté que BAC devrait dégager sur son exercice 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que fabrique BAC",
+        "text": "Fondée en 1938 et installée à Jessup, dans le Maryland, BAC produit des tours de refroidissement, des refroidisseurs secs et des condenseurs industriels. Ces appareils évacuent vers l'extérieur la chaleur captée dans un bâtiment, une usine ou une salle de serveurs. L'entreprise emploie plus de 3 500 personnes, exploite 11 usines sur plusieurs continents et en construit une en Malaisie pour 150 millions de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "La demande des centres de données",
+        "text": "Le chiffre d'affaires de BAC a atteint environ 1,2 milliard de dollars sur l'exercice 2026, en hausse de 29 %. Trane table sur 1,8 milliard pour l'exercice 2027, clos fin septembre. Les centres de données en fourniraient 61 %, le commerce et l'industrie 28 %, l'après-vente 11 %. Le carnet de commandes s'élève à environ 1,5 milliard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Contrôler toute la chaîne du froid",
+        "text": "Trane fabrique déjà des machines qui produisent le froid, traitent l'air et pilotent les bâtiments. BAC apporte l'étape suivante : rejeter la chaleur dehors. Un même fournisseur pourra ainsi vendre l'ensemble à un exploitant de serveurs. Trane a multiplié les achats en 2026, dont LiquidStack et Stellar Energy. Le revers est la concentration du risque : si les investissements dans les centres de données ralentissaient, un prix fondé sur une forte hausse des ventes paraîtrait élevé."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un calendrier suspendu aux autorités",
+        "text": "Les deux groupes visent une clôture vers la fin du deuxième trimestre 2027. Il leur faut l'accord des autorités américaines de la concurrence et d'autres régulateurs. Le contrat fixe une date limite au 18 septembre 2027, qui peut être repoussée au 18 mars 2028 dans certains cas. Aucune indemnité de rupture n'est prévue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trane Technologies, via la SEC — Communiqué sur l'acquisition de Baltimore Aircoil Company, 21 décembre 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      },
+      {
+        "label": "Trane Technologies, via la SEC — Formulaire 8-K, accord du 19 décembre 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm"
+      },
+      {
+        "label": "ACHR News — Trane Technologies to Acquire Baltimore Aircoil Company for $6.75 Billion, 21 décembre 2026",
+        "url": "https://www.achrnews.com/articles/167157-trane-technologies-to-acquire-baltimore-aircoil-company-for-675-billion"
+      },
+      {
+        "label": "Cooling Post — Trane Technologies to buy BAC for $6.75bn, 21 décembre 2026",
+        "url": "https://coolingpost.com/world-news/trane-technologies-to-buy-bac-for-6-75bn"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "À quoi sert une tour de refroidissement dans un centre de données ?",
+        "answer": "À évacuer vers l'extérieur la chaleur captée dans la salle de serveurs."
+      }
+    ]
+  },
+  {
+    "slug": "gallium-la-chine-livre-505-kg-aux-etats-unis-sa-premiere-cargaison-depuis-2023",
+    "title": "Gallium : la Chine livre 505 kg aux États-Unis, sa première cargaison depuis 2023",
+    "summary": "La Chine a exporté 505 kg de gallium vers les États-Unis en novembre 2026, selon ses douanes, dont les chiffres ont été publiés le 20 décembre. C'est la première livraison enregistrée depuis juin 2023. Le volume est infime face à une demande américaine d'environ 20 tonnes par an, et la suspension de l'interdiction chinoise expire le 27 janvier 2027. Faits tirés de Reuters, d'OilPrice, de S&P Global et de l'Institut d'études géologiques des États-Unis (USGS).",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les douanes chinoises ont enregistré 505 kg de gallium exportés vers les États-Unis en novembre, une première depuis juin 2023.",
+      "La demande américaine est d'environ 20 tonnes par an : cette cargaison ne couvre qu'un peu plus d'une semaine de consommation.",
+      "L'interdiction chinoise de vente aux États-Unis n'est que suspendue, jusqu'au 27 janvier 2027, et chaque livraison exige une licence."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une première livraison en plus de trois ans",
+        "text": "Les données des douanes chinoises publiées le dimanche 20 décembre 2026 font état de 505 kg de gallium expédiés aux États-Unis en novembre. Aucune livraison n'avait été enregistrée depuis juin 2023. Selon Reuters, Pékin a autorisé cette vente vers la date de la rencontre entre Donald Trump et Xi Jinping, en novembre à Shenzhen. Toutes destinations confondues, la Chine a exporté environ 7,5 tonnes de gallium ce mois-là, presque neuf fois plus qu'en octobre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métal discret mais indispensable",
+        "text": "Le gallium sert à fabriquer certaines puces, notamment pour les télécommunications et la défense, ainsi que des lasers et des diodes. Les États-Unis n'en extraient plus depuis 1987 et importent tout ce qu'ils consomment, soit environ 19 tonnes en 2025 selon l'USGS. La Chine assure 99 % de la production mondiale de gallium primaire, celui qui ne vient pas du recyclage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois ans de restrictions",
+        "text": "Depuis août 2023, Pékin exige une licence pour chaque exportation de gallium. En décembre 2024, il a interdit les ventes aux États-Unis, en réponse aux restrictions américaines sur les puces. Cette interdiction a été suspendue après la trêve commerciale d'octobre 2025. Le 24 novembre 2026, la suspension a été prolongée, mais de deux mois seulement, jusqu'au 27 janvier 2027. Les acheteurs militaires américains restent exclus."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un geste plus qu'une réouverture",
+        "text": "Les 505 kg pèsent peu face à une demande américaine estimée à 20 tonnes cette année par le cabinet Benchmark Mineral Intelligence. Le régime de licences permet à Pékin d'ouvrir ou de fermer le robinet cargaison par cargaison. Il crée aussi deux marchés : Benchmark prévoit pour 2026 un surplus de 275 tonnes en Chine et un déficit de 182 tonnes ailleurs, avant échanges. Le gallium existe donc en quantité, mais pas là où il manque."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut changer",
+        "text": "Si la suspension n'est pas prolongée après le 27 janvier, les ventes pourraient de nouveau s'arrêter. Les pays acheteurs préparent des solutions de rechange. L'américain Alcoa construit en Australie-Occidentale une unité prévue pour 100 tonnes par an, avec le soutien de l'Australie, du Japon et des États-Unis. Benchmark estime que la production primaire hors de Chine pourrait passer de 10 tonnes cette année à plus de 200 tonnes d'ici 2030 : c'est une prévision, qui dépend de la réussite de ces projets."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters, via Business Recorder — China records first shipment of gallium to the US since 2023, décembre 2026",
+        "url": "https://www.brecorder.com/news/40454493/china-records-first-shipment-of-gallium-to-the-us-since-2023"
+      },
+      {
+        "label": "Reuters, via Mining.com.au — China records first shipment of gallium to the US since 2023, décembre 2026",
+        "url": "https://mining.com.au/china-records-first-shipment-of-gallium-to-the-us-since-2023"
+      },
+      {
+        "label": "OilPrice — China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons, 21 décembre 2026",
+        "url": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html"
+      },
+      {
+        "label": "Mining See — China sends first gallium to US since 2023, but only half a tonne, décembre 2026",
+        "url": "https://www.miningsee.eu/china-sends-first-gallium-to-us-since-2023-but-only-half-a-tonne/"
+      },
+      {
+        "label": "USGS — Mineral Commodity Summaries 2026, Gallium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf"
+      },
+      {
+        "label": "S&P Global — China extends pause on US minerals ban to January 2027, 24 novembre 2026",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-20",
+    "flashcards": [
+      {
+        "question": "Quelle part du gallium primaire mondial la Chine produit-elle ?",
+        "answer": "99 %, selon l'Institut d'études géologiques des États-Unis (USGS)."
+      },
+      {
+        "question": "Que se passe-t-il le 27 janvier 2027 pour le gallium vendu aux États-Unis ?",
+        "answer": "La suspension de l'interdiction chinoise expire ; sans prolongation, les ventes pourraient de nouveau s'arrêter."
+      }
+    ]
+  },
+  {
+    "slug": "gaz-liquefie-totalenergies-veut-25-de-trois-nouvelles-unites-geantes-au-texas",
+    "title": "Gaz liquéfié : TotalEnergies veut 25 % de trois nouvelles unités géantes au Texas",
+    "summary": "TotalEnergies et l'américain NextDecade ont annoncé le 17 décembre 2026 un accord pour développer trois nouvelles unités de liquéfaction de gaz à Brownsville, au Texas, soit 18 millions de tonnes par an. Le groupe français prendrait 25 % des coentreprises et achèterait une partie du gaz pendant vingt ans. Aucune construction n'est encore décidée : la première décision est visée au second semestre 2027. Faits tirés de NextDecade, de TotalEnergies, d'Enerdata et du régulateur européen de l'énergie, l'ACER.",
+    "topic": "energie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "TotalEnergies prendrait 25 % des coentreprises chargées de trois unités de 6 millions de tonnes de gaz liquéfié par an chacune.",
+      "Le groupe s'engage sur vingt ans pour environ 1,5 million de tonnes par an issues de la première de ces unités, le train 6.",
+      "Permis, contrats de construction et financement restent à obtenir ; la décision sur le train 6 est visée au second semestre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois unités de plus sur un même site",
+        "text": "NextDecade construit déjà cinq unités de liquéfaction, appelées « trains », sur son site de Rio Grande LNG, à Brownsville. L'accord-cadre annoncé le 17 décembre 2026 porte sur un train 6 et sur deux autres unités, regroupées sous le nom de RG2. Chacune produirait 6 millions de tonnes de gaz naturel liquéfié (GNL) par an, soit 18 millions au total. TotalEnergies détiendrait 25 % des coentreprises créées pour les développer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un actionnaire qui est aussi client",
+        "text": "TotalEnergies achèterait environ 1,5 million de tonnes par an au train 6 pendant vingt ans. Pour 1,25 million, le prix suivra le Henry Hub, la référence du gaz américain, plus des frais fixes ; le reste suivra le prix mensuel du GNL sur le marché. Un second contrat, de 3 millions de tonnes par an, est prévu pour RG2, mais ses conditions restent à finaliser. Le groupe français doit aussi acheter environ 121 millions de dollars d'actions NextDecade, ce qui porterait sa part à environ 22,8 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le gaz américain domine déjà en Europe",
+        "text": "Les États-Unis sont devenus le premier fournisseur de GNL de l'Union européenne, avec plus de 60 % des importations, selon un rapport publié en 2026 par l'ACER, l'agence qui réunit les régulateurs européens de l'énergie. L'Union interdit en outre, à partir du 1er janvier 2027, le GNL russe acheté dans le cadre de contrats de long terme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Sécurité d'approvisionnement ou nouvelle dépendance",
+        "text": "TotalEnergies présente l'accord comme une contribution à la sécurité gazière de l'Europe et une alternative au charbon pour ses clients asiatiques. Mais une grande partie du gaz livré en Europe vient déjà d'un seul pays, et des contrats de vingt ans engagent bien au-delà de 2040. Le groupe pourra aussi diriger ses cargaisons vers l'Asie : le gaz lui est remis au port de départ, sans destination européenne garantie par l'annonce."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un projet encore sur le papier",
+        "text": "NextDecade vise une décision finale d'investissement sur le train 6 au second semestre 2027. Il lui faut d'abord des permis, un contrat de construction, assez de clients et un financement. L'achat d'actions doit, lui, être bouclé au premier trimestre 2027, sous réserve notamment du contrôle américain de la concurrence. D'ici là, les capacités annoncées restent des projets."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NextDecade, via la SEC — Communiqué du 17 décembre 2026 sur l'accord avec TotalEnergies",
+        "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
+      },
+      {
+        "label": "TotalEnergies, via Yahoo Finance — TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG",
+        "url": "https://finance.yahoo.com/energy/articles/united-states-totalenergies-nextdecade-sign-070000650.html"
+      },
+      {
+        "label": "Enerdata — TotalEnergies backs NextDecade's 18 Mt/year LNG expansion plans in Texas, 21 décembre 2026",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/totalenergies-backs-nextdecades-18-mtyear-lng-expansion-plans-texas-us.html"
+      },
+      {
+        "label": "ACER — Rapport 2026 sur les importations de gaz russe",
+        "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-Report-Russian-gas-imports-2026.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-17",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on un « train » dans une usine de gaz naturel liquéfié ?",
+        "answer": "Une unité de liquéfaction, qui transforme le gaz en liquide ; un même site peut en compter plusieurs."
+      }
+    ]
+  },
+  {
+    "slug": "allemagne-le-recycleur-eu-rec-frappe-par-une-cyberattaque-obtient-un-plan-de",
+    "title": "Allemagne : le recycleur Eu-Rec, frappé par une cyberattaque, obtient un plan de sauvetage",
+    "summary": "Les créanciers d'Eu-Rec, recycleur de plastiques et de vieux papiers installé à Hermeskeil, dans l'ouest de l'Allemagne, ont approuvé à l'unanimité un plan d'insolvabilité, a rapporté le 21 décembre 2026 le média spécialisé EUWID. Selon l'administrateur, l'activité se poursuit et tous les emplois sont conservés. L'entreprise avait déposé le bilan en avril 2025, après une cyberattaque, dans une conjoncture déjà difficile. Le tribunal doit encore confirmer le plan.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les créanciers d'Eu-Rec ont approuvé le plan à l'unanimité ; l'administrateur Ingo Grünewald annonce la poursuite de l'activité et le maintien de tous les emplois, selon EUWID.",
+      "L'entreprise, qui comptait une cinquantaine de salariés au dépôt de bilan d'avril 2025, avait cité la conjoncture, des commandes très variables et une grave attaque informatique.",
+      "En droit allemand, le vote des créanciers ne suffit pas : le tribunal de l'insolvabilité doit confirmer le plan, et aucune date n'a été communiquée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un vote unanime",
+        "text": "Les créanciers d'Eu-Rec GmbH ont approuvé à l'unanimité un plan d'insolvabilité, rapporte EUWID, média allemand spécialisé dans les déchets, dans un article du 21 décembre 2026. La société, installée à Hermeskeil, en Rhénanie-Palatinat, recycle des plastiques et des vieux papiers. D'après l'administrateur judiciaire, l'avocat Ingo Grünewald, l'activité va continuer et tous les emplois seront conservés. Son cabinet n'a pas précisé quand le tribunal confirmerait le plan."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une attaque informatique, mais pas seulement",
+        "text": "Eu-Rec avait demandé l'ouverture d'une procédure d'insolvabilité auprès du tribunal de Trèves en avril 2025. Elle employait alors une cinquantaine de personnes. La direction invoquait un climat économique tendu, des commandes très fluctuantes et une grave attaque informatique qui avait limité temporairement sa capacité d'agir. Selon le site it-daily.net, l'intrusion a été découverte le 7 avril 2025, les pirates ont réclamé une rançon et les commandes ne pouvaient plus être traitées. L'entreprise subissait déjà la hausse des prix de l'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "À quoi sert un plan d'insolvabilité",
+        "text": "En Allemagne, ce plan permet de s'écarter des règles ordinaires de la procédure, en particulier pour maintenir une entreprise en activité, explique la justice de Rhénanie-du-Nord-Westphalie. Les créanciers votent par groupes. En principe, il faut dans chacun une majorité des votants, représentant plus de la moitié des créances exprimées. La loi impose ensuite une confirmation par le tribunal, qui doit la refuser si des règles essentielles ont été enfreintes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'on ne sait pas encore",
+        "text": "La partie de l'article d'EUWID accessible sans abonnement ne donne ni le montant des dettes, ni la part que les créanciers acceptent d'abandonner, ni l'identité d'éventuels investisseurs. On ne peut donc pas juger de la solidité financière retrouvée. Le cas montre en revanche qu'une panne informatique peut arrêter une activité très matérielle : sans système de commandes, une usine de recyclage ne sait plus quoi recevoir ni quoi livrer. La cyberattaque a aggravé des difficultés existantes ; rien n'établit qu'elle suffise à expliquer la faillite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EUWID — Eu-Rec : les créanciers approuvent le plan d'insolvabilité (21 décembre 2026)",
+        "url": "https://www.euwid-recycling.de/news/wirtschaft/eu-rec-glaeubiger-stimmen-insolvenzplan-zu-211226"
+      },
+      {
+        "label": "lokalo.de — Eu-Rec GmbH dépose le bilan (23 avril 2025)",
+        "url": "https://lokalo.de/artikel/358362/eu-rec-gmbh-aus-hermeskeil-meldet-insolvenz-an-wie-es-nun-weiter-geht/"
+      },
+      {
+        "label": "it-daily.net — Une cyberattaque conduit Eu-Rec à l'insolvabilité (28 avril 2025)",
+        "url": "https://www.it-daily.net/shortnews/cybernagriff-eu-rec-insolvenz"
+      },
+      {
+        "label": "Justice de Rhénanie-du-Nord-Westphalie — Qu'est-ce qu'un plan d'insolvabilité ?",
+        "url": "https://www.justiz.nrw/JM/online_verfahren_projekte/inso_online/insolvenzen_infos/inso_intro05"
+      },
+      {
+        "label": "Lexetius — Loi allemande sur l'insolvabilité, § 248",
+        "url": "https://lexetius.com/InsO/248"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "En Allemagne, qui doit confirmer un plan d'insolvabilité après le vote des créanciers ?",
+        "answer": "Le tribunal de l'insolvabilité, qui doit refuser si des règles essentielles ont été enfreintes."
+      }
+    ]
+  },
+  {
+    "slug": "eaux-usees-l-angleterre-va-poursuivre-wessex-water-premier-cas-d-une-enquete",
+    "title": "Eaux usées : l'Angleterre va poursuivre Wessex Water, premier cas d'une enquête géante",
+    "summary": "L'Agence de l'environnement anglaise a annoncé le 22 décembre 2026 qu'elle allait poursuivre la compagnie Wessex Water pour des violations présumées de son permis environnemental. C'est la première décision issue de la plus grande enquête pénale de son histoire, qui porte sur dix compagnies et plus de 2 200 stations d'épuration. L'entreprise se dit déçue et affirme avoir coopéré. Aucune culpabilité n'est établie à ce stade.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Wessex Water est la première des dix compagnies visées pour laquelle l'Agence de l'environnement a pris sa décision ; les autres seront annoncées dans les prochains mois.",
+      "L'enquête couvre plus de 2 200 stations d'épuration et s'appuie sur environ 2 milliards de données, selon l'agence.",
+      "Wessex Water dit avoir coopéré, se déclare déçue et met en avant 2,8 milliards de livres d'investissements dans l'assainissement d'ici 2030."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La décision",
+        "text": "L'Agence de l'environnement (Environment Agency), qui contrôle les rejets en Angleterre, a annoncé le mardi 22 décembre 2026 des poursuites contre Wessex Water Services Limited. Elle lui reproche des rejets et des manquements présumés à son permis environnemental, le document qui fixe ce qu'une compagnie peut déverser dans les rivières et en mer. L'agence a demandé au tribunal d'engager la procédure et attend une convocation et une date d'audience, selon le média Hello Rayo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix compagnies sous enquête",
+        "text": "Cette annonce est la première à sortir de la plus vaste enquête pénale jamais menée par l'agence. Elle concerne dix compagnies des eaux et plus de 2 200 stations d'épuration. Les enquêteurs ont visité des sites et analysé environ 2 milliards de données. Des auditions officielles sont en cours et certaines sont terminées. Chaque dossier est traité séparément : que Wessex Water passe en premier ne présage rien pour les autres, précise l'agence."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réponse de l'entreprise",
+        "text": "Wessex Water affirme avoir « activement » coopéré pendant toute l'enquête et se dit déçue. La compagnie assure surveiller ses installations et réparer vite les problèmes repérés. Elle reconnaît que du travail reste à faire et prévoit 2,8 milliards de livres d'investissements dans ses équipements d'assainissement d'ici 2030, notamment pour réduire la pollution et les déversements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un secteur déjà souvent condamné",
+        "text": "Depuis 2015, l'agence a mené à terme 77 poursuites contre des compagnies d'eau et d'assainissement, pour plus de 175 millions de livres d'amendes. En un an, elle a réalisé plus de 10 000 inspections, qui ont donné lieu à environ 3 000 demandes d'amélioration. En juillet 2026, elle avait déjà annoncé des poursuites pénales contre Southern Water et d'anciens salariés, dont son ex-directeur général."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cette annonce ne dit pas",
+        "text": "L'agence ne détaille ni les stations concernées, ni les dates, ni d'éventuels dégâts sur la faune. Les faits restent des allégations : une amende ne peut tomber qu'après un aveu de culpabilité ou une condamnation. Pour juger de la portée de l'enquête, il faudra attendre les décisions concernant les neuf autres compagnies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Environment Agency (GOV.UK) — Poursuites contre Wessex Water (22 décembre 2026)",
+        "url": "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+      },
+      {
+        "label": "Environment Agency, blog — L'enquête sur les stations d'épuration entre dans sa phase finale (22 décembre 2026)",
+        "url": "https://environmentagency.blog.gov.uk/2026/12/22/environment-agency-investigation-into-sewage-treatment-works-moves-into-final-phase/"
+      },
+      {
+        "label": "Hello Rayo — Wessex Water poursuivie par l'Environment Agency, avec la réaction de l'entreprise (22 décembre 2026)",
+        "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/wessex-water-prosecution-environment-agency-sewage"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "À quoi sert le permis environnemental d'une compagnie des eaux anglaise ?",
+        "answer": "Il fixe ce que la compagnie peut déverser dans les rivières et en mer."
+      }
+    ]
+  },
+  {
+    "slug": "securite-en-ligne-meta-echoue-a-faire-limiter-ses-amendes-britanniques-au-marche",
+    "title": "Sécurité en ligne : Meta échoue à faire limiter ses amendes britanniques au marché local",
+    "summary": "La Haute Cour de Londres a rejeté le 18 décembre 2026 le recours de Meta contre les règles de calcul des redevances et des amendes maximales prévues par la loi britannique sur la sécurité en ligne. Le régulateur Ofcom peut donc s'appuyer sur le chiffre d'affaires mondial d'une entreprise, et pas seulement sur son activité au Royaume-Uni. Une amende peut atteindre 10 % de ces revenus ou 18 millions de livres, le montant le plus élevé étant retenu.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Haute Cour a jugé que les règles contestées entraient dans les pouvoirs donnés par le Parlement à Ofcom et qu'elles n'étaient ni irrationnelles ni illégales.",
+      "L'amende maximale est de 10 % du chiffre d'affaires mondial retenu ou de 18 millions de livres, selon le montant le plus élevé.",
+      "Meta se dit déçue ; d'autres recours, dont ceux de WhatsApp, d'Instagram, de Roblox et de Quora, visent encore des décisions d'Ofcom."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que le tribunal a décidé",
+        "text": "Meta, maison mère de Facebook, contestait la manière dont Ofcom, le régulateur britannique des communications, calcule deux montants : les redevances qui financent son travail et le plafond des amendes. La Haute Cour a rejeté ce recours le vendredi 18 décembre 2026. D'après le résumé du jugement cité par Reuters, les règles attaquées relèvent des pouvoirs que le Parlement a confiés à Ofcom et ne sont ni irrationnelles ni illégales. Epic Games, l'éditeur du jeu Fortnite, soutenait Meta."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi l'assiette compte autant",
+        "text": "La loi de 2023 sur la sécurité en ligne permet une amende allant jusqu'à 10 % du chiffre d'affaires mondial retenu, ou 18 millions de livres si ce montant est plus élevé. Ofcom récupère aussi le coût de son contrôle auprès des entreprises, par des redevances liées à leurs revenus. Meta voulait que ces montants reflètent les services régulés dans chaque pays. Pour un groupe présent partout, compter le monde entier plutôt que le seul Royaume-Uni élargit fortement la base de calcul."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les réactions",
+        "text": "Meta s'est dite déçue et a parlé d'un recours limité, tout en assurant vouloir travailler de façon constructive avec le régulateur. L'entreprise avait jugé la méthode « disproportionnée ». Ofcom a salué la décision et estimé montrer qu'il « peut gagner »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce jugement change, et ce qu'il laisse ouvert",
+        "text": "La décision confirme une méthode de calcul ; elle n'inflige aucune amende à Meta. Un plafond n'est pas non plus un montant habituel : c'est la limite au-delà de laquelle le régulateur ne peut pas aller. La bataille judiciaire continue. Un autre recours de Meta, TikTok et X, sur les demandes d'informations d'Ofcom, a été rejeté en octobre. WhatsApp, Instagram, Roblox et Quora contestent encore leur classement en « catégorie 1 », celle qui impose les obligations les plus lourdes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Global Banking & Finance — Meta perd son recours contre Ofcom (18 décembre 2026)",
+        "url": "https://www.globalbankingandfinance.com/meta-legal-challenge-against-uk-media-regulator-fails/"
+      },
+      {
+        "label": "Yahoo News — Meta perd son recours contre les amendes d'Ofcom (18 décembre 2026)",
+        "url": "https://www.yahoo.com/news/world/articles/meta-loses-legal-challenge-against-122610626.html"
+      },
+      {
+        "label": "The Next Web — La Haute Cour rejette le recours de Meta (décembre 2026)",
+        "url": "https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue"
+      },
+      {
+        "label": "Judiciary of England and Wales — Meta Platforms Inc v Ofcom, dossier AC-2025-LON-004500",
+        "url": "https://www.judiciary.uk/judgments/meta-platforms-inc-v-ofcom/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Quelle est l'amende maximale prévue par la loi britannique sur la sécurité en ligne ?",
+        "answer": "10 % du chiffre d'affaires mondial retenu ou 18 millions de livres, le montant le plus élevé étant retenu."
+      }
+    ]
+  },
+  {
+    "slug": "emballages-medicaux-dupont-rachete-nelipak-pour-1-625-milliard-de-dollars",
+    "title": "Emballages médicaux : DuPont rachète Nelipak pour 1,625 milliard de dollars",
+    "summary": "Le chimiste américain DuPont a annoncé le 21 décembre 2026 l'achat de Nelipak, spécialiste des emballages stériles pour dispositifs médicaux et médicaments, au fonds Kohlberg. Il paiera 1,625 milliard de dollars en numéraire. Nelipak compte plus de 1 800 salariés sur 16 sites, dont cinq en Europe, et prévoit environ 550 millions de dollars de ventes en 2026. L'opération doit se conclure au second semestre 2027, sous réserve d'autorisations.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "DuPont paiera 1,625 milliard de dollars en numéraire au fonds Kohlberg, propriétaire de Nelipak depuis 2019.",
+      "Nelipak fabrique des plateaux rigides et des sachets souples qui gardent stériles des dispositifs médicaux ; ses ventes sont estimées à environ 550 millions de dollars en 2026.",
+      "Après l'opération, la santé représenterait plus de 30 % des ventes de DuPont, qui attend environ 30 millions de dollars d'économies annuelles."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'opération",
+        "text": "DuPont a annoncé le 21 décembre 2026 un accord pour acheter Nelipak au fonds d'investissement américain Kohlberg. Le prix, 1,625 milliard de dollars, sera payé entièrement en numéraire, avec les ajustements habituels. La conclusion est prévue au second semestre 2027, après l'accord des autorités de contrôle. Kohlberg détenait Nelipak depuis 2019."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métier discret, mais essentiel aux soins",
+        "text": "Nelipak conçoit des emballages dits à barrière stérile : des plateaux rigides et des sachets souples qui protègent un dispositif médical des microbes jusqu'à son utilisation. L'entreprise, née aux Pays-Bas dans les années 1950, emploie plus de 1 800 personnes sur 16 sites : dix dans les Amériques, cinq en Europe et un en Asie. Elle attend environ 550 millions de dollars de ventes en 2026, en tenant compte de ses acquisitions récentes sur une année entière. En novembre, elle a repris Technipaq, un fabricant américain d'emballages stériles souples."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi DuPont achète",
+        "text": "DuPont fournit déjà le Tyvek, un matériau que Nelipak utilise dans ses produits. Racheter son client lui permet de vendre l'emballage fini, et plus seulement la matière. Plus de 60 % des plus gros clients de Nelipak sont aussi des clients importants de DuPont. Le groupe attend environ 30 millions de dollars d'économies par an, notamment dans la production et les achats. La santé dépasserait alors 30 % de ses ventes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste à vérifier",
+        "text": "Le prix représente environ 15 fois le bénéfice brut d'exploitation ajusté (Ebitda) prévu pour 2026. Le rapport tombe à environ 12 si l'on compte les économies espérées, qui ne sont pas encore réalisées. Ces chiffres viennent de l'acheteur. DuPont promet un effet positif sur son bénéfice ajusté par action dès la première année pleine ; cela dépendra de l'accord des autorités et de l'intégration des deux entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DuPont — DuPont va acquérir Nelipak Healthcare Packaging (21 décembre 2026)",
+        "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
+      },
+      {
+        "label": "Packaging Dive — DuPont rachète Nelipak (21 décembre 2026)",
+        "url": "https://www.packagingdive.com/news/dupont-acquiring-nelipak-healthcare-medical-device-packaging/886401/"
+      },
+      {
+        "label": "Benzinga — DuPont renforce ses emballages médicaux (21 décembre 2026)",
+        "url": "https://www.benzinga.com/markets/large-cap/26/12/64333387/dupont-expands-medical-packaging-business-with-1-625-billion-acquisition"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "prix-rachat-nelipak",
+        "kind": "stat",
+        "headline": "Le prix annoncé pour Nelipak",
+        "source": {
+          "label": "DuPont — DuPont va acquérir Nelipak Healthcare Packaging (21 décembre 2026)",
+          "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
+        },
+        "asOf": "2026-12-21",
+        "note": "La conclusion dépend d'autorisations réglementaires.",
+        "imageQuery": "sterile surgical instruments tray",
+        "measure": {
+          "value": 1.625,
+          "unit": "milliard de dollars",
+          "label": "Prix d'acquisition, en numéraire",
+          "scope": "Nelipak",
+          "period": "Accord annoncé le 21 décembre 2026",
+          "decimals": 3
+        },
+        "context": "Environ 15 fois le bénéfice brut d'exploitation ajusté prévu pour 2026."
+      },
+      {
+        "id": "sites-nelipak",
+        "kind": "comparaison",
+        "headline": "Où se trouvent les 16 sites de Nelipak",
+        "source": {
+          "label": "Packaging Dive — DuPont rachète Nelipak (21 décembre 2026)",
+          "url": "https://www.packagingdive.com/news/dupont-acquiring-nelipak-healthcare-medical-device-packaging/886401/"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "factory clean room workers",
+        "items": [
+          {
+            "value": 10,
+            "unit": "sites",
+            "label": "Amériques",
+            "scope": "Nelipak",
+            "period": "Décembre 2026"
+          },
+          {
+            "value": 5,
+            "unit": "sites",
+            "label": "Europe",
+            "scope": "Nelipak",
+            "period": "Décembre 2026"
+          },
+          {
+            "value": 1,
+            "unit": "sites",
+            "label": "Asie",
+            "scope": "Nelipak",
+            "period": "Décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert un emballage à barrière stérile ?",
+        "answer": "Il protège un dispositif médical des microbes jusqu'à son utilisation."
+      }
+    ]
+  },
+  {
+    "slug": "senegal-le-fmi-prete-2-milliards-de-dollars-malgre-des-annees-de-comptes-fausses",
+    "title": "Sénégal : le FMI prête 2 milliards de dollars malgré des années de comptes faussés",
+    "summary": "Le conseil d'administration du FMI a approuvé le 21 décembre 2026 un programme de trois ans pour le Sénégal, d'environ 2 milliards de dollars, dont 365,6 millions versés tout de suite. Il renonce aussi à exiger le remboursement anticipé d'environ 882 millions de dollars prêtés sur la base de données inexactes, un épisode qu'il qualifie de « délibéré et coordonné ». Le pays doit encore négocier avec ses créanciers le traitement de sa dette.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le nouveau programme atteint 1 537,1 millions de droits de tirage spéciaux, l'unité de compte du FMI, soit environ 2 milliards de dollars sur 36 mois.",
+      "Selon les données corrigées, les soldes budgétaires de 2019 à 2023 étaient en moyenne moins bons de 8 points de PIB que les chiffres déclarés.",
+      "Le Sénégal a demandé un traitement de sa dette dans le Cadre commun du G20 ; l'accord avec ses créanciers reste à négocier."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un prêt et une dérogation",
+        "text": "Le Fonds monétaire international a approuvé le lundi 21 décembre 2026 un accord de 36 mois avec Dakar, au titre de sa facilité élargie de crédit. Il porte sur 1 537,1 millions de droits de tirage spéciaux, environ 2 milliards de dollars. Un premier versement de 365,6 millions de dollars va au budget de l'État ; la suite dépendra des revues du programme. Le FMI a aussi renoncé à réclamer le remboursement anticipé d'environ 882 millions de dollars, versés auparavant sur la foi d'informations inexactes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des comptes faussés pendant des années",
+        "text": "Fin 2024, le gouvernement sénégalais avait annoncé que l'administration précédente avait fortement sous-évalué la dette et les déficits. Les données corrigées montrent des soldes budgétaires inférieurs de 8 points de PIB, en moyenne annuelle, à ceux déclarés de 2019 à 2023. Le FMI juge ces déclarations exceptionnelles par leur ampleur et leur durée, et de nature « délibérée et coordonnée ». Il a tenu compte du fait que les autorités actuelles ont révélé elles-mêmes le problème. La dette publique atteignait 120,6 % du PIB fin 2023, selon le FMI."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les engagements de Dakar",
+        "text": "Le budget 2027 doit élargir la base de l'impôt, réduire des exonérations et mieux encadrer les transferts aux entreprises publiques. La réforme des prix de l'énergie serait accompagnée d'une aide sociale ciblée, rapporte Le Soleil. Le président Bassirou Diomaye Faye promet des bourses familiales pour plus d'un million de ménages à partir de 2027 et assure que l'épargne, les salaires et les pensions ne seront pas touchés par le traitement de la dette."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi rien n'est encore réglé",
+        "text": "L'argent du FMI ne suffit pas à rendre la dette supportable. Le Sénégal a demandé un traitement dans le Cadre commun du G20, un mécanisme de négociation avec les créanciers. Ceux-ci, réunis en comité pour les prêteurs publics, ont soutenu le programme, mais les conditions restent à discuter. L'économie ralentirait aussi : après 6,5 % en 2025, grâce surtout aux hydrocarbures, le FMI prévoit une croissance de 3,5 % en 2026. Tensions politiques ou retards sur la dette figurent parmi les risques cités."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Yahoo Finance — Le FMI approuve un programme de 2 milliards de dollars pour le Sénégal (21 décembre 2026)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/imf-approves-2-billion-senegal-030006849.html"
+      },
+      {
+        "label": "Le Soleil — Le FMI approuve un accord de 2 milliards de dollars en faveur du Sénégal (22 décembre 2026)",
+        "url": "https://lesoleil.sn/actualites/economie/finances-publiques-le-fmi-approuve-un-accord-de-2-milliards-de-dollars-en-faveur-du-senegal/"
+      },
+      {
+        "label": "3News — Le FMI approuve le prêt et renonce à 882 millions de dollars de remboursement anticipé (22 décembre 2026)",
+        "url": "https://3news.com/news/world/imf-approves-senegal-2bn-loan-waiver"
+      },
+      {
+        "label": "FMI — Accord au niveau des services avec le Sénégal, communiqué n° 26/282 (1er septembre 2026)",
+        "url": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement"
+      },
+      {
+        "label": "Socialnetlink — Réaction du président Diomaye Faye au programme du FMI (22 décembre 2026)",
+        "url": "https://socialnetlink.org/2026/12/22/diomaye-faye-imf-programme-reaction"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "premier-versement-fmi",
+        "kind": "stat",
+        "headline": "Ce que le Sénégal reçoit tout de suite",
+        "source": {
+          "label": "Reuters via Yahoo Finance — Le FMI approuve un programme de 2 milliards de dollars pour le Sénégal (21 décembre 2026)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/imf-approves-2-billion-senegal-030006849.html"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "Dakar skyline",
+        "measure": {
+          "value": 365.6,
+          "unit": "millions de dollars",
+          "label": "Premier versement",
+          "scope": "Sénégal",
+          "period": "Décision du 21 décembre 2026",
+          "decimals": 1
+        },
+        "context": "Le programme complet atteint environ 2 milliards de dollars sur trois ans."
+      },
+      {
+        "id": "dette-publique-2023",
+        "kind": "stat",
+        "headline": "Une dette publique supérieure à la richesse produite en un an",
+        "source": {
+          "label": "Reuters via Yahoo Finance — Le FMI approuve un programme de 2 milliards de dollars pour le Sénégal (21 décembre 2026)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/imf-approves-2-billion-senegal-030006849.html"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "CFA franc banknotes",
+        "measure": {
+          "value": 120.6,
+          "unit": "%",
+          "label": "Dette publique",
+          "scope": "Sénégal",
+          "period": "Fin 2023",
+          "denominator": "PIB du Sénégal",
+          "decimals": 1
+        },
+        "context": "Dont 111,6 % pour la seule administration centrale, selon le FMI cité par Reuters."
+      },
+      {
+        "id": "etapes-programme-senegal",
+        "kind": "explication",
+        "headline": "Du constat des fausses données au nouveau prêt",
+        "source": {
+          "label": "Reuters via Yahoo Finance — Le FMI approuve un programme de 2 milliards de dollars pour le Sénégal (21 décembre 2026)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/imf-approves-2-billion-senegal-030006849.html"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "government ledger documents archive",
+        "steps": [
+          {
+            "label": "Fin 2024",
+            "text": "Le gouvernement annonce que le pouvoir précédent avait fortement sous-évalué la dette et les déficits.",
+            "nature": "fait"
+          },
+          {
+            "label": "Septembre 2026",
+            "text": "Les équipes du FMI et Dakar s'accordent sur un nouveau programme.",
+            "nature": "fait"
+          },
+          {
+            "label": "21 décembre 2026",
+            "text": "Le conseil d'administration approuve le prêt et renonce au remboursement anticipé d'environ 882 millions de dollars.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi le FMI a-t-il dû accorder une dérogation au Sénégal ?",
+        "answer": "Parce que d'anciens prêts avaient été versés sur la base de données inexactes ; il a renoncé à en exiger le remboursement anticipé."
+      },
+      {
+        "question": "Dans quel cadre le Sénégal négocie-t-il le traitement de sa dette ?",
+        "answer": "Dans le Cadre commun du G20, un mécanisme de négociation avec les créanciers."
+      }
+    ]
+  },
+  {
+    "slug": "robots-et-ia-l-europe-a-le-savoir-faire-mais-risque-de-decrocher-selon-l-ue",
+    "title": "Robots et IA : l'Europe a le savoir-faire mais risque de décrocher, selon l'UE",
+    "summary": "Le Centre commun de recherche de la Commission européenne a publié le 21 décembre 2026 une cartographie de plus de 36 000 entreprises qui associent industrie de pointe, intelligence artificielle et robotique. L'UE en héberge 14 %. Elle garde des atouts dans l'automobile, la santé et l'aérospatiale, mais les groupes américains investissent davantage et les entreprises chinoises sont plus nombreuses. Sur 207 fabricants de robots humanoïdes recensés, 8 % sont dans l'UE, contre 56 % en Chine.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Chine, les États-Unis et l'UE réunissent ensemble 73 % des entreprises mondiales qui croisent industrie de pointe, IA et robotique.",
+      "La Chine a compté pour 59 % des robots industriels installés dans le monde en 2025, soit 354 000 unités, selon la Fédération internationale de robotique.",
+      "Parmi les plus grands investisseurs mondiaux en capital-risque du secteur, un tiers sont basés aux États-Unis, contre 9 % dans l'UE, selon l'étude."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que mesure l'étude",
+        "text": "L'« IA physique » désigne l'intégration de l'intelligence artificielle dans des robots, des systèmes autonomes et des machines qui agissent dans le monde réel. Le Centre commun de recherche (JRC), le service scientifique de la Commission européenne, a repéré plus de 36 000 entreprises dans le monde qui associent industrie de pointe, IA et robotique. La Chine, les États-Unis et l'UE en regroupent 73 %. La part de l'UE est de 14 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des points forts européens",
+        "text": "L'UE est bien établie dans la robotique et l'impression 3D, qui fabrique des objets couche par couche. Ses grandes entreprises se distinguent dans l'automobile, la santé, l'aérospatiale et la défense. Les groupes industriels actifs dans l'IA ou la robotique réalisent 41,3 % des dépenses de recherche des grandes entreprises européennes suivies par la Commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un retard en nombre et en capital",
+        "text": "La Chine domine l'usage : elle a installé 354 000 robots industriels en 2025, soit 59 % du total mondial, d'après la Fédération internationale de robotique. En Allemagne, premier marché européen, les ventes ont reculé de 8 %, à moins de 25 000 unités. Les États-Unis dominent le financement : ils hébergent un tiers des plus grands investisseurs en capital-risque du secteur, contre 9 % pour l'UE. Pour les robots humanoïdes, le JRC compte 207 entreprises dans le monde : 56 % en Chine, 13 % aux États-Unis et 8 % dans l'UE."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire ces chiffres",
+        "text": "Compter des entreprises ne dit rien de leur taille ni de la qualité de leurs produits : une petite société pèse autant qu'un géant. Et le nombre de robots installés mesure un achat d'équipement, pas une avance scientifique. L'étude vient en outre d'un service de la Commission, qui défend ses propres programmes sur l'IA. Ses auteurs recommandent d'investir à grande échelle, de renforcer les marchés de capitaux européens et d'aider l'IA à entrer dans les ateliers. Ce sont des recommandations, pas des décisions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, JRC — IA physique dans l'industrie (21 décembre 2026)",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en"
+      },
+      {
+        "label": "JRC — AI and robotics in advanced manufacturing, note JRC149777 (2026)",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149777"
+      },
+      {
+        "label": "Fédération internationale de robotique — Cinq millions de robots dans les usines (24 septembre 2026)",
+        "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Qu'appelle-t-on l'« IA physique » ?",
+        "answer": "L'intégration de l'intelligence artificielle dans des robots, des systèmes autonomes et des machines qui agissent dans le monde réel."
+      }
+    ]
+  },
+  {
     "slug": "pologne-bruxelles-autorise-670-millions-d-euros-d-aide-aux-usines-grosses",
     "title": "Pologne : Bruxelles autorise 670 millions d'euros d'aide aux usines grosses consommatrices",
     "summary": "Le 21 décembre 2026, la Commission européenne a annoncé son feu vert à un régime polonais de 670 millions d'euros, soit 2,9 milliards de zlotys, qui allège les prélèvements sur l'électricité des entreprises très consommatrices d'énergie jusqu'en 2036. En échange, elles devront économiser l'énergie, investir dans la baisse de leurs émissions ou utiliser davantage d'électricité sans carbone. Le niveau exact de l'allègement reste à préciser, la décision complète n'étant pas encore publique. Faits tirés de la Commission, de BiznesAlert, d'Energetyka24 et de Lexxion.",

@@ -1,5 +1,578 @@
 [
   {
+    "slug": "australie-la-banque-centrale-garde-son-taux-a-4-85-et-n-exclut-ni-hausse-ni",
+    "title": "Australie : la banque centrale garde son taux à 4,85 % et n'exclut ni hausse ni baisse",
+    "summary": "Le compte rendu publié le 22 décembre 2026 par la Banque de réserve d'Australie détaille sa décision du 8 décembre : laisser à l'unanimité son taux directeur à 4,85 %, après cinq hausses dans l'année. L'inflation atteint 4,9 % sur un an en octobre, loin de la cible de 2 à 3 %, mais le logement ralentit plus vite que prévu. L'emploi, en baisse deux mois de suite avant la réunion, a légèrement remonté en novembre. La banque centrale se dit prête à agir dans les deux sens en 2027, alors que les marchés misent plutôt sur des baisses. Faits tirés de la Banque de réserve d'Australie, du Bureau australien des statistiques et d'ABC News.",
+    "topic": "finance",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque de réserve d'Australie a laissé son taux directeur à 4,85 % le 8 décembre 2026, à l'unanimité, après cinq hausses depuis le début de l'année.",
+      "L'inflation est montée à 4,9 % sur un an en octobre, contre 4,3 % en septembre, poussée par le carburant et l'électricité ; la cible est de 2 à 3 %.",
+      "Le 8 décembre, la banque centrale se fondait sur un chômage de 4,9 % en octobre et un recul du logement ancien. Depuis, le chômage de novembre est ressorti à 4,8 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pause après cinq hausses",
+        "text": "La Banque de réserve d'Australie a publié le 22 décembre 2026 le compte rendu de sa réunion des 7 et 8 décembre. Ses membres y ont décidé à l'unanimité de ne pas toucher au taux directeur, fixé à 4,85 %. C'est son plus haut niveau depuis dix-huit ans, rappelle la chaîne publique ABC News, après cinq relèvements en 2026. La décision de novembre, qui avait encore monté le taux, avait divisé le comité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation loin de la cible",
+        "text": "Les prix à la consommation ont augmenté de 4,9 % sur un an en octobre, contre 4,3 % en septembre, selon le Bureau australien des statistiques. Le carburant a bondi de 32,5 % et l'électricité de 25,2 %. Une autre mesure, qui écarte les variations les plus fortes, donne 3,8 %. La hausse des prix ne vient donc pas seulement de l'énergie. La cible de la banque centrale est de 2 à 3 % ; ses équipes ne prévoient pas de repasser sous 3 % avant la fin de 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une économie qui ralentissait avant la réunion",
+        "text": "D'autres signaux allaient dans le sens inverse au moment de décider. Le dernier chiffre dont disposait la banque centrale le 8 décembre était celui d'octobre : un chômage monté à 4,9 % et un emploi en baisse pour le deuxième mois de suite. Les prix des logements anciens reculaient plus vite que prévu, et les nouveaux prêts aux investisseurs immobiliers chutaient davantage que lors des précédentes périodes de hausse des taux. L'investissement des entreprises, lui, résistait. Depuis, le Bureau australien des statistiques a publié, le 17 décembre, les chiffres de novembre : le chômage est redescendu à 4,8 % et l'emploi a augmenté de 17 900 personnes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi attendre",
+        "text": "Une hausse de taux met du temps à agir : les crédits se renégocient peu à peu, puis les ménages et les entreprises ajustent leurs dépenses. La banque centrale estime que le ralentissement actuel ne reflète qu'une partie des hausses de 2026. Monter encore risquerait de freiner trop fort ; baisser trop tôt laisserait l'inflation s'installer. Le compte rendu décrit donc deux risques opposés. Une aggravation au Moyen-Orient ferait remonter le pétrole et les prix. Une chute plus forte du logement ou de l'emploi pèserait sur l'activité."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que parient les marchés pour 2027",
+        "text": "Les marchés n'attendent plus de hausse et tablent sur environ un demi-point de baisse au cours de 2027, note le compte rendu. La banque centrale ne s'engage pas sur cette voie : elle pense que sa politique devra rester restrictive pendant un temps et se dit prête à bouger dans un sens comme dans l'autre. Un pari de marché n'est pas une promesse, et il peut changer avec le prochain chiffre d'inflation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de réserve d'Australie — Compte rendu de la réunion de politique monétaire du 8 décembre 2026, publié le 22 décembre 2026",
+        "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+      },
+      {
+        "label": "Banque de réserve d'Australie — Communiqué de décision, 8 décembre 2026",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      },
+      {
+        "label": "Bureau australien des statistiques — Consumer Price Index, Australia, October 2026, 25 novembre 2026",
+        "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+      },
+      {
+        "label": "ABC News — Reserve Bank leaves cash rate on hold at 4.85pc, 8 décembre 2026",
+        "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+      },
+      {
+        "label": "Bureau australien des statistiques — Labour Force, Australia, November 2026, 17 décembre 2026",
+        "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"
+      },
+      {
+        "label": "Bureau australien des statistiques — Unemployment rate falls to 4.8%, communiqué du 17 décembre 2026",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi une banque centrale peut-elle attendre après plusieurs hausses de taux ?",
+        "answer": "Parce qu'une hausse met du temps à agir : les crédits se renégocient peu à peu, puis ménages et entreprises ajustent leurs dépenses."
+      }
+    ]
+  },
+  {
+    "slug": "base-lunaire-la-nasa-paie-160-millions-de-dollars-pour-tester-la-survie-dans-l",
+    "title": "Base lunaire : la NASA paie 160 millions de dollars pour tester la survie dans l'ombre",
+    "summary": "Le 21 décembre 2026, la NASA a confié à l'américain Voyager Technologies un contrat d'environ 160 millions de dollars pour livrer sur la Lune, d'ici à 2029, une expérience de Northrop Grumman. Baptisée LID-1, elle doit tester des équipements capables de tenir pendant plusieurs jours d'ombre près du pôle Sud. Trois autres entreprises se partagent environ 13,5 millions de dollars pour étudier comment raccorder entre eux les modules d'une future base.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le contrat de Voyager, environ 160 millions de dollars avec deux options, couvre l'intégration, les essais et la livraison de LID-1 sur la Lune d'ici à 2029.",
+      "LID-1 est la première de trois démonstrations d'infrastructure prévues avec Northrop Grumman.",
+      "Astrolab, Max Space et Vast étudient des systèmes d'arrimage entre modules ; leurs essais au sol doivent être terminés au 30 septembre 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Tenir plusieurs jours sans soleil",
+        "text": "Près du pôle Sud de la Lune, certaines zones restent dans l'ombre plusieurs jours d'affilée. LID-1 doit y tester des systèmes dits de « survie à la nuit ». C'est la première de trois démonstrations confiées à Northrop Grumman ; les suivantes porteront sur l'électronique de bord, l'énergie et le partage du courant à la surface. Voyager doit intégrer l'expérience, la tester et la livrer sur la Lune d'ici à 2029. C'est sa cinquième commande dans le programme de la NASA qui achète des livraisons lunaires à des entreprises privées, le CLPS."
+      },
+      {
+        "kind": "fait",
+        "heading": "Assembler une base en pièces détachées",
+        "text": "Une base ne partira pas en un seul morceau. Habitats et modules de fret arriveront séparément, puis devront être alignés et raccordés sur le sol lunaire. C'est l'objet du second lot, environ 13,5 millions de dollars à partager entre Astrolab, Max Space et Vast. Leurs systèmes devront relier physiquement les éléments, supporter les charges et, peut-être, faire passer l'électricité et les données. Il s'agit pour l'instant d'études et d'essais au sol. La NASA vise une utilisation dans la troisième phase de la base, dans les années 2030."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'ombre est un problème",
+        "text": "Près du pôle Sud, le Soleil reste bas sur l'horizon et les ombres gênent la production d'électricité solaire, explique la NASA dans son guide de la base lunaire. Il faut donc de quoi stocker de l'énergie et se chauffer pour tenir. Le froid extrême complique tout : une présentation du centre Glenn de la NASA rappelle que les batteries ont longtemps été vues comme le point faible, et que des circuits stables à température normale peuvent devenir instables. Savoir passer ce cap change la nature des missions : on passe de visites courtes à une présence durable. Tester d'abord avec un robot permet d'échouer sans mettre d'équipage en danger."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un calendrier encore fragile",
+        "text": "Voyager est entré dans ce métier en rachetant en juillet le constructeur d'atterrisseurs Astrobotic. Sa prochaine mission, Griffin-1, doit décoller début 2027 avec plus de 1 100 livres de matériel, soit environ 500 kilogrammes. Son résultat donnera une première indication sur la capacité de l'entreprise à tenir la date de 2029. La NASA n'a pas encore fixé les exigences détaillées des systèmes d'arrimage pour le vol, et les dates peuvent glisser."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — NASA Awards Contracts to Expand Moon Base Development (21 décembre 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+      },
+      {
+        "label": "GovConWire — Voyager Lands NASA Moon Base Task Order for LID-1 (22 décembre 2026)",
+        "url": "https://www.govconwire.com/articles/voyager-nasa-moon-base-lid-1-task-order-award"
+      },
+      {
+        "label": "Orbital Wire — NASA Awards Voyager Technologies $160M Moon Base Contract",
+        "url": "https://orbital-wire.com/agency-program-news/nasa-awards-voyager-technologies-moon-base-contract/"
+      },
+      {
+        "label": "NASA — Moon Base User's Guide (avril 2026)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/04/moon-base-architecture-users-guide.pdf"
+      },
+      {
+        "label": "NASA, centre Glenn — Power Hibernation: Surviving the Extreme Cold Lunar Environment (11 janvier 2022)",
+        "url": "https://ntrs.nasa.gov/api/citations/20210026571/downloads/Lunar%20Power%20Hibernation%2022-1-11.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'ombre lunaire est-elle difficile pour un engin solaire ?",
+        "answer": "Elle gêne la production d'électricité, alors qu'il faut de l'énergie et du chauffage pour tenir face au froid extrême."
+      }
+    ]
+  },
+  {
+    "slug": "titane-surtout-un-pigment-blanc-avant-d-etre-le-metal-des-avions",
+    "title": "Titane : surtout un pigment blanc, avant d'être le métal des avions",
+    "summary": "Le titane évoque les avions, mais environ 95 % de son oxyde sert à fabriquer des pigments blancs. Le reste devient un métal léger et résistant, au prix d'une transformation en plusieurs étapes. C'est cette étape, plus que la mine, qui inquiète l'Europe : elle classe le titane parmi ses matières critiques et stratégiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Environ 95 % du dioxyde de titane sert à fabriquer des pigments blancs et 5 % environ à produire du métal, selon le Centre commun de recherche de la Commission européenne.",
+      "Le métal naît sous forme d'« éponge », obtenue par le procédé Kroll : chloration de l'oxyde, purification, puis réduction par le magnésium.",
+      "La Chine domine la production d'éponge, mais la majeure partie de cette éponge ne convient pas aux usages aéronautiques critiques, qui dépendent surtout du Japon, de la Russie et du Kazakhstan."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le blanc de tous les jours",
+        "text": "Le titane se trouve dans des minerais comme l'ilménite et le rutile. L'ilménite représente environ 90 % de la consommation mondiale de minéraux de titane, selon l'Institut d'études géologiques des États-Unis, l'USGS. L'ilménite extraite dans le monde en 2025 contenait environ 9,4 millions de tonnes de dioxyde de titane, dont 3,2 millions en Chine et 1,9 million au Mozambique. Le tonnage de minerai est donc plus élevé. L'essentiel finit en dioxyde de titane, un pigment blanc employé dans les peintures, les plastiques et le papier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du minerai à l'éponge",
+        "text": "Pour obtenir du métal, on commence par le procédé Kroll. Le dioxyde de titane est chloré pour former du tétrachlorure de titane. Ce composé est purifié, puis réduit par du magnésium sous vide ou sous atmosphère inerte. Il en sort une masse poreuse de titane pur, l'éponge. Elle est ensuite fondue, souvent avec d'autres métaux comme l'aluminium et le vanadium, pour donner des lingots."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi l'aéronautique y tient",
+        "text": "Le titane est solide pour son poids, résiste à la corrosion et supporte la chaleur. L'aéronautique absorbe 67 % de la demande européenne de titane métal, selon le Centre commun de recherche. L'aluminium, les composites, les aciers ou les superalliages peuvent parfois le remplacer, mais le choix dépend de l'usage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Peu de producteurs d'éponge",
+        "text": "L'USGS estime la production d'éponge de 2025 à 260 000 tonnes en Chine, 53 000 au Japon, 25 000 en Russie et 16 000 au Kazakhstan. Les États-Unis n'en ont pas produit cette année-là : leur dernière usine a fermé en 2024. Dans une note de 2022, le Centre commun de recherche indiquait que l'Union européenne n'en produisait pas non plus et dépendait entièrement des importations."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le volume ne dit pas tout",
+        "text": "La domination chinoise en tonnage est à nuancer. La plus grande partie de cette éponge n'a pas la qualité requise pour les pièces aéronautiques critiques, pour lesquelles le Japon, la Russie et le Kazakhstan comptent davantage. Le risque pour l'Europe tient donc moins à la rareté du minerai qu'au petit nombre d'usines capables de fournir la bonne qualité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des chutes qui repartent à l'étranger",
+        "text": "L'usinage des pièces laisse des copeaux que l'on peut refondre avec de l'éponge. Or l'Union est exportatrice nette de ces chutes, surtout vers les États-Unis et le Royaume-Uni. Des producteurs étrangers vendent en effet du titane neuf à prix réduit en échange des chutes. Le Centre commun de recherche y voit un obstacle majeur au recyclage européen."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Centre commun de recherche (JRC) – Titanium metal in the EU, synthèse du rapport 2025",
+        "url": "https://rmis.jrc.ec.europa.eu/titaniumreport"
+      },
+      {
+        "label": "Centre commun de recherche (JRC) – Note sur le titane, juin 2022",
+        "url": "https://rmis.jrc.ec.europa.eu/uploads/220616_Briefing_Titanium.pdf"
+      },
+      {
+        "label": "Office des publications de l'UE – Rapport JRC137082 : statut critique et stratégique",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC137082"
+      },
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, titane et dioxyde de titane",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium.pdf"
+      },
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, minéraux de titane",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium-minerals.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "eponge-par-pays",
+        "kind": "comparaison",
+        "headline": "Éponge de titane : la Chine loin devant en tonnage",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026, titane et dioxyde de titane",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Estimations de l'USGS. Le tonnage ne dit rien de la qualité : la majeure partie de l'éponge chinoise ne convient pas aux usages aéronautiques critiques.",
+        "imageQuery": "titanium sponge metal",
+        "items": [
+          {
+            "value": 260000,
+            "unit": "tonnes",
+            "label": "Chine",
+            "scope": "Production d'éponge de titane, Chine",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 53000,
+            "unit": "tonnes",
+            "label": "Japon",
+            "scope": "Production d'éponge de titane, Japon",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 25000,
+            "unit": "tonnes",
+            "label": "Russie",
+            "scope": "Production d'éponge de titane, Russie",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 16000,
+            "unit": "tonnes",
+            "label": "Kazakhstan",
+            "scope": "Production d'éponge de titane, Kazakhstan",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "procede-kroll",
+        "kind": "explication",
+        "headline": "De l'oxyde au métal : les étapes du procédé Kroll",
+        "source": {
+          "label": "Centre commun de recherche (JRC) – Titanium metal in the EU, synthèse du rapport 2025",
+          "url": "https://rmis.jrc.ec.europa.eu/titaniumreport"
+        },
+        "asOf": "2025-01-20",
+        "imageQuery": "metal ingot furnace",
+        "steps": [
+          {
+            "label": "Chlorer",
+            "text": "Le dioxyde de titane est transformé en tétrachlorure de titane.",
+            "nature": "fait"
+          },
+          {
+            "label": "Purifier",
+            "text": "Le tétrachlorure de titane est débarrassé de ses impuretés.",
+            "nature": "fait"
+          },
+          {
+            "label": "Réduire",
+            "text": "Le magnésium le réduit sous vide ou sous atmosphère inerte.",
+            "nature": "fait"
+          },
+          {
+            "label": "Obtenir l'éponge",
+            "text": "Il reste une forme poreuse de titane pur.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "part-aeronautique",
+        "kind": "stat",
+        "headline": "L'aéronautique, premier client du titane métal en Europe",
+        "source": {
+          "label": "Centre commun de recherche (JRC) – Titanium metal in the EU, synthèse du rapport 2025",
+          "url": "https://rmis.jrc.ec.europa.eu/titaniumreport"
+        },
+        "asOf": "2025-01-20",
+        "imageQuery": "jet engine fan blades",
+        "measure": {
+          "value": 67,
+          "unit": "%",
+          "label": "Part de l'aéronautique dans la demande de titane métal",
+          "scope": "Union européenne",
+          "period": "Rapport publié en 2025",
+          "denominator": "demande totale de titane métal"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert surtout le dioxyde de titane ?",
+        "answer": "À fabriquer des pigments blancs, pour environ 95 % ; 5 % environ servent à produire du titane métal."
+      },
+      {
+        "question": "Qu'est-ce que l'éponge de titane ?",
+        "answer": "Une masse poreuse de titane pur, première forme du métal, obtenue par le procédé Kroll puis fondue en lingots."
+      },
+      {
+        "question": "Quel métal sert à réduire le tétrachlorure de titane dans le procédé Kroll ?",
+        "answer": "Le magnésium, sous vide ou sous atmosphère inerte."
+      },
+      {
+        "question": "Pourquoi le poids de la Chine dans l'éponge de titane est-il à nuancer ?",
+        "answer": "Parce que la plus grande partie de son éponge n'a pas la qualité requise pour les pièces aéronautiques critiques."
+      }
+    ]
+  },
+  {
+    "slug": "paiement-sans-contact-comment-une-carte-sans-pile-dialogue-avec-un-terminal",
+    "title": "Paiement sans contact : comment une carte sans pile dialogue avec un terminal",
+    "summary": "Une carte bancaire n'a pas de batterie, et pourtant elle répond au terminal en un geste. Son secret : la technologie NFC, qui lui transmet à la fois l'énergie et les données par un champ magnétique, à une dizaine de centimètres au plus. En France, 72 % des paiements par carte en magasin, en nombre et mobile compris, se font ainsi en 2025.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le terminal crée un champ magnétique alternatif ; la puce de la carte y puise l'énergie nécessaire pour répondre, sans pile.",
+      "La portée est d'environ 10 centimètres, ce qui rend l'interception à distance plus difficile, sans supprimer tout risque.",
+      "Avec une carte, le sans contact est limité à 50 € sans code en France ; au-delà, il faut taper son code sur un terminal compatible. Avec un téléphone, on peut dépasser ce montant sans ce code."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un champ magnétique qui sert de prise de courant",
+        "text": "Le sans contact repose sur la NFC, pour Near Field Communication, ou communication en champ proche. L'appareil alimenté, ici le terminal du commerçant, produit un champ magnétique alternatif. Quand la carte s'approche, elle capte une partie de cette énergie : c'est assez pour réveiller sa puce et lui permettre de répondre. Les échanges se font sur la fréquence de 13,56 MHz."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix centimètres, pas plus",
+        "text": "La NFC fonctionne entre deux appareils distants d'environ 10 centimètres au maximum. Elle passe par l'induction magnétique, et non par la propagation d'ondes radio : le champ s'affaiblit donc très vite quand on s'éloigne. Cette courte portée évite les connexions involontaires et complique une écoute à distance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un code différent à chaque achat",
+        "text": "La carte ne se contente pas de réciter son numéro. Grâce à la cryptographie, elle peut produire un nouveau code d'authentification pour chaque transaction, sans dévoiler les données brutes de la carte. Un code copié lors d'un achat n'est donc pas celui de l'achat suivant."
+      },
+      {
+        "kind": "fait",
+        "heading": "50 euros sans code, davantage avec le code ou un téléphone",
+        "text": "En France, un paiement sans contact par carte, sans code secret ni signature, est limité à 50 € par opération. Au-delà, le « Sans contact plus », généralisé à partir de 2024, permet de poser sa carte puis de taper son code, si le terminal est compatible. C'était le cas de 42 % des terminaux en juin 2025, selon le groupement CB cité par MoneyVox. La banque fixe aussi un plafond au montant cumulé, par jour, par semaine ou par mois. Avec un téléphone équipé de la NFC, on peut dépasser 50 € sans taper son code sur le terminal. Service-Public conseille de désactiver la fonction NFC du téléphone quand on ne s'en sert pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une fraude faible, mais pas nulle",
+        "text": "En 2025, le sans contact représente 72 % du nombre de paiements par carte de proximité, mobile compris, contre 68 % en 2024. Au premier semestre 2025, son taux de fraude était de 0,009 % de la valeur payée avec des cartes françaises, contre 0,129 % pour les achats sur internet. L'écart ne prouve pas que la technologie explique tout : le plafond de 50 € sans code limite aussi ce qu'un voleur peut dépenser. En cas de perte ou de vol, les démarches sont les mêmes que pour une carte sans cette fonction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Service-Public – Qu'est-ce que le paiement sans contact ?",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2910"
+      },
+      {
+        "label": "Observatoire de la sécurité des moyens de paiement (Banque de France) – Rapport annuel 2025",
+        "url": "https://www.banque-france.fr/system/files/2026-09/Rapport_2025_de_l_OSMP.pdf"
+      },
+      {
+        "label": "Observatoire de la sécurité des moyens de paiement – Statistiques de fraude du 1er semestre 2025",
+        "url": "https://www.banque-france.fr/system/files/2026-01/2026-01-27_OSMP-Note-statistiques-de-fraude-du-S1-2025.pdf"
+      },
+      {
+        "label": "IEEE Technology Navigator – Near Field Communication",
+        "url": "https://technav.ieee.org/topic/near-field-communication/"
+      },
+      {
+        "label": "TechTarget – What is near-field communication (NFC)?",
+        "url": "https://www.techtarget.com/news/near-field-communication-NFC/851367/"
+      },
+      {
+        "label": "MoneyVox – Paiement sans contact : plafond et Sans Contact Plus",
+        "url": "https://www.moneyvox.fr/carte-bancaire/paiement-sans-contact.php"
+      },
+      {
+        "label": "L'Éclaireur Fnac – Sans contact plus et plafond de paiement (28 juin 2024)",
+        "url": "https://leclaireur.fnac.com/article/498653-avec-sans-contact-plus-cest-la-fin-du-plafond-de-paiement-en-sans-contact/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "part-sans-contact-2025",
+        "kind": "stat",
+        "headline": "En magasin, la carte se pose plus souvent qu'elle ne s'insère",
+        "source": {
+          "label": "Observatoire de la sécurité des moyens de paiement (Banque de France) – Rapport annuel 2025",
+          "url": "https://www.banque-france.fr/system/files/2026-09/Rapport_2025_de_l_OSMP.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "contactless card payment terminal",
+        "measure": {
+          "value": 72,
+          "unit": "%",
+          "label": "Part du sans contact",
+          "scope": "France",
+          "period": "2025",
+          "denominator": "nombre de paiements par carte de proximité, mobile compris",
+          "decimals": 0
+        },
+        "context": "La part était de 68 % en 2024."
+      },
+      {
+        "id": "fraude-sans-contact-internet",
+        "kind": "comparaison",
+        "headline": "La fraude à la carte se concentre sur internet, pas sur le sans contact",
+        "source": {
+          "label": "Observatoire de la sécurité des moyens de paiement – Statistiques de fraude du 1er semestre 2025",
+          "url": "https://www.banque-france.fr/system/files/2026-01/2026-01-27_OSMP-Note-statistiques-de-fraude-du-S1-2025.pdf"
+        },
+        "asOf": "2025-06-30",
+        "note": "Taux de fraude en valeur : montant fraudé rapporté au montant payé.",
+        "imageQuery": "online shopping laptop credit card",
+        "items": [
+          {
+            "value": 0.009,
+            "unit": "%",
+            "label": "Paiement sans contact",
+            "scope": "Cartes françaises",
+            "period": "1er semestre 2025",
+            "denominator": "valeur des paiements du même canal",
+            "decimals": 3
+          },
+          {
+            "value": 0.013,
+            "unit": "%",
+            "label": "Paiement par mobile",
+            "scope": "Cartes françaises",
+            "period": "1er semestre 2025",
+            "denominator": "valeur des paiements du même canal",
+            "decimals": 3
+          },
+          {
+            "value": 0.129,
+            "unit": "%",
+            "label": "Paiement sur internet",
+            "scope": "Cartes françaises",
+            "period": "1er semestre 2025",
+            "denominator": "valeur des paiements du même canal",
+            "decimals": 3
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment une carte sans contact fonctionne-t-elle sans pile ?",
+        "answer": "Sa puce puise son énergie dans le champ magnétique alternatif produit par le terminal."
+      },
+      {
+        "question": "Quelle est la portée approximative de la technologie NFC ?",
+        "answer": "Environ 10 centimètres au maximum."
+      },
+      {
+        "question": "Quel est le plafond d'un paiement sans contact par carte, sans code, en France ?",
+        "answer": "50 € par opération, plus un plafond cumulé fixé par la banque. Au-delà de 50 €, il faut taper son code sur un terminal compatible."
+      },
+      {
+        "question": "Pourquoi un code copié lors d'un paiement sans contact ne vaut-il pas pour l'achat suivant ?",
+        "answer": "Parce que la carte peut produire un nouveau code d'authentification pour chaque transaction."
+      }
+    ]
+  },
+  {
+    "slug": "tva-l-impot-que-les-entreprises-versent-mais-que-le-consommateur-paie",
+    "title": "TVA : l'impôt que les entreprises versent, mais que le consommateur paie",
+    "summary": "À chaque achat, une part du prix part vers l'État sans que l'on remplisse la moindre déclaration. La TVA est collectée étape par étape par les entreprises, qui récupèrent celle de leurs propres achats. Au bout de la chaîne, c'est le client final qui la supporte, et elle pèse davantage dans le budget des plus modestes.",
+    "topic": "economie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une entreprise reverse à l'État la TVA facturée à ses clients, moins celle qu'elle a payée à ses fournisseurs.",
+      "En France métropolitaine, le taux normal est de 20 % ; des taux de 10 %, 5,5 % et 2,1 % s'appliquent à certains produits.",
+      "Selon l'Insee, la TVA représente 12 % du revenu disponible des 10 % les plus modestes, contre 5 % pour les 10 % les plus aisés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un impôt payé par petits morceaux",
+        "text": "La taxe sur la valeur ajoutée, une invention française de 1954, porte sur la consommation. Elle se calcule en pourcentage du prix hors taxes. Elle est perçue à chaque étape, de la production à la vente, mais chaque entreprise ne reverse que la différence entre la TVA qu'elle a facturée et celle qu'elle a payée. L'État encaisse ainsi au fur et à mesure, sans attendre la vente finale."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple d'un fabricant de vêtements",
+        "text": "Bpifrance donne un cas simple. Une entreprise achète du tissu et des accessoires pour 100 € hors taxes et paie 20 € de TVA en plus. Elle en fait des vêtements, qu'elle vend 250 € toutes taxes comprises, dont 42 € de TVA. Elle ne garde pas ces 42 € : elle en déduit les 20 € déjà payés et reverse 22 € à l'État. Si, à l'inverse, elle a payé plus de TVA qu'elle n'en a facturé, elle dispose d'un crédit de TVA, qu'elle peut reporter ou se faire rembourser sous conditions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plusieurs taux selon les produits",
+        "text": "En France métropolitaine, le taux normal est de 20 % depuis 2014. Le taux de 10 % concerne par exemple la restauration et les transports. Celui de 5,5 % vise des produits de première nécessité, et celui de 2,1 % les médicaments remboursés et la presse. Dans l'Union européenne, chaque pays choisit son taux normal, qui ne peut pas descendre sous 15 %. Il est par exemple de 17 % au Luxembourg et de 27 % en Hongrie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une recette majeure",
+        "text": "En 2025, la TVA perçue auprès des entreprises a atteint 211 milliards d'euros en France, en hausse de 1,0 % sur un an, selon l'administration fiscale. C'est, d'après Vie-publique, le premier impôt du pays par son rendement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi elle pèse plus sur les petits budgets",
+        "text": "Le taux est le même pour tous à la caisse, mais pas son poids dans le budget. L'Insee estime que la TVA représente 12 % du revenu disponible des 10 % de personnes les plus modestes, contre 5 % pour les 10 % les plus aisées. La raison principale est l'épargne : les plus modestes dépensent une plus grande part de leur revenu, donc paient de la TVA sur une plus grande part. Cette estimation, publiée en 2019, repose sur des données et des règles antérieures ; l'ordre de grandeur compte plus que le chiffre exact."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vie-publique.fr – Qu'est-ce que la TVA ?",
+        "url": "https://www.vie-publique.fr/fiches/21884-quest-ce-que-la-tva-taxe-sur-la-valeur-ajoutee"
+      },
+      {
+        "label": "Bpifrance Création – La taxe sur la valeur ajoutée",
+        "url": "https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/tva/taxe-valeur-ajoutee-tva"
+      },
+      {
+        "label": "DGFiP Statistiques n° 50 – La TVA économique augmente de 1,0 % en 2025",
+        "url": "https://www.impots.gouv.fr/node/28483"
+      },
+      {
+        "label": "Union européenne, Your Europe – TVA dans l'UE : règles et taux",
+        "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_fr.htm?lang=en"
+      },
+      {
+        "label": "Insee Analyses n° 43 – Effets d'une hausse de la TVA sur les inégalités (2019)",
+        "url": "https://www.insee.fr/fr/statistiques/3713290"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui supporte réellement la TVA ?",
+        "answer": "Le consommateur final, même si ce sont les entreprises qui la versent à l'État."
+      },
+      {
+        "question": "Quel montant de TVA une entreprise reverse-t-elle à l'État ?",
+        "answer": "La TVA facturée à ses clients, moins celle qu'elle a payée à ses fournisseurs."
+      },
+      {
+        "question": "Quel est le taux normal de TVA en France métropolitaine ?",
+        "answer": "20 %, depuis 2014."
+      },
+      {
+        "question": "Pourquoi la TVA pèse-t-elle plus sur les ménages modestes ?",
+        "answer": "Parce qu'ils épargnent moins : ils dépensent une plus grande part de leur revenu, donc paient de la TVA sur une plus grande part."
+      }
+    ]
+  },
+  {
     "slug": "vente-a-decouvert-comment-on-parie-sur-la-baisse-d-une-action-qu-on-ne-possede",
     "title": "Vente à découvert : comment on parie sur la baisse d'une action qu'on ne possède pas",
     "summary": "Vendre un titre emprunté, puis le racheter plus tard pour le rendre : c'est la vente à découvert. Elle rapporte si le cours baisse et peut coûter, en théorie, sans limite s'il monte. En Europe, un règlement de 2012 oblige à s'assurer que les titres seront livrés et à déclarer les positions importantes au régulateur.",

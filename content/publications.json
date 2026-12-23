@@ -1,5 +1,711 @@
 [
   {
+    "slug": "nucleaire-tcheque-bruxelles-autorise-l-aide-d-etat-a-deux-reacteurs-coreens",
+    "title": "Nucléaire tchèque : Bruxelles autorise l'aide d'État à deux réacteurs coréens",
+    "summary": "Le 22 décembre 2026, la Commission européenne a autorisé la Tchéquie à financer deux réacteurs nucléaires à Dukovany, construits par le sud-coréen KHNP. L'État prêtera la totalité du coût, estimé entre 23 et 30 milliards d'euros, et garantira les revenus pendant 40 ans. En échange, Prague a revu son dispositif après un an d'enquête. Faits tirés de la Commission européenne, de NucNet, de Radio Prague International, d'Eurostat et de la Cour de justice de l'UE.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Commission a approuvé le 22 décembre 2026 l'aide tchèque à deux réacteurs de 976 MW chacun sur le site de Dukovany.",
+      "L'État prêtera la totalité du coût de construction, estimé entre 23 et 30 milliards d'euros, et garantira les revenus de la centrale pendant 40 ans.",
+      "Le chantier du premier réacteur doit commencer en 2029 et s'achever en 2036, selon Radio Prague International."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un feu vert après un an d'enquête",
+        "text": "La Commission européenne a approuvé le 22 décembre 2026 le plan de la Tchéquie pour construire deux réacteurs nucléaires à Dukovany, où une centrale fonctionne déjà. Chaque réacteur aura une puissance de 976 MW. Prague avait notifié son projet en octobre 2025, et Bruxelles avait ouvert une enquête approfondie en décembre 2025. Ce plan remplace et élargit une aide à un seul réacteur, acceptée en avril 2024. Les réacteurs seront fournis par le groupe sud-coréen KHNP, précise le site spécialisé NucNet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'État tchèque apporte",
+        "text": "L'aide repose sur trois outils. Le premier est un prêt public à taux réduit, qui couvre tout le coût de construction, estimé entre 23 et 30 milliards d'euros. Le deuxième est un prix garanti pendant 40 ans : si le marché paie moins que ce prix, l'État verse la différence ; s'il paie plus, la centrale rembourse. Le troisième est un partage des risques en cas de surcoûts dus à des événements extérieurs, comme une catastrophe naturelle ou un changement de loi. L'entreprise qui porte le projet, EDU II, appartient à 80 % à l'État et à 20 % à l'électricien ČEZ."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que Bruxelles a obtenu",
+        "text": "Prague a modifié son dispositif pendant l'enquête. Le prix garanti sera plus élevé les 30 premières années, le temps de rembourser le prêt, puis il baissera. Les profits jugés excessifs devront être partagés avec l'État. Au moins 70 % de l'électricité devra être vendue sur les bourses ouvertes à tous, et le reste pourra l'être par enchères. Enfin, EDU II devra rester séparée de ČEZ, qui exploite toutes les centrales nucléaires du pays."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un choix national, sous contrôle européen",
+        "text": "Chaque pays de l'Union choisit librement ses sources d'énergie. La Commission ne juge donc pas l'intérêt du nucléaire : elle vérifie que l'aide est nécessaire, limitée et qu'elle ne fausse pas trop la concurrence. Elle dit aussi avoir vérifié que le choix du constructeur respectait les règles des marchés publics. Ce point compte : en septembre 2025, la Cour de justice de l'UE a annulé l'autorisation donnée à la centrale hongroise de Paks II, confiée sans appel d'offres à une entreprise russe, parce que Bruxelles n'avait pas assez examiné cette question."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un poids déjà fort, un calendrier long",
+        "text": "Le nucléaire a produit 32 067 GWh en Tchéquie en 2025, sur un total de 76 400 GWh d'électricité, selon Eurostat, soit environ 42 % d'après notre calcul. Le chantier du premier nouveau réacteur doit commencer en 2029 et finir en 2036, selon Radio Prague International. D'ici là, le coût final reste incertain : l'écart de 7 milliards d'euros entre les estimations basse et haute le montre, et c'est l'État tchèque qui prête l'argent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne — Communiqué IP/26/2891 sur l’aide d’État aux deux réacteurs de Dukovany, 22 décembre 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+      },
+      {
+        "label": "NucNet — European Commission Approves State Aid For Two New Nuclear Reactors In Czech Republic, 23 décembre 2026",
+        "url": "https://www.nucnet.org/news/european-commission-approves-state-aid-for-two-new-nuclear-reactors-in-czech-republic-12-3-2026"
+      },
+      {
+        "label": "Radio Prague International — European Commission approves Czech state funding for new Dukovany nuclear units, 22 décembre 2026",
+        "url": "https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947"
+      },
+      {
+        "label": "Cour de justice de l'UE — Communiqué 116/25 sur l'aide à la centrale Paks II, 11 septembre 2025",
+        "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-09/cp250116en.pdf"
+      },
+      {
+        "label": "Eurostat — Production brute d'électricité par combustible, Tchéquie, 2025 (nrg_bal_peh)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "dataCards": [
+      {
+        "id": "cout-dukovany",
+        "kind": "comparaison",
+        "headline": "Un chantier que l'État tchèque financera en entier par un prêt",
+        "source": {
+          "label": "Commission européenne — Communiqué IP/26/2891 sur l’aide d’État aux deux réacteurs de Dukovany, 22 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+        },
+        "asOf": "2026-12-22",
+        "note": "Coût total de construction estimé, repris par la Commission européenne.",
+        "imageQuery": "nuclear reactor construction site crane",
+        "items": [
+          {
+            "value": 23,
+            "unit": "milliards d'euros",
+            "label": "Estimation basse",
+            "scope": "Deux réacteurs de Dukovany",
+            "period": "estimation de décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 30,
+            "unit": "milliards d'euros",
+            "label": "Estimation haute",
+            "scope": "Deux réacteurs de Dukovany",
+            "period": "estimation de décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "prix-garanti-dukovany",
+        "kind": "explication",
+        "headline": "Comment le prix garanti protège la centrale et le contribuable",
+        "source": {
+          "label": "Commission européenne — Communiqué IP/26/2891 sur l’aide d’État aux deux réacteurs de Dukovany, 22 décembre 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "high voltage power lines",
+        "steps": [
+          {
+            "label": "Le marché paie moins",
+            "text": "L'État verse à la centrale la différence avec le prix garanti.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le marché paie plus",
+            "text": "La centrale rembourse la différence à l'État.",
+            "nature": "fait"
+          },
+          {
+            "label": "Après 30 ans",
+            "text": "Un prix garanti plus bas s'applique, une fois le prêt remboursé.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment fonctionne le prix garanti accordé à la centrale de Dukovany ?",
+        "answer": "Si le marché paie moins que le prix garanti, l'État verse la différence ; s'il paie plus, la centrale rembourse. Le dispositif dure 40 ans."
+      },
+      {
+        "question": "Que vérifie la Commission européenne quand un État aide une centrale nucléaire ?",
+        "answer": "Que l'aide est nécessaire, limitée et ne fausse pas trop la concurrence. Le choix du nucléaire lui-même appartient à chaque pays."
+      }
+    ]
+  },
+  {
+    "slug": "etats-unis-la-confiance-des-menages-chute-a-92-2-mais-un-autre-barometre-monte",
+    "title": "États-Unis : la confiance des ménages chute à 92,2, mais un autre baromètre monte",
+    "summary": "L'indice de confiance des consommateurs américains du Conference Board a perdu 10,2 points en décembre 2026, à 92,2, selon des résultats provisoires publiés le 22 décembre. Il efface presque tout le bond de novembre, sur fond d'inquiétude pour l'emploi. L'enquête de l'université du Michigan raconte pourtant l'inverse, avec une hausse d'environ cinq points. Les deux ne posent pas les mêmes questions. Faits tirés du Conference Board, de l'université du Michigan, d'Axios et de Stateline.",
+    "topic": "economie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'indice du Conference Board est tombé de 102,4 en novembre à 92,2 en décembre 2026, selon des résultats provisoires.",
+      "26,3 % des ménages interrogés jugent les emplois abondants, contre 30,1 % en novembre ; 20,4 % les disent difficiles à trouver, contre 17,9 %.",
+      "L'indice de l'université du Michigan est au contraire monté de 51,5 à 56,4 en décembre, tout en restant sous son niveau de février."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le bond de novembre presque effacé",
+        "text": "Le Conference Board, un institut de recherche américain, a publié le 22 décembre 2026 son indice mensuel de confiance des consommateurs. Il recule de 10,2 points, à 92,2, après 102,4 en novembre. La base 100 correspond à l'année 1985. La baisse touche à la fois l'opinion sur la situation actuelle, à 119,9, et les attentes pour les six prochains mois, à 73,8. Ces chiffres sont provisoires : ils reposent sur les réponses reçues jusqu'au 16 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'emploi inquiète",
+        "text": "Les ménages voient surtout le marché du travail se dégrader. En décembre, 26,3 % d'entre eux trouvaient les emplois abondants, contre 30,1 % un mois plus tôt. À l'inverse, 20,4 % les jugeaient difficiles à trouver, contre 17,9 %. L'économie américaine a perdu environ 6 000 emplois en novembre, hors agriculture, selon les chiffres officiels cités par Stateline, même si le taux de chômage est descendu à 4 %. L'économiste du Conference Board, Fergus McCormick, évoque aussi la baisse de la Bourse, des taux d'intérêt appelés à monter et des prix toujours élevés, rapporte Axios."
+      },
+      {
+        "kind": "fait",
+        "heading": "La politique joue sur le moral",
+        "text": "Le bond de novembre avait suivi les élections de mi-mandat. Il venait surtout des électeurs démocrates et indépendants, selon Axios. En décembre, la confiance a baissé dans tous les camps, et le plus nettement chez les indépendants. Les républicains restent les plus confiants."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un autre baromètre dit l'inverse",
+        "text": "L'université du Michigan mène sa propre enquête chaque mois. Son indice est passé de 51,5 en novembre à 56,4 en décembre, une deuxième hausse d'affilée. Il reste toutefois sous son niveau de février, avant le conflit avec l'Iran. La directrice de l'enquête, Joanne Hsu, parle d'une amélioration fragile : seuls 8 % des ménages s'attendent à une bonne conjoncture dans l'année qui vient."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi deux enquêtes divergent",
+        "text": "Les deux indices n'ont ni la même échelle, ni les mêmes questions, ni les mêmes dates. Les entretiens du Michigan ont commencé dès le 17 novembre, ceux du Conference Board le 1er décembre. Le second interroge beaucoup sur l'emploi, justement le point qui s'est dégradé. Comparer leurs niveaux n'a donc pas de sens ; mieux vaut suivre chacun dans le temps. Un mois isolé ne dit pas non plus si les ménages vont vraiment moins dépenser."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conference Board — US Consumer Confidence, décembre 2026, publié le 22 décembre 2026",
+        "url": "https://www.conference-board.org/topics/consumer-confidence"
+      },
+      {
+        "label": "Université du Michigan — Surveys of Consumers, résultats définitifs de décembre 2026",
+        "url": "https://www.sca.isr.umich.edu/"
+      },
+      {
+        "label": "Axios — Consumer confidence tumbles in December, reversing post-election surge, 22 décembre 2026",
+        "url": "https://axios.com/2026/12/22/consumer-confidence-index-independents"
+      },
+      {
+        "label": "Stateline — Jobs shed nationwide last month, government report shows, 4 décembre 2026",
+        "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi ne faut-il pas comparer les niveaux de deux indices de confiance des ménages ?",
+        "answer": "Parce qu'ils n'ont ni la même échelle, ni les mêmes questions, ni les mêmes dates d'enquête. Mieux vaut suivre chacun dans le temps."
+      }
+    ]
+  },
+  {
+    "slug": "thailande-la-banque-centrale-garde-son-taux-a-1-malgre-des-prix-en-hausse-de-3-1",
+    "title": "Thaïlande : la banque centrale garde son taux à 1 % malgré des prix en hausse de 3,1 %",
+    "summary": "Le 23 décembre 2026, la Banque de Thaïlande a maintenu à l'unanimité son taux directeur à 1 %, pour la cinquième réunion de suite. Les prix ont pourtant augmenté de 3,13 % sur un an en novembre, au-dessus de la cible de 1 à 3 %. Elle juge cette poussée passagère, due à l'énergie et au climat, et relève ses prévisions de croissance. Les petites entreprises, elles, peinent toujours à emprunter. Faits tirés de la Banque de Thaïlande, de Kaohoon International et de The Thaiger.",
+    "topic": "finance",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Banque de Thaïlande a laissé son taux directeur à 1 % le 23 décembre 2026, à l'unanimité et pour la cinquième réunion d'affilée.",
+      "Les prix ont augmenté de 3,13 % sur un an en novembre, après 3,90 % en octobre ; la cible à moyen terme va de 1 à 3 %.",
+      "La prévision de croissance passe de 2,4 % à 2,5 % pour 2026 et de 2,1 % à 2,4 % pour 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinquième pause de suite",
+        "text": "Le comité de politique monétaire de la Banque de Thaïlande a décidé le 23 décembre 2026, à l'unanimité, de laisser son taux directeur à 1 %. C'est la cinquième réunion d'affilée sans changement. Le taux avait auparavant été réduit six fois, d'un point et demi au total, entre octobre 2024 et février 2026. La décision était attendue : 19 des 21 économistes interrogés par Reuters la prévoyaient, et les deux autres misaient sur une hausse, rapporte The Thaiger."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des prix au-dessus de la cible",
+        "text": "En novembre, les prix à la consommation ont augmenté de 3,13 % sur un an, après 3,90 % en octobre. C'est le deuxième mois de suite au-dessus de la cible, fixée entre 1 et 3 % à moyen terme. Mais l'inflation sous-jacente, qui écarte les prix les plus instables, n'était que de 1,59 % en novembre. La hausse vient donc surtout de quelques produits, à commencer par l'énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une croissance un peu meilleure que prévu",
+        "text": "La banque centrale attend désormais 2,5 % de croissance en 2026, contre 2,4 % dans sa prévision d'octobre, et 2,4 % en 2027, contre 2,1 %. L'économie est portée par la demande mondiale de produits technologiques liés à l'intelligence artificielle, un élan qui devrait toutefois ralentir. La consommation progresse peu à peu et le tourisme se redresse. En revanche, les prêts aux petites et moyennes entreprises continuent de reculer, alors que ceux des grands groupes augmentent."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ne pas monter les taux",
+        "text": "Relever les taux freine la demande, mais ne fait pas baisser le prix du pétrole ni celui des récoltes. Quand l'inflation vient de l'offre, une banque centrale peut donc choisir de patienter, à condition que la hausse ne gagne pas les autres prix. C'est le pari thaïlandais. Un taux plus haut pèserait en plus sur les ménages endettés et les petites entreprises. La banque centrale reconnaît aussi le risque inverse : garder des taux bas trop longtemps peut créer d'autres déséquilibres."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut faire changer d'avis",
+        "text": "La Banque de Thaïlande s'attend à une inflation encore en hausse au début de 2027, à cause de l'énergie et du phénomène climatique El Niño, puis à une baisse. Elle prévoit 2 % en moyenne en 2026 et 1,3 % en 2027. Un conflit plus dur au Moyen-Orient ou une monnaie plus faible pourraient déjouer ce scénario en renchérissant les importations. La prochaine réunion est prévue le 3 mars 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kaohoon International — Bank of Thailand Holds Policy Rate at 1%, Raises 2026 and 2027 GDP Growth Forecasts, 23 décembre 2026",
+        "url": "https://www.kaohooninternational.com/economics/597033"
+      },
+      {
+        "label": "The Thaiger — Bank of Thailand holds rate at 1%, raises 2027 growth forecast to 2.4%, 23 décembre 2026",
+        "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast"
+      },
+      {
+        "label": "Banque de Thaïlande — Monetary Policy Committee's Decision 5/2026, 28 octobre 2026 (prévisions précédentes)",
+        "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html"
+      },
+      {
+        "label": "Banque de Thaïlande — Monetary Policy Target (cible d'inflation)",
+        "url": "https://www.bot.or.th/en/our-roles/monetary-policy/monetary-policy-target.html"
+      },
+      {
+        "label": "Thailand Business News — Bank of Thailand Holds Rate at 1% as Growth Outlook Improves, 23 décembre 2026",
+        "url": "https://www.thailand-business-news.com/banking/347499-bank-of-thailand-holds-rate-at-1-as-growth-outlook-improves"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Pourquoi une banque centrale peut-elle ne pas relever ses taux quand l'énergie renchérit ?",
+        "answer": "Parce que des taux plus hauts freinent la demande mais ne font pas baisser le prix du pétrole. Elle peut patienter si la hausse ne gagne pas les autres prix."
+      }
+    ]
+  },
+  {
+    "slug": "petrole-le-brent-remonte-a-93-90-dollars-apres-de-nouvelles-attaques-de-navires",
+    "title": "Pétrole : le Brent remonte à 93,90 dollars après de nouvelles attaques de navires",
+    "summary": "Le baril de Brent a clôturé à 93,90 dollars le 22 décembre 2026, en hausse de 3,6 % sur la journée et de plus de 11 dollars depuis le 15 décembre. Des pétroliers et un méthanier ont été touchés près du détroit d'Ormuz, au large de l'Irak et en mer Rouge. Le 23 au matin, le prix reculait légèrement, après des propos de Donald Trump écartant une nouvelle action contre l'Iran. Faits tirés de Reuters, de Bloomberg, de gCaptain, d'Arab News et d'Engine.",
+    "topic": "energie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Brent a fini à 93,90 dollars le 22 décembre 2026, contre un plus bas de 82,61 dollars le 15 décembre.",
+      "Un méthanier a pris feu au large des Émirats le 22 décembre après un tir d'origine inconnue ; l'incendie a été éteint et l'équipage est sauf.",
+      "La marine marchande compte 233 incidents confirmés depuis le 1er mars, selon le centre d'information maritime JMIC."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le baril reprend plus de 11 dollars en une semaine",
+        "text": "Le 22 décembre 2026, le baril de Brent, référence du pétrole en Europe, a clôturé à 93,90 dollars, en hausse de 3,6 %. Le WTI américain a fini à 84,34 dollars, en hausse de 3,3 %. Le Brent était tombé à 82,61 dollars le 15 décembre, son plus bas niveau en quatre mois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des navires touchés sur plusieurs mers",
+        "text": "L'agence britannique de sécurité maritime UKMTO a signalé quatre nouvelles attaques le 22 décembre. Un méthanier, un navire qui transporte du gaz liquéfié, a été touché près de Khor Fakkan, aux Émirats. L'incendie a été éteint et l'équipage est sauf. Un cargo a été atteint dans le même secteur. La veille, deux projectiles avaient frappé un pétrolier au large de l'Irak. Le 20 décembre, un autre l'a été au terminal saoudien de Jizan, en mer Rouge."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui attaque ? La réponse varie",
+        "text": "L'origine de plusieurs tirs n'est pas établie, et Bagdad dit ne pas savoir qui vise les navires au large de ses côtes. Les Houthis du Yémen, proches de l'Iran, ont revendiqué des frappes contre le port de Jizan et des sites pétroliers saoudiens. Les Gardiens de la révolution iraniens ont, eux, fait état de quatre pétroliers en feu, en parlant d'explosions et de mines, sans revendiquer d'attaque dans les informations consultées. Ces déclarations n'ont pas été confirmées de façon indépendante."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le prix réagit si vite",
+        "text": "Le détroit d'Ormuz est la sortie maritime du golfe Persique. Seuls 12 navires l'ont franchi en 24 heures le 21 décembre, dont dix avaient coupé leur système de suivi, selon la société Windward citée par Engine. Les livraisons du Golfe ont pourtant tenu jusqu'ici, note Bloomberg. Le marché ne réagit donc pas à une pénurie, mais au risque d'en voir une. Avant Noël, peu d'opérateurs sont présents : quelques achats suffisent alors à faire bouger les cours."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une hausse encore fragile",
+        "text": "Le 23 décembre au matin, le Brent cédait 0,5 %, à 93,42 dollars. Donald Trump venait de dire qu'aucune nouvelle action contre l'Iran n'était prévue. Un apaisement ferait sans doute baisser les prix. Une attaque qui bloquerait durablement les livraisons aurait l'effet inverse. Pour les automobilistes, l'effet n'est pas immédiat : le prix à la pompe dépend aussi des taxes, du raffinage et du cours du dollar."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via The Nation Thailand — Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount, 22 décembre 2026",
+        "url": "https://www.nationthailand.com/news/world/40074950"
+      },
+      {
+        "label": "Bloomberg via Rigzone — Oil Surges as Tanker Attacks Intensify, 22 décembre 2026",
+        "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+      },
+      {
+        "label": "gCaptain — LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping, 22 décembre 2026",
+        "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+      },
+      {
+        "label": "Arab News — LNG tanker struck by unknown projectile off UAE's Khor Fakkan, UKMTO says, 22 décembre 2026",
+        "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+      },
+      {
+        "label": "Engine — Brent gains as attacks on tankers and Saudi ports persist, 22 décembre 2026",
+        "url": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5"
+      },
+      {
+        "label": "Reuters via Euronext — Oil prices fall slightly after Trump says no Iran attack plan, 23 décembre 2026",
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "dataCards": [
+      {
+        "id": "brent-rebond-decembre",
+        "kind": "comparaison",
+        "headline": "Le Brent a repris plus de 11 dollars en une semaine",
+        "source": {
+          "label": "Reuters via The Nation Thailand — Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount, 22 décembre 2026",
+          "url": "https://www.nationthailand.com/news/world/40074950"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "oil barrels storage",
+        "items": [
+          {
+            "value": 82.61,
+            "unit": "dollars le baril",
+            "label": "Plus bas de quatre mois",
+            "scope": "Pétrole Brent",
+            "period": "15 décembre 2026",
+            "decimals": 2
+          },
+          {
+            "value": 93.9,
+            "unit": "dollars le baril",
+            "label": "Clôture",
+            "scope": "Pétrole Brent",
+            "period": "22 décembre 2026",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "incidents-navires-2026",
+        "kind": "stat",
+        "headline": "Plus de 230 incidents ont touché des navires depuis mars",
+        "source": {
+          "label": "gCaptain — LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping, 22 décembre 2026",
+          "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+        },
+        "asOf": "2026-12-20",
+        "imageQuery": "LNG carrier ship sea",
+        "measure": {
+          "value": 233,
+          "unit": "incidents",
+          "label": "Incidents confirmés touchant des navires",
+          "scope": "Moyen-Orient",
+          "period": "1er mars au 20 décembre 2026",
+          "decimals": 0
+        },
+        "context": "Le décompte vient du centre d'information maritime JMIC."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi le prix du pétrole peut-il monter sans qu'il manque de pétrole ?",
+        "answer": "Parce que le marché réagit au risque d'une pénurie, pas seulement à une pénurie réelle."
+      }
+    ]
+  },
+  {
+    "slug": "camions-les-etats-unis-gardent-la-limite-d-oxydes-d-azote-mais-allegent-les",
+    "title": "Camions : les États-Unis gardent la limite d'oxydes d'azote mais allègent les garanties",
+    "summary": "L'agence américaine de l'environnement, l'EPA, a finalisé le 18 décembre 2026 une révision des règles antipollution des poids lourds neufs. La limite d'oxydes d'azote prévue pour les modèles 2027 est maintenue. Mais les garanties antipollution longues sont abandonnées, l'exigence de durabilité est repoussée à 2031 et des moteurs non conformes pourront être vendus contre une pénalité. L'EPA y voit 18 milliards de dollars d'économies ; des associations dénoncent un recul pour la santé.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La limite reste fixée à 35 milligrammes d'oxydes d'azote par cheval-heure pour les modèles 2027, contre 200 aujourd'hui.",
+      "La garantie antipollution obligatoire des plus gros moteurs reste à 5 ans ou 100 000 miles, au lieu des 10 ans ou 450 000 miles prévus par la règle de 2023.",
+      "L'EPA affirme conserver près de 90 % des réductions d'émissions attendues ; les associations de défense de l'environnement contestent ce choix et une action en justice est possible."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui est maintenu",
+        "text": "Les oxydes d'azote, rejetés notamment par les moteurs diesel, contribuent à former de l'ozone et des particules dans l'air. En 2023, sous la présidence de Joe Biden, l'EPA avait décidé d'abaisser fortement la limite pour les poids lourds à partir des modèles 2027. Cette limite demeure : 35 milligrammes par cheval-heure, une unité qui rapporte la pollution au travail fourni par le moteur, contre 200 aujourd'hui."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est allégé",
+        "text": "Trois obligations reculent. La garantie antipollution des plus gros moteurs, qui devait passer à 10 ans ou 450 000 miles, reste à 5 ans ou 100 000 miles, soit environ 160 000 kilomètres. L'allongement de la durée pendant laquelle un moteur doit respecter les normes attendra les modèles 2031. Enfin, un constructeur pourra vendre des moteurs diesel au-dessus de la limite, jusqu'à 200 milligrammes, en payant une pénalité plafonnée à 7 722 dollars par moteur lourd en 2027. L'EPA supprime aussi l'obligation de brider un moteur neuf en cas de problème lié au liquide de dépollution : des alertes en cabine la remplacent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux lectures opposées",
+        "text": "L'EPA estime les économies à 18 milliards de dollars au total et jusqu'à 6 000 dollars par véhicule neuf. Elle affirme garder près de 90 % des réductions d'oxydes d'azote attendues de la règle de 2023. L'association Earthjustice parle au contraire d'un recul qui exposera davantage de riverains à l'air pollué. Le NRDC, autre organisation environnementale, juge la décision illégale et reproche à l'EPA de ne pas avoir chiffré les coûts pour la santé. Du côté des transporteurs, l'association des chauffeurs indépendants craint que les petites entreprises paient davantage de réparations."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une limite ne fait pas tout",
+        "text": "Une norme se juge sur le papier, mais aussi sur la route et dans la durée. Une garantie courte peut laisser au propriétaire le coût d'un système antipollution en panne, et une exigence de durabilité retardée réduit la période où le constructeur doit répondre des émissions. La pénalité, elle, permet de vendre des moteurs plus polluants pendant la transition. C'est ce qui explique qu'une même limite puisse donner des résultats différents. Le chiffre de 90 % est une projection de l'EPA, pas une mesure."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "La suite",
+        "text": "Selon le média spécialisé FleetOwner, un recours serait probablement porté devant la cour d'appel fédérale de Washington après la publication officielle du texte. Il n'empêcherait sans doute pas les ventes au 1er janvier, sauf suspension en urgence."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA — Règle finale sur les moteurs lourds, modèles 2027 et suivants",
+        "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model"
+      },
+      {
+        "label": "EPA — Communiqué du 18 décembre 2026",
+        "url": "https://www.epa.gov/newsreleases/trump-epa-finalizes-18-billion-savings-american-truckers-through-commonsense-reforms"
+      },
+      {
+        "label": "FleetOwner — Contenu de la règle finale, 18 décembre 2026",
+        "url": "https://www.fleetowner.com/emissions-efficiency/news/55426213/epa-2027-truck-nox-rule-finalized-warranties-def-ncps-and-extended-life"
+      },
+      {
+        "label": "FleetOwner — Réactions à la règle finale, 21 décembre 2026",
+        "url": "https://www.fleetowner.com/emissions-efficiency/article/55426444/epa-2027-nox-rule-reaction-lawsuit-threats-warranty-rift"
+      },
+      {
+        "label": "Earthjustice — Communiqué du 18 décembre 2026",
+        "url": "https://earthjustice.org/press/2026/epa-further-jeopardizes-public-health-rolls-back-pollution-standards-for-trucks"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-18",
+    "flashcards": [
+      {
+        "question": "Pourquoi une même limite de pollution peut-elle donner des résultats différents ?",
+        "answer": "Parce que le résultat dépend aussi de la garantie, de la durée pendant laquelle le moteur doit respecter la norme et des dérogations accordées, par exemple contre une pénalité."
+      }
+    ]
+  },
+  {
+    "slug": "inde-une-ong-veut-bloquer-muse-l-agent-d-ia-de-meta-tant-que-ses-rivaux-sont",
+    "title": "Inde : une ONG veut bloquer Muse, l'agent d'IA de Meta, tant que ses rivaux sont exclus",
+    "summary": "L'association indienne Together We Fight Society a saisi l'autorité de la concurrence du pays contre Meta. Elle lui reproche d'écarter de WhatsApp les assistants d'intelligence artificielle concurrents tout en y proposant le sien, Muse. Révélée le 22 décembre 2026, la plainte vise le premier marché de WhatsApp, avec plus de 500 millions d'utilisateurs. L'autorité en a accusé réception, sans ouvrir d'enquête à ce stade. Des régulateurs européen, britannique et brésilien sont déjà intervenus.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La plainte de 505 pages demande que Meta rétablisse l'accès des assistants tiers à WhatsApp ou cesse d'y proposer Muse en Inde.",
+      "L'autorité indienne de la concurrence, la CCI, a accusé réception du dossier, mais n'a ni demandé de complément ni constaté d'infraction.",
+      "Au Brésil, le régulateur CADE a ouvert une procédure formelle contre Meta le 11 décembre ; Bruxelles et Londres ont imposé des mesures provisoires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que demande la plainte",
+        "text": "Together We Fight Society accuse Meta de profiter du poids de WhatsApp dans la messagerie en Inde pour avantager Muse, son agent d'intelligence artificielle, c'est-à-dire un assistant capable d'accomplir des tâches. Selon TechCrunch, qui a consulté le dossier de 505 pages, elle veut que la Commission indienne de la concurrence interdise à Meta de proposer ou de promouvoir Muse dans WhatsApp tant que les assistants concurrents en sont exclus. Le quotidien The Pioneer date le dépôt du 19 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment les rivaux ont été écartés",
+        "text": "En octobre 2025, WhatsApp a modifié les conditions de son interface destinée aux entreprises pour en exclure les assistants généralistes tiers. La règle s'applique depuis janvier 2026 et a touché notamment OpenAI, Perplexity et Microsoft. À la mi-décembre 2026, l'accès a été coupé pour des agents tiers en Inde, dont Instinct ; Muse y a été lancé deux jours plus tard, d'après TechCrunch."
+      },
+      {
+        "kind": "fait",
+        "heading": "La position de Meta",
+        "text": "Meta n'a pas répondu à TechCrunch sur la plainte. Sa position générale, rapportée par la presse indienne, est que les assistants généralistes ne sont pas autorisés sur l'interface professionnelle de WhatsApp, et que Muse n'est pas concerné, car il est intégré directement à l'application. Le groupe ajoute que les consommateurs peuvent accéder aux services d'IA par les sites web, les boutiques d'applications ou leurs appareils."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un dossier devenu mondial",
+        "text": "Au Brésil, le CADE a ouvert le 11 décembre une procédure administrative contre WhatsApp et Facebook Brésil, après des plaintes des éditeurs des assistants Luzia et Zapia. Il avait déjà ordonné de rétablir l'accès. La Commission européenne a pris des mesures provisoires en juin, et l'autorité britannique, la CMA, le 14 décembre. Ces mesures ne préjugent pas de l'issue des enquêtes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui se joue",
+        "text": "La question commune est simple : le propriétaire d'une messagerie très utilisée peut-il réserver cette porte d'entrée à son propre assistant ? En droit de la concurrence, être dominant n'est pas interdit ; c'est l'abus de cette position qui peut l'être. Le dépôt d'une plainte ne prouve donc rien. La CCI doit encore décider si elle ouvre une enquête, et aucun calendrier n'est connu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechCrunch — Plainte indienne contre Muse sur WhatsApp, 22 décembre 2026",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      },
+      {
+        "label": "The Pioneer — CCI to examine complaint over Meta's block on rival AI agents",
+        "url": "https://dailypioneer.com/business/cci-to-examine-complaint-over-metas-block-on-rival-ai-agents-on-whatsapp"
+      },
+      {
+        "label": "CADE — Procédure contre Meta sur les services d'IA dans WhatsApp",
+        "url": "https://www.gov.br/cade/en/matters/news/cade-investigates-meta-for-ai-services-restriction-on-whatsapp/"
+      },
+      {
+        "label": "CMA — Mesures provisoires imposées à Meta, 14 décembre 2026",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+      },
+      {
+        "label": "TechCrunch — Lancement de Muse en Inde, 15 décembre 2026",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-19",
+    "flashcards": [
+      {
+        "question": "Une position dominante est-elle interdite en droit de la concurrence ?",
+        "answer": "Non. Être dominant n'est pas interdit en soi ; c'est l'abus de cette position qui peut être sanctionné."
+      }
+    ]
+  },
+  {
+    "slug": "dechets-dangereux-seche-renonce-a-racheter-flamme-malgre-le-feu-vert-obtenu",
+    "title": "Déchets dangereux : Séché renonce à racheter Flamme, malgré le feu vert obtenu",
+    "summary": "Séché Environnement a annoncé le 21 décembre 2026 l'abandon du rachat du groupe Flamme, spécialiste des déchets dangereux dans le nord de la France. Le projet, annoncé en juin 2025 pour environ 300 millions d'euros, avait pourtant été autorisé le 27 novembre par l'Autorité de la concurrence, à condition de céder un site d'incinération. Les discussions menées ensuite n'ont pas abouti. Le groupe ne donne pas de raison plus précise.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'opération visait la totalité de trois sociétés, A.R.F., Flamme Environnement et Flamme Assainissement, pour environ 300 millions d'euros.",
+      "L'Autorité de la concurrence exigeait la vente de l'incinérateur de Chauny, dans l'Aisne, car le nombre d'opérateurs locaux serait passé de trois à deux.",
+      "Les parties ont repris leurs discussions pour tenir compte de ces engagements, puis ont abandonné le projet moins d'un mois après l'autorisation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un projet vieux de dix-huit mois",
+        "text": "En juin 2025, Séché Environnement avait signé une promesse d'achat portant sur tout le capital du groupe Flamme, une entreprise familiale. Le prix annoncé était d'environ 300 millions d'euros. Flamme réalisait en 2024 environ 100 millions d'euros de chiffre d'affaires, avec environ 560 salariés. Sa filiale A.R.F. collecte et incinère des déchets dangereux dans les Hauts-de-France. Séché, coté à Paris, a réalisé 1,152 milliard d'euros de chiffre d'affaires en 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une autorisation sous conditions",
+        "text": "Le 27 novembre 2026, l'Autorité de la concurrence a donné son accord, avec des engagements. Autour des sites de Chauny et de Vendeuil, dans l'Aisne, le rachat n'aurait laissé que deux opérateurs d'incinération dédiée, Veolia et Séché, au lieu de trois. Séché devait donc vendre l'incinérateur de Chauny à un repreneur agréé. Il devait aussi donner à ce repreneur un accès à des capacités de traitement à Vendeuil, car Chauny n'est pas équipé pour les déchets dangereux solides."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'abandon",
+        "text": "Le jour de l'autorisation, Séché précisait que les discussions continuaient sur les termes de l'opération, notamment pour tenir compte de ces engagements. Le 21 décembre, il a indiqué qu'elles n'avaient pas permis de réaliser le projet, abandonné par les parties. Aucune autre explication n'a été donnée dans les comptes rendus que nous avons consultés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un feu vert n'est pas une vente",
+        "text": "L'accord d'une autorité de la concurrence lève un obstacle juridique, il n'oblige pas les parties à conclure. Et ses conditions peuvent changer l'intérêt de l'opération : ici, l'acheteur devait se séparer d'un site d'incinération, alors que l'accès à ces capacités était l'un des buts affichés du rachat. Il est plausible que cela ait pesé sur les négociations, mais aucune source consultée ne le confirme."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et maintenant ?",
+        "text": "Flamme reste indépendant de Séché et la vente de Chauny, liée au rachat, n'a plus lieu d'être imposée. Rien n'indique à ce stade si un autre acheteur est intéressé. Séché doit publier ses résultats annuels le 15 mars 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Autorité de la concurrence — Décision 26-DCC-231, 27 novembre 2026",
+        "url": "https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/secteur-des-dechets-dangereux-lautorite-de-la-concurrence-autorise-le-rachat"
+      },
+      {
+        "label": "Boursorama — Le rachat de Flamme par Séché Environnement part en fumée, 21 décembre 2026",
+        "url": "https://www.boursorama.com/bourse/actualites/le-rachat-de-flamme-par-seche-environnement-part-en-fumee-29feb7dd5c1f7c4cd42dabc1365e40c3"
+      },
+      {
+        "label": "ABC Bourse — Séché Environnement abandonne le projet d'acquisition, 21 décembre 2026",
+        "url": "https://www.abcbourse.com/marches/newsContent/707984"
+      },
+      {
+        "label": "Séché Environnement — Communiqué du 27 novembre 2026",
+        "url": "https://www.businesswire.com/news/home/20261127092149/fr"
+      },
+      {
+        "label": "Séché Environnement — Communiqué de juin 2025 sur la promesse d'achat",
+        "url": "https://www.businesswire.com/news/home/20250605913664/fr"
+      },
+      {
+        "label": "EUWID — Séché's planned takeover of Flamme group falls through, 22 décembre 2026",
+        "url": "https://www.euwid-recycling.com/news/business/seches-planned-takeover-of-flamme-group-falls-through/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Le feu vert d'une autorité de la concurrence oblige-t-il à conclure un rachat ?",
+        "answer": "Non. Il lève un obstacle juridique, mais les parties restent libres de ne pas conclure, par exemple si elles ne s'entendent pas sur les termes."
+      }
+    ]
+  },
+  {
+    "slug": "nigeria-des-passages-vers-le-niger-fermes-apres-l-arrivee-de-20-000-arabes",
+    "title": "Nigeria : des passages vers le Niger fermés après l'arrivée de 20 000 Arabes mahamid",
+    "summary": "Le président nigérian Bola Tinubu a ordonné la fermeture immédiate de certains points de passage avec le Niger, a annoncé son ministre de l'Intérieur le 21 décembre 2026. Plus de 20 000 personnes ont été enregistrées dans deux États du nord-est. Ce sont surtout des membres de la communauté arabe mahamid, que le Niger somme de partir avant le 31 décembre. Niamey invoque la sécurité ; Human Rights Watch dénonce une expulsion massive.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le ministre nigérian de l'Intérieur parle de plus de 20 000 personnes recensées dans les États de Yobe et de Borno, contre environ 13 000 une semaine plus tôt.",
+      "Le Niger accuse des Mahamid de trafic d'armes et de liens avec des groupes djihadistes, ce que des représentants de la communauté contestent.",
+      "Selon Human Rights Watch, beaucoup de Mahamid ont la nationalité nigérienne et sont privés depuis avril d'eau, d'école et de soins publics."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fermeture partielle",
+        "text": "Le ministre de l'Intérieur Olubunmi Tunji-Ojo a annoncé la mesure le lundi 21 décembre à Abuja. Elle concerne des passages choisis, dont la liste n'a pas été donnée, et non toute la frontière, longue d'environ 1 500 kilomètres. Le Nigeria crée aussi une force spéciale réunissant plusieurs services, dirigée par l'immigration. Les arrivants sont conduits dans des centres sécurisés. Selon le ministre, des groupes criminels et armés du bassin du lac Tchad cherchent à profiter de ces mouvements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui sont les Mahamid",
+        "text": "Les Mahamid, aussi appelés Arabes de Diffa, sont des éleveurs nomades ou semi-nomades présents au Niger, au Tchad et au Soudan. Une partie s'est installée dans le sud-est du Niger à partir des années 1970, en venant du Tchad. À la mi-novembre, les autorités nigériennes leur ont ordonné de quitter le pays avant le 31 décembre 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux versions s'opposent",
+        "text": "Le ministère nigérien de l'Intérieur décrit leur présence comme un problème croissant de sécurité nationale. Il cite l'occupation illégale de terres, de faux papiers, des trafics et des liens avec Boko Haram et un autre groupe djihadiste, l'ISWAP. Human Rights Watch rapporte de son côté que, depuis avril, des Mahamid ont perdu l'accès à l'eau, à l'école et aux soins publics, et que des papiers d'identité ont été confisqués. L'organisation demande l'arrêt immédiat des expulsions. La Commission africaine des droits de l'homme et des peuples a demandé leur suspension le 25 novembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'affaire dépasse deux pays",
+        "text": "Le nord-est du Nigeria subit déjà l'insurrection djihadiste. Fermer des passages peut faciliter le contrôle, mais aussi laisser des familles coincées entre un pays qui les expulse et un autre qui se ferme. Accuser une communauté entière pour les actes supposés de certains de ses membres pose en outre une question de droit : une expulsion collective, sans examen individuel, est justement ce que dénoncent les organisations de défense des droits."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faut surveiller",
+        "text": "Le Nigeria dit chercher une issue diplomatique. Le 22 décembre, son ministère des Affaires étrangères a reçu les ambassadeurs du Niger et du Tchad ainsi que des représentants de la Cédéao, l'organisation régionale ouest-africaine. L'échéance du 31 décembre pourrait provoquer de nouveaux départs. Les chiffres restent à prendre avec prudence : Human Rights Watch évoquait jusqu'à 14 000 personnes parties vers le Nigeria et le Tchad, moins que le total annoncé par Abuja."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via TimesLIVE — Nigeria shuts some Niger border crossings, 22 décembre 2026",
+        "url": "https://www.timeslive.co.za/news/africa/2026-12-22-nigeria-shuts-some-niger-border-crossings-over-refugee-influx/"
+      },
+      {
+        "label": "The Guardian Nigeria — Tinubu orders border closed, 21 décembre 2026",
+        "url": "https://guardian.ng/news/tinubu-orders-border-closed-over-influx-of-20000-arab-migrants-expelled-from-niger/"
+      },
+      {
+        "label": "Human Rights Watch — Niger: Arab Community Faces Mass Expulsion, 22 décembre 2026",
+        "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
+      },
+      {
+        "label": "Arab News — Nigeria closes border crossings with Niger, décembre 2026",
+        "url": "https://www.arabnews.pk/world/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads-3010711"
+      },
+      {
+        "label": "Afrik.com — Le Nigeria sollicite le Niger, le Tchad et la Cédéao, 23 décembre 2026",
+        "url": "https://www.afrik.com/le-nigeria-sollicite-le-niger-le-tchad-et-la-cedeao-face-a-l-afflux-des-arabes-mahamid"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Qui sont les Mahamid, aussi appelés Arabes de Diffa ?",
+        "answer": "Des éleveurs nomades ou semi-nomades présents au Niger, au Tchad et au Soudan, dont une partie s'est installée dans le sud-est du Niger à partir des années 1970."
+      }
+    ]
+  },
+  {
     "slug": "australie-la-banque-centrale-garde-son-taux-a-4-85-et-n-exclut-ni-hausse-ni",
     "title": "Australie : la banque centrale garde son taux à 4,85 % et n'exclut ni hausse ni baisse",
     "summary": "Le compte rendu publié le 22 décembre 2026 par la Banque de réserve d'Australie détaille sa décision du 8 décembre : laisser à l'unanimité son taux directeur à 4,85 %, après cinq hausses dans l'année. L'inflation atteint 4,9 % sur un an en octobre, loin de la cible de 2 à 3 %, mais le logement ralentit plus vite que prévu. L'emploi, en baisse deux mois de suite avant la réunion, a légèrement remonté en novembre. La banque centrale se dit prête à agir dans les deux sens en 2027, alors que les marchés misent plutôt sur des baisses. Faits tirés de la Banque de réserve d'Australie, du Bureau australien des statistiques et d'ABC News.",

@@ -1,5 +1,1121 @@
 [
   {
+    "slug": "vente-a-decouvert-comment-on-parie-sur-la-baisse-d-une-action-qu-on-ne-possede",
+    "title": "Vente à découvert : comment on parie sur la baisse d'une action qu'on ne possède pas",
+    "summary": "Vendre un titre emprunté, puis le racheter plus tard pour le rendre : c'est la vente à découvert. Elle rapporte si le cours baisse et peut coûter, en théorie, sans limite s'il monte. En Europe, un règlement de 2012 oblige à s'assurer que les titres seront livrés et à déclarer les positions importantes au régulateur.",
+    "topic": "finance",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le vendeur à découvert emprunte des actions, les vend, puis les rachète pour les rendre : il gagne si le cours a baissé entre-temps, il perd s'il a monté.",
+      "La perte n'a pas de plafond théorique, car le cours d'une action peut continuer à monter, alors qu'il ne peut pas descendre sous zéro.",
+      "Dans l'Union européenne, une position courte nette se déclare au régulateur dès 0,1 % du capital de l'entreprise et devient publique à partir de 0,5 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Vendre d'abord, acheter ensuite",
+        "text": "Dans un achat classique, on achète une action en espérant la revendre plus cher. La vente à découvert inverse l'ordre. L'investisseur emprunte des actions, en général par l'intermédiaire de son courtier, et les vend aussitôt. Plus tard, il en rachète le même nombre et les rend. Le régulateur américain, la SEC, donne cet exemple : une action empruntée et vendue 60 dollars, puis rachetée 40 dollars, laisse 20 dollars de gain par titre, avant les frais. Si elle monte à 80 dollars, l'investisseur perd 20 dollars par titre, plus les frais."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une perte sans plafond théorique",
+        "text": "Celui qui achète une action ne peut pas perdre plus que sa mise. Le vendeur à découvert, lui, s'expose à des pertes illimitées en théorie, puisque rien ne borne la hausse d'un cours. Il paie aussi des intérêts sur l'emprunt des titres. Et si l'entreprise verse un dividende pendant ce temps, il doit en verser le montant au prêteur."
+      },
+      {
+        "kind": "fait",
+        "heading": "À quoi elle sert",
+        "text": "Tous les vendeurs à découvert ne parient pas sur une chute. Certains cherchent à se couvrir : ils compensent le risque de baisse de titres qu'ils possèdent déjà. Le règlement européen reconnaît que la pratique joue, en temps normal, un rôle important pour la liquidité des marchés et la formation des prix. La manipulation des cours par ce moyen est en revanche interdite, rappelle la SEC."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas de vente sans titres trouvés",
+        "text": "Une vente est dite « à nu » quand le vendeur n'a pas emprunté les titres à temps pour les livrer. L'acheteur risque alors de ne rien recevoir. L'article 12 du règlement européen n'autorise la vente à découvert d'une action que dans trois cas : le vendeur a déjà emprunté le titre, il a un accord ferme pour l'obtenir, ou un tiers lui a confirmé que le titre a été localisé et que la livraison peut raisonnablement être attendue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des positions sous surveillance",
+        "text": "Le règlement s'intéresse à la position courte nette, c'est-à-dire au pari baissier restant une fois déduits les titres détenus. À partir de 0,1 % du capital, elle doit être déclarée au régulateur national, en France l'Autorité des marchés financiers, en un jour de Bourse au plus. Ce seuil était de 0,2 % avant le 31 janvier 2022. À partir de 0,5 %, le régulateur la publie. Chaque palier supplémentaire de 0,1 % déclenche une nouvelle déclaration."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Utile en temps calme, contestée en crise",
+        "text": "Le débat revient à chaque tempête. En septembre 2008, au plus fort de la crise financière, plusieurs États européens ont restreint ou interdit la vente à découvert dans l'urgence, de peur qu'elle n'aggrave la chute des actions, notamment bancaires. Le règlement garde cette possibilité, mais l'encadre : l'autorité nationale doit constater une menace sérieuse pour la stabilité financière ou la confiance, et la mesure ne doit pas nuire au marché plus qu'elle ne l'aide. Une position courte publiée indique donc un pari, pas une preuve que l'entreprise va mal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC, Investor.gov – Investor Bulletin: An Introduction to Short Sales",
+        "url": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-introduction-short-sales"
+      },
+      {
+        "label": "AMF – Short selling (règles européennes et seuils de déclaration)",
+        "url": "https://www.amf-france.org/en/news-publications/depth/short-selling"
+      },
+      {
+        "label": "ESMA – Règlement (UE) 236/2012, article 12 : ventes à découvert non couvertes",
+        "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/ssr/article-12-restrictions-uncovered-short-sales"
+      },
+      {
+        "label": "ESMA – Règlement (UE) 236/2012, considérants",
+        "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/ssr/recital"
+      },
+      {
+        "label": "ESMA – Règlement (UE) 236/2012, article 20 : restrictions en circonstances exceptionnelles",
+        "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/ssr/article-20-restrictions-short-selling-and"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une vente à découvert ?",
+        "answer": "Une opération qui consiste à vendre des titres empruntés, puis à les racheter plus tard pour les rendre."
+      },
+      {
+        "question": "Pourquoi la perte d'un vendeur à découvert est-elle théoriquement illimitée ?",
+        "answer": "Parce que rien ne borne la hausse du cours d'une action, qu'il devra racheter pour la rendre au prêteur."
+      },
+      {
+        "question": "Qu'est-ce qu'une vente à découvert « à nu » ?",
+        "answer": "Une vente dans laquelle le vendeur n'a pas emprunté les titres à temps pour pouvoir les livrer."
+      },
+      {
+        "question": "À partir de quel seuil une position courte nette sur une action devient-elle publique dans l'UE ?",
+        "answer": "À partir de 0,5 % du capital de l'entreprise ; elle est déclarée au régulateur dès 0,1 %."
+      }
+    ]
+  },
+  {
+    "slug": "droits-antidumping-comment-l-europe-taxe-un-produit-importe-vendu-trop-bas",
+    "title": "Droits antidumping : comment l'Europe taxe un produit importé vendu trop bas",
+    "summary": "Un prix bas ne suffit pas à parler de dumping. Il faut montrer que le produit est exporté moins cher que sa valeur normale, que l'industrie européenne en souffre et que l'un explique l'autre. L'enquête de la Commission dure 14 mois au plus, et les droits s'éteignent en principe après cinq ans.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le dumping compare deux prix : celui du produit exporté vers l'Europe et sa valeur normale, tirée du marché d'origine ou du coût de production augmenté d'un bénéfice.",
+      "Pour taxer, la Commission doit réunir quatre conditions : un dumping, un préjudice important, un lien de cause à effet, et des mesures qui ne vont pas contre l'intérêt de l'Union.",
+      "Le droit ne peut pas dépasser la marge de dumping et expire en principe au bout de cinq ans, sauf si un réexamen conclut que le problème risque de continuer ou de revenir."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Pas un prix bas, un écart de prix",
+        "text": "Une entreprise étrangère peut vendre moins cher parce qu'elle produit mieux ou à moindre coût. Le dumping est autre chose : elle exporte vers l'Union à un prix inférieur à la « valeur normale » du produit. Cette valeur est le prix pratiqué sur son marché d'origine ou, à défaut, un prix calculé à partir du coût de production et d'un bénéfice. Exemple fictif : une pièce vendue 100 euros dans son pays et exportée à 80 euros présente un écart de 20 euros. C'est la marge de dumping."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre conditions à réunir",
+        "text": "La Commission européenne doit établir quatre points avant d'agir. Il y a dumping de la part des producteurs du pays visé. L'industrie européenne subit un préjudice important. Ce préjudice est bien causé par le dumping. Enfin, les mesures ne vont pas contre l'intérêt de l'Union, car un droit protège les usines qui fabriquent le produit mais peut renchérir les achats de celles qui l'utilisent. Les règles de l'Organisation mondiale du commerce exigent aussi d'examiner les autres causes possibles du préjudice, pour ne pas les imputer aux importations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une enquête de 14 mois au plus",
+        "text": "Tout part en général d'une plainte de l'industrie européenne. Si elle contient assez de preuves, la Commission ouvre l'enquête dans les 45 jours. Elle envoie des questionnaires aux exportateurs, aux producteurs européens, aux importateurs et aux utilisateurs, puis vérifie les réponses, le plus souvent dans les comptes des entreprises. Des droits provisoires peuvent être imposés en cours de route. Les mesures définitives doivent intervenir dans les 14 mois. L'accord de l'OMC fixe pour sa part un maximum de 18 mois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un droit plafonné",
+        "text": "Le droit prend le plus souvent la forme d'un pourcentage de la valeur importée. Il peut aussi être un montant fixe ou un prix minimum. Il ne dépasse jamais la marge de dumping, et le règlement européen demande de le fixer plus bas si un droit moindre suffit à supprimer le préjudice. Sous 2 % de marge, la procédure est close. Un exportateur peut aussi proposer de s'engager sur un prix minimum, ce que la Commission est libre de refuser."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq ans, renouvelables",
+        "text": "Une mesure expire au bout de cinq ans, sauf si un réexamen conclut que le dumping et le préjudice risquent de continuer ou de réapparaître. Fin 2025, la Commission comptait 232 mesures de défense commerciale en vigueur, un total qui ne se limite pas à l'antidumping. Elle avait ouvert 32 nouvelles enquêtes dans l'année, avec une demande forte dans la chimie et la sidérurgie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil dont l'effet varie",
+        "text": "La Cour des comptes européenne a jugé en 2020 que la Commission appliquait bien ces règles, mais qu'elle n'évaluait pas régulièrement leur effet économique. Son constat change selon les secteurs : effet nettement positif pour les vélos électriques, soutien important pour l'acier, effet très limité pour les panneaux solaires. Un droit antidumping corrige un écart de prix ; il ne rend pas à lui seul une usine compétitive."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne – Mesures antidumping : définition, conditions et formes",
+        "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/trade-defence/anti-dumping-measures_en"
+      },
+      {
+        "label": "Commission européenne – Enquêtes antidumping : déroulement et délais",
+        "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/trade-defence/anti-dumping-measures/anti-dumping-investigations_en"
+      },
+      {
+        "label": "Règlement (UE) 2016/1036 – texte consultable sur legislation.gov.uk",
+        "url": "https://www.legislation.gov.uk/eur/2016/1036"
+      },
+      {
+        "label": "OMC – Accord antidumping : informations techniques",
+        "url": "https://www.wto.org/english/tratop_e/adp_e/antidum2_e.htm"
+      },
+      {
+        "label": "Commission européenne – Défense commerciale : bilan 2025 (18 septembre 2026)",
+        "url": "https://policy.trade.ec.europa.eu/news/demand-trade-defence-action-eu-commitment-tackle-unfair-trade-remain-strong-2025-2026-09-18_en?prefLang=ro"
+      },
+      {
+        "label": "Cour des comptes européenne – Rapport spécial 17/2020 sur la défense commerciale",
+        "url": "https://op.europa.eu/webpub/eca/special-reports/trade-defence-instruments-17-2020/en/index.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le dumping en commerce international ?",
+        "answer": "Le fait d'exporter un produit à un prix inférieur à sa valeur normale, tirée du marché d'origine ou du coût de production augmenté d'un bénéfice."
+      },
+      {
+        "question": "Quelles conditions l'UE doit-elle réunir pour imposer un droit antidumping ?",
+        "answer": "Un dumping, un préjudice important pour l'industrie européenne, un lien de cause à effet, et des mesures qui ne vont pas contre l'intérêt de l'Union."
+      },
+      {
+        "question": "Quel est le plafond d'un droit antidumping européen ?",
+        "answer": "La marge de dumping. Le droit doit même être plus bas si un droit moindre suffit à supprimer le préjudice."
+      },
+      {
+        "question": "Combien de temps dure un droit antidumping dans l'UE ?",
+        "answer": "Cinq ans en principe, sauf si un réexamen conclut que le dumping et le préjudice risquent de continuer ou de réapparaître."
+      }
+    ]
+  },
+  {
+    "slug": "enrichissement-de-l-uranium-pourquoi-0-7-ne-suffit-pas-a-la-plupart-des",
+    "title": "Enrichissement de l'uranium : pourquoi 0,7 % ne suffit pas à la plupart des réacteurs",
+    "summary": "Dans la nature, seul un atome d'uranium sur 140 environ est de l'uranium 235, celui dont se servent les réacteurs. L'enrichissement augmente cette part, le plus souvent entre 3 et 5 % pour le combustible des centrales. La même technique permet d'aller bien plus haut, ce qui en fait un sujet nucléaire autant que diplomatique.",
+    "topic": "energie",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'uranium naturel contient environ 0,72 % d'uranium 235 ; la plupart des réacteurs commerciaux ont besoin d'un combustible enrichi, sous 5 %.",
+      "La centrifugeuse sépare les deux formes d'uranium grâce à leur très faible écart de masse, 1,27 %, en répétant l'opération un grand nombre de fois.",
+      "Le seuil de 20 % sépare l'uranium faiblement enrichi de l'uranium hautement enrichi, utilisé surtout dans des réacteurs navals, des armes et certains réacteurs de recherche."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux uraniums presque identiques",
+        "text": "L'uranium extrait des mines mélange surtout deux isotopes, c'est-à-dire deux versions du même atome qui n'ont pas la même masse. L'uranium 238 domine largement. L'uranium 235 ne compte que pour environ 0,72 % du total, selon l'Agence internationale de l'énergie atomique. Or c'est lui que la plupart des réacteurs utilisent. Il faut donc en augmenter la proportion : c'est l'enrichissement. Les réacteurs canadiens de type CANDU font exception et fonctionnent sans uranium enrichi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Faire tourner un gaz très vite",
+        "text": "Les deux isotopes se comportent de la même façon en chimie. On les sépare donc par leur masse, qui ne diffère que de 1,27 %. L'uranium est d'abord transformé en gaz, l'hexafluorure d'uranium. Ce gaz tourne dans des cylindres à très grande vitesse : l'uranium 238, plus lourd, se déplace vers la paroi, tandis que l'uranium 235 reste plus près du centre, où on le recueille. L'opération est répétée jusqu'à la teneur voulue. Le gaz est ensuite reconverti en poudre d'oxyde d'uranium."
+      },
+      {
+        "kind": "fait",
+        "heading": "La fin d'un procédé très gourmand",
+        "text": "Une technique plus ancienne, la diffusion gazeuse, faisait passer le gaz à travers des parois percées de trous minuscules. Elle consommait environ 2 500 kilowattheures pour une unité de travail de séparation, l'unité qui mesure l'effort d'enrichissement. Une centrifugeuse moderne en demande environ 50, selon la World Nuclear Association, l'organisation du secteur. Les deux grandes usines américaines de diffusion ont fermé en 2001 et en 2013. En France, l'usine Georges Besse II d'Orano, au Tricastin, fonctionne par centrifugation depuis 2011."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des seuils qui changent tout",
+        "text": "Sous 20 % d'uranium 235, on parle d'uranium faiblement enrichi. Le combustible des centrales se situe entre 3 et 5 %. Entre 5 et 20 %, un combustible appelé HALEU est destiné à des réacteurs dits avancés. Au-dessus de 20 %, l'uranium est hautement enrichi : il sert surtout à la propulsion navale, aux armes nucléaires et à certains réacteurs de recherche."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'il reste après le tri",
+        "text": "Enrichir une partie de l'uranium revient à appauvrir l'autre. D'une tonne d'uranium naturel, on peut tirer 120 à 130 kilos d'uranium pour des centrales, d'après la World Nuclear Association. Le reste, dit appauvri, contient moins de 0,7 % d'uranium 235. Il est moins radioactif que l'uranium naturel et peut être stocké comme déchet de faible activité ou entrer dans un combustible mélangé, le MOX."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une technique, deux usages",
+        "text": "Rien ne distingue par nature une centrifugeuse civile d'une centrifugeuse militaire : c'est la teneur visée et la quantité produite qui comptent. Voilà pourquoi un pourcentage d'enrichissement peut devenir une affaire diplomatique. Il faut toutefois le lire avec prudence. Un taux élevé indique une matière plus sensible, pas à lui seul l'existence d'une arme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIEA – L'enrichissement de l'uranium expliqué",
+        "url": "https://www.iaea.org/node/120149"
+      },
+      {
+        "label": "NRC, régulateur nucléaire américain – Backgrounder on Uranium Enrichment",
+        "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-uranium-enrichment"
+      },
+      {
+        "label": "World Nuclear Association – Uranium Enrichment (mise à jour du 22 décembre 2026)",
+        "url": "https://www.world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment.aspx"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle part d'uranium 235 contient l'uranium naturel ?",
+        "answer": "Environ 0,72 %. Le reste est surtout de l'uranium 238."
+      },
+      {
+        "question": "À quel niveau enrichit-on l'uranium des centrales nucléaires ?",
+        "answer": "En général entre 3 et 5 % d'uranium 235."
+      },
+      {
+        "question": "Comment une centrifugeuse sépare-t-elle les isotopes de l'uranium ?",
+        "answer": "Elle fait tourner très vite un gaz d'uranium : l'uranium 238, plus lourd, va vers la paroi et l'uranium 235 reste plus près du centre."
+      },
+      {
+        "question": "Quel seuil sépare l'uranium faiblement enrichi de l'uranium hautement enrichi ?",
+        "answer": "20 % d'uranium 235."
+      },
+      {
+        "question": "Qu'est-ce que l'uranium appauvri ?",
+        "answer": "Ce qui reste après l'enrichissement : un uranium contenant moins de 0,7 % d'uranium 235."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-au-plomb-pourquoi-elles-se-recyclent-si-bien-et-a-quel-risque",
+    "title": "Batteries au plomb : pourquoi elles se recyclent si bien, et à quel risque",
+    "summary": "La vieille batterie de voiture est un modèle de recyclage : son plomb, son plastique et son acide se récupèrent. En 2024, tous les pays de l'Union européenne ont atteint l'objectif de 65 % de matière recyclée. Mais le plomb est toxique, et un recyclage sans contrôle contamine l'air, les sols et les enfants.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une batterie au plomb se démonte en trois flux : le plomb est refondu, le plastique redevient granulés, l'acide est neutralisé, transformé ou réutilisé.",
+      "En France, 84,3 % de la masse des batteries au plomb entrant en recyclage a été recyclée en 2024, contre 93,6 % en Italie et 65 % en Estonie, selon Eurostat.",
+      "Mal conduit, ce recyclage est une source majeure de pollution au plomb, un toxique auquel les jeunes enfants sont particulièrement vulnérables."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le premier usage du plomb",
+        "text": "La batterie au plomb équipe des véhicules et sert aussi d'alimentation de secours. Sa fabrication représente environ 85 % de la demande mondiale de plomb raffiné, indiquait en 2017 une note de l'Organisation mondiale de la santé. Une batterie moyenne peut contenir jusqu'à 10 kilos de plomb, d'après le Programme des Nations unies pour l'environnement. C'est donc un gisement concentré et facile à repérer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois matières, trois chemins",
+        "text": "À l'usine, la batterie est séparée en ses composants. Les pièces de plomb sont nettoyées, fondues et coulées en lingots, qui redeviennent des plaques de batterie. Le boîtier en polypropylène est lavé, fondu et transformé en granulés, vendus aux fabricants de boîtiers. L'acide sulfurique est neutralisé, converti en sulfate de sodium pour les lessives, le verre ou le textile, ou encore réutilisé dans des batteries neuves."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux élevés, à lire avec soin",
+        "text": "L'Europe mesure le rendement du recyclage : la part de la masse entrée en usine qui en ressort recyclée. En 2024, il atteignait 93,6 % en Italie, 84,3 % en France, 82,2 % en Allemagne et 65 % en Estonie. Pour le plomb seul, la France était à 89,7 %. Ce rendement ne dit pas combien de batteries usagées ont été collectées. Aux États-Unis, l'agence de l'environnement cite un taux de recyclage d'environ 99 %, qui repose sur une autre méthode : les deux chiffres ne se comparent pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ça marche",
+        "text": "Plusieurs raisons s'additionnent. Le plomb se prête bien au recyclage et garde une valeur marchande. Le produit est standard et lourd, donc rarement oublié dans un tiroir. Et la reprise est organisée : aux États-Unis, l'acheteur verse une consigne de 5 à 20 dollars, rendue quand il rapporte l'ancienne batterie, et des États interdisent de la jeter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le revers : un métal toxique",
+        "text": "Le recyclage par fusion émet des particules de plomb qui peuvent contaminer les environs si les émissions ne sont pas maîtrisées. Dans de nombreux pays à revenu plus faible, l'opération se fait à l'air libre, souvent en zone urbaine dense. Au Bangladesh, plus de 80 % du plomb est recyclé par un réseau informel, selon le Programme des Nations unies pour l'environnement. Le plomb s'accumule dans l'organisme et peut nuire au développement du cerveau des jeunes enfants."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Europe relève la barre",
+        "text": "Le règlement européen sur les batteries fixe un rendement de 75 % pour les batteries au plomb depuis la fin de 2025, contre 65 % auparavant. Il demande aussi de récupérer 90 % du plomb d'ici à la fin de 2027 et 95 % d'ici à la fin de 2031. À partir d'août 2031, les batteries neuves concernées devront contenir une part minimale de plomb recyclé, fixée à 85 %."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat – Recyclage des piles et accumulateurs (env_wasbat), mise à jour du 3 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasbat/default/table"
+      },
+      {
+        "label": "Eurostat – Statistics Explained : recyclage des batteries et accumulateurs",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Waste_statistics_-_recycling_of_batteries_and_accumulators"
+      },
+      {
+        "label": "Battery Council International – How a Lead Battery Is Recycled",
+        "url": "https://batterycouncil.org/battery-facts-and-applications/how-a-lead-battery-is-recycled/"
+      },
+      {
+        "label": "EPA, agence américaine de l'environnement – The Lead-Acid Battery Collection Network",
+        "url": "https://www.epa.gov/node/297088"
+      },
+      {
+        "label": "OPS/OMS – Recycling used lead-acid batteries, note pour le secteur de la santé, 2017",
+        "url": "https://www.paho.org/en/documents/recycling-used-lead-acid-batteries-brief-information-health-sector-2017"
+      },
+      {
+        "label": "PNUE – Used lead acid batteries",
+        "url": "https://www.unep.org/topics/chemicals-and-pollution-action/pollution-and-health/heavy-metals/used-lead-acid-batteries"
+      },
+      {
+        "label": "EUR-Lex – Synthèse du règlement (UE) 2023/1542 sur les batteries",
+        "url": "https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "rendement-pays",
+        "kind": "comparaison",
+        "headline": "Batteries au plomb : un rendement de recyclage variable selon les pays",
+        "source": {
+          "label": "Eurostat – Recyclage des piles et accumulateurs (env_wasbat), mise à jour du 3 décembre 2026",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasbat/default/table"
+        },
+        "asOf": "2024-12-31",
+        "note": "Ce rendement porte sur les batteries entrées en usine. Il ne mesure pas la part des batteries usagées qui a été collectée.",
+        "imageQuery": "car battery scrap",
+        "items": [
+          {
+            "value": 93.6,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Italie",
+            "period": "2024",
+            "denominator": "masse des batteries au plomb entrant en recyclage",
+            "decimals": 1
+          },
+          {
+            "value": 84.3,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2024",
+            "denominator": "masse des batteries au plomb entrant en recyclage",
+            "decimals": 1
+          },
+          {
+            "value": 82.2,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2024",
+            "denominator": "masse des batteries au plomb entrant en recyclage",
+            "decimals": 1
+          },
+          {
+            "value": 65,
+            "unit": "%",
+            "label": "Estonie",
+            "scope": "Estonie",
+            "period": "2024",
+            "denominator": "masse des batteries au plomb entrant en recyclage",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-matieres",
+        "kind": "explication",
+        "headline": "Trois matières sortent d'une batterie au plomb",
+        "source": {
+          "label": "Battery Council International – How a Lead Battery Is Recycled",
+          "url": "https://batterycouncil.org/battery-facts-and-applications/how-a-lead-battery-is-recycled/"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "lead ingots stack",
+        "steps": [
+          {
+            "label": "Le plomb",
+            "text": "Il est nettoyé, fondu et coulé en lingots pour refaire des plaques.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le plastique",
+            "text": "Le polypropylène est lavé, fondu et changé en granulés pour des boîtiers.",
+            "nature": "fait"
+          },
+          {
+            "label": "L'acide",
+            "text": "Il est neutralisé, converti en sulfate de sodium ou réutilisé.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "part-du-plomb",
+        "kind": "stat",
+        "headline": "Les batteries absorbent l'essentiel du plomb raffiné",
+        "source": {
+          "label": "OPS/OMS – Recycling used lead-acid batteries, note pour le secteur de la santé, 2017",
+          "url": "https://www.paho.org/en/documents/recycling-used-lead-acid-batteries-brief-information-health-sector-2017"
+        },
+        "asOf": "2017-01-31",
+        "note": "Valeur approximative donnée par l'OPS/OMS.",
+        "imageQuery": "automobile engine bay battery",
+        "measure": {
+          "value": 85,
+          "unit": "%",
+          "label": "Part des batteries au plomb dans la demande de plomb raffiné",
+          "scope": "Monde",
+          "period": "Note publiée en 2017",
+          "denominator": "demande mondiale de plomb raffiné"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles matières récupère-t-on dans une batterie au plomb ?",
+        "answer": "Le plomb, refondu en lingots, le plastique du boîtier, transformé en granulés, et l'acide, neutralisé, converti ou réutilisé."
+      },
+      {
+        "question": "Que mesure le rendement de recyclage des batteries en Europe ?",
+        "answer": "La part de la masse entrée en usine qui en ressort recyclée. Il ne dit pas combien de batteries usagées ont été collectées."
+      },
+      {
+        "question": "Quel était le rendement de recyclage des batteries au plomb en France en 2024 ?",
+        "answer": "84,3 % de la masse entrée en recyclage, selon Eurostat."
+      },
+      {
+        "question": "Pourquoi le recyclage informel des batteries au plomb est-il dangereux ?",
+        "answer": "Il libère du plomb, un toxique qui s'accumule dans l'organisme et peut nuire au développement du cerveau des jeunes enfants."
+      }
+    ]
+  },
+  {
+    "slug": "pfas-pourquoi-ces-polluants-eternels-ne-se-degradent-presque-pas",
+    "title": "PFAS : pourquoi ces « polluants éternels » ne se dégradent presque pas",
+    "summary": "Poêles antiadhésives, textiles imperméables, mousses anti-incendie : les PFAS sont partout parce qu'ils résistent à presque tout. Cette solidité, due à la liaison entre le carbone et le fluor, les fait aussi durer dans l'eau, les sols et le corps humain. L'Europe limite leur présence dans l'eau potable et étudie une restriction générale.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les PFAS forment une famille de plusieurs milliers de composés, dont la liaison carbone-fluor compte parmi les plus solides de la chimie organique.",
+      "Certains sont associés à des effets sur la santé, dont une hausse du cholestérol et des cancers, mais des données de santé n'existent que pour moins de 50 d'entre eux.",
+      "L'eau potable européenne doit respecter une limite de 0,10 microgramme par litre pour la somme de 20 PFAS, avec un contrôle systématique depuis janvier 2026."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une famille, pas un produit",
+        "text": "Le sigle désigne les substances per- et polyfluoroalkylées. Leur nombre dépend de la définition retenue : une base de l'OCDE en recense plus de 4 700, le dossier européen de restriction plus de 10 000 et la liste de l'agence américaine de l'environnement plus de 21 000. Elles sont utilisées depuis les années 1950 pour leurs qualités antiadhésives, imperméabilisantes et résistantes à la chaleur, dans des textiles, des emballages, des mousses anti-incendie ou des cosmétiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "La liaison qui ne cède pas",
+        "text": "Leur point commun est la liaison entre le carbone et le fluor, l'une des plus fortes de la chimie organique. C'est elle qui rend ces produits si stables, et si difficiles à éliminer. La plupart des PFAS persistent, ou se dégradent en d'autres composés qui persistent à leur tour. Le PFOS et le PFOA sont restreints depuis 2009 et 2020 par la convention internationale de Stockholm. On les retrouve pourtant encore dans l'environnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment on y est exposé",
+        "text": "Les PFAS contaminent l'eau, l'air, les sols et les sédiments, et s'accumulent dans la chaîne alimentaire. L'exposition passe par l'alimentation, notamment les produits de la mer, les œufs et les viandes, mais aussi par l'eau, l'air et les poussières. Certains métiers sont plus exposés que d'autres. On peut mesurer ces substances dans le sang, les urines ou les cheveux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on sait des effets",
+        "text": "L'agence sanitaire française, l'Anses, cite une hausse du cholestérol, des cancers et des effets sur la fertilité, le développement du fœtus, le foie et les reins. Fin 2023, le Centre international de recherche sur le cancer a classé le PFOA cancérogène pour l'humain et le PFOS peut-être cancérogène. Ces classements disent si une substance peut causer un cancer, pas la probabilité d'en avoir un à une dose donnée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une connaissance très inégale",
+        "text": "Des données de santé n'existent que pour moins de 50 PFAS, alors que la famille en compte des milliers. On ne peut donc ni étendre à tous les effets observés pour quelques-uns, ni conclure que les autres sont sans danger. C'est l'un des enjeux du débat : faut-il juger chaque substance séparément, ou traiter toute la famille à cause de sa persistance ?"
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que fait l'Europe",
+        "text": "Une directive de 2020 limite à 0,10 microgramme par litre la somme de 20 PFAS dans l'eau potable, et à 0,50 microgramme le total des PFAS. Les règles de surveillance s'appliquent depuis le 12 janvier 2026 : en cas de dépassement, les États doivent réduire les teneurs et informer le public. Une restriction générale, proposée en janvier 2023 par l'Allemagne, le Danemark, la Norvège, les Pays-Bas et la Suède, est aussi à l'étude. L'Agence européenne des produits chimiques a annoncé le 14 décembre 2026 avoir remis ses avis finaux à la Commission. Ils soutiennent une action européenne, avec des dérogations ciblées. La décision reste à prendre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anses – PFAS : des substances chimiques persistantes (22 octobre 2025)",
+        "url": "https://www.anses.fr/fr/content/pfas-substances-chimiques-persistantes"
+      },
+      {
+        "label": "Service de recherche du Parlement européen – Note sur les PFAS, juillet 2026",
+        "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791444.html"
+      },
+      {
+        "label": "Commission européenne – Nouvelles règles sur les PFAS dans l'eau potable (12 janvier 2026)",
+        "url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en"
+      },
+      {
+        "label": "The Acta Group – Avis finaux de l'ECHA remis à la Commission (21 décembre 2026)",
+        "url": "https://www.actagroup.com/echa-sends-final-rac-and-seac-opinions-on-proposed-pfas-restriction-to-the-ec/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi appelle-t-on les PFAS des « polluants éternels » ?",
+        "answer": "Parce que leur liaison carbone-fluor, l'une des plus fortes de la chimie organique, les rend très difficiles à dégrader."
+      },
+      {
+        "question": "Quelle est la limite européenne pour la somme de 20 PFAS dans l'eau potable ?",
+        "answer": "0,10 microgramme par litre."
+      },
+      {
+        "question": "Comment le PFOA est-il classé par le Centre international de recherche sur le cancer ?",
+        "answer": "Cancérogène pour l'humain, depuis fin 2023."
+      },
+      {
+        "question": "Pourquoi les effets des PFAS sur la santé restent-ils mal connus ?",
+        "answer": "Parce que des données de santé n'existent que pour moins de 50 d'entre eux, alors que la famille en compte des milliers."
+      }
+    ]
+  },
+  {
+    "slug": "societe-a-mission-quand-une-entreprise-inscrit-un-but-social-dans-ses-statuts",
+    "title": "Société à mission : quand une entreprise inscrit un but social dans ses statuts",
+    "summary": "Depuis la loi Pacte de 2019, une société française peut écrire dans ses statuts des objectifs sociaux et environnementaux, en plus du profit. Ce n'est pas une nouvelle forme juridique mais une « qualité », contrôlée par un organisme indépendant. Le contrôle porte sur les objectifs que l'entreprise s'est elle-même fixés.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une société à mission reste une société ordinaire : elle ajoute à ses statuts une raison d'être et des objectifs sociaux et environnementaux.",
+      "Un comité de mission suit ces objectifs en interne, et un organisme tiers indépendant les vérifie à intervalles réguliers.",
+      "Si les règles ou les objectifs ne sont pas respectés, un juge peut ordonner de retirer la mention « société à mission »."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une qualité, pas un nouveau statut juridique",
+        "text": "Une société cherche en principe à faire des bénéfices pour ses associés. Avec la qualité de société à mission, créée par la loi Pacte de 2019, elle ajoute à ce but des engagements sociaux et environnementaux. Bpifrance précise qu'il ne s'agit en aucun cas d'une nouvelle structure juridique : la société garde sa forme et complète ses statuts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'il faut écrire et déclarer",
+        "text": "L'article L. 210-10 du code de commerce pose plusieurs conditions. Les statuts doivent contenir une raison d'être, c'est-à-dire la ligne qui guide l'activité, puis un ou plusieurs objectifs sociaux et environnementaux. Ces objectifs doivent être assez précis pour être évalués. L'entreprise déclare ensuite sa qualité au greffe du tribunal de commerce, qui la publie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux niveaux de contrôle",
+        "text": "En interne, un comité de mission distinct des organes de direction, avec au moins un salarié, suit les engagements et présente un rapport chaque année. Les entreprises de moins de 50 salariés peuvent nommer à la place un simple référent. À l'extérieur, un organisme tiers indépendant rend un avis motivé. Sa première vérification a lieu dans les 18 mois à partir de 50 salariés, et dans les deux ans en dessous. Les suivantes ont lieu au moins tous les deux ans, avec un délai possible de trois ans pour les plus petites."
+      },
+      {
+        "kind": "fait",
+        "heading": "La sanction : perdre la mention",
+        "text": "Si une condition manque, ou si l'organisme conclut qu'un objectif n'est pas respecté, le ministère public ou toute personne intéressée peut saisir le président du tribunal. Celui-ci peut ordonner à la société de supprimer la mention « société à mission » de ses documents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un modèle encore minoritaire",
+        "text": "Le baromètre de l'Observatoire des sociétés à mission, présenté en mars 2026, en recensait 2 411, dont 370 nouvelles en 2025. En novembre 2026, une étude de la Communauté des entreprises à mission, de KPMG et de Mines Paris-PSL en comptait plus de 2 600."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la mention garantit, et ce qu'elle ne dit pas",
+        "text": "La mention garantit que des objectifs existent, qu'ils sont publics et qu'un tiers les examine. Elle ne permet pas de classer les entreprises entre elles : chacune choisit ses propres objectifs, plus ou moins ambitieux. Dans l'étude de novembre 2026, 38 % des sociétés disent avoir renoncé à quelque chose au nom de leur mission, par exemple à un client. Ce sont des réponses déclarées par les entreprises, dans une étude menée avec un réseau qui défend ce modèle : elles sont à lire avec cette réserve."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.Service-Public – Qualité de « société à mission »",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37408?lang=en"
+      },
+      {
+        "label": "Bpifrance Création – La qualité de « société à mission »",
+        "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/choix-du-statut-generalites/qualite-societe-a-mission"
+      },
+      {
+        "label": "Direction générale du Trésor – Projet de décret relatif aux sociétés à mission",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/111cc78c-11db-4e13-8acc-7a96667b4cd2/files/5334c430-eb4f-4ba5-8ca6-f5a962c0605a"
+      },
+      {
+        "label": "L'Info durable – 2 400 sociétés à mission : le 9e baromètre de l'Observatoire",
+        "url": "https://www.linfodurable.fr/entreprises/2-400-societes-mission-que-cache-vraiment-cette-montee-en-puissance-55661"
+      },
+      {
+        "label": "Cem, KPMG et Mines Paris-PSL – Étude sur l'impact du modèle de société à mission (novembre 2026)",
+        "url": "https://kpmg.com/fr/fr/media/press-releases/2026/11/societes-a-mission-impact-modele.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "nombre-societes-a-mission",
+        "kind": "stat",
+        "headline": "Sept ans après la loi Pacte, un modèle encore minoritaire",
+        "source": {
+          "label": "L'Info durable – 2 400 sociétés à mission : le 9e baromètre de l'Observatoire",
+          "url": "https://www.linfodurable.fr/entreprises/2-400-societes-mission-que-cache-vraiment-cette-montee-en-puissance-55661"
+        },
+        "asOf": "2026-03-24",
+        "imageQuery": "small company team meeting",
+        "measure": {
+          "value": 2411,
+          "unit": "sociétés",
+          "label": "Sociétés à mission recensées",
+          "scope": "France",
+          "period": "Baromètre présenté en mars 2026",
+          "decimals": 0
+        },
+        "context": "370 entreprises ont adopté cette qualité en 2025."
+      },
+      {
+        "id": "controle-societe-a-mission",
+        "kind": "explication",
+        "headline": "De l'écriture des statuts au contrôle extérieur",
+        "source": {
+          "label": "Entreprendre.Service-Public – Qualité de « société à mission »",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37408?lang=en"
+        },
+        "asOf": "2025-07-15",
+        "imageQuery": "auditor checking documents desk",
+        "steps": [
+          {
+            "label": "Écrire",
+            "text": "La société inscrit dans ses statuts une raison d'être et des objectifs sociaux et environnementaux.",
+            "nature": "fait"
+          },
+          {
+            "label": "Suivre",
+            "text": "Un comité de mission, avec au moins un salarié, présente un rapport chaque année.",
+            "nature": "fait"
+          },
+          {
+            "label": "Vérifier",
+            "text": "Un organisme tiers indépendant contrôle une première fois, dans les 18 mois à partir de 50 salariés.",
+            "nature": "fait"
+          },
+          {
+            "label": "Sanctionner",
+            "text": "Si les objectifs ne sont pas tenus, un tribunal peut faire retirer la mention.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "La société à mission est-elle une nouvelle forme juridique ?",
+        "answer": "Non. C'est une qualité : la société garde sa forme et complète ses statuts avec une raison d'être et des objectifs sociaux et environnementaux."
+      },
+      {
+        "question": "Quelle loi française a créé la société à mission ?",
+        "answer": "La loi Pacte, en 2019."
+      },
+      {
+        "question": "Qui vérifie de l'extérieur qu'une société à mission respecte ses objectifs ?",
+        "answer": "Un organisme tiers indépendant, qui rend un avis motivé à intervalles réguliers."
+      },
+      {
+        "question": "Que risque une société à mission qui ne respecte pas ses objectifs ?",
+        "answer": "Un juge peut lui ordonner de supprimer la mention « société à mission » de ses documents."
+      }
+    ]
+  },
+  {
+    "slug": "banque-africaine-de-developpement-comment-81-pays-garantissent-ses-prets-a-l",
+    "title": "Banque africaine de développement : comment 81 pays garantissent ses prêts à l'Afrique",
+    "summary": "La BAD finance des projets sur tout le continent grâce à une mécanique peu connue : ses États actionnaires promettent de l'argent qu'ils ne versent qu'en dernier recours. Cette garantie soutient sa note AAA. Pour les 37 pays les plus pauvres, un guichet séparé accorde des dons et des prêts à faible taux.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La BAD compte 81 pays actionnaires : 54 pays africains et 27 pays d'autres continents.",
+      "Sa solidité s'appuie notamment sur le capital appelable, une somme promise par les États et mobilisable en dernier recours.",
+      "Le Fonds africain de développement aide 37 pays à faible revenu, avec des dons, des garanties et des prêts à faible taux."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une banque née avec les indépendances",
+        "text": "L'accord qui crée la Banque africaine de développement est ouvert à la signature à Khartoum, au Soudan, le 4 août 1963. Il entre en vigueur le 10 septembre 1964, et la banque démarre ses activités le 1er juillet 1966. Sa mission est de contribuer au développement économique durable et au progrès social de ses membres africains. Elle compte aujourd'hui 81 pays actionnaires, dont 54 africains et 27 d'autres continents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le capital appelable, une promesse des États",
+        "text": "Le capital de la BAD se compose d'une part appelée et d'une part appelable. La seconde n'est pas versée d'avance : c'est une mesure de dernier recours, que la banque peut réclamer à ses actionnaires pour tenir ses engagements. En 2024, les gouverneurs ont augmenté ce capital appelable de 117 milliards de dollars. Le capital autorisé est ainsi passé de 201 à 318 milliards de dollars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la note AAA compte",
+        "text": "AAA est la meilleure note de crédit. L'agence Fitch l'a confirmée en juin 2026 pour la BAD, en s'appuyant surtout sur le soutien de ses actionnaires non africains. Une partie de ces pays est elle-même notée AAA, et l'agence compare leurs promesses à la dette de la banque. Quand des actionnaires perdent leur AAA, comme les États-Unis, cette garantie vaut moins : c'est l'une des raisons de la hausse décidée en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un second guichet pour les pays les plus pauvres",
+        "text": "Tous les pays ne peuvent pas emprunter aux mêmes conditions. Le Fonds africain de développement, créé en 1972, fournit des dons, des garanties et des prêts à faible taux d'intérêt à 37 pays à faible revenu. Il est réalimenté tous les trois ans par des partenaires. En décembre 2025, à Londres, 43 d'entre eux ont promis 11 milliards de dollars, soit 23 % de plus que lors du cycle précédent."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une force, et une dépendance",
+        "text": "Ce montage permet à la banque de s'appuyer sur la solidité de pays bien mieux notés que beaucoup de ses emprunteurs. Il la rend aussi dépendante d'eux : si leur note baisse ou si leurs contributions diminuent, sa marge se réduit. Fitch s'attend d'ailleurs à ce que cette couverture faiblisse un peu dans les deux ans, à mesure que les prêts augmentent. L'agence note aussi que les prêts non performants sont passés de 1,9 % à 2,2 % en 2025."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque africaine de développement – Présentation du Groupe et de son capital",
+        "url": "https://www.afdb.org/fr/node/13"
+      },
+      {
+        "label": "Banque africaine de développement – Histoire de l'institution",
+        "url": "https://www.afdb.org/fr/node/15"
+      },
+      {
+        "label": "Banque africaine de développement, via AllAfrica – Hausse de 117 milliards de dollars du capital exigible (juin 2024)",
+        "url": "https://fr.allafrica.com/stories/202406100734.html"
+      },
+      {
+        "label": "Banque africaine de développement, via AllAfrica – Cinq questions clés sur le Fonds africain de développement (décembre 2025)",
+        "url": "https://fr.allafrica.com/stories/202512190023.html"
+      },
+      {
+        "label": "Fratmat.info, via AllAfrica – Le FAD lève 11 milliards de dollars (23 décembre 2025)",
+        "url": "https://fr.allafrica.com/stories/202512230578.html"
+      },
+      {
+        "label": "Gouvernement du Luxembourg – Projet de loi n° 8621 sur la BAD et le FAD (mai 2026)",
+        "url": "https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/8621/20260526_Depot.pdf"
+      },
+      {
+        "label": "MarketForces Africa – Fitch confirme la note AAA de la BAD (11 juin 2026)",
+        "url": "https://dmarketforces.com/fitch-affirms-african-development-bank-at-aaa-outlook-stable/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "actionnaires-bad",
+        "kind": "comparaison",
+        "headline": "Une banque africaine, avec des actionnaires d'autres continents",
+        "source": {
+          "label": "Banque africaine de développement – Présentation du Groupe et de son capital",
+          "url": "https://www.afdb.org/fr/node/13"
+        },
+        "asOf": "2026-12-20",
+        "imageQuery": "national flags row conference",
+        "items": [
+          {
+            "value": 54,
+            "unit": "pays",
+            "label": "Pays africains",
+            "scope": "Actionnaires de la BAD",
+            "period": "Décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 27,
+            "unit": "pays",
+            "label": "Pays d'autres continents",
+            "scope": "Actionnaires de la BAD",
+            "period": "Décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "capital-autorise-bad",
+        "kind": "comparaison",
+        "headline": "En 2024, les États ont relevé la garantie de la banque",
+        "source": {
+          "label": "Banque africaine de développement, via AllAfrica – Hausse de 117 milliards de dollars du capital exigible (juin 2024)",
+          "url": "https://fr.allafrica.com/stories/202406100734.html"
+        },
+        "asOf": "2024-06-10",
+        "note": "La hausse porte sur du capital exigible : des sommes promises, pas versées.",
+        "imageQuery": "bank vault door",
+        "items": [
+          {
+            "value": 201,
+            "unit": "milliards de dollars",
+            "label": "Avant la hausse",
+            "scope": "Capital autorisé de la BAD",
+            "period": "2024",
+            "decimals": 0
+          },
+          {
+            "value": 318,
+            "unit": "milliards de dollars",
+            "label": "Après la hausse",
+            "scope": "Capital autorisé de la BAD",
+            "period": "2024",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "reconstitution-fad-17",
+        "kind": "stat",
+        "headline": "Ce que les partenaires ont promis au guichet des pays les plus pauvres",
+        "source": {
+          "label": "Fratmat.info, via AllAfrica – Le FAD lève 11 milliards de dollars (23 décembre 2025)",
+          "url": "https://fr.allafrica.com/stories/202512230578.html"
+        },
+        "asOf": "2025-12-16",
+        "imageQuery": "rural water pump Africa",
+        "measure": {
+          "value": 11,
+          "unit": "milliards de dollars",
+          "label": "Contributions promises au FAD",
+          "scope": "37 pays africains à faible revenu",
+          "period": "Session de Londres, décembre 2025",
+          "decimals": 0
+        },
+        "context": "C'est 23 % de plus que lors de la reconstitution précédente."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de pays sont actionnaires de la Banque africaine de développement ?",
+        "answer": "81 : 54 pays africains et 27 pays d'autres continents."
+      },
+      {
+        "question": "Qu'est-ce que le capital appelable d'une banque de développement ?",
+        "answer": "De l'argent promis par les États actionnaires, que la banque ne réclame qu'en dernier recours pour tenir ses engagements."
+      },
+      {
+        "question": "À quoi sert le Fonds africain de développement ?",
+        "answer": "À fournir des dons, des garanties et des prêts à faible taux à 37 pays africains à faible revenu."
+      },
+      {
+        "question": "En quelle année la Banque africaine de développement a-t-elle lancé ses activités ?",
+        "answer": "En 1966, le 1er juillet, après un accord ouvert à la signature à Khartoum en 1963."
+      }
+    ]
+  },
+  {
+    "slug": "marees-pourquoi-la-lune-bien-plus-petite-que-le-soleil-commande-a-l-ocean",
+    "title": "Marées : pourquoi la Lune, bien plus petite que le Soleil, commande à l'océan",
+    "summary": "Sur les côtes françaises de l'Atlantique et de la Manche, la mer monte et descend deux fois par jour. La Lune en est la première cause, parce qu'elle est proche. Quand elle s'aligne avec le Soleil, les marées grandissent : c'est ce que résume le coefficient de marée, de 20 à 120.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Lune produit un effet de marée environ deux fois plus fort que celui du Soleil, car elle est beaucoup plus proche de la Terre.",
+      "À la pleine et à la nouvelle Lune, les deux astres s'alignent et les marées sont fortes ; aux quartiers, elles sont faibles.",
+      "La forme des côtes et des fonds change tout : la mer peut varier d'une quinzaine de mètres dans certaines baies."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux renflements d'eau",
+        "text": "La Lune attire l'eau des océans, mais pas partout avec la même force : le côté de la Terre tourné vers elle est plus proche que le côté opposé. L'attraction de la Lune et le mouvement de la Terre se combinent en une force, dite de marée, qui met l'eau en mouvement. Dans un modèle simplifié, elle dessine deux renflements, l'un vers la Lune, l'autre à l'opposé. Deux pleines mers se suivent en moyenne toutes les 12 heures et 25 minutes."
+      },
+      {
+        "kind": "fait",
+        "heading": "La distance l'emporte sur la taille",
+        "text": "L'attraction du Soleil sur la Terre est plus de 177 fois supérieure à celle de la Lune. Mais l'effet de marée diminue avec le cube de la distance, c'est-à-dire très vite, et le Soleil est environ 390 fois plus loin. Résultat : sa force de marée n'atteint qu'à peu près la moitié de celle de la Lune."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vives-eaux et mortes-eaux",
+        "text": "À la nouvelle et à la pleine Lune, la Terre, la Lune et le Soleil sont alignés. Leurs effets s'ajoutent : ce sont les vives-eaux, les plus grandes marées du cycle. Au premier et au dernier quartier, les deux astres tirent à angle droit et leurs effets se contrarient : ce sont les mortes-eaux. Les marées les plus fortes de l'année arrivent près des équinoxes, en mars et en septembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Lire un coefficient de marée",
+        "text": "En France, l'ampleur de la marée se résume par un coefficient, calculé pour Brest et utilisé sur les côtes métropolitaines. Il va de 20, pour une morte-eau extrême, à 120, pour une vive-eau extrême. La valeur 100 correspond à la moyenne des vives-eaux d'équinoxe. Au-dessus de 70, on parle de vive-eau. Ce système est propre à la France."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le ciel ne suffit pas à prévoir la mer",
+        "text": "Un même coefficient ne donne pas la même hauteur d'eau partout. Les larges plateaux côtiers et les baies en entonnoir amplifient la marée, jusqu'à une quinzaine de mètres dans la baie du Mont-Saint-Michel ou celle de Fundy, au Canada. Certaines régions, comme le golfe du Mexique, n'ont qu'une marée par jour. La météo s'en mêle aussi : le vent et la pression de l'air peuvent décaler le niveau de quelques dizaines de centimètres, sans qu'on puisse le prévoir longtemps à l'avance. Sur le littoral, il faut donc consulter l'horaire local et le bulletin météo, pas seulement le coefficient."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMCCE (Observatoire de Paris) – La marée lunaire",
+        "url": "https://www.imcce.fr/newsletter/docs/2015_03_Maree_lunaire.pdf"
+      },
+      {
+        "label": "Shom, réseau Refmar – Fiche sur la prédiction de la marée",
+        "url": "https://refmar.shom.fr/sites/default/files/2025-01/GT-TSH_CatD_Fiche_Prediction_maree.pdf"
+      },
+      {
+        "label": "NOAA – What causes tides ?",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      },
+      {
+        "label": "NOAA – What affects tides in addition to the sun and moon ?",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html"
+      },
+      {
+        "label": "Aviso – Dossier sur les marées",
+        "url": "https://mobile.aviso.altimetry.fr/fileadmin/documents/kiosque/dossiers/marees_fr.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "echelle-coefficients-maree",
+        "kind": "comparaison",
+        "headline": "De la marée la plus faible à la plus forte, l'échelle des coefficients",
+        "source": {
+          "label": "Shom, réseau Refmar – Fiche sur la prédiction de la marée",
+          "url": "https://refmar.shom.fr/sites/default/files/2025-01/GT-TSH_CatD_Fiche_Prediction_maree.pdf"
+        },
+        "asOf": "2025-01-31",
+        "imageQuery": "tide gauge harbour",
+        "items": [
+          {
+            "value": 20,
+            "unit": "(coefficient)",
+            "label": "Morte-eau extrême",
+            "scope": "Calculé pour Brest",
+            "period": "Valeurs de référence",
+            "decimals": 0
+          },
+          {
+            "value": 45,
+            "unit": "(coefficient)",
+            "label": "Morte-eau moyenne",
+            "scope": "Calculé pour Brest",
+            "period": "Valeurs de référence",
+            "decimals": 0
+          },
+          {
+            "value": 95,
+            "unit": "(coefficient)",
+            "label": "Vive-eau moyenne",
+            "scope": "Calculé pour Brest",
+            "period": "Valeurs de référence",
+            "decimals": 0
+          },
+          {
+            "value": 120,
+            "unit": "(coefficient)",
+            "label": "Vive-eau extrême",
+            "scope": "Calculé pour Brest",
+            "period": "Valeurs de référence",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "vives-eaux-mortes-eaux",
+        "kind": "explication",
+        "headline": "Deux positions des astres, deux sortes de marées",
+        "source": {
+          "label": "IMCCE (Observatoire de Paris) – La marée lunaire",
+          "url": "https://www.imcce.fr/newsletter/docs/2015_03_Maree_lunaire.pdf"
+        },
+        "asOf": "2015-03-31",
+        "imageQuery": "full moon over sea",
+        "steps": [
+          {
+            "label": "Astres alignés",
+            "text": "À la nouvelle et à la pleine Lune, les effets de la Lune et du Soleil s'ajoutent : ce sont les vives-eaux.",
+            "nature": "fait"
+          },
+          {
+            "label": "Astres à angle droit",
+            "text": "Au premier et au dernier quartier, ils se contrarient : ce sont les mortes-eaux.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi la Lune agit-elle plus que le Soleil sur les marées ?",
+        "answer": "Parce qu'elle est beaucoup plus proche : l'effet de marée diminue très vite avec la distance."
+      },
+      {
+        "question": "Quand se produisent les marées de vives-eaux ?",
+        "answer": "À la nouvelle et à la pleine Lune, quand la Terre, la Lune et le Soleil sont alignés."
+      },
+      {
+        "question": "Entre quelles valeurs varie le coefficient de marée ?",
+        "answer": "Entre 20, pour une morte-eau extrême, et 120, pour une vive-eau extrême."
+      },
+      {
+        "question": "Combien de temps sépare en moyenne deux pleines mers ?",
+        "answer": "Environ 12 heures et 25 minutes."
+      }
+    ]
+  },
+  {
+    "slug": "immunite-diplomatique-ce-qu-elle-protege-et-comment-un-pays-peut-quand-meme",
+    "title": "Immunité diplomatique : ce qu'elle protège, et comment un pays peut quand même réagir",
+    "summary": "Un diplomate ne peut être ni arrêté ni jugé au pénal dans le pays où il est en poste. Cette règle, fixée à Vienne en 1961, protège la fonction et non la personne. Le pays d'accueil garde un moyen d'agir : exiger son départ, sans même avoir à se justifier.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Convention de Vienne de 1961 interdit d'arrêter un diplomate et d'entrer dans une ambassade sans l'accord de son chef.",
+      "L'immunité appartient à l'État qui envoie le diplomate : lui seul peut y renoncer, et de façon expresse.",
+      "Le pays d'accueil peut déclarer un diplomate persona non grata à tout moment, sans donner ses raisons."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une vieille coutume devenue traité",
+        "text": "Protéger les envoyés étrangers est une pratique qui remonte à l'Antiquité. Elle a été mise par écrit dans la Convention de Vienne sur les relations diplomatiques, signée le 18 avril 1961 et entrée en vigueur le 24 avril 1964. Elle compte 193 parties, soit presque tous les États du monde. Son préambule en donne le but : non pas avantager des individus, mais permettre aux ambassades de remplir leur mission."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'immunité interdit",
+        "text": "Le diplomate est inviolable : il ne peut être ni arrêté ni détenu. Il échappe à la justice pénale du pays où il est en poste. En matière civile, l'immunité a des exceptions, par exemple pour un immeuble privé ou une activité commerciale privée. L'ambassade est protégée elle aussi : la police locale ne peut y entrer sans l'accord du chef de mission. La valise diplomatique, qui transporte le courrier officiel, ne peut être ni ouverte ni retenue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une protection, pas un permis",
+        "text": "Les diplomates ont le devoir de respecter les lois du pays d'accueil et de ne pas se mêler de ses affaires intérieures. L'immunité ne les met pas non plus à l'abri de la justice de leur propre pays. Et leur gouvernement peut lever cette protection, à condition de le faire expressément."
+      },
+      {
+        "kind": "fait",
+        "heading": "Persona non grata, la réponse prévue",
+        "text": "Le pays d'accueil peut à tout moment, et sans motiver sa décision, déclarer un diplomate persona non grata, c'est-à-dire indésirable. L'État qui l'a envoyé doit alors le rappeler ou mettre fin à ses fonctions. Dans les cas les plus graves, un pays peut aussi rompre les relations diplomatiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Téhéran, 1979 : la règle devant les juges",
+        "text": "Le 4 novembre 1979, des militants attaquent l'ambassade des États-Unis à Téhéran et prennent son personnel en otage. Le 24 mai 1980, la Cour internationale de Justice juge que l'Iran a violé ses obligations : il n'a rien fait pour empêcher l'attaque, puis ses autorités ont approuvé la situation. Pour la Cour, un État qui reproche des activités illicites à des diplomates dispose de moyens prévus par le droit : les déclarer persona non grata ou rompre les relations."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi les États acceptent cette contrainte",
+        "text": "Chaque pays envoie des diplomates et en reçoit. Protéger ceux des autres est donc aussi une façon de protéger les siens. Cette réciprocité aide à comprendre pourquoi la règle est si largement acceptée, malgré son coût : quand un diplomate est soupçonné d'un délit et que son pays refuse de lever l'immunité, les victimes peuvent rester sans procès sur place."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nations Unies, Recueil des Traités – Convention de Vienne sur les relations diplomatiques (texte français)",
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20500/volume-500-I-7310-French.pdf"
+      },
+      {
+        "label": "Nations Unies, Collection des Traités – État de la Convention de Vienne de 1961",
+        "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20III/iii-3.en.pdf"
+      },
+      {
+        "label": "ONU, Médiathèque de droit international – Introduction à la Convention de Vienne de 1961",
+        "url": "https://legal.un.org/avl/pdf/ha/vcdr/vcdr_f.pdf"
+      },
+      {
+        "label": "Moniteur belge, Justel – Convention de Vienne du 18 avril 1961",
+        "url": "https://www.ejustice.just.fgov.be/img_l/pdf/1961/04/18/1961041868_F.pdf"
+      },
+      {
+        "label": "Cour internationale de Justice – Résumé de l'arrêt du 24 mai 1980 (États-Unis c. Iran)",
+        "url": "https://www.icj-cij.org/fr/node/103803"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel traité fixe les règles de l'immunité diplomatique ?",
+        "answer": "La Convention de Vienne sur les relations diplomatiques, signée le 18 avril 1961."
+      },
+      {
+        "question": "Que signifie « persona non grata » pour un diplomate ?",
+        "answer": "Le pays d'accueil le déclare indésirable, sans avoir à se justifier ; son État doit le rappeler ou mettre fin à ses fonctions."
+      },
+      {
+        "question": "Qui peut lever l'immunité d'un diplomate ?",
+        "answer": "L'État qui l'a envoyé, et il doit le faire expressément."
+      },
+      {
+        "question": "La police locale peut-elle entrer librement dans une ambassade ?",
+        "answer": "Non. Il lui faut l'accord du chef de mission."
+      }
+    ]
+  },
+  {
     "slug": "ukraine-l-ue-verse-9-82-milliards-d-euros-et-boucle-presque-son-pret-de-2026",
     "title": "Ukraine : l'UE verse 9,82 milliards d'euros et boucle presque son prêt de 2026",
     "summary": "Le 22 décembre 2026, la Commission européenne a versé près de 10 milliards d'euros à l'Ukraine : 8,37 milliards pour la défense et 1,45 milliard pour le budget de l'État. Plus de 44,7 des 45 milliards prévus en 2026 sont désormais payés. Il manque 256 millions, liés à des réformes que Kiev n'a pas achevées et qu'elle a douze mois pour terminer. Pour 2027, 45 milliards sont déjà prévus, mais la Commission estime le besoin de financement restant à 70 milliards. Faits tirés de la Commission européenne et du Kyiv Independent.",

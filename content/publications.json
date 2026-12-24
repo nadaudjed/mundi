@@ -1,5 +1,762 @@
 [
   {
+    "slug": "refugies-d-ukraine-4-38-millions-de-personnes-protegees-dans-l-ue-la-pologne-en",
+    "title": "Réfugiés d'Ukraine : 4,38 millions de personnes protégées dans l'UE, la Pologne en perd",
+    "summary": "Au 31 octobre 2026, 4,38 millions de personnes ayant fui l'Ukraine avaient une protection temporaire dans l'UE, selon les chiffres publiés par Eurostat le 22 décembre. Le total monte à peine, de 0,3 % en un mois. L'Allemagne en accueille près de trois sur dix. Rapporté à la population, c'est la Slovaquie qui en accueille le plus. Faits tirés d'Eurostat, du ministère ukrainien de la Politique sociale et de l'administration lettone des migrations.",
+    "topic": "economie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le nombre de bénéficiaires a augmenté de 13 345 en octobre 2026, soit 0,3 % de plus qu'à la fin de septembre.",
+      "L'Allemagne en compte 1 306 865 et la Pologne 848 285, mais la Pologne en a perdu 10 260 en un mois.",
+      "La protection est prolongée jusqu'au 4 mars 2028, avec une condition nouvelle sur les obligations militaires pour les nouveaux demandeurs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un total presque stable",
+        "text": "Au 31 octobre 2026, 4,38 millions de personnes venues d'Ukraine avaient une protection temporaire dans l'Union européenne. Eurostat a publié ce chiffre le 22 décembre. C'est 13 345 personnes de plus qu'à la fin de septembre, soit une hausse de 0,3 %. Le nombre a augmenté dans 22 des 26 pays dont les données sont disponibles."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Allemagne monte, la Pologne baisse",
+        "text": "L'Allemagne accueille 1 306 865 bénéficiaires, soit 29,8 % du total européen. La Pologne suit avec 848 285 personnes, soit 19,4 %. Mais les deux pays évoluent en sens contraire : 6 795 personnes de plus en Allemagne en un mois, 10 260 de moins en Pologne. La baisse est bien plus petite en Lituanie, en France et au Luxembourg."
+      },
+      {
+        "kind": "fait",
+        "heading": "Par habitant, l'image change",
+        "text": "La Slovaquie arrive en tête avec 28,2 bénéficiaires pour mille habitants, devant Chypre (27,5) et la Pologne (23,3). La moyenne de l'UE est de 9,7. Les femmes adultes représentent 44,1 % des bénéficiaires, les hommes adultes 28,0 % et les mineurs 27,9 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des droits prolongés, une condition en plus",
+        "text": "Ce statut donne accès au logement, au travail, aux soins et à l'école. Il a été activé en mars 2022 et court désormais jusqu'au 4 mars 2028. Depuis le 31 juillet 2026, une personne qui le demande pour la première fois doit prouver qu'elle respecte ses obligations militaires en Ukraine, ou qu'elle en est exemptée. La règle ne touche pas ceux qui étaient déjà protégés sans interruption."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce chiffre compte pour l'économie",
+        "text": "Ces personnes ont le droit de travailler tout de suite, sans attendre la fin d'une procédure d'asile. Leur répartition pèse donc sur le marché du travail, l'école et le logement de chaque pays. Le nombre total compte moins que la part dans la population : l'Allemagne accueille le plus de monde, mais l'effort est proportionnellement plus fort en Slovaquie."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que ces données ne disent pas",
+        "text": "Une baisse ne prouve pas des retours en Ukraine. Eurostat précise que les pays ne radient pas les bénéficiaires de la même façon, ce qui peut créer de fortes baisses d'un mois à l'autre. Le chiffre tchèque d'octobre manquait : celui de septembre a servi à estimer le total européen. En France, les mineurs ne sont en général pas comptés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Temporary protection for 4.38 million in October 2026, 22 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3"
+      },
+      {
+        "label": "Ministère ukrainien de la Politique sociale — L'UE prolonge la protection temporaire jusqu'en 2028, 31 juillet 2026",
+        "url": "https://www.msp.gov.ua/en/press-center/news/ye-prodovzhyv-zakhyst-ukrayintsyam-2028-eng"
+      },
+      {
+        "label": "Office letton de la citoyenneté et des migrations — EU extends temporary protection until 2028, 12 août 2026",
+        "url": "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "À quoi donne droit la protection temporaire dans l'UE ?",
+        "answer": "Elle donne accès au logement, au travail, aux soins et à l'école, sans attendre la fin d'une procédure d'asile."
+      }
+    ]
+  },
+  {
+    "slug": "azerbaidjan-la-banque-centrale-garde-son-taux-a-6-5-avec-une-inflation-a-5-5",
+    "title": "Azerbaïdjan : la banque centrale garde son taux à 6,5 %, avec une inflation à 5,5 %",
+    "summary": "Le 23 décembre 2026, la Banque centrale d'Azerbaïdjan a laissé son taux de refinancement à 6,5 %. Les prix montent de 5,5 % sur un an, dans la fourchette qu'elle vise. Elle juge que le risque vient surtout de l'étranger et dit pouvoir abaisser sa prévision d'inflation pour 2027. Faits tirés de Trend, de Report et de bne IntelliNews.",
+    "topic": "finance",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux de refinancement reste à 6,5 %, dans un couloir compris entre 5 % et 7,5 %.",
+      "En novembre 2026, l'inflation annuelle était de 5,5 % et l'inflation sous-jacente de 4,6 %, pour une cible comprise entre 2 % et 6 %.",
+      "La banque centrale garde ses prévisions d'inflation pour 2026 et 2027, mais dit pouvoir abaisser celle de 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un statu quo pour finir l'année",
+        "text": "La Banque centrale d'Azerbaïdjan a annoncé le 23 décembre 2026 qu'elle ne changeait pas son taux de refinancement : il reste à 6,5 %. Le plancher de son couloir de taux demeure à 5 % et le plafond à 7,5 %. Le taux était déjà à ce niveau lors de la décision précédente, le 29 octobre. C'était la dernière décision prévue de l'année. Sur l'ensemble de 2026, le taux a baissé de 0,25 point."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation dans la cible, vers le haut",
+        "text": "Les prix ont augmenté de 5,5 % sur un an en novembre, comme en septembre. L'inflation sous-jacente, qui écarte les prix les plus instables, est à 4,6 %, contre 4,9 % en septembre. La banque centrale vise 4 %, avec une marge de deux points de chaque côté. L'inflation se trouve donc dans la fourchette, mais dans sa moitié haute."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ne pas baisser le taux",
+        "text": "L'écart entre les deux mesures donne un indice. Si l'inflation sous-jacente est plus basse, la hausse vient surtout de produits particuliers, ici l'alimentation, et moins d'une demande trop forte dans le pays. Un taux plus élevé agit peu sur le prix d'un aliment importé. Mais baisser trop tôt serait risqué si ces hausses se propageaient aux autres prix."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le risque vient surtout du dehors",
+        "text": "La banque centrale dit que la demande intérieure ne devrait pas ajouter de pression sur les prix. Elle surveille surtout les cours mondiaux des matières premières, qui peuvent arriver dans le pays par ses partenaires commerciaux. L'effet dépend aussi de la valeur du manat, la monnaie nationale, face aux autres monnaies."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le pétrole, coussin et point faible",
+        "text": "En octobre, la banque centrale prévoyait un excédent courant de 8,5 milliards de dollars en 2026, puis de 5,4 milliards en 2027. Cette balance compare ce que le pays gagne et dépense avec l'étranger. Dans le même temps, elle tablait sur un baril moyen de 92,8 dollars en 2026 et de 82,8 dollars en 2027. Elle n'attendait que 1,3 % de croissance en 2026."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une prévision qui pourrait baisser",
+        "text": "En octobre, la banque centrale prévoyait 5,9 % d'inflation en 2026 comme en 2027. Elle garde ces prévisions, tout en évoquant une révision à la baisse pour 2027. Si elle se confirme, une baisse du taux deviendrait plus facile à justifier. Rien n'est annoncé à ce stade."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trend — Azerbaijani Central Bank maintains its refinancing rate at 6.5%, 23 décembre 2026",
+        "url": "https://www.trend.az/azerbaijan/4260729.html"
+      },
+      {
+        "label": "Report — CBA sees room to lower its 2027 inflation forecast, 23 décembre 2026",
+        "url": "https://report.az/en/finance/cba-sees-room-to-lower-its-2027-inflation-forecast"
+      },
+      {
+        "label": "bne IntelliNews — Azerbaijan holds key rate at 6.5% as reserves hit $89.4bn, 29 octobre 2026",
+        "url": "https://www.intellinews.com/azerbaijan-holds-key-rate-at-6-5-as-reserves-hit-89-4bn-480196/"
+      },
+      {
+        "label": "APA — Azerbaijan's Central Bank to announce final interest rate decision of 2026",
+        "url": "https://en.apa.az/finance/azerbaijans-central-bank-to-announce-final-interest-rate-decision-of-2026-543382"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Que mesure l'inflation sous-jacente ?",
+        "answer": "C'est la hausse des prix une fois écartés les prix les plus instables. Elle aide à voir si l'inflation est générale ou liée à quelques produits."
+      }
+    ]
+  },
+  {
+    "slug": "aeronautique-eva-air-commande-16-boeing-787-9-pour-6-757-milliards-de-dollars-au",
+    "title": "Aéronautique : EVA Air commande 16 Boeing 787-9, pour 6,757 milliards de dollars au plus",
+    "summary": "Le 23 décembre 2026, le conseil d'administration de la compagnie taïwanaise EVA Air a approuvé l'achat de 16 Boeing 787-9. Le montant annoncé est un plafond, pas le prix payé. Le calendrier de livraison n'est pas connu, alors que Boeing peine encore à accélérer ses usines. Faits tirés d'Aviator, d'Aviation Week, d'Air Journal, du Taipei Times et du Spokesman-Review.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "EVA Air achète 16 long-courriers 787-9 pour un maximum de 6,757 milliards de dollars, plus des moteurs de rechange de GE Aerospace.",
+      "Ce montant est un plafond déclaré à la Bourse de Taïwan ; les compagnies obtiennent en général de fortes remises sur les prix affichés.",
+      "Boeing a livré 80 appareils 787 entre janvier et novembre 2026, alors qu'il en espérait entre 90 et 100 sur l'année."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Seize avions de plus",
+        "text": "Le conseil d'administration d'EVA Air a approuvé le 23 décembre 2026 l'achat de 16 Boeing 787-9. La valeur totale ne doit pas dépasser 6,757 milliards de dollars. La compagnie a aussi approuvé des moteurs de rechange GEnx de GE Aerospace : quatre au total, pour 239 millions de dollars au plus. Aucun calendrier de livraison n'a été annoncé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un plafond n'est pas un prix",
+        "text": "Rapporté à chaque appareil, le maximum serait de 422,5 millions de dollars, calcule Aviation Week. Il ne faut pas lire ce chiffre comme le prix d'un avion. Une société cotée doit déclarer un montant maximal, et le prix négocié reste secret. Le Taipei Times rappelle que les compagnies obtiennent d'habitude des remises importantes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une flotte à renouveler",
+        "text": "EVA Air exploite déjà 23 appareils de la famille 787 et en attendait 11 autres avant cette commande. Avec les 16 nouveaux, le total atteindra 50, avions déjà en service compris. Selon Air Journal, ces 787 participent au remplacement progressif de ses 32 Boeing 777-300ER. La compagnie n'a pas choisi un seul constructeur : elle a aussi commandé 24 Airbus A350-1000, dont le premier est attendu en 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Boeing doit suivre la cadence",
+        "text": "Vendre ne suffit pas, il faut produire. Boeing a livré 7 avions 787 en novembre 2026, contre 11 en octobre. Sur onze mois, le total est de 80, alors que le groupe en espérait entre 90 et 100 dans l'année. Il cherche à stabiliser la production du 787 à 10 appareils par mois. Son carnet de commandes, tous modèles réunis, comptait 6 497 avions à la fin de novembre."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que la commande peut changer",
+        "text": "Un carnet plein donne de la visibilité à l'usine et à ses fournisseurs. Mais il allonge aussi l'attente des clients si la cadence ne monte pas. Le Taipei Times relie par ailleurs les grandes commandes asiatiques de Boeing à la diplomatie commerciale de Washington. EVA Air étudie un autre achat, d'environ deux douzaines de long-courriers, chez Boeing ou Airbus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviator — EVA Air approves purchase of 16 B787-9 aircraft and four GEnx spare engines, décembre 2026",
+        "url": "https://aviator.aero/press/eva-air-approves-purchase-of-16-b787-9-aircraft-and-four-genx-spare-engines"
+      },
+      {
+        "label": "Aviation Week — EVA Air approves acquisition of 16 Boeing 787-9s, 23 décembre 2026",
+        "url": "https://aviationweek.com/air-transport/airlines-lessors/eva-air-approves-acquisition-16-boeing-787-9s"
+      },
+      {
+        "label": "Air Journal — EVA Air confirms orders for a further 16 Boeing 787-9, 23 décembre 2026",
+        "url": "https://www.air-journal.fr/en/2026-12-23-boeing-787-9-eva-air-has-confirmed-orders-for-a-further-16-aircraft-worth-nearly-6-8-billion-dollars-and-is-preparing-for-the-post-777-300er-era-5285138.html"
+      },
+      {
+        "label": "Taipei Times — Boeing wins US$6.8bn jet order from EVA Air, 24 décembre 2026",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869992"
+      },
+      {
+        "label": "The Spokesman-Review — Boeing MAX deliveries slump, 8 décembre 2026",
+        "url": "https://www.spokesman.com/stories/2026/dec/08/boeing-max-deliveries-slump-as-company-struggles-t/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Pourquoi le montant annoncé d'une commande d'avions n'est-il pas le prix payé ?",
+        "answer": "C'est souvent un plafond déclaré par une société cotée. Le prix négocié reste secret, et les compagnies obtiennent d'habitude des remises importantes."
+      }
+    ]
+  },
+  {
+    "slug": "nickel-l-indonesie-fera-payer-0-5-a-ses-exportateurs-d-alliages-l-industrie",
+    "title": "Nickel : l'Indonésie fera payer 0,5 % à ses exportateurs d'alliages, l'industrie proteste",
+    "summary": "À partir du 1er janvier 2027, les exportateurs indonésiens de ferroalliages, de charbon et d'huile de palme devront passer par un portail d'État payant. Le tarif : 0,5 % de la valeur exportée, plus une somme fixe par contrat. Les industriels du nickel demandent une révision. Faits tirés du Jakarta Post, d'Entrepreneur Asie-Pacifique, d'Asia Daily, de Bisnis Insight et de l'USGS.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le portail NADI, géré par la société publique DSI, devient obligatoire le 1er janvier 2027 pour trois familles de produits.",
+      "Chaque exportateur paiera 2,5 millions de roupies par contrat, environ 136 dollars, et 0,5 % de la valeur déclarée.",
+      "L'Indonésie a extrait environ 2,6 millions de tonnes de nickel en 2025, sur 3,9 millions dans le monde, selon l'USGS."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un guichet d'État obligatoire",
+        "text": "Dès le 1er janvier 2027, les exportateurs de charbon, d'huile de palme et de ferroalliages devront déposer leurs contrats et leurs documents sur un portail appelé NADI. Il est géré par Danantara Sumberdaya Indonesia, ou DSI, une société contrôlée par l'État. Celle-ci vérifie les dossiers avant leur passage en douane. Selon Asia Daily, elle a annoncé les tarifs définitifs le 22 décembre 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien cela coûte",
+        "text": "Le tarif a deux parties : 2,5 millions de roupies par contrat, environ 136 dollars, puis 0,5 % de la valeur d'exportation déclarée. DSI dit que cet argent paiera le fonctionnement du système et son amélioration. Pour l'instant, la société n'achète pas les marchandises : les exportateurs vendent toujours directement à leurs clients."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le but : des prix mieux déclarés",
+        "text": "Le gouvernement veut lutter contre la sous-facturation, qui consiste à déclarer un prix trop bas, et contre les abus de prix entre sociétés d'un même groupe. Dans les deux cas, l'État perçoit moins d'impôts. Le président Prabowo Subianto parle de 908 milliards de dollars de recettes perdues en 34 ans. C'est une estimation politique, que nous n'avons pas pu vérifier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les fondeurs de nickel protestent",
+        "text": "Le Forum de l'industrie du nickel, FINI, juge ce pourcentage disproportionné : un envoi dix fois plus cher paie dix fois plus. Il demande un tarif lié au travail réellement fait. Il calcule que, avec une marge de 5 %, la redevance prendrait environ 10 % du bénéfice ; avec une marge de 2 %, environ 25 %. Les producteurs de charbon et d'huile de palme se plaignent aussi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela dépasse l'Indonésie",
+        "text": "Le nickel sert surtout à fabriquer des aciers et des alliages : ils représentent plus de 85 % de la consommation aux États-Unis, selon l'USGS. Or l'Indonésie domine ce métal : l'institut américain estime sa production minière à 2,6 millions de tonnes en 2025, sur 3,9 millions dans le monde. Une règle prise à Jakarta peut donc toucher des acheteurs bien au-delà du pays. L'effet sur les prix reste toutefois incertain : le taux est faible, et les producteurs disent avoir du mal à le répercuter sur leurs clients."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une révision possible",
+        "text": "DSI dit qu'elle tiendra compte des remarques des entreprises. Le tarif pourrait donc changer, mais aucune révision n'est annoncée. L'État n'a pas non plus fixé de date pour donner à DSI un rôle plus large, comme l'achat des marchandises."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jakarta Post — Businesses seek review of newly set export verification fees, 23 décembre 2026",
+        "url": "https://www.thejakartapost.com/business/2026/12/23/businesses-seek-review-of-newly-set-export-verification-fees"
+      },
+      {
+        "label": "Entrepreneur Asie-Pacifique — Indonesian industry groups seek review of export verification fees",
+        "url": "https://apac.entrepreneur.com/business-news/indonesian-industry-groups-seek-review-of-export-verification-fees"
+      },
+      {
+        "label": "Asia Daily — Indonesia's DSI sets new export fees as NADI portal goes live on Jan. 1",
+        "url": "https://asiadaily.org/news/23628/"
+      },
+      {
+        "label": "Bisnis Insight — Eksportir ferro alloy dan batu bara protes tarif portal NADI, 23 décembre 2026",
+        "url": "https://bisnisinsight.com/detail/924158/eksportir-ferro-alloy-dan-batu-bara-protes-tarif-portal-nadi-rp25-juta-plus-05-nilai-ekspor"
+      },
+      {
+        "label": "USGS — Mineral Commodity Summaries 2026, Nickel",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la sous-facturation à l'exportation ?",
+        "answer": "C'est le fait de déclarer un prix de vente trop bas. L'État perçoit alors moins d'impôts sur les marchandises exportées."
+      }
+    ]
+  },
+  {
+    "slug": "recyclage-textile-h-m-quitte-syre-et-annule-un-contrat-de-600-millions-de",
+    "title": "Recyclage textile : H&M quitte Syre et annule un contrat de 600 millions de dollars",
+    "summary": "Le 21 décembre 2026, H&M a annoncé vendre sa part dans Syre, l'entreprise de recyclage du polyester qu'il avait contribué à créer en 2024. Un contrat d'achat de 600 millions de dollars sur sept ans disparaît avec elle. Le groupe évoque un désaccord sur la stratégie. Syre perd un actionnaire et son plus gros client connu, mais dit maintenir son projet d'usine au Vietnam.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "H&M vend sa participation dans Syre et met fin à un contrat de sept ans portant sur 600 millions de dollars de polyester recyclé.",
+      "Ce contrat représentait environ les deux tiers des quelque 900 millions de dollars de commandes annoncées par Syre en juin 2026.",
+      "Syre affirme que des investisseurs, dont TPG Rise Climate, ont augmenté leur part et que l'usine géante prévue au Vietnam reste au programme."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une séparation complète",
+        "text": "H&M cesse d'être à la fois actionnaire et client de Syre. Les deux entreprises ont « des vues différentes » sur la stratégie à suivre, explique le groupe suédois, qui ne donne ni le prix de vente ni le détail du désaccord. Il détenait 42,8 % de Syre en 2025, d'après son rapport annuel cité par le média spécialisé EUWID. Le directeur général de Syre, Tim King, a confirmé que le contrat d'achat était résilié en totalité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Transformer de vieux vêtements en fil neuf",
+        "text": "Syre a été lancée en mars 2024 par H&M et la société d'investissement suédoise Vargas. Elle recycle le polyester par voie chimique, pour refaire de la matière textile à partir de déchets textiles. L'essentiel du polyester recyclé vendu aujourd'hui a une autre origine : les bouteilles en plastique. Chez les entreprises suivies par l'organisation Textile Exchange, environ 1,5 % seulement du polyester recyclé utilisé provenait de textiles en 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui reste à Syre",
+        "text": "L'entreprise cite d'autres partenaires, comme Gap, Target et Nike. En mai, Target avait porté son engagement à 70 000 tonnes de polyester recyclé. Tim King dit discuter avec de possibles partenaires pour la suite, sans nouvelle levée de fonds engagée à ce stade. Syre vise une usine de 150 000 tonnes au Vietnam, mais il expliquait en octobre étudier aussi d'autres solutions pour démarrer la production, car les financements devenaient plus difficiles à trouver."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un contrat perdu compte autant",
+        "text": "Une usine de recyclage chimique coûte cher avant de produire sa première tonne. Les contrats signés à l'avance servent à rassurer les financeurs : ils montrent que la matière trouvera preneur. En avril, la direction de Syre disait approcher des volumes nécessaires pour financer le site vietnamien. Le départ du premier client pourrait donc compliquer ce calcul, même si l'entreprise ne parle pas de retard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela ne prouve pas",
+        "text": "H&M assure que ses objectifs ne dépendent d'aucune entreprise en particulier. Le groupe dit n'utiliser que du polyester recyclé, surtout issu de bouteilles, et vise 50 % de matières recyclées en 2030, contre 32 % en 2025. Sa sortie ne démontre donc pas que la technique échoue. Les raisons précises du désaccord n'ont pas été rendues publiques, et l'on ne sait pas à combien se montent les commandes restantes de Syre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EUWID — H&M vend sa part dans le recycleur textile Syre (23 décembre 2026)",
+        "url": "https://euwid-recycling.com/news/business/hm-sells-stake-in-textile-fibre-recycler-syre-231226"
+      },
+      {
+        "label": "ESG Today — H&M sort du capital de Syre (22 décembre 2026)",
+        "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/"
+      },
+      {
+        "label": "Sourcing Journal, via Yahoo Finance — Fin du contrat de 600 millions de dollars (21 décembre 2026)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/h-m-exits-syre-ending-222021819.html"
+      },
+      {
+        "label": "Bloomberg, via FashionNetwork — H&M vend sa part dans Syre (21 décembre 2026)",
+        "url": "https://us.fashionnetwork.com/news/H-m-sells-stake-in-textile-recycling-startup-syre-impact,1895222.html"
+      },
+      {
+        "label": "Resource Recycling — Rapport 2026 de Textile Exchange (22 septembre 2026)",
+        "url": "https://resource-recycling.com/recycling/2026/09/22/textile-exchange-reports-progress-in-production/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "D'où vient surtout le polyester recyclé utilisé dans les vêtements ?",
+        "answer": "Surtout des bouteilles en plastique. La part issue de vieux textiles reste très faible."
+      }
+    ]
+  },
+  {
+    "slug": "el-nino-le-pic-est-attendu-en-janvier-mais-ses-effets-dureront-en-2027",
+    "title": "El Niño : le pic est attendu en janvier, mais ses effets dureront en 2027",
+    "summary": "L'Organisation météorologique mondiale (OMM) a actualisé ses prévisions le 22 décembre 2026. L'épisode El Niño en cours devrait culminer vers janvier 2027, puis faiblir peu à peu, avec des effets qui se prolongeront dans l'année. En novembre, le centre du Pacifique équatorial était 3,2 °C plus chaud que la normale. Inondations, sécheresses et dengue ont déjà conduit plusieurs pays à déclarer l'urgence.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'OMM prévoit un pic autour de janvier 2027, avec environ 3,7 °C de plus que la normale dans le centre du Pacifique équatorial.",
+      "Entre janvier et mars, elle attend plus de pluie dans une partie de l'Afrique de l'Est et moins en Afrique australe et en Asie du Sud-Est.",
+      "L'agence américaine NOAA mesure la force du phénomène autrement et n'attribue qu'une chance sur quatre à un record historique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pic, puis un lent reflux",
+        "text": "El Niño est un réchauffement naturel des eaux de surface du Pacifique équatorial, qui dérègle les pluies et les températures loin de cet océan. MUNDI avait présenté le bulletin de l'OMM du 3 décembre. La nouvelle prévision précise la suite : l'écart à la normale dans la zone de référence, au centre du Pacifique, atteindrait environ 3,7 °C en janvier, 3,4 °C en février et 2,8 °C en mars. Plus à l'est, près des côtes sud-américaines, il était déjà de 5,7 °C en novembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pays déjà en état d'urgence",
+        "text": "L'Équateur a déclaré l'urgence nationale le 13 décembre après des inondations qui ont fait plus de 60 morts, selon l'OMM. Le même jour, le Pérou a décrété 90 jours d'urgence sanitaire : au 29 novembre, il comptait plus de 150 000 cas de dengue en 2026, plus de quatre fois le nombre relevé un an plus tôt. Les Fidji et les Tonga avaient pris des mesures d'exception en novembre. En Afrique de l'Est, de fortes pluies ont provoqué des inondations mortelles à la mi-décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est attendu de janvier à mars",
+        "text": "Les températures devraient dépasser la normale sur presque toutes les terres, notamment en Afrique, dans le sud de l'Europe et en Asie du Sud. La pluie serait plus abondante que d'habitude dans une partie de l'Afrique de l'Est et dans la péninsule Arabique. Elle manquerait en Afrique australe, en Asie du Sud-Est et dans le nord de l'Amérique du Sud, Amazonie comprise. Ce sont des probabilités : le risque d'inondation dépend aussi de l'état des sols et des rivières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Record ou non : une affaire de mesure",
+        "text": "L'OMM compare la température de l'eau à la moyenne de la saison. L'agence américaine NOAA utilise un indice relatif, qui donne des valeurs plus basses. Dans son bulletin du 10 décembre, elle estimait à une sur quatre la probabilité que l'épisode dépasse tous ceux observés depuis 1950, contre environ 60 % un mois plus tôt. Les deux organismes s'accordent sur l'essentiel : un épisode fort, qui faiblit au printemps."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi 2027 pourrait être plus chaude encore",
+        "text": "El Niño pousse surtout la température mondiale vers le haut l'année qui suit son apparition. L'OMM s'attend donc à une année 2027 plus chaude que 2026, déjà parmi les plus chaudes jamais mesurées. Il s'agit d'une prévision, et l'organisation rappelle que la date et la force du pic resteront incertaines tant que de nouvelles observations ne seront pas disponibles. Elle publiera le bilan des températures de 2026 le 14 janvier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OMM — Un El Niño exceptionnel approche de son pic (22 décembre 2026)",
+        "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+      },
+      {
+        "label": "ONU Info — El Niño : des effets jusqu'en 2027 (22 décembre 2026)",
+        "url": "https://news.un.org/en/story/2026/12/1169045"
+      },
+      {
+        "label": "The Watchers — Prévisions de l'OMM et de la NOAA (22 décembre 2026)",
+        "url": "https://watchers.news/2026/12/22/wmo-forecasts-january-peak-for-el-nino-with-very-strong-conditions-through-march/"
+      },
+      {
+        "label": "Weatherboy — Bulletin El Niño de la NOAA du 10 décembre 2026",
+        "url": "https://weatherboy.com/strong-to-very-strong-el-nino-likely-to-last-into-early-2027/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'El Niño ?",
+        "answer": "Un réchauffement naturel des eaux de surface du Pacifique équatorial, qui dérègle les pluies et les températures loin de cet océan."
+      }
+    ]
+  },
+  {
+    "slug": "starship-spacex-recupere-pour-la-premiere-fois-les-deux-etages-de-sa-fusee",
+    "title": "Starship : SpaceX récupère pour la première fois les deux étages de sa fusée géante",
+    "summary": "Le 22 décembre 2026, une tour a rattrapé au Texas le vaisseau Starship après environ 22 heures et demie de vol. La veille, elle avait déjà saisi son propulseur, moins de sept minutes après le décollage. C'est la première fois que les deux étages d'une fusée orbitale sont récupérés lors d'un même vol. Reste à démontrer l'étape décisive : les faire revoler vite et à bas coût.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Lors du 16e vol d'essai de Starship, le propulseur puis le vaisseau ont été rattrapés par les bras d'une tour, au Texas.",
+      "Le vaisseau est resté en orbite à environ 275 km d'altitude et y a déployé 24 satellites Starlink de nouvelle génération.",
+      "SpaceX doit encore inspecter les deux engins : récupérer une fusée ne prouve pas qu'elle peut repartir rapidement ni à bas prix."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux prises en moins de 24 heures",
+        "text": "La fusée a décollé de Starbase, au Texas, le 21 décembre à 15 h 13, heure locale, un jour après un report dû à une fuite dans les équipements au sol. Son premier étage, le propulseur Super Heavy, est revenu vers la tour environ six minutes et demie plus tard. Des bras mécaniques l'ont saisi en l'air. Le second étage, le vaisseau, a continué jusqu'à l'orbite. Il a été rattrapé de la même façon le lendemain vers 13 h 45."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que le vol a transporté",
+        "text": "Le vaisseau a largué 24 satellites Starlink V3, destinés au réseau internet de SpaceX. C'est deux de moins que lors des deux vols précédents. L'entreprise a allégé la charge et coupé les moteurs du propulseur un peu plus tôt, pour garder davantage de carburant en vue du retour. Au vol précédent, en novembre, le vaisseau avait été rattrapé mais le propulseur, à court de carburant, s'était posé au large."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi vouloir tout récupérer",
+        "text": "Une fusée classique est perdue après un seul tir. Récupérer les deux étages ouvre la voie à une fusée utilisée comme un avion : on la contrôle, on la remplit et elle repart. Le coût d'un lancement pourrait alors baisser fortement. C'est l'objectif affiché par l'entreprise, pas encore un résultat mesuré."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le plus dur reste à prouver",
+        "text": "Le retour depuis l'orbite chauffe énormément le vaisseau, protégé par des tuiles. L'état de ce bouclier dira combien de travail il faut entre deux vols. Elon Musk affirme que les deux engins sont en bon état et revoleront ; aucune évaluation indépendante ne le confirme pour l'instant. SpaceX doit d'abord les inspecter. La plupart des détails disponibles viennent de l'entreprise elle-même."
+      },
+      {
+        "kind": "fait",
+        "heading": "La suite du programme",
+        "text": "Le prochain vol est annoncé pour janvier 2027. Il doit servir à préparer le transfert de carburant entre deux vaisseaux en orbite, une étape nécessaire aux missions lointaines. Elon Musk espère un tir par semaine au premier semestre 2027. Ses calendriers sont des objectifs, à prendre avec prudence."
+      }
+    ],
+    "sources": [
+      {
+        "label": "New Atlas — Première récupération complète d'une fusée orbitale (décembre 2026)",
+        "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/"
+      },
+      {
+        "label": "New Space Economy — Starship, vol 16 : la première double prise (22 décembre 2026)",
+        "url": "https://newspaceeconomy.ca/2026/12/22/spacex-starship-flight-16-first-double-catch/"
+      },
+      {
+        "label": "Aerospace Global News — Le propulseur du vol 16 rattrapé (22 décembre 2026)",
+        "url": "https://aerospaceglobalnews.com/news/spacex-catches-super-heavy-booster-starship-flight-16/"
+      },
+      {
+        "label": "Teslarati — Starship, vol 16 (21 et 22 décembre 2026)",
+        "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "dataCards": [
+      {
+        "id": "deroule-vol-seize",
+        "kind": "explication",
+        "headline": "Du décollage à la seconde prise, le vol en quatre temps",
+        "source": {
+          "label": "New Space Economy — Starship, vol 16 : la première double prise",
+          "url": "https://newspaceeconomy.ca/2026/12/22/spacex-starship-flight-16-first-double-catch/"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "rocket launch tower Starbase",
+        "steps": [
+          {
+            "label": "Décollage",
+            "text": "La fusée quitte Starbase, au Texas, avec 33 moteurs sur son propulseur.",
+            "nature": "fait"
+          },
+          {
+            "label": "Première prise",
+            "text": "Le propulseur revient à la tour environ 6,5 minutes après le lancement.",
+            "nature": "fait"
+          },
+          {
+            "label": "En orbite",
+            "text": "Le vaisseau déploie 24 satellites à environ 275 km d'altitude.",
+            "nature": "fait"
+          },
+          {
+            "label": "Seconde prise",
+            "text": "Le vaisseau est rattrapé environ 22,5 heures après le lancement.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "satellites-deployes",
+        "kind": "stat",
+        "headline": "Une charge allégée pour garder du carburant au retour",
+        "source": {
+          "label": "New Space Economy — Starship, vol 16 : la première double prise",
+          "url": "https://newspaceeconomy.ca/2026/12/22/spacex-starship-flight-16-first-double-catch/"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "satellite dish antenna rooftop",
+        "measure": {
+          "value": 24,
+          "unit": "satellites",
+          "label": "Satellites Starlink déployés",
+          "scope": "Vol 16 de Starship",
+          "period": "21 décembre 2026"
+        },
+        "context": "Les deux vols précédents en emportaient 26."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que doit encore prouver SpaceX après avoir récupéré les deux étages de Starship ?",
+        "answer": "Que la fusée peut revoler rapidement et à bas coût."
+      }
+    ]
+  },
+  {
+    "slug": "fievre-aphteuse-l-ouganda-lance-avec-l-egypte-sa-premiere-usine-de-vaccins",
+    "title": "Fièvre aphteuse : l'Ouganda lance avec l'Égypte sa première usine de vaccins",
+    "summary": "L'Ouganda a lancé le 21 décembre 2026, à Nakyesasa, dans le district de Wakiso, le chantier de sa première usine de vaccins contre la fièvre aphteuse. Le projet est mené avec l'entreprise égyptienne MEVAC. Le pays a besoin d'environ 89 millions de doses par an, aujourd'hui importées ou données. L'usine en produirait au moins 20 millions au début. La construction doit durer deux à trois ans.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La première pierre a été posée le 21 décembre 2026 sur le site de l'institut national de recherche agricole, dans le district de Wakiso.",
+      "L'usine produirait au moins 20 millions de doses par an, puis environ 45 millions : moins que les besoins du pays.",
+      "Le vaccin doit couvrir les quatre types de virus présents en Ouganda, en associant des souches égyptiennes et une souche locale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un chantier de deux à trois ans",
+        "text": "L'usine sera construite à Nakyesasa, sur un campus de la NARO, l'organisation nationale de recherche agricole. Le ministre de l'Agriculture, Frank Tumwebaze, prévoit deux à trois ans de travaux. Le partenaire industriel est MEVAC, un fabricant égyptien de vaccins vétérinaires. L'Égypte a aussi donné des équipements de production estimés à environ 700 000 dollars. Les articles consultés ne donnent pas le coût total du projet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une maladie qui ferme les marchés",
+        "text": "La fièvre aphteuse est une infection virale très contagieuse qui touche les bovins, les moutons, les chèvres et les porcs. Elle se transmet difficilement à l'être humain et n'est pas considérée comme un risque de santé publique. Mais elle réduit la production de lait et de viande, et les quarantaines empêchent de vendre les animaux. En 2023, plus de 40 districts ougandais ont été touchés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des besoins bien supérieurs aux livraisons",
+        "text": "L'Ouganda impose deux vaccinations par an. Le ministre évalue le besoin à environ 89 millions de doses par an ; un média local parle de près de 100 millions. Or, d'après le représentant égyptien, son pays a fourni environ 16 millions de doses depuis 2024, dont trois millions reçus le 13 décembre. L'Organisation mondiale de la santé animale recommande de vacciner au moins 80 % des animaux visés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un vaccin adapté au pays",
+        "text": "Il existe sept types de virus, et chacun demande un vaccin correspondant. Quatre circulent en Ouganda : O, A, SAT 1 et SAT 2. Un vaccin importé qui n'en couvre qu'une partie laisse donc des troupeaux exposés. Le futur produit doit réunir les quatre, avec une souche SAT 1 ougandaise. Produire sur place peut aussi raccourcir les délais quand un foyer apparaît."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les conditions à remplir",
+        "text": "Même à 45 millions de doses, l'usine ne couvrirait qu'environ la moitié du besoin annoncé. Il faudra encore importer, ou agrandir. Le vaccin devra aussi satisfaire les autorités de contrôle ougandaises avant toute vente. Des exportations vers les pays voisins sont évoquées, sans calendrier. Poser une première pierre ne garantit ni la date d'ouverture ni le prix des doses."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uganda Radio Network — Lancement du chantier de l'usine (22 décembre 2026)",
+        "url": "https://ugandaradionetwork.com/s/uganda-breaks-ground-for-first-foot-and-mouth-disease-vaccine-factory/"
+      },
+      {
+        "label": "Nile Post — L'Ouganda et l'Égypte lancent l'usine de vaccins (24 décembre 2026)",
+        "url": "https://nilepost.co.ug/health-2/396701/uganda-egypt-break-ground-on-local-foot-and-mouth-disease-vaccine-factory"
+      },
+      {
+        "label": "UG Bulletin — L'usine de Wakiso et ses capacités (21 décembre 2026)",
+        "url": "https://www.ugbulletin.co.ug/uganda-breaks-ground-for-construction-of-shs10-trillion-livestock-vaccine-plant-in-wakiso/"
+      },
+      {
+        "label": "News Ghana — Première usine ougandaise de vaccins (22 décembre 2026)",
+        "url": "https://newsghana.com.gh/uganda-foot-and-mouth-vaccine-plant/"
+      },
+      {
+        "label": "Organisation mondiale de la santé animale — Fièvre aphteuse",
+        "url": "https://woah.org/en/disease/foot-and-mouth-disease/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "besoin-annuel-doses",
+        "kind": "stat",
+        "headline": "L'Ouganda estime son besoin à 89 millions de doses par an",
+        "source": {
+          "label": "Uganda Radio Network — Lancement du chantier de l'usine",
+          "url": "https://ugandaradionetwork.com/s/uganda-breaks-ground-for-first-foot-and-mouth-disease-vaccine-factory/"
+        },
+        "asOf": "2026-12-21",
+        "note": "Estimation du ministre de l'Agriculture. Un média local parle de près de 100 millions.",
+        "imageQuery": "Ankole cattle herd",
+        "measure": {
+          "value": 89,
+          "unit": "millions de doses",
+          "label": "Doses nécessaires chaque année",
+          "scope": "Ouganda",
+          "period": "par an"
+        }
+      },
+      {
+        "id": "capacite-usine-phases",
+        "kind": "comparaison",
+        "headline": "La future usine monterait en puissance en deux temps",
+        "source": {
+          "label": "UG Bulletin — L'usine de Wakiso et ses capacités",
+          "url": "https://www.ugbulletin.co.ug/uganda-breaks-ground-for-construction-of-shs10-trillion-livestock-vaccine-plant-in-wakiso/"
+        },
+        "asOf": "2026-12-21",
+        "note": "Capacités annoncées, pas une production constatée.",
+        "imageQuery": "vaccine vials production line",
+        "items": [
+          {
+            "value": 20,
+            "unit": "millions de doses par an",
+            "label": "Première phase, au minimum",
+            "scope": "Usine de Nakyesasa",
+            "period": "capacité prévue"
+          },
+          {
+            "value": 45,
+            "unit": "millions de doses par an",
+            "label": "À terme, environ",
+            "scope": "Usine de Nakyesasa",
+            "period": "capacité prévue"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi un seul vaccin ne suffit-il pas toujours contre la fièvre aphteuse ?",
+        "answer": "Il existe sept types de virus, et chacun demande un vaccin correspondant."
+      }
+    ]
+  },
+  {
+    "slug": "station-spatiale-sortie-imprevue-le-24-decembre-pour-reparer-le-refroidissement",
+    "title": "Station spatiale : sortie imprévue le 24 décembre pour réparer le refroidissement",
+    "summary": "Deux astronautes sont sortis de la Station spatiale internationale le 24 décembre 2026 pour commencer à remplacer une pompe en panne. Depuis le 21 décembre, l'un des deux circuits qui évacuent la chaleur est arrêté. L'équipage n'est pas en danger et le second circuit fonctionne, mais il n'y a plus de secours. Le remplacement lui-même est prévu le 26 décembre.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'un des deux circuits externes de refroidissement de la station s'est arrêté sans prévenir le 21 décembre 2026.",
+      "Anil Menon, de la NASA, et Joshua Kutryk, de l'Agence spatiale canadienne, sont sortis le 24 décembre à 13 h 22, heure de Paris.",
+      "Cette première sortie prépare le terrain ; la nouvelle pompe doit être installée le 26 décembre, avec une troisième sortie possible le 29."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une panne le 21 décembre",
+        "text": "La station possède deux circuits de refroidissement extérieurs. L'un d'eux, la boucle B, s'est arrêté soudainement lundi 21 décembre. Les équipes au sol ont tenté sans succès de relancer sa pompe. Elles ont ensuite éteint des équipements non indispensables, surtout dans les modules Harmony, Columbus et Kibo, et reporté une partie du travail sur l'autre circuit. La NASA indique que l'équipage est en sécurité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois sorties au programme",
+        "text": "Anil Menon et Joshua Kutryk ont quitté la station le 24 décembre à 7 h 22, heure de la côte est américaine. Pour cette sortie d'environ sept heures, ils devaient débrancher les conduites et les câbles de la pompe défaillante, puis préparer une pompe de rechange déjà stockée à bord. Le 26 décembre, deux astronautes doivent retirer l'ancienne et fixer la nouvelle. Une dernière sortie, le 29, servirait à terminer le rangement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi une station a besoin d'être refroidie",
+        "text": "Les ordinateurs, les expériences et les occupants produisent de la chaleur. Dans le vide, il n'y a pas d'air pour l'emporter, comme le ferait un ventilateur sur Terre. La station fait donc circuler de l'ammoniac dans des tuyaux extérieurs, qui transportent cette chaleur loin des équipements. Sans pompe, le liquide ne circule plus. Ce produit est toxique : en cas de fuite, il faut nettoyer les combinaisons avant de rentrer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Sûre, mais sans filet",
+        "text": "La station peut fonctionner ainsi pendant des semaines, voire des mois, d'après Ars Technica, cité par le site The Next Web. Le problème est la perte du secours. Si le second circuit tombait aussi en panne, il faudrait éteindre une grande partie de la section américaine, et l'équipage pourrait devoir rentrer plus tôt. Cela explique la rapidité de la réaction : ces sorties se préparent d'habitude des semaines ou des mois à l'avance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un précédent, déjà à Noël",
+        "text": "En décembre 2013, une pompe de l'autre circuit avait lâché. Les astronautes étaient sortis dix jours plus tard et avaient terminé la réparation le 24 décembre. Une panne semblable avait aussi conduit à un remplacement en 2010. L'issue de l'intervention en cours n'est pas connue au moment où nous écrivons : seul le redémarrage du circuit dira si la réparation a réussi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — Annonce des sorties pour réparer le refroidissement (22 décembre 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+      },
+      {
+        "label": "NASA — Les astronautes sortent de la station (24 décembre 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+      },
+      {
+        "label": "NASA — Préparation de la sortie (24 décembre 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/"
+      },
+      {
+        "label": "SpaceQ — Joshua Kutryk et la pompe en panne (23 décembre 2026)",
+        "url": "https://spaceq.ca/kutryk-spacewalk-failed-iss-cooling-pump/"
+      },
+      {
+        "label": "The Next Web — Une sortie la veille de Noël (décembre 2026)",
+        "url": "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Comment la Station spatiale internationale évacue-t-elle sa chaleur ?",
+        "answer": "De l'ammoniac circule dans des tuyaux extérieurs et transporte la chaleur loin des équipements."
+      }
+    ]
+  },
+  {
     "slug": "etats-unis-les-commandes-de-biens-durables-reculent-de-1-6-apres-cinq-mois-de",
     "title": "États-Unis : les commandes de biens durables reculent de 1,6 %, après cinq mois de hausse",
     "summary": "Les commandes de biens durables passées à l'industrie américaine ont baissé de 1,6 % en novembre 2026, à 340,6 milliards de dollars, selon le Bureau du recensement, qui a publié ses chiffres le 23 décembre. L'aviation civile explique une grande partie du recul. Mais les achats d'équipement des entreprises baissent aussi, de 1,5 %, alors que les économistes attendaient une hausse. Sur un an, ils restent en forte progression. Chiffres provisoires, tirés du Bureau du recensement, de Reuters et de Stock Analysis.",

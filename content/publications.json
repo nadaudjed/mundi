@@ -1,5 +1,874 @@
 [
   {
+    "slug": "chaleur-fatale-l-energie-que-les-usines-perdent-et-pourquoi-elle-est-dure-a",
+    "title": "Chaleur fatale : l'énergie que les usines perdent, et pourquoi elle est dure à récupérer",
+    "summary": "Fumées de fours, eau de refroidissement, produits encore brûlants : une partie de la chaleur payée par les usines part dans l'air ou dans l'eau. En France, l'Ademe l'a estimée à 109,5 TWh, soit environ 36 % des combustibles consommés par l'industrie. La capter suppose une température suffisante, un client proche et un investissement vite remboursé.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La chaleur fatale est la chaleur produite par un procédé dont le but n'est pas de fournir de l'énergie, et qui se perd si personne ne la capte.",
+      "L'Ademe l'évalue à 109,5 TWh pour l'industrie française, dont 52,9 TWh rejetés à plus de 100 °C.",
+      "Le bon ordre est de réduire d'abord le besoin de chaleur, puis de réutiliser les pertes dans l'usine, et enfin de les vendre à l'extérieur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une chaleur que personne n'a commandée",
+        "text": "Un four chauffe du métal ou du verre. Son but est le produit, pas la chaleur qui s'échappe par la cheminée. On appelle « fatale » cette énergie thermique née d'un procédé et qui n'est pas entièrement utilisée. Elle sort par les fumées des fours et des chaudières, par l'eau de refroidissement, par les parois chaudes et par les produits eux-mêmes. Le mot est trompeur : elle n'est perdue que si on ne la récupère pas. Les incinérateurs, les stations d'épuration et les centres de données en rejettent aussi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus d'un tiers des combustibles",
+        "text": "Dans une étude publiée en 2018, l'Ademe chiffre ce potentiel à 109,5 TWh pour l'industrie française, soit environ 36 % de sa consommation de combustibles. Près de la moitié, 52,9 TWh, est rejetée à plus de 100 °C. C'est une estimation de gisement, déjà ancienne, et non une quantité que l'on pourrait récupérer demain. Aux États-Unis, un rapport du département de l'Énergie de 2008 donnait une fourchette de 20 à 50 % de l'énergie entrant dans les procédés industriels, en précisant que la quantité exacte était mal connue."
+      },
+      {
+        "kind": "fait",
+        "heading": "La température fait la valeur",
+        "text": "Des fumées très chaudes peuvent préchauffer l'air d'un four, produire de la vapeur ou de l'électricité. Une eau tiède a beaucoup moins d'usages. Le rapport américain place la limite de la chaleur « basse température » à 232 °C et estime qu'environ 60 % de la chaleur non récupérée se trouve en dessous. Une pompe à chaleur peut relever cette température, mais elle consomme de l'électricité. En transformer une partie en courant est possible aussi, avec un rendement moins bon que l'usage direct de la chaleur, rappelle le ministère français."
+      },
+      {
+        "kind": "fait",
+        "heading": "Réduire, réutiliser, puis vendre",
+        "text": "L'Ademe recommande un ordre. On diminue d'abord le besoin de chaleur et de combustible. On réutilise ensuite les pertes sur place, pour sécher, préchauffer ou chauffer les locaux. On cherche enfin un client extérieur : une usine voisine ou un réseau de chaleur urbain. L'agence a repéré 16,7 TWh de chaleur à plus de 60 °C près de réseaux existants."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi tant de pertes subsistent",
+        "text": "Les obstacles sont souvent terre à terre. Refroidir trop les fumées fait apparaître des condensats qui corrodent les échangeurs. Plus l'écart de température est faible, plus il faut de surface d'échange, donc d'argent. Et les horizons diffèrent : une question parlementaire de 2018 opposait des réseaux de chaleur amortis sur 15 à 20 ans à des industriels qui s'engagent pour deux ou trois ans au plus. La chaleur existe, mais il faut qu'elle soit au bon endroit, au bon moment et pour assez longtemps."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADEME – Excess heat : le potentiel de chaleur fatale en France (juin 2018)",
+        "url": "https://librairie.ademe.fr/energies/1447-excess-heat.html"
+      },
+      {
+        "label": "ADEME – Fonds chaleur : récupération de chaleur fatale, conditions 2022",
+        "url": "https://agir.ademe.fr/sites/default/files/CEF%20r%C3%A9cup%C3%A9ration%20de%20chaleur%20fatale%202022%20-voct2022.pdf"
+      },
+      {
+        "label": "Ministère de la Transition écologique – Chaleur de récupération des processus industriels",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/chaleur-recuperation-processus-industriels"
+      },
+      {
+        "label": "Département américain de l'Énergie – Waste Heat Recovery: Technology and Opportunities in U.S. Industry (2008)",
+        "url": "https://www1.eere.energy.gov/manufacturing/intensiveprocesses/pdfs/waste_heat_recovery.pdf"
+      },
+      {
+        "label": "Assemblée nationale – Question écrite n° 8677 sur la chaleur fatale et réponse du ministère",
+        "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE8677.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "gisement-chaleur-fatale",
+        "kind": "comparaison",
+        "headline": "Près de la moitié de la chaleur perdue par l'industrie française dépasse 100 °C",
+        "source": {
+          "label": "ADEME – Excess heat : le potentiel de chaleur fatale en France (juin 2018)",
+          "url": "https://librairie.ademe.fr/energies/1447-excess-heat.html"
+        },
+        "asOf": "2018-06-01",
+        "note": "Estimation d'un potentiel, pas d'une quantité récupérable immédiatement.",
+        "imageQuery": "factory chimney steam",
+        "items": [
+          {
+            "value": 109.5,
+            "unit": "TWh",
+            "label": "Chaleur fatale totale",
+            "scope": "Industrie, France",
+            "period": "Étude publiée en 2018",
+            "decimals": 1
+          },
+          {
+            "value": 52.9,
+            "unit": "TWh",
+            "label": "Dont rejetée à plus de 100 °C",
+            "scope": "Industrie, France",
+            "period": "Étude publiée en 2018",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-etapes-chaleur",
+        "kind": "explication",
+        "headline": "Que faire de la chaleur perdue ? L'ordre conseillé par l'Ademe",
+        "source": {
+          "label": "ADEME – Fonds chaleur : récupération de chaleur fatale, conditions 2022",
+          "url": "https://agir.ademe.fr/sites/default/files/CEF%20r%C3%A9cup%C3%A9ration%20de%20chaleur%20fatale%202022%20-voct2022.pdf"
+        },
+        "asOf": "2022-10-01",
+        "imageQuery": "district heating pipes",
+        "steps": [
+          {
+            "label": "Réduire",
+            "text": "Diminuer d'abord le besoin de chaleur et la consommation de combustible.",
+            "nature": "fait"
+          },
+          {
+            "label": "Réutiliser",
+            "text": "Valoriser ensuite la chaleur perdue à l'intérieur de l'usine.",
+            "nature": "fait"
+          },
+          {
+            "label": "Vendre",
+            "text": "La céder enfin à un réseau de chaleur ou à un utilisateur proche.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "basse-temperature",
+        "kind": "stat",
+        "headline": "La majorité de la chaleur non récupérée est à basse température",
+        "source": {
+          "label": "Département américain de l'Énergie – Waste Heat Recovery: Technology and Opportunities in U.S. Industry (2008)",
+          "url": "https://www1.eere.energy.gov/manufacturing/intensiveprocesses/pdfs/waste_heat_recovery.pdf"
+        },
+        "asOf": "2008-03-01",
+        "note": "Ordre de grandeur donné par le rapport (« environ 60 % »).",
+        "imageQuery": "industrial heat exchanger",
+        "measure": {
+          "value": 60,
+          "unit": "%",
+          "label": "Part sous 232 °C",
+          "scope": "Industrie, États-Unis",
+          "period": "Rapport de 2008",
+          "denominator": "Chaleur industrielle perdue et non récupérée",
+          "decimals": 0
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la chaleur fatale ?",
+        "answer": "La chaleur issue d'un procédé qui n'est pas entièrement utilisée, par exemple dans les fumées d'un four. Elle n'est perdue que si on ne la récupère pas."
+      },
+      {
+        "question": "Quelle quantité de chaleur fatale l'Ademe estime-t-elle dans l'industrie française ?",
+        "answer": "109,5 TWh, soit environ 36 % des combustibles consommés par l'industrie."
+      },
+      {
+        "question": "Dans quel ordre faut-il traiter la chaleur perdue d'une usine ?",
+        "answer": "Réduire d'abord le besoin de chaleur, réutiliser ensuite les pertes sur place, puis chercher un client extérieur."
+      },
+      {
+        "question": "Pourquoi la chaleur à basse température est-elle difficile à valoriser ?",
+        "answer": "Elle a moins d'usages et demande de plus grandes surfaces d'échange, donc un investissement plus lourd."
+      }
+    ]
+  },
+  {
+    "slug": "spath-fluor-le-minerai-discret-derriere-l-aluminium-l-acier-et-les-gaz",
+    "title": "Spath fluor : le minerai discret derrière l'aluminium, l'acier et les gaz réfrigérants",
+    "summary": "Peu connu du public, le spath fluor est la matière de départ de l'acide fluorhydrique et de nombreux produits fluorés. Il sert aussi à fabriquer l'aluminium et à fluidifier le laitier des aciéries. La Chine en a extrait environ 6 des 10 millions de tonnes mondiales en 2025. L'Europe le classe parmi ses matières critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le spath fluor est du fluorure de calcium. Sa pureté décide de son usage : plus de 97 % pour la chimie, moins pour l'acier ou le ciment.",
+      "En 2021, la fabrication d'acide fluorhydrique absorbait environ 49 % de la consommation mondiale, l'acier 24 % et la filière aluminium environ 20 %.",
+      "Presque rien n'est recyclé, car l'usage détruit le minerai. Les roches phosphatées contiennent en revanche une grande réserve de fluor encore peu exploitée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un minéral, plusieurs puretés",
+        "text": "Le minéral s'appelle fluorite. Une fois extrait et trié, il devient le spath fluor du commerce. Sa formule est simple : du calcium et du fluor, CaF2. La qualité dite acide dépasse en général 97 % de CaF2 et part vers la chimie. La qualité métallurgique, à 97 % ou moins, peut descendre à 60 %. L'industrie du ciment se contente le plus souvent de 40 à 50 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "La porte d'entrée du fluor",
+        "text": "Attaqué par de l'acide sulfurique, le spath fluor donne du fluorure d'hydrogène, connu en solution sous le nom d'acide fluorhydrique. Cette étape représentait environ 49 % de la consommation mondiale en 2021. De là partent des gaz fluorés et des plastiques fluorés. L'un d'eux, le PVDF, sert de liant dans la cathode des batteries lithium-ion. L'acide intervient aussi dans la gravure des puces, l'enrichissement de l'uranium et le décapage des métaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Aluminium et acier",
+        "text": "Pour produire de l'aluminium, on dissout l'alumine dans un bain de cryolite, un composé fluoré. Avec le fluorure d'aluminium, qui compense les pertes de fluor du bain, cet usage pesait environ 20 % de la demande mondiale. Dans les aciéries, le spath fluor joue un autre rôle : il rend le laitier, la couche d'impuretés fondues, plus fluide. C'était environ 24 % de la consommation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une production concentrée",
+        "text": "Le service géologique américain estime la production minière mondiale à 10 millions de tonnes en 2025. La Chine en a fourni environ 6 millions, le Mexique et la Mongolie 1,5 million chacun. La Chine en importe pourtant : ses achats ont bondi de 48 % au premier semestre 2025, surtout depuis la Mongolie, alors qu'une remise en ordre de ses mines limitait l'offre. Les États-Unis dépendent entièrement de l'importation, le Mexique leur ayant livré 64 % de leurs achats entre 2021 et 2024. L'Union européenne a inscrit le spath fluor sur sa liste des matières premières critiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Peu de recyclage, mais une autre source",
+        "text": "Dans la plupart des usages, le minerai est transformé ou dispersé. Le service géologique finlandais retient un taux de recyclage en fin de vie de 1 %. La piste la plus sérieuse vient d'ailleurs : les roches phosphatées, exploitées pour les engrais, contiennent du fluor. Leurs réserves mondiales équivaudraient à environ 5 milliards de tonnes de spath fluor, contre 330 millions de tonnes de réserves pour le spath fluor lui-même. L'acide fluosilicique peut déjà remplacer le minerai pour fabriquer du fluorure d'aluminium ou d'hydrogène. Ce chiffre décrit un potentiel géologique, pas une production disponible."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026 : fluorspar",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf"
+      },
+      {
+        "label": "USGS – Minerals Yearbook 2021 : fluorspar",
+        "url": "https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-fluorspar.pdf"
+      },
+      {
+        "label": "Service géologique de Finlande (GTK) – Critical metals report : fluorspar",
+        "url": "https://gtk.fi/app/uploads/2023/09/Critical_metals_report_Fluorspar.pdf"
+      },
+      {
+        "label": "EIT RawMaterials – Liste des 34 matières premières critiques de l'UE (annexe II du règlement)",
+        "url": "https://eitrawmaterials.eu/sites/default/files/2026-02/List%20of%2034%20Critical%20Raw%20Materials%20Annex%20II%20CRMA%202023.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De quoi est composé le spath fluor ?",
+        "answer": "De fluorure de calcium (CaF2). C'est le nom commercial du minéral appelé fluorite."
+      },
+      {
+        "question": "À quoi sert d'abord le spath fluor dans le monde ?",
+        "answer": "À fabriquer du fluorure d'hydrogène, ou acide fluorhydrique, qui absorbait environ 49 % de la consommation mondiale en 2021."
+      },
+      {
+        "question": "Quel rôle joue le spath fluor dans une aciérie ?",
+        "answer": "Il rend plus fluide le laitier, la couche d'impuretés fondues."
+      },
+      {
+        "question": "Quel pays domine la production minière de spath fluor ?",
+        "answer": "La Chine, avec environ 6 des 10 millions de tonnes extraites dans le monde en 2025."
+      },
+      {
+        "question": "Pourquoi le spath fluor est-il très peu recyclé ?",
+        "answer": "Parce que la plupart de ses usages le transforment ou le dispersent."
+      }
+    ]
+  },
+  {
+    "slug": "effacement-electrique-etre-paye-pour-consommer-moins-au-bon-moment",
+    "title": "Effacement électrique : être payé pour consommer moins au bon moment",
+    "summary": "Lors d'une pointe de consommation, on peut allumer une centrale de plus ou demander à des clients de réduire leur demande pour quelques minutes ou quelques heures. C'est l'effacement. Il aide à équilibrer le réseau, mais il déplace souvent la consommation au lieu de la supprimer, et son soutien public est contesté en France.",
+    "topic": "energie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'effacement est une baisse temporaire de la consommation d'électricité, décidée en réponse à une demande ponctuelle.",
+      "Il peut être explicite, quand le client est payé pour réduire sa demande, ou implicite, quand un tarif élevé l'incite à le faire.",
+      "Une partie de l'électricité effacée est consommée plus tard : effacer n'est pas la même chose qu'économiser."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Agir sur la demande plutôt que sur la production",
+        "text": "Sur un réseau électrique, la production doit suivre la consommation à chaque instant. Quand la demande grimpe, le réflexe est de produire plus. L'effacement prend le problème par l'autre bout. Le Code de l'énergie le définit comme une baisse temporaire de l'électricité soutirée, après une sollicitation ponctuelle, par rapport à ce que le client avait prévu ou aurait dû consommer. L'Agence internationale de l'énergie parle de « réponse de la demande » : des incitations à déplacer ou à réduire la consommation pour aider le réseau."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'usine et le radiateur",
+        "text": "Dans l'industrie, un site arrête une chaîne de production ou passe sur ses propres groupes électrogènes après un signal, contre rémunération. Chez les particuliers, l'effacement est dit diffus : un boîtier coupe par exemple le chauffage électrique pendant une dizaine de minutes dans de nombreux logements. Des opérateurs spécialisés réunissent ces petites baisses et les vendent sur les marchés de l'électricité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Payer la baisse ou faire monter le prix",
+        "text": "Il existe deux grandes méthodes. Dans la première, dite explicite, le client reçoit un paiement direct. Dans la seconde, implicite, c'est le tarif qui agit. En France, l'offre Tempo affiche des jours « rouges » très chers, annoncés la veille : personne n'est obligé de couper, mais chacun y a intérêt."
+      },
+      {
+        "kind": "fait",
+        "heading": "Effacer n'est pas toujours économiser",
+        "text": "Un ballon d'eau chaude coupé à 19 heures chauffera plus tard. La consommation est alors entièrement reportée. Pour un radiateur, la reprise peut être plus faible. Faute de mesure simple, l'État a retenu un taux de report de 50 %. Depuis le 1er septembre 2025, les règles françaises tiennent mieux compte de ce phénomène : le mécanisme NEBEF est devenu NEBCO et permet de valoriser aussi les hausses de consommation liées à un effacement, qu'elles aient lieu avant ou après lui."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil utile, un soutien discuté",
+        "text": "L'Agence internationale de l'énergie évaluait la capacité française à environ 2,4 GW en 2022. L'État vise 6,5 GW en 2030. Dans un rapport publié en août 2026, la Cour des comptes juge l'outil pertinent, mais son financement inapproprié : environ 430 millions d'euros dépensés entre 2018 et 2025, avec des rémunérations parfois excessives et une très faible participation aux marchés de l'énergie. Tout le débat est là. Une capacité d'effacement ne rend service que si elle répond réellement quand le réseau en a besoin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CRE – Délibération n° 2025-199 du 23 juillet 2025 sur les règles NEBCO",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2025/250723_2025-199_NEBCO.pdf"
+      },
+      {
+        "label": "Agence internationale de l'énergie – Demand Response",
+        "url": "https://www.iea.org/energy-system/demand/demand-response"
+      },
+      {
+        "label": "Connaissance des énergies – Tout savoir sur les effacements",
+        "url": "https://www.connaissancedesenergies.org/tout-savoir-sur-les-effacements-220218"
+      },
+      {
+        "label": "Techniques de l'ingénieur – La Cour des comptes critique le soutien public à l'effacement",
+        "url": "https://www.techniques-ingenieur.fr/actualite/articles/la-cour-des-comptes-critique-le-soutien-public-a-leffacement-163329/"
+      },
+      {
+        "label": "Enviscope – Électricité : les politiques d'effacement doivent être modifiées",
+        "url": "https://www.enviscope.com/electricite-les-politiques-deffacement-doivent-etre-modifiees/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'effacement de consommation électrique ?",
+        "answer": "Une baisse temporaire de la consommation d'électricité, en réponse à une demande ponctuelle."
+      },
+      {
+        "question": "Quelle différence entre effacement explicite et implicite ?",
+        "answer": "L'explicite paie directement le client qui réduit sa demande. L'implicite l'y incite par un tarif plus élevé."
+      },
+      {
+        "question": "Pourquoi effacer n'est-il pas toujours économiser ?",
+        "answer": "Parce qu'une partie de la consommation est reportée. Un ballon d'eau chaude coupé à une heure de pointe chauffera plus tard."
+      },
+      {
+        "question": "Que reproche la Cour des comptes au soutien français à l'effacement ?",
+        "answer": "Un financement inapproprié, avec des rémunérations parfois excessives et une très faible participation aux marchés de l'énergie."
+      }
+    ]
+  },
+  {
+    "slug": "albedo-pourquoi-une-planete-moins-blanche-se-rechauffe-davantage",
+    "title": "Albédo : pourquoi une planète moins blanche se réchauffe davantage",
+    "summary": "La neige fraîche renvoie jusqu'à 90 % de la lumière du Soleil, l'océan environ 6 %. Cette capacité à réfléchir s'appelle l'albédo. Quand la glace fond, elle découvre une surface sombre qui absorbe plus d'énergie, et le réchauffement s'amplifie. Dans l'Arctique, des satellites ont mesuré cet assombrissement.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'albédo mesure la part de la lumière solaire qu'une surface renvoie, de 0 pour un corps qui absorbe tout à 1 pour un réflecteur parfait.",
+      "La Terre renvoie en moyenne environ 30 % de l'énergie solaire qu'elle reçoit, grâce aux nuages, à la neige, à la glace et aux surfaces claires.",
+      "Moins de glace signifie plus de chaleur absorbée, donc encore moins de glace : c'est la rétroaction glace-albédo."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une note de 0 à 1",
+        "text": "Un vêtement noir chauffe plus au soleil qu'un vêtement blanc. L'albédo met un chiffre sur cette différence. À 0, une surface absorbe toute l'énergie solaire. À 1, elle la renvoie entièrement. On l'exprime aussi en pourcentage. La neige fraîche se situe autour de 80 à 90 %. La glace de mer nue renvoie 50 à 70 % de l'énergie reçue. Une forêt en renvoie environ 15 %, l'océan environ 6 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Terre renvoie environ 30 %",
+        "text": "En moyenne, la planète reçoit du Soleil environ 340 watts par mètre carré. Elle en absorbe environ 240 et renvoie le reste vers l'espace, soit un albédo proche de 0,30. Les nuages y participent, pas seulement le sol. La NASA donne deux cas extrêmes pour comparer : une Terre entièrement couverte de glace aurait un albédo d'environ 0,84, une Terre couverte d'une forêt sombre environ 0,14. Depuis la fin des années 1990, les instruments CERES suivent ce bilan depuis l'espace."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cercle de la glace qui fond",
+        "text": "Quand la banquise recule, un miroir clair laisse place à une eau sombre. L'eau absorbe davantage d'énergie, se réchauffe et rend la glace plus fragile. Les scientifiques parlent de rétroaction glace-albédo : l'effet renforce sa propre cause. La neige qui recouvre la glace compte aussi, car elle réfléchit davantage que la glace nue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que les satellites ont vu dans l'Arctique",
+        "text": "Une étude présentée par la NASA a comparé les mesures de 1979 à 2011. Pendant cette période, l'albédo de l'Arctique est passé de 52 % à 48 %. Le minimum d'été de la banquise a reculé de 40 %. En moyenne mondiale, la chaleur supplémentaire due à cet assombrissement équivalait à un quart de celle causée par la hausse du CO2 sur la même période. Ces chiffres s'arrêtent en 2011 et ne décrivent pas la situation actuelle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un amplificateur, pas la cause de départ",
+        "text": "L'albédo n'explique pas à lui seul le réchauffement. Dans l'Arctique, il aggrave une hausse des températures déjà engagée. Il ne dépend pas non plus de la seule glace : un changement de nuages ou de végétation le modifie aussi. C'est ce qui rend son suivi par satellite précieux, car une petite variation de la part renvoyée s'applique à toute l'énergie que la planète reçoit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NSIDC – Glossaire de la cryosphère : albédo",
+        "url": "https://nsidc.org/learn/cryosphere-glossary/albedo"
+      },
+      {
+        "label": "NASA Earth Observatory – Measuring Earth's Albedo",
+        "url": "https://science.nasa.gov/earth/earth-observatory/measuring-earths-albedo-84499/"
+      },
+      {
+        "label": "NASA – NASA Satellites See Arctic Surface Darkening Faster",
+        "url": "https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/nasa-satellites-see-arctic-surface-darkening-faster/"
+      },
+      {
+        "label": "SEOS – Pourquoi la glace de mer est importante",
+        "url": "https://seos-project.eu/timeseries/timeseries-c05-s01-p01.html"
+      },
+      {
+        "label": "UCAR – Albedo and Climate",
+        "url": "https://scied.ucar.edu/albedo-and-climate"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'albédo ?",
+        "answer": "La part de la lumière solaire qu'une surface renvoie, de 0 si elle absorbe tout à 1 si elle renvoie tout."
+      },
+      {
+        "question": "Quelle part de l'énergie solaire la Terre renvoie-t-elle en moyenne ?",
+        "answer": "Environ 30 %, soit un albédo proche de 0,30."
+      },
+      {
+        "question": "Qu'est-ce que la rétroaction glace-albédo ?",
+        "answer": "La glace qui fond découvre une surface sombre, qui absorbe plus d'énergie et accélère encore la fonte."
+      },
+      {
+        "question": "Comment l'albédo de l'Arctique a-t-il évolué entre 1979 et 2011 ?",
+        "answer": "Il est passé de 52 % à 48 %, selon une étude présentée par la NASA."
+      }
+    ]
+  },
+  {
+    "slug": "lidar-comment-un-laser-dessine-le-relief-en-3d-meme-sous-les-arbres",
+    "title": "Lidar : comment un laser dessine le relief en 3D, même sous les arbres",
+    "summary": "Un lidar envoie des impulsions laser et chronomètre leur retour. Répétée des milliers à des millions de fois par seconde, la mesure produit un nuage de points en trois dimensions. Depuis un avion, elle peut révéler le sol sous une forêt. En France, l'IGN s'en sert pour cartographier le territoire et publie ses données.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le lidar mesure une distance en chronométrant l'aller-retour d'une impulsion laser qui voyage à la vitesse de la lumière.",
+      "Une même impulsion peut donner plusieurs échos : le premier sur la cime d'un arbre, le dernier souvent au sol ou tout près.",
+      "L'IGN publie en données ouvertes des nuages de points d'au moins 10 impulsions par mètre carré, avec un seuil plus bas en haute montagne."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un chronomètre et de la lumière",
+        "text": "Lidar est l'abréviation anglaise de « détection et mesure de distance par la lumière ». L'appareil envoie une impulsion laser et mesure le temps qu'elle met à revenir. La distance s'obtient en multipliant ce temps par la vitesse de la lumière, puis en divisant par deux, puisque la lumière fait l'aller et le retour. Un écho reçu après dix millionièmes de seconde correspond ainsi à un objet situé à 1 500 mètres environ. Les scanners aéroportés envoient de quelques dizaines de milliers à des millions d'impulsions par seconde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Savoir où se trouve l'avion",
+        "text": "Une distance ne suffit pas. Il faut connaître la position exacte du capteur et la direction du tir. Un récepteur GPS donne la position de l'avion, une centrale inertielle ses inclinaisons. En combinant ces données, chaque écho devient un point avec trois coordonnées. L'ensemble forme un « nuage de points ». La précision se situe en général entre 1 et 15 centimètres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Voir le sol sous la forêt",
+        "text": "Une impulsion ne touche pas toujours un seul obstacle. Une partie de la lumière rebondit sur les feuilles, une autre passe par les trouées et atteint le sol. Le capteur enregistre alors plusieurs retours. En gardant les points classés comme sol, on obtient le terrain nu. En soustrayant ce terrain de la surface visible, on obtient la hauteur des arbres. Le laser ne traverse pas les feuilles : si le couvert est trop dense, peu de points arrivent en bas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une couleur pour la terre, une autre pour l'eau",
+        "text": "Pour cartographier les terres, on emploie en général un laser proche infrarouge. Pour mesurer le fond de la mer ou d'une rivière, on utilise une lumière verte, qui pénètre dans l'eau. L'agence américaine NOAA s'en sert pour tracer les rivages, modéliser les submersions et aider les secours. Un lidar peut aussi être installé sur un drone, une voiture, un satellite ou un simple trépied."
+      },
+      {
+        "kind": "fait",
+        "heading": "La France en points",
+        "text": "Lancé avec un budget estimé en 2021 à 60 millions d'euros sur cinq ans, le programme LiDAR HD de l'IGN vise la métropole et les départements d'outre-mer, sauf la Guyane. La densité prévue est d'au moins 10 impulsions par mètre carré, ou 5 au-dessus de 3 200 mètres d'altitude. Chaque point est rangé dans une classe : sol, végétation, bâtiment, eau, pont. Les fichiers sont publics. Ils servent à prévenir les risques naturels, à connaître la ressource forestière ou à repérer des vestiges archéologiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une photo du relief à une date donnée",
+        "text": "Un nuage de points n'est pas une carte toute faite. Il faut le trier, le classer et le vérifier, et le résultat dépend des conditions du vol et du traitement. Il montre aussi le terrain au jour du passage : une falaise qui s'effondre ou une forêt coupée demandent un nouveau survol. Sa force est ailleurs. La même mesure sert à des métiers très différents, à condition que les données restent accessibles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenTopography – Lidar Basics",
+        "url": "https://opentopography.org/lidar_basics"
+      },
+      {
+        "label": "NEON – The Basics of LiDAR",
+        "url": "https://www.neonscience.org/lidar-basics"
+      },
+      {
+        "label": "NOAA – What is lidar?",
+        "url": "https://oceanservice.noaa.gov/facts/LiDAR.html"
+      },
+      {
+        "label": "IGN – Nuages de points LiDAR HD, sur data.gouv.fr",
+        "url": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd"
+      },
+      {
+        "label": "IGN – Communiqué sur le programme LiDAR HD (juillet 2021)",
+        "url": "https://www.ign.fr/files/default/2021-07/cp_lidar_hd_juillet21pdf.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment un lidar calcule-t-il une distance ?",
+        "answer": "Il multiplie le temps d'aller-retour d'une impulsion laser par la vitesse de la lumière, puis divise par deux."
+      },
+      {
+        "question": "Comment un lidar peut-il cartographier le sol sous une forêt ?",
+        "answer": "Une partie de la lumière passe par les trouées du feuillage et atteint le sol, ce qui donne un écho distinct de celui des arbres."
+      },
+      {
+        "question": "Quel laser utilise-t-on pour mesurer le fond de l'eau ?",
+        "answer": "Un laser à lumière verte, car elle pénètre dans l'eau."
+      },
+      {
+        "question": "Qu'est-ce qu'un nuage de points ?",
+        "answer": "L'ensemble des échos d'un lidar, chacun devenu un point avec trois coordonnées."
+      }
+    ]
+  },
+  {
+    "slug": "sacu-en-afrique-australe-cinq-pays-partagent-la-plus-vieille-union-douaniere-du",
+    "title": "SACU : en Afrique australe, cinq pays partagent la plus vieille union douanière du monde",
+    "summary": "Depuis 1910, l'Afrique du Sud et ses voisins mettent en commun leurs droits de douane. L'Union douanière d'Afrique australe réunit aujourd'hui cinq pays, qui se répartissent la recette selon une formule précise. Ce partage fait vivre des budgets entiers, mais il les rend aussi dépendants d'une somme très variable.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Union douanière d'Afrique australe, la SACU, réunit l'Afrique du Sud, le Botswana, l'Eswatini, le Lesotho et la Namibie.",
+      "Les droits de douane et d'accises des cinq pays vont dans une caisse commune, gérée par l'Afrique du Sud puis répartie entre eux.",
+      "En Eswatini, ces versements ont représenté en moyenne 39 % des recettes totales de l'État sur cinq ans, selon le FMI."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une union née en 1910",
+        "text": "Une union douanière va plus loin qu'une zone de libre-échange. Ses membres font circuler les marchandises librement entre eux, et appliquent en plus les mêmes droits de douane aux produits venus de l'extérieur. La SACU, établie en 1910, l'année de la création de l'Union sud-africaine, est considérée comme la plus ancienne du monde. Elle avait un précédent : une convention douanière conclue en 1889 entre la colonie britannique du Cap et l'État libre d'Orange."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois accords, cinq membres",
+        "text": "Un nouvel accord a remplacé celui de 1910 en 1969. Il liait l'Afrique du Sud, le Botswana, le Lesotho et le Swaziland, devenu l'Eswatini. La Namibie, qui participait déjà de fait à l'union, est devenue indépendante en 1990. Le texte actuel a été signé en 2002 et s'applique depuis le 15 juillet 2004."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une caisse commune et trois parts",
+        "text": "Les droits de douane perçus à l'entrée, mais aussi les accises, des taxes sur certains produits, sont versés dans une caisse commune que gère l'Afrique du Sud. Cette recette est ensuite répartie en trois parts. Celle des douanes dépend du poids de chaque pays dans les importations entre membres. Celle des accises, soit 85 % de ces taxes, suit le poids de chacun dans le PIB de l'union. Les 15 % restants forment une part de développement, qui avantage les pays au PIB par habitant le plus faible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui verse, qui reçoit",
+        "text": "Selon la Banque de réserve sud-africaine, l'Afrique du Sud a fourni en moyenne 97,4 % des versements à la caisse entre les exercices 2010/11 et 2022/23. Mais sa part dans la distribution est passée de 65,0 % à 44,1 % sur la période. Celle des quatre autres pays a grimpé de 35,0 % à 55,9 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une recette en dents de scie",
+        "text": "Les parts sont calculées à partir de prévisions. Si les recettes réelles s'en écartent, la différence est corrigée deux ans plus tard. Les sommes versées aux quatre voisins de l'Afrique du Sud ont ainsi bondi de 43,7 à 79,8 milliards de rands entre 2022/23 et 2023/24. En Eswatini, elles ont varié de 7,3 % à 14,1 % du PIB en cinq ans, selon le FMI. Au Lesotho, la Banque mondiale attribue surtout à leur chute, de 5,8 points de PIB, la baisse de l'excédent budgétaire en 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Solidarité ou dépendance ?",
+        "text": "Le mécanisme agit comme un transfert de la grande économie vers ses voisines plus petites, qui importent beaucoup depuis l'union. Il a une contrepartie : leur budget dépend d'une recette qu'elles ne maîtrisent pas, liée au commerce et à la conjoncture sud-africaine. D'où l'intérêt de mettre de l'argent de côté les bonnes années, comme le prévoit l'Eswatini avec un fonds de stabilisation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SACU, histoire de l'union",
+        "url": "https://www.sacu.int/about-sacu/history-of-sacu"
+      },
+      {
+        "label": "SACU, fiche de présentation",
+        "url": "https://www.sacu.int/uploads/documents/SACU-1st-Factsheet-090424-011914.pdf"
+      },
+      {
+        "label": "SACU, fiche sur le partage des recettes",
+        "url": "https://www.sacu.int/uploads/documents/SACU%20FACTSHEET%20UNDERSTANDING%20THE%20SACU%20REVENUE%20SHARING%20ARRANGEMENT%205_9-211024-095719.pdf"
+      },
+      {
+        "label": "Banque de réserve sud-africaine, encadré de septembre 2024 sur la caisse commune",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/quarterly-bulletins/boxes/2024/september/Box%203%20Unpacking%20the%20Southern%20African%20Customs%20Union%27s%20common%20revenue%20pool%20distribution.pdf"
+      },
+      {
+        "label": "FMI, consultation 2025 avec l'Eswatini",
+        "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1swzea2025001-source-pdf.pdf"
+      },
+      {
+        "label": "Banque mondiale, perspectives du Lesotho, avril 2026",
+        "url": "https://documents1.worldbank.org/curated/en/099813408072618440/pdf/Bulk-5545122b-515a-415d-8188-83d9dbfbe046.pdf"
+      },
+      {
+        "label": "Représentant américain au commerce, fiche SACU",
+        "url": "https://ustr.gov/countries-regions/africa/regional-economic-communities-rec/southern-african-customs-union-sacu"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qui distingue une union douanière d'une zone de libre-échange ?",
+        "answer": "Ses membres commercent librement entre eux, et appliquent en plus les mêmes droits de douane aux produits venus de l'extérieur."
+      },
+      {
+        "question": "Quels sont les cinq membres de la SACU ?",
+        "answer": "L'Afrique du Sud, le Botswana, l'Eswatini, le Lesotho et la Namibie."
+      },
+      {
+        "question": "À quoi sert la part de développement dans la caisse commune de la SACU ?",
+        "answer": "Elle représente 15 % des accises et avantage les pays au PIB par habitant le plus faible."
+      },
+      {
+        "question": "Pourquoi les versements de la SACU varient-ils fortement d'une année à l'autre ?",
+        "answer": "Ils sont calculés sur des prévisions. L'écart avec les recettes réelles est corrigé deux ans plus tard."
+      }
+    ]
+  },
+  {
+    "slug": "decibel-pourquoi-3-db-de-plus-suffisent-a-doubler-l-intensite-d-un-son",
+    "title": "Décibel : pourquoi 3 dB de plus suffisent à doubler l'intensité d'un son",
+    "summary": "80 décibels et 80 décibels ne font pas 160, mais 83. L'échelle du bruit est logarithmique : quelques points de plus cachent une forte hausse de l'énergie reçue par l'oreille. C'est pourquoi la durée d'écoute sans danger s'effondre dès que le volume monte, de 40 heures par semaine à 80 dB à 20 minutes à 100 dB.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'échelle des décibels est logarithmique : une hausse de 3 dB correspond déjà à un doublement de l'intensité sonore.",
+      "Selon l'OMS, on peut écouter un son de 80 dB 40 heures par semaine sans danger, mais seulement 4 heures à 90 dB.",
+      "Le risque dépend à la fois du niveau et de la durée ; un bruit extrêmement fort peut abîmer l'oreille en une seule fois."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une échelle taillée pour l'oreille",
+        "text": "Le décibel, noté dB, est le dixième du bel, une unité nommée d'après Graham Bell, l'inventeur du téléphone. Il ne mesure pas une quantité absolue : il compare un son à un niveau de référence, le plus petit son que l'oreille humaine peut percevoir, fixé à 0 dB. L'écart entre ce murmure et un bruit douloureux est immense. L'échelle logarithmique permet de le ramener à des nombres faciles à manier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des niveaux qui ne s'additionnent pas",
+        "text": "Sur cette échelle, 3 dB de plus représentent un doublement de l'intensité. Deux machines identiques de 80 dB produisent donc ensemble 83 dB, et non 160. Avec dix machines, on atteint 90 dB. L'effet marche aussi en sens inverse : éteindre une machine sur deux ne fait gagner que 3 dB. Autre exemple, donné par un glossaire de la Commission européenne : une conversation tourne autour de 65 dB et un cri autour de 80 dB. L'écart n'est que de 15 dB, mais le cri est environ trente fois plus intense."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des repères du silence à la douleur",
+        "text": "L'oreille entend moins bien les sons très graves et très aigus. Pour en tenir compte, on emploie souvent un décibel corrigé, le dB(A). L'INRS, l'institut français de prévention des risques au travail, donne ces repères : 50 dB(A) pour une conversation habituelle, 80 dB(A) comme seuil de nocivité pour huit heures d'exposition par jour, et 120 dB(A) pour un bruit qui fait mal."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus c'est fort, plus le temps est compté",
+        "text": "L'OMS traduit cette règle en durées d'écoute par semaine. À 80 dB, on peut écouter 40 heures. À 90 dB, il ne reste que 4 heures, et à 100 dB, 20 minutes. En dessous de 80 dB, une atteinte de l'audition est peu probable. Les dégâts causés par un son trop fort peuvent en revanche être définitifs : perte d'audition, acouphènes, ou les deux. Une seule exposition à un son extrêmement fort peut suffire."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des seuils qui ne sont pas des frontières nettes",
+        "text": "Les organismes ne placent pas tous la limite au même endroit. Au travail, l'INRS retient 80 dB(A) sur huit heures comme seuil de nocivité, quand l'institut américain NIOSH recommande de ne pas dépasser 85 dBA en moyenne sur huit heures. Les deux divisent la durée par deux tous les 3 dB. La sensibilité varie aussi d'une personne à l'autre. Un repère simple existe : vers 85 dBA, il faut souvent hausser la voix pour se faire entendre à un mètre environ."
+      }
+    ],
+    "sources": [
+      {
+        "label": "INRS, définitions du bruit",
+        "url": "https://www.inrs.fr/risques/bruit/definitions.html"
+      },
+      {
+        "label": "INRS, exposition au bruit",
+        "url": "https://www.inrs.fr/risques/bruit/exposition-risque.html"
+      },
+      {
+        "label": "OMS, écoute sans risque",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+      },
+      {
+        "label": "Commission européenne, glossaire : décibel",
+        "url": "https://ec.europa.eu/health/scientific_committees/opinions_layman/fr/perte-audition-baladeur-numerique-mp3/glossaire/def/decibel.htm"
+      },
+      {
+        "label": "NIOSH (CDC), bruit et perte d'audition",
+        "url": "https://www.cdc.gov/niosh/noise/about/noise.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "machines-qui-s-additionnent",
+        "kind": "explication",
+        "headline": "80 dB + 80 dB ne font pas 160 dB",
+        "source": {
+          "label": "INRS, définitions du bruit",
+          "url": "https://www.inrs.fr/risques/bruit/definitions.html"
+        },
+        "asOf": "2026-12-24",
+        "imageQuery": "factory workshop machines",
+        "steps": [
+          {
+            "label": "Une machine",
+            "text": "Elle produit à elle seule 80 dB(A).",
+            "nature": "fait"
+          },
+          {
+            "label": "Deux machines",
+            "text": "Le niveau ne monte que de 3 dB(A).",
+            "nature": "fait"
+          },
+          {
+            "label": "Dix machines",
+            "text": "L'ensemble produit 90 dB(A).",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "duree-ecoute-hebdomadaire",
+        "kind": "comparaison",
+        "headline": "10 dB de plus, et le temps d'écoute sans danger est divisé par dix",
+        "source": {
+          "label": "OMS, écoute sans risque",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        "asOf": "2026-12-23",
+        "note": "À 100 dB, l'OMS ne donne plus que 20 minutes par semaine.",
+        "imageQuery": "headphones on table",
+        "items": [
+          {
+            "value": 40,
+            "unit": "heures",
+            "label": "À 80 dB",
+            "scope": "Écoute sans danger, repère de l'OMS",
+            "period": "par semaine"
+          },
+          {
+            "value": 4,
+            "unit": "heures",
+            "label": "À 90 dB",
+            "scope": "Écoute sans danger, repère de l'OMS",
+            "period": "par semaine"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "seuil-de-douleur",
+        "kind": "stat",
+        "headline": "À partir de 120 dB(A), le bruit fait mal",
+        "source": {
+          "label": "INRS, définitions du bruit",
+          "url": "https://www.inrs.fr/risques/bruit/definitions.html"
+        },
+        "asOf": "2026-12-24",
+        "imageQuery": "jet engine runway",
+        "measure": {
+          "value": 120,
+          "unit": "dB(A)",
+          "label": "Bruit provoquant une sensation douloureuse",
+          "scope": "Oreille humaine",
+          "period": "repère général"
+        },
+        "context": "Une conversation se situe habituellement autour de 50 dB(A)."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que signifie une hausse de 3 décibels ?",
+        "answer": "L'intensité du son a doublé, car l'échelle des décibels est logarithmique."
+      },
+      {
+        "question": "Quel niveau produisent ensemble deux machines de 80 dB ?",
+        "answer": "83 dB, et non 160 : les décibels ne s'additionnent pas directement."
+      },
+      {
+        "question": "Combien de temps par semaine peut-on écouter un son de 80 dB selon l'OMS ?",
+        "answer": "40 heures. À 90 dB, la durée tombe à 4 heures."
+      },
+      {
+        "question": "À quoi correspond 0 dB ?",
+        "answer": "Au plus petit son que l'oreille humaine peut percevoir. Ce n'est pas l'absence de son."
+      },
+      {
+        "question": "À partir de quel niveau un bruit devient-il douloureux selon l'INRS ?",
+        "answer": "À 120 dB(A)."
+      }
+    ]
+  },
+  {
+    "slug": "smic-les-trois-mecanismes-qui-font-monter-le-salaire-minimum-francais",
+    "title": "Smic : les trois mécanismes qui font monter le salaire minimum français",
+    "summary": "Le Smic suit une règle inscrite dans la loi : il monte chaque 1er janvier, en cours d'année si les prix s'emballent, ou quand le gouvernement décide d'aller plus loin. En 2026, les trois mécanismes ont joué. Le salaire minimum a ainsi atteint 12,51 euros brut de l'heure le 1er décembre.",
+    "topic": "economie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Smic est revalorisé chaque 1er janvier selon l'inflation des ménages modestes et une partie des gains de pouvoir d'achat des ouvriers et employés.",
+      "Si les prix augmentent d'au moins 2 % depuis la dernière hausse, le Smic est relevé automatiquement en cours d'année.",
+      "Le gouvernement peut ajouter un « coup de pouce » : le Smic est passé à 12,51 euros brut de l'heure le 1er décembre 2026."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plancher horaire pour tous",
+        "text": "Le salaire minimum interprofessionnel de croissance, le Smic, est le salaire horaire en dessous duquel un employeur ne peut pas descendre en France. Il a remplacé en 1970 le Smig, créé par une loi de 1950. Au 1er décembre 2026, il s'élève à 12,51 euros brut de l'heure, soit 1 897,35 euros brut par mois pour 35 heures par semaine, hors Mayotte, où un montant plus bas s'applique. Un salarié de moins de 18 ans qui a peu d'expérience, ou un apprenti, peut toucher moins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Premier mécanisme : le rendez-vous de janvier",
+        "text": "Chaque 1er janvier, la hausse additionne deux éléments. Le premier est l'inflation, mesurée hors tabac pour les 20 % de ménages aux revenus les plus faibles, et non pour l'ensemble de la population. Le second est la moitié du gain de pouvoir d'achat du salaire horaire moyen des ouvriers et des employés. Le Smic ne suit donc pas seulement les prix : il capte aussi une part de la progression des autres salaires. En janvier 2026, il est ainsi passé de 11,88 à 12,02 euros brut de l'heure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deuxième mécanisme : le seuil de 2 %",
+        "text": "Si l'indice des prix augmente d'au moins 2 % par rapport à celui retenu lors de la dernière hausse, le Smic est relevé sans attendre janvier. Cette règle a joué en 2026 : le salaire minimum a augmenté de 2,41 % le 1er juin, pour atteindre 12,31 euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Troisième mécanisme : le coup de pouce",
+        "text": "Le gouvernement peut toujours aller au-delà de la règle. Il l'a fait le 1er décembre 2026, avec une hausse de 1,6 % qui anticipait le rendez-vous de janvier. Selon le gouvernement, environ 1 point venait de la formule habituelle et 0,6 point du coup de pouce. Le groupe d'experts sur le Smic, qui conseille le gouvernement, juge ce dernier plus élevé, autour de 1,1 point, à partir des prix provisoires de novembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est concerné ?",
+        "text": "Au 1er janvier 2026, 2,1 millions de salariés du privé, hors agriculture, ont bénéficié de la revalorisation, soit 11,8 % des salariés de ce champ. Pour décembre, le groupe d'experts avance une part comprise entre 14 et 15 %, à confirmer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un débat entre protection et tassement",
+        "text": "L'automatisme protège les bas salaires quand les prix montent. Il a une limite : les minima négociés dans chaque branche ne peuvent pas être indexés sur le Smic. S'ils ne sont pas renégociés, le salaire minimum rattrape les premiers échelons, et les écarts entre salariés débutants et expérimentés se resserrent. Le groupe d'experts, lui, déconseille un nouveau coup de pouce et propose d'assouplir l'indexation. Il préfère des aides ciblées pour soutenir les plus modestes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition du Smic",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1006"
+      },
+      {
+        "label": "Insee, série du Smic horaire brut",
+        "url": "https://www.insee.fr/fr/statistiques/serie/000822484"
+      },
+      {
+        "label": "Service-Public, le Smic",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+      },
+      {
+        "label": "Vie publique, le Smic en 7 questions",
+        "url": "https://www.vie-publique.fr/questions-reponses/281551-le-smic-en-7-questions"
+      },
+      {
+        "label": "Groupe d'experts sur le Smic, rapport 2026",
+        "url": "https://www.economie.gouv.fr/files/files/directions_services/dgtresor/Publications/Rapports/Smic_Rapport_Groupe_experts_2026.pdf"
+      },
+      {
+        "label": "Le Club des juristes, la hausse du 1er décembre 2026",
+        "url": "https://www.leclubdesjuristes.com/droit/hausse-du-smic-de-16-au-1er-decembre-un-coup-de-pouce-qui-interroge-18450/"
+      },
+      {
+        "label": "DREETS Normandie, revalorisation du 1er décembre 2026",
+        "url": "https://normandie.dreets.gouv.fr/Revalorisation-annuelle-du-SMIC-au-1er-decembre-2026"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels deux éléments composent la hausse du Smic au 1er janvier ?",
+        "answer": "L'inflation des 20 % de ménages les plus modestes, hors tabac, et la moitié du gain de pouvoir d'achat du salaire horaire moyen des ouvriers et employés."
+      },
+      {
+        "question": "Quand le Smic augmente-t-il automatiquement en cours d'année ?",
+        "answer": "Quand l'indice des prix a augmenté d'au moins 2 % par rapport à celui retenu lors de la dernière hausse."
+      },
+      {
+        "question": "Qu'est-ce qu'un « coup de pouce » au Smic ?",
+        "answer": "Une hausse décidée par le gouvernement, au-delà de ce que prévoit la règle."
+      },
+      {
+        "question": "Quel salaire minimum existait avant le Smic ?",
+        "answer": "Le Smig, créé par une loi de 1950 et remplacé par le Smic en 1970."
+      }
+    ]
+  },
+  {
     "slug": "hongrie-bruxelles-verse-9-08-milliards-d-euros-longtemps-geles-sous-viktor-orban",
     "title": "Hongrie : Bruxelles verse 9,08 milliards d'euros longtemps gelés sous Viktor Orbán",
     "summary": "Le 23 décembre 2026, la Commission européenne a versé 9,08 milliards d'euros à la Hongrie au titre du plan de relance de l'UE. C'est sa première demande de paiement, et la dernière : le fonds ferme à la fin de l'année. L'argent était bloqué pour des raisons d'État de droit. Cinq autres pays ont été payés le même jour, pour plus de 38 milliards au total. Faits tirés de la Commission européenne, de l'agence Belga via La Libre, de Business AM et d'Il Politico Web.",

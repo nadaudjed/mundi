@@ -1,5 +1,874 @@
 [
   {
+    "slug": "etats-unis-les-commandes-de-biens-durables-reculent-de-1-6-apres-cinq-mois-de",
+    "title": "États-Unis : les commandes de biens durables reculent de 1,6 %, après cinq mois de hausse",
+    "summary": "Les commandes de biens durables passées à l'industrie américaine ont baissé de 1,6 % en novembre 2026, à 340,6 milliards de dollars, selon le Bureau du recensement, qui a publié ses chiffres le 23 décembre. L'aviation civile explique une grande partie du recul. Mais les achats d'équipement des entreprises baissent aussi, de 1,5 %, alors que les économistes attendaient une hausse. Sur un an, ils restent en forte progression. Chiffres provisoires, tirés du Bureau du recensement, de Reuters et de Stock Analysis.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les commandes américaines de biens durables ont reculé de 1,6 % en novembre 2026, à 340,6 milliards de dollars, après cinq mois de hausse.",
+      "Les commandes d'avions civils ont chuté de 20,2 % et celles de machines de 2 %.",
+      "Les commandes d'équipement des entreprises, hors défense et avions, baissent de 1,5 % sur un mois mais gagnent 11,5 % sur un an."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq mois de hausse, puis un recul",
+        "text": "Avions, voitures, machines, ordinateurs : les biens durables sont les produits conçus pour servir longtemps. Leurs commandes à l'industrie américaine ont baissé de 1,6 % en novembre 2026, soit 5,7 milliards de dollars de moins qu'en octobre. Elles s'établissent à 340,6 milliards. Le Bureau du recensement, qui a publié ces chiffres le 23 décembre, note que cinq mois de hausse avaient précédé ce recul."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'aviation pèse lourd",
+        "text": "Le matériel de transport explique l'essentiel de la baisse : ses commandes reculent de 4,3 %. Celles d'avions civils ont chuté de 20,2 %, rapporte Reuters. Boeing a enregistré 86 commandes en novembre, contre 165 en octobre. Ce poste varie beaucoup d'un mois à l'autre, car quelques gros contrats suffisent à changer le total. Sans les transports, le recul n'est que de 0,2 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les entreprises commandent moins de machines",
+        "text": "Pour mesurer l'investissement des entreprises, les économistes retirent la défense et les avions. Ces commandes d'équipement ont baissé de 1,5 % en novembre, après une hausse de 1,1 % en octobre. Les économistes interrogés par Reuters attendaient une progression de 0,7 %. Les machines reculent de 2 % et les ordinateurs de 2,7 %. Les métaux de base progressent un peu, de 0,2 %, et les produits métalliques de 0,5 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un mois ne fait pas une tendance",
+        "text": "Sur un an, les commandes d'équipement restent en hausse de 11,5 %. Les achats liés à l'intelligence artificielle ont porté l'investissement pendant trois trimestres. De plus, ces montants ne sont pas corrigés de la hausse des prix : une partie de la progression peut venir de tarifs plus élevés, pas de machines plus nombreuses. Enfin, il s'agit d'une première estimation. Celle d'octobre a déjà été ramenée de 0,2 % à 0,1 %."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Vers un ralentissement ?",
+        "text": "Pour Reuters, ce recul suggère un ralentissement des dépenses d'équipement au quatrième trimestre. L'agence cite les doutes sur le financement de l'intelligence artificielle et l'opposition à la construction de centres de données. Les livraisons de ces équipements, hors défense et avions, sont restées stables en novembre. Le rapport complet attendu le 7 janvier permettra de vérifier ces premiers chiffres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau du recensement des États-Unis — Advance Report on Durable Goods, novembre 2026, 23 décembre 2026",
+        "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+      },
+      {
+        "label": "Reuters via Regional Media News — US core capital goods unexpectedly fall in November, 23 décembre 2026",
+        "url": "https://www.regionalmedianews.com/news/national/business/us-core-capital-goods-unexpectedly-fall-in-november/"
+      },
+      {
+        "label": "Stock Analysis — US durable goods orders fall 1.6% in November, 23 décembre 2026",
+        "url": "https://stockanalysis.com/news/us-durable-goods-orders-november-2026/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "dataCards": [
+      {
+        "id": "commandes-biens-durables",
+        "kind": "stat",
+        "headline": "Les commandes de biens durables tombent à 340,6 milliards de dollars",
+        "source": {
+          "label": "Bureau du recensement des États-Unis — Advance Report on Durable Goods, novembre 2026, 23 décembre 2026",
+          "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "factory assembly line",
+        "measure": {
+          "value": 340.6,
+          "unit": "milliards de dollars",
+          "label": "Commandes de biens durables",
+          "scope": "États-Unis",
+          "period": "novembre 2026",
+          "decimals": 1
+        },
+        "context": "Recul de 1,6 % en un mois, après cinq hausses."
+      },
+      {
+        "id": "commandes-par-secteur",
+        "kind": "comparaison",
+        "headline": "Le transport et les machines reculent, les produits métalliques résistent",
+        "source": {
+          "label": "Stock Analysis — US durable goods orders fall 1.6% in November, 23 décembre 2026",
+          "url": "https://stockanalysis.com/news/us-durable-goods-orders-november-2026/"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "CNC milling machine",
+        "items": [
+          {
+            "value": -4.3,
+            "unit": "%",
+            "label": "Matériel de transport",
+            "scope": "États-Unis",
+            "period": "novembre 2026, sur un mois",
+            "denominator": "commandes du secteur en octobre 2026",
+            "decimals": 1
+          },
+          {
+            "value": -2,
+            "unit": "%",
+            "label": "Machines",
+            "scope": "États-Unis",
+            "period": "novembre 2026, sur un mois",
+            "denominator": "commandes du secteur en octobre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 0.5,
+            "unit": "%",
+            "label": "Produits métalliques",
+            "scope": "États-Unis",
+            "period": "novembre 2026, sur un mois",
+            "denominator": "commandes du secteur en octobre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "equipement-mois-annee",
+        "kind": "comparaison",
+        "headline": "Équipement des entreprises : en baisse sur un mois, en forte hausse sur un an",
+        "source": {
+          "label": "Reuters via Regional Media News — US core capital goods unexpectedly fall in November, 23 décembre 2026",
+          "url": "https://www.regionalmedianews.com/news/national/business/us-core-capital-goods-unexpectedly-fall-in-november/"
+        },
+        "asOf": "2026-11-30",
+        "note": "Hors défense et avions.",
+        "imageQuery": "industrial robot arm",
+        "items": [
+          {
+            "value": -1.5,
+            "unit": "%",
+            "label": "Sur un mois",
+            "scope": "États-Unis",
+            "period": "novembre 2026",
+            "denominator": "commandes d'octobre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 11.5,
+            "unit": "%",
+            "label": "Sur un an",
+            "scope": "États-Unis",
+            "period": "novembre 2026",
+            "denominator": "commandes de novembre 2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi retire-t-on les avions pour suivre les commandes d'équipement des entreprises ?",
+        "answer": "Parce que ce poste varie beaucoup d'un mois à l'autre : quelques gros contrats suffisent à changer le total."
+      }
+    ]
+  },
+  {
+    "slug": "emballages-professionnels-les-tarifs-du-recyclage-releves-juste-avant-le-1er",
+    "title": "Emballages professionnels : les tarifs du recyclage relevés juste avant le 1er janvier",
+    "summary": "À partir du 1er janvier 2027, les entreprises françaises devront financer la fin de vie de leurs emballages professionnels, comme les palettes, les fûts ou les bidons. À la mi-décembre, les trois organismes agréés ont relevé leurs tarifs : pour le plastique, ils passent à environ 324 euros hors taxes la tonne. En novembre, l'État les avait menacés de sanctions, jugeant leurs barèmes trop bas pour payer la collecte et le recyclage.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Citeo Pro, Léko Pro et Twiice, les trois organismes agréés, ont publié des barèmes révisés à la mi-décembre 2026.",
+      "Pour une tonne de plastique, la hausse va de 15 % à 25 % par rapport aux barèmes d'octobre, et les trois tarifs se retrouvent presque identiques.",
+      "Le ministère estimait en novembre qu'il manquait 10 % à 20 % de recettes pour couvrir les obligations de la filière."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une nouvelle facture pour les entreprises",
+        "text": "La France applique déjà à de nombreux produits la responsabilité élargie du producteur : celui qui met un produit sur le marché paie pour sa fin de vie. Le 1er janvier 2027, ce principe s'étend à tous les emballages professionnels qui n'étaient pas encore couverts par une autre filière. Le démarrage a déjà été repoussé : il était prévu en janvier 2025, puis en juillet 2026. Les entreprises versent une contribution à un organisme agréé, qui doit organiser et financer la gestion des déchets."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des tarifs revus en deux mois",
+        "text": "Les premiers barèmes 2027 dataient d'octobre. Dans la version de décembre, la tonne de plastique passe de 281,84 à 324,43 euros chez Citeo Pro, de 259,00 à 323,15 euros chez Léko Pro et de 264,54 à 324,34 euros chez Twiice, hors taxes. Les autres matériaux coûtent beaucoup moins cher : entre 34 et 38 euros la tonne pour le papier et le carton, hors emballages de produits dangereux. Twiice n'a relevé que le plastique. Les emballages réemployables neufs paient moitié prix."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'État avait menacé de sanctions",
+        "text": "Le 9 novembre, le ministère de la Transition écologique a annoncé un rappel à la loi visant les trois organismes, avec un mois pour s'expliquer ou corriger. Il évaluait le déficit de leurs barèmes entre 10 % et 20 %. Le cabinet du ministre délégué Mathieu Lefèvre dénonçait auprès de l'AFP une « guerre tarifaire » entre eux. La procédure peut aller jusqu'au retrait de l'agrément. Selon Ouest-France, le 23 décembre, les trois organismes se sont engagés à revoir leurs pratiques, et le ministre annonce davantage de contrôles dans l'ensemble des filières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi des prix trop bas posent problème",
+        "text": "Trois organismes se disputent les mêmes clients. Chacun a intérêt à afficher le tarif le plus faible, mais des recettes insuffisantes risquent de laisser une partie des déchets sans financement. L'enjeu est concret : la filière doit recycler 55 % des emballages professionnels en plastique en 2030, et 85 % du papier-carton, selon l'Ademe, l'agence publique de la transition écologique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste incertain",
+        "text": "Rien ne dit encore que ces hausses suffiront. Les comparatifs consultés, réalisés par des cabinets de conseil, soulignent que les barèmes peuvent encore bouger : Citeo Pro publie le sien sous réserve de l'avis des pouvoirs publics, et Léko Pro se réserve une révision en cours d'année. Nous n'avons pas trouvé de décision publique du ministère closant la procédure ouverte en novembre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ademe — Filière des emballages professionnels (EPRO)",
+        "url": "https://filieres-rep.ademe.fr/en/filieres-REP/filiere-EPRO"
+      },
+      {
+        "label": "Projet Celsius — Tarifs 2027 des emballages professionnels (16 décembre 2026)",
+        "url": "https://projetcelsius.com/blog/tarif-rep-emballages-professionnels-2027/"
+      },
+      {
+        "label": "THOT Expertise — Les nouveaux barèmes 2027 (18 décembre 2026)",
+        "url": "https://thotexpertise.com/actualites/emballages-professionnels-2027-les-nouveaux-baremes-citeo-pro-leko-pro-et-twiice"
+      },
+      {
+        "label": "Déchets Infos — Les éco-organismes menacés de sanctions (18 novembre 2026)",
+        "url": "https://dechets-infos.com/emballages-pros-les-eco-organismes-menaces-de-sanctions-4934386.html"
+      },
+      {
+        "label": "L'Info Durable — Des éco-organismes menacés de sanctions (12 novembre 2026)",
+        "url": "https://www.linfodurable.fr/entreprises/emballages-professionnels-des-eco-organismes-menaces-de-sanctions-59700"
+      },
+      {
+        "label": "Ouest-France — Éco-contribution : une augmentation des contrôles (23 décembre 2026)",
+        "url": "https://www.ouest-france.fr/environnement/co-contribution-le-ministre-annonce-une-augmentation-des-controles-apres-notre-enquete-b483ebd4-febf-11f1-83ca-55352d6cd7ec"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Qui paie la fin de vie d'un produit soumis à la responsabilité élargie du producteur ?",
+        "answer": "Celui qui met le produit sur le marché, en versant une contribution à un organisme agréé."
+      }
+    ]
+  },
+  {
+    "slug": "ebola-le-kenya-declare-la-fin-de-son-epidemie-apres-42-jours-sans-nouveau-cas",
+    "title": "Ebola : le Kenya déclare la fin de son épidémie après 42 jours sans nouveau cas",
+    "summary": "Le Kenya a officiellement déclaré, le 23 décembre 2026, la fin de son épidémie d'Ebola. Le premier cas, un Kényan revenu de République démocratique du Congo, avait été confirmé le 6 octobre. Neuf personnes ont été infectées et deux sont mortes. Les 135 personnes qui avaient été en contact avec les malades ont toutes été suivies. L'Organisation mondiale de la santé appelle à rester prudent, car le virus circule toujours en RDC.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les neuf cas appartiennent à une seule chaîne de transmission ; sept malades ont guéri.",
+      "Le délai de 42 jours correspond à deux fois la plus longue durée d'incubation connue du virus.",
+      "En RDC, plus de 13 500 cas et 6 800 décès étaient recensés au 18 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une chaîne coupée à neuf cas",
+        "text": "Le premier malade avait voyagé de la RDC au Kenya en passant par l'Ouganda. Son infection a été confirmée le 6 octobre. Les enquêteurs ont retrouvé 135 contacts, placés en quarantaine et surveillés chaque jour. Huit d'entre eux ont été testés positifs : quatre membres de la famille et quatre soignants. Tous étaient déjà isolés. Le dernier cas date du 19 octobre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi attendre 42 jours",
+        "text": "Le compte à rebours a commencé le 12 novembre, au lendemain de la sortie du dernier patient. Quarante-deux jours, c'est deux fois la plus longue période d'incubation, le temps qui peut s'écouler entre l'infection et les symptômes. Sans nouveau malade pendant ce délai, on considère que la transmission est interrompue. Le pays garde toutefois une surveillance renforcée pendant 90 jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "En RDC, l'épidémie continue",
+        "text": "Le virus en cause est de type Bundibugyo. En RDC, où l'épidémie a été déclarée en mai, les combats dans l'est compliquent le travail des équipes. Depuis le 18 décembre, au moins sept organisations humanitaires ont suspendu leurs activités ou déplacé leur personnel à Djugu, en Ituri, selon l'ONU. L'Organisation mondiale de la santé réclame la sécurité pour les soignants et des couloirs humanitaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que montre la comparaison",
+        "text": "Le Kenya n'est pas le seul voisin touché : l'Ouganda a compté 20 cas. Plus loin, le Nigeria et la France en ont signalé un chacun. Au Kenya, les personnes infectées après le premier malade étaient déjà en quarantaine quand elles ont été testées positives : le virus a eu peu d'occasions de se propager. La même méthode est bien plus difficile à appliquer là où des combats empêchent de retrouver et de suivre les contacts. L'écart entre les bilans ne mesure donc pas seulement l'efficacité des services de santé. Il reflète aussi la sécurité, l'accès aux villages et le moment où l'alerte a été donnée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une fin, pas une immunité",
+        "text": "La déclaration signifie que cette chaîne de transmission est éteinte. Elle ne protège pas contre un nouveau cas importé. L'OMS juge que ce risque persiste tant que le virus circule dans la région."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère kényan de la Santé — Fin de l'épidémie d'Ebola (23 décembre 2026)",
+        "url": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
+      },
+      {
+        "label": "OMS Afrique — Kenya's last Ebola patient goes home (novembre 2026)",
+        "url": "https://afro.who.int/countries/kenya/news/kenyas-last-ebola-patient-goes-home-42-day-countdown-begins"
+      },
+      {
+        "label": "ONU Info — Ebola : le Kenya tourne la page de l'épidémie (23 décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1160058"
+      },
+      {
+        "label": "UN News — WHO congratulates Kenya on ending Ebola (23 décembre 2026)",
+        "url": "https://news.un.org/en/story/2026/12/1169060"
+      },
+      {
+        "label": "Al Jazeera — Kenya officially Ebola-free after 42 days (23 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+      },
+      {
+        "label": "ECDC — Ebola, point de situation (17 décembre 2026)",
+        "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "dataCards": [
+      {
+        "id": "kenya-calendrier",
+        "kind": "explication",
+        "headline": "Kenya : du dernier cas à la fin officielle de l'épidémie",
+        "source": {
+          "label": "OMS Afrique — Kenya's last Ebola patient goes home (novembre 2026)",
+          "url": "https://afro.who.int/countries/kenya/news/kenyas-last-ebola-patient-goes-home-42-day-countdown-begins"
+        },
+        "asOf": "2026-11-18",
+        "imageQuery": "hospital isolation ward",
+        "steps": [
+          {
+            "label": "6 octobre",
+            "text": "Le premier cas est confirmé chez un Kényan revenu de RDC.",
+            "nature": "fait"
+          },
+          {
+            "label": "19 octobre",
+            "text": "Le dernier cas est confirmé.",
+            "nature": "fait"
+          },
+          {
+            "label": "11 novembre",
+            "text": "Le dernier patient et les derniers contacts rentrent chez eux.",
+            "nature": "fait"
+          },
+          {
+            "label": "12 novembre",
+            "text": "Le compte à rebours de 42 jours commence.",
+            "nature": "fait"
+          },
+          {
+            "label": "23 décembre",
+            "text": "Sans nouveau cas, le pays peut être déclaré débarrassé d'Ebola.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "cas-trois-pays",
+        "kind": "comparaison",
+        "headline": "Ebola au Kenya, en Ouganda et en RDC : des ampleurs très différentes",
+        "source": {
+          "label": "Al Jazeera — Kenya officially Ebola-free after 42 days (23 décembre 2026)",
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+        },
+        "asOf": "2026-12-23",
+        "note": "D'autres pays ont été touchés en 2026, dont le Nigeria et la France, avec un cas chacun selon l'ECDC. Durées et conditions de sécurité diffèrent.",
+        "imageQuery": "virology laboratory test tubes",
+        "items": [
+          {
+            "value": 9,
+            "unit": "cas",
+            "label": "Kenya",
+            "scope": "Kenya, épidémie déclarée terminée",
+            "period": "depuis le 6 octobre 2026"
+          },
+          {
+            "value": 20,
+            "unit": "cas",
+            "label": "Ouganda",
+            "scope": "Ouganda, épidémie déclarée terminée en août",
+            "period": "2026"
+          },
+          {
+            "value": 13759,
+            "unit": "cas",
+            "label": "RDC",
+            "scope": "République démocratique du Congo, cas confirmés, épidémie en cours",
+            "period": "depuis mai 2026"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi attend-on 42 jours sans nouveau cas avant de déclarer la fin d'Ebola ?",
+        "answer": "Parce que 42 jours représentent deux fois la plus longue période d'incubation du virus."
+      },
+      {
+        "question": "La fin d'une épidémie d'Ebola protège-t-elle contre un nouveau cas importé ?",
+        "answer": "Non. Elle signifie seulement que la chaîne de transmission en cours est éteinte."
+      }
+    ]
+  },
+  {
+    "slug": "papier-recycle-combien-de-vies-pour-une-fibre-de-bois",
+    "title": "Papier recyclé : combien de vies pour une fibre de bois ?",
+    "summary": "On lit partout qu'une fibre de papier se recycle cinq à sept fois. Cet ordre de grandeur vient de sources sérieuses, mais des essais vont bien au-delà. La vraie limite tient autant aux fibres perdues à l'usine qu'à leur usure. En Europe, une fibre a accompli en moyenne 4,2 cycles en 2025, et il faut toujours un apport de fibres neuves.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Recycler du papier consiste à remettre les fibres en suspension dans l'eau, à retirer les impuretés et l'encre, puis à refaire une feuille.",
+      "La règle des cinq à sept vies est un repère courant, pas un plafond : des essais sur des cartons d'emballage ont atteint 25 recyclages.",
+      "L'Europe a recyclé 76,4 % de son papier et de son carton en 2025. Le circuit perd des fibres à chaque tour et réclame de la matière neuve."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un mixeur, des tamis et du savon",
+        "text": "Le vieux papier tombe dans une grande cuve remplie d'eau, le pulpeur, qui agit comme un mixeur et sépare les fibres. La pâte liquide traverse ensuite des tamis et des nettoyeurs centrifuges qui retiennent plastiques, agrafes et saletés. Pour le désencrage, on détache les particules d'encre et on les emporte par lavage ou par flottation, avec l'aide de savons. Les fibres propres peuvent redevenir une feuille."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'où vient le « cinq à sept fois »",
+        "text": "L'agence américaine de l'environnement explique que les fibres raccourcissent à chaque passage. Après cinq à sept recyclages, elles deviendraient trop courtes pour se lier entre elles. Une feuille contient souvent un mélange : des fibres neuves et d'autres qui ont déjà servi plusieurs fois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une limite plus floue qu'on ne le croit",
+        "text": "En 2023, le NCASI, un organisme de recherche lié à l'industrie forestière et papetière nord-américaine, a passé en revue les études disponibles. Des essais de laboratoire sur du carton ondulé ont atteint 25 recyclages sans perte importante de résistance. Un modèle, limité aux vieux cartons ondulés, donne même plus de 50. L'essentiel de la dégradation se produit pendant les deux à quatre premiers tours, notamment parce que certaines fibres gonflent moins bien dans l'eau après séchage. Le NCASI en conclut que cinq à sept ne doit pas être lu comme un maximum. Ces résultats viennent surtout de laboratoires et de modèles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des fibres perdues en route",
+        "text": "Une usine ne récupère pas tout. Selon le NCASI, une cartonnerie qui traite de vieux cartons ondulés peut conserver 90 à 93 % de la matière. Dans les usines qui désencrent, des pertes de 30 % ne sont pas rares : des fibres partent avec les boues. C'est pourquoi le circuit a besoin de fibres neuves. Dans le cas américain, il s'épuiserait en 7,3 mois environ sans cet apport."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Europe à 76,4 %",
+        "text": "En 2025, 53,9 millions de tonnes de papier et de carton ont été collectées pour être recyclées en Europe, pour 70,5 millions de tonnes consommées. Le taux de recyclage atteint 76,4 %, comme en 2024 après révision. Chaque fibre a accompli en moyenne 4,2 cycles, contre 3 dans le monde en 2024. Ces données viennent d'un conseil réunissant la filière du papier, qui compte aussi le papier exporté pour être recyclé ailleurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le bon tri compte autant que le nombre de tours",
+        "text": "Un nombre de cycles moyen ne dit pas combien de temps une fibre pourrait tenir. Il dit surtout si elle revient dans le circuit. Un carton propre et bien trié garde presque toute sa matière. Un papier très encré en perd davantage. Augmenter le nombre de vies du papier passe donc par la collecte et par la conception des produits, pas seulement par la solidité des fibres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cepi / EPRC – Monitoring Report 2025 sur le recyclage du papier en Europe (octobre 2026)",
+        "url": "https://www.cepi.org/wp-content/uploads/2026/10/ERPC-26-005-EPRC-Monitoring-Report-FINAL.pdf"
+      },
+      {
+        "label": "EPA (archives) – Comment le papier est fabriqué et recyclé",
+        "url": "https://archive.epa.gov/wastes/conserve/materials/paper/web/html/papermaking.html"
+      },
+      {
+        "label": "EPA (archives) – Recyclage du papier : questions fréquentes",
+        "url": "https://archive.epa.gov/wastes/conserve/materials/paper/web/html/faqs.html"
+      },
+      {
+        "label": "NCASI – Recyclability of Paper and Paperboard (octobre 2023)",
+        "url": "https://www.ncasi.org/wp-content/uploads/2023/11/WP-23-03_Recyclability_of_Paper_and_Paperboard_Oct2023.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert le pulpeur dans le recyclage du papier ?",
+        "answer": "Il agit comme un mixeur rempli d'eau qui sépare les fibres du vieux papier."
+      },
+      {
+        "question": "Une fibre de papier est-elle limitée à cinq à sept recyclages ?",
+        "answer": "Non, c'est un repère courant, pas un maximum. Des essais de laboratoire sur du carton ondulé ont atteint 25 recyclages."
+      },
+      {
+        "question": "Pourquoi le recyclage du papier a-t-il besoin de fibres neuves ?",
+        "answer": "Parce que des fibres sont perdues à chaque passage à l'usine, surtout lors du désencrage."
+      },
+      {
+        "question": "Quel était le taux de recyclage du papier et du carton en Europe en 2025 ?",
+        "answer": "76,4 %, comme en 2024 après révision."
+      }
+    ]
+  },
+  {
+    "slug": "marque-deposee-dix-ans-de-droits-exclusifs-renouvelables-mais-qui-peuvent-se",
+    "title": "Marque déposée : dix ans de droits exclusifs, renouvelables, mais qui peuvent se perdre",
+    "summary": "Un nom, un logo ou même un son peuvent devenir la propriété exclusive d'une entreprise. En France, le dépôt à l'INPI donne des droits exclusifs pour dix ans, renouvelables indéfiniment. Cette protection a pourtant des limites : elle vaut pour des produits précis, sur un territoire donné, et une marque laissée sans usage peut tomber.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une marque déposée à l'INPI donne des droits exclusifs en France pendant dix ans, une durée que l'on peut renouveler indéfiniment.",
+      "La protection ne couvre que les produits et services désignés au dépôt ; pour en ajouter, il faut déposer une nouvelle demande.",
+      "Une marque qui n'est pas exploitée sérieusement pendant cinq ans de suite peut faire perdre ses droits à son propriétaire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un signe pour se distinguer",
+        "text": "Une marque est un signe qui permet de distinguer les produits ou les services d'une entreprise de ceux de ses concurrents. Ce peut être un mot, un slogan, des chiffres ou un logo, mais aussi un son, une forme, un motif, une couleur ou un mouvement. En la déposant à l'Institut national de la propriété industrielle, l'INPI, l'entreprise obtient des droits exclusifs sur cette marque en France."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre conditions à remplir",
+        "text": "Tous les signes ne sont pas acceptés. La marque doit être distinctive : un mot qui se contente de décrire le produit ne convient pas. Un mot banal peut en revanche être valable s'il désigne un produit avec lequel il n'a pas de lien direct. Elle doit être disponible, c'est-à-dire ne pas ressembler à une marque antérieure au point de créer une confusion pour des produits similaires. Elle doit enfin respecter l'ordre public et ne pas tromper le public sur la qualité, la nature ou l'origine du produit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une protection par catégorie de produits",
+        "text": "Le dépôt ne donne pas la propriété d'un mot pour tous les usages. Le déposant doit désigner les produits et services concernés, rangés dans des classes selon une liste appelée classification de Nice. L'INPI indique un tarif de 190 euros pour un dépôt électronique dans une classe, puis de 40 euros par classe supplémentaire. Après le dépôt, il n'est plus possible d'ajouter un produit : il faut déposer une nouvelle marque et payer à nouveau."
+      },
+      {
+        "kind": "fait",
+        "heading": "Au-delà de la France",
+        "text": "Le dépôt à l'INPI ne protège qu'en France. Une entreprise peut demander une marque de l'Union européenne auprès de l'office européen spécialisé, l'EUIPO : elle s'applique dans les 27 États membres. Pour d'autres pays, l'Organisation mondiale de la propriété intellectuelle propose une procédure administrative unique. Après un premier dépôt à l'INPI, l'entreprise dispose d'un délai de priorité de six mois pour étendre sa protection à l'étranger."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un droit qui s'entretient",
+        "text": "La marque peut être renouvelée tous les dix ans, sans limite de nombre. Mais son propriétaire doit s'en servir : s'il ne l'exploite pas de manière effective et sérieuse pendant cinq ans sans interruption, il risque de perdre ses droits. C'est aussi à lui de surveiller les imitations. Il peut s'opposer à une nouvelle demande dans les deux mois qui suivent sa publication, chercher un accord amiable ou agir en contrefaçon."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un actif que l'on peut louer ou vendre",
+        "text": "Une marque n'est pas seulement une étiquette : elle a une valeur propre. Son propriétaire peut autoriser une autre entreprise à l'utiliser contre paiement, par une licence, ou la vendre. La règle des cinq ans se comprend mieux ainsi : les droits exclusifs récompensent un usage réel sur un marché, et non la simple réservation d'un mot pour en priver les autres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "INPI, les différents types de marque",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/differents-types-de-marque"
+      },
+      {
+        "label": "INPI, les conditions de validité d'une marque",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/conditions-de-validite-dune-marque"
+      },
+      {
+        "label": "INPI, le choix des produits et services",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/choix-produits-et-services-pour-ma-marque"
+      },
+      {
+        "label": "INPI, le déposant et le coût d'une marque",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposant-et-cout-dune-marque"
+      },
+      {
+        "label": "INPI, les étapes clés du dépôt de marque",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/etapes-cles-du-depot-de-marque"
+      },
+      {
+        "label": "INPI, la marque après son dépôt",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/marque-apres-son-depot"
+      },
+      {
+        "label": "INPI, protéger sa marque à l'étranger",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/proteger-sa-marque-letranger"
+      },
+      {
+        "label": "Union européenne, L'Europe est à vous : les marques",
+        "url": "https://europa.eu/youreurope/business/running-business/intellectual-property/trade-marks/index_fr.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien de temps dure la protection d'une marque déposée à l'INPI ?",
+        "answer": "Dix ans, et elle peut être renouvelée indéfiniment, tous les dix ans."
+      },
+      {
+        "question": "Que risque le propriétaire d'une marque qu'il n'exploite pas ?",
+        "answer": "Il peut perdre ses droits s'il ne l'exploite pas de manière effective et sérieuse pendant cinq ans sans interruption."
+      },
+      {
+        "question": "Peut-on ajouter des produits à une marque déjà déposée ?",
+        "answer": "Non. Il faut déposer une nouvelle marque et payer à nouveau."
+      },
+      {
+        "question": "Où s'applique une marque de l'Union européenne ?",
+        "answer": "Dans les 27 États membres. Elle s'obtient auprès de l'office européen spécialisé, l'EUIPO."
+      }
+    ]
+  },
+  {
+    "slug": "armes-chimiques-le-traite-qui-a-fait-detruire-72-304-tonnes-de-stocks-declares",
+    "title": "Armes chimiques : le traité qui a fait détruire 72 304 tonnes de stocks déclarés",
+    "summary": "Entrée en vigueur en 1997, la Convention sur les armes chimiques n'interdit pas seulement de s'en servir : elle oblige à détruire les stocks et accepte des inspections. Le dernier arsenal déclaré a disparu en juillet 2023. Le traité n'a pourtant pas empêché de nouvelles attaques, et quatre États restent en dehors.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Convention interdit de fabriquer, stocker, transférer ou employer des armes chimiques, et impose de détruire les stocks existants.",
+      "Le 7 juillet 2023, l'OIAC a confirmé la destruction du dernier stock déclaré, soit 72 304 tonnes vérifiées depuis 1997.",
+      "193 États sont liés par le traité ; Israël l'a signé sans le ratifier, l'Égypte, la Corée du Nord et le Soudan du Sud ne l'ont pas signé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De l'interdiction d'utiliser à celle de posséder",
+        "text": "Après la Première Guerre mondiale, le protocole de Genève de 1925 a interdit l'emploi des armes chimiques à la guerre. Mais il laissait les États libres d'en mettre au point, d'en produire et d'en stocker. Il a fallu douze ans de négociations pour aller plus loin. La Convention sur les armes chimiques a été ouverte à la signature à Paris le 13 janvier 1993 et elle est entrée en vigueur le 29 avril 1997."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une interdiction complète",
+        "text": "Le texte interdit de mettre au point, fabriquer, acquérir, stocker, conserver, transférer ou employer des armes chimiques. Un produit toxique est considéré comme une arme sauf s'il est destiné à un usage que la Convention autorise. Chaque État doit aussi faire respecter l'interdiction par les personnes placées sous sa juridiction. Pour le Comité international de la Croix-Rouge, l'interdiction de les employer est même une règle coutumière, valable dans tous les conflits armés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des inspecteurs pour vérifier",
+        "text": "Une organisation veille à l'application du traité : l'Organisation pour l'interdiction des armes chimiques, l'OIAC. Les produits à surveiller sont classés dans trois tableaux, et les déclarations des États peuvent donner lieu à des inspections sur place. Un État qui doute d'un autre peut aussi demander une inspection surprise, que le pays visé n'a pas le droit de refuser. L'organisation a reçu le prix Nobel de la paix en 2013."
+      },
+      {
+        "kind": "fait",
+        "heading": "La fin des stocks déclarés",
+        "text": "Le 7 juillet 2023, les États-Unis ont détruit leur dernière munition dans le Kentucky. Ils étaient le dernier pays à devoir finir ce travail. Au total, l'OIAC a vérifié la destruction de 72 304,34 tonnes d'armes chimiques. La Russie, qui en avait déclaré environ 40 000 tonnes, avait terminé en 2017. L'Albanie, la Corée du Sud, l'Inde, la Libye, l'Irak et la Syrie figurent aussi parmi les pays dont les stocks déclarés ont été détruits."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des attaques malgré le traité",
+        "text": "Selon l'Arms Control Association, des armes chimiques ont été utilisées plus de 300 fois en Syrie entre 2012 et 2019, le plus souvent par le gouvernement de Bachar al-Assad, le reste étant attribué à l'organisation État islamique. En 2021, les États parties ont suspendu certains droits de la Syrie. Ils les ont rétablis en juillet 2026, après la chute de Bachar al-Assad en décembre 2024 et les premières mesures prises par le nouveau pouvoir. Des agents neurotoxiques de type Novitchok ont aussi servi au Royaume-Uni en 2018 et en Russie en 2020, contre Alexeï Navalny."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le mot « déclaré » veut dire",
+        "text": "Le bilan de 2023 porte sur les stocks que les États ont eux-mêmes déclarés. Il ne prouve pas qu'il n'existe plus aucune arme chimique dans le monde. Il reste aussi à retrouver et à détruire des armes anciennes ou abandonnées. La force du traité tient à la vérification. Sa limite est politique : une fois une violation établie, la sanction dépend de l'accord des États."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OIAC, fin de la destruction des stocks déclarés",
+        "url": "https://opcw.org/node/19325"
+      },
+      {
+        "label": "OIAC, la Convention sur les armes chimiques",
+        "url": "https://opcw.org/chemical-weapons-convention"
+      },
+      {
+        "label": "Bureau de l'ONU pour le désarmement, armes chimiques",
+        "url": "https://disarmament.unoda.org/en/node/28"
+      },
+      {
+        "label": "Comité international de la Croix-Rouge, Convention de 1993",
+        "url": "https://icrc.org/en/document/1993-chemical-weapons-convention"
+      },
+      {
+        "label": "Arms Control Association, état des armes chimiques et biologiques",
+        "url": "https://www.armscontrol.org/factsheets/chemical-and-biological-weapons-status-glance"
+      },
+      {
+        "label": "Arms Control Today, octobre 2023",
+        "url": "https://www.armscontrol.org/act/2023-10/features/chemical-weapons-convention-stronger-you-think"
+      },
+      {
+        "label": "Al Jazeera, l'OIAC rétablit les droits de vote de la Syrie (9 juillet 2026)",
+        "url": "https://www.aljazeera.com/news/2026/7/9/chemical-weapons-watchdog-restores-syrias-voting-rights-citing-progress"
+      },
+      {
+        "label": "Arms Control Today, novembre 2026",
+        "url": "https://www.armscontrol.org/act/2026-11/features/cleaning-assads-toxic-legacy"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "tonnes-detruites",
+        "kind": "stat",
+        "headline": "72 304,34 tonnes d'armes chimiques déclarées, toutes détruites",
+        "source": {
+          "label": "OIAC, fin de la destruction des stocks déclarés",
+          "url": "https://opcw.org/node/19325"
+        },
+        "asOf": "2023-07-07",
+        "imageQuery": "empty artillery shells",
+        "measure": {
+          "value": 72304.34,
+          "unit": "tonnes",
+          "label": "Armes chimiques déclarées dont la destruction a été vérifiée",
+          "scope": "États parties à la Convention",
+          "period": "1997 à juillet 2023",
+          "decimals": 2
+        }
+      },
+      {
+        "id": "stocks-declares-par-pays",
+        "kind": "comparaison",
+        "headline": "La Russie et les États-Unis détenaient l'essentiel des stocks déclarés",
+        "source": {
+          "label": "Arms Control Association, état des armes chimiques et biologiques",
+          "url": "https://www.armscontrol.org/factsheets/chemical-and-biological-weapons-status-glance"
+        },
+        "asOf": "2024-11-01",
+        "imageQuery": "military storage bunker",
+        "items": [
+          {
+            "value": 40000,
+            "unit": "tonnes",
+            "label": "Russie (environ)",
+            "scope": "Stock déclaré",
+            "period": "destruction achevée en 2017"
+          },
+          {
+            "value": 27770,
+            "unit": "tonnes",
+            "label": "États-Unis",
+            "scope": "Stock déclaré",
+            "period": "destruction achevée en 2023"
+          },
+          {
+            "value": 1044,
+            "unit": "tonnes",
+            "label": "Inde",
+            "scope": "Stock déclaré",
+            "period": "destruction achevée en 2009"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "etapes-du-traite",
+        "kind": "explication",
+        "headline": "D'une interdiction d'emploi à une interdiction totale",
+        "source": {
+          "label": "Bureau de l'ONU pour le désarmement, armes chimiques",
+          "url": "https://disarmament.unoda.org/en/node/28"
+        },
+        "asOf": "1997-04-29",
+        "imageQuery": "signing treaty document pen",
+        "steps": [
+          {
+            "label": "1925",
+            "text": "Le protocole de Genève interdit l'emploi à la guerre, pas la production ni le stockage.",
+            "nature": "fait"
+          },
+          {
+            "label": "13 janvier 1993",
+            "text": "La Convention sur les armes chimiques est ouverte à la signature à Paris.",
+            "nature": "fait"
+          },
+          {
+            "label": "29 avril 1997",
+            "text": "Elle entre en vigueur, et l'OIAC est créée pour la faire appliquer.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que laissait de côté le protocole de Genève de 1925 sur les armes chimiques ?",
+        "answer": "Il interdisait de les employer à la guerre, mais pas de les mettre au point, de les produire ou de les stocker."
+      },
+      {
+        "question": "Quand la Convention sur les armes chimiques est-elle entrée en vigueur ?",
+        "answer": "Le 29 avril 1997, après son ouverture à la signature à Paris le 13 janvier 1993."
+      },
+      {
+        "question": "Quelle organisation vérifie l'application de la Convention sur les armes chimiques ?",
+        "answer": "L'Organisation pour l'interdiction des armes chimiques, l'OIAC, prix Nobel de la paix en 2013."
+      },
+      {
+        "question": "Que s'est-il passé le 7 juillet 2023 pour les armes chimiques ?",
+        "answer": "Les États-Unis ont détruit leur dernière munition : il ne restait plus aucun stock déclaré dans le monde."
+      },
+      {
+        "question": "Quels États n'ont pas signé la Convention sur les armes chimiques ?",
+        "answer": "L'Égypte, la Corée du Nord et le Soudan du Sud. Israël l'a signée, mais pas ratifiée."
+      }
+    ]
+  },
+  {
+    "slug": "livret-a-comment-se-calcule-son-taux-et-ou-va-l-argent-des-epargnants",
+    "title": "Livret A : comment se calcule son taux, et où va l'argent des épargnants",
+    "summary": "Huit Français sur dix ont un Livret A, mais peu savent d'où vient son taux. Il résulte d'une formule qui combine l'inflation et les taux d'intérêt à court terme, revue deux fois par an. Plus de la moitié de l'argent déposé rejoint la Caisse des dépôts, qui finance notamment le logement social.",
+    "topic": "finance",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux du Livret A est de 1,7 % du 1er août 2026 au 31 janvier 2027, et ses intérêts ne sont pas imposés.",
+      "Une formule légale fait la moyenne de l'inflation et d'un taux d'intérêt à court terme, avec un plancher de 0,5 %.",
+      "59,5 % des sommes du Livret A et du LDDS sont confiées à la Caisse des dépôts, qui prête notamment pour le logement social."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un livret très répandu",
+        "text": "Fin 2025, 83 % des Français détenaient un Livret A, selon la Banque de France. Les 58 millions de livrets contenaient ensemble 440 milliards d'euros. Chacun peut en avoir un, mais un seul. Un particulier peut y déposer jusqu'à 22 950 euros ; ensuite, seuls les intérêts continuent de s'ajouter. Ces intérêts échappent à l'impôt sur le revenu et aux prélèvements sociaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une moyenne entre deux chiffres",
+        "text": "La formule légale fait la moyenne de deux éléments, eux-mêmes observés sur six mois. Le premier est l'inflation hors tabac. Le second est l'€STR, le taux auquel les banques de la zone euro empruntent de l'argent au jour le jour. Le résultat est arrondi au dixième de point le plus proche et ne peut pas descendre sous 0,5 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple de l'été 2026",
+        "text": "Au premier semestre 2026, l'inflation hors tabac a atteint 1,52 % en moyenne et l'€STR 1,95 %. La moyenne des deux donne un peu plus de 1,73 %, soit 1,7 % après arrondi. Le gouverneur de la Banque de France a donc proposé, le 15 juillet, de relever le taux de 1,5 % à 1,7 % au 1er août. Le calcul est refait deux fois par an, en janvier et en juillet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le piège des quinzaines",
+        "text": "Les intérêts ne se calculent pas au jour le jour, mais par quinzaines entières, qui débutent le 1er et le 16 de chaque mois. Une somme versée le 3 ne commence ainsi à rapporter que le 16. Les intérêts cumulés dans l'année s'ajoutent au capital le 31 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où va l'argent",
+        "text": "Les banques ne gardent pas tout. Depuis 2013, 59,5 % des sommes du Livret A et du livret de développement durable et solidaire, le LDDS, sont centralisées à la Caisse des dépôts. Celle-ci en transforme plus de la moitié en prêts de très longue durée, jusqu'à 80 ans, et place le reste sur les marchés pour garder de l'argent disponible. En 2025, elle a accordé 22,9 milliards d'euros de nouveaux prêts au logement social et à la politique de la ville."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un taux qui sert deux camps",
+        "text": "Un taux élevé favorise l'épargnant, mais renchérit l'argent prêté aux bailleurs sociaux. La formule cherche un équilibre entre les deux. Elle a une conséquence : comme l'inflation ne compte que pour moitié, le Livret A peut rapporter moins que la hausse des prix quand celle-ci s'accélère. Tous n'en profitent pas non plus de la même façon : 15 % des livrets dépassent 22 950 euros, et ils concentrent la moitié des sommes déposées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, proposition de taux de juillet 2026",
+        "url": "https://www.banque-france.fr/fr/communiques-de-presse/le-gouverneur-de-la-banque-de-france-propose-de-relever-le-taux-du-livret-17-et-de-maintenir-celui"
+      },
+      {
+        "label": "Banque de France, rapport annuel 2025 sur l'épargne réglementée",
+        "url": "https://www.banque-france.fr/system/files/2026-07/ER2025_Rapport-web.pdf"
+      },
+      {
+        "label": "Banque de France, présentation du rapport annuel 2025",
+        "url": "https://www.banque-france.fr/fr/communiques-de-presse/le-gouverneur-de-la-banque-de-france-presente-le-rapport-annuel-2025-sur-lepargne-reglementee-dans"
+      },
+      {
+        "label": "Service-Public, le Livret A",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365"
+      },
+      {
+        "label": "La finance pour tous, règle de fixation du taux",
+        "url": "https://www.lafinancepourtous.com/decryptages/finance-perso/epargne-et-placement/livret-a/la-regle-de-fixation-du-taux-du-livret-a/"
+      },
+      {
+        "label": "Caisse des Dépôts, l'épargne réglementée (mars 2026)",
+        "url": "https://www.caissedesdepots.fr/sites/cdc.fr/files/2026-03/26-029%20Plaquette%20CDC%20epargne%20mars%202026.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels deux chiffres entrent dans la formule du taux du Livret A ?",
+        "answer": "L'inflation hors tabac et l'€STR, un taux d'intérêt à court terme de la zone euro, observés sur six mois."
+      },
+      {
+        "question": "Quel est le taux minimum du Livret A ?",
+        "answer": "0,5 % : la formule ne peut pas donner un taux plus bas."
+      },
+      {
+        "question": "Quel est le plafond de dépôt d'un Livret A pour un particulier ?",
+        "answer": "22 950 euros. Les intérêts peuvent ensuite continuer de s'ajouter au-delà."
+      },
+      {
+        "question": "Où va la plus grande partie de l'argent du Livret A ?",
+        "answer": "59,5 % des sommes sont confiées à la Caisse des dépôts, qui finance notamment le logement social."
+      },
+      {
+        "question": "Comment sont calculés les intérêts du Livret A ?",
+        "answer": "Par quinzaines entières, qui débutent le 1er et le 16 de chaque mois."
+      }
+    ]
+  },
+  {
     "slug": "chaleur-fatale-l-energie-que-les-usines-perdent-et-pourquoi-elle-est-dure-a",
     "title": "Chaleur fatale : l'énergie que les usines perdent, et pourquoi elle est dure à récupérer",
     "summary": "Fumées de fours, eau de refroidissement, produits encore brûlants : une partie de la chaleur payée par les usines part dans l'air ou dans l'eau. En France, l'Ademe l'a estimée à 109,5 TWh, soit environ 36 % des combustibles consommés par l'industrie. La capter suppose une température suffisante, un client proche et un investissement vite remboursé.",

@@ -1,5 +1,808 @@
 [
   {
+    "slug": "volkswagen-1993-la-semaine-de-quatre-jours-pour-eviter-30-000-suppressions-de",
+    "title": "Volkswagen, 1993 : la semaine de quatre jours pour éviter 30 000 suppressions de postes",
+    "summary": "Fin 1993, Volkswagen et le syndicat IG Metall ramènent la semaine de travail de 36 à 28,8 heures dans les usines allemandes du constructeur. En échange d'un revenu annuel plus bas, les salariés obtiennent une garantie contre les licenciements. L'histoire éclaire le bras de fer actuel : en décembre 2026, le temps de travail est de nouveau au centre des négociations chez Volkswagen.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au 1er janvier 1994, la semaine passe de 36 à 28,8 heures, soit 20 % de travail en moins, pour absorber un sureffectif estimé à 30 000 postes.",
+      "Le salaire mensuel est maintenu en y intégrant des primes, mais le revenu annuel brut baisse : de 16 % en moyenne selon Eurofound.",
+      "En 2006, un nouvel accord autorise une moyenne de 33 heures dans la production, sans hausse du salaire mensuel."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une crise, et 30 000 postes en trop",
+        "text": "À la fin de 1992, les ventes d'automobiles chutent en Europe occidentale. Volkswagen perd de l'argent : environ 1,1 milliard de dollars attendus sur les neuf premiers mois de 1993, selon la presse de l'époque. L'entreprise estime avoir 30 000 postes de trop dans ses usines allemandes, sur environ 100 000 salariés. La voie habituelle serait un licenciement massif."
+      },
+      {
+        "kind": "fait",
+        "heading": "Travailler moins, tous ensemble",
+        "text": "En décembre 1993, la direction et IG Metall signent un accord de deux ans. À partir du 1er janvier 1994, la durée hebdomadaire tombe de 36 à 28,8 heures : c'est la « semaine de quatre jours ». L'accord interdit les licenciements économiques pendant sa durée. Pour que la paie de fin de mois ne baisse pas, le treizième mois et une grande partie de la prime de vacances sont répartis sur l'année. Le revenu annuel, lui, recule."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien les salariés ont-ils perdu ?",
+        "text": "Les sources ne donnent pas le même chiffre. Un article de décembre 1993 annonçait une perte de 10 % du salaire brut et des avantages. Eurofound, l'agence européenne qui étudie les conditions de travail, écrit en 1999 que le revenu brut annuel moyen a baissé de 16 %. Dans les deux cas, la perte est inférieure à la réduction du temps de travail, qui est de 20 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un modèle qui se complique, puis s'efface",
+        "text": "L'accord est reconduit en 1995 et en 1997. Mais à Wolfsburg, il a produit environ 150 horaires différents. Le comité d'entreprise réclame la fin de ce tourbillon, et en janvier 1999 Volkswagen annonce le retour aux trois équipes classiques dans cette usine. Le 29 septembre 2006, un nouvel accord permet de monter jusqu'à 33 heures en moyenne dans la production et 34 heures dans les bureaux, sans augmenter le salaire mensuel, contre des garanties de production."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'expérience montre, et ne montre pas",
+        "text": "L'accord a partagé la baisse d'activité entre tous au lieu de la concentrer sur les licenciés. Eurofound estime qu'environ 30 000 suppressions de postes ont été évitées. Ce chiffre reste une estimation : personne ne peut observer ce qui se serait passé sans l'accord. Il s'agissait aussi d'une mesure de crise avec perte de revenu, pas d'une semaine de quatre jours payée comme cinq."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi en parler aujourd'hui",
+        "text": "La discussion est rouverte. Après l'échec d'une deuxième séance le 15 décembre 2026, les négociations doivent reprendre le 7 janvier 2027, et des grèves d'avertissement sont possibles dès le 1er janvier. Volkswagen veut pouvoir dépasser les 35 heures hebdomadaires, mais aussi descendre à 28 heures, avec une baisse de salaire proportionnelle, quand la demande faiblit. IG Metall estime que l'ensemble des propositions pourrait réduire les revenus de plus de 20 %."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Volkswagen Group — Chronique 1992-2015",
+        "url": "https://www.volkswagen-group.com/en/volkswagen-chronicle-17351/1992-to-2015-globalisation-of-the-mobility-group-17360"
+      },
+      {
+        "label": "Eurofound — Volkswagen returns to three-shift system, 27 mars 1999",
+        "url": "https://www.eurofound.europa.eu/en/publications/all/volkswagen-returns-three-shift-system"
+      },
+      {
+        "label": "Eurofound — Union agrees to more working hours to safeguard jobs at Volkswagen, 2006",
+        "url": "https://www.eurofound.europa.eu/en/publications/all/union-agrees-more-working-hours-safeguard-jobs-volkswagen"
+      },
+      {
+        "label": "The Christian Science Monitor — Volkswagen Moves to Four-Day Week, 1er décembre 1993",
+        "url": "https://csmonitor.com/1993/1201/01013.html"
+      },
+      {
+        "label": "Just Auto — Volkswagen and labour union fail to reach deal, 17 décembre 2026",
+        "url": "https://www.just-auto.com/news/volkswagen-labour-union-fail-reach-deal/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "vw-heures-semaine",
+        "kind": "comparaison",
+        "headline": "Volkswagen : la semaine de travail avant et après l'accord",
+        "source": {
+          "label": "Volkswagen Group — Chronique 1992-2015",
+          "url": "https://www.volkswagen-group.com/en/volkswagen-chronicle-17351/1992-to-2015-globalisation-of-the-mobility-group-17360"
+        },
+        "asOf": "1994-01-01",
+        "imageQuery": "factory time clock",
+        "items": [
+          {
+            "value": 36,
+            "unit": "heures",
+            "label": "Avant l'accord",
+            "scope": "Usines allemandes de Volkswagen AG",
+            "period": "Jusqu'à fin 1993",
+            "decimals": 0
+          },
+          {
+            "value": 28.8,
+            "unit": "heures",
+            "label": "Semaine de quatre jours",
+            "scope": "Usines allemandes de Volkswagen AG",
+            "period": "À partir du 1er janvier 1994",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "vw-revenu-annuel",
+        "kind": "stat",
+        "headline": "La perte de revenu acceptée par les salariés de Volkswagen",
+        "source": {
+          "label": "Eurofound — Volkswagen returns to three-shift system, 27 mars 1999",
+          "url": "https://www.eurofound.europa.eu/en/publications/all/volkswagen-returns-three-shift-system"
+        },
+        "asOf": "1999-03-27",
+        "note": "Un article de décembre 1993 annonçait une perte de 10 %.",
+        "imageQuery": "Deutsche Mark banknotes",
+        "measure": {
+          "value": 16,
+          "unit": "%",
+          "label": "Baisse du revenu brut moyen",
+          "scope": "Salariés de Volkswagen AG",
+          "period": "Après l'accord de décembre 1993",
+          "denominator": "Revenu brut annuel moyen avant l'accord",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "vw-mecanisme",
+        "kind": "explication",
+        "headline": "Comment l'accord de 1993 a remplacé les licenciements",
+        "source": {
+          "label": "Eurofound — Volkswagen returns to three-shift system, 27 mars 1999",
+          "url": "https://www.eurofound.europa.eu/en/publications/all/volkswagen-returns-three-shift-system"
+        },
+        "asOf": "1999-03-27",
+        "imageQuery": "car assembly line workers",
+        "steps": [
+          {
+            "label": "Moins d'heures",
+            "text": "La semaine passe de 36 à 28,8 heures pour tous.",
+            "nature": "fait"
+          },
+          {
+            "label": "Paie lissée",
+            "text": "Des primes annuelles sont versées chaque mois pour garder la paie mensuelle stable.",
+            "nature": "fait"
+          },
+          {
+            "label": "Emploi garanti",
+            "text": "L'accord exclut les licenciements économiques.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "De combien Volkswagen a-t-il réduit la semaine de travail au 1er janvier 1994 ?",
+        "answer": "De 36 à 28,8 heures par semaine dans ses usines allemandes, soit 20 % de moins."
+      },
+      {
+        "question": "Qu'ont obtenu les salariés de Volkswagen en échange de la baisse de revenu de 1994 ?",
+        "answer": "L'absence de licenciements économiques pendant la durée de l'accord signé avec IG Metall."
+      },
+      {
+        "question": "Pourquoi la paie mensuelle n'a-t-elle pas baissé chez Volkswagen en 1994 ?",
+        "answer": "Le treizième mois et une grande partie de la prime de vacances ont été répartis sur l'année. Le revenu annuel, lui, a reculé."
+      },
+      {
+        "question": "Que change l'accord Volkswagen du 29 septembre 2006 ?",
+        "answer": "Il permet de monter jusqu'à 33 heures en moyenne dans la production et 34 heures dans les bureaux, sans hausse du salaire mensuel."
+      }
+    ]
+  },
+  {
+    "slug": "guano-1856-la-loi-americaine-qui-permettait-de-reclamer-une-ile-pour-son-engrais",
+    "title": "Guano, 1856 : la loi américaine qui permettait de réclamer une île pour son engrais",
+    "summary": "Au milieu du XIXe siècle, les fientes d'oiseaux de mer accumulées sur des îles sont l'engrais le plus convoité des agriculteurs. Le 18 août 1856, le Congrès américain autorise tout citoyen à réclamer une île à guano inoccupée au nom des États-Unis. L'épisode éclaire l'actualité : le phosphate, autre matière première des engrais, a rejoint en 2025 la liste américaine des minéraux critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La loi du 18 août 1856 permet au président de rattacher aux États-Unis une île à guano que n'occupe et ne contrôle aucun autre État.",
+      "Le guano devait être réservé aux Américains, à un prix plafonné, et la marine pouvait être envoyée pour protéger le découvreur.",
+      "À la Navasse, île revendiquée par Haïti, une révolte de travailleurs noirs en 1889 a conduit la Cour suprême à valider la loi."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De l'or pour les champs",
+        "text": "Le commerce du guano, les fientes séchées des oiseaux de mer, démarre au début des années 1840 en Europe et aux États-Unis. Le meilleur vient des îles Chincha, au Pérou : il n'y pleut pas, et l'azote n'est donc pas emporté par l'eau. Les dépôts y atteignent jusqu'à 60 mètres d'épaisseur environ. Des agriculteurs assurent alors qu'une seule application peut tripler leur récolte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une loi pour planter un drapeau",
+        "text": "Le 18 août 1856, le Congrès vote le Guano Islands Act. Un citoyen américain qui découvre du guano sur une île, un rocher ou un récif sans autre maître, et qui en prend possession pacifiquement, peut le signaler au département d'État. Le président peut alors considérer l'île comme « appartenant aux États-Unis ». Le découvreur reçoit un droit exclusif d'exploitation. En échange, le guano est réservé aux États-Unis et son prix plafonné : 8 dollars la tonne livrée au navire pour la meilleure qualité. Le président peut employer l'armée et la marine pour protéger ces droits."
+      },
+      {
+        "kind": "fait",
+        "heading": "Beaucoup d'îles, un engrais décevant",
+        "text": "Près de 200 revendications sont déposées, selon la Smithsonian Institution. La qualité ne suit pas toujours. En 1858, Joseph Henry, qui dirige cette institution, fait analyser 17 échantillons rapportés d'îles du Pacifique par un navire de guerre : ils sont très inférieurs au guano du Pérou, car presque dépourvus d'azote."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Navasse : la révolte et le procès",
+        "text": "La Navasse, petite île proche d'Haïti, est réclamée en 1857 puis exploitée jusqu'en 1898 par des sociétés américaines. Haïti la revendique aussi et n'y a jamais renoncé. Des ouvriers noirs y travaillent sous les ordres de cadres blancs. Le 14 septembre 1889, ils se révoltent ; cinq cadres meurent. Des participants sont jugés à Baltimore et trois sont condamnés à mort. Leur défense conteste la loi elle-même. Le 24 novembre 1890, la Cour suprême la déclare conforme à la Constitution. Le président Benjamin Harrison remplace ensuite les peines de mort par la prison à vie. Il relève que ces hommes n'avaient sur place aucun moyen de saisir un tribunal."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une matière première peut déplacer une frontière",
+        "text": "La loi ne parlait pas de conquête. Elle prévoyait même que les États-Unis ne seraient pas obligés de garder une île une fois le guano enlevé. Mais son effet a duré plus longtemps que le guano : selon la Smithsonian, neuf de ces îles restent des territoires américains, et la loi figure toujours dans le code des États-Unis. Le besoin d'un engrais a donc laissé des traces territoriales durables."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "En novembre 2025, Washington a ajouté dix minéraux à sa liste de matières critiques, qui en compte désormais soixante. Le phosphate en fait partie. La logique diffère de celle de 1856 : la liste signale un risque d'approvisionnement, elle ne donne aucun droit sur un territoire. L'inquiétude de fond se ressemble pourtant : dépendre d'autrui pour nourrir ses champs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Code, titre 48, chapitre 8 — Guano Islands (loi du 18 août 1856)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title48/html/USCODE-2023-title48-chap8.htm"
+      },
+      {
+        "label": "Smithsonian Institution — The Smithsonian and the 19th century guano trade",
+        "url": "https://si.edu/object/smithsonian-and-19th-century-guano-trade-poop-crap%3Aposts_cf56ead47972f2eff63eab6d5dbc62cf"
+      },
+      {
+        "label": "Time — L'histoire de l'île de la Navasse, 2019",
+        "url": "https://time.com/5597012/navassa-history/"
+      },
+      {
+        "label": "Département de l'Intérieur des États-Unis — Navassa Island",
+        "url": "https://www.doi.gov/oia/islands/navassa"
+      },
+      {
+        "label": "Cour suprême des États-Unis — Jones v. United States, 137 U.S. 202 (1890)",
+        "url": "https://supreme.justia.com/cases/federal/us/137/202/case.html"
+      },
+      {
+        "label": "Département de l'Intérieur des États-Unis — Liste 2025 des minéraux critiques, 7 novembre 2025",
+        "url": "https://www.doi.gov/pressreleases/interior-department-releases-final-2025-list-critical-minerals"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que permettait le Guano Islands Act du 18 août 1856 ?",
+        "answer": "À un citoyen américain de réclamer une île à guano sans autre maître, que le président pouvait alors considérer comme appartenant aux États-Unis."
+      },
+      {
+        "question": "Pourquoi le guano des îles Chincha, au Pérou, était-il le plus recherché ?",
+        "answer": "Il n'y pleut pas : l'azote, utile aux cultures, n'était donc pas emporté par l'eau."
+      },
+      {
+        "question": "Qu'a décidé la Cour suprême américaine le 24 novembre 1890 à propos de la loi sur le guano ?",
+        "answer": "Elle l'a déclarée conforme à la Constitution, dans une affaire née de la révolte de travailleurs sur l'île de la Navasse."
+      },
+      {
+        "question": "Quelle matière première des engrais a rejoint la liste américaine des minéraux critiques en 2025 ?",
+        "answer": "Le phosphate, l'un des dix minéraux ajoutés à une liste qui en compte désormais soixante."
+      }
+    ]
+  },
+  {
+    "slug": "decembre-1999-deux-tempetes-plongent-3-5-millions-de-foyers-francais-dans-le",
+    "title": "Décembre 1999 : deux tempêtes plongent 3,5 millions de foyers français dans le noir",
+    "summary": "Les 26 et 28 décembre 1999, les tempêtes Lothar et Martin traversent la France et abattent une partie du réseau électrique. Au plus fort de la crise, près de 3,5 millions d'abonnés n'ont plus de courant. Cette panne géante a changé la façon de protéger et de réparer les lignes, une question que la tempête Nils a rappelée en février 2026.",
+    "topic": "energie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les deux tempêtes ont tué 92 personnes en France et en ont blessé environ 2 000.",
+      "1 056 pylônes à haute ou très haute tension ont été endommagés, dont 459 détruits ; la chute d'arbres explique 54 % de ces avaries.",
+      "EDF a ensuite créé une force d'intervention rapide de 2 200 personnes, mobilisable en moins de douze heures."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux coups en trois jours",
+        "text": "Le 26 décembre 1999, la tempête Lothar balaie la moitié nord de la France. Martin frappe la moitié sud à partir du lendemain. Le vent atteint 173 km/h à Orly et près de 200 km/h à l'île d'Oléron. Le bilan officiel est de 92 morts et d'environ 2 000 blessés, toutes causes confondues."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un réseau à terre",
+        "text": "Le 28 décembre, au pic de la crise, 3 450 000 foyers répartis sur 90 départements n'ont plus d'électricité. Le rapport interministériel de juillet 2000 compte 1 056 pylônes à haute ou très haute tension endommagés, dont 459 détruits, et 21 656 supports de moyenne tension touchés. Pour les pylônes, la chute d'arbres est en cause dans 54 % des avaries, et le vent lui-même dans 36 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand le courant manque, le reste suit",
+        "text": "La panne se propage à d'autres services. Les stations de pompage s'arrêtent : près de 2,5 millions de personnes sont privées d'eau potable, à cause des coupures ou des inondations. Jusqu'à un million de lignes de téléphone fixe sont interrompues. Près de 50 000 personnes, dont 43 500 d'EDF, participent aux réparations, avec 1 500 renforts venus d'une vingtaine de pays. La remise en état des réseaux prend plusieurs semaines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui a changé ensuite",
+        "text": "En juillet 2000, EDF crée une force d'intervention rapide : 2 200 personnes réparties en 16 groupes, mobilisables en moins de douze heures. L'entreprise vise 80 % de clients rétablis en vingt-quatre heures et 95 % en cinq jours. Un rapport remis au gouvernement recommande aussi des pylônes plus robustes, placés environ tous les cinq kilomètres, pour empêcher les chutes en cascade. Une partie des lignes de moyenne et de basse tension doit être enterrée ou mieux isolée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ne pas tout enterrer ?",
+        "text": "Une ligne enterrée ne craint ni le vent ni les arbres. Mais le réseau est immense : en 2002, la moyenne tension comptait 572 000 kilomètres, dont 185 000 déjà enfouis. Le même rapport chiffrait l'effort recommandé à environ 50 milliards de francs sur dix à quinze ans, payé en partie par les tarifs d'électricité. Il fallait donc choisir les tronçons les plus fragiles. Il retenait l'hypothèse qu'un tel événement revient tous les 50 à 100 ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "En février 2026, la tempête Nils a privé de courant près de 900 000 clients dans le sud-ouest, selon les chiffres d'Enedis ; la moitié était réalimentée le lendemain matin. La comparaison avec 1999 a ses limites, car les vents et les zones touchées diffèrent. Elle rappelle toutefois que la solidité d'un réseau se juge à deux choses : ce qui résiste, et la vitesse à laquelle on répare le reste."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mission interministérielle — Rapport d'étape sur les tempêtes de décembre 1999, juillet 2000",
+        "url": "https://www.vie-publique.fr/sites/default/files/rapport/pdf/014000272.pdf"
+      },
+      {
+        "label": "Maire-info — EDF s'est fixé l'objectif de dépanner 95 % des clients en moins de cinq jours, 2 janvier 2002",
+        "url": "https://www.maire-info.com/edf-s'est-fixe-l'objectif-de-pouvoir-depanner-95-des-clients-en-moins-de-cinq-jours-d'ici-2015-avec-l'espoir-de-le-faire-d'ici-2005--article2-1366"
+      },
+      {
+        "label": "Annales des Mines — Gérard Piketty, sécurisation du système électrique français, 2002",
+        "url": "https://annales.org/ri/2002/425/piketty031-35.pdf"
+      },
+      {
+        "label": "Annales des Mines — Pierre Bessemoulin (Météo-France), les tempêtes en France, 2002",
+        "url": "https://annales.org/ri/2002/425/bessemoulin009-14.pdf"
+      },
+      {
+        "label": "Annales des Mines — Retour d'expérience des tempêtes de 1999, 2002",
+        "url": "https://annales.org/ri/2002/425/yeddou089-95.pdf"
+      },
+      {
+        "label": "Agence Anadolu — Tempête Nils : 450 000 foyers privés d'électricité, 13 février 2026",
+        "url": "https://www.aa.com.tr/fr/mode-de-vie/france-temp%C3%AAte-nils-450-000-foyers-priv%C3%A9s-d-%C3%A9lectricit%C3%A9/3828702"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "tempetes-foyers-coupes",
+        "kind": "stat",
+        "headline": "Le pic de la panne de décembre 1999 en France",
+        "source": {
+          "label": "Maire-info — EDF s'est fixé l'objectif de dépanner 95 % des clients en moins de cinq jours, 2 janvier 2002",
+          "url": "https://www.maire-info.com/edf-s'est-fixe-l'objectif-de-pouvoir-depanner-95-des-clients-en-moins-de-cinq-jours-d'ici-2015-avec-l'espoir-de-le-faire-d'ici-2005--article2-1366"
+        },
+        "asOf": "1999-12-28",
+        "imageQuery": "candle dark room",
+        "measure": {
+          "value": 3450000,
+          "unit": "foyers",
+          "label": "Foyers privés d'électricité",
+          "scope": "France, 90 départements",
+          "period": "28 décembre 1999",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "tempetes-pylones",
+        "kind": "comparaison",
+        "headline": "Pylônes à haute et très haute tension touchés par les tempêtes de 1999",
+        "source": {
+          "label": "Mission interministérielle — Rapport d'étape sur les tempêtes de décembre 1999, juillet 2000",
+          "url": "https://www.vie-publique.fr/sites/default/files/rapport/pdf/014000272.pdf"
+        },
+        "asOf": "2000-07-01",
+        "imageQuery": "collapsed transmission tower",
+        "items": [
+          {
+            "value": 1056,
+            "unit": "pylônes",
+            "label": "Endommagés au total",
+            "scope": "France, haute et très haute tension",
+            "period": "Décembre 1999",
+            "decimals": 0
+          },
+          {
+            "value": 459,
+            "unit": "pylônes",
+            "label": "Dont détruits",
+            "scope": "France, haute et très haute tension",
+            "period": "Décembre 1999",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "tempetes-causes",
+        "kind": "comparaison",
+        "headline": "Ce qui a abîmé les pylônes d'EDF en décembre 1999",
+        "source": {
+          "label": "Mission interministérielle — Rapport d'étape sur les tempêtes de décembre 1999, juillet 2000",
+          "url": "https://www.vie-publique.fr/sites/default/files/rapport/pdf/014000272.pdf"
+        },
+        "asOf": "2000-07-01",
+        "imageQuery": "fallen trees storm forest",
+        "items": [
+          {
+            "value": 54,
+            "unit": "%",
+            "label": "Chute d'arbres",
+            "scope": "Pylônes d'EDF, France",
+            "period": "Décembre 1999",
+            "denominator": "Avaries aux pylônes d'EDF",
+            "decimals": 0
+          },
+          {
+            "value": 36,
+            "unit": "%",
+            "label": "Vent direct",
+            "scope": "Pylônes d'EDF, France",
+            "period": "Décembre 1999",
+            "denominator": "Avaries aux pylônes d'EDF",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de foyers français étaient privés d'électricité au pic de la crise de décembre 1999 ?",
+        "answer": "3 450 000 foyers, répartis sur 90 départements, le 28 décembre 1999."
+      },
+      {
+        "question": "Quelle a été la première cause des avaries de pylônes lors des tempêtes de décembre 1999 ?",
+        "answer": "La chute d'arbres, en cause dans 54 % des avaries, devant le vent lui-même (36 %)."
+      },
+      {
+        "question": "Pourquoi des habitants ont-ils aussi manqué d'eau après les tempêtes de 1999 ?",
+        "answer": "Sans électricité, des stations de pompage se sont arrêtées ; des inondations ont aussi joué. Près de 2,5 millions de personnes ont été touchées."
+      },
+      {
+        "question": "Quelle force EDF a-t-elle créée après les tempêtes de décembre 1999 ?",
+        "answer": "Une force d'intervention rapide de 2 200 personnes, mobilisable en moins de douze heures."
+      }
+    ]
+  },
+  {
+    "slug": "decembre-1987-le-sapin-de-noel-informatique-qui-a-engorge-le-reseau-d-ibm",
+    "title": "Décembre 1987 : le sapin de Noël informatique qui a engorgé le réseau d'IBM",
+    "summary": "En décembre 1987, une carte de vœux électronique dessine un sapin à l'écran, puis s'envoie toute seule à tous les contacts de celui qui l'ouvre. En quelques jours, elle traverse les réseaux universitaires et atteint le réseau interne d'IBM. Son ressort, la confiance entre proches, reste celui de nombreux messages piégés reçus pendant les fêtes.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le programme affichait un sapin, lisait le carnet d'adresses de l'utilisateur et envoyait une copie de lui-même à chaque contact.",
+      "Repéré le 9 décembre 1987 sur les réseaux universitaires, il y a été presque éliminé le 14 décembre.",
+      "Son auteur, un utilisateur ouest-allemand, voulait seulement saluer quelques amis, selon les responsables du réseau européen."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "« C'est plus amusant de l'exécuter »",
+        "text": "Le fichier s'appelle CHRISTMA EXEC : les noms sont alors limités à huit caractères, et le dernier « S » de Christmas saute. Il circule entre gros ordinateurs IBM, auxquels les utilisateurs accèdent par un terminal. En tête, une note conseille de ne pas lire le contenu, car il serait plus amusant de le lancer. Le code, écrit dans le langage REXX, est pourtant lisible par tous. Celui qui le parcourt jusqu'en bas peut découvrir ce qu'il fait vraiment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un sapin, puis une avalanche",
+        "text": "Une fois lancé, le programme dessine un sapin de Noël avec des vœux. Pendant ce temps, il lit deux fichiers de l'utilisateur : son carnet d'adresses et le journal de ses échanges. Il envoie une copie de lui-même à chaque nom trouvé, puis s'efface. Le destinataire voit donc arriver un cadeau venant d'une personne qu'il connaît."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq jours de course",
+        "text": "Ross Patterson, de l'université Rutgers aux États-Unis, dit avoir donné l'alerte. Selon son récit, le premier cas connu date du 9 décembre 1987, vers 13 heures GMT. Le programme se répand sur BITNET, le réseau des universités américaines, et sur EARN, son équivalent européen. Un jour plus tard, il entre dans VNET, le réseau interne d'IBM. Il y circule encore plus vite, car les carnets d'adresses y sont plus fournis. Le vendredi 11 décembre, IBM coupe des liaisons, de 45 à 90 minutes selon les sites, pour faire le ménage. Sur BITNET, l'essentiel est éliminé le lundi 14."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un coupable sans mauvaise intention ?",
+        "text": "Des informaticiens des deux réseaux remontent jusqu'à la source : une machine récemment reliée à la branche ouest-allemande d'EARN. L'auteur, présenté comme un étudiant, perd son accès. D'après les responsables du réseau, il voulait seulement envoyer ses vœux à quelques amis. Son nom n'a pas été donné dans les documents que nous avons consultés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Virus, ver ou cheval de Troie ?",
+        "text": "Le mot « virus » a été employé à l'époque, mais il est discutable. Un virus s'accroche à un autre programme. Ici, le fichier voyage seul, comme un ver. Il a cependant besoin qu'une personne le lance en croyant ouvrir une carte, comme un cheval de Troie. Il ne détruisait pas les fichiers : c'est le nombre de copies qui a saturé les réseaux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'histoire reste actuelle",
+        "text": "La recette tient en trois points : un expéditeur connu, une occasion festive et une invitation à cliquer. Elle a resservi. En 1999, le virus Prilissa se propageait par courriel et se déclenchait le 25 décembre. En 2004, le ver Zafi-D envoyait des vœux en plusieurs langues. La parade n'a pas changé non plus : un message inattendu, même signé d'un proche, mérite une vérification par un autre moyen avant d'être ouvert."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The RISKS Digest, vol. 5 n° 80 — Témoignage de Ross Patterson, université Rutgers, décembre 1987",
+        "url": "https://catless.ncl.ac.uk/risks/5/80"
+      },
+      {
+        "label": "The RISKS Digest, vol. 5 n° 72 — IBM et le « virus de Noël », décembre 1987",
+        "url": "https://catless.ncl.ac.uk/risks/5/72"
+      },
+      {
+        "label": "Graham Cluley — A short history of Christmas malware",
+        "url": "https://grahamcluley.com/christmas-malware-short-history/"
+      },
+      {
+        "label": "Smarter MSP — Tech Time Warp : CHRISTMA EXEC",
+        "url": "https://smartermsp.com/tech-time-warp-christma-exec/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que faisait le programme CHRISTMA EXEC en décembre 1987 ?",
+        "answer": "Il affichait un sapin de Noël, puis envoyait une copie de lui-même à tous les contacts de l'utilisateur."
+      },
+      {
+        "question": "Pourquoi le fichier s'appelait-il CHRISTMA et non CHRISTMAS ?",
+        "answer": "Les noms de fichiers étaient limités à huit caractères sur ces systèmes."
+      },
+      {
+        "question": "Pourquoi CHRISTMA EXEC s'est-il propagé plus vite chez IBM que dans les universités ?",
+        "answer": "Les carnets d'adresses du réseau interne d'IBM étaient plus fournis : chaque lancement produisait plus de copies."
+      },
+      {
+        "question": "Comment CHRISTMA EXEC a-t-il perturbé les réseaux sans détruire de fichiers ?",
+        "answer": "Par le nombre de ses copies, qui a saturé les réseaux."
+      }
+    ]
+  },
+  {
+    "slug": "24-decembre-1951-la-libye-devient-independante-sur-decision-de-l-onu",
+    "title": "24 décembre 1951 : la Libye devient indépendante, sur décision de l'ONU",
+    "summary": "Ancienne colonie italienne occupée par les Britanniques et les Français, la Libye devient un royaume indépendant le 24 décembre 1951. L'ONU en avait fixé l'échéance deux ans plus tôt. Le pays réunit trois régions rivales sous un roi, Idris Ier, et compte parmi les plus pauvres du monde, avant la découverte du pétrole.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 21 novembre 1949, l'Assemblée générale de l'ONU décide que la Libye sera indépendante au plus tard le 1er janvier 1952.",
+      "Le nouvel État réunit la Tripolitaine, la Cyrénaïque et le Fezzan dans une fédération, avec Idris Ier pour roi.",
+      "Le système fédéral est supprimé en 1963, quatre ans après la confirmation de grands gisements de pétrole en Cyrénaïque."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une colonie sans maître",
+        "text": "L'Italie s'empare de la Libye à partir de 1911. Pendant la Seconde Guerre mondiale, elle la perd : les Britanniques administrent la Tripolitaine et la Cyrénaïque, les Français le Fezzan, au sud. Après la guerre, les vainqueurs ne s'accordent pas. Un plan prévoit de confier dix ans les trois régions à l'Italie, au Royaume-Uni et à la France. En mai 1949, il échoue à l'ONU : il lui manque une voix pour réunir les deux tiers."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'ONU fixe une date",
+        "text": "Le 21 novembre 1949, l'Assemblée générale adopte la résolution 289, à une très large majorité et avec neuf abstentions. La Libye, formée de ses trois régions, sera un État indépendant et souverain au plus tard le 1er janvier 1952. Un commissaire de l'ONU, le Néerlandais Adrian Pelt, doit aider ses représentants à écrire une constitution, avec un conseil de dix membres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois régions, un roi",
+        "text": "L'Assemblée constituante se réunit en novembre 1950. Chaque région y a le même nombre de représentants. Malgré les objections de la Tripolitaine, elle choisit une fédération et offre le trône à Idris, émir de Cyrénaïque et chef de la confrérie religieuse des Senoussis. La constitution est adoptée en octobre 1951. Pour calmer les rivalités, Tripoli et Benghazi servent de capitale à tour de rôle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le 24 décembre 1951",
+        "text": "À la radio, depuis Benghazi, le roi Idris Ier annonce l'indépendance du Royaume-Uni de Libye. Le même jour, son ministre des Affaires étrangères demande l'entrée du pays à l'ONU. Le défi est immense : environ un million d'habitants, au moins 90 % d'illettrés, très peu de médecins, d'enseignants ou de techniciens. La vente de ferraille des champs de bataille est alors la première source de revenus."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'aide, puis le pétrole",
+        "text": "Le pays vit d'abord de l'aide étrangère, surtout britannique et américaine, et accorde des bases militaires à ces deux puissances. En septembre 1958 encore, son gouvernement écrit à l'ONU qu'aucune ressource minérale exploitable n'est prouvée. En juin 1959, la compagnie Esso confirme de grands gisements à Zaltan, en Cyrénaïque. En avril 1963, la fédération est remplacée par un État unitaire. En 1969, des officiers menés par Mouammar Kadhafi renversent le roi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "En juin 2026, l'ONU décrivait encore un pays partagé entre un gouvernement reconnu à Tripoli et des autorités rivales dans l'est. Sa mission sur place aide à négocier des élections et l'unification des institutions. L'histoire de 1951 rappelle que l'équilibre entre les régions a été discuté dès la naissance de l'État. Elle n'explique pas à elle seule les divisions d'aujourd'hui, qui ont aussi des causes bien plus récentes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bibliothèque du Congrès des États-Unis – Étude sur la Libye, l'ONU et l'indépendance",
+        "url": "https://countrystudies.us/libya/26.htm"
+      },
+      {
+        "label": "Bibliothèque du Congrès des États-Unis – Étude sur la Libye, le royaume indépendant",
+        "url": "https://countrystudies.us/libya/27.htm"
+      },
+      {
+        "label": "Nations unies – Demande d'admission de la Libye, document A/2032",
+        "url": "https://digitallibrary.un.org/record/1318752/files/A_2032-EN.pdf"
+      },
+      {
+        "label": "Nations unies – Question de l'assistance à la Libye, document A/3961, 1958",
+        "url": "https://digitallibrary.un.org/record/845470/files/A_3961-EN.pdf"
+      },
+      {
+        "label": "Département d'État américain, Bureau de l'historien – Anciennes colonies italiennes, novembre 1949",
+        "url": "https://history.state.gov/historicaldocuments/frus1949v04/d345"
+      },
+      {
+        "label": "Université de Perpignan – Résolution 289 (IV) de l'ONU et constitution de la Libye",
+        "url": "https://mjp.univ-perp.fr/constit/ly1949.htm"
+      },
+      {
+        "label": "History Today – The Kingdom of Libya is Established",
+        "url": "https://www.historytoday.com/archive/kingdom-libya-established"
+      },
+      {
+        "label": "ONU Info – Point sur la Libye au Conseil de sécurité, 18 juin 2026",
+        "url": "https://news.un.org/en/story/2026/06/1167757"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand la Libye est-elle devenue indépendante ?",
+        "answer": "Le 24 décembre 1951, sous le nom de Royaume-Uni de Libye."
+      },
+      {
+        "question": "Quel rôle l'ONU a-t-elle joué dans l'indépendance de la Libye ?",
+        "answer": "Son Assemblée générale a décidé en novembre 1949 que le pays serait indépendant au plus tard le 1er janvier 1952."
+      },
+      {
+        "question": "Quelles sont les trois régions historiques de la Libye ?",
+        "answer": "La Tripolitaine, la Cyrénaïque et le Fezzan."
+      },
+      {
+        "question": "Qui a été le premier roi de la Libye indépendante ?",
+        "answer": "Idris Ier, émir de Cyrénaïque et chef de la confrérie des Senoussis, renversé en 1969."
+      }
+    ]
+  },
+  {
+    "slug": "1er-janvier-2002-douze-pays-changent-tous-leurs-billets-et-leurs-pieces-en-deux",
+    "title": "1er janvier 2002 : douze pays changent tous leurs billets et leurs pièces en deux mois",
+    "summary": "Le 1er janvier 2002, les billets et les pièces en euros arrivent dans douze pays et 308 millions de poches. En deux mois, les monnaies nationales perdent leur cours légal. L'opération se passe sans crise, mais laisse une impression durable de hausse des prix, bien plus forte que celle mesurée par l'Insee.",
+    "topic": "economie",
+    "publishedAt": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Près de 15 milliards de billets et 52 milliards de pièces ont été fabriqués avant le 1er janvier 2002 pour douze pays.",
+      "Dès le 3 janvier 2002, 96 % des distributeurs de la zone euro délivraient des euros ; en France, le franc a cessé d'avoir cours le 17 février à minuit.",
+      "L'Insee estime l'effet du passage à l'euro sur les prix français à 0,1 ou 0,2 point, mais à 1,5 point pour la consommation dans les cafés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une monnaie qui existait déjà",
+        "text": "L'euro naît le 1er janvier 1999, mais seulement dans les comptes et les paiements sans espèces. Pendant trois ans, on continue de payer ses achats en francs, en marks ou en lires. Le taux est fixé une fois pour toutes : 1 euro vaut 6,55957 francs. Reste le plus visible : remplacer l'argent que les gens ont dans leur poche."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des milliards d'objets à fabriquer",
+        "text": "L'impression des billets commence en juillet 1999, dans 15 imprimeries. Au 1er janvier 2002, il y en a 14,89 milliards, d'une valeur d'environ 633 milliards d'euros. Seize ateliers frappent environ 52 milliards de pièces, soit 250 000 tonnes de métal. Les banques et les commerces sont livrés à partir de septembre 2001. En France, des sachets de 40 pièces sont vendus 100 francs dès la mi-décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux mois pour basculer",
+        "text": "Le 3 janvier 2002, 96 % des distributeurs de la zone euro donnent des euros. En France, plus de 5 millions de retraits sont faits en deux jours. Au bout d'une semaine, plus de la moitié des achats en espèces de la zone se règlent en euros. Le franc n'a plus cours après le 17 février à minuit. Le 28 février au soir, les douze anciennes monnaies ont toutes perdu leur cours légal."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les prix ont-ils flambé ?",
+        "text": "Selon l'Insee, le passage à l'euro a ajouté 0,1 à 0,2 point à l'ensemble des prix en France. L'effet dépend beaucoup des produits : 0,3 point pour le pain et la pâtisserie, 1,5 point pour la consommation dans les cafés, mais une légère baisse pour le gros électroménager. En cause, les arrondis : les commerçants ont cherché de nouveaux prix faciles à retenir, parfois plus hauts, parfois plus bas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'impression a été si forte",
+        "text": "Les ménages ont pourtant eu le sentiment d'une forte hausse, et cet écart avec la mesure a duré longtemps. L'Insee avance plusieurs explications : on remarque surtout les achats fréquents, comme le café ou le pain ; on retient mieux les hausses que les baisses ; on compare avec le dernier prix connu en francs, de plus en plus ancien. Aucune de ces raisons ne dit que les ménages ont tort de regarder leur propre panier : il diffère du panier moyen."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 14 décembre 2026, la Banque centrale européenne a annoncé le graphisme d'une future série de billets. Cette fois, la monnaie ne change pas : seul le dessin est renouvelé. Le passage de 2002 reste un cas d'école pour comprendre deux choses distinctes, l'inflation mesurée et l'inflation ressentie, toujours au cœur des débats sur le pouvoir d'achat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE – Le passage à l'euro fiduciaire en 2002",
+        "url": "https://ecb.europa.eu/euro/changeover/2002/html/index.fr.html"
+      },
+      {
+        "label": "BCE – L'euro devient la seule monnaie ayant cours légal, 28 février 2002",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2002/html/pr020228.fr.html"
+      },
+      {
+        "label": "Vie publique – Conseil des ministres du 3 janvier 2002 sur le passage à l'euro",
+        "url": "https://www.vie-publique.fr/discours/157551-conseil-des-ministres-du-3-janvier-2002-le-passage-leuro"
+      },
+      {
+        "label": "Ministère de l'Économie – 20 ans de l'euro : les dates clés",
+        "url": "https://www.economie.gouv.fr/20-ans-euro-dates-cles-histoire-monnaie-unique-europeenne"
+      },
+      {
+        "label": "Insee – Une inflation modérée depuis le passage à l'euro, 2017",
+        "url": "https://www.insee.fr/fr/statistiques/2854085"
+      },
+      {
+        "label": "Insee – Note de conjoncture, juin 2002, dossier sur le passage à l'euro et les prix",
+        "url": "https://insee.fr/fr/statistiques/fichier/1406989/juin2002d1.pdf"
+      },
+      {
+        "label": "BCE – Communiqué du 14 décembre 2026 sur les futurs billets",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.fr.html"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "billets-nationaux-retires",
+        "kind": "comparaison",
+        "headline": "En huit semaines, les anciens billets ont presque disparu",
+        "source": {
+          "label": "BCE – L'euro devient la seule monnaie ayant cours légal, 28 février 2002",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2002/html/pr020228.fr.html"
+        },
+        "asOf": "2002-02-26",
+        "imageQuery": "French franc banknotes",
+        "items": [
+          {
+            "value": 270,
+            "unit": "milliards d'euros",
+            "label": "Billets nationaux au départ",
+            "scope": "Zone euro, douze pays",
+            "period": "1er janvier 2002"
+          },
+          {
+            "value": 42,
+            "unit": "milliards d'euros",
+            "label": "Billets nationaux restants",
+            "scope": "Zone euro, douze pays",
+            "period": "26 février 2002"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "distributeurs-en-euros",
+        "kind": "stat",
+        "headline": "Dès le 3 janvier, presque tous les distributeurs avaient basculé",
+        "source": {
+          "label": "BCE – Le passage à l'euro fiduciaire en 2002",
+          "url": "https://ecb.europa.eu/euro/changeover/2002/html/index.fr.html"
+        },
+        "asOf": "2002-01-03",
+        "imageQuery": "cash machine withdrawal",
+        "measure": {
+          "value": 96,
+          "unit": "%",
+          "label": "Distributeurs délivrant des euros",
+          "scope": "Zone euro",
+          "period": "3 janvier 2002",
+          "denominator": "distributeurs automatiques de billets de la zone euro"
+        }
+      },
+      {
+        "id": "effet-sur-les-prix",
+        "kind": "comparaison",
+        "headline": "L'effet de l'euro sur les prix a été bien plus net dans les cafés",
+        "source": {
+          "label": "Insee – Une inflation modérée depuis le passage à l'euro, 2017",
+          "url": "https://www.insee.fr/fr/statistiques/2854085"
+        },
+        "asOf": "2002-01-31",
+        "note": "Effet estimé du passage à l'euro. Pour l'ensemble des prix, l'Insee retient 0,1 à 0,2 point.",
+        "imageQuery": "espresso cup counter",
+        "items": [
+          {
+            "value": 0.3,
+            "unit": "point",
+            "label": "Pain et pâtisserie",
+            "scope": "France",
+            "period": "Début 2002",
+            "decimals": 1
+          },
+          {
+            "value": 1.5,
+            "unit": "point",
+            "label": "Consommation dans les cafés",
+            "scope": "France",
+            "period": "Début 2002",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand les billets et les pièces en euros sont-ils arrivés ?",
+        "answer": "Le 1er janvier 2002, dans douze pays. L'euro existait depuis 1999, mais seulement dans les comptes et les paiements sans espèces."
+      },
+      {
+        "question": "Quand le franc a-t-il cessé d'avoir cours en France ?",
+        "answer": "Le 17 février 2002 à minuit."
+      },
+      {
+        "question": "De combien le passage à l'euro a-t-il fait monter les prix en France ?",
+        "answer": "De 0,1 à 0,2 point pour l'ensemble des prix, selon l'Insee, mais de 1,5 point pour la consommation dans les cafés."
+      },
+      {
+        "question": "Pourquoi l'inflation ressentie a-t-elle dépassé l'inflation mesurée après 2002 ?",
+        "answer": "Les ménages remarquent surtout les achats fréquents, retiennent mieux les hausses et comparent avec leurs derniers prix en francs."
+      }
+    ]
+  },
+  {
     "slug": "refugies-d-ukraine-4-38-millions-de-personnes-protegees-dans-l-ue-la-pologne-en",
     "title": "Réfugiés d'Ukraine : 4,38 millions de personnes protégées dans l'UE, la Pologne en perd",
     "summary": "Au 31 octobre 2026, 4,38 millions de personnes ayant fui l'Ukraine avaient une protection temporaire dans l'UE, selon les chiffres publiés par Eurostat le 22 décembre. Le total monte à peine, de 0,3 % en un mois. L'Allemagne en accueille près de trois sur dix. Rapporté à la population, c'est la Slovaquie qui en accueille le plus. Faits tirés d'Eurostat, du ministère ukrainien de la Politique sociale et de l'administration lettone des migrations.",

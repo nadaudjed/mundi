@@ -1,5 +1,503 @@
 [
   {
+    "slug": "sanctions-moscou-interdit-d-entree-146-representants-europeens",
+    "title": "Sanctions : Moscou interdit d'entrée 146 représentants européens",
+    "summary": "Le 24 décembre 2026, la Russie a annoncé qu'elle interdisait l'entrée sur son territoire à 146 représentants européens. C'est sa réponse au 22e paquet de sanctions de l'Union européenne, adopté une semaine plus tôt. Les articles consultés ne donnent aucun nom. Faits tirés du Conseil de l'UE, d'Interfax, de Kommersant et de The Standard.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Russie ferme ses frontières à 146 représentants européens. Moscou décrit les catégories visées, mais les articles consultés ne citent aucun nom.",
+      "La mesure répond au 22e paquet de sanctions de l'UE, adopté le 17 décembre 2026, qui ajoute 163 noms à la liste européenne.",
+      "L'UE a aussi prolongé ses sanctions économiques de trois ans d'un coup, jusqu'à la fin de décembre 2029."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que Moscou a annoncé",
+        "text": "La porte-parole du ministère russe des Affaires étrangères, Maria Zakharova, a annoncé la mesure le jeudi 24 décembre 2026. Elle vise 146 personnes : des représentants des institutions de l'UE, des responsables d'États membres et ceux d'autres pays européens qui soutiennent la politique de Bruxelles. La base juridique est une loi russe d'août 1996 sur les entrées et les sorties du territoire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est visé",
+        "text": "Moscou cite les personnes associées à l'aide militaire à l'Ukraine, aux sanctions ou aux poursuites contre des responsables russes. Elle vise aussi celles qui défendent la saisie d'avoirs publics russes, illégale selon elle, et l'utilisation des profits tirés de ces avoirs. Des militants, des universitaires et des députés nationaux ou européens ayant voté des textes jugés hostiles sont aussi concernés. Ce sont les motifs donnés par la Russie, qui juge les sanctions européennes contraires au droit international."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'UE avait décidé",
+        "text": "Le 22e paquet, adopté le 17 décembre, ajoute 163 noms à la liste des sanctions : 82 personnes et 81 organisations, précise Kommersant. Il gèle les avoirs de six banques russes de plus et interdit les transactions avec 64 autres banques et institutions financières russes. Il ajoute 74 navires à la liste de la « flotte fantôme », ces bateaux accusés d'aider la Russie à contourner les sanctions. Elle en compte désormais 735."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des sanctions prolongées de trois ans",
+        "text": "L'UE a aussi prolongé ses sanctions économiques de 36 mois, jusqu'à la fin de décembre 2029. Ses États refuseront en outre les visas de court séjour aux personnes qui servent ou ont servi dans les forces armées russes et ont participé directement aux combats contre l'Ukraine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux réponses de nature différente",
+        "text": "Les deux listes ne pèsent pas de la même façon. Les mesures européennes touchent surtout des banques, des navires et des échanges commerciaux. L'interdiction d'entrée russe vise des personnes, et son effet est d'abord politique. Elle restreint pourtant un peu plus les contacts directs entre les deux camps. Maria Zakharova affirme que la Russie continuera de répondre par des moyens politiques et économiques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Conseil de l'UE — 22nd package of sanctions, 17 décembre 2026",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      },
+      {
+        "label": "Interfax — Interdiction d'entrée pour 146 représentants européens (en russe), 24 décembre 2026",
+        "url": "https://www.interfax.ru/russia/1138722"
+      },
+      {
+        "label": "Kommersant — La Russie interdit l'entrée à 146 représentants de l'UE (en russe), 24 décembre 2026",
+        "url": "https://www.kommersant.ru/doc/9208135"
+      },
+      {
+        "label": "The Standard (Hong Kong) — Russia blocks entry to 146 European representatives, décembre 2026",
+        "url": "https://www.thestandard.com.hk/world/article/352302/Russia-blocks-entry-to-146-European-representatives-over-latest-EU-sanctions"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Jusqu'à quand l'UE a-t-elle prolongé ses sanctions économiques contre la Russie en décembre 2026 ?",
+        "answer": "Jusqu'à la fin de décembre 2029, soit une prolongation de 36 mois."
+      },
+      {
+        "question": "Qu'appelle-t-on la « flotte fantôme » russe ?",
+        "answer": "Des navires accusés d'aider la Russie à contourner les sanctions. L'UE en a inscrit 735 sur sa liste."
+      }
+    ]
+  },
+  {
+    "slug": "stablecoins-washington-fixe-les-regles-pour-une-surveillance-par-les-etats",
+    "title": "Stablecoins : Washington fixe les règles pour une surveillance par les États américains",
+    "summary": "Le Trésor américain a publié le 23 décembre 2026 la règle qui permettra à certains émetteurs de stablecoins d'être surveillés par un État plutôt que par les autorités fédérales. Ces jetons numériques visent une valeur stable, en général celle du dollar. Seuls les émetteurs ayant jusqu'à 10 milliards de dollars de jetons en circulation pourront choisir cette voie. La loi s'applique le 18 janvier 2027. Faits tirés du Trésor américain, de Trend and Ticker, de Crypto Times et de Yahoo Finance.",
+    "topic": "finance",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un émetteur de stablecoins ayant jusqu'à 10 milliards de dollars de jetons en circulation pourra relever d'un État américain, si les règles de cet État sont jugées assez proches des règles fédérales.",
+      "Les émetteurs déjà agréés par un État gardent jusqu'à douze mois pour continuer leur activité pendant l'examen.",
+      "La loi américaine sur les stablecoins, le GENIUS Act, prend effet le 18 janvier 2027, mais le comité qui validera les États n'accepte pas encore de dossiers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que dit la règle",
+        "text": "Un stablecoin de paiement est un jeton numérique dont la valeur doit rester stable, en général face au dollar. La loi américaine GENIUS Act, signée en juillet 2025, encadre ceux qui les émettent. Le Trésor a publié le 23 décembre 2026 les principes qui diront si le régime d'un État est « substantiellement similaire » au cadre fédéral. Si c'est le cas, un émetteur ayant jusqu'à 10 milliards de dollars de jetons en circulation pourra le choisir."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des exigences minimales partout",
+        "text": "Certaines obligations ne pourront pas être allégées par les États, rapporte Trend and Ticker. Chaque jeton doit être couvert par une réserve au moins équivalente et pouvoir être remboursé sous deux jours ouvrés. L'émetteur ne peut pas verser d'intérêts. Les États auront plus de marge sur le capital et les liquidités, à condition de protéger au moins aussi bien que les règles fédérales."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un an pour s'adapter",
+        "text": "Les émetteurs qui ont déjà un agrément d'État pourront continuer pendant douze mois au plus, le temps que leur État soit examiné. Un comité présidé par le secrétaire au Trésor rendra ces décisions, avec les présidents de la banque centrale et de l'agence de garantie des dépôts. Il n'accepte pas encore de dossiers, et le Trésor n'a pas donné de date."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un autre régulateur hésite",
+        "text": "Le même jour ou presque, l'OCC, qui surveille les banques nationales, a dit réfléchir à assouplir une de ses exigences. Elle obligera les émetteurs à garder des actifs liquides équivalant à douze mois de dépenses, en plus des réserves des jetons. Des entreprises du secteur jugent que ce coussin rendrait certains modèles non rentables. L'obligation figure toujours dans la règle finale de l'OCC, publiée en octobre 2026, qui s'appliquera le 18 janvier 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change",
+        "text": "Le choix entre deux surveillants peut aider de petits émetteurs, mais il crée un risque connu : que des entreprises cherchent l'autorité la moins exigeante. La condition de similarité sert à l'éviter. Son efficacité dépendra des décisions du comité, qui n'ont pas commencé. Selon Trend and Ticker, le Trésor estime le marché mondial des stablecoins à près de 300 milliards de dollars."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trésor américain — Treasury Issues GENIUS Act Final Rule, 23 décembre 2026",
+        "url": "https://home.treasury.gov/news/press-releases/sb0721"
+      },
+      {
+        "label": "Trend and Ticker — GENIUS Act final rule sets state stablecoin test, 23 décembre 2026",
+        "url": "https://trendandticker.com/news/technology/2026-12-23/treasury-genius-act-final-rule-state-stablecoin-safe-harbor"
+      },
+      {
+        "label": "Crypto Times — US Treasury Sets State Rules for Stablecoin Issuers, 24 décembre 2026",
+        "url": "https://www.cryptotimes.io/2026/12/24/us-treasury-sets-state-rules-for-stablecoin-issuers-under-genius-act/"
+      },
+      {
+        "label": "Yahoo Finance — OCC Weighs Softer Stablecoin Rules, 24 décembre 2026",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/occ-weighs-softer-stablecoin-rules-142400903.html"
+      },
+      {
+        "label": "PYMNTS — Treasury Establishes Principles for State Stablecoin Rules, 24 décembre 2026",
+        "url": "https://pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act"
+      },
+      {
+        "label": "Mayer Brown — OCC Finalizes GENIUS Act Rulemaking, 4 novembre 2026",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/11/occ-finalizes-genius-act-rulemaking"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un stablecoin de paiement ?",
+        "answer": "Un jeton numérique dont la valeur doit rester stable, en général face au dollar."
+      },
+      {
+        "question": "Quel émetteur de stablecoins peut choisir la surveillance d'un État américain ?",
+        "answer": "Celui qui a jusqu'à 10 milliards de dollars de jetons en circulation, si le régime de l'État est jugé substantiellement similaire au cadre fédéral."
+      }
+    ]
+  },
+  {
+    "slug": "nigeria-la-candidature-d-atiku-abubakar-contestee-a-trois-semaines-de-la",
+    "title": "Nigeria : la candidature d'Atiku Abubakar contestée à trois semaines de la présidentielle",
+    "summary": "Le 23 décembre 2026, la cour d'appel d'Abuja a confirmé que la direction du parti ADC avait été installée illégalement. RFI et des médias nigérians y voient l'annulation de l'investiture de son candidat, l'ancien vice-président Atiku Abubakar. Mais selon Naija News, la cour a précisé qu'elle ne tranchait pas la validité des investitures. Le parti annonce un recours devant la Cour suprême. Le vote est prévu le 16 janvier 2027.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La cour d'appel a confirmé le 23 décembre 2026 un jugement du 5 novembre contre la direction provisoire du parti ADC.",
+      "Plusieurs médias y voient l'annulation de l'investiture d'Atiku Abubakar. Selon Naija News, la cour a pourtant précisé qu'elle ne se prononçait pas sur la validité des investitures.",
+      "L'ADC veut saisir la Cour suprême, alors que la présidentielle est fixée au 16 janvier 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une direction de parti jugée illégale",
+        "text": "L'ADC, le Congrès démocratique africain, est un parti d'opposition nigérian. En juillet 2025, une direction provisoire menée par l'ancien président du Sénat David Mark en a pris la tête. Un ancien vice-président du parti, Nafiu Bala Gombe, l'a contestée. Le 5 novembre 2026, la Haute Cour fédérale lui a donné raison et a interdit à la commission électorale de reconnaître les candidats désignés par cette direction. La cour d'appel a rejeté le recours du parti le 23 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une victoire incomplète pour le plaignant",
+        "text": "La cour d'appel a annulé une partie du premier jugement : Nafiu Bala Gombe ne prend pas la tête du parti. Son mandat de quatre ans avait expiré le 11 octobre 2026. L'ADC se retrouve donc sans direction clairement reconnue par la justice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux lectures du même arrêt",
+        "text": "Pour RFI et plusieurs médias nigérians, l'arrêt confirme l'annulation de l'investiture d'Atiku Abubakar. Naija News rapporte autre chose : le juge Polycarp Kwahar a précisé que la décision ne tranchait pas la validité des investitures d'Atiku Abubakar et des autres candidats. Ceux-ci n'étaient pas parties au procès, et statuer sans les entendre aurait posé un problème d'équité. L'ADC en conclut que son candidat reste en course. Le parti conteste en revanche la décision sur sa direction et annonce un recours devant la Cour suprême."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un des principaux opposants",
+        "text": "Atiku Abubakar, ancien vice-président, est arrivé deuxième de la présidentielle de 2023. Il avait alors obtenu 6 984 520 voix, contre 8 794 726 pour Bola Tinubu, l'actuel président. Peter Obi, investi par un autre parti, est aussi en lice. L'ADC accuse le parti au pouvoir d'être derrière cette affaire, ce que le gouvernement dément."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une question de calendrier autant que de droit",
+        "text": "Le vote est prévu le 16 janvier 2027. Une décision rapide de la Cour suprême pourrait clarifier la situation. Sans elle, la commission électorale devrait organiser le scrutin avec un doute sur l'un des principaux noms. Après l'arrêt, ce nom figurait encore sur son site, selon le média Prime Times. Cela ne prouve pas que la candidature soit valable. Nous n'avons pas pu consulter le texte de l'arrêt : sa portée exacte pour chaque candidat reste à confirmer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RFI, via allAfrica — Nigerian Court Upholds Annulment of Atiku's Presidential Nomination, 24 décembre 2026",
+        "url": "https://allafrica.com/stories/202612240180.html"
+      },
+      {
+        "label": "Vanguard — 2027 Presidential Election: Atiku on the brink, 24 décembre 2026",
+        "url": "https://www.vanguardngr.com/2026/12/2027-presidential-election-atiku-on-the-brink/"
+      },
+      {
+        "label": "Vanguard — ADC says Appeal Court judgment does not affect Atiku's candidacy, 24 décembre 2026",
+        "url": "https://www.vanguardngr.com/2026/12/adc-says-appeal-court-judgment-does-not-affect-atikus-2027-candidacy/"
+      },
+      {
+        "label": "P.M. News — ADC insists Atiku still in presidential race, 24 décembre 2026",
+        "url": "https://pmnewsnigeria.com/2026/12/24/2027-adc-insists-atiku-still-in-presidential-race-despite-appeal-court-judgment/"
+      },
+      {
+        "label": "Nigeria Info FM — Appeal Court upholds decision nullifying Atiku's ADC ticket, 23 décembre 2026",
+        "url": "https://www.nigeriainfo.fm/news/2027-elections/appeal-court-upholds-decision-nullifying-atikus-adc-presidential-ticket/"
+      },
+      {
+        "label": "Prime Times — Appeal Court Upholds Ruling Voiding Atiku's Ticket, décembre 2026",
+        "url": "https://primetimes.com.ng/2026/12/appeal-court-upholds-ruling-voiding-atikus-ticket-24-days-before-election/"
+      },
+      {
+        "label": "Naija News — La cour d'appel et la candidature d'Atiku Abubakar (en anglais), 24 décembre 2026",
+        "url": "https://www.naijanews.com/2026/12/24/appeal-court-atiku-presidential-candidacy/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Pourquoi la candidature d'Atiku Abubakar est-elle contestée au Nigeria ?",
+        "answer": "Parce que la justice a jugé illégale la direction de l'ADC, le parti qui l'avait désigné. Selon Naija News, la cour d'appel a toutefois précisé qu'elle ne tranchait pas la validité des investitures."
+      }
+    ]
+  },
+  {
+    "slug": "tazara-14-juillet-1976-le-train-chinois-qui-a-desenclave-la-zambie",
+    "title": "Tazara, 14 juillet 1976 : le train chinois qui a désenclavé la Zambie",
+    "summary": "Enclavée et voisine d'une Rhodésie dirigée par une minorité blanche, la Zambie cherche dans les années 1960 une autre route vers la mer. Les Occidentaux refusent de payer, la Chine accepte. Le chemin de fer Tazara ouvre en 1976, puis décline. Sa rénovation est en cours.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Long de 1 860 km, le Tazara relie Kapiri Mposhi, en Zambie, au port tanzanien de Dar es Salaam. Il a été construit avec l'aide de la Chine à partir de 1970.",
+      "La ligne a transporté au mieux 1,27 million de tonnes en un an, en 1977-1978, sans jamais atteindre la capacité prévue.",
+      "Un programme de rénovation de 1,4 milliard de dollars, confié à une entreprise chinoise, est réalisé à moins de 20 %, selon le ministre tanzanien des Transports."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pays sans accès à la mer",
+        "text": "La Zambie, ancienne Rhodésie du Nord, exporte du cuivre mais n'a pas de côte. En novembre 1965, sa voisine la Rhodésie, l'actuel Zimbabwe, proclame seule son indépendance sous un pouvoir de la minorité blanche. Les présidents zambien Kenneth Kaunda et tanzanien Julius Nyerere défendent alors un chemin de fer vers l'océan Indien, qui éviterait les territoires hostiles du sud."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les Occidentaux refusent, Pékin dit oui",
+        "text": "Les puissances occidentales jugent la ligne injustifiable sur le plan économique et refusent de la financer. La Chine de Mao, en pleine Révolution culturelle, accepte. L'accord entre les trois pays est signé à Pékin en 1967. L'aide prend la forme de prêts sans intérêt, pour environ 400 millions de dollars de l'époque. C'est alors le plus grand projet d'aide de la Chine à l'étranger."
+      },
+      {
+        "kind": "fait",
+        "heading": "De 1970 à 1976, 1 860 km de voie",
+        "text": "Les travaux commencent en octobre 1970. La ligne entre pleinement en service le 14 juillet 1976. Elle va de Dar es Salaam, en Tanzanie, à Kapiri Mposhi, en Zambie. On la surnomme « Uhuru », liberté en swahili."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un déclin rapide",
+        "text": "Le trafic de marchandises culmine à 1,27 million de tonnes en 1977-1978. En 2014-2015, il tombe à 87 860 tonnes, alors que l'entreprise estime devoir en transporter au moins 600 000 par an pour couvrir ses coûts. Les sources ne s'accordent pas sur la capacité d'origine : un chercheur l'évalue à 2,5 millions de tonnes par an, la presse tanzanienne à 5 millions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Succès politique, échec commercial ?",
+        "text": "Le bilan se discute. Politiquement, la ligne a donné à la Zambie une sortie vers la mer et à la Chine une image d'alliée de l'Afrique indépendante. Commercialement, elle n'a pas tenu ses promesses. La libéralisation engagée à la fin des années 1980 a accompagné son recul, et l'entretien a manqué."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le cuivre a rendu la ligne à nouveau stratégique. Un accord de 1,4 milliard de dollars a été signé avec la Chine en septembre 2025, face au corridor concurrent de Lobito, vers l'Atlantique, soutenu par les États-Unis et l'Union européenne. Fin novembre 2026, 300 wagons neufs ont été remis en Chine. En décembre, le ministre tanzanien des Transports, Makame Mbarawa, parlait de travaux réalisés à moins de 20 % ; le Tanzania Daily News écrivait 20 %. L'objectif de 5 millions de tonnes par an reste une promesse."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation – Tim Zajontz, université de Fribourg-en-Brisgau, sur la rénovation du Tazara, 2022",
+        "url": "https://theconversation.com/tanzania-and-zambia-want-to-upgrade-the-uhuru-railway-but-can-they-190659"
+      },
+      {
+        "label": "Pulitzer Center – Reportage sur le Tazara et la guerre froide, juin 2025",
+        "url": "https://pulitzercenter.org/stories/tanzania-zambia-railway-tracks-history-cold-war"
+      },
+      {
+        "label": "TanzaniaInvest – Remise des 300 premiers wagons du Tazara, novembre 2026",
+        "url": "https://www.tanzaniainvest.com/transport/tazara-300-wagons-handover-china"
+      },
+      {
+        "label": "Tanzania Daily News, via AllAfrica – Travaux du Tazara, 22 décembre 2026",
+        "url": "https://allafrica.com/stories/202612220278.html"
+      },
+      {
+        "label": "bne IntelliNews – Accord de rénovation du Tazara, septembre 2025",
+        "url": "https://www.intellinews.com/china-signs-1-4bn-tazara-railway-deal-reviving-copperbelt-link-amid-lobito-corridor-rivalry-403668/"
+      },
+      {
+        "label": "Jamhuri Media – Le Tazara, futur corridor industriel (en swahili), 21 décembre 2026",
+        "url": "https://www.jamhurimedia.co.tz/tazara-kujengwa-kuwa-ukanda-wa-viwanda-madini-na-biashara/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "trafic-tazara",
+        "kind": "comparaison",
+        "headline": "Du pic au creux : un trafic très loin du seuil de rentabilité",
+        "source": {
+          "label": "The Conversation – Tim Zajontz, université de Fribourg-en-Brisgau, sur la rénovation du Tazara, 2022",
+          "url": "https://theconversation.com/tanzania-and-zambia-want-to-upgrade-the-uhuru-railway-but-can-they-190659"
+        },
+        "asOf": "2022-09-19",
+        "imageQuery": "freight train wagons Africa",
+        "items": [
+          {
+            "value": 1.27,
+            "unit": "million de tonnes",
+            "label": "Record de marchandises",
+            "scope": "Tazara",
+            "period": "1977-1978",
+            "decimals": 2
+          },
+          {
+            "value": 87860,
+            "unit": "tonnes",
+            "label": "Trafic près de quarante ans plus tard",
+            "scope": "Tazara",
+            "period": "2014-2015"
+          },
+          {
+            "value": 600000,
+            "unit": "tonnes par an",
+            "label": "Minimum pour couvrir les coûts",
+            "scope": "Tazara",
+            "period": "estimation de l'entreprise, citée en 2022"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "etapes-renovation",
+        "kind": "explication",
+        "headline": "La relance du Tazara, étape par étape",
+        "source": {
+          "label": "TanzaniaInvest – Remise des 300 premiers wagons du Tazara, novembre 2026",
+          "url": "https://www.tanzaniainvest.com/transport/tazara-300-wagons-handover-china"
+        },
+        "asOf": "2026-11-25",
+        "imageQuery": "railway track maintenance workers",
+        "steps": [
+          {
+            "label": "Septembre 2025",
+            "text": "Une concession est signée avec l'entreprise chinoise CCECC, pour un programme de 1,4 milliard de dollars.",
+            "nature": "fait"
+          },
+          {
+            "label": "20 novembre 2025",
+            "text": "Le programme est lancé à Lusaka, en Zambie.",
+            "nature": "fait"
+          },
+          {
+            "label": "24 novembre 2026",
+            "text": "Les 300 premiers wagons sont remis en Chine, avant leur transport par mer.",
+            "nature": "fait"
+          },
+          {
+            "label": "2030-2031",
+            "text": "L'entreprise projette 1,8 million de tonnes par an, si la rénovation est achevée.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels pays le chemin de fer Tazara relie-t-il ?",
+        "answer": "La Zambie et la Tanzanie : il va de Kapiri Mposhi au port de Dar es Salaam, sur 1 860 km."
+      },
+      {
+        "question": "Pourquoi la Zambie voulait-elle le Tazara dans les années 1960 ?",
+        "answer": "Elle n'a pas de côte et cherchait une route vers la mer qui évite la Rhodésie, dirigée par une minorité blanche."
+      },
+      {
+        "question": "Qui a financé la construction du Tazara ?",
+        "answer": "La Chine, par des prêts sans intérêt d'environ 400 millions de dollars, après le refus des puissances occidentales."
+      },
+      {
+        "question": "Quand le Tazara est-il pleinement entré en service ?",
+        "answer": "Le 14 juillet 1976, après des travaux commencés en octobre 1970."
+      }
+    ]
+  },
+  {
+    "slug": "flint-30-decembre-1936-44-jours-assis-dans-l-usine-pour-faire-plier-general",
+    "title": "Flint, 30 décembre 1936 : 44 jours assis dans l'usine pour faire plier General Motors",
+    "summary": "Au lieu de défiler devant les grilles, des ouvriers du Michigan s'enferment dans les usines de General Motors. Impossible de les remplacer ou de déménager les machines. Après 44 jours, le premier constructeur américain reconnaît leur syndicat. Deux ans plus tard, la Cour suprême condamne la méthode.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 30 décembre 1936, des ouvriers occupent une usine de carrosserie de General Motors à Flint. Le mouvement gagne d'autres sites et touche environ 136 000 salariés.",
+      "Le 11 février 1937, General Motors reconnaît le syndicat UAW. Le salaire horaire augmente de 5 cents.",
+      "En 1939, la Cour suprême juge qu'un employeur peut licencier les grévistes qui occupent illégalement ses bâtiments."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un géant sans syndicat reconnu",
+        "text": "En 1936, General Motors détient plus de 43 % du marché automobile américain. Ses ouvriers payés à l'heure n'ont ni congés payés, ni indemnités de maladie, ni emploi garanti. L'entreprise dépense 1 million de dollars en surveillance entre 1933 et 1936. Une loi de 1935, le Wagner Act, protège pourtant le droit de s'organiser et de faire grève, mais elle est contestée en justice."
+      },
+      {
+        "kind": "fait",
+        "heading": "S'asseoir plutôt que défiler",
+        "text": "Le 30 décembre 1936, le bruit court que la direction va déplacer des machines vers d'autres sites. Des ouvriers de l'usine de carrosserie Fisher n° 1 arrêtent tout et restent à l'intérieur. L'occupation empêche d'embaucher des remplaçants. Les grévistes s'organisent en équipes pour le ménage, la sécurité et les loisirs. Dehors, des femmes préparent les repas et soignent les blessés."
+      },
+      {
+        "kind": "fait",
+        "heading": "La nuit du 11 janvier",
+        "text": "General Motors coupe le chauffage de l'usine Fisher n° 2 et fait bloquer la nourriture. La police utilise des gaz lacrymogènes et des armes à feu. Au moins 14 grévistes et 9 policiers sont blessés. Le gouverneur du Michigan, Frank Murphy, envoie la Garde nationale, mais pour séparer les camps, pas pour vider les usines. Il refuse de faire appliquer l'ordre d'expulsion d'un juge."
+      },
+      {
+        "kind": "fait",
+        "heading": "General Motors cède",
+        "text": "Le 1er février, les grévistes prennent par ruse l'usine Chevrolet n° 4, qui fabrique des moteurs. La production s'effondre : 151 voitures construites aux États-Unis entre le 1er et le 11 février. Ce jour-là, General Motors reconnaît le syndicat UAW et s'engage à ne pas punir les grévistes. La hausse de salaire est de 5 cents de l'heure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une méthode victorieuse, puis condamnée",
+        "text": "L'exemple se répand : près d'un demi-million d'Américains participent à une grève avec occupation avant la fin de 1937. Mais le 27 février 1939, dans l'affaire Fansteel, la Cour suprême juge qu'occuper une usine est une saisie illégale des bâtiments. L'employeur peut licencier, même s'il a lui-même violé le droit du travail."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ils ont gagné",
+        "text": "Trois éléments ont compté : viser des usines clés, dont une fabrique de moteurs, rester à l'intérieur, et profiter d'un gouverneur qui refusait la force. La position de Murphy a été décisive et lui a coûté des soutiens : il a perdu l'élection suivante, en 1938. Les historiens rappellent aussi que l'occupation était déjà illégale aux yeux des juges. La victoire fut donc politique autant que syndicale."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Chez Volkswagen, le syndicat IG Metall a voté le 21 décembre 2026 le principe d'arrêts de travail à partir de début janvier. Le cadre est très différent : en Allemagne, la grève est encadrée par des accords, avec une période où elle est interdite, jusqu'au 31 décembre. Mais l'enjeu de fond demeure : le poids des salariés dépend de leur capacité à arrêter la production."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian Magazine – La grève de Flint et l'essor du syndicalisme américain",
+        "url": "https://www.smithsonianmag.com/history/organized-labor-took-huge-step-forward-when-GM-workers-sat-down-unison-1937-180988089/"
+      },
+      {
+        "label": "History – La grève sur le tas de Flint",
+        "url": "https://www.history.com/articles/flint-sit-down-strike-general-motors-uaw"
+      },
+      {
+        "label": "Cour suprême du Michigan, centre pédagogique – La grève de Flint, 1936-1937",
+        "url": "https://courts.michigan.gov/49b04a/siteassets/msc-learning-center/scrapbook-flintsitdownstrike1937.pdf"
+      },
+      {
+        "label": "Virginia Commonwealth University – Flint Sit-Down Strike",
+        "url": "https://socialwelfare.library.vcu.edu/eras/great-depression/flint-sit-strike-1936-1937/"
+      },
+      {
+        "label": "Cour suprême des États-Unis – NLRB v. Fansteel, 27 février 1939, texte sur FindLaw",
+        "url": "https://caselaw.findlaw.com/us-supreme-court/306/240.html"
+      },
+      {
+        "label": "IG Metall – Volkswagen, feu vert aux grèves d'avertissement, 21 décembre 2026",
+        "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-21-tarifkommission-macht-weg-fuer-warnstreiks-ab-anfang-januar-frei"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une grève sur le tas, comme à Flint en 1936 ?",
+        "answer": "Une grève où les ouvriers restent dans l'usine et l'occupent, ce qui empêche de les remplacer."
+      },
+      {
+        "question": "Combien de temps a duré la grève de Flint ?",
+        "answer": "44 jours, du 30 décembre 1936 au 11 février 1937."
+      },
+      {
+        "question": "Qu'ont obtenu les grévistes de Flint chez General Motors ?",
+        "answer": "La reconnaissance du syndicat UAW, l'engagement de ne pas être punis et 5 cents de plus par heure."
+      },
+      {
+        "question": "Qu'a jugé la Cour suprême américaine en 1939 sur les occupations d'usine ?",
+        "answer": "Qu'elles sont une saisie illégale des bâtiments et que l'employeur peut licencier leurs participants."
+      }
+    ]
+  },
+  {
     "slug": "chrome-1972-quand-washington-a-contourne-l-embargo-de-l-onu-contre-la-rhodesie",
     "title": "Chrome, 1972 : quand Washington a contourné l'embargo de l'ONU contre la Rhodésie",
     "summary": "Le 1er janvier 1972, une loi américaine oblige le gouvernement à laisser entrer le chrome de Rhodésie, un pays pourtant sous embargo de l'ONU. L'argument : ne pas dépendre de l'Union soviétique pour un métal stratégique. Il faudra cinq ans pour revenir en arrière. L'épisode éclaire un dilemme actuel : que vaut un principe quand un métal vient de très peu de pays ?",

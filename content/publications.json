@@ -1,5 +1,1079 @@
 [
   {
+    "slug": "bce-avant-son-depart-isabel-schnabel-reconnait-une-erreur-face-a-l-inflation",
+    "title": "BCE : avant son départ, Isabel Schnabel reconnaît une erreur face à l'inflation",
+    "summary": "Isabel Schnabel quitte le directoire de la Banque centrale européenne le 3 janvier 2027 pour le FMI. Dans un entretien publié le 24 décembre 2026, elle admet que la BCE a soutenu l'économie trop longtemps après la pandémie, et s'inquiète d'une inflation presque deux fois supérieure à l'objectif de 2 %. En novembre, les prix augmentaient de 3,7 % sur un an dans la zone euro. Faits tirés de la BCE, d'Eurostat et du FMI.",
+    "topic": "economie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Isabel Schnabel juge que la BCE a gardé trop longtemps des taux bas et des achats massifs de dettes : « avec le recul, c'était une erreur ».",
+      "L'inflation de la zone euro était de 3,7 % en novembre 2026, après 4,0 % en octobre, pour un objectif de 2 %.",
+      "La décision de mars dépendra surtout des prix des services et des accords de salaires, selon elle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un bilan avec un aveu",
+        "text": "Isabel Schnabel siège au directoire de la BCE, l'équipe de direction qui gère l'institution. Elle part le 3 janvier 2027 pour le Fonds monétaire international (FMI), à Washington, où elle dirigera dès le lendemain le département des marchés monétaires et de capitaux. Dans un entretien au journal allemand Frankfurter Allgemeine Zeitung, publié par la BCE le 24 décembre, elle revient sur ses sept années de mandat. La banque centrale a reconnu trop tard la montée des prix après la pandémie, dit-elle. Elle a continué trop longtemps à stimuler l'économie avec des taux bas et de vastes achats de dettes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une inflation encore loin de l'objectif",
+        "text": "La BCE vise 2 % d'inflation. Selon Eurostat, les prix ont augmenté de 3,7 % sur un an en novembre 2026 dans la zone euro, après 4,0 % en octobre. Un an plus tôt, la hausse était de 2,1 %. L'énergie est la première responsable, avec 1,63 point sur les 3,7 %. Les services suivent, avec 1,44 point."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux relevés en décembre",
+        "text": "Le 17 décembre, la BCE a augmenté ses trois taux directeurs de 0,25 point. Le taux de dépôt, payé aux banques qui placent leur argent auprès d'elle, est passé à 2,75 % le 23 décembre. Les économistes de la BCE et des banques centrales nationales prévoient une inflation moyenne de 3,1 % en 2026 et en 2027, puis de 2,3 % en 2028."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mars : les deux chiffres à surveiller",
+        "text": "Isabel Schnabel ne dit pas si les taux monteront encore en mars. Elle cite deux indicateurs : la hausse des prix en début d'année, surtout dans les services, et les accords de salaires. La hausse de l'énergie se transmet déjà à d'autres prix. En revanche, l'effet sur les salaires reste limité pour l'instant, selon elle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cet aveu compte",
+        "text": "Une banque centrale ne peut pas faire baisser le prix du pétrole ou du gaz. Elle peut seulement freiner la contagion de cette hausse au reste des prix, en rendant le crédit plus cher. Le débat porte donc sur le moment d'agir. Trop tard, l'inflation s'installe. Trop tôt ou trop fort, la hausse des taux freine une économie qui ne devrait croître que de 1,1 % en 2026. Isabel Schnabel défend ici son propre bilan : ses réponses éclairent les choix de la BCE, mais ne l'engagent pas pour la suite."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque centrale européenne — Interview with Isabel Schnabel, 24 décembre 2026",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+      },
+      {
+        "label": "Banque centrale européenne — Monetary policy decisions, 17 décembre 2026",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "label": "Eurostat — Annual inflation down to 3.7% in the euro area, 17 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+      },
+      {
+        "label": "FMI — Communiqué n° 26/303 sur la nomination d'Isabel Schnabel, 24 septembre 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/09/24/pr26303-imf-managing-director"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "dataCards": [
+      {
+        "id": "inflation-zone-euro",
+        "kind": "comparaison",
+        "headline": "L'inflation recule un peu, mais reste loin des 2 % visés",
+        "source": {
+          "label": "Eurostat — Annual inflation down to 3.7% in the euro area, 17 décembre 2026",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+        },
+        "asOf": "2026-12-17",
+        "imageQuery": "supermarket price tags",
+        "items": [
+          {
+            "value": 2.1,
+            "unit": "%",
+            "label": "Novembre 2025",
+            "scope": "Zone euro",
+            "period": "novembre 2025",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 4,
+            "unit": "%",
+            "label": "Octobre 2026",
+            "scope": "Zone euro",
+            "period": "octobre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 3.7,
+            "unit": "%",
+            "label": "Novembre 2026",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "origine-inflation",
+        "kind": "comparaison",
+        "headline": "L'énergie et les services expliquent l'essentiel de la hausse des prix",
+        "source": {
+          "label": "Eurostat — Annual inflation down to 3.7% in the euro area, 17 décembre 2026",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+        },
+        "asOf": "2026-12-17",
+        "imageQuery": "petrol station fuel pump",
+        "items": [
+          {
+            "value": 1.63,
+            "unit": "point de pourcentage",
+            "label": "Énergie",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "inflation annuelle totale de la zone euro",
+            "decimals": 2
+          },
+          {
+            "value": 1.44,
+            "unit": "point de pourcentage",
+            "label": "Services",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "inflation annuelle totale de la zone euro",
+            "decimals": 2
+          },
+          {
+            "value": 0.3,
+            "unit": "point de pourcentage",
+            "label": "Alimentation, alcool et tabac",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "inflation annuelle totale de la zone euro",
+            "decimals": 2
+          },
+          {
+            "value": 0.28,
+            "unit": "point de pourcentage",
+            "label": "Biens industriels hors énergie",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "inflation annuelle totale de la zone euro",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi une banque centrale relève-t-elle ses taux quand l'énergie devient plus chère ?",
+        "answer": "Elle ne peut pas faire baisser le prix de l'énergie, mais elle peut freiner la contagion au reste des prix en rendant le crédit plus cher."
+      },
+      {
+        "question": "Qu'est-ce que le taux de dépôt de la BCE ?",
+        "answer": "C'est le taux payé aux banques qui placent leur argent auprès de la BCE. Il est de 2,75 % depuis le 23 décembre 2026."
+      }
+    ]
+  },
+  {
+    "slug": "trains-a-batterie-la-baviere-choisit-alstom-pour-93-rames-sans-hydrogene",
+    "title": "Trains à batterie : la Bavière choisit Alstom pour 93 rames, sans hydrogène",
+    "summary": "La Bavière a annoncé le 21 décembre 2026 le remplacement de ses trains diesel par 93 rames à batterie d'Alstom, capables de s'incliner dans les virages. L'hydrogène, prévu au départ, a été abandonné car les batteries vont désormais assez loin. DB Regio exploitera les lignes de l'Allgäu jusqu'en 2041. Les premiers voyageurs devront attendre la fin de 2033. Faits tirés du ministère bavarois des Transports, de Railway Gazette et de Railcolor News.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "DB Regio va commander 93 trains à batterie à Alstom : 34 pour l'Allgäu, 59 pour la Franconie et le Haut-Palatinat.",
+      "L'hydrogène a été écarté parce que l'autonomie des batteries a progressé, selon le ministère bavarois des Transports.",
+      "Les premiers trains doivent transporter des voyageurs à partir de la fin de 2033. Les diesels de la série 612 restent en service jusqu'en décembre 2032."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "93 trains pour remplacer le diesel",
+        "text": "Le ministère bavarois des Transports a présenté le projet à Munich le 21 décembre 2026. DB Regio, la filiale de la Deutsche Bahn chargée des trains régionaux, achètera 93 rames à batterie au français Alstom. Sur ce total, 34 iront dans l'Allgäu, au pied des Alpes, et 59 en Franconie et dans le Haut-Palatinat. Le contrat de livraison entre DB Regio et Alstom devait être signé dans les jours suivants. Aucun prix ne figure dans les sources consultées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des trains qui penchent dans les virages",
+        "text": "Ces rames s'inclinent dans les courbes, ce qui permet d'y rouler plus vite sans gêner les voyageurs. La Bavière a confirmé ce choix en 2022. Sans inclinaison, les trajets s'allongeraient de 5 à 10 minutes et des correspondances seraient manquées, rapporte Railcolor News. Les trains actuels, des diesels de la série 612, arrivent en fin de vie et ne sont pas accessibles à tous, selon le ministre Christian Bernreiter."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'hydrogène abandonné en route",
+        "text": "L'appel d'offres de juillet 2024 prévoyait trois sources d'énergie : la caténaire, c'est-à-dire le câble électrique au-dessus des voies, des batteries et une pile à hydrogène. L'hydrogène a été retiré ensuite. Le ministère explique que l'autonomie plus grande des batteries l'a rendu inutile."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier long",
+        "text": "DB Regio exploitera le réseau de l'Allgäu de décembre 2029 à décembre 2041, pour environ 4 millions de kilomètres parcourus par an. Les trains diesel de la série 612 assureront d'abord le service, jusqu'en décembre 2032. Les rames à batterie sont attendues à partir de la fin de 2033 ; les sources consultées ne détaillent pas la transition entre ces deux dates. Leur arrivée dépend aussi des bornes de recharge et des travaux en gare, confiés à DB InfraGO, le gestionnaire des voies."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que montre ce choix",
+        "text": "La batterie évite d'installer des câbles sur toute la ligne et se passe d'une chaîne d'approvisionnement en hydrogène. Elle demande en revanche des points de recharge aux bons endroits. Le pari reste à confirmer : les trains ne rouleront pas avant sept ans. Pour la Franconie et le Haut-Palatinat, l'appel d'offres pour choisir l'exploitant n'est même pas lancé. Les rames seront mises à la disposition du futur gagnant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère bavarois du Logement, de la Construction et des Transports — Communiqué n° 165, 21 décembre 2026",
+        "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/165/index.php"
+      },
+      {
+        "label": "Railway Gazette International — Alstom to supply tilting BEMUs for Bayern regional routes, 23 décembre 2026",
+        "url": "https://www.railwaygazette.com/battery-traction/2026/12/23/alstom-to-supply-tilting-bemus-for-bayern-regional-routes-as-hydrogen-and-wiring-plans-dropped/"
+      },
+      {
+        "label": "Railcolor News — DB Regio to order 93 Alstom tilting battery trains, 22 décembre 2026",
+        "url": "https://railcolornews.com/2026/12/22/db-regio-to-order-93-alstom-tilting-battery-trains-for-bavaria/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "dataCards": [
+      {
+        "id": "repartition-93-rames",
+        "kind": "comparaison",
+        "headline": "93 trains à batterie, en majorité hors de l'Allgäu",
+        "source": {
+          "label": "Ministère bavarois du Logement, de la Construction et des Transports — Communiqué n° 165, 21 décembre 2026",
+          "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/165/index.php"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "Allgäu railway mountains",
+        "items": [
+          {
+            "value": 34,
+            "unit": "trains",
+            "label": "Allgäu",
+            "scope": "Réseau de l'Allgäu, Bavière",
+            "period": "commande annoncée le 21 décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 59,
+            "unit": "trains",
+            "label": "Franconie et Haut-Palatinat",
+            "scope": "Réseaux du nord et de l'est de la Bavière",
+            "period": "commande annoncée le 21 décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "calendrier-allgau",
+        "kind": "explication",
+        "headline": "Du diesel à la batterie : douze ans de contrat dans l'Allgäu",
+        "source": {
+          "label": "Ministère bavarois du Logement, de la Construction et des Transports — Communiqué n° 165, 21 décembre 2026",
+          "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/165/index.php"
+        },
+        "asOf": "2026-12-21",
+        "imageQuery": "train charging station pantograph",
+        "steps": [
+          {
+            "label": "Décembre 2029",
+            "text": "Le contrat de DB Regio commence, avec les trains diesel actuels.",
+            "nature": "fait"
+          },
+          {
+            "label": "Fin 2033",
+            "text": "Les premiers trains à batterie doivent accueillir des voyageurs, si les recharges sont prêtes.",
+            "nature": "hypothese"
+          },
+          {
+            "label": "Décembre 2041",
+            "text": "Le contrat d'exploitation prend fin.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi la Bavière a-t-elle renoncé à l'hydrogène pour ses nouveaux trains régionaux ?",
+        "answer": "Parce que l'autonomie des batteries a progressé au point de rendre l'hydrogène inutile, selon le ministère bavarois des Transports."
+      },
+      {
+        "question": "À quoi sert un train qui s'incline dans les virages ?",
+        "answer": "À rouler plus vite dans les courbes sans gêner les voyageurs, donc à garder des temps de trajet courts sur des lignes sinueuses."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-usagees-un-recycleur-americain-mise-sur-la-seconde-vie-avant-le",
+    "title": "Batteries usagées : un recycleur américain mise sur la seconde vie avant le recyclage",
+    "summary": "Bridge Green Upcycle, un recycleur de batteries de l'État de New York, a racheté Ampersand Power Systems, spécialiste du stockage d'électricité. L'opération a été rapportée le 22 décembre 2026, sans prix. L'idée : réemployer des batteries retirées des véhicules pour stocker du courant, avant d'en récupérer les métaux. Le pari dépend du coût du tri et de la baisse du prix des batteries neuves.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Bridge Green obtient aussi une part du sud-coréen Enodam, qui conçoit des systèmes de gestion de batteries.",
+      "Une batterie retirée d'une voiture garde souvent 70 à 80 % de sa capacité de départ.",
+      "Ni le prix ni la taille des participations n'ont été publiés, et aucun client n'est nommé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que l'entreprise achète",
+        "text": "Ampersand appartenait à des fonds de la société d'investissement SER Capital Partners, qui devient en échange actionnaire de Bridge Green. Le recycleur récupère aussi une participation dans Enodam et le droit de vendre sa technologie en Amérique du Nord. Il veut l'intégrer à ses systèmes de stockage, destinés notamment aux centres de données et aux opérateurs télécoms. Aucune date de lancement n'est donnée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une seconde vie, qu'est-ce que c'est ?",
+        "text": "Une batterie de voiture électrique est remplacée quand elle n'offre plus assez d'autonomie. Elle garde alors souvent 70 à 80 % de sa capacité, selon le World Resources Institute. C'est trop peu pour les longs trajets, mais assez pour stocker l'électricité d'un bâtiment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un volume attendu en forte hausse",
+        "text": "L'entreprise s'appuie sur une prévision de S&P Global Mobility : les batteries en fin de vie passeraient d'environ 45 gigawattheures en 2025 à 330 en 2030. Elle a ouvert à Chennai, en Inde, un site capable de traiter 100 mégawattheures de batteries de seconde vie par an. Elle a aussi un contrat de fourniture de carbonate de lithium avec le négociant Hartree Partners."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le calcul économique reste serré",
+        "text": "Il faut démonter, tester et trier chaque batterie, ce qui demande beaucoup de travail. Or les batteries neuves sont passées sous 100 dollars par kilowattheure en 2025, contre environ 1 000 en 2010. Plus le neuf est bon marché, moins l'occasion est attirante. Selon le World Resources Institute, cette baisse met la rentabilité de la seconde vie sous pression. Une batterie mal testée pose aussi un problème de sécurité."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Réemploi et recyclage, alliés ou rivaux ?",
+        "text": "Le réemploi repousse le recyclage, il ne le remplace pas : la batterie finit par devoir être traitée. Selon le World Resources Institute, il est en général préférable pour le climat. Mais les usines de recyclage se multiplient et ont besoin de matière. Une entreprise qui fait les deux peut choisir, batterie par batterie, la voie la plus rentable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Resource Recycling — NY company makes acquisition amid critical mineral push (22 décembre 2026)",
+        "url": "https://resource-recycling.com/e-scrap/2026/12/22/ny-company-makes-acquisition-amid-critical-mineral-push/"
+      },
+      {
+        "label": "Pulse 2.0 — Bridge Green Upcycle acquires Ampersand Power Systems (22 décembre 2026)",
+        "url": "https://pulse2.com/bridge-green-upcycle-acquires-ampersand-power-systems-to-expand-second-life-battery-storage/"
+      },
+      {
+        "label": "OneStop ESG — Bridge Green et Ampersand (23 décembre 2026)",
+        "url": "https://onestopesg.com/esg-news/bridge-green-ampersand-battery-storage"
+      },
+      {
+        "label": "World Resources Institute — La seconde vie des batteries de véhicules électriques",
+        "url": "https://www.wri.org/insights/second-life-ev-batteries-clean-energy-access"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la seconde vie d'une batterie de voiture électrique ?",
+        "answer": "Son réemploi pour stocker de l'électricité, par exemple celle d'un bâtiment, quand elle n'offre plus assez d'autonomie pour rouler."
+      },
+      {
+        "question": "Pourquoi la baisse du prix des batteries neuves gêne-t-elle le réemploi ?",
+        "answer": "Plus le neuf est bon marché, moins une batterie d'occasion, qu'il faut démonter, tester et trier, est attirante."
+      }
+    ]
+  },
+  {
+    "slug": "bruit-a-roissy-les-avions-les-plus-bruyants-seront-bannis-en-2033-de-jour-comme",
+    "title": "Bruit à Roissy : les avions les plus bruyants seront bannis en 2033, de jour comme de nuit",
+    "summary": "Un arrêté publié le 24 décembre 2026 organise la sortie progressive des avions les plus bruyants à l'aéroport Paris-Charles-de-Gaulle. Leurs vols seront plafonnés à partir de 2030, puis interdits au 1er janvier 2033. La nuit, les règles se durcissent dès 2030. Il n'y a ni couvre-feu ni plafond de trafic, ce que réclamaient des riverains.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Rien ne change avant le 1er janvier 2030, date d'entrée en vigueur de l'arrêté.",
+      "Les avions visés respectent les normes internationales de bruit, mais avec une marge trop faible.",
+      "Le gain réel dépendra aussi du trafic, que l'aéroport prévoit en hausse d'ici à 2050."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une sortie en quatre étapes",
+        "text": "Chaque compagnie devra réduire l'usage de ses avions les plus bruyants. En 2030, elle ne pourra dépasser 75 % de ses vols de référence avec ces appareils. Le plafond passera à 50 % en 2031, à 25 % en 2032, puis à zéro au 1er janvier 2033. La référence est calculée sur douze mois, autour de la date où la France notifiera le texte à la Commission européenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quels avions sont visés",
+        "text": "Pour être autorisé à voler, un avion doit rester sous des limites de bruit internationales. L'arrêté vise ceux qui ne passent que de justesse : leur marge totale est inférieure à 10 EPNdB, l'unité qui mesure le bruit perçu d'un avion. Le texte n'indique pas combien de vols sont concernés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des nuits plus strictes",
+        "text": "Entre 22 heures et 6 heures, la marge exigée montera à 14 EPNdB dès 2030, sans étapes. Les essais de moteurs sont interdits sur ce créneau. Entre minuit et 5 heures, aucun décollage n'est possible sans créneau attribué, une règle qui existait déjà. Des exceptions restent prévues, par exemple pour les vols sanitaires, humanitaires ou d'urgence, avec un bilan public chaque année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des riverains déçus",
+        "text": "L'Autorité de contrôle des nuisances aéroportuaires, l'ACNUSA, a rendu un avis favorable le 16 décembre. L'association de riverains Advocnar, elle, s'était prononcée contre le projet. Elle demandait un plafond de 440 000 vols par an, une limite pour les vols de nuit et une marge de 17 EPNdB. Des organisations patronales et des compagnies s'opposaient au contraire aux restrictions de jour, au nom des correspondances, du fret et de l'emploi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Moins de bruit par avion, mais plus d'avions",
+        "text": "Retirer les appareils les plus bruyants réduit le bruit de chaque passage. Mais l'exploitant de l'aéroport prévoit 592 000 mouvements en 2050, contre environ 480 000 en 2025. L'étude d'impact officielle, datée de décembre 2025, compare la situation de 2030 à celle de 2019. Sans la mesure, le nombre de personnes fortement gênées baisserait de 24 % ; avec elle, de 27,9 %. Pour le sommeil fortement perturbé, la baisse passerait de 30 % à 44,1 %. L'effet serait donc surtout sensible la nuit. Ce calcul suppose toutefois une interdiction complète dès 2030, alors que l'arrêté l'étale jusqu'en 2033."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Journal officiel du 24 décembre 2026 — Arrêté du 21 décembre 2026, NOR TRAA2633524A, reproduit par Kohen Avocats",
+        "url": "https://kohenavocats.com/journal-officiel/textes/arrete-du-21-decembre-2026-portant-restriction-d-exploitation-de-l-aerodrome-de-paris-charles-de-gaulle/"
+      },
+      {
+        "label": "La Semaine de l'Île-de-France avec AFP — Les avions les plus bruyants interdits dès 2033 (24 décembre 2026)",
+        "url": "https://mesinfos.fr/95700-roissy-en-france/paris-charles-de-gaulle-les-avions-les-plus-bruyants-interdits-des-2033-346016.html"
+      },
+      {
+        "label": "ACNUSA — Avis sur l'aéroport Paris-Charles-de-Gaulle (16 décembre 2026)",
+        "url": "https://www.acnusa.fr/aeroport-de-paris-charles-de-gaulle-91"
+      },
+      {
+        "label": "Advocnar — Avis sur le projet d'arrêté (21 août 2026)",
+        "url": "https://www.advocnar.fr/wp-content/uploads/2026/08/2026-08-21-Projet-arrete-restriction-Roissy-avis-ADVOCNAR.pdf"
+      },
+      {
+        "label": "L'Appel — Roissy, des avions moins bruyants mais plus nombreux (24 décembre 2026)",
+        "url": "https://www.lappelfrance.fr/2026/12/24/aeroport-de-roissy-des-avions-moins-bruyants-mais-300-mouvements-supplementaires-par-jour-dici-2050/"
+      },
+      {
+        "label": "Ministère chargé des Transports — Étude d'impact selon l'approche équilibrée, Paris-CDG, résumé non technique (1er décembre 2025)",
+        "url": "https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/pdf/eiae_paris-cdg_resume_non_technique.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "dataCards": [
+      {
+        "id": "plafond-par-annee",
+        "kind": "comparaison",
+        "headline": "Une interdiction par paliers, année après année",
+        "source": {
+          "label": "Journal officiel · 24 décembre 2026",
+          "url": "https://kohenavocats.com/journal-officiel/textes/arrete-du-21-decembre-2026-portant-restriction-d-exploitation-de-l-aerodrome-de-paris-charles-de-gaulle/"
+        },
+        "asOf": "2026-12-24",
+        "note": "Avions dont la marge cumulée de bruit est inférieure à 10 EPNdB.",
+        "imageQuery": "airport runway sunset",
+        "items": [
+          {
+            "value": 75,
+            "unit": "%",
+            "label": "Part maximale des vols autorisés pour ces avions",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2030",
+            "denominator": "mouvements de la période de référence de chaque compagnie",
+            "decimals": 0
+          },
+          {
+            "value": 50,
+            "unit": "%",
+            "label": "Part maximale des vols autorisés pour ces avions",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2031",
+            "denominator": "mouvements de la période de référence de chaque compagnie",
+            "decimals": 0
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Part maximale des vols autorisés pour ces avions",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2032",
+            "denominator": "mouvements de la période de référence de chaque compagnie",
+            "decimals": 0
+          },
+          {
+            "value": 0,
+            "unit": "%",
+            "label": "Part maximale des vols autorisés pour ces avions",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "À partir de 2033",
+            "denominator": "mouvements de la période de référence de chaque compagnie",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trafic-prevu",
+        "kind": "comparaison",
+        "headline": "Des avions moins bruyants, mais plus nombreux",
+        "source": {
+          "label": "Advocnar, d'après les prévisions d'ADP",
+          "url": "https://www.advocnar.fr/wp-content/uploads/2026/08/2026-08-21-Projet-arrete-restriction-Roissy-avis-ADVOCNAR.pdf"
+        },
+        "asOf": "2026-08-21",
+        "note": "Un mouvement est un décollage ou un atterrissage. Les valeurs de 2035 et 2050 sont des prévisions.",
+        "imageQuery": "air traffic control tower",
+        "items": [
+          {
+            "value": 480000,
+            "unit": "mouvements par an",
+            "label": "Trafic, environ",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 534000,
+            "unit": "mouvements par an",
+            "label": "Trafic prévu",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2035",
+            "decimals": 0
+          },
+          {
+            "value": 592000,
+            "unit": "mouvements par an",
+            "label": "Trafic prévu",
+            "scope": "Paris-Charles-de-Gaulle",
+            "period": "2050",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quels avions l'arrêté sur Roissy vise-t-il ?",
+        "answer": "Ceux qui respectent les limites de bruit internationales de justesse, avec une marge totale inférieure à 10 EPNdB."
+      }
+    ]
+  },
+  {
+    "slug": "pompe-a-chaleur-comment-tirer-3-kwh-de-chaleur-d-un-seul-kwh-d-electricite",
+    "title": "Pompe à chaleur : comment tirer 3 kWh de chaleur d'un seul kWh d'électricité",
+    "summary": "Une pompe à chaleur ne fabrique pas l'essentiel de la chaleur qu'elle fournit : elle la prend dans l'air, l'eau ou le sol et la déplace vers le logement. C'est pourquoi elle rend plus d'énergie qu'elle n'en consomme sous forme d'électricité. Son rendement baisse toutefois avec le froid et dépend du bâtiment.",
+    "topic": "energie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une pompe à chaleur déplace une chaleur déjà présente dehors, au lieu de la produire en brûlant un combustible.",
+      "Son coefficient de performance, ou COP, compare la chaleur fournie à l'électricité consommée.",
+      "Plus l'écart de température entre la source et le chauffage est faible, meilleur est le rendement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un réfrigérateur à l'envers",
+        "text": "Un réfrigérateur retire la chaleur des aliments et la rejette dans la cuisine. La pompe à chaleur emploie une technique proche, mais c'est la chaleur rejetée qui intéresse l'occupant. Elle la puise dans l'air extérieur, le sol ou l'eau, puis l'apporte dans le logement. L'appareil transfère de la chaleur d'un milieu à un autre, il n'en crée pas l'essentiel."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre étapes en boucle",
+        "text": "Un fluide circule en circuit fermé. Dans l'évaporateur, il capte la chaleur extérieure et devient gazeux. Le compresseur, qui consomme l'électricité, le comprime : sa température monte. Dans le condenseur, ce gaz chaud cède sa chaleur au chauffage et redevient liquide. Le détendeur fait enfin chuter sa pression et sa température, et le cycle recommence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le COP, un rapport et non un miracle",
+        "text": "Le coefficient de performance divise la chaleur fournie par l'électricité consommée. Avec un COP de 3, un kilowattheure électrique donne trois kilowattheures de chaleur. C'est la moyenne attribuée à l'Ademe, l'agence française de la transition écologique, par le site Connaissance des énergies pour les modèles qui puisent dans l'air. Aucune loi physique n'est violée : le reste vient de l'extérieur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Que se passe-t-il quand il gèle ?",
+        "text": "Plus l'air est froid, plus l'appareil peine, et du givre peut se former. Il ne devient pas inutile pour autant. Une étude parue en 2023 dans la revue Joule, fondée sur des mesures de terrain, conclut que le rendement reste nettement supérieur à celui des chauffages fossiles ou à résistance bien en dessous de 0 °C. Sous -10 °C, un chauffage d'appoint peut être nécessaire, relève l'Institut international du froid."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le bâtiment compte autant que la machine",
+        "text": "Le COP est meilleur quand l'eau du chauffage est moins chaude. Des radiateurs basse température, alimentés entre 30 et 50 °C, conviennent donc bien. Il est conseillé d'isoler, si possible, avant de changer de chauffage. Isoler après coup peut laisser un appareil trop puissant, qui s'use plus vite. Une autre limite compte : le bruit de l'unité extérieure, à ne pas placer près des voisins ni des chambres."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Connaissance des énergies – Comment fonctionne une pompe à chaleur ?",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/comment-fonctionne-une-pompe-chaleur"
+      },
+      {
+        "label": "Ulster University – Coming in from the cold, Joule, septembre 2023",
+        "url": "https://pure.ulster.ac.uk/en/publications/coming-in-from-the-cold-heat-pump-efficiency-at-low-temperatures/"
+      },
+      {
+        "label": "Institut international du froid – Heat pump efficiency at low temperatures",
+        "url": "https://iifiir.org/en/news/heat-pump-efficiency-at-low-temperatures"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi une pompe à chaleur fournit-elle plus d'énergie qu'elle n'en consomme en électricité ?",
+        "answer": "Parce qu'elle déplace une chaleur prise dans l'air, l'eau ou le sol, au lieu de la générer."
+      },
+      {
+        "question": "Que signifie un COP de 3 ?",
+        "answer": "Un kilowattheure d'électricité consommé donne trois kilowattheures de chaleur."
+      },
+      {
+        "question": "Quel est le rôle du compresseur dans une pompe à chaleur ?",
+        "answer": "Il comprime le fluide devenu gazeux, ce qui fait monter sa température. C'est lui qui consomme l'électricité."
+      },
+      {
+        "question": "Pourquoi isoler avant d'installer une pompe à chaleur ?",
+        "answer": "Parce qu'isoler après coup peut laisser un appareil trop puissant, qui s'use plus vite."
+      }
+    ]
+  },
+  {
+    "slug": "plastique-compostable-biodegradable-ou-biosource-trois-mots-a-ne-pas-confondre",
+    "title": "Plastique compostable, biodégradable ou biosourcé : trois mots à ne pas confondre",
+    "summary": "Un plastique tiré de plantes ne se dégrade pas forcément, et un plastique compostable ne disparaît pas dans la nature ni toujours au fond du jardin. Ces mots décrivent l'origine de la matière ou des conditions précises de dégradation. En France, la loi encadre leur usage et la consigne générale reste le bac jaune.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "« Biosourcé » parle de l'origine de la matière, « biodégradable » et « compostable » parlent de sa fin de vie.",
+      "Un plastique compostable en usine peut ne pas se dégrader entièrement dans un composteur de jardin ou dans la nature.",
+      "En France, la mention « biodégradable » est interdite sur les produits et les emballages depuis le 1er janvier 2023."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "D'où il vient, comment il finit",
+        "text": "Un plastique biosourcé est fabriqué, en tout ou partie, à partir de matières biologiques plutôt que de pétrole. Cela ne dit rien de sa fin de vie. L'Agence européenne pour l'environnement insiste sur ce point : un plastique biosourcé n'est pas nécessairement biodégradable, et un plastique biodégradable peut être d'origine fossile."
+      },
+      {
+        "kind": "fait",
+        "heading": "Biodégradable, mais où et en combien de temps ?",
+        "text": "Un plastique biodégradable est conçu pour se décomposer dans un milieu donné, comme l'eau, le sol ou le compost, sous certaines conditions et dans des délais variables. Sans ces précisions, le mot ne veut presque rien dire. Un plastique compostable est un cas particulier : il est prévu pour se dégrader dans une installation de compostage."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'usine n'est pas le jardin",
+        "text": "Le compostage industriel se déroule dans des conditions contrôlées. Le composteur domestique est en général plus froid et moins bien maîtrisé. Des normes distinctes existent donc : EN 13432 pour l'industriel, NF T51-800 pour le domestique. L'agence sanitaire française, l'Anses, va plus loin. Depuis novembre 2022, elle recommande de ne mettre aucune matière plastique dans un composteur domestique, faute de garantie d'une dégradation totale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ni dans la nature, ni un recyclage",
+        "text": "Dans l'environnement, ces plastiques peuvent se dégrader lentement, pas du tout, ou se casser en microplastiques. Collectés avec les plastiques classiques, ils comptent comme une impureté. Quant au compostage, l'Ademe refuse d'y voir un recyclage : le plastique n'est pas refait en plastique, et il apporte peu ou pas de bénéfice au compost."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit la loi, et où jeter",
+        "text": "En France, la mention « biodégradable » est interdite sur les produits et emballages depuis le 1er janvier 2023. Un plastique compostable seulement en usine ne peut pas porter le mot « compostable ». L'Ademe conseille de jeter ces emballages dans le bac jaune. Deux exceptions existent, seulement là où les biodéchets sont collectés à part : les sacs prévus pour cette collecte, et les capsules ou dosettes de café composées d'au moins 95 % de papier. Une capsule en plastique compostable va donc dans le bac jaune."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un bon outil pour un usage étroit",
+        "text": "Le sac qui sert à collecter les épluchures montre où cette matière a du sens : il part avec les biodéchets, là où un plastique ordinaire souillerait le compost. Pour un emballage sec et propre, l'intérêt est bien moins clair. La vraie question n'est donc pas seulement de quoi l'objet est fait, mais dans quelle filière il finira."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence européenne pour l'environnement – Biodegradable and compostable plastics",
+        "url": "https://www.eea.europa.eu/publications/biodegradable-and-compostable-plastics/biodegradable-and-compostable-plastics-challenges"
+      },
+      {
+        "label": "Anses – Proscrire les matières plastiques du compost domestique, 28 novembre 2022",
+        "url": "https://www.anses.fr/fr/content/proscrire-les-matieres-plastiques-du-compost-domestique"
+      },
+      {
+        "label": "Ademe – Avis sur les emballages en plastique compostable",
+        "url": "https://www.actu-environnement.com/media/pdf/news-41878-avis-ademe-emballages-plastique-compostable.pdf"
+      },
+      {
+        "label": "Ministère de la Transition écologique – FAQ sur l'article 13-I de la loi Agec, novembre 2025",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/FAQ_article_13-I_AGEC_version-novembre_2025_vF_FR.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Un plastique biosourcé est-il forcément biodégradable ?",
+        "answer": "Non. « Biosourcé » décrit l'origine de la matière, pas sa fin de vie."
+      },
+      {
+        "question": "Pourquoi un plastique compostable peut-il mal se dégrader au jardin ?",
+        "answer": "Parce qu'un composteur domestique est en général plus froid et moins bien maîtrisé qu'une installation industrielle."
+      },
+      {
+        "question": "Que recommande l'Anses pour les plastiques dans le compost domestique ?",
+        "answer": "De n'en mettre aucun, car leur dégradation totale n'y est pas garantie."
+      },
+      {
+        "question": "La mention « biodégradable » est-elle autorisée sur un emballage en France ?",
+        "answer": "Non, elle est interdite sur les produits et les emballages depuis le 1er janvier 2023."
+      }
+    ]
+  },
+  {
+    "slug": "attaque-ddos-bloquer-un-site-en-le-noyant-sous-de-fausses-demandes",
+    "title": "Attaque DDoS : bloquer un site en le noyant sous de fausses demandes",
+    "summary": "Une attaque par déni de service distribué ne cherche pas à entrer dans un site, mais à l'empêcher de répondre. Des milliers de machines lui envoient des demandes en même temps. C'est le type d'incident le plus souvent recensé dans l'Union européenne en 2025, même si ses effets restent en général limités et temporaires.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une attaque DDoS vise à rendre un service inaccessible en le saturant depuis de nombreuses machines à la fois.",
+      "Ces machines sont souvent des appareils piratés, réunis en réseau à l'insu de leurs propriétaires.",
+      "En 2025, elle représentait 51,3 % des incidents recensés par l'agence européenne de cybersécurité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une foule devant la porte",
+        "text": "Imaginez une boutique où des centaines de faux clients se pressent au comptoir. Rien n'est volé, mais les vrais clients ne passent plus. Une attaque par déni de service agit ainsi : elle envoie des demandes à un serveur jusqu'à le saturer. Quand elle part d'une multitude de machines, on la dit distribuée, d'où le sigle anglais DDoS."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi elle part de partout",
+        "text": "Une seule source se bloque facilement. Des milliers de sources, c'est autre chose : le trafic est bien plus massif et le tri entre vrais et faux visiteurs devient délicat. Les attaquants s'appuient souvent sur un « botnet », un réseau d'appareils compromis qu'ils commandent à distance. Des caméras ou des routeurs connectés, souvent mal protégés, peuvent en faire partie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois façons d'épuiser une cible",
+        "text": "L'agence américaine de cybersécurité distingue trois familles. Les attaques volumétriques remplissent la connexion. Les attaques de protocole exploitent des faiblesses dans les règles d'échange du réseau. Les attaques applicatives visent un service précis et épuisent ses capacités de calcul. Elles peuvent se combiner. Une technique dite d'amplification consiste à envoyer de petites demandes qui déclenchent des réponses beaucoup plus volumineuses."
+      },
+      {
+        "kind": "fait",
+        "heading": "Très fréquente, rarement grave",
+        "text": "L'agence européenne de cybersécurité, l'Enisa, a étudié 8 257 incidents survenus en 2025. Les attaques DDoS en formaient 51,3 %. La plupart étaient menées par des militants, au gré de l'actualité politique, avec les administrations publiques parmi les cibles principales. Leur effet se limitait surtout à une perturbation revendiquée ou passagère de sites ouverts au public. Le nombre d'attaques ne mesure donc pas les dégâts."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Se défendre, c'est surtout se préparer",
+        "text": "L'agence française de cybersécurité, l'Anssi, conseille de se doter d'un service de protection dédié et de le tester régulièrement. Un pare-feu bien configuré, un réseau de diffusion de contenu ou le fournisseur d'accès à internet peuvent aussi aider à filtrer ou à répartir le trafic. Aucune mesure ne suffit seule. Bloquer trop large écarte aussi de vrais visiteurs, ce qui revient à faire une partie du travail de l'attaquant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CISA, FBI et MS-ISAC – Understanding and Responding to DDoS Attacks, mars 2024",
+        "url": "https://www.cisa.gov/sites/default/files/2024-03/UPDATED_Joint-DDoS_Guide_03192024_508c%20%281%29.pdf"
+      },
+      {
+        "label": "Enisa – Threat Landscape 2026",
+        "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202026_Final.pdf"
+      },
+      {
+        "label": "Enisa – Présentation du rapport 2026",
+        "url": "https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience"
+      },
+      {
+        "label": "Anssi – Les Essentiels : dénis de service distribués, avril 2024",
+        "url": "https://messervices.cyber.gouv.fr/documents-guides/anssi_essentiels_denis-de-service-distribues_v2.0.pdf"
+      },
+      {
+        "label": "Ministère de l'Économie – Attaque par déni de service (DDoS)",
+        "url": "https://www.economie.gouv.fr/entreprises/attaque-par-deni-service-ddos"
+      },
+      {
+        "label": "F5 – Qu'est-ce qu'une attaque DDoS ?",
+        "url": "https://www.f5.com/fr_fr/glossary/distributed-denial-of-service-ddos-attack"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quel est le but d'une attaque DDoS ?",
+        "answer": "Rendre un service inaccessible en le saturant de demandes, sans chercher à y entrer."
+      },
+      {
+        "question": "Qu'est-ce qu'un botnet ?",
+        "answer": "Un réseau d'appareils compromis que des attaquants commandent à distance."
+      },
+      {
+        "question": "Quelles sont les trois familles d'attaques DDoS ?",
+        "answer": "Les attaques volumétriques, les attaques de protocole et les attaques applicatives."
+      },
+      {
+        "question": "Les attaques DDoS recensées dans l'UE en 2025 ont-elles causé de gros dégâts ?",
+        "answer": "Le plus souvent non : leur effet se limitait surtout à une perturbation revendiquée ou passagère de sites ouverts au public."
+      }
+    ]
+  },
+  {
+    "slug": "casques-bleus-qui-decide-d-une-mission-de-l-onu-qui-la-paie-et-qui-envoie-les",
+    "title": "Casques bleus : qui décide d'une mission de l'ONU, qui la paie et qui envoie les soldats",
+    "summary": "L'ONU n'a pas d'armée. Le Conseil de sécurité crée une mission de paix, l'Assemblée générale vote son budget et des États volontaires prêtent leurs soldats. Ce partage des rôles rend chaque opération dépendante de la bonne volonté des pays, surtout quand les plus gros payeurs tardent à verser leur part.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Conseil de sécurité fixe le mandat et la taille d'une mission ; l'Assemblée générale en approuve le budget.",
+      "Payer est obligatoire : en 2025, les États-Unis étaient taxés à 26,158 % du budget et la Chine à 23,785 %.",
+      "Le budget 2026-2027 est de 5,1 milliards de dollars, en baisse de 10 % sur la période précédente."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le Conseil de sécurité donne le mandat",
+        "text": "Avant une mission, l'ONU consulte le gouvernement du pays concerné, les parties présentes sur place, les États membres et les organisations régionales. Une équipe évalue ensuite la situation sur le terrain, et le secrétaire général présente des options. Si le Conseil de sécurité juge l'opération utile, il l'autorise par une résolution. Ce texte fixe le mandat, c'est-à-dire les tâches confiées à la mission, ainsi que sa taille."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des soldats prêtés par les États",
+        "text": "L'ONU n'a ni armée ni police permanentes. Pour chaque opération, elle demande aux États membres de fournir des militaires et des policiers. Ces pays sont ensuite remboursés selon un tarif unique, voté par l'Assemblée générale : il était de 1 428 dollars par soldat et par mois au 1er juillet 2019. Le secrétaire général nomme le chef de la mission et rend compte régulièrement au Conseil, qui peut renouveler ou ajuster le mandat."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une facture obligatoire et partagée",
+        "text": "L'Assemblée générale approuve le budget. Chaque État doit payer sa part, en vertu de l'article 17 de la Charte de l'ONU. Le calcul tient compte notamment de la richesse du pays. Les cinq membres permanents du Conseil de sécurité paient davantage, au nom de leur responsabilité particulière dans la paix. En 2025, la part des États-Unis était de 26,158 %, celle de la Chine de 23,785 % et celle du Japon de 6,930 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand l'argent n'arrive pas",
+        "text": "Une contribution obligatoire peut rester impayée. Le Congrès américain a plafonné en 1994 la part des États-Unis à 25 %, sous le taux demandé. En octobre 2025, Washington devait 2,4 milliards de dollars au titre du maintien de la paix. L'ONG Human Rights Watch reproche aussi à la Chine de payer très tard. En 2025, l'ONU a dû réduire de 15 % les dépenses de ses missions, ce qui a entraîné une coupe d'environ 25 % des effectifs en uniforme, selon l'institut suédois Sipri."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins de monde sur le terrain",
+        "text": "Fin 2025, 53 007 personnes étaient déployées dans les opérations de paix de l'ONU, soit 18 % de moins qu'un an plus tôt. Ce total du Sipri additionne les missions de maintien de la paix et des missions politiques. Pour la période du 1er juillet 2026 au 30 juin 2027, l'Assemblée générale a approuvé un budget de maintien de la paix de 5,1 milliards de dollars, en baisse de 10 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une force qui dépend des autres",
+        "text": "Ce système répartit le pouvoir : ceux qui décident, ceux qui paient et ceux qui envoient des soldats ne sont pas toujours les mêmes. Il oblige à négocier, mais il crée une fragilité. Un mandat ambitieux peut être voté sans que l'argent ou les troupes suivent. Quand une mission déçoit, il faut donc distinguer trois questions : ce que le Conseil lui a demandé, ce que les États lui ont réellement donné, et ce qu'elle a fait de ces moyens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU, former une nouvelle opération de paix",
+        "url": "https://peacekeeping.un.org/en/forming-a-new-operation"
+      },
+      {
+        "label": "ONU, comment le maintien de la paix est financé",
+        "url": "https://peacekeeping.un.org/en/node/132236"
+      },
+      {
+        "label": "ONU, l'Assemblée générale approuve le budget 2026-2027",
+        "url": "https://press.un.org/en/2026/ga12766.doc.htm"
+      },
+      {
+        "label": "ONU, Cinquième Commission, budget du maintien de la paix 2026-2027",
+        "url": "https://press.un.org/en/2026/gaab4513.doc.htm"
+      },
+      {
+        "label": "Pew Research Center, qui finance l'ONU",
+        "url": "https://www.pewresearch.org/short-reads/2025/07/31/how-the-united-nations-is-funded-and-who-pays-the-most/"
+      },
+      {
+        "label": "Service de recherche du Congrès américain, financement de l'ONU",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10354/IF10354.43.pdf"
+      },
+      {
+        "label": "Sipri, opérations de paix multilatérales en 2025",
+        "url": "https://www.sipri.org/sites/default/files/2026-05/fs_2605_mpo_2026.pdf"
+      },
+      {
+        "label": "Human Rights Watch, crise financière de l'ONU",
+        "url": "https://www.hrw.org/news/2026/07/07/un-takes-key-step-to-ease-financial-crisis-fueled-by-us-china"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qui autorise une mission de Casques bleus ?",
+        "answer": "Le Conseil de sécurité de l'ONU, par une résolution qui fixe le mandat et la taille de la mission."
+      },
+      {
+        "question": "D'où viennent les soldats des missions de l'ONU ?",
+        "answer": "Des États membres, qui les fournissent pour chaque opération : l'ONU n'a pas d'armée permanente."
+      },
+      {
+        "question": "Qui approuve le budget du maintien de la paix de l'ONU ?",
+        "answer": "L'Assemblée générale. Chaque État doit ensuite payer sa part, en vertu de l'article 17 de la Charte."
+      },
+      {
+        "question": "Pourquoi les cinq membres permanents paient-ils davantage pour les missions de paix ?",
+        "answer": "Au nom de leur responsabilité particulière dans la paix, comme membres permanents du Conseil de sécurité."
+      }
+    ]
+  },
+  {
+    "slug": "dividende-pourquoi-une-action-baisse-le-jour-ou-l-entreprise-verse-de-l-argent",
+    "title": "Dividende : pourquoi une action baisse le jour où l'entreprise verse de l'argent",
+    "summary": "Quand une société verse un dividende, elle distribue une partie de son argent à ses actionnaires. Le jour où ce droit se détache de l'action, le cours baisse en principe d'un montant proche. Toucher un dividende ne rend donc pas plus riche du jour au lendemain, et une date précise décide de qui le reçoit.",
+    "topic": "finance",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le dividende est une somme versée aux actionnaires ; il n'est ni automatique ni garanti d'une année sur l'autre.",
+      "Le jour du détachement, le cours recule à peu près du montant du dividende, sauf si d'autres nouvelles jouent.",
+      "Pour toucher le dividende, il faut avoir acheté l'action avant la date de détachement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une part d'argent rendue aux actionnaires",
+        "text": "Un dividende est une somme qu'une entreprise verse à ses actionnaires. En France, l'assemblée générale en décide après avoir approuvé les comptes de l'année. La société ne peut distribuer que des sommes dites distribuables : pour l'essentiel, le bénéfice de l'année, moins les pertes passées et les réserves à constituer, plus les bénéfices gardés des années précédentes. Un dividende distribué hors de ces règles est dit fictif et interdit par la loi. Il existe une exception : un acompte peut être versé avant l'approbation des comptes, si un bilan certifié par un commissaire aux comptes montre un bénéfice suffisant. Le paiement se fait en argent ou en actions nouvelles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le jour où le droit se détache",
+        "text": "Trois dates comptent. La date de détachement est le premier jour où l'action s'échange sans le droit au dividende. La date d'arrêté sert à relever la liste des actionnaires à payer. Vient enfin la date de paiement. Celui qui achète avant le détachement a droit au dividende. Celui qui achète le jour même ou après ne l'a pas : le dividende revient au vendeur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le cours baisse",
+        "text": "Le matin du détachement, la société vaut moins, puisqu'une partie de son argent est promise aux actionnaires. L'acheteur du jour n'y a plus droit : il paie donc moins cher. Le site pédagogique La finance pour tous cite une grande banque française qui versait 3,67 euros par action. Le jour du détachement, l'action a ouvert 3,11 euros sous son cours de la veille. L'écart entre les deux montants vient des autres informations du jour, qui font elles aussi bouger le prix."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier qui va changer",
+        "text": "Aujourd'hui, une transaction sur les Bourses de l'Union européenne se règle deux jours de Bourse après l'ordre. Le lundi 11 octobre 2027, ce délai passera à un jour. Selon Euronext, la date de détachement et la date d'arrêté tomberont alors le même jour. Le principe ne change pas : il faut toujours acheter avant le détachement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Acheter la veille, une fausse bonne idée",
+        "text": "Acheter juste avant le détachement pour encaisser le dividende, puis revendre, ne crée pas de gain en soi : ce que l'on reçoit d'un côté, on le perd à peu près sur le cours. Il faut encore compter les frais et, selon la situation, l'impôt. Cela ne veut pas dire que les dividendes sont inutiles. Sur plusieurs années, ils font partie de ce que rapporte une action, avec la variation de son prix."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Se méfier d'un rendement très élevé",
+        "text": "Le rendement compare le dividende au cours de l'action. Un pourcentage élevé peut venir d'un dividende généreux, mais aussi d'un cours qui s'est effondré parce que les investisseurs doutent de l'entreprise. Un dividende peut être réduit ou supprimé. Verser trop peut aussi priver la société d'argent pour investir. Cet article explique un mécanisme et ne constitue pas un conseil d'investissement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "La finance pour tous, dividende et cours de l'action",
+        "url": "https://www.lafinancepourtous.com/outils/questions-reponses/quel-est-limpact-du-versement-dun-dividende-sur-le-cours-dune-action/"
+      },
+      {
+        "label": "La finance pour tous, le dividende",
+        "url": "https://www.lafinancepourtous.com/pratique/bourse/dividende/"
+      },
+      {
+        "label": "Investor.gov (autorité boursière américaine, SEC), dates de détachement",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates"
+      },
+      {
+        "label": "CCI Paris Île-de-France, à qui sont versés les dividendes",
+        "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/qui-sont-verses-les-dividendes"
+      },
+      {
+        "label": "MoneyVox, dividendes et règle rappelée par le médiateur de l'AMF",
+        "url": "https://www.moneyvox.fr/placement/actualites/67715/dividendes-amf-rappelle-la-regle-du-j2"
+      },
+      {
+        "label": "Euronext, questions fréquentes sur le règlement en un jour",
+        "url": "https://www.euronext.com/sites/default/files/2026-07/31072026_t1_programme_faq_v1.2_2.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un dividende ?",
+        "answer": "Une somme qu'une entreprise verse à ses actionnaires, en argent ou en actions. Il n'est ni automatique ni garanti."
+      },
+      {
+        "question": "Qu'est-ce que la date de détachement d'un dividende ?",
+        "answer": "Le premier jour où l'action s'échange sans le droit au dividende. Il faut avoir acheté avant pour le toucher."
+      },
+      {
+        "question": "Pourquoi le cours d'une action baisse-t-il le jour du détachement du dividende ?",
+        "answer": "Parce que l'acheteur du jour n'a plus droit à cette somme : il paie l'action moins cher, d'un montant proche du dividende."
+      },
+      {
+        "question": "Pourquoi se méfier d'un rendement de dividende très élevé ?",
+        "answer": "Il peut venir d'un cours qui s'est effondré, et le dividende peut être réduit ou supprimé."
+      }
+    ]
+  },
+  {
+    "slug": "site-seveso-comment-la-quantite-de-produits-dangereux-decide-des-regles-d-une",
+    "title": "Site Seveso : comment la quantité de produits dangereux décide des règles d'une usine",
+    "summary": "Une usine n'est pas classée Seveso parce qu'elle a eu un accident, mais selon les substances dangereuses qu'elle peut détenir et leur quantité. L'Union européenne comptait 11 059 sites de ce type en 2022, dont 1 300 en France. Deux seuils, bas et haut, déterminent les obligations de l'exploitant et l'information des riverains.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le classement dépend des substances dangereuses présentes et de leur quantité, avec un seuil bas et un seuil haut.",
+      "Pour le chlore, le seuil bas est de 10 tonnes et le seuil haut de 25 tonnes.",
+      "Un site seuil haut doit fournir un rapport de sécurité et tester ses plans d'urgence au moins tous les trois ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un nom venu d'un accident",
+        "text": "Le 10 juillet 1976, un accident chimique touche la région de Seveso, en Italie, et libère de la dioxine. L'Europe adopte une première directive en 1982 pour prévenir les accidents industriels majeurs. Le texte a été remplacé deux fois. La version actuelle, dite Seveso 3, date de 2012 et s'applique en France depuis juin 2015."
+      },
+      {
+        "kind": "fait",
+        "heading": "Tout part de la quantité",
+        "text": "La directive dresse une liste de substances et de catégories de dangers. Pour chacune, elle fixe deux quantités en tonnes. À partir de la première, le site est classé « seuil bas ». À partir de la seconde, il devient « seuil haut ». Pour le chlore, ce sont 10 et 25 tonnes. Pour l'hydrogène, 5 et 50 tonnes. Pour les gaz inflammables liquéfiés, comme le butane ou le propane, 50 et 200 tonnes. Un dépôt de carburant peut donc être concerné autant qu'une usine chimique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des obligations qui montent avec le risque",
+        "text": "Tous les exploitants doivent écrire une politique de prévention des accidents majeurs. Les sites seuil haut doivent en plus remettre un rapport de sécurité, mis à jour au moins tous les cinq ans. Ils préparent un plan d'urgence interne, et les autorités un plan externe pour les environs. Ces plans sont testés au moins tous les trois ans. Sauf programme fondé sur une évaluation des dangers, les inspections sont prévues au moins chaque année pour un site seuil haut et tous les trois ans pour un site seuil bas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Voisins et effet domino",
+        "text": "Les autorités doivent repérer les sites assez proches pour qu'un accident chez l'un en aggrave un autre chez son voisin : c'est l'effet domino. Les riverains ont droit à une information accessible en permanence, y compris en ligne. En France, une loi de 2003 a créé des plans de prévention des risques technologiques autour des sites seuil haut. Il y en avait 388 en vigueur en novembre 2023, dans plus de 800 communes."
+      },
+      {
+        "kind": "fait",
+        "heading": "11 059 sites et 62 accidents majeurs en quatre ans",
+        "text": "En 2022, l'Union européenne comptait 11 059 établissements Seveso, dont 43 % en seuil haut. L'Allemagne en regroupait 34 % et la France 11 %, soit 1 300 sites. Entre 2019 et 2022, 87 événements ont été publiés dans la base européenne, dont 62 accidents majeurs ; les autres sont surtout des accidents évités de peu. Le bilan est de 40 morts, dont une hors des sites. Le chiffre de 2022 est encore incomplet, car les déclarations arrivent souvent avec six mois à deux ans de retard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le classement ne dit pas",
+        "text": "Le mot Seveso décrit un danger possible, pas une usine mal tenue. Un site classé est au contraire plus surveillé que les autres. À l'inverse, une usine non classée n'est pas sans risque : elle peut détenir des produits dangereux en quantité inférieure au seuil. Le système repose aussi sur les déclarations des exploitants et sur les contrôles. Or, dans l'Union, 65 % des sites seuil haut en moyenne ont été inspectés au moins une fois par an, selon le rapport de la Commission."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Commission européenne, rapport 2025 sur l'application de Seveso 3",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-13063-2025-INIT/fr/pdf"
+      },
+      {
+        "label": "Public Sénat, la catastrophe de Seveso",
+        "url": "https://www.publicsenat.fr/actualites/societe/catastrophe-de-seveso-prise-de-conscience-des-risques-industriels-148320"
+      },
+      {
+        "label": "Directive 2012/18/UE, texte diffusé par l'Ineris",
+        "url": "https://prestations.ineris.fr/sites/prestation.ineris.fr/files/PrestaWeb/Pages-Solution/Documents%20Associ%C3%A9s/Directive-2012-18-UE.pdf"
+      },
+      {
+        "label": "Ineris, la directive Seveso et ses origines",
+        "url": "https://aida.ineris.fr/inspection-icpe/risques-accidentels/seveso/etablissements-seveso"
+      },
+      {
+        "label": "Ministère de la Transition écologique, risques technologiques",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/risques-technologiques-directive-seveso-loi-risques"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "De quoi dépend le classement Seveso d'un site industriel ?",
+        "answer": "Des substances dangereuses qu'il peut détenir et de leur quantité, comparée à un seuil bas et à un seuil haut."
+      },
+      {
+        "question": "À partir de quelles quantités de chlore un site est-il classé Seveso ?",
+        "answer": "10 tonnes pour le seuil bas et 25 tonnes pour le seuil haut."
+      },
+      {
+        "question": "Que doit fournir un site Seveso seuil haut en plus d'un site seuil bas ?",
+        "answer": "Un rapport de sécurité, mis à jour au moins tous les cinq ans, et un plan d'urgence interne."
+      },
+      {
+        "question": "Qu'est-ce que l'effet domino entre sites industriels ?",
+        "answer": "Le risque qu'un accident sur un site en aggrave un autre chez son voisin, parce qu'ils sont proches."
+      },
+      {
+        "question": "D'où vient le nom Seveso donné à certaines usines ?",
+        "answer": "De la région de Seveso, en Italie, où un accident chimique a libéré de la dioxine le 10 juillet 1976."
+      }
+    ]
+  },
+  {
     "slug": "phosphate-et-phosphore-une-matiere-critique-pour-les-champs-une-autre-pour-les",
     "title": "Phosphate et phosphore : une matière critique pour les champs, une autre pour les puces",
     "summary": "L'Union européenne inscrit deux fois le même élément chimique sur sa liste de matières critiques : la roche phosphatée, qui sert surtout à nourrir les cultures, et le phosphore élémentaire, dont dépendent des puces et des batteries. Les volumes, les fournisseurs et les risques ne sont pas les mêmes. Les chiffres miniers de 2025 cités ici sont des estimations.",

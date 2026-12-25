@@ -1,5 +1,754 @@
 [
   {
+    "slug": "chrome-1972-quand-washington-a-contourne-l-embargo-de-l-onu-contre-la-rhodesie",
+    "title": "Chrome, 1972 : quand Washington a contourné l'embargo de l'ONU contre la Rhodésie",
+    "summary": "Le 1er janvier 1972, une loi américaine oblige le gouvernement à laisser entrer le chrome de Rhodésie, un pays pourtant sous embargo de l'ONU. L'argument : ne pas dépendre de l'Union soviétique pour un métal stratégique. Il faudra cinq ans pour revenir en arrière. L'épisode éclaire un dilemme actuel : que vaut un principe quand un métal vient de très peu de pays ?",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 1968, l'ONU interdit à tous ses membres d'importer les produits de Rhodésie du Sud, alors dirigée par un régime issu de la minorité blanche.",
+      "De janvier 1972 à mars 1977, l'amendement Byrd empêche le gouvernement américain de bloquer le chrome rhodésien.",
+      "En 2025, les États-Unis dépendent encore des importations pour 79 % de leur consommation de chrome, et n'ont aucune mine en activité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pays sous embargo",
+        "text": "Le 16 décembre 1966, le Conseil de sécurité de l'ONU adopte de premières sanctions obligatoires contre la Rhodésie du Sud, l'actuel Zimbabwe. Les États-Unis cessent alors d'acheter son chrome. Le 29 mai 1968, le Conseil va plus loin : à l'unanimité, il demande à tous les États d'empêcher l'entrée de tous les produits venus de ce territoire. L'objectif est de faire céder un régime qui refuse le pouvoir à la majorité noire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métal difficile à remplacer",
+        "text": "Le chrome rend l'acier inoxydable. Selon l'Institut d'études géologiques des États-Unis (USGS), il n'a toujours pas de substitut dans cet usage, ni dans les superalliages. En pleine guerre froide, un autre fournisseur important des États-Unis est l'Union soviétique. Des élus jugent absurde d'acheter à l'adversaire ce que l'on refuse à la Rhodésie."
+      },
+      {
+        "kind": "fait",
+        "heading": "La loi qui change tout",
+        "text": "Le Sénat vote l'amendement Byrd le 23 septembre 1971. Son principe : le président ne peut plus interdire l'achat d'une matière stratégique à un pays du « monde libre » si elle est aussi importée d'un pays communiste. Le représentant américain à l'ONU, George Bush, prévient aussitôt Washington : le vote y est très mal reçu et coûtera cher aux intérêts du pays. En janvier 1972, le conseiller Henry Kissinger écrit au président Nixon que ces importations violeront les sanctions de l'ONU. Il recommande pourtant d'appliquer la loi, et Nixon approuve."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'ONU proteste, le commerce reprend",
+        "text": "Le 28 février 1972, le Conseil de sécurité déclare que toute loi permettant d'importer du chrome rhodésien affaiblit les sanctions. Treize pays votent pour ; les États-Unis et le Royaume-Uni s'abstiennent. En 1976, selon une note de la CIA, les États-Unis importent directement de Rhodésie 31 000 « tons » de minerai et 43 000 de ferrochrome, l'alliage tiré du minerai."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le retour en arrière",
+        "text": "Au Congrès, les adversaires de la loi soutiennent en 1975 qu'elle n'a même pas réduit la dépendance envers Moscou. Le Congrès l'abroge en mars 1977. En signant le texte le 18 mars, Jimmy Carter y voit un élément central de sa politique africaine. Mais la CIA avertit : le chrome rhodésien peut être mélangé à celui d'Afrique du Sud, et l'origine du ferrochrome est alors impossible à détecter."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'histoire montre, et ce qu'elle ne montre pas",
+        "text": "L'épisode montre qu'un métal rare en fournisseurs peut peser plus lourd qu'un engagement international. Il ne permet pas de dire combien de temps la loi a prolongé le régime rhodésien : les sources consultées ne le mesurent pas. Les producteurs américains de ferrochrome ont aussi reculé dans ces années, mais les commissaires chargés d'enquêter en 1977 étaient partagés sur la cause."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "La dépendance a changé de visage. Entre 2021 et 2024, 96 % du minerai de chrome importé par les États-Unis venait d'Afrique du Sud. Or ce pays a proposé en juin 2026 une taxe de 25 % sur l'exportation du minerai brut, pour relancer ses propres fonderies. Le levier est passé, en partie, du côté du producteur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Département d'État américain — Mémorandum de Kissinger à Nixon, 17 janvier 1972",
+        "url": "https://history.state.gov/historicaldocuments/frus1969-76v28/d69"
+      },
+      {
+        "label": "Département d'État américain — Télégramme de la mission américaine à l'ONU, 24 septembre 1971",
+        "url": "https://history.state.gov/historicaldocuments/frus1969-76v28/d55"
+      },
+      {
+        "label": "Département d'État américain — Note du directeur de la CIA au président Carter, 1977",
+        "url": "https://history.state.gov/historicaldocuments/frus1977-80v16/d144"
+      },
+      {
+        "label": "Conseil de sécurité de l'ONU — Résolution 253, 29 mai 1968 (Refworld)",
+        "url": "https://www.refworld.org/docid/3b00f27434.html"
+      },
+      {
+        "label": "Conseil de sécurité de l'ONU — Résolution 314, 28 février 1972 (Refworld)",
+        "url": "https://www.refworld.org/node/88797"
+      },
+      {
+        "label": "Commission du commerce international des États-Unis — Rapport sur le ferrochrome, décembre 1977",
+        "url": "https://usitc.gov/publications/docs/pubs/201/pub845.pdf"
+      },
+      {
+        "label": "Congrès des États-Unis — Débats de la Chambre, 25 septembre 1975",
+        "url": "https://www.congress.gov/94/crecb/1975/09/25/GPO-CRECB-1975-pt23-6-1.pdf"
+      },
+      {
+        "label": "The American Presidency Project — Déclaration de Jimmy Carter, 18 mars 1977",
+        "url": "https://www.presidency.ucsb.edu/documents/rhodesian-chrome-bill-statement-signing-the-bill-into-law"
+      },
+      {
+        "label": "USGS — Mineral Commodity Summaries 2026, chrome",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf"
+      },
+      {
+        "label": "MiningWrap — L'Afrique du Sud veut taxer ses exportations de minerai de chrome, juin 2026",
+        "url": "https://miningwrap.co.za/articles/south-africa-moves-to-tax-chrome-ore-exports-and-require-itac-permits"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que prévoyait l'amendement Byrd de 1971 ?",
+        "answer": "Il empêchait le président américain d'interdire l'achat d'une matière stratégique à un pays du « monde libre » si elle était aussi importée d'un pays communiste."
+      },
+      {
+        "question": "Pourquoi l'achat de chrome rhodésien par les États-Unis posait-il un problème de droit international ?",
+        "answer": "Parce que l'ONU avait demandé en 1968 à tous les États d'empêcher l'entrée des produits de Rhodésie du Sud."
+      },
+      {
+        "question": "À quoi sert surtout le chrome ?",
+        "answer": "À rendre l'acier inoxydable. Il n'a pas de substitut dans cet usage, selon l'USGS."
+      },
+      {
+        "question": "Quand les États-Unis ont-ils rétabli l'embargo sur le chrome rhodésien ?",
+        "answer": "En mars 1977 : Jimmy Carter a signé le texte le 18 mars."
+      }
+    ]
+  },
+  {
+    "slug": "20-decembre-1951-quatre-ampoules-s-allument-grace-a-un-reacteur-nucleaire",
+    "title": "20 décembre 1951 : quatre ampoules s'allument grâce à un réacteur nucléaire",
+    "summary": "Il y a 75 ans, dans un petit bâtiment de brique de l'Idaho, le réacteur expérimental EBR-I éclaire quatre ampoules. C'est la première électricité utilisable tirée de l'atome. Pourtant, ce n'était pas le but principal de la machine : elle devait surtout prouver qu'un réacteur peut fabriquer plus de combustible qu'il n'en consomme.",
+    "topic": "energie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 20 décembre 1951 à 13 h 50, EBR-I alimente quatre ampoules de 200 watts dans l'Idaho, aux États-Unis.",
+      "Le réacteur est un surgénérateur : en 1953, les autorités américaines confirment qu'il produit du plutonium à partir d'uranium.",
+      "En 1955, près de la moitié de son cœur fond pendant un essai ; les autorités ne l'admettent publiquement qu'en avril 1956."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une peur : manquer d'uranium",
+        "text": "À la fin des années 1940, les États-Unis craignent de manquer d'uranium. L'uranium naturel contient moins de 1 % d'uranium 235, la forme qui se fissionne facilement. Le reste ou presque est inutilisable dans la plupart des réacteurs. D'où une idée défendue par les physiciens Enrico Fermi et Walter Zinn : un réacteur qui transforme cette matière dormante en plutonium, un nouveau combustible. On l'appelle surgénérateur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le 20 décembre 1951, à 13 h 50",
+        "text": "Le laboratoire d'Argonne propose le projet en 1946. Le chantier commence en 1949 sur un site désertique de l'Idaho, et le réacteur démarre en août 1951. Il est refroidi par un alliage liquide de sodium et de potassium, qui sert à chauffer de l'eau. La vapeur fait tourner une turbine. Le 20 décembre, à 13 h 50, Harold Lichtenberger actionne l'interrupteur : quatre ampoules de 200 watts s'allument. Le lendemain, le réacteur alimente son propre bâtiment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un succès jugé secondaire",
+        "text": "Pour la commission américaine de l'énergie atomique, produire du courant était « accessoire ». Le vrai résultat arrive en juin 1953 : les autorités annoncent qu'EBR-I est le premier réacteur à fabriquer du plutonium à partir d'uranium. En novembre 1962, il devient aussi le premier à produire de l'électricité avec un cœur au plutonium."
+      },
+      {
+        "kind": "fait",
+        "heading": "1955 : le cœur fond",
+        "text": "Le 29 novembre 1955, un essai coupe la circulation du liquide de refroidissement. L'arrêt se fait avec des barres trop lentes. Près de la moitié du combustible fond, à plus de 1 100 °C. Aucune exposition aux rayonnements n'est signalée. Mais le public l'ignore : en avril 1956, interrogé par le Wall Street Journal, le président de la commission dit ne pas être au courant. Le soir même, un communiqué reconnaît l'accident."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une première, mais laquelle ?",
+        "text": "Il faut être précis sur le record. EBR-I est la première installation à produire une quantité utilisable d'électricité nucléaire. Mais il n'alimentait que son propre bâtiment. La centrale soviétique d'Obninsk, elle, est reliée au réseau le 27 juin 1954. Les sources divergent aussi sur la puissance atteinte le lendemain : 100 kilowatts selon Argonne, environ 400 selon le laboratoire de l'Idaho."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "EBR-I s'arrête le 30 décembre 1963, et l'intérêt pour les surgénérateurs faiblit après les années 1960. Son héritage reste visible. Le 17 décembre 2026, sur le même site, le microréacteur MARVEL a atteint la criticité, c'est-à-dire une réaction en chaîne stable. Il utilise lui aussi un alliage de sodium et de potassium. Il est petit : environ 85 kilowatts de chaleur et 10 d'électricité. Comme en 1951, il sert à tester une idée, pas à éclairer une ville."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Idaho National Laboratory — EBR-I, 70 ans de recherche nucléaire",
+        "url": "https://inl.gov/feature-story/70-years-of-nuclear-research-on-display-at-ebr-i"
+      },
+      {
+        "label": "Idaho National Laboratory — Comment une petite équipe de l'Idaho a devancé les grands réacteurs, 2026",
+        "url": "https://inl.gov/feature-story/baling-wire-and-brilliant-physicists-how-a-small-team-in-idaho-beat-the-big-reactors-to-the-finish-line/"
+      },
+      {
+        "label": "Argonne National Laboratory — EBR-I, soixante ans après",
+        "url": "https://www.ne.anl.gov/About/hn/news111220.shtml"
+      },
+      {
+        "label": "Smithsonian Magazine — Quatre ampoules allumées dans l'Idaho en 1951",
+        "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1951-four-illuminated-lightbulbs-in-idaho-were-evidence-of-the-first-time-a-nuclear-power-plant-generated-electricity-180985710/"
+      },
+      {
+        "label": "EBSCO — Fusion du cœur du premier réacteur surgénérateur",
+        "url": "https://www.ebsco.com/research-starters/environmental-sciences/meltdown-occurs-first-breeder-reactor"
+      },
+      {
+        "label": "American Nuclear Society — Anniversaire de la centrale d'Obninsk",
+        "url": "https://ans.org/news/article-1703/anniversary-at-obninsk-the-first-commercial-nuclear-power-plant"
+      },
+      {
+        "label": "Idaho National Laboratory — Le microréacteur MARVEL atteint la criticité, 18 décembre 2026",
+        "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a réussi le réacteur EBR-I le 20 décembre 1951 ?",
+        "answer": "Il a allumé quatre ampoules de 200 watts : la première quantité utilisable d'électricité d'origine nucléaire."
+      },
+      {
+        "question": "Qu'est-ce qu'un réacteur surgénérateur ?",
+        "answer": "Un réacteur qui fabrique plus de combustible qu'il n'en consomme, en transformant de l'uranium peu utilisable en plutonium."
+      },
+      {
+        "question": "Pourquoi les États-Unis s'intéressaient-ils aux surgénérateurs vers 1950 ?",
+        "answer": "Ils craignaient de manquer d'uranium, car moins de 1 % de l'uranium naturel se fissionne facilement."
+      },
+      {
+        "question": "Que s'est-il passé dans EBR-I le 29 novembre 1955 ?",
+        "answer": "Près de la moitié du combustible a fondu pendant un essai où la circulation du liquide de refroidissement était coupée."
+      }
+    ]
+  },
+  {
+    "slug": "noel-1859-les-lapins-d-un-proprietaire-anglais-envahissent-l-australie",
+    "title": "Noël 1859 : les lapins d'un propriétaire anglais envahissent l'Australie",
+    "summary": "Le 25 décembre 1859, 24 lapins venus d'Angleterre arrivent en Australie pour un riche propriétaire, Thomas Austin. En cinquante ans, leurs descendants occupent presque tout le continent. Une étude génétique publiée en 2022 confirme que cette seule livraison explique l'essentiel de l'invasion, que le pays combat toujours.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "24 lapins débarquent à Melbourne le jour de Noël 1859 ; Austin en aurait relâché 13 sur son domaine.",
+      "L'invasion a progressé d'environ 100 km par an, un record pour un mammifère introduit par l'homme.",
+      "Malgré des clôtures et des virus, les lapins coûtent encore plus de 200 millions de dollars australiens par an au pays."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un cadeau venu d'Angleterre",
+        "text": "Thomas Austin, colon enrichi, possède le domaine de Barwon Park, dans l'État de Victoria. Il demande des lapins à sa famille restée en Angleterre. Son frère James les expédie le 6 octobre 1859 sur le navire Lightning. Le bateau arrive à Melbourne le jour de Noël avec 24 animaux. Le Musée national d'Australie indique que 13 ont été relâchés. L'écart vient peut-être de naissances pendant le voyage, selon les chercheurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une conquête éclair",
+        "text": "Dès 1866, les chasseurs tuent 14 000 lapins sur le seul domaine. L'espèce atteint la Nouvelle-Galles du Sud en 1880, le Queensland en 1886 et l'Australie-Occidentale en 1894. Elle avance d'environ 100 km par an. À la fin des années 1940, le pays compte 600 millions de lapins. Ils broutent les pâturages et empêchent de jeunes arbres et arbustes de repousser."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'enquête par l'ADN",
+        "text": "Austin n'était pourtant pas le premier. Cinq lapins domestiques étaient arrivés à Sydney dès 1788, et plus de 90 importations ont suivi avant 1859. Presque aucune n'a donné d'invasion. Pour comprendre, une équipe a analysé l'ADN de 187 lapins, surtout sauvages. Résultat, publié en 2022 : la plupart des lapins d'Australie continentale descendent de la livraison d'Austin. Les auteurs avancent une explication : ces lapins avaient des ancêtres sauvages, et étaient donc mieux armés que des animaux domestiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Clôtures et virus",
+        "text": "L'Australie a tout essayé. De 1901 à 1907, l'ouest du pays bâtit une clôture de 3 256 km, terminée alors que les lapins étaient déjà passés. En 1950, des scientifiques diffusent la myxomatose, une maladie qui tue d'abord environ 99 % des animaux infectés. Mais les survivants transmettent leur résistance, et le virus s'affaiblit. Un second virus, diffusé officiellement en 1996, connaît le même sort avec le temps."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'étude ne dit pas",
+        "text": "L'histoire d'un seul homme responsable de tout est séduisante, mais il faut la nuancer. L'étude relève d'autres introductions locales, par exemple autour de Sydney. La Tasmanie n'y est représentée que par deux échantillons. Enfin, l'ascendance sauvage des lapins d'Austin est une explication jugée probable, pas une preuve : le climat, les prédateurs ou l'état des terres ont pu compter aussi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "En 2026, les lapins se multiplient de nouveau dans le sud-est du pays, selon la télévision publique ABC. Le virus actuel, diffusé il y a neuf ans, perd de son effet. Le prochain ne serait prêt que vers 2036. La leçon dépasse l'Australie : une espèce introduite en un jour peut rester impossible à éliminer plus d'un siècle et demi après."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNAS — Alves et al., une seule introduction à l'origine de l'invasion des lapins en Australie, 2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9436340"
+      },
+      {
+        "label": "National Museum of Australia — L'introduction des lapins",
+        "url": "https://nma.gov.au/defining-moments/resources/rabbits-introduced"
+      },
+      {
+        "label": "Université de Nouvelle-Galles du Sud — Ce que l'ADN dit de l'invasion des lapins, août 2022",
+        "url": "https://www.unsw.edu.au/newsroom/news/2022/08/dna-profiling-helps-explain-how-the-rabbit-plague-took-over-aust"
+      },
+      {
+        "label": "CSIRO — Lutte biologique contre les lapins",
+        "url": "https://www.csiro.au/en/research/animals/pests/Biological-control-of-rabbits"
+      },
+      {
+        "label": "CSIROpedia — La myxomatose contre les lapins",
+        "url": "https://csiropedia.csiro.au/Myxomatosis-to-control-rabbits/"
+      },
+      {
+        "label": "ABC News — Pas de nouveau virus contre les lapins avant dix ans, mai 2026",
+        "url": "https://www.abc.net.au/news/2026-05-14/virus-release-to-control-rabbits-at-least-10-years-away/106641962"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "lapins-600-millions",
+        "kind": "stat",
+        "headline": "Le pic de l'invasion, avant la myxomatose",
+        "source": {
+          "label": "National Museum of Australia — L'introduction des lapins",
+          "url": "https://nma.gov.au/defining-moments/resources/rabbits-introduced"
+        },
+        "asOf": "1950-01-01",
+        "note": "Estimation du Musée national d'Australie, reprise par la CSIRO.",
+        "imageQuery": "european rabbits grass",
+        "measure": {
+          "value": 600,
+          "unit": "millions de lapins",
+          "label": "Population estimée",
+          "scope": "Australie",
+          "period": "Fin des années 1940",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "lapins-etapes-conquete",
+        "kind": "explication",
+        "headline": "De Barwon Park à l'ouest du continent",
+        "source": {
+          "label": "National Museum of Australia — L'introduction des lapins",
+          "url": "https://nma.gov.au/defining-moments/resources/rabbits-introduced"
+        },
+        "asOf": "1894-01-01",
+        "imageQuery": "Nullarbor plain landscape",
+        "steps": [
+          {
+            "label": "1859",
+            "text": "Lapins relâchés à Barwon Park, dans l'État de Victoria.",
+            "nature": "fait"
+          },
+          {
+            "label": "1880",
+            "text": "Ils passent le fleuve Murray et gagnent la Nouvelle-Galles du Sud.",
+            "nature": "fait"
+          },
+          {
+            "label": "1886",
+            "text": "Ils atteignent le Queensland.",
+            "nature": "fait"
+          },
+          {
+            "label": "1894",
+            "text": "Ils ont franchi la plaine de Nullarbor et peuplent l'Australie-Occidentale.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "lapins-cloture",
+        "kind": "stat",
+        "headline": "La clôture géante arrivée trop tard",
+        "source": {
+          "label": "National Museum of Australia — L'introduction des lapins",
+          "url": "https://nma.gov.au/defining-moments/resources/rabbits-introduced"
+        },
+        "asOf": "1907-01-01",
+        "imageQuery": "rabbit proof fence",
+        "measure": {
+          "value": 3256,
+          "unit": "km",
+          "label": "Longueur de la clôture",
+          "scope": "Australie-Occidentale",
+          "period": "Construite de 1901 à 1907",
+          "decimals": 0
+        },
+        "context": "Elle a été terminée alors que les lapins étaient déjà passés."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui a introduit les lapins à l'origine de l'invasion de l'Australie ?",
+        "answer": "Thomas Austin, un propriétaire de l'État de Victoria, qui a reçu 24 lapins d'Angleterre le 25 décembre 1859."
+      },
+      {
+        "question": "À quelle vitesse les lapins ont-ils envahi l'Australie ?",
+        "answer": "À environ 100 km par an, un record pour un mammifère introduit par l'homme."
+      },
+      {
+        "question": "Pourquoi la myxomatose a-t-elle perdu de son efficacité contre les lapins ?",
+        "answer": "Les survivants ont transmis leur résistance à leurs descendants, et le virus s'est affaibli avec le temps."
+      },
+      {
+        "question": "Qu'a montré l'étude génétique de 2022 sur les lapins d'Australie ?",
+        "answer": "Que la plupart des lapins d'Australie continentale descendent d'une seule livraison, celle de Thomas Austin en 1859."
+      }
+    ]
+  },
+  {
+    "slug": "aout-1858-le-premier-cable-transatlantique-relie-deux-continents-puis-se-tait",
+    "title": "Août 1858 : le premier câble transatlantique relie deux continents, puis se tait",
+    "summary": "Le 16 août 1858, la reine Victoria et le président américain échangent un message par un câble posé au fond de l'Atlantique. L'exploit fait gagner des jours, mais le câble se dégrade vite et se tait pour de bon en octobre. Son échec a appris aux ingénieurs à construire les liaisons dont dépend aujourd'hui Internet.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Après plusieurs ruptures, deux navires relient l'Irlande à Terre-Neuve au début d'août 1858, avec environ 3 200 km de câble.",
+      "Le message de la reine Victoria, 98 mots, met près de 16 heures à passer.",
+      "Un câble durable n'arrive qu'en 1866 ; aujourd'hui, environ 99 % du trafic Internet mondial passe par des câbles sous-marins."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux semaines pour une réponse",
+        "text": "Dans les années 1850, le télégraphe relie déjà les villes à l'intérieur des États-Unis et de l'Angleterre. Mais entre les deux pays, une nouvelle voyage encore en bateau, pendant environ deux semaines. Cyrus Field, un fabricant de papier new-yorkais qui connaît mal le télégraphe, décide de relier l'Irlande à Terre-Neuve par un câble."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le câble casse, et casse encore",
+        "text": "Aucun navire ne peut porter le câble entier. On le partage entre un bateau britannique, l'Agamemnon, et un bateau américain, le Niagara. En août 1857, la ligne se rompt. En juin 1858, une tempête manque de couler l'Agamemnon et le câble casse de nouveau à plusieurs reprises. Les équipages repartent en juillet. Les 4 et 5 août 1858, les deux navires touchent enfin terre, de chaque côté de l'océan."
+      },
+      {
+        "kind": "fait",
+        "heading": "98 mots en 16 heures",
+        "text": "Le 16 août, la ligne est inaugurée. La reine Victoria félicite le président James Buchanan. Son message compte 98 mots et met près de 16 heures à passer. C'est très lent, mais bien plus rapide qu'un navire. Au total, 732 messages sont transmis. Puis le signal faiblit, et le câble cesse de fonctionner. L'Institution of Engineering and Technology, à Londres, date l'arrêt définitif du 20 octobre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À qui la faute ?",
+        "text": "La commission d'enquête accuse Wildman Whitehouse, l'électricien de la compagnie. Pour forcer le signal, il a envoyé jusqu'à 2 000 volts dans le câble. William Thomson, le futur Lord Kelvin, misait au contraire sur un instrument très sensible, capable de lire un courant faible. L'affaire est aujourd'hui plus nuancée. Une analyse de 1985 estime que le câble était sans doute condamné : cœur de cuivre mal centré, isolant abîmé et mauvais stockage pendant l'hiver."
+      },
+      {
+        "kind": "fait",
+        "heading": "1866 : la liaison qui tient",
+        "text": "Il faut attendre huit ans. En juillet 1866, un immense navire, le Great Eastern, pose un câble mieux conçu en quatorze jours, jusqu'à Heart's Content, à Terre-Neuve. Au retour, il repêche même le câble perdu l'année précédente. Thomson a contribué aux améliorations. Cette fois, un message traverse l'océan en quelques secondes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "Le principe n'a pas changé : un long câble posé au fond de l'eau, et des bateaux pour le réparer. Environ 99 % du trafic Internet mondial passe par ces liaisons, selon l'Union internationale des télécommunications. Plus de 170 réparations ont été signalées en 2025. La première cause de panne est accidentelle : la pêche et les ancres. En 1858, un seul câble qui lâchait coupait tout. Aujourd'hui, le monde compte plus de 500 systèmes, en service ou prévus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE Spectrum — Le premier câble télégraphique transatlantique, un bel échec",
+        "url": "https://spectrum.ieee.org/tech-history/heroic-failures/the-first-transatlantic-telegraph-cable-was-a-bold-beautiful-failure"
+      },
+      {
+        "label": "Institution of Engineering and Technology — Le premier câble transatlantique, 1858",
+        "url": "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/the-first-transatlantic-telegraph-cable-1858"
+      },
+      {
+        "label": "National High Magnetic Field Laboratory — Le câble télégraphique transatlantique, 1858",
+        "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/transatlantic-telegraph-cable-1858/"
+      },
+      {
+        "label": "History.com — Le premier câble télégraphique transatlantique",
+        "url": "https://www.history.com/articles/first-transatlantic-telegraph-cable"
+      },
+      {
+        "label": "EBSCO — L'achèvement du premier câble transatlantique durable",
+        "url": "https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed"
+      },
+      {
+        "label": "Union internationale des télécommunications — Résilience des câbles sous-marins",
+        "url": "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quand le premier câble télégraphique transatlantique a-t-il été inauguré ?",
+        "answer": "Le 16 août 1858, par un échange entre la reine Victoria et le président américain James Buchanan."
+      },
+      {
+        "question": "Combien de temps a pris l'envoi du message de la reine Victoria en 1858 ?",
+        "answer": "Près de 16 heures pour 98 mots."
+      },
+      {
+        "question": "Pourquoi le câble de 1858 a-t-il cessé de fonctionner ?",
+        "answer": "Il était sans doute mal fabriqué et mal stocké, et l'électricien Wildman Whitehouse y a envoyé jusqu'à 2 000 volts."
+      },
+      {
+        "question": "Quel navire a posé le câble transatlantique durable de 1866 ?",
+        "answer": "Le Great Eastern, en quatorze jours, jusqu'à Heart's Content, à Terre-Neuve."
+      },
+      {
+        "question": "Quelle part du trafic Internet mondial passe par des câbles sous-marins ?",
+        "answer": "Environ 99 %, selon l'Union internationale des télécommunications."
+      }
+    ]
+  },
+  {
+    "slug": "toys-r-us-14-mars-2018-le-geant-du-jouet-tombe-sous-le-poids-de-sa-dette",
+    "title": "Toys R Us, 14 mars 2018 : le géant du jouet tombé sous le poids de sa dette",
+    "summary": "Le 14 mars 2018, Toys R Us annonce à ses salariés américains qu'il va disparaître. Amazon et Walmart lui prenaient des clients, mais ce n'est qu'une partie de l'histoire. Depuis son rachat de 2005, payé surtout à crédit, l'enseigne versait plus de 400 millions de dollars d'intérêts par an. Ce Noël 2026, la marque revient avec de nouveaux magasins.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En 2005, trois investisseurs rachètent Toys R Us pour 6,6 milliards de dollars, dont environ 20 % seulement de leur poche.",
+      "En septembre 2017, juste avant les fêtes, l'enseigne se place en faillite avec 4,9 milliards de dollars de dette.",
+      "En mars 2018, elle annonce la fermeture de ses magasins américains : environ 33 000 emplois disparaissent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un géant né en 1948",
+        "text": "Charles Lazarus ouvre en 1948, à Washington, un magasin de meubles pour bébés. Il devient Toys R Us, une chaîne mondiale cotée en Bourse. Mais à la fin des années 1990, Walmart la dépasse et devient le premier vendeur de jouets des États-Unis. En 2004, après des années de ventes stagnantes, la direction met l'entreprise en vente."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le rachat à crédit de 2005",
+        "text": "Le 21 juillet 2005, les fonds KKR et Bain Capital et la société immobilière Vornado prennent le contrôle, pour 6,6 milliards de dollars. Ils apportent environ 20 % de la somme et empruntent le reste. C'est un rachat avec effet de levier, ou LBO. Son principe : la dette est portée par l'entreprise achetée, pas par les acheteurs. Toys R Us se retrouve avec plus de 5 milliards de dollars de dette."
+      },
+      {
+        "kind": "fait",
+        "heading": "Tout se joue à Noël",
+        "text": "Un magasin de jouets vit de la fin d'année. Sur l'exercice 2015, le quatrième trimestre pèse 41 % des ventes. Le reste de l'année, l'entreprise perd en général de l'argent. Elle réalise 11,8 milliards de dollars de ventes cette année-là, mais perd 130 millions. Et elle paie plus de 400 millions d'intérêts par an : autant d'argent en moins pour ses magasins et son site internet."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la faillite à la fermeture",
+        "text": "En septembre 2017, à quelques semaines des fêtes, l'enseigne se place sous la protection de la loi américaine sur les faillites. L'idée est de renégocier la dette et de continuer. Mais les ventes de Noël reculent d'environ 15 % sur un an. En février, des prêteurs poussent à tout liquider. Le 14 mars 2018, le patron, Dave Brandon, annonce la fin aux salariés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Amazon ou la dette ?",
+        "text": "Les deux explications existent. Un analyste cité par Marketplace place le début des ennuis dans l'explosion d'Amazon. D'autres, comme l'économiste Eileen Appelbaum, insistent sur le montage financier, qui fait peser l'emprunt sur l'entreprise. Les deux se renforcent : une société très endettée a moins de moyens pour réagir à un concurrent. Les propriétaires, eux, avaient reçu plus de 470 millions de dollars en frais et intérêts, selon des documents officiels cités par Bloomberg."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lien avec aujourd'hui",
+        "text": "Une marque peut survivre à son entreprise. Le groupe WHP Global a repris Toys R Us en 2021. Pour ces fêtes de 2026, il a prévu 120 nouveaux magasins aux États-Unis avec un partenaire, ce qui porterait le total à 160, contre environ 800 avant la chute. L'histoire ne prouve pas que tout rachat à crédit finit mal. Elle montre que la dette laisse peu de place à l'erreur quand le marché se retourne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC — Rapport annuel 10-K de Toys \"R\" Us, exercice 2015",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000100541416000080/tru201510k.htm"
+      },
+      {
+        "label": "CNBC — Toys R Us se place sous la protection du chapitre 11, septembre 2017",
+        "url": "https://www.cnbc.com/2017/09/18/toys-r-us-files-for-chapter-11-bankruptcy.html"
+      },
+      {
+        "label": "Courthouse News — Toys R Us en faillite, entre concurrence et dette, septembre 2017",
+        "url": "https://www.courthousenews.com/toys-r-us-files-bankruptcy-staggered-competition-debt/"
+      },
+      {
+        "label": "Marketplace — Toys R Us, une histoire de dette, mars 2018",
+        "url": "https://www.marketplace.org/story/2018/03/14/toys-r-us-and-how-retail-downturn-story-about-debt"
+      },
+      {
+        "label": "Fortune et Bloomberg — Les derniers jours de Toys R Us, mars 2018",
+        "url": "https://fortune.com/2018/03/16/inside-toys-r-us-closure/"
+      },
+      {
+        "label": "Retail TouchPoints — Toys R Us prévoit 120 nouveaux magasins pour les fêtes, septembre 2026",
+        "url": "https://www.retailtouchpoints.com/news/toysrus-plans-120-new-u-s-stores-in-time-for-the-holidays/621453/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "toys-prix-et-dette",
+        "kind": "comparaison",
+        "headline": "Le prix du rachat de 2005 et la dette de 2017",
+        "source": {
+          "label": "CNBC — Toys R Us se place sous la protection du chapitre 11, septembre 2017",
+          "url": "https://www.cnbc.com/2017/09/18/toys-r-us-files-for-chapter-11-bankruptcy.html"
+        },
+        "asOf": "2017-09-18",
+        "imageQuery": "empty retail store",
+        "items": [
+          {
+            "value": 6.6,
+            "unit": "milliards de dollars",
+            "label": "Prix du rachat",
+            "scope": "Toys R Us",
+            "period": "2005",
+            "decimals": 1
+          },
+          {
+            "value": 4.9,
+            "unit": "milliards de dollars",
+            "label": "Dette totale au dépôt de bilan",
+            "scope": "Toys R Us",
+            "period": "Septembre 2017",
+            "decimals": 1
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "toys-noel",
+        "kind": "stat",
+        "headline": "Le quatrième trimestre, celui des fêtes, décide de l'année",
+        "source": {
+          "label": "SEC — Rapport annuel 10-K de Toys \"R\" Us, exercice 2015",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005414/000100541416000080/tru201510k.htm"
+        },
+        "asOf": "2016-01-30",
+        "imageQuery": "christmas toys shelf",
+        "measure": {
+          "value": 41,
+          "unit": "%",
+          "label": "Part du quatrième trimestre dans les ventes",
+          "scope": "Toys R Us, monde",
+          "period": "Exercice 2015",
+          "denominator": "Ventes nettes annuelles",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "toys-lbo-etapes",
+        "kind": "explication",
+        "headline": "Comment un rachat à crédit a pesé sur l'enseigne",
+        "source": {
+          "label": "Marketplace — Toys R Us, une histoire de dette, mars 2018",
+          "url": "https://www.marketplace.org/story/2018/03/14/toys-r-us-and-how-retail-downturn-story-about-debt"
+        },
+        "asOf": "2018-03-14",
+        "imageQuery": "signing loan contract",
+        "steps": [
+          {
+            "label": "2005 : l'achat",
+            "text": "Les acheteurs apportent environ 20 % du prix et empruntent le reste.",
+            "nature": "fait"
+          },
+          {
+            "label": "La dette change de mains",
+            "text": "Plus de 5 milliards de dollars de dette pèsent sur l'enseigne elle-même.",
+            "nature": "fait"
+          },
+          {
+            "label": "Les ventes baissent",
+            "text": "Elles reculent pendant cinq ans, face à Walmart et Amazon.",
+            "nature": "fait"
+          },
+          {
+            "label": "2017-2018 : la chute",
+            "text": "Faillite en septembre 2017, annonce de la fermeture en mars 2018.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un rachat avec effet de levier, ou LBO ?",
+        "answer": "L'achat d'une entreprise surtout avec de l'argent emprunté, dont la dette est portée par l'entreprise achetée."
+      },
+      {
+        "question": "Combien a coûté le rachat de Toys R Us en 2005 ?",
+        "answer": "6,6 milliards de dollars, dont environ 20 % apportés par les acheteurs."
+      },
+      {
+        "question": "Pourquoi la dette a-t-elle fragilisé Toys R Us ?",
+        "answer": "Elle coûtait plus de 400 millions de dollars d'intérêts par an, autant d'argent en moins pour les magasins et le site internet."
+      },
+      {
+        "question": "Pourquoi la période de Noël était-elle vitale pour Toys R Us ?",
+        "answer": "Le quatrième trimestre pesait 41 % des ventes de l'exercice 2015, et l'entreprise perdait en général de l'argent le reste de l'année."
+      }
+    ]
+  },
+  {
+    "slug": "25-decembre-1758-un-fermier-retrouve-la-comete-que-halley-avait-annoncee",
+    "title": "25 décembre 1758 : un fermier retrouve la comète que Halley avait annoncée",
+    "summary": "En 1705, Edmond Halley affirme que trois comètes n'en font qu'une et qu'elle reviendra vers 1758. Il meurt sans savoir s'il a raison. La nuit de Noël 1758, un agriculteur saxon passionné d'astronomie la repère. Entre-temps, trois calculateurs parisiens avaient prévu son retard.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Halley a rapproché les comètes de 1531, 1607 et 1682 et conclu à un seul astre, qui revient tous les 75 ou 76 ans environ.",
+      "À Paris, Alexis Clairaut, Jérôme Lalande et Nicole-Reine Lepaute ont calculé l'effet des planètes et prévu un passage près du Soleil vers la mi-avril 1759, à un mois près.",
+      "Johann Georg Palitzsch voit la comète le 25 décembre 1758. Elle passe au plus près du Soleil le 13 mars 1759, environ un mois plus tôt que calculé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois comètes, un seul astre",
+        "text": "En 1705, l'astronome anglais Edmond Halley publie les orbites de 24 comètes, calculées avec la méthode de Newton. Trois se ressemblent : celles de 1531, 1607 et 1682. Il en déduit que c'est la même, qui revient tous les 75 ou 76 ans environ, et annonce son retour vers 1758. Il meurt en 1742, sans avoir pu vérifier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six mois de calculs à la main",
+        "text": "Le retour ne peut pas être daté simplement, car l'attraction des grosses planètes accélère ou ralentit la comète. En 1758, à Paris, Alexis Clairaut s'attaque au problème avec Jérôme Lalande et Nicole-Reine Lepaute. Pendant environ six mois, ils calculent pas à pas l'effet de Jupiter et de Saturne. En novembre, Clairaut annonce un passage au plus près du Soleil vers la mi-avril 1759, à un mois près."
+      },
+      {
+        "kind": "fait",
+        "heading": "La nuit de Noël, près de Dresde",
+        "text": "Le 25 décembre 1758, à Prohlis, près de Dresde, Johann Georg Palitzsch observe le ciel avec son télescope. Cet agriculteur est astronome amateur. Dans la constellation des Poissons, il remarque une faible tache floue. Il la revoit le lendemain et prévient un autre observateur, qui confirme : c'est la comète."
+      },
+      {
+        "kind": "fait",
+        "heading": "À Paris, une découverte tenue secrète",
+        "text": "Charles Messier cherchait la comète depuis environ dix-huit mois, mais dans une zone du ciel trop étroite. Il la trouve le 21 janvier 1759, près d'un mois après Palitzsch. Son directeur, Joseph Nicolas Delisle, garde la nouvelle secrète jusqu'en avril. La comète était passée au plus près du Soleil le 13 mars, environ un mois avant la date calculée, donc à la limite de la marge annoncée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce retour a prouvé, et qui a été oublié",
+        "text": "Une prédiction faite plus d'un demi-siècle à l'avance s'est vérifiée. Les historiens y voient une victoire des lois de Newton, encore discutées en France. L'écart s'explique en partie par des planètes alors inconnues, Uranus et Neptune, et par des masses mal estimées. Le travail de Nicole-Reine Lepaute, lui, a longtemps été passé sous silence."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Prévoir la position d'un astre des années à l'avance reste la base de la navigation des sondes spatiales, qui font régulièrement l'actualité. La comète de Halley, passée en 1986, est attendue en 2061. Et l'histoire de Palitzsch rappelle qu'un amateur patient peut devancer les grands observatoires."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Media INAF, institut italien d'astrophysique – La comète de Halley et Palitzsch, 2019",
+        "url": "https://www.media.inaf.it/2019/12/24/cometa-halley-palitzsch/"
+      },
+      {
+        "label": "Brian G. Marsden, Centre d'astrophysique Harvard-Smithsonian – Comet Halley and History, archives de la NASA",
+        "url": "https://ntrs.nasa.gov/api/citations/19800003728/downloads/19800003728.pdf"
+      },
+      {
+        "label": "NASA – Fiche de la comète 1P/Halley",
+        "url": "https://science.nasa.gov/solar-system/comets/1p-halley"
+      },
+      {
+        "label": "Encyclopædia Universalis – James Lequeux, Halley établit la périodicité des comètes",
+        "url": "https://www.universalis.fr/encyclopedie/halley-etablit-la-periodicite-des-cometes/"
+      },
+      {
+        "label": "History Today – Calculating the Return of Halley's Comet",
+        "url": "https://historytoday.com/archive/feature/calculating-return-halleys-comet"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'a compris Halley à propos des comètes de 1531, 1607 et 1682 ?",
+        "answer": "Qu'il s'agissait d'une seule comète, qui revient tous les 75 ou 76 ans environ."
+      },
+      {
+        "question": "Qui a repéré la comète de Halley le 25 décembre 1758 ?",
+        "answer": "Johann Georg Palitzsch, un agriculteur et astronome amateur installé près de Dresde."
+      },
+      {
+        "question": "Pourquoi la date de retour d'une comète est-elle difficile à calculer ?",
+        "answer": "Parce que l'attraction des grosses planètes, comme Jupiter et Saturne, l'accélère ou la ralentit."
+      },
+      {
+        "question": "Qui a calculé avec Clairaut le retour de la comète de Halley ?",
+        "answer": "Jérôme Lalande et Nicole-Reine Lepaute, dont le rôle a longtemps été passé sous silence."
+      },
+      {
+        "question": "Quand la comète de Halley doit-elle revenir ?",
+        "answer": "En 2061. Son dernier passage date de 1986."
+      }
+    ]
+  },
+  {
     "slug": "japon-a-tokyo-les-prix-montent-de-3-1-une-premiere-au-dessus-de-3-depuis-mi-2025",
     "title": "Japon : à Tokyo, les prix montent de 3,1 %, une première au-dessus de 3 % depuis mi-2025",
     "summary": "Les prix à Tokyo ont augmenté de 3,1 % sur un an en décembre 2026, après 2,8 % en novembre, selon des chiffres provisoires publiés le 25 décembre. L'énergie explique une bonne part de l'accélération. Le même jour, le Japon a annoncé un chômage en légère hausse, à 2,5 % en novembre. La banque centrale a déjà relevé son taux à 1,5 % une semaine plus tôt. Faits tirés d'investingLive, de The Company Chronicle, de MLQ, de Xinhua et de Reuters.",

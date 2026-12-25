@@ -1,5 +1,627 @@
 [
   {
+    "slug": "inde-une-vague-de-cyberincidents-force-des-banques-a-couper-des-services-en",
+    "title": "Inde : une vague de cyberincidents force des banques à couper des services en ligne",
+    "summary": "Le 24 décembre 2026, Bank of India a suspendu les virements en ligne après une tentative de piratage, et CSB Bank a signalé des opérations non autorisées sur des comptes de clients. D'autres banques indiennes ont connu des incidents ce mois-ci. Chez Bank of Maharashtra, environ 925 millions de roupies ont été détournés. Aucun lien entre ces affaires n'est établi. Faits tirés de BFSI Network, d'Outlook India, de MediaNama et de Ministry of Cyber Affairs, un site indépendant malgré son nom.",
+    "topic": "finance",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Bank of India a suspendu les virements, l'ajout de bénéficiaires et les paiements par QR code sur ses canaux numériques.",
+      "CSB Bank a détecté des opérations non autorisées sur certains comptes, sans dire combien de clients ni quelle somme sont concernés.",
+      "Chez Bank of Maharashtra, 1 113 virements frauduleux ont sorti environ 925 millions de roupies entre le 14 et le 17 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Bank of India coupe les virements",
+        "text": "Bank of India a détecté une tentative d'attaque dans le circuit des opérations de son application. Dans une déclaration boursière datée du 24 décembre 2026, elle dit que les identifiants de quelques clients ont pu être volés. Elle a suspendu les virements en ligne, l'ajout de nouveaux bénéficiaires et les paiements par QR code. La banque assure que l'incident n'a pas d'effet important sur son activité ni sur ses résultats."
+      },
+      {
+        "kind": "fait",
+        "heading": "CSB Bank parle d'opérations non autorisées",
+        "text": "Le même jour, CSB Bank, une banque privée du Kerala, a signalé aux Bourses indiennes des opérations non autorisées sur certains comptes de clients. Elle soupçonne un incident informatique. Des services numériques ont été coupés puis rétablis. La banque ne donne ni le nombre de comptes touchés, ni les montants. Les jours précédents, elle avait répondu à des clients sur le réseau X en évoquant de simples problèmes techniques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas le plus lourd : Bank of Maharashtra",
+        "text": "Entre le 14 et le 17 décembre, environ 92,5 crores de roupies, soit 925 millions, ont été détournés du système de paiement aux entreprises de Bank of Maharashtra. L'argent est parti en 1 113 virements vers des comptes ouverts dans 57 banques. Selon la police de Pune, citée par MediaNama, les pirates ont contourné la règle qui oblige une personne à créer un paiement et une autre à le valider. Ils ont aussi compromis les codes à usage unique. Au 20 décembre, environ 175 millions de roupies avaient été récupérés ou bloqués. La banque aurait recrédité la totalité des sommes aux comptes touchés."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'autres banques concernées en décembre",
+        "text": "Kotak Mahindra Bank a repéré une activité suspecte dans une partie de ses serveurs à distance le 14 décembre. Punjab & Sind Bank a déclaré une tentative d'attaque le 22 décembre. Indian Bank a subi des connexions massives de robots et a rétabli ses services le 23 décembre. Kotak et Punjab & Sind disent n'avoir constaté aucune perte financière."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'on ne sait pas encore",
+        "text": "Ces affaires sont proches dans le temps, mais rien n'établit qu'elles soient liées. Elles sont aussi de nature différente : vol d'identifiants, détournement du circuit de paiement, saturation par des robots. L'expression « sans effet important » s'applique aux comptes de la banque. Elle ne dit pas si des clients ont perdu de l'argent. Couper les virements gêne les usagers, mais c'est aussi le moyen le plus rapide d'empêcher l'argent de sortir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BFSI Network — Bank of India halts fund transfers, 25 décembre 2026",
+        "url": "https://bfsi.eletsonline.com/bank-of-india-halts-fund-transfers/"
+      },
+      {
+        "label": "Outlook India — Bank cyberattacks: BOI, CSB Bank suspend services, 25 décembre 2026",
+        "url": "https://www.outlookindia.com/national/bank-cyberattacks-india-boi-csb-bank-services-suspended-seven-lenders"
+      },
+      {
+        "label": "Ministry of Cyber Affairs (site d'information indépendant) — CSB Bank detects unauthorised transactions, 24 décembre 2026",
+        "url": "https://ministryofcyberaffairs.com/news/india-csb-bank-detects-unauthorised-transactions-in-certain-customer-accounts-suspects-cyber-incident-acee3c1a-30d1-47c2-9be6-0d81329426c9"
+      },
+      {
+        "label": "MediaNama — Bank of Maharashtra cyberattack, 21 décembre 2026",
+        "url": "https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Pourquoi une banque suspend-elle les virements en ligne après une tentative de piratage ?",
+        "answer": "Parce que c'est le moyen le plus rapide d'empêcher l'argent de sortir, même si cela gêne les clients."
+      }
+    ]
+  },
+  {
+    "slug": "etain-et-lithium-le-chinois-huayou-veut-racheter-andrada-en-namibie",
+    "title": "Étain et lithium : le chinois Huayou veut racheter Andrada, en Namibie",
+    "summary": "Le groupe chinois Huayou Cobalt est en discussions avancées pour acheter Andrada Mining, qui exploite la mine d'étain d'Uis en Namibie, pour environ 322 millions de dollars. L'annonce date du 24 décembre 2026. Seize jours plus tôt, l'Union européenne avait classé le projet de lithium de cette même mine parmi ses projets stratégiques. L'offre n'est pas encore ferme. Faits tirés du communiqué des deux sociétés, de The Northern Miner, de Miningmx et du Rio Times.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Huayou proposerait 9,28 pence par action Andrada, soit environ 70 % de plus que le cours de la veille.",
+      "Le 8 décembre, la Commission européenne avait retenu le projet de lithium d'Uis parmi 19 projets stratégiques hors de l'UE.",
+      "Rien n'est signé : Huayou a jusqu'au 21 janvier 2027 pour déposer une offre ferme ou se retirer."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une offre possible à 322 millions de dollars",
+        "text": "Andrada Mining et une filiale de Zhejiang Huayou Cobalt ont publié un communiqué commun le 24 décembre 2026. Huayou pourrait acheter toutes les actions d'Andrada en numéraire, à 0,1183 dollar chacune, soit environ 9,28 pence. C'est 70,3 % de plus que le cours de clôture de la veille. L'ensemble vaut environ 322 millions de dollars. La direction d'Andrada se dit prête à recommander l'offre si elle devient ferme à ce prix."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que possède Andrada",
+        "text": "Andrada est cotée à Londres. Elle exploite en Namibie la mine d'étain d'Uis, fermée en 1990 puis relancée. De septembre à novembre 2026, le site a produit 265 tonnes d'étain contenu dans son concentré, 4 % de plus qu'un an plus tôt. Le sous-sol contient aussi du tantale et du lithium. Le chilien SQM, grand producteur de lithium, est partenaire d'un autre projet, Lithium Ridge, à environ 35 kilomètres de là."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un projet que l'Europe venait de choisir",
+        "text": "Le 8 décembre, la Commission européenne a retenu le projet de lithium d'Uis parmi 19 projets stratégiques situés hors de l'UE. Ce label aide à trouver des financements et des acheteurs. L'Europe veut ainsi éviter de dépendre à plus de 65 % d'un seul pays pour chaque matière stratégique en 2030. Le projet reste à un stade précoce : ni son coût, ni son acheteur, ni sa date de démarrage ne sont connus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les étapes qui restent",
+        "text": "Selon les règles britanniques, Huayou doit annoncer une offre ferme avant le 21 janvier 2027, ou renoncer, sauf délai supplémentaire. Le groupe doit encore finir d'examiner les comptes et les actifs d'Andrada. Il lui faut aussi l'accord des autorités chinoises pour investir à l'étranger. Les sociétés visent le 18 juin pour remplir les conditions préalables."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela dit de la course aux métaux",
+        "text": "Le label européen ne rend pas l'UE propriétaire de la mine et ne bloque pas une vente. Si le rachat aboutit, un projet choisi pour diversifier les fournisseurs de l'Europe appartiendrait à un groupe chinois. On ignore ce que deviendrait alors le label. Le marché garde un doute : le jour de l'annonce, l'action est montée à environ 7,5 pence, nettement sous les 9,28 pence envisagés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bourse de Namibie (NSX) — Joint statement regarding a possible offer, 24 décembre 2026",
+        "url": "https://nsx.com.na/joint-statement-regarding-a-possible-offer/"
+      },
+      {
+        "label": "The Northern Miner — China's Huayou eyes $322M Andrada takeover, 24 décembre 2026",
+        "url": "https://www.northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892/"
+      },
+      {
+        "label": "Miningmx — Andrada in talks over $322m Chinese takeover, 24 décembre 2026",
+        "url": "https://www.miningmx.com/2026-12-24-andrada-in-talks-over-322m-chinese-takeover/"
+      },
+      {
+        "label": "The Rio Times — EU Lists Namibia Tin Mine's Lithium Plan, 14 décembre 2026",
+        "url": "https://www.riotimesonline.com/namibia-uis-lithium-eu-strategic-project-andrada/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Que change le label européen de projet stratégique pour une mine située hors de l'UE ?",
+        "answer": "Il aide à trouver des financements et des acheteurs. Il ne rend pas l'UE propriétaire de la mine et ne bloque pas une vente."
+      }
+    ]
+  },
+  {
+    "slug": "gaz-liquefie-le-qatar-vend-a-la-coree-du-sud-jusqu-a-2-millions-de-tonnes-par-an",
+    "title": "Gaz liquéfié : le Qatar vend à la Corée du Sud jusqu'à 2 millions de tonnes par an",
+    "summary": "QatarEnergy livrera au coréen KOGAS jusqu'à 2 millions de tonnes de gaz naturel liquéfié (GNL) par an pendant trois ans, à partir de 2028. Le contrat, annoncé le 22 décembre 2026, ne précise pas d'où viendra le gaz. Une partie des installations du Qatar, endommagée par une attaque iranienne en mars, ne sera pas entièrement réparée avant mi ou fin 2029. Faits tirés de The Peninsula, de The National, de Rigzone et du Seoul Economic Daily.",
+    "topic": "energie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le contrat porte sur 2 millions de tonnes de GNL par an au maximum, pendant trois ans, à partir de 2028.",
+      "Le gaz viendra de l'ensemble des sources dont dispose QatarEnergy Trading, sans pays d'origine désigné. Le prix n'est pas public.",
+      "Deux unités du site qatari de Ras Laffan, soit 17 % de la production de GNL du pays, ont été endommagées par une attaque en mars."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un contrat court pour 2028",
+        "text": "QatarEnergy a annoncé le 22 décembre 2026 un accord avec KOGAS, la compagnie gazière sud-coréenne. Sa filiale de négoce, QatarEnergy Trading, lui livrera jusqu'à 2 millions de tonnes de GNL par an pendant trois ans, à partir de 2028. Le GNL est du gaz refroidi jusqu'à devenir liquide, pour voyager par bateau. Le prix n'a pas été rendu public."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un gaz qui ne viendra pas forcément du Qatar",
+        "text": "Le communiqué parle du portefeuille mondial de QatarEnergy Trading, sans nommer de pays d'origine. La société dispose de gaz américain : elle prend 70 % de la production de Golden Pass, une usine texane qu'elle détient avec ExxonMobil et qui a expédié sa première cargaison en 2026. Le 8 décembre, KOGAS avait déjà signé un autre contrat avec QatarEnergy : 1,6 million de tonnes par an de 2028 à 2031, surtout produites aux États-Unis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des usines abîmées par la guerre",
+        "text": "En mars, une attaque iranienne a endommagé deux unités de liquéfaction à Ras Laffan, le grand site gazier du Qatar. Elles représentent 17 % de la production de GNL du pays. Leur retour complet n'est attendu qu'entre le milieu et la fin de 2029. Le patron de QatarEnergy, Saad Al-Kaabi, avait cité la Corée du Sud parmi les pays touchés par la force majeure. Cette clause permet de suspendre des livraisons promises lors d'un événement imprévisible."
+      },
+      {
+        "kind": "fait",
+        "heading": "De nouvelles capacités en préparation",
+        "text": "Le Qatar agrandit aussi ses installations. La première unité du projet North Field East doit démarrer au premier semestre 2027, et trois autres plus tard dans l'année. Saad Al-Kaabi a aussi annoncé en décembre vouloir acheter 7 à 10 millions de tonnes supplémentaires à des producteurs américains."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi vendre du gaz venu d'ailleurs",
+        "text": "Un vendeur qui dispose de plusieurs sources peut tenir ses engagements même si l'une d'elles s'arrête. Le Qatar garde ainsi un client important pendant ses réparations. La Corée du Sud, elle, réduit le risque lié à un seul site et au détroit d'Ormuz. Elle reste toutefois dépendante du même fournisseur. Deux points manquent pour juger l'accord : son prix, et la part réelle de gaz qatari. Le volume est aussi un plafond, pas une quantité garantie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Peninsula — QatarEnergy signs three-year LNG supply deal with Korea Gas Corporation, 22 décembre 2026",
+        "url": "https://thepeninsulaqatar.com/article/22/12/2026/qatarenergy-signs-three-year-lng-supply-deal-with-korea-gas-corporation"
+      },
+      {
+        "label": "The National — QatarEnergy to supply South Korea's Kogas with LNG, 22 décembre 2026",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/22/qatarenergy-to-supply-south-koreas-kogas-with-lng-in-three-year-deal/"
+      },
+      {
+        "label": "Rigzone — QatarEnergy inks new deal to supply LNG to South Korea, 22 décembre 2026",
+        "url": "https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/"
+      },
+      {
+        "label": "Seoul Economic Daily — Korea to import 1.6 million tons of U.S. LNG a year via Qatar, 8 décembre 2026",
+        "url": "https://en.sedaily.com/economy/2026/12/08/korea-to-import-16-million-tons-of-us-lng-a-year-via-qatar"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la force majeure dans un contrat de gaz ?",
+        "answer": "Une clause qui permet de suspendre des livraisons promises lors d'un événement imprévisible."
+      }
+    ]
+  },
+  {
+    "slug": "lunettes-a-camera-la-justice-neerlandaise-interdit-a-meta-de-les-vendre",
+    "title": "Lunettes à caméra : la justice néerlandaise interdit à Meta de les vendre",
+    "summary": "Le tribunal d'Amsterdam a ordonné le 24 décembre 2026 à Meta de cesser tout de suite de proposer ses lunettes à caméra aux Pays-Bas. En cause : les passants peuvent être filmés sans le savoir. Le groupe ne peut plus non plus utiliser les images de personnes vivant dans le pays pour entraîner son intelligence artificielle, sauf base légale valable. Meta conteste et annonce un appel.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'interdiction est immédiate ; des astreintes de 100 000 euros par jour sont possibles dès le 18 janvier 2027.",
+      "Le voyant lumineux qui signale l'enregistrement est jugé trop peu visible pour prévenir les passants.",
+      "Les propriétaires de lunettes ne sont pas visés : le juge n'a interdit ni de les posséder ni de les porter."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que le tribunal a décidé",
+        "text": "Le jugement a été rendu en référé, une procédure rapide qui ne tranche pas définitivement l'affaire. Meta ne doit plus proposer ses lunettes au public néerlandais, ni directement ni par des revendeurs. Des modèles vendus sous les marques Ray-Ban et Oakley sont concernés. L'association de consommateurs Consumentenbond et les fondations Offlimits et The Firewall avaient saisi la justice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le problème du voyant",
+        "text": "Ces lunettes ressemblent à des lunettes ordinaires. Une petite lumière doit signaler qu'elles filment. Pour le tribunal, Meta n'a pas démontré qu'elle avertit vraiment les passants. Elle ne s'allume d'ailleurs pas quand l'assistant d'IA prend une image pour répondre à une question. Et même un passant qui la remarque n'a pas pour autant accepté d'être filmé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des images interdites d'entraînement",
+        "text": "Le second volet porte sur les données. Meta ne peut plus traiter les images et les sons qui permettent de reconnaître des personnes vivant aux Pays-Bas, tant qu'il n'a pas de base légale au sens du règlement européen sur les données personnelles, le RGPD. L'entraînement des modèles d'IA est explicitement inclus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des sanctions financières plafonnées",
+        "text": "Meta doit expliquer par écrit, au plus tard le 17 janvier 2027, comment il respecte la décision. À partir du 18, chaque jour de retard peut coûter 100 000 euros, jusqu'à 10 millions. Dans le dossier d'Offlimits et The Firewall, ce plafond vaut séparément pour la vente et pour les données."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réponse de Meta",
+        "text": "Le groupe annonce un appel. Il estime que le juge a mal évalué ses produits et leurs protections, et affirme que ses lunettes respectent le droit européen et protègent mieux la vie privée que les smartphones. L'appel ne suspend pas l'interdiction, applicable tout de suite. Les demandes visant Luxottica, qui fabrique les lunettes, ont été rejetées faute d'arguments suffisants."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une portée limitée, mais suivie de près",
+        "text": "La décision ne vaut que pour les Pays-Bas. Mais elle s'appuie sur le RGPD, qui s'applique dans toute l'Union : d'autres plaignants pourraient reprendre ces arguments, sans garantie d'obtenir le même résultat. L'enjeu commercial est réel, avec plus de sept millions de paires vendues l'an dernier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tribunal d'Amsterdam — Jugement C/13/795186 du 24 décembre 2026, publié par The Firewall",
+        "url": "https://www.thefirewall.eu/uploads/files/Vonnis_Meta-bril.pdf"
+      },
+      {
+        "label": "Al Jazeera — Dutch court orders Meta to halt sales of smart glasses (24 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+      },
+      {
+        "label": "HBP Media — Le juge intervient sur les lunettes de Meta (24 décembre 2026)",
+        "url": "https://hbpmedia.nl/nieuws/rechter-grijpt-in-bij-slimme-brillen-meta-dwangsom-kan-oplopen-tot-10-miljoen-euro"
+      },
+      {
+        "label": "HBP Media — Meta annonce un appel (décembre 2026)",
+        "url": "https://hbpmedia.nl/nieuws/meta-kondigt-hoger-beroep-aan-tegen-nederlands-verkoopverbod-op-camerabrillen"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Pourquoi le voyant des lunettes de Meta n'a-t-il pas convaincu le tribunal d'Amsterdam ?",
+        "answer": "Meta n'a pas démontré qu'il avertit vraiment les passants, et il ne s'allume pas quand l'assistant d'IA prend une image pour répondre à une question."
+      }
+    ]
+  },
+  {
+    "slug": "optique-essilorluxottica-rachete-new-look-et-ses-pres-de-500-magasins-nord",
+    "title": "Optique : EssilorLuxottica rachète New Look et ses près de 500 magasins nord-américains",
+    "summary": "Le géant franco-italien des verres et des lunettes veut s'offrir le groupe montréalais New Look Vision, l'un des grands opticiens du Canada, aussi présent dans le luxe aux États-Unis. L'accord a été annoncé le 24 décembre 2026, sans indication de prix. New Look a réalisé environ 380 millions d'euros de ventes en 2025. L'opération doit être bouclée au second semestre 2027.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "New Look exploite près de 500 magasins en Amérique du Nord sous huit enseignes, dont IRIS et Vogue Optical.",
+      "EssilorLuxottica fournit déjà New Look : le rachat rapprocherait un fabricant et un de ses clients.",
+      "Le prix n'est pas publié ; en 2021, New Look avait changé de mains pour 800 millions de dollars canadiens."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui est annoncé",
+        "text": "EssilorLuxottica, le groupe franco-italien né de l'union du fabricant de verres Essilor et du lunetier Luxottica, a signé un accord pour acquérir New Look Vision. La vente doit encore remplir les conditions habituelles avant d'être finalisée, au second semestre 2027. Le communiqué ne donne ni le prix ni la liste des autorisations nécessaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est New Look",
+        "text": "La première enseigne New Look est née à Québec en 1986, et le groupe a pris son nom actuel à Montréal en 2015. Il a grandi par rachats : Vogue Optical, Greiche & Scaff, puis IRIS. Aux États-Unis, il possède des boutiques de luxe comme Edward Beiner, Morgenthal Frederics et Robert Marc. En mai 2021, les fonds FFL Partners et CDPQ et la famille Barnes l'avaient racheté et retiré de la Bourse, dans une opération évaluée à 800 millions de dollars canadiens."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un petit morceau pour un géant",
+        "text": "Avec 28,491 milliards d'euros de ventes en 2025, EssilorLuxottica est sans commune mesure avec sa cible, qui en a réalisé environ 380 millions. Le groupe est déjà présent au Canada avec LensCrafters, Pearle Vision et Sunglass Hut."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi acheter un opticien",
+        "text": "EssilorLuxottica fabrique des verres et des montures, et compte déjà New Look parmi ses clients. Posséder les magasins lui permettrait de garder aussi la marge de la vente au public et de mettre en avant ses nouveautés. Le groupe évoque les outils de dépistage précoce, l'IA médicale et les objets portables, comme ses lunettes connectées."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faudra surveiller",
+        "text": "Un fabricant qui possède de plus en plus de points de vente peut inquiéter les opticiens indépendants, qui sont à la fois ses clients et ses concurrents. Les autorités de la concurrence pourraient s'y intéresser, mais aucune procédure n'est signalée dans les sources consultées. L'avenir des enseignes, du siège montréalais et de l'usine de verres du groupe n'est pas précisé non plus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EssilorLuxottica — Communiqué via GlobeNewswire (24 décembre 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html"
+      },
+      {
+        "label": "Retail Insider — EssilorLuxottica to acquire New Look Vision Group (décembre 2026)",
+        "url": "https://retail-insider.com/retail-insider/2026/12/essilorluxottica-to-acquire-canadian-optical-retail-giant-new-look-vision-group/"
+      },
+      {
+        "label": "Trend & Ticker — EssilorLuxottica buys New Look Vision (24 décembre 2026)",
+        "url": "https://trendandticker.com/news/markets/medtech/2026-12-24/essilorluxottica-buys-new-look-vision-500-stores-north-america"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "dataCards": [
+      {
+        "id": "ventes-comparees",
+        "kind": "comparaison",
+        "headline": "Un géant mondial face à un opticien nord-américain",
+        "source": {
+          "label": "Trend & Ticker, d'après les deux groupes",
+          "url": "https://trendandticker.com/news/markets/medtech/2026-12-24/essilorluxottica-buys-new-look-vision-500-stores-north-america"
+        },
+        "asOf": "2025-12-31",
+        "note": "Le chiffre de New Look est donné comme approximatif par le communiqué.",
+        "imageQuery": "optical lens manufacturing",
+        "items": [
+          {
+            "value": 28491,
+            "unit": "millions d'euros",
+            "label": "Ventes d'EssilorLuxottica",
+            "scope": "Monde",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 380,
+            "unit": "millions d'euros",
+            "label": "Ventes de New Look Vision, environ",
+            "scope": "Canada et États-Unis",
+            "period": "2025",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "parcours-new-look",
+        "kind": "explication",
+        "headline": "D'une enseigne de Québec à un géant mondial",
+        "source": {
+          "label": "Retail Insider · décembre 2026",
+          "url": "https://retail-insider.com/retail-insider/2026/12/essilorluxottica-to-acquire-canadian-optical-retail-giant-new-look-vision-group/"
+        },
+        "asOf": "2026-12-24",
+        "imageQuery": "Quebec City shopping street",
+        "steps": [
+          {
+            "label": "1986",
+            "text": "L'enseigne New Look naît à Québec.",
+            "nature": "fait"
+          },
+          {
+            "label": "2015",
+            "text": "Le groupe, agrandi par des rachats, prend le nom de New Look Vision à Montréal.",
+            "nature": "fait"
+          },
+          {
+            "label": "Mai 2021",
+            "text": "Des investisseurs, dont la CDPQ, le retirent de la Bourse : opération évaluée à 800 millions de dollars canadiens.",
+            "nature": "fait"
+          },
+          {
+            "label": "Second semestre 2027",
+            "text": "Finalisation prévue du rachat par EssilorLuxottica, si les conditions sont remplies.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel lien existait déjà entre EssilorLuxottica et New Look avant le rachat ?",
+        "answer": "EssilorLuxottica fabrique des verres et des montures, et New Look faisait déjà partie de ses clients."
+      }
+    ]
+  },
+  {
+    "slug": "soudan-en-pleine-guerre-6-6-millions-d-enfants-vises-par-un-vaccin-contre-la",
+    "title": "Soudan : en pleine guerre, 6,6 millions d'enfants visés par un vaccin contre la polio",
+    "summary": "Le Soudan a mené du 21 au 24 décembre 2026 une deuxième campagne de vaccination contre la polio, prévue dans 12 États, avec l'OMS et l'UNICEF. Elle visait environ 6,6 millions d'enfants de moins de cinq ans. Six enfants ont été paralysés par la maladie cette année. Dans le Nil Bleu, la vaccination n'a pas pu commencer : le matériel manque encore.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le virus en cause circule au Soudan depuis décembre 2024, dans un pays en guerre depuis avril 2023.",
+      "Un premier passage, en octobre, avait déjà touché 6,6 millions d'enfants de moins de cinq ans.",
+      "Au Kordofan du Sud, plus de 120 000 enfants doivent aussi être vaccinés contre la rougeole et la rubéole."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une campagne de quatre jours",
+        "text": "Le ministère soudanais de la Santé a organisé ce deuxième passage avec l'appui de l'OMS et de l'UNICEF. Les équipes donnent un vaccin oral, conçu contre le virus de type 2. Onze États sont cités comme participants, dont Khartoum, Kassala et le Kordofan du Nord. Le douzième, le Nil Bleu, commencera quand les fournitures seront disponibles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des zones longtemps coupées",
+        "text": "Les équipes interviennent aussi dans cinq localités du Kordofan du Sud qui étaient jusque-là inaccessibles, dont Kadugli et Dilling. Plus de 120 000 enfants de 9 mois à 15 ans doivent y recevoir un vaccin contre la rougeole et la rubéole. Près de la frontière avec le Soudan du Sud, un autre vaccin oral est ajouté, car un virus de type 1 circule de l'autre côté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Six cas visibles, un virus discret",
+        "text": "Fin octobre, le virus avait été confirmé chez six enfants et dans trois échantillons d'eaux usées. Ces quelques cas peuvent cacher une circulation bien plus large : selon l'OMS, une infection sur 200 environ entraîne une paralysie irréversible. Les autres malades peuvent transmettre le virus sans que personne ne le remarque."
+      },
+      {
+        "kind": "analyse",
+        "heading": "D'où vient ce virus",
+        "text": "Le vaccin oral contient un virus affaibli. Quand trop peu d'enfants sont vaccinés, ce virus peut circuler longtemps, se transformer et redevenir dangereux. Le remède reste pourtant de vacciner : une population bien protégée ne lui laisse pas de place. Le vaccin utilisé au Soudan est une version plus stable, avec un risque de créer de nouveaux foyers estimé inférieur d'environ 80 % à celui de l'ancien."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une campagne ne suffit pas",
+        "text": "La guerre a perturbé les services de santé, dont la vaccination ordinaire. Celle-ci se redresse : la part des enfants ayant reçu leurs trois doses contre la diphtérie, le tétanos et la coqueluche est passée de 39 % en 2024 à 71 % en 2025, selon les estimations de l'OMS et de l'UNICEF. Le nombre d'enfants réellement vaccinés en décembre n'est pas encore connu : 6,6 millions est un objectif, pas un résultat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNICEF Soudan — Campagne polio dans 12 États, avec le ministère et l'OMS (23 décembre 2026)",
+        "url": "https://www.unicef.org/sudan/press-releases/sudan-advances-nationwide-polio-outbreak-response-12-states"
+      },
+      {
+        "label": "ONU Info — Le Soudan en guerre lance une vaste campagne contre la polio (24 décembre 2026)",
+        "url": "https://news.un.org/fr/story/2026/12/1160065"
+      },
+      {
+        "label": "UNICEF Soudan — Lancement de la campagne nationale (28 octobre 2026)",
+        "url": "https://www.unicef.org/sudan/press-releases/sudan-launches-polio-vaccination-campaign-protect-11-million-children-amid-conflict"
+      },
+      {
+        "label": "OMS — Poliomyélite, principaux faits",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis?tp=uct127"
+      },
+      {
+        "label": "Initiative mondiale pour l'éradication de la polio — Le vaccin nOPV2 (novembre 2025)",
+        "url": "https://polioeradication.org/wp-content/uploads/2025/11/GPEI-nOPV2-Factsheet-20251120.pdf"
+      },
+      {
+        "label": "UNICEF Soudan — Reaching more children with vaccines (5 août 2026)",
+        "url": "https://www.unicef.org/sudan/stories/reaching-more-children-vaccines"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "dataCards": [
+      {
+        "id": "objectif-enfants",
+        "kind": "stat",
+        "headline": "Une campagne à l'échelle d'un pays en guerre",
+        "source": {
+          "label": "UNICEF Soudan · 23 décembre 2026",
+          "url": "https://www.unicef.org/sudan/press-releases/sudan-advances-nationwide-polio-outbreak-response-12-states"
+        },
+        "asOf": "2026-12-23",
+        "note": "C'est un objectif. Le Nil Bleu, un des 12 États, attend encore ses fournitures.",
+        "imageQuery": "oral polio vaccine drops",
+        "measure": {
+          "value": 6.6,
+          "unit": "millions d'enfants",
+          "label": "Enfants de moins de cinq ans visés",
+          "scope": "12 États du Soudan",
+          "period": "21 au 24 décembre 2026",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "vaccination-ordinaire",
+        "kind": "comparaison",
+        "headline": "La vaccination ordinaire se redresse après son effondrement",
+        "source": {
+          "label": "UNICEF Soudan · estimations OMS-UNICEF 2026",
+          "url": "https://www.unicef.org/sudan/stories/reaching-more-children-vaccines"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "vaccine cold box",
+        "items": [
+          {
+            "value": 39,
+            "unit": "%",
+            "label": "Enfants ayant reçu trois doses diphtérie-tétanos-coqueluche",
+            "scope": "Soudan",
+            "period": "2024",
+            "denominator": "enfants en âge de recevoir ces doses",
+            "decimals": 0
+          },
+          {
+            "value": 71,
+            "unit": "%",
+            "label": "Enfants ayant reçu trois doses diphtérie-tétanos-coqueluche",
+            "scope": "Soudan",
+            "period": "2025",
+            "denominator": "enfants en âge de recevoir ces doses",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment le virus affaibli d'un vaccin oral contre la polio peut-il redevenir dangereux ?",
+        "answer": "Quand trop peu d'enfants sont vaccinés, il peut circuler longtemps et se transformer."
+      },
+      {
+        "question": "Pourquoi quelques cas de polio peuvent-ils cacher une circulation plus large ?",
+        "answer": "Parce qu'une infection sur 200 environ seulement entraîne une paralysie irréversible."
+      }
+    ]
+  },
+  {
+    "slug": "mars-curiosity-bat-d-un-jour-le-record-de-longevite-du-robot-opportunity",
+    "title": "Mars : Curiosity bat d'un jour le record de longévité du robot Opportunity",
+    "summary": "Le 23 décembre 2026, le robot Curiosity de la NASA a entamé son 5 112e jour martien de travail. C'est un de plus qu'Opportunity, réduit au silence par une tempête de poussière en 2018. Aucun engin n'avait fonctionné aussi longtemps à la surface d'un autre monde, selon la NASA. Pour l'occasion, il a envoyé son premier autoportrait en cinq ans.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Curiosity travaille sur Mars depuis août 2012 ; sa mission devait durer 23 mois au départ.",
+      "Opportunity s'était arrêté à 5 111 jours martiens, alors qu'il avait été conçu pour en tenir 90.",
+      "Le record porte sur la durée : pour la distance, Opportunity avait parcouru plus de 45 kilomètres."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un jour martien de plus",
+        "text": "Sur Mars, les équipes comptent en « sols », les jours martiens, qui durent environ 24 heures et 39 minutes. Le 23 décembre 2026, Curiosity en était à son 5 112e. Le précédent record appartenait à Opportunity, un autre robot de la NASA, qui s'était tu après 5 111 sols. L'agence présente désormais Curiosity comme l'engin resté le plus longtemps en activité à la surface d'un autre monde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux robots faits pour durer bien moins",
+        "text": "Opportunity s'était posé en janvier 2004 pour une mission de 90 jours martiens. Il a tenu jusqu'au 10 juin 2018, quand une tempête de poussière a enveloppé la planète. La NASA a mis fin à la mission en février 2019, après une dernière tentative de contact. Curiosity, arrivé dans le cratère Gale en août 2012, avait lui aussi une mission initiale limitée : 23 mois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un autoportrait en deux temps",
+        "text": "Pour marquer l'étape, la NASA a publié un autoportrait, le premier depuis cinq ans. Une caméra placée au bout du bras du robot a pris 57 images le 11 décembre. Une autre, sur le mât, a photographié le décor le 17 décembre. Les ingénieurs ont revu les mouvements du bras pour ménager ses freins : l'opération les use à peu près autant qu'une journée ordinaire de travail."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une montagne lue de bas en haut",
+        "text": "Curiosity gravit depuis 2014 le mont Sharp, qui s'élève à environ 5 kilomètres au-dessus du fond du cratère. Le 26 août 2026, il a atteint 1 kilomètre de dénivelé depuis son point d'arrivée. Depuis le début de la mission, il a foré 49 échantillons de roche."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la durée compte",
+        "text": "Un robot qui dure peut comparer des terrains très éloignés les uns des autres, ce qu'une mission courte ne permet pas. Mais le record ne dit rien de la vitesse ni de la distance. Opportunity garde un beau palmarès, avec plus de 45 kilomètres parcourus."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et maintenant ?",
+        "text": "Curiosity tire son électricité de la chaleur du plutonium, et non de panneaux solaires. Cette source faiblit peu à peu, ce qui allonge les temps de recharge. Selon une responsable scientifique citée par le site Cosmic Herald, travailler encore dans les années 2030 est très possible, mais pas garanti."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — Curiosity Becomes Longest-Operating Surface Mission (23 décembre 2026)",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "label": "NASA/JPL — Fin de la mission Opportunity (février 2019)",
+        "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/"
+      },
+      {
+        "label": "Science News — Opportunity, bilan de la mission (13 février 2019)",
+        "url": "https://www.sciencenews.org/article/nasa-mars-opportunity-rover-dead?tgt=nr"
+      },
+      {
+        "label": "Cosmic Herald — Curiosity, le record à un sol près (décembre 2026)",
+        "url": "https://cosmicherald.com/article/curiosity-longest-operating-mars-surface-mission-record-december-2026"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un « sol » sur Mars ?",
+        "answer": "Un jour martien. Il dure environ 24 heures et 39 minutes."
+      }
+    ]
+  },
+  {
     "slug": "ukraine-la-treve-de-noel-tient-dans-l-ensemble-moscou-et-kiev-s-accusent-de",
     "title": "Ukraine : la trêve de Noël tient dans l'ensemble, Moscou et Kiev s'accusent de violations",
     "summary": "Une trêve de 48 heures entre la Russie et l'Ukraine a commencé dans la nuit du 23 au 24 décembre 2026. C'est la première de trois pauses obtenues avec l'aide des États-Unis pour les fêtes. Elle tient dans l'ensemble, selon l'AFP, mais chaque camp accuse l'autre de violations. Volodymyr Zelensky propose de prolonger l'arrêt des combats jusqu'au 7 janvier. Faits tirés de l'AFP via Boursorama, d'Al Jazeera, d'Ouest-France et d'Interfax-Ukraine.",

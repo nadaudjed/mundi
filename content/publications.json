@@ -1,5 +1,791 @@
 [
   {
+    "slug": "phosphate-et-phosphore-une-matiere-critique-pour-les-champs-une-autre-pour-les",
+    "title": "Phosphate et phosphore : une matière critique pour les champs, une autre pour les puces",
+    "summary": "L'Union européenne inscrit deux fois le même élément chimique sur sa liste de matières critiques : la roche phosphatée, qui sert surtout à nourrir les cultures, et le phosphore élémentaire, dont dépendent des puces et des batteries. Les volumes, les fournisseurs et les risques ne sont pas les mêmes. Les chiffres miniers de 2025 cités ici sont des estimations.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La roche phosphatée et le phosphore élémentaire figurent séparément sur la liste européenne des matières premières critiques.",
+      "Environ 90 % de la roche phosphatée sert à produire de la nourriture, par les engrais et l'alimentation animale.",
+      "La Chine extrait le plus de roche, mais le Maroc détient de loin les plus grandes réserves connues."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un élément, deux lignes sur la liste",
+        "text": "La liste européenne de 2023 compte 34 matières premières critiques, c'est-à-dire importantes pour l'économie et exposées à un risque d'approvisionnement. On y trouve « roche phosphatée » et, à part, « phosphore ». La première est un minerai. Le second désigne le phosphore élémentaire, noté P4 et aussi appelé phosphore blanc ou jaune, ainsi que ses dérivés."
+      },
+      {
+        "kind": "fait",
+        "heading": "La roche qui nourrit les cultures",
+        "text": "Selon la plateforme européenne du phosphore, qui réunit des acteurs du secteur, environ 90 % de la roche phosphatée sert à la production alimentaire : engrais et alimentation animale. L'Institut d'études géologiques des États-Unis, l'USGS, est catégorique : le phosphore n'a pas de substitut en agriculture. On peut en utiliser moins ou mieux, mais pas le remplacer par un autre élément."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Chine extrait, le Maroc garde",
+        "text": "En 2025, l'USGS estime la production mondiale à 250 millions de tonnes de roche. La Chine en a extrait 110 millions, le Maroc 36 millions et les États-Unis 20 millions. Les réserves dessinent une autre carte : 50 milliards de tonnes au Maroc, sur 73 milliards dans le monde, contre 3,4 milliards en Chine. Le premier producteur n'est donc pas le premier détenteur. Le chiffre chinois ne couvre que les grandes mines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le phosphore des puces et des batteries",
+        "text": "Le phosphore élémentaire ne s'obtient que dans des fours spécialisés. On en a besoin pour certains électrolytes de batteries, pour fabriquer des puces ou pour traiter le silicium des panneaux solaires. L'offre mondiale vient presque entièrement de trois pays : la Chine, le Vietnam et le Kazakhstan. L'Union européenne importe tout le sien : son dernier four a fermé en 2012."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le risque n'est pas l'épuisement",
+        "text": "L'USGS évalue les ressources mondiales de roche à plus de 300 milliards de tonnes et ne prévoit pas de pénurie proche. La fragilité tient plutôt à la concentration : peu de pays pour la roche, encore moins pour le phosphore élémentaire. Récupérer le phosphore des boues d'épuration réduirait cette dépendance. Des techniques existent, mais le Centre commun de recherche de la Commission européenne constate qu'elles restent peu adoptées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, Phosphate rock",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf"
+      },
+      {
+        "label": "Commission européenne – Critical raw materials",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+      },
+      {
+        "label": "European Sustainable Phosphorus Platform – Phosphore et matières critiques, juin 2023",
+        "url": "https://www.phosphorusplatform.eu/images/Regulatory%20activities/ESPP%20input%20phosphorus%20CRMs%20SRMs%2010_6_23.pdf"
+      },
+      {
+        "label": "European Sustainable Phosphorus Platform – Déclaration sur le phosphore élémentaire, juillet 2023",
+        "url": "https://www.phosphorusplatform.eu/images/Regulatory%20activities/Declaration%20P4%20PPA%20SRMs%20v17-7_23.pdf"
+      },
+      {
+        "label": "Centre commun de recherche (JRC) – Valuable nutrients",
+        "url": "https://joint-research-centre.ec.europa.eu/valuable-nutrients_en"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "phosphate-production-2025",
+        "kind": "comparaison",
+        "headline": "La Chine extrait plus de roche phosphatée que le Maroc, les États-Unis et la Russie",
+        "source": {
+          "label": "USGS, Mineral Commodity Summaries 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Estimations. Pour la Chine, grandes mines seulement.",
+        "imageQuery": "phosphate mine excavator",
+        "items": [
+          {
+            "value": 110000,
+            "unit": "milliers de tonnes",
+            "label": "Chine",
+            "scope": "production minière de roche phosphatée",
+            "period": "2025"
+          },
+          {
+            "value": 36000,
+            "unit": "milliers de tonnes",
+            "label": "Maroc",
+            "scope": "production minière de roche phosphatée",
+            "period": "2025"
+          },
+          {
+            "value": 20000,
+            "unit": "milliers de tonnes",
+            "label": "États-Unis",
+            "scope": "production minière de roche phosphatée",
+            "period": "2025"
+          },
+          {
+            "value": 14000,
+            "unit": "milliers de tonnes",
+            "label": "Russie",
+            "scope": "production minière de roche phosphatée",
+            "period": "2025"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "phosphore-deux-voies",
+        "kind": "explication",
+        "headline": "Un même élément, deux matières critiques distinctes",
+        "source": {
+          "label": "European Sustainable Phosphorus Platform, juin 2023",
+          "url": "https://www.phosphorusplatform.eu/images/Regulatory%20activities/ESPP%20input%20phosphorus%20CRMs%20SRMs%2010_6_23.pdf"
+        },
+        "asOf": "2023-06-10",
+        "imageQuery": "fertilizer granules spreading",
+        "steps": [
+          {
+            "label": "Roche phosphatée",
+            "text": "Un minerai dont environ 90 % sert à la production alimentaire, par les engrais et l'alimentation animale.",
+            "nature": "fait"
+          },
+          {
+            "label": "Phosphore élémentaire",
+            "text": "Il se produit seulement dans des fours dédiés. Le dernier four européen a fermé en 2012.",
+            "nature": "fait"
+          }
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi l'UE inscrit-elle deux fois le phosphore sur sa liste critique ?",
+        "answer": "Parce qu'elle distingue la roche phosphatée, un minerai utilisé surtout pour nourrir les cultures, et le phosphore élémentaire, utilisé pour des puces et des batteries."
+      },
+      {
+        "question": "Le phosphore a-t-il un substitut en agriculture ?",
+        "answer": "Non. L'USGS indique qu'aucun autre élément ne peut le remplacer en agriculture."
+      },
+      {
+        "question": "Quel pays détient les plus grandes réserves de roche phosphatée ?",
+        "answer": "Le Maroc, avec 50 milliards de tonnes sur 73 milliards dans le monde."
+      },
+      {
+        "question": "Quels pays fournissent presque tout le phosphore élémentaire mondial ?",
+        "answer": "La Chine, le Vietnam et le Kazakhstan."
+      }
+    ]
+  },
+  {
+    "slug": "bruit-des-transports-une-pollution-invisible-qui-touche-plus-d-un-europeen-sur",
+    "title": "Bruit des transports : une pollution invisible qui touche plus d'un Européen sur cinq",
+    "summary": "Le bruit des routes, des trains et des avions n'est pas qu'une gêne : une exposition longue augmente le risque de maladies. Pour le mesurer, l'Europe emploie un indicateur qui donne plus de poids au soir et à la nuit. Les données d'exposition datent de 2022 et les estimations de santé ont été corrigées en mars 2026.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La route est de loin la première source : environ 92 millions de personnes sont exposées au-dessus du seuil européen.",
+      "L'indicateur Lden fait la moyenne du bruit sur 24 heures en pénalisant celui du soir et de la nuit.",
+      "L'OMS recommande des niveaux plus bas que le seuil européen de 55 décibels, surtout pour les avions."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une moyenne qui fait compter la nuit",
+        "text": "Un même bruit dérange plus à 3 heures du matin qu'à midi. L'indicateur européen, appelé Lden pour « jour, soir, nuit », en tient compte. Il calcule un niveau moyen sur 24 heures, mais ajoute 5 décibels au bruit du soir et 10 décibels à celui de la nuit. En Europe, les États doivent recenser les personnes exposées à partir de 55 décibels."
+      },
+      {
+        "kind": "fait",
+        "heading": "La route, loin devant",
+        "text": "Selon l'Agence européenne pour l'environnement, environ 92 millions de personnes vivent au-dessus de ce seuil à cause de la route, 18 millions à cause du train et 2,6 millions à cause des avions. Au total, plus d'un Européen sur cinq est concerné. Ces chiffres viennent des données transmises par les États pour 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que le bruit fait au corps",
+        "text": "Une exposition longue provoque de la gêne et perturbe le sommeil. Elle est aussi liée à des maladies du cœur et au diabète de type 2. L'agence estime que le bruit des transports contribue à 73 000 décès prématurés par an en Europe. C'est une estimation statistique, pas un décompte de cas individuels. Elle a été corrigée en mars 2026, après une erreur repérée dans plusieurs estimations du rapport de juin 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des seuils qui ne disent pas la même chose",
+        "text": "Le seuil de 55 décibels sert à recenser l'exposition. Il ne marque pas la limite entre bruit sûr et bruit nocif : des effets apparaissent en dessous. L'Organisation mondiale de la santé recommande de rester sous 53 décibels pour la route, 54 pour le train et 45 pour l'avion. Avec ces repères plus stricts, plus de 30 % de la population est exposée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Agir à la source",
+        "text": "L'Union européenne vise 30 % de personnes gênées en moins d'ici 2030 par rapport à 2017. Entre 2017 et 2022, la baisse n'a été que d'environ 3 %. Parmi les solutions figurent des limites de vitesse plus basses en ville, des rails mieux entretenus et des revêtements routiers silencieux. En Suisse, un tel revêtement gagne encore environ 3 décibels en fin de vie, autant que si l'on divisait le trafic par deux. Une voiture électrique ne règle pas tout : au-delà de 25 km/h, c'est le contact du pneu avec la route qui domine."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence européenne pour l'environnement – Environmental noise in Europe 2025, version corrigée",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/environmental-noise-in-europe-2025"
+      },
+      {
+        "label": "Agence européenne pour l'environnement – Transport noise, 2026",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/sustainability-of-europes-mobility-systems-2026/transport-noise"
+      },
+      {
+        "label": "Institut national de santé publique du Québec – Les lignes directrices de l'OMS sur le bruit",
+        "url": "https://www.inspq.qc.ca/bise/nouvelles-lignes-directrices-de-l-organisation-mondiale-de-la-sante-sur-le-bruit-environnemental-changement-d-approche"
+      },
+      {
+        "label": "OMS Europe – Lignes directrices relatives au bruit dans l'environnement, 2018",
+        "url": "https://www.who.int/europe/fr/publications/i/item/WHO-EURO-2018-3287-43046-60243"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "bruit-personnes-exposees",
+        "kind": "comparaison",
+        "headline": "La route expose bien plus d'Européens au bruit que le train ou l'avion",
+        "source": {
+          "label": "Agence européenne pour l'environnement, 2025",
+          "url": "https://www.eea.europa.eu/en/analysis/publications/environmental-noise-in-europe-2025"
+        },
+        "asOf": "2022-12-31",
+        "note": "Personnes exposées à 55 décibels ou plus sur l'indicateur jour-soir-nuit.",
+        "imageQuery": "motorway noise barrier",
+        "items": [
+          {
+            "value": 92,
+            "unit": "millions de personnes",
+            "label": "Route",
+            "scope": "Europe, pays membres de l'agence hors Turquie",
+            "period": "2022",
+            "decimals": 0
+          },
+          {
+            "value": 18,
+            "unit": "millions de personnes",
+            "label": "Train",
+            "scope": "Europe, pays membres de l'agence hors Turquie",
+            "period": "2022",
+            "decimals": 0
+          },
+          {
+            "value": 2.6,
+            "unit": "millions de personnes",
+            "label": "Avion",
+            "scope": "Europe, pays membres de l'agence hors Turquie",
+            "period": "2022",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "bruit-reperes-oms",
+        "kind": "comparaison",
+        "headline": "L'OMS est plus exigeante pour l'avion que pour la route",
+        "source": {
+          "label": "Agence européenne pour l'environnement, 2026",
+          "url": "https://www.eea.europa.eu/en/analysis/publications/sustainability-of-europes-mobility-systems-2026/transport-noise"
+        },
+        "asOf": "2018-10-01",
+        "note": "Niveaux à ne pas dépasser, sur l'indicateur jour-soir-nuit.",
+        "imageQuery": "airliner landing over houses",
+        "items": [
+          {
+            "value": 53,
+            "unit": "dB",
+            "label": "Route",
+            "scope": "recommandation de l'OMS, région européenne",
+            "period": "2018"
+          },
+          {
+            "value": 54,
+            "unit": "dB",
+            "label": "Train",
+            "scope": "recommandation de l'OMS, région européenne",
+            "period": "2018"
+          },
+          {
+            "value": 45,
+            "unit": "dB",
+            "label": "Avion",
+            "scope": "recommandation de l'OMS, région européenne",
+            "period": "2018"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure l'indicateur Lden ?",
+        "answer": "Le niveau moyen de bruit sur 24 heures, avec 5 décibels ajoutés le soir et 10 décibels la nuit."
+      },
+      {
+        "question": "Quel transport expose le plus d'Européens au bruit ?",
+        "answer": "La route, avec environ 92 millions de personnes au-dessus de 55 décibels."
+      },
+      {
+        "question": "Le seuil européen de 55 décibels garantit-il l'absence de danger ?",
+        "answer": "Non. Il sert à recenser l'exposition, et des effets sur la santé apparaissent en dessous."
+      },
+      {
+        "question": "Pourquoi une voiture électrique ne supprime-t-elle pas tout le bruit routier ?",
+        "answer": "Parce qu'au-delà de 25 km/h, c'est le contact du pneu avec la route qui domine."
+      }
+    ]
+  },
+  {
+    "slug": "affacturage-ceder-ses-factures-pour-etre-paye-avant-l-echeance",
+    "title": "Affacturage : céder ses factures pour être payé avant l'échéance",
+    "summary": "Une entreprise qui a livré ses clients attend parfois des semaines avant d'être payée. L'affacturage lui permet de céder ses factures à une société spécialisée, le factor, contre une avance rapide. Ce service a un coût, et une partie de l'argent reste bloquée en garantie.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'entreprise cède ses factures en attente à un factor, qui lui en avance la plus grande partie.",
+      "Le factor peut aussi relancer les clients et couvrir le risque d'impayé, selon le contrat.",
+      "Le prix comprend une commission de service et une commission de financement, en plus d'une retenue de garantie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Transformer une facture en argent disponible",
+        "text": "Une facture non réglée a de la valeur, mais elle ne paie ni les salaires ni les fournisseurs. Avec l'affacturage, l'entreprise la cède à un établissement spécialisé, appelé société d'affacturage ou factor. Il ne s'agit pas d'un prêt classique mais d'une cession de créances. Le mécanisme est réservé aux échanges entre professionnels. Les fonds arrivent en 24 à 48 heures, selon le site officiel Entreprendre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois services en un",
+        "text": "Le premier est le financement. Le deuxième est la gestion : le factor enregistre les factures, relance les clients et encaisse. Le troisième est la protection contre les impayés, en option. Pour les factures qu'il a validées, le factor ne peut pas se retourner contre l'entreprise si le client ne paie pas. Pour les autres, il agit comme simple intermédiaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est versé, ce qui est retenu",
+        "text": "Le factor n'avance pas toute la somme. D'après une fiche de la Banque de France, il verse entre 85 et 95 % du montant des créances. Il garde entre 8 et 15 % en retenue de garantie, rendue à la fin du contrat. S'y ajoutent une commission d'affacturage, de 0,2 à 2 % du montant TTC des factures, et une commission de financement liée aux taux du marché. Ces fourchettes varient selon les contrats."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché de 439,4 milliards d'euros",
+        "text": "En 2025, les sociétés d'affacturage ont pris en charge 439,4 milliards d'euros de créances en France, soit 1,9 % de plus qu'en 2024, selon l'Association française des sociétés financières. Ce montant additionne les factures cédées pendant l'année. Il ne représente donc pas une dette en cours à un moment donné."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Utile, mais pas magique",
+        "text": "L'affacturage accélère des recettes déjà gagnées. Il ne crée pas de ventes et rogne la marge à chaque facture. Il convient surtout à une entreprise saine dont les clients paient tard. Il aide moins celle qui vend à perte. Reste la relation commerciale : certains clients peuvent être surpris de recevoir les relances d'un tiers. Il existe pour cela une formule confidentielle, où l'entreprise garde elle-même le contact et le recouvrement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.Service-Public – Affacturage : céder ses créances",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37403?language=fr"
+      },
+      {
+        "label": "Banque de France – Fiche 422, L'affacturage",
+        "url": "https://www.banque-france.fr/system/files/2024-04/823415%20Fiche-422.pdf"
+      },
+      {
+        "label": "CCI Paris Île-de-France – Affacturage : définition et fonctionnement",
+        "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/affacturage-definition-et-fonctionnement"
+      },
+      {
+        "label": "Association française des sociétés financières – Tableau de bord de l'année 2025",
+        "url": "https://asf-france.com/wp-content/uploads/2026/03/Tableau-de-Bord-A-2025.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'affacturage ?",
+        "answer": "La cession par une entreprise de ses factures en attente à une société spécialisée, le factor, contre une avance rapide."
+      },
+      {
+        "question": "À quoi sert la retenue de garantie dans l'affacturage ?",
+        "answer": "C'est la part des créances que le factor garde, entre 8 et 15 %, et qu'il rend à la fin du contrat."
+      },
+      {
+        "question": "Quelles sont les deux commissions de l'affacturage ?",
+        "answer": "Une commission d'affacturage, calculée sur le montant des factures, et une commission de financement liée aux taux du marché."
+      },
+      {
+        "question": "Qu'est-ce que l'affacturage confidentiel ?",
+        "answer": "Une formule où l'entreprise garde elle-même le contact avec ses clients et le recouvrement."
+      }
+    ]
+  },
+  {
+    "slug": "convention-de-kampala-le-traite-africain-qui-protege-les-deplaces-dans-leur",
+    "title": "Convention de Kampala : le traité africain qui protège les déplacés dans leur propre pays",
+    "summary": "Adoptée en 2009 et en vigueur depuis 2012, la Convention de Kampala oblige les États africains à prévenir les déplacements forcés et à aider les personnes qui fuient sans quitter leur pays. Selon la Commission africaine des droits de l'homme, 34 États l'ont ratifiée. Le Soudan, premier pays au monde par le nombre de déplacés internes, n'y figure pas.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un déplacé interne a dû fuir son domicile sans franchir de frontière : c'est ce qui le distingue d'un réfugié.",
+      "La Convention vise les conflits, les violences, les violations des droits humains, les catastrophes et les grands projets.",
+      "L'Afrique subsaharienne comptait 31,7 millions de déplacés internes fin 2025, près de 40 % du total mondial."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Fuir sans passer la frontière",
+        "text": "Une personne qui fuit la guerre et entre dans un pays voisin peut demander une protection comme réfugiée. Celle qui se réfugie dans une autre région de son pays reste, elle, sous la responsabilité de son propre État. On parle de déplacé interne. La Convention de Kampala le définit comme une personne forcée de quitter son lieu de vie, notamment à cause d'un conflit armé, de violences généralisées, de violations des droits humains ou d'une catastrophe, sans avoir traversé une frontière internationalement reconnue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un traité né en Ouganda",
+        "text": "Le texte a été adopté le 23 octobre 2009 à Kampala, la capitale ougandaise, dans le cadre de l'Union africaine. Il est entré en vigueur le 6 décembre 2012, après la ratification de quinze États. Le Comité international de la Croix-Rouge, le CICR, le présente comme le premier instrument juridiquement contraignant au monde consacré aux déplacés internes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que les États s'engagent à faire",
+        "text": "La responsabilité première revient à l'État. Il doit prévenir les déplacements arbitraires, mettre en place des systèmes d'alerte précoce, aider les déplacés sans discrimination et laisser passer les secours. S'il manque de moyens, il doit demander de l'aide. Il doit aussi tenir un registre des déplacés et les aider à remplacer leurs papiers perdus. Le traité prévoit enfin un cadre d'indemnisation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Groupes armés et grands chantiers",
+        "text": "La Convention s'adresse aussi aux groupes armés : ils n'ont pas le droit de provoquer des déplacements arbitraires, de recruter des enfants ou de bloquer l'aide. Elle couvre également les projets publics ou privés qui obligent des habitants à partir. L'État doit alors examiner d'autres solutions, consulter les personnes concernées et faire évaluer les effets du projet avant de le lancer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui l'a ratifiée, qui manque",
+        "text": "Un rapport de la Commission africaine des droits de l'homme et des peuples compte 34 États ayant ratifié le texte, sur les 55 de l'Union africaine. La République démocratique du Congo en fait partie depuis 2022. Dans la liste de l'Union africaine mise à jour en juillet 2024, le Soudan n'a ni signé ni ratifié. Or il comptait 9,1 millions de déplacés internes fin 2025, le chiffre national le plus élevé du monde selon l'Observatoire des situations de déplacement interne, l'IDMC."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un texte fort, une application lente",
+        "text": "Ratifier ne suffit pas : il faut ensuite des lois nationales, une autorité chargée du dossier et de l'argent. Le CICR a constaté que beaucoup d'États tardaient à adopter ces lois et n'a trouvé que peu ou pas de poursuites devant les tribunaux nationaux. Le nombre de déplacés ne mesure donc pas à lui seul l'effet du traité : il dépend d'abord des guerres et des catastrophes. Il s'agit en outre d'une photographie à une date donnée, à ne pas confondre avec le nombre de déplacements survenus dans l'année, car une même personne peut fuir plusieurs fois."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Union africaine, état des signatures et ratifications",
+        "url": "https://au.int/sites/default/files/treaties/36846-sl-AFRICAN_UNION_CONVENTION_FOR_THE_PROTECTION_AND_ASSISTANCE_OF_INTERNALLY_DISPLACED_PERSONS_IN_AFRICA_KAMPALA_CONVENTION.pdf"
+      },
+      {
+        "label": "Texte de la Convention de Kampala, AfricanLII",
+        "url": "https://africanlii.org/en/akn/aa-au/act/convention/2009/protection-and-assistance-of-internally-displaced-persons-in-africa/fra@2009-10-23/source.pdf"
+      },
+      {
+        "label": "HCR, texte de la Convention en anglais",
+        "url": "https://emergency.unhcr.org/sites/default/files/2024-06/African%20Union%20Convention%20for%20the%20Protection%20and%20Assistance%20of%20Internally%20Displaced%20Persons%20in%20Africa%202009.pdf"
+      },
+      {
+        "label": "Commission africaine des droits de l'homme et des peuples, rapport de la 85e session",
+        "url": "https://achpr.au.int/en/intersession-activity-reports/special-rapporteur-refugees-85os"
+      },
+      {
+        "label": "CICR, bilan de l'application de la Convention (Revue internationale de la Croix-Rouge)",
+        "url": "https://www.cambridge.org/core/product/176AC461B6F68D79260B5D9E4A31C75A/core-reader"
+      },
+      {
+        "label": "IDMC, rapport mondial 2026 sur le déplacement interne",
+        "url": "https://www.internal-displacement.org/global-report/grid2026/"
+      },
+      {
+        "label": "IDMC, résumé du rapport mondial 2026",
+        "url": "https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle différence y a-t-il entre un déplacé interne et un réfugié ?",
+        "answer": "Le déplacé interne a dû fuir son lieu de vie sans franchir de frontière internationale ; le réfugié, lui, a quitté son pays."
+      },
+      {
+        "question": "Quand la Convention de Kampala a-t-elle été adoptée et est-elle entrée en vigueur ?",
+        "answer": "Adoptée le 23 octobre 2009 en Ouganda, elle est entrée en vigueur le 6 décembre 2012."
+      },
+      {
+        "question": "Selon la Convention de Kampala, qui doit d'abord protéger les déplacés internes ?",
+        "answer": "L'État sur le territoire duquel ils se trouvent. S'il manque de moyens, il doit demander de l'aide."
+      },
+      {
+        "question": "Que doit faire un État avant un grand projet qui déplacerait des habitants, selon la Convention de Kampala ?",
+        "answer": "Examiner d'autres solutions, consulter les personnes concernées et faire évaluer les effets du projet."
+      }
+    ]
+  },
+  {
+    "slug": "seconde-intercalaire-pourquoi-on-n-ajoutera-plus-de-seconde-a-nos-horloges-en",
+    "title": "Seconde intercalaire : pourquoi on n'ajoutera plus de seconde à nos horloges en 2027",
+    "summary": "Depuis 1972, on a ajouté 27 secondes au temps universel pour qu'il suive la rotation irrégulière de la Terre. La Conférence générale des poids et mesures a décidé en octobre 2026 d'abandonner cette pratique : à partir du 20 mai 2027, le temps des horloges atomiques s'écoulera sans retouche.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les horloges atomiques sont plus régulières que la Terre, dont la rotation accélère ou ralentit légèrement.",
+      "Depuis 1972, 27 secondes ont été ajoutées ; la dernière l'a été à la toute fin de 2016.",
+      "Le temps universel deviendra continu le 20 mai 2027, avec un écart toléré d'une heure au lieu de 0,9 seconde."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux façons de compter le temps",
+        "text": "Longtemps, la durée du jour a servi de référence. Mais la Terre n'est pas une horloge parfaite : sa rotation accélère ou ralentit un peu et, sur le très long terme, elle ralentit. Depuis 1967, la seconde est donc définie grâce à des horloges atomiques, bien plus stables. On dispose ainsi de deux temps : celui des atomes et celui de la rotation de la Terre, que les spécialistes appellent UT1."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une minute de 61 secondes",
+        "text": "Le temps qui sert de base à nos montres, le temps universel coordonné ou UTC, avance au rythme des atomes. Pour qu'il ne s'éloigne pas de plus de 0,9 seconde du temps de la Terre, on lui ajoute parfois une seconde, dite intercalaire. L'ajout se fait fin juin ou fin décembre. L'horloge affiche alors 23 h 59 min 59 s, puis 23 h 59 min 60 s, avant de passer à minuit. La décision revient à un service international installé à l'Observatoire de Paris."
+      },
+      {
+        "kind": "fait",
+        "heading": "27 secondes depuis 1972",
+        "text": "En tout, 27 secondes ont été ajoutées depuis 1972. La dernière est tombée le 31 décembre 2016 juste avant minuit en temps universel, soit le 1er janvier 2017 à 1 heure du matin en France. Depuis, le temps universel a exactement 37 secondes de retard sur le temps atomique international."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une seconde qui dérange",
+        "text": "Ces ajouts irréguliers ont déjà perturbé des systèmes informatiques et des services en ligne. Les transports, l'énergie, les télécommunications et l'espace ont besoin d'un temps continu. Un nouveau risque est apparu : il pourrait falloir un jour retirer une seconde, ce qui n'a jamais été fait. Un atelier d'experts a estimé à 30 % la probabilité que ce soit nécessaire d'ici à 2035, alors que les infrastructures n'y sont pas préparées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui change en 2027",
+        "text": "En 2022, les États avaient prévu de relever l'écart toléré au plus tard en 2035. Réunis à Versailles du 13 au 15 octobre 2026, ils sont allés plus vite : le temps universel deviendra continu le 20 mai 2027. Le projet de résolution fixe la nouvelle limite à une heure, ce qui doit garantir la continuité pendant plusieurs siècles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Faut-il s'inquiéter pour nos journées ?",
+        "text": "Non. Au rythme observé depuis 1972, l'écart s'accroît d'environ une demi-seconde par an, imperceptible dans la vie courante. Le choix consiste à préférer un temps régulier, utile aux machines, à un temps calé de près sur le ciel. Le lien avec la rotation de la Terre n'est pas supprimé : il est relâché, et la correction est laissée à des générations lointaines. Les activités qui ont besoin de la position exacte de la Terre, comme l'astronomie, devront continuer à tenir compte de cet écart."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST, questions fréquentes sur les secondes intercalaires",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+      },
+      {
+        "label": "Observatoire de Paris, une seconde de plus",
+        "url": "https://observatoiredeparis.psl.eu/une-seconde-de-plus-dans-la.html"
+      },
+      {
+        "label": "BIPM, projets de résolutions de la Conférence générale de 2026",
+        "url": "https://www.bipm.org/documents/d/guest/cgpm-2026-draft-resolutions"
+      },
+      {
+        "label": "BIPM, 28e Conférence générale des poids et mesures",
+        "url": "https://www.bipm.org/en/cgpm-2026"
+      },
+      {
+        "label": "Euronews, la seconde intercalaire supprimée à partir de 2027",
+        "url": "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une seconde intercalaire ?",
+        "answer": "Une seconde ajoutée au temps universel pour qu'il ne s'éloigne pas de plus de 0,9 seconde du temps donné par la rotation de la Terre."
+      },
+      {
+        "question": "Combien de secondes intercalaires a-t-on ajoutées depuis 1972 ?",
+        "answer": "27. La dernière a été ajoutée à la toute fin de 2016."
+      },
+      {
+        "question": "Pourquoi le temps des horloges atomiques s'écarte-t-il de celui de la Terre ?",
+        "answer": "Parce que la rotation de la Terre est irrégulière, alors que les horloges atomiques sont très stables."
+      },
+      {
+        "question": "Que se passera-t-il le 20 mai 2027 pour le temps universel ?",
+        "answer": "Il deviendra continu : on n'y ajoutera plus de seconde intercalaire."
+      }
+    ]
+  },
+  {
+    "slug": "prelevements-obligatoires-43-6-ou-46-du-pib-en-france-selon-la-mesure",
+    "title": "Prélèvements obligatoires : 43,6 % ou 46 % du PIB en France, selon la mesure",
+    "summary": "Impôts et cotisations sociales ont représenté 43,6 % du PIB français en 2025 selon l'Insee, et 46 % selon l'agrégat d'Eurostat le plus large. Les deux chiffres sont justes : ils ne comptent pas la même chose. Ce taux mesure la part de la richesse qui passe par les caisses publiques, pas ce que chacun paie. Les données françaises de 2025 sont provisoires.",
+    "topic": "economie",
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les prélèvements obligatoires réunissent les impôts et les cotisations sociales versés aux administrations publiques et à l'UE.",
+      "En 2025, leur poids atteint 43,6 % du PIB en France selon l'Insee, après 42,7 % en 2024.",
+      "Avec la mesure plus large d'Eurostat, la France est à 46 %, l'Union européenne à 40,7 % et l'Irlande à 22,7 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on compte",
+        "text": "Les prélèvements obligatoires sont les impôts et les cotisations sociales prélevés par les administrations publiques et les institutions européennes. Ils ne sont pas volontaires : le contribuable ne choisit ni le montant ni la façon de payer. L'argent va à quatre grands ensembles : l'État et ses organismes, les collectivités locales, la sécurité sociale et l'Union européenne. Le taux rapporte cette somme au produit intérieur brut, le PIB, c'est-à-dire à la richesse produite dans l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "En France, un taux remonté en 2025",
+        "text": "Selon l'Insee, le taux français est passé de 43,2 % du PIB en 2023 à 42,7 % en 2024, puis à 43,6 % en 2025. Il reste inférieur au niveau de 2017, qui était de 45,3 %. La hausse de 2025 vient en bonne partie de décisions nouvelles, évaluées à 23 milliards d'euros, dont une contribution exceptionnelle sur les bénéfices des grandes entreprises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi Eurostat donne 46 %",
+        "text": "L'agrégat le plus large d'Eurostat ajoute les cotisations sociales dites imputées. Il s'agit de sommes que les comptables inscrivent lorsqu'un employeur assure directement des prestations sociales, sans passer par une caisse. Sans elles, le taux français calculé par Eurostat descend à 44,3 %. L'Insee, lui, exclut ces cotisations et retire en plus les crédits d'impôt : il arrive à 43,6 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "De forts écarts en Europe",
+        "text": "Avec la mesure large, identique pour tous les pays, l'Union européenne était à 40,7 % du PIB en 2025. La France avait le taux le plus élevé, devant la Belgique, à 44,7 %, et le Danemark, à 44,3 %. L'Irlande avait le plus bas, à 22,7 %, puis la Roumanie, à 29,3 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le taux ne dit pas",
+        "text": "Un taux de 43,6 % ne signifie pas que chaque ménage verse 43,6 % de ses revenus. C'est une moyenne pour tout le pays, qui mélange ménages et entreprises. Elle ne dit pas non plus ce que l'on reçoit en échange : une part de cet argent revient sous forme de retraites, de remboursements de soins ou d'écoles. Un pays où la santé et la retraite passent davantage par des assurances privées peut afficher un taux plus bas sans que la dépense des habitants soit plus faible. Enfin, le taux ne dit rien du déficit : la part des dépenses publiques payée par l'emprunt n'y apparaît pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment bien comparer",
+        "text": "Avant de comparer deux chiffres, il faut vérifier qu'ils viennent de la même source, avec la même définition et la même année. Mettre le 43,6 % de l'Insee face au 40,7 % européen d'Eurostat serait une erreur, car les périmètres diffèrent. Il faut aussi se souvenir que le taux peut bouger parce que le PIB change, sans qu'aucun impôt ait été modifié."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, taux de prélèvements obligatoires de 1959 à 2025",
+        "url": "https://www.insee.fr/fr/statistiques/2381412"
+      },
+      {
+        "label": "Insee Première, le compte des administrations publiques en 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8997691"
+      },
+      {
+        "label": "Eurostat, principaux agrégats fiscaux (gov_10a_taxag)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table"
+      },
+      {
+        "label": "Vie publique, que sont les prélèvements obligatoires ?",
+        "url": "https://www.vie-publique.fr/fiches/37961-que-sont-les-prelevements-obligatoires"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "taux-insee-2025",
+        "kind": "stat",
+        "headline": "En France, les prélèvements obligatoires remontent à 43,6 % du PIB en 2025",
+        "source": {
+          "label": "Insee, taux de prélèvements obligatoires de 1959 à 2025",
+          "url": "https://www.insee.fr/fr/statistiques/2381412"
+        },
+        "asOf": "2026-08-28",
+        "note": "Donnée provisoire, hors cotisations imputées et crédits d'impôt.",
+        "imageQuery": "euro coins stack",
+        "measure": {
+          "value": 43.6,
+          "unit": "%",
+          "label": "Taux de prélèvements obligatoires",
+          "scope": "France",
+          "period": "2025",
+          "denominator": "PIB",
+          "decimals": 1
+        },
+        "context": "Le taux était de 42,7 % en 2024."
+      },
+      {
+        "id": "ecarts-europeens",
+        "kind": "comparaison",
+        "headline": "De 22,7 % en Irlande à 46 % en France : le poids des impôts et cotisations",
+        "source": {
+          "label": "Eurostat, principaux agrégats fiscaux (gov_10a_taxag)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table"
+        },
+        "asOf": "2026-11-05",
+        "note": "Mesure large d'Eurostat, cotisations imputées incluses. Donnée allemande provisoire.",
+        "imageQuery": "tax office building",
+        "items": [
+          {
+            "value": 46,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 41.4,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 40.7,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "Union européenne",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 22.7,
+            "unit": "%",
+            "label": "Irlande",
+            "scope": "Irlande",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "de-quoi-est-fait-le-total",
+        "kind": "comparaison",
+        "headline": "En France, les cotisations sociales pèsent un peu plus que les impôts sur la production",
+        "source": {
+          "label": "Eurostat, principaux agrégats fiscaux (gov_10a_taxag)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table"
+        },
+        "asOf": "2026-11-05",
+        "note": "Montants avant retrait des sommes que l'administration ne pourra pas encaisser.",
+        "imageQuery": "payslip calculator desk",
+        "items": [
+          {
+            "value": 16.7,
+            "unit": "%",
+            "label": "Cotisations sociales nettes",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 15.8,
+            "unit": "%",
+            "label": "Impôts sur la production et les importations",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 13,
+            "unit": "%",
+            "label": "Impôts courants sur le revenu et le patrimoine",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          },
+          {
+            "value": 0.7,
+            "unit": "%",
+            "label": "Impôts en capital",
+            "scope": "France",
+            "period": "2025",
+            "denominator": "PIB",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que regroupent les prélèvements obligatoires ?",
+        "answer": "Les impôts et les cotisations sociales prélevés par les administrations publiques et les institutions européennes."
+      },
+      {
+        "question": "Quel était le taux de prélèvements obligatoires en France en 2025 selon l'Insee ?",
+        "answer": "43,6 % du PIB, donnée provisoire, après 42,7 % en 2024."
+      },
+      {
+        "question": "Pourquoi Eurostat affiche-t-il un taux français plus élevé que l'Insee ?",
+        "answer": "Son agrégat le plus large ajoute les cotisations imputées. L'Insee les exclut et retire aussi les crédits d'impôt."
+      },
+      {
+        "question": "Un taux de 43,6 % veut-il dire que chaque ménage verse 43,6 % de ses revenus ?",
+        "answer": "Non. C'est une moyenne pour tout le pays, rapportée au PIB, qui mélange ménages et entreprises."
+      }
+    ]
+  },
+  {
     "slug": "inde-une-vague-de-cyberincidents-force-des-banques-a-couper-des-services-en",
     "title": "Inde : une vague de cyberincidents force des banques à couper des services en ligne",
     "summary": "Le 24 décembre 2026, Bank of India a suspendu les virements en ligne après une tentative de piratage, et CSB Bank a signalé des opérations non autorisées sur des comptes de clients. D'autres banques indiennes ont connu des incidents ce mois-ci. Chez Bank of Maharashtra, environ 925 millions de roupies ont été détournés. Aucun lien entre ces affaires n'est établi. Faits tirés de BFSI Network, d'Outlook India, de MediaNama et de Ministry of Cyber Affairs, un site indépendant malgré son nom.",

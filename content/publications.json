@@ -1,5 +1,608 @@
 [
   {
+    "slug": "batteries-au-lithium-le-japon-impose-un-tri-separe-apres-39-282-departs-de-feu",
+    "title": "Batteries au lithium : le Japon impose un tri séparé après 39 282 départs de feu ou fumées",
+    "summary": "Le Japon a promulgué le 23 décembre 2026 de nouvelles règles pour les batteries au lithium jetées et les objets qui en contiennent. À partir du 1er avril 2027, il faudra les collecter à part des autres déchets, sans les renverser, les faire tomber ni les heurter. En un an, les communes ont signalé 39 282 incidents liés, selon elles, à ces batteries.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dès le 1er avril 2027, les batteries au lithium usagées devront être collectées et transportées à part des autres déchets au Japon.",
+      "Les communes japonaises ont compté 39 282 incidents, fumées et départs de feu compris, pendant l'exercice 2025.",
+      "Les manipulations brutales seront interdites et le stockage devra se faire loin des flammes, des étincelles et de la forte chaleur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une règle promulguée le 23 décembre",
+        "text": "Le gouvernement japonais a approuvé le 18 décembre 2026 une modification du décret qui applique la loi sur les déchets. Le texte a été promulgué le 23 décembre et entrera en vigueur le 1er avril 2027. Il vise les batteries au lithium usagées, mais aussi les produits qui en contiennent, comme les batteries externes de téléphone."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des dizaines de milliers d'incidents",
+        "text": "Le ministère de l'Environnement a interrogé les 1 741 communes du pays, et toutes ont répondu. Pour l'exercice 2025, elles ont signalé 39 282 incidents où une batterie au lithium est soupçonnée, fumées et départs de feu compris. Dans 9 456 cas, des agents ou des pompiers ont dû éteindre le feu. Ces incidents touchent les camions de collecte et les centres de traitement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui change pour la collecte",
+        "text": "Ces déchets devront rester séparés des autres pendant la collecte et le transport, avec des mesures contre l'incendie. Il sera interdit de les renverser, de les laisser tomber, de les heurter ou de les traîner. Les sites de transfert devront prévoir des cloisons. Le stockage devra se faire loin des flammes, des étincelles et des objets très chauds. Les mêmes règles s'appliqueront aux déchets industriels."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un simple objet jeté pose problème",
+        "text": "Une batterie abîmée ou écrasée peut chauffer et s'enflammer. Mélangée au reste des ordures, elle se retrouve pourtant au milieu de papiers et de plastiques. Séparer ces objets dès la collecte agit donc avant l'accident. Le résultat dépendra aussi des habitants, qui doivent repérer les appareils à batterie et les déposer au bon endroit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une collecte encore incomplète",
+        "text": "Selon la même enquête, 86,2 % des communes collectent des batteries au lithium ou des produits qui en contiennent, soit 8,9 points de plus qu'un an avant. Mais 41,3 % seulement acceptent celles qui sont gonflées ou déformées. Le règlement d'application a été publié le 23 décembre, le même jour que le décret. Le ministère prévoit maintenant d'informer les communes et les entreprises concernées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère japonais de l'Environnement — modification du décret sur les déchets, 18 décembre 2026",
+        "url": "https://www.env.go.jp/press/press_05963.html"
+      },
+      {
+        "label": "Ministère japonais de l'Environnement — enquête auprès des communes, 29 septembre 2026",
+        "url": "https://www.env.go.jp/press/press_05588.html"
+      },
+      {
+        "label": "Jiji Press, via Risktaisaku — gestion séparée des batteries au lithium, 18 décembre 2026",
+        "url": "https://www.risktaisaku.com/articles/369807798982"
+      },
+      {
+        "label": "Circular Economy Hub — Japan's new disposal standards for waste lithium batteries, 23 décembre 2026",
+        "url": "https://cehub.jp/en/news-en/ministry-of-the-environment-to-establish-new-disposal-standards-for-waste-lithium-batteries-mandating-fire-prevention-measures-during-collection-transport-and-storage-via-cabinet-order/"
+      },
+      {
+        "label": "Ministère japonais de l'Environnement — règlement d'application, 23 décembre 2026",
+        "url": "https://www.env.go.jp/press/press_05967.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "dataCards": [
+      {
+        "id": "incidents-batteries-japon",
+        "kind": "stat",
+        "headline": "39 282 incidents liés à des batteries dans les déchets japonais",
+        "source": {
+          "label": "Ministère japonais de l'Environnement",
+          "url": "https://www.env.go.jp/press/press_05588.html"
+        },
+        "asOf": "2026-03-31",
+        "note": "Fumées et départs de feu compris ; le lien avec une batterie est soupçonné, pas toujours prouvé.",
+        "imageQuery": "garbage truck Japan",
+        "measure": {
+          "value": 39282,
+          "unit": "incidents",
+          "label": "Incidents soupçonnés d'être liés aux batteries au lithium",
+          "scope": "1 741 communes du Japon",
+          "period": "Exercice 2025"
+        }
+      },
+      {
+        "id": "communes-qui-collectent",
+        "kind": "stat",
+        "headline": "86,2 % des communes japonaises collectent ces batteries",
+        "source": {
+          "label": "Ministère japonais de l'Environnement",
+          "url": "https://www.env.go.jp/press/press_05588.html"
+        },
+        "asOf": "2026-05-28",
+        "imageQuery": "used battery collection box",
+        "measure": {
+          "value": 86.2,
+          "unit": "%",
+          "label": "Communes qui collectent des batteries au lithium ou des produits qui en contiennent",
+          "scope": "Japon",
+          "period": "Exercice 2025",
+          "denominator": "1 741 communes interrogées",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "trois-gestes-imposes",
+        "kind": "explication",
+        "headline": "Trois obligations à partir du 1er avril 2027",
+        "source": {
+          "label": "Ministère japonais de l'Environnement",
+          "url": "https://www.env.go.jp/press/press_05963.html"
+        },
+        "asOf": "2026-12-18",
+        "imageQuery": "waste sorting facility conveyor",
+        "steps": [
+          {
+            "label": "Séparer",
+            "text": "Les batteries sont collectées et transportées à part des autres déchets.",
+            "nature": "fait"
+          },
+          {
+            "label": "Manipuler doucement",
+            "text": "Il est interdit de les faire tomber, de les heurter ou de les traîner.",
+            "nature": "fait"
+          },
+          {
+            "label": "Stocker loin de la chaleur",
+            "text": "Elles restent loin des flammes, des étincelles et des objets très chauds.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quand le tri séparé des batteries au lithium devient-il obligatoire au Japon ?",
+        "answer": "Le 1er avril 2027, pour la collecte et le transport des batteries usagées et des produits qui en contiennent."
+      }
+    ]
+  },
+  {
+    "slug": "hiver-1974-le-royaume-uni-passe-a-la-semaine-de-trois-jours-pour-sauver-son",
+    "title": "Hiver 1974 : le Royaume-Uni passe à la semaine de trois jours pour sauver son charbon",
+    "summary": "En décembre 1973, le Premier ministre britannique Edward Heath annonce que la plupart des entreprises n'auront plus d'électricité que trois jours par semaine. Le charbon manque dans les centrales et le pétrole arrive mal. L'épisode montre ce que coûte un rationnement organisé, et ce qu'il évite.",
+    "topic": "energie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À partir du 31 décembre 1973, la plupart des entreprises britanniques ne reçoivent de l'électricité que trois jours consécutifs par semaine.",
+      "Début janvier 1974, la consommation d'électricité a baissé d'environ 21 %, selon Edward Heath, et les coupures tournantes sont évitées à ce stade.",
+      "La production manufacturière a pu reculer d'un cinquième au plus au premier trimestre 1974, soit environ un milliard de livres de PIB perdu."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux crises en même temps",
+        "text": "À l'automne 1973, le Royaume-Uni est pris en étau. Les mineurs, en conflit avec le gouvernement conservateur sur leurs salaires, refusent les heures supplémentaires. Au même moment, le pétrole se raréfie et renchérit après la guerre israélo-arabe d'octobre. Or les centrales électriques ont besoin de charbon. En cinq semaines, leurs stocks fondent de 3,6 millions de tonnes. Le 8 décembre, il en reste 16,2 millions."
+      },
+      {
+        "kind": "fait",
+        "heading": "13 décembre 1973 : l'annonce de Heath",
+        "text": "Devant les députés, Edward Heath explique que les livraisons de charbon aux centrales sont inférieures de près de 40 % au niveau attendu. Il faut réduire la consommation d'électricité d'un cinquième de plus. À partir du 31 décembre, commerces et industries n'auront du courant que trois jours consécutifs par semaine, sans pouvoir allonger leurs horaires ces jours-là. Les grandes usines qui tournent en continu sont limitées à 65 % de leur consommation normale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une seule pièce chauffée, télévision éteinte à 22 h 30",
+        "text": "Les ménages sont priés de ne chauffer à l'électricité qu'une seule pièce, et seulement s'ils n'ont pas d'autre chauffage. La BBC et ITV doivent arrêter leurs programmes à 22 h 30, sauf pendant les fêtes. Des usages essentiels restent exemptés, comme le matériel de lutte contre l'incendie. Le but est d'éviter des coupures tournantes, que Heath juge sinon inévitables."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le résultat : du courant économisé, une production amputée",
+        "text": "Le 9 janvier 1974, Heath annonce une économie d'électricité d'environ 21 %. Le coût est lourd. En mars, le ministre de l'Industrie Tony Benn estime que la production manufacturière a pu baisser d'un cinquième au plus au premier trimestre, soit environ un milliard de livres de PIB. Il s'agit d'un ordre de grandeur donné au Parlement, pas d'une mesure définitive. En janvier, le salaire moyen recule de 4,5 % par rapport à décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "« Qui gouverne ? »",
+        "text": "Les mineurs se mettent ensuite en grève totale. Heath convoque des élections pour le 28 février 1974, sur une question simple : qui gouverne, l'État ou les syndicats ? Les conservateurs obtiennent plus de voix, mais les travaillistes ont plus de sièges, 301 contre 297. Personne n'a la majorité. Harold Wilson devient Premier ministre le 4 mars. La semaine de trois jours prend fin quelques jours plus tard."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 24 décembre 2026, le président du Tadjikistan a prévenu que l'électricité pourrait être limitée à quatre heures par jour si la demande continue de grimper. Les causes diffèrent : là-bas, l'eau manque dans le grand réservoir de Nourek. Mais le choix est proche. Un rationnement annoncé et organisé fait mal à l'économie, tandis qu'une coupure subie frappe sans prévenir. En 1974, la crise était aussi un conflit social, ce qu'aucune économie de courant ne pouvait régler."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parlement britannique, Hansard – Déclaration d'Edward Heath sur l'énergie, 13 décembre 1973",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1973/dec/13/energy-supplies"
+      },
+      {
+        "label": "Parlement britannique, Hansard – Débat sur la situation énergétique, 9 janvier 1974",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1974/jan/09/fuel-situation"
+      },
+      {
+        "label": "Parlement britannique, Hansard – Réponse de Tony Benn sur la semaine de trois jours, 25 mars 1974",
+        "url": "https://api.parliament.uk/historic-hansard/written-answers/1974/mar/25/three-day-working-week"
+      },
+      {
+        "label": "Gouvernement britannique, blog d'histoire – Hung Parliament, February 1974",
+        "url": "https://history.blog.gov.uk/2014/02/28/hung-parliament-february-1974"
+      },
+      {
+        "label": "History Hit – The Story of the Three Day Working Week",
+        "url": "https://www.historyhit.com/when-the-lights-went-out-in-britain-the-story-of-the-three-day-working-week/"
+      },
+      {
+        "label": "Interfax – Le président du Tadjikistan évoque un risque de courant limité à 4 heures par jour, 24 décembre 2026",
+        "url": "https://www.interfax.ru/world/1138653"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la semaine de trois jours au Royaume-Uni ?",
+        "answer": "Une mesure appliquée à partir du 31 décembre 1973, qui limitait l'électricité de la plupart des entreprises à trois jours consécutifs par semaine."
+      },
+      {
+        "question": "Pourquoi le charbon manquait-il aux centrales britanniques fin 1973 ?",
+        "answer": "Les mineurs, en conflit sur leurs salaires, refusaient les heures supplémentaires, et les stocks des centrales fondaient."
+      },
+      {
+        "question": "Quelle économie d'électricité Edward Heath annonce-t-il en janvier 1974 ?",
+        "answer": "Environ 21 % de la consommation."
+      },
+      {
+        "question": "Qui devient Premier ministre britannique le 4 mars 1974 ?",
+        "answer": "Le travailliste Harold Wilson, sans majorité absolue au Parlement."
+      }
+    ]
+  },
+  {
+    "slug": "guerres-de-la-morue-comment-l-islande-a-fait-reculer-la-royal-navy-en-1976",
+    "title": "Guerres de la morue : comment l'Islande a fait reculer la Royal Navy en 1976",
+    "summary": "De 1958 à 1976, l'Islande repousse par étapes les chalutiers étrangers, jusqu'à 200 milles de ses côtes. Londres envoie des frégates. Reykjavik coupe les filets, rompt ses relations diplomatiques et joue de sa place dans l'Otan. Les Britanniques finissent par céder.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Islande a élargi sa zone de pêche exclusive de 4 à 12 milles en 1958, à 50 en 1972, puis à 200 en 1975. Le Royaume-Uni a contesté chaque étape.",
+      "Le 19 février 1976, l'Islande rompt ses relations diplomatiques avec Londres. C'est une première entre deux membres de l'Otan, selon un travail de l'université de Vienne.",
+      "L'accord trouvé à Oslo début juin 1976 n'accorde que six mois de répit aux chalutiers britanniques. La zone de 200 milles est depuis devenue une norme internationale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quatre, douze, cinquante milles",
+        "text": "Les Britanniques pêchent près de l'Islande depuis le Moyen Âge. En 1958, l'île porte sa zone de pêche exclusive de 4 à 12 milles marins. Londres refuse, puis finit par l'accepter. En 1972, l'Islande passe à 50 milles. Ses garde-côtes utilisent un engin qui sectionne les câbles des chaluts. En mai 1973, la Royal Navy vient protéger les pêcheurs. En novembre 1973, un accord provisoire limite les prises britanniques à 130 000 tonnes par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "1975 : deux cents milles",
+        "text": "Le 15 octobre 1975, l'Islande étend sa zone à 200 milles, environ 370 km. L'accord de 1973 expire en novembre et Londres ne reconnaît pas la nouvelle limite. C'est la phase la plus violente. Des frégates britanniques et des patrouilleurs islandais se heurtent à plusieurs reprises. En décembre, le patrouilleur Thor tire sur un navire britannique."
+      },
+      {
+        "kind": "fait",
+        "heading": "La rupture, puis Oslo",
+        "text": "Le 19 février 1976, l'Islande rompt ses relations diplomatiques avec le Royaume-Uni. Les collisions continuent au printemps. Les ministres des deux pays se retrouvent à Oslo. Le 7 juin, le ministre britannique des Affaires étrangères, Anthony Crosland, présente l'accord aux députés et remercie le secrétaire général de l'Otan pour ses efforts. Les chalutiers britanniques obtiennent six mois. Ensuite, il leur faudra la permission de l'Islande."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'arme du petit pays",
+        "text": "L'Islande ne pouvait pas gagner une bataille navale. Mais elle accueillait une présence aérienne américaine et une station d'écoute, précieuses pour l'Otan face à l'URSS. Elle a laissé entendre que cette base pouvait être remise en cause. Pour l'Imperial War Museum, la pression de Washington sur Londres est une raison majeure du recul britannique dans les trois conflits."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le prix payé dans les ports",
+        "text": "À la Chambre des communes, les armateurs annoncent 60 chalutiers désarmés et 9 000 emplois perdus. Crosland juge cette estimation sans fondement. Le déclin est pourtant réel sur la durée : Grimsby, qui a abrité la plus grande flotte de pêche du monde, n'en a plus, selon l'Imperial War Museum. Le port reste un grand centre de transformation du poisson."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Dès juin 1976, Crosland juge « clairement irréversible » le mouvement vers les 200 milles et veut que l'Europe l'adopte. Cette limite est aujourd'hui la norme des zones économiques exclusives. C'est dans ce cadre que l'Union européenne et le Royaume-Uni ont fixé, le 18 décembre 2026, leurs droits de pêche pour 2027 : environ 337 248 tonnes pour la flotte européenne. Le cabillaud y figure encore parmi les stocks trop bas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Imperial War Museum – Les guerres de la morue expliquées",
+        "url": "https://www.iwm.org.uk/history/the-cod-wars-explained-the-conflict-between-iceland-and-britain"
+      },
+      {
+        "label": "Parlement britannique, Hansard – Déclaration sur l'accord d'Oslo, 7 juin 1976",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1976/jun/07/iceland-fisheries-dispute"
+      },
+      {
+        "label": "Parlement britannique, Hansard – Réponse sur la rupture des relations, 10 mars 1976",
+        "url": "https://api.parliament.uk/historic-hansard/written-answers/1976/mar/10/iceland-fisheries-dispute-2"
+      },
+      {
+        "label": "NAT, guide islandais – Chronologie des guerres de la morue",
+        "url": "https://nat.is/?p=10749"
+      },
+      {
+        "label": "Université de Vienne – Mémoire sur les conflits de pêche anglo-islandais",
+        "url": "https://utheses-gateway.univie.ac.at/api/document/get/file/40784"
+      },
+      {
+        "label": "Commission européenne – Accord de pêche UE-Royaume-Uni pour 2027, 18 décembre 2026",
+        "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2885_en.pdf"
+      },
+      {
+        "label": "Parlement britannique, Hansard – Déclaration sur l'envoi de la Royal Navy, 21 mai 1973",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1973/may/21/icelandic-fisheries"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que réclamait l'Islande pendant les guerres de la morue ?",
+        "answer": "Une zone de pêche exclusive de plus en plus large autour de l'île : 12 milles en 1958, 50 en 1972, 200 en 1975."
+      },
+      {
+        "question": "Quel moyen de pression l'Islande avait-elle sur le Royaume-Uni dans les années 1970 ?",
+        "answer": "Sa place dans l'Otan : elle accueillait une présence aérienne américaine et une station d'écoute, qu'elle pouvait remettre en cause."
+      },
+      {
+        "question": "Que se passe-t-il le 19 février 1976 entre l'Islande et le Royaume-Uni ?",
+        "answer": "L'Islande rompt ses relations diplomatiques avec Londres, en plein conflit sur la pêche."
+      },
+      {
+        "question": "Quelle norme internationale correspond à la limite réclamée par l'Islande en 1975 ?",
+        "answer": "La zone économique exclusive de 200 milles marins, soit environ 370 km."
+      }
+    ]
+  },
+  {
+    "slug": "volkswagen-octobre-2008-l-action-qui-a-piege-les-vendeurs-a-decouvert",
+    "title": "Volkswagen, octobre 2008 : l'action qui a piégé les vendeurs à découvert",
+    "summary": "En pleine crise financière, Porsche révèle un dimanche qu'il contrôle, directement ou par des options, 74,1 % des actions ordinaires de Volkswagen. Ceux qui pariaient sur la baisse doivent racheter des titres introuvables. Le cours passe d'environ 211 euros à plus de 1 000 euros en deux séances.",
+    "topic": "finance",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 26 octobre 2008, Porsche annonce détenir 42,6 % des actions ordinaires de Volkswagen et des options sur 31,5 % de plus. L'État de Basse-Saxe en possède environ 20 %.",
+      "Le cours passe de 210,85 euros le 24 octobre à plus de 1 005 euros en séance le 28. Volkswagen devient brièvement l'entreprise cotée la plus chère du monde.",
+      "En juillet 2026, la Cour fédérale de justice allemande a rejeté les recours des investisseurs, tout en relevant que le communiqué de 2008 avait pu induire en erreur."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un pari qui semblait évident",
+        "text": "À l'automne 2008, les Bourses s'effondrent. L'action ordinaire Volkswagen, elle, reste chère. De nombreux fonds la vendent à découvert : ils empruntent des titres, les vendent, et comptent les racheter moins cher. Les analystes attendent alors un repli à 140 euros ou moins. Le 20 octobre, les titres prêtés représentent environ 18 % du capital."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le communiqué du dimanche",
+        "text": "Porsche achète des actions Volkswagen depuis 2005. En mars 2008, il dit viser plus de 50 % et dément vouloir 75 %. Le dimanche 26 octobre, il change de discours. Il détient 42,6 % des actions ordinaires et des options réglées en espèces sur 31,5 % supplémentaires, soit 74,1 %. Il vise désormais 75 % en 2009. La Basse-Saxe, actionnaire public, possède environ 20 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus assez d'actions pour tout le monde",
+        "text": "Le marché fait le calcul. Selon une étude de quatre économistes, à peine 5,6 % des titres circulent encore librement, au mieux. C'est bien moins que ce que les vendeurs à découvert doivent rendre. Tous veulent racheter en même temps. Le titre, à 210,85 euros le vendredi, finit à 471 euros le lundi. Le mardi 28, il dépasse 1 005 euros en séance. Le mercredi, il retombe à 517 euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pertes en milliards",
+        "text": "La même étude évalue les pertes des vendeurs à découvert à plus de 20 milliards d'euros et le gain de Porsche à au moins 6 milliards. Ce sont des estimations. Porsche ne prendra pas pour autant le pouvoir : on parle aujourd'hui de sa « tentative » de rachat de Volkswagen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix-huit ans de procédure",
+        "text": "Des investisseurs accusent Porsche d'avoir caché ses plans. Quarante plaignants, surtout des fonds américains, réclament 5,4 milliards d'euros, selon Porsche SE. Le 21 juillet 2026, la Cour fédérale de justice rejette leurs recours, une décision rendue publique le 30 septembre. Le communiqué d'octobre 2008 a pu tromper sur l'état du marché, mais cela ne suffit pas à établir une tromperie contraire aux bonnes mœurs, condition posée par le droit allemand. Les griefs de concurrence n'ont pas été examinés dans cette procédure."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode apprend",
+        "text": "Un cours peut s'envoler sans que l'entreprise vaille davantage : il suffit que des acheteurs obligés se disputent trop peu de titres. C'est ce qu'on appelle un « short squeeze ». L'affaire montre aussi le poids des options réglées en espèces, qui laissaient le marché ignorer l'exposition réelle de Porsche."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "La décision de 2026 clôt l'essentiel du dossier civil au moment où la vente à découvert reste un outil courant des marchés. Le risque n'a pas changé : une action achetée ne peut perdre que sa mise, une action vendue à découvert expose à une perte sans plafond."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Porsche SE – Communiqué du 26 octobre 2008",
+        "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-heads-for-domination-agreement-1"
+      },
+      {
+        "label": "Allen, Haas, Nowak, Tengulov – Étude sur le short squeeze de Volkswagen",
+        "url": "https://feeds.usi.ch/documents/attachment/2670/market-efficiency-and-limits-to-arbitrage.pdf"
+      },
+      {
+        "label": "Harvard Law School Forum – Résumé de l'étude, septembre 2021",
+        "url": "https://corpgov.law.harvard.edu/2021/09/15/market-efficiency-and-limits-to-arbitrage-evidence-from-the-volkswagen-short-squeeze/"
+      },
+      {
+        "label": "Legal Tribune Online – La Cour fédérale clôt l'affaire Porsche-VW, 30 septembre 2026",
+        "url": "https://www.lto.de/recht/nachrichten/n/bgh-iizb2122-porsche-vw-uebernahme-musterverfahren-anleger-kapitalmarkt"
+      },
+      {
+        "label": "Beck-aktuell – Décision II ZB 21/22, 30 septembre 2026",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-iizb2122-anleger-porsche-vw-musterverfahren-2026-09-30"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un « short squeeze » ?",
+        "answer": "Une envolée du cours provoquée par des vendeurs à découvert obligés de racheter en même temps des actions devenues trop rares."
+      },
+      {
+        "question": "Que révèle Porsche le 26 octobre 2008 ?",
+        "answer": "Qu'il contrôle 74,1 % des actions ordinaires de Volkswagen, dont 42,6 % en direct et 31,5 % par des options."
+      },
+      {
+        "question": "Pourquoi les actions Volkswagen étaient-elles si rares en octobre 2008 ?",
+        "answer": "Porsche et la Basse-Saxe en tenaient la quasi-totalité : au mieux 5,6 % des titres circulaient librement."
+      },
+      {
+        "question": "Qu'a décidé la Cour fédérale de justice allemande en juillet 2026 ?",
+        "answer": "Elle a rejeté les recours des investisseurs contre Porsche, tout en jugeant que son communiqué avait pu induire en erreur."
+      }
+    ]
+  },
+  {
+    "slug": "nummi-1984-toyota-relance-une-usine-perdue-de-general-motors-avec-ses-ouvriers",
+    "title": "NUMMI, 1984 : Toyota relance une usine perdue de General Motors avec ses ouvriers",
+    "summary": "En Californie, General Motors ferme en 1982 une usine minée par l'absentéisme et les conflits. Deux ans plus tard, Toyota la relance avec lui, en réembauchant surtout les mêmes ouvriers. La qualité rejoint vite celle du Japon. General Motors, lui, peinera à copier la recette.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À Fremont, environ 85 % des quelque 2 200 ouvriers recrutés par NUMMI venaient de l'ancienne usine General Motors, fermée en 1982.",
+      "L'absentéisme est passé d'environ 25 % à la fermeture à 2,5 % en moyenne pendant les quatre premières années de NUMMI, selon une étude de cas de Paul Adler.",
+      "L'usine a fermé en avril 2010, après le retrait de General Motors. Tesla l'a achetée la même année pour 42 millions de dollars."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine à bout",
+        "text": "L'usine de Fremont, en Californie, ouvre en 1962. Ses ouvriers la surnomment « le cuirassé ». Grèves, absences, alcool, sabotages : sa réputation est désastreuse. Des voitures sortent sans volant ou avec un moteur monté à l'envers, selon une enquête de l'émission de radio américaine This American Life. General Motors ferme le site en 1982."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mariage inattendu",
+        "text": "En février 1983, General Motors et Toyota s'entendent sur une entreprise commune, NUMMI. Chacun apporte 100 millions de dollars. Le syndicat automobile UAW reste dans l'usine. Sur quelque 2 200 ouvriers embauchés, environ 85 % viennent de l'ancien site. Certains partent se former au Japon. La première voiture, une Chevrolet Nova, sort en décembre 1984."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le droit d'arrêter la chaîne",
+        "text": "L'organisation change du tout au tout. Les ouvriers travaillent en équipes et changent de poste. Environ 80 classifications d'emploi sont ramenées à trois. Surtout, chacun peut tirer un cordon pour arrêter la chaîne en cas de problème. L'entreprise s'engage à ne pas licencier, sauf crise économique grave. En 1987-1988, elle garde 264 salariés en surnombre et les forme."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les chiffres basculent",
+        "text": "Selon l'étude de cas de Paul Adler, professeur en Californie, l'absentéisme tombe d'environ 25 % à 2,5 %. Il faut 20,8 heures de travail par véhicule chez NUMMI en 1986, contre 43,1 dans l'ancienne usine en 1978 et 18,0 chez Toyota à Takaoka. Ces données brutes ne tiennent pas compte des différences entre les modèles. Dès 1987, la qualité égale celle de Toyota, d'après une équipe de l'université UCLA."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une leçon mal apprise",
+        "text": "General Motors envoie des cadres apprendre sur place. Mais sa tentative de transposition à Van Nuys, en Californie, échoue, et l'usine ferme en 1992. Le groupe fait faillite en 2009 et quitte NUMMI. Toyota juge alors le site non viable. Il ferme en avril 2010, avec environ 4 700 emplois. Tesla achète l'usine pour 42 millions de dollars."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Miracle ou contrainte ?",
+        "text": "L'histoire suggère que l'organisation pesait plus que les personnes. Mais la peur du chômage a sans doute compté aussi : ces ouvriers venaient de perdre leur emploi. Et le modèle a un revers discuté par les chercheurs, un rythme soutenu et des tâches très standardisées."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 23 décembre 2026, l'agence Reuters, citant une source anonyme, a rapporté que Toyota proposait à Nissan sa technologie hybride. Toyota exclut une alliance en capital et ne confirme pas de discussions. NUMMI rappelle qu'entre constructeurs, partager une technique ne suffit pas : c'est une façon de travailler qu'il faut transmettre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MIT Sloan Management Review – La transformation culturelle de NUMMI",
+        "url": "https://sloanreview.mit.edu/article/cultural-transformation-at-nummi"
+      },
+      {
+        "label": "Tesla, via la SEC – Rapport trimestriel, novembre 2010",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000119312510259068/d10q.htm"
+      },
+      {
+        "label": "Reuters, via Khaleej Times – Toyota et Nissan en discussion, 23 décembre 2026",
+        "url": "https://www.khaleejtimes.com/business/toyota-and-nissan-in-talks-on-engine-cooperation-source-says"
+      },
+      {
+        "label": "This American Life – NUMMI, transcription de l'émission, mars 2010",
+        "url": "https://www.thisamericanlife.org/403/transcript"
+      },
+      {
+        "label": "Paul Adler, université de Californie du Sud – Étude de cas sur NUMMI",
+        "url": "https://faculty.marshall.usc.edu/Paul-Adler/research/NUMMI%28ROB%29-1.pdf"
+      },
+      {
+        "label": "IndustryWeek – Toyota to End Production at California Plant, août 2009",
+        "url": "https://www.industryweek.com/public-policy/toyota-end-production-california-plant"
+      },
+      {
+        "label": "Toyota – Fin de la production à NUMMI, avril 2010",
+        "url": "https://global.toyota/en/detail/337166/"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "absenteisme-fremont",
+        "kind": "comparaison",
+        "headline": "Mêmes murs, presque les mêmes ouvriers, beaucoup moins d'absents",
+        "source": {
+          "label": "Paul Adler, université de Californie du Sud – Étude de cas sur NUMMI",
+          "url": "https://faculty.marshall.usc.edu/Paul-Adler/research/NUMMI%28ROB%29-1.pdf"
+        },
+        "asOf": "1988-12-31",
+        "note": "Estimations d'une étude de cas. Une autre étude, de l'université UCLA, donne plutôt 20 % d'absents à l'époque de General Motors.",
+        "imageQuery": "empty factory lockers",
+        "items": [
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Absentéisme sous General Motors",
+            "scope": "Usine de Fremont",
+            "period": "À la fermeture, 1982",
+            "denominator": "effectif ouvrier",
+            "decimals": 1
+          },
+          {
+            "value": 2.5,
+            "unit": "%",
+            "label": "Absentéisme chez NUMMI",
+            "scope": "Usine de Fremont",
+            "period": "Quatre premières années",
+            "denominator": "effectif ouvrier",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "heures-par-voiture",
+        "kind": "comparaison",
+        "headline": "Bien moins d'heures de travail pour faire une voiture",
+        "source": {
+          "label": "Paul Adler, université de Californie du Sud – Étude de cas sur NUMMI",
+          "url": "https://faculty.marshall.usc.edu/Paul-Adler/research/NUMMI%28ROB%29-1.pdf"
+        },
+        "asOf": "1986-12-31",
+        "note": "Données brutes, sans correction des différences entre modèles et équipements.",
+        "imageQuery": "car body welding line",
+        "items": [
+          {
+            "value": 43.1,
+            "unit": "heures",
+            "label": "Travail par véhicule, General Motors",
+            "scope": "Ancienne usine de Fremont",
+            "period": "1978",
+            "decimals": 1
+          },
+          {
+            "value": 20.8,
+            "unit": "heures",
+            "label": "Travail par véhicule, NUMMI",
+            "scope": "Fremont",
+            "period": "1986",
+            "decimals": 1
+          },
+          {
+            "value": 18,
+            "unit": "heures",
+            "label": "Travail par véhicule, Toyota",
+            "scope": "Takaoka, Japon",
+            "period": "1986",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'était NUMMI ?",
+        "answer": "Une entreprise commune de General Motors et Toyota, installée à Fremont, en Californie, dans une ancienne usine de General Motors."
+      },
+      {
+        "question": "D'où venaient les ouvriers de NUMMI ?",
+        "answer": "Environ 85 % des ouvriers embauchés venaient de l'ancienne usine General Motors fermée en 1982."
+      },
+      {
+        "question": "Que pouvait faire chaque ouvrier de NUMMI en cas de problème sur la chaîne ?",
+        "answer": "Tirer un cordon pour arrêter la chaîne, au lieu de laisser passer le défaut."
+      },
+      {
+        "question": "Qu'est devenue l'usine de Fremont après sa fermeture en 2010 ?",
+        "answer": "Tesla l'a achetée la même année, pour 42 millions de dollars."
+      }
+    ]
+  },
+  {
     "slug": "gps-1er-mai-2000-la-nuit-ou-washington-a-cesse-de-degrader-le-signal-des-civils",
     "title": "GPS, 1er mai 2000 : la nuit où Washington a cessé de dégrader le signal des civils",
     "summary": "Pendant des années, l'armée américaine a volontairement dégradé le GPS offert aux civils. Le 1er mai 2000, le président Bill Clinton fait arrêter ce procédé. La position devient jusqu'à dix fois plus précise. Un récit qui corrige aussi une légende : le GPS n'est pas devenu civil après un drame aérien de 1983.",

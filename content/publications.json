@@ -1,5 +1,929 @@
 [
   {
+    "slug": "ukraine-une-heure-apres-la-treve-de-noel-des-missiles-russes-frappent-kiev",
+    "title": "Ukraine : une heure après la trêve de Noël, des missiles russes frappent Kiev",
+    "summary": "Dans la nuit du 25 au 26 décembre 2026, la Russie a tiré des missiles balistiques sur Kiev, environ une heure après la fin d'une trêve de 48 heures. Les autorités ukrainiennes comptent un mort et au moins 13 blessés dans la capitale. Une partie de la ville a perdu l'eau et l'électricité. Deux autres trêves restent prévues pour le Nouvel An et le Noël orthodoxe. Faits tirés de Reuters, de l'AP, d'Al Jazeera, du Kyiv Independent et de Focus.ua.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La trêve a expiré le 25 décembre à 21 h 01 GMT, soit 22 h 01 à Paris. Le maire de Kiev a signalé l'attaque environ une heure plus tard.",
+      "Le bilan à Kiev est d'un mort et de 13 blessés selon les secours ; le maire parle de 14 blessés. Ces chiffres peuvent évoluer.",
+      "Le Kremlin a refusé de prolonger la trêve sans interruption. Deux nouvelles pauses de 48 heures sont prévues autour du 1er et du 7 janvier."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une heure de répit",
+        "text": "La trêve de Noël s'est arrêtée le vendredi 25 décembre 2026 à 21 h 01 GMT. Environ une heure plus tard, le maire de Kiev, Vitali Klitschko, a annoncé une attaque de missiles balistiques et demandé aux habitants de rester aux abris. Le Kyiv Independent situe les premières explosions à 0 h 05, heure locale, puis une seconde série à 2 h 15."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mort, des blessés et des quartiers sans eau",
+        "text": "Un homme de 52 ans est mort à l'hôpital. Les secours comptent 13 blessés, le maire 14. Les frappes ont coupé l'eau sur la rive gauche du Dniepr et dans une partie de la rive droite. Plusieurs quartiers ont aussi perdu l'électricité. Un immeuble de cinq étages a été endommagé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les deux armées",
+        "text": "L'armée de l'air ukrainienne parle de 73 drones russes lancés dans la nuit, dont 56 détruits ou neutralisés. Elle signale aussi des missiles balistiques, sans donner leur nombre selon Reuters. Le ministère russe de la Défense dit avoir touché une centrale électrique et affirme qu'elle alimentait l'armée ukrainienne. Ces déclarations viennent de deux camps en guerre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une trêve jugée globalement respectée",
+        "text": "Le commandement de l'armée américaine en Europe estime que les deux camps ont globalement respecté la pause : pas d'attaque massive, mais des combats sur le front. Moscou et Kiev s'accusent pourtant de nombreuses violations. Volodymyr Zelensky voulait prolonger l'arrêt des combats pendant toute la période des fêtes. Le Kremlin a refusé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi viser l'énergie en hiver",
+        "text": "Une centrale qui produit à la fois du courant et de la chaleur alimente aussi des logements. Quand l'électricité manque, les pompes qui distribuent l'eau peuvent s'arrêter. Une seule frappe peut donc priver des habitants de plusieurs services à la fois, même loin du front."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et les deux prochaines trêves ?",
+        "text": "Deux pauses de 48 heures sont prévues, du 31 décembre au 2 janvier puis du 6 au 8 janvier. La reprise rapide des frappes montre qu'une trêve courte peut réduire les attaques sans rapprocher la paix. Rien ne dit encore si les deux suivantes seront respectées."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Boursorama — Attaque de missiles contre Kyiv après la fin de la trêve, 26 décembre 2026",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-attaque-de-missiles-contre-kyiv-apres-la-fin-de-la-treve-de-noel-a4eb6ab60fb2a32f245782d94c6b2f33"
+      },
+      {
+        "label": "AP via The Times of Israel — Russian strikes on Kyiv at end of Christmas truce, 26 décembre 2026",
+        "url": "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say"
+      },
+      {
+        "label": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, 26 décembre 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      },
+      {
+        "label": "The Kyiv Independent — Russia attacks shortly after Christmas ceasefire ends, 26 décembre 2026",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+        "label": "Focus.ua — Bilan des frappes du 26 décembre en Ukraine",
+        "url": "https://focus.ua/uk/voennye-novosti/779514-obstril-ukrajini-26-grudnya-zagibli-u-kiyevi-ta-zaporizhzhi-ruynuvannya-v-regionah"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "dataCards": [
+      {
+        "id": "drones-nuit-26-decembre",
+        "kind": "comparaison",
+        "headline": "Dans la nuit, 56 des 73 drones russes ont été détruits, selon Kiev",
+        "source": {
+          "label": "Reuters via Boursorama — Attaque de missiles contre Kyiv après la fin de la trêve, 26 décembre 2026",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-attaque-de-missiles-contre-kyiv-apres-la-fin-de-la-treve-de-noel-a4eb6ab60fb2a32f245782d94c6b2f33"
+        },
+        "asOf": "2026-12-26",
+        "note": "Chiffres de l'armée de l'air ukrainienne. Le nombre de missiles n'est pas donné.",
+        "imageQuery": "night sky searchlights",
+        "items": [
+          {
+            "value": 73,
+            "unit": "drones",
+            "label": "Drones lancés",
+            "scope": "Ukraine",
+            "period": "nuit du 25 au 26 décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 56,
+            "unit": "drones",
+            "label": "Drones détruits",
+            "scope": "Ukraine",
+            "period": "nuit du 25 au 26 décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-treves-des-fetes",
+        "kind": "explication",
+        "headline": "Trois pauses de deux jours, sans continuité entre elles",
+        "source": {
+          "label": "Reuters via Boursorama — Attaque de missiles contre Kyiv après la fin de la trêve, 26 décembre 2026",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-attaque-de-missiles-contre-kyiv-apres-la-fin-de-la-treve-de-noel-a4eb6ab60fb2a32f245782d94c6b2f33"
+        },
+        "asOf": "2026-12-26",
+        "imageQuery": "snowy orthodox church",
+        "steps": [
+          {
+            "label": "24 au 26 décembre",
+            "text": "Première trêve, pour Noël. Elle est terminée et les frappes ont repris.",
+            "nature": "fait"
+          },
+          {
+            "label": "31 décembre au 2 janvier",
+            "text": "Deuxième trêve prévue, pour le Nouvel An.",
+            "nature": "fait"
+          },
+          {
+            "label": "6 au 8 janvier",
+            "text": "Troisième trêve prévue, pour le Noël orthodoxe.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Combien de temps a duré la trêve de Noël 2026 entre la Russie et l'Ukraine ?",
+        "answer": "48 heures. Elle a expiré le 25 décembre 2026 à 21 h 01 GMT."
+      },
+      {
+        "question": "Pourquoi une frappe sur l'énergie peut-elle aussi couper l'eau ?",
+        "answer": "Parce que les pompes qui distribuent l'eau peuvent s'arrêter quand l'électricité manque."
+      }
+    ]
+  },
+  {
+    "slug": "japon-un-budget-record-de-151-660-milliards-de-yens-dont-pres-d-un-quart-pour-la",
+    "title": "Japon : un budget record de 151 660 milliards de yens, dont près d'un quart pour la dette",
+    "summary": "Le gouvernement japonais a adopté le 25 décembre 2026 un projet de budget de 151 660 milliards de yens, environ 937 milliards de dollars, pour l'année qui commence en avril 2027. C'est près de 30 000 milliards de plus que le budget initial en cours, mais une partie de la hausse vient d'un changement de présentation. La remontée des taux alourdit le coût de la dette. Le Parlement doit encore voter le texte. Faits tirés de Reuters, de Xinhua, de Garowe Online et d'Aju Press.",
+    "topic": "economie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le projet atteint 151 660 milliards de yens, un record pour la troisième année de suite. Il doit encore être voté par le Parlement.",
+      "La dette coûterait 34 670 milliards de yens, 10,8 % de plus. Le gouvernement prévoit désormais un taux d'intérêt de 3,9 %, contre 3,0 % dans le budget précédent.",
+      "Le gouvernement limite les nouveaux emprunts à 39 510 milliards de yens, en misant sur des recettes fiscales record de 99 760 milliards."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le plus gros budget initial du pays",
+        "text": "Le gouvernement de Sanae Takaichi a adopté le projet le vendredi 25 décembre 2026. Il porte sur l'année budgétaire 2027, qui commence en avril. Le total dépasse de près de 30 000 milliards de yens celui du budget initial de 2026, fixé à 122 300 milliards. C'est la plus forte hausse jamais enregistrée d'un budget initial à l'autre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où va l'argent",
+        "text": "La protection sociale, dont les retraites et les soins, reçoit 41 470 milliards de yens, en hausse de 6,2 %. La défense atteint 13 390 milliards. Un nouveau programme d'investissement reçoit 7 910 milliards du budget général. Le service de la dette, c'est-à-dire les intérêts et les remboursements, prend 34 670 milliards."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des recettes record, malgré une baisse de taxe",
+        "text": "Le gouvernement attend 99 760 milliards de yens d'impôts, contre environ 94 100 milliards cette année. Il prévoit pourtant de réduire pendant deux ans la taxe sur la consommation des produits alimentaires, à partir d'avril 2027. Koji Hamada, de Daiwa Securities, juge la prévision de recettes « considérablement optimiste »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une hausse à lire avec prudence",
+        "text": "Tout n'est pas une dépense nouvelle. Une partie des sommes votées d'habitude en cours d'année, dans des budgets supplémentaires, figure maintenant dans le budget de départ. Comparer seulement les deux budgets initiaux exagère donc l'augmentation réelle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi des taux plus hauts pèsent peu à peu",
+        "text": "Un État ne paie pas tout de suite le nouveau taux sur l'ensemble de sa dette. Il le paie sur les emprunts récents et sur ceux qu'il renouvelle. La facture grossit donc avec retard. En février, le ministère des Finances estimait que le service de la dette pourrait atteindre 41 300 milliards de yens en 2029."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Le pari de la croissance",
+        "text": "Le plan tient si l'activité et les prix continuent de gonfler les impôts. Si l'économie ralentit, l'État aura moins de marge, alors que ses intérêts continueront de monter. L'agence Kyodo relève aussi que le financement de la baisse de taxe n'est pas clairement établi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Yahoo Finance — Japan's cabinet approves record budget, 25 décembre 2026",
+        "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html"
+      },
+      {
+        "label": "Xinhua — Japan's Cabinet approves record draft budget for FY 2027, 25 décembre 2026",
+        "url": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"
+      },
+      {
+        "label": "Garowe Online — Japan approves record budget as debt costs climb, 26 décembre 2026",
+        "url": "https://www.garoweonline.com/en/business/markets/japan-approves-record-yen1516-trillion-budget-as-debt-costs-climb"
+      },
+      {
+        "label": "Aju Press — Japan approves record 151.7 trillion-yen budget, 25 décembre 2026",
+        "url": "https://www.ajupress.com/view/20261225110645391"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-25",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le service de la dette d'un État ?",
+        "answer": "Ce sont les intérêts et les remboursements qu'il paie sur ses emprunts."
+      },
+      {
+        "question": "Pourquoi une hausse des taux alourdit-elle la dette avec retard ?",
+        "answer": "Parce que l'État paie le nouveau taux seulement sur les emprunts récents et sur ceux qu'il renouvelle."
+      }
+    ]
+  },
+  {
+    "slug": "chine-la-banque-centrale-met-en-garde-les-gros-acheteurs-de-dette-publique",
+    "title": "Chine : la banque centrale met en garde les gros acheteurs de dette publique",
+    "summary": "La banque centrale chinoise a publié le 25 décembre 2026 le compte rendu de sa réunion trimestrielle. Elle y promet de surveiller les « comportements de transaction irrationnels » des grands investisseurs sur le marché obligataire. Dix jours plus tôt, le taux de l'emprunt d'État à dix ans était passé pour la première fois sous 1,5 %. Elle garde une politique plutôt souple, sans annoncer de baisse de taux. Faits tirés de Reuters, de National Business Daily, de l'agence CNA et de BigGo Finance.",
+    "topic": "finance",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La banque centrale veut évaluer le marché obligataire et surveiller les comportements qu'elle juge irrationnels chez les grands investisseurs.",
+      "Le 15 décembre 2026, le taux de l'emprunt d'État chinois à dix ans est descendu à 1,4905 % en séance, sous 1,5 % pour la première fois.",
+      "Le texte cite les taux directeurs et les réserves obligatoires des banques parmi les outils disponibles, sans annoncer de baisse."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un avertissement en quelques mots",
+        "text": "Le comité de politique monétaire de la Banque populaire de Chine s'est réuni le 19 décembre 2026. Son compte rendu a été publié le 25. Il demande d'évaluer le marché obligataire et de suivre de près les comportements de transaction irrationnels des principaux investisseurs. Il ne nomme personne et n'annonce pas de sanction dans les articles consultés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux au plus bas",
+        "text": "Le 15 décembre, le taux de l'emprunt d'État à dix ans a touché 1,4905 % en séance. C'était son premier passage sous 1,5 %. Les taux des emprunts de trois mois à trente ans étaient tous inférieurs à 2 %, selon National Business Daily."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un taux bas peut inquiéter",
+        "text": "Quand beaucoup d'investisseurs achètent des obligations, leur prix monte et leur taux baisse. Si le mouvement s'inverse, les prix chutent et ceux qui ont acheté cher perdent de l'argent. Plus les grands acteurs ont pris la même position, plus la correction peut être brutale. C'est ce risque collectif que vise une surveillance dite « macroprudentielle »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui a changé dans le texte",
+        "text": "Selon l'équipe de l'économiste Ming Ming, chez CITIC Securities, le compte rendu précédent parlait de l'évolution des taux à long terme. Celui-ci vise les opérations des grands investisseurs. La promesse de renforcer l'action « contracyclique », c'est-à-dire de soutenir l'activité quand elle faiblit, a disparu."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une baisse à venir ?",
+        "text": "Le texte cite explicitement les taux directeurs, les réserves obligatoires et les opérations de marché. Les réserves obligatoires sont l'argent que les banques doivent garder de côté ; les réduire libère des fonds. Mais CITIC Securities n'y voit pas la confirmation d'une baisse immédiate, et Wang Qing, de Dongfang Jincheng, la juge peu probable à court terme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Yahoo Finance — China's central bank vows financial market stability, 25 décembre 2026",
+        "url": "https://finance.yahoo.com/economy/policy/articles/chinas-central-bank-vows-maintain-110605873.html"
+      },
+      {
+        "label": "National Business Daily — La banque centrale et le marché obligataire, 25 décembre 2026 (en chinois)",
+        "url": "https://www.nbd.com.cn/articles/2026-12-25/4687899.html"
+      },
+      {
+        "label": "CNA via Economic Daily News — Réunion de la banque centrale chinoise, 25 décembre 2026 (en chinois)",
+        "url": "https://money.udn.com/money/story/5603/9962752"
+      },
+      {
+        "label": "BigGo Finance — PBOC Monetary Policy Committee sets tone for Q4, 25 décembre 2026",
+        "url": "https://finance.biggo.com/news/e481a723-e636-4e88-8456-19606e7d149e"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-25",
+    "flashcards": [
+      {
+        "question": "Pourquoi le taux d'une obligation baisse-t-il quand son prix monte ?",
+        "answer": "Quand beaucoup d'investisseurs achètent des obligations, leur prix monte et leur taux baisse. Les deux évoluent en sens inverse."
+      },
+      {
+        "question": "Que sont les réserves obligatoires des banques ?",
+        "answer": "C'est l'argent que les banques doivent garder de côté. Les réduire libère des fonds."
+      }
+    ]
+  },
+  {
+    "slug": "puces-memoire-sk-hynix-place-jusqu-a-10-milliards-de-dollars-dans-un-fonds-dedie",
+    "title": "Puces mémoire : SK hynix place jusqu'à 10 milliards de dollars dans un fonds dédié à l'IA",
+    "summary": "Le fabricant coréen de puces SK hynix a annoncé le 24 décembre 2026 qu'il verserait jusqu'à 10 milliards de dollars dans un fonds consacré à l'intelligence artificielle et aux semi-conducteurs. L'argent sera versé en 2027, chaque trimestre. Ce n'est pas une nouvelle usine : le groupe cherche à faire fructifier les énormes bénéfices tirés de ses mémoires. Le lieu des investissements n'est pas décidé. Faits tirés du Seoul Economic Daily, de DigitalToday et d'Analytics India Magazine.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "SK hynix engagera au maximum 10 milliards de dollars, environ 13 400 milliards de wons, dans un fonds extérieur au groupe en 2027.",
+      "Le montant est un plafond. La somme et le calendrier peuvent changer, et ni le pays du fonds ni les cibles ne sont fixés.",
+      "Le groupe a dégagé 83 300 milliards de wons de bénéfice d'exploitation au troisième trimestre 2026, grâce à la demande de mémoires pour l'IA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un chèque étalé sur 2027",
+        "text": "Le conseil d'administration de SK hynix a approuvé le projet le 23 décembre 2026. L'entreprise l'a rendu public le lendemain dans un document boursier. Elle versera l'argent en espèces, chaque trimestre, de janvier à décembre 2027. Le fonds sera créé à l'extérieur du groupe, qui investira donc de façon indirecte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Beaucoup de points encore ouverts",
+        "text": "Les 10 milliards de dollars sont une limite, pas une dépense certaine. Le pays où sera installé le fonds et les régions visées ne sont pas décidés. Des discussions sont en cours avec un gestionnaire professionnel, mais aucun contrat n'est signé, selon DigitalToday."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'où vient l'argent",
+        "text": "SK hynix fabrique notamment des mémoires HBM, des puces empilées qui alimentent très vite en données les processeurs d'IA. Au troisième trimestre 2026, son chiffre d'affaires a atteint 104 600 milliards de wons. Son bénéfice d'exploitation s'est élevé à 83 300 milliards. À la fin du trimestre, sa trésorerie dépassait ses dettes financières de 98 700 milliards de wons."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Placer plutôt que construire",
+        "text": "Un fabricant de puces dépense d'habitude ses bénéfices en usines et en machines. SK hynix assure que ce fonds ne réduira ni ses investissements industriels ni l'argent rendu aux actionnaires. L'intérêt est de gagner aussi sur la croissance de ses clients et partenaires. Le risque est de dépendre deux fois du même secteur : si l'IA ralentit, les ventes et les placements peuvent baisser ensemble."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un groupe déjà habitué à investir",
+        "text": "En janvier 2026, SK hynix avait déjà engagé jusqu'à 10 milliards de dollars dans une société américaine d'investissement dans l'IA, aujourd'hui appelée HYAICO. En 2018, il avait mis 395 milliards de yens dans le rachat du fabricant japonais de mémoires Kioxia. Il a récupéré toute sa mise au premier semestre 2026."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faudra suivre",
+        "text": "Le choix du gestionnaire et des premières cibles dira si le fonds soutient la filière des puces ou s'il sert surtout de placement financier. Le montant réellement versé en 2027 pourrait rester sous le plafond."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Seoul Economic Daily — SK hynix to Invest 13.4 Trillion Won in AI, Chip Fund, 24 décembre 2026",
+        "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund"
+      },
+      {
+        "label": "DigitalToday — SK hynix to commit up to $10 billion to AI, semiconductor fund, 24 décembre 2026",
+        "url": "https://www.digitaltoday.co.kr/en/view/143636/sk-hynix-to-commit-100-billion-dollars-to-ai-semiconductor-fund-investment-region-undecided"
+      },
+      {
+        "label": "Analytics India Magazine — SK hynix opens $10 bn AI and chip fund, 24 décembre 2026",
+        "url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "À quoi servent les mémoires HBM ?",
+        "answer": "Ce sont des puces empilées qui alimentent très vite en données les processeurs d'intelligence artificielle."
+      }
+    ]
+  },
+  {
+    "slug": "cuivre-les-fonderies-chinoises-paient-pour-travailler-et-renoncent-encore-a-un",
+    "title": "Cuivre : les fonderies chinoises paient pour travailler et renoncent encore à un tarif",
+    "summary": "Les grandes fonderies de cuivre chinoises ont décidé le 24 décembre 2026 de ne pas fixer de tarif indicatif pour début 2027, pour le huitième trimestre de suite. D'habitude, les mines les paient pour transformer leur minerai. Mais il manque tellement de minerai que c'est l'inverse : les fonderies versaient environ 172 dollars par tonne mi-décembre. L'information vient de deux sources anonymes. Faits tirés de Mining South East Europe, de Finimize, de Shanghai Metals Market et de Briefs Finance.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Environ deux douzaines de producteurs chinois se sont réunis à Shanghai et n'ont pas fixé de tarif de traitement pour le premier trimestre 2027.",
+      "Le 18 décembre 2026, le tarif au comptant était de moins 172 dollars la tonne selon Argus : la fonderie paie la mine, au lieu d'être payée.",
+      "Les fonderies chinoises proposent de réduire leur production d'au moins 10 % de leur capacité. En novembre, la production de cuivre raffiné a déjà reculé de 1,9 % sur un an."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Huit trimestres sans repère",
+        "text": "Le groupement d'achat des fonderies chinoises s'est réuni à Shanghai le jeudi 24 décembre 2026. Il n'a pas donné de tarif indicatif pour les achats de minerai du premier trimestre 2027. Deux personnes informées de la décision l'ont rapporté à la presse. Le groupement réunit environ deux douzaines de producteurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment un tarif peut devenir négatif",
+        "text": "Une mine vend un concentré, une poudre de minerai enrichie en cuivre. La fonderie le transforme en métal et retient normalement des frais de traitement. Quand le concentré abonde, ces frais montent. Quand il manque, les fonderies se font concurrence et les frais baissent. Sous zéro, la fonderie paie pour obtenir du travail."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trop d'usines, pas assez de minerai",
+        "text": "Les capacités de fonderie ont grandi plus vite que l'offre des mines. De janvier à octobre 2026, la Chine a importé 24,15 millions de tonnes de concentré, 3,82 % de moins qu'un an plus tôt. Le Chili et le Pérou en ont fourni 54,3 %. Le tarif s'est un peu redressé en décembre, car des fonderies en maintenance achetaient moins."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi elles ne ferment pas",
+        "text": "Le traitement du minerai donne aussi de l'acide sulfurique, vendu à d'autres industries. Cette vente a compensé une partie des pertes. Mais le prix de l'acide a baissé ces derniers mois, ce qui réduit cette protection."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bras de fer avec Antofagasta",
+        "text": "Les fonderies négocient aussi les contrats annuels de 2027 avec le groupe minier chilien Antofagasta. Le tarif annuel de référence était de 21,25 dollars la tonne en 2025, puis de zéro en 2026. Fin novembre, Antofagasta demandait environ moins 200 dollars la tonne, selon Briefs Finance. Les discussions durent depuis plus d'un mois."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Moins de métal en 2027 ?",
+        "text": "Un tarif annuel négatif obligerait les fonderies à payer même si le marché se détend. Cela pourrait les pousser à produire moins de cuivre raffiné. La baisse de 10 % reste toutefois une proposition : rien ne garantit qu'elle sera appliquée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mining South East Europe — China's copper smelters skip fee guidance, 25 décembre 2026",
+        "url": "https://www.miningsee.eu/chinas-copper-smelters-skip-fee-guidance-for-eighth-straight-quarter/"
+      },
+      {
+        "label": "Finimize — China's copper smelters skip fee guidance, 24 décembre 2026",
+        "url": "https://finimize.com/content/chinas-copper-smelters-skip-fee-guidance-for-eighth-straight-quarter"
+      },
+      {
+        "label": "Shanghai Metals Market — China smelters plan feed cut, 15 décembre 2026",
+        "url": "https://news.metal.com/newscontent/SCXMLICSO3UNLJ56J2XG5QGXAD3C2CZTFT3LFYY-china-smelters-plan-feed-cut-chile-peru-ship-54-of-imports"
+      },
+      {
+        "label": "Briefs Finance — Antofagasta seeks deeply negative 2027 fees, 24 novembre 2026",
+        "url": "https://www.briefs.co/news/antofagasta-and-china-s-smelters-dig-in-as-miner-pushes-for/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Que signifie un tarif de traitement négatif pour une fonderie de cuivre ?",
+        "answer": "La fonderie paie la mine pour obtenir du minerai, au lieu d'être payée pour le transformer."
+      }
+    ]
+  },
+  {
+    "slug": "mexique-douze-centrales-solaires-et-eoliennes-confiees-au-prive-sous-controle-de",
+    "title": "Mexique : douze centrales solaires et éoliennes confiées au privé, sous contrôle de l'État",
+    "summary": "Le Mexique a retenu le 21 décembre 2026 douze projets d'électricité renouvelable, pour 2 701 mégawatts et 3,516 milliards de dollars d'investissements prévus. Des entreprises privées paieront la construction, mais la compagnie publique CFE restera propriétaire des centrales. Avec un premier tour en juin, 46 projets sont attribués. Les chantiers doivent commencer en 2027. Faits tirés d'El Financiero, d'Expansión et de La Jornada, d'après un communiqué des autorités mexicaines.",
+    "topic": "energie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Douze projets sont retenus sur 291 candidatures : onze centrales solaires et un parc éolien, pour 2 701 mégawatts.",
+      "Le privé finance, l'État garde la propriété des centrales et leur achète l'électricité par contrat, selon La Jornada.",
+      "Le Mexique veut produire 38 % de son électricité avec des énergies renouvelables en 2030. Un dernier appel à projets est prévu le 15 janvier 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Douze gagnants sur 291 dossiers",
+        "text": "Les autorités mexicaines ont rendu leur décision le 21 décembre 2026. Elles ont choisi onze centrales solaires et un parc éolien. Ensemble, ces projets représentent 2 701 mégawatts et 3,516 milliards de dollars. Environ 4,1 % des dossiers déposés ont été retenus."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un second tour après celui de juin",
+        "text": "Un premier appel avait déjà abouti à 34 projets, pour 6 502 mégawatts. Le total atteint donc 46 projets, 9 203 mégawatts et 13,8 milliards de dollars. Dix-sept groupes y participent. Sept sont mexicains et portent 46 % de l'investissement. Les dix autres viennent des États-Unis, du Canada, du Danemark, d'Espagne, du Royaume-Uni et du Japon."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Qui paie, qui possède",
+        "text": "Dans ce modèle dit « mixte », les entreprises apportent l'argent de la construction. La CFE, la compagnie publique d'électricité, reste propriétaire et s'engage à acheter le courant. L'État garde ainsi la main sans avancer tout l'investissement. En échange, il prend un engagement d'achat dont le coût dépendra des prix fixés dans les contrats. Les articles consultés ne donnent pas ces prix."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le nord-est en tête",
+        "text": "Les 46 projets sont répartis de façon inégale. Le nord-est, avec les États de Coahuila, Nuevo León et Tamaulipas, concentre 5 068 mégawatts, soit 55,1 % du total."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des mégawatts ne sont pas des kilowattheures",
+        "text": "La puissance indique ce qu'une centrale peut fournir au maximum. La production réelle dépend du soleil et du vent. C'est pourquoi l'objectif du pays porte sur une part de l'électricité produite, 38 % en 2030, et pas seulement sur le nombre de centrales."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un calendrier serré",
+        "text": "Les entreprises doivent encore obtenir des permis et réunir l'argent, pour commencer les travaux en 2027. Tous les projets n'iront peut-être pas au bout : au premier tour, 38 avaient été choisis, mais 34 seulement ont complété leur dossier. Le dernier appel doit attribuer 5 172 mégawatts de plus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Financiero — CFE asigna 12 proyectos millonarios, 23 décembre 2026",
+        "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/quienes-apuestan-por-la-energia-limpia-en-mexico-cfe-asigna-12-proyectos-millonarios/"
+      },
+      {
+        "label": "Expansión — Sener asigna 46 proyectos de energía renovable, 24 décembre 2026",
+        "url": "https://expansion.mx/empresas/2026/12/24/sener-asigna-proyectos-renovable-inversion-privada"
+      },
+      {
+        "label": "La Jornada — Asigna el gobierno 12 proyectos mixtos de energías renovables, 26 décembre 2026",
+        "url": "https://www.jornada.com.mx/2026/12/26/economia/013n2eco?partner=rss"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Que veut dire la puissance d'une centrale, en mégawatts ?",
+        "answer": "C'est ce que la centrale peut fournir au maximum. La production réelle d'une centrale solaire ou éolienne dépend du soleil et du vent."
+      },
+      {
+        "question": "Dans le modèle « mixte » mexicain, qui possède les centrales ?",
+        "answer": "La compagnie publique CFE. Les entreprises privées financent la construction et la CFE achète l'électricité."
+      }
+    ]
+  },
+  {
+    "slug": "sainte-soline-l-etat-autorise-de-nouveau-le-remplissage-de-la-bassine-contestee",
+    "title": "Sainte-Soline : l'État autorise de nouveau le remplissage de la bassine contestée",
+    "summary": "Un arrêté préfectoral publié la semaine de Noël 2026 lève le blocage de la réserve d'eau agricole de Sainte-Soline, dans les Deux-Sèvres. Il permet de déroger à la protection de plusieurs oiseaux, dont l'outarde canepetière, en échange de prairies à créer. Le conseil scientifique consulté y était opposé. Les opposants annoncent des recours.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Trois préfectures accordent une dérogation à la protection de plusieurs oiseaux, ce qui rouvre la voie au remplissage de la réserve.",
+      "Le Conseil national de la protection de la nature avait rendu un avis défavorable le 9 juillet 2026.",
+      "Les agriculteurs devront gérer près de 77 hectares favorables aux oiseaux de plaine d'ici au 1er juin 2030."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que l'État vient d'autoriser",
+        "text": "Les préfectures des Deux-Sèvres, de la Charente-Maritime et de la Vienne ont accordé une dérogation « espèces protégées » à la Coop de l'eau 79, qui regroupe 450 agriculteurs irrigants. Elle concerne la réserve de Sainte-Soline. Selon le média local E.Niort, un second arrêté fixe le volume : 627 868 mètres cubes au plus pour l'hiver 2026-2027, si les cours d'eau et les nappes sont assez hauts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le chantier était bloqué",
+        "text": "Une bassine est un grand réservoir rempli l'hiver, surtout avec de l'eau pompée dans les nappes, pour arroser les cultures l'été. En décembre 2024, la cour administrative d'appel de Bordeaux avait suspendu l'autorisation de quatre réserves, dont Sainte-Soline. Elle jugeait qu'elles menaçaient l'outarde canepetière, un oiseau de plaine protégé. La nouvelle décision ne concerne que Sainte-Soline."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un feu vert contre l'avis des experts",
+        "text": "Le Conseil national de la protection de la nature, un organe consultatif, a rendu un avis défavorable le 9 juillet 2026. Il doutait notamment de l'absence d'autre solution et de la solidité des compensations. Le ministère de la Transition écologique a tout de même donné son accord en octobre, avec des conditions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les contreparties demandées",
+        "text": "D'après E.Niort, la réserve dégrade ou supprime 17,97 hectares d'habitat et touche six espèces d'oiseaux. La coopérative devra gérer 76,99 hectares favorables à ces oiseaux au plus tard le 1er juin 2030, dont 59,28 hectares dès le 31 mars 2027. Des écologues suivront les oiseaux pendant toute l'exploitation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux lectures d'un même réservoir",
+        "text": "Pour ses défenseurs, la réserve protège les récoltes contre les sécheresses et réduit les pompages en été. Pour ses opposants, elle accapare une eau commune au profit de quelques exploitations. Le collectif Bassines non merci dénonce un « passage en force ». Le point décisif sera sans doute concret : les prairies promises existeront-elles à temps, et les oiseaux s'y installeront-ils ?"
+      },
+      {
+        "kind": "hypothese",
+        "heading": "La suite devant les juges",
+        "text": "Plusieurs associations devraient contester la dérogation, selon l'AFP. Le recours irait devant la cour administrative d'appel de Bordeaux, celle qui avait bloqué la réserve en 2024. Rien ne permet de prédire sa décision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AFP, via Boursorama — feu vert au remplissage à Sainte-Soline, 24 décembre 2026",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-badab222b5a304da932473f7129904ef"
+      },
+      {
+        "label": "E.Niort — Remplissage de la réserve de Sainte-Soline, 23 décembre 2026",
+        "url": "https://eniort.com/2026/12/23/remplissage-reserve-sainte-soline/"
+      },
+      {
+        "label": "Le Courrier de l'Ouest, via Ouest-France — l'arrêté sur Sainte-Soline, 23 décembre 2026",
+        "url": "https://www.ouest-france.fr/nouvelle-aquitaine/sainte-soline-79120/bassine-de-sainte-soline-un-arrete-prefectoral-valide-la-derogation-especes-protegees-et-amorce-le-prochain-remplissage-66d7cfe0-feec-11f1-941a-fad2d65d6924"
+      },
+      {
+        "label": "Ministère de la Transition écologique — avis sur la dérogation, octobre 2026, document mis en ligne par Bassines non merci",
+        "url": "https://www.bassinesnonmerci.fr/wp-content/uploads/2026/10/20261002_avisconformeministre_sev15_stesoline_79_vf_signe.pdf"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une bassine agricole ?",
+        "answer": "Un grand réservoir rempli l'hiver, surtout avec de l'eau pompée dans les nappes, pour arroser les cultures l'été."
+      }
+    ]
+  },
+  {
+    "slug": "ukraine-une-ia-redigera-des-projets-de-jugement-pour-des-infractions-routieres",
+    "title": "Ukraine : une IA rédigera des projets de jugement pour des infractions routières",
+    "summary": "Le gouvernement ukrainien a approuvé un essai où une intelligence artificielle prépare des projets de décision pour certaines infractions au code de la route. L'annonce date du 25 décembre 2026. Un juge pourra signer, corriger ou rejeter chaque texte. La date de lancement, les tribunaux et les infractions concernés ne sont pas encore connus.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'IA vérifiera le dossier, cherchera les lois applicables et rédigera un projet ; le juge gardera la décision finale.",
+      "Les tribunaux ukrainiens traitent plus de 900 000 affaires administratives par an, à raison d'environ quatre heures par décision.",
+      "Le conducteur pourra suivre son dossier dans l'application publique Diia et demander à être jugé sans se déplacer."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui a été décidé",
+        "text": "Le gouvernement ukrainien soutient un projet pilote d'assistant pour les juges, a annoncé le ministère de la Transformation numérique le 25 décembre 2026. L'outil servira à des affaires d'infractions routières jugées simples et répétitives. Le ministère veut libérer du temps pour les dossiers complexes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le trajet d'un dossier",
+        "text": "La police constate l'infraction et envoie les données au tribunal par voie électronique. Le système repère les cas courants selon des critères fixés à l'avance. L'IA contrôle les informations et les délais, cherche les lois et les décisions passées utiles, puis rédige un projet."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le conducteur et le juge",
+        "text": "Le conducteur reçoit une notification dans Diia, l'application des services publics. S'il est d'accord avec les faits, il peut demander que l'affaire soit examinée sans lui. Le juge peut ensuite signer le projet, le modifier, ou le rejeter et suivre la procédure habituelle. L'amende éventuelle se paie aussi dans l'application."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le problème à résoudre",
+        "text": "Selon le ministère, les tribunaux examinent plus de 900 000 affaires administratives par an. Chaque décision prend environ quatre heures, en grande partie pour des tâches répétitives. Ces chiffres viennent du gouvernement, qui porte le projet."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le risque de signer sans relire",
+        "text": "Garder un juge à la fin de la chaîne est une protection, à condition qu'il relise vraiment. Face à des centaines de projets déjà rédigés, la tentation est de valider vite. Pour juger l'essai, il faudra savoir combien de textes sont corrigés ou rejetés, et combien de décisions sont contestées ensuite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'on ne sait pas encore",
+        "text": "Le ministère n'a précisé ni la date de démarrage, ni la durée, ni les tribunaux participants, ni la liste des infractions, relève la presse ukrainienne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère ukrainien de la Transformation numérique — assistant IA pour les juges, 25 décembre 2026",
+        "url": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv"
+      },
+      {
+        "label": "Forbes Ukraine — l'assistant IA pour les juges, 25 décembre 2026",
+        "url": "https://forbes.ua/news/uriad-zapuskaje-si-pomicnika-dlia-suddiv-spravi-pro-porusennia-pdr-mozna-bude-virisiti-onlain-u-diyi-25122026-44919"
+      },
+      {
+        "label": "Yurydychna Gazeta — le gouvernement soutient l'assistant IA, 25 décembre 2026",
+        "url": "https://yur-gazeta.com/golovna/uryad-pidtrimav-zapusk-shipomichnika-dlya-suddiv-u-spravah-pro-porushennya-pdr.html"
+      },
+      {
+        "label": "LB.ua — Government backs AI assistant, 25 décembre 2026",
+        "url": "https://en.lb.ua/news/2026/12/25/56110_government_backs_ai_assistant.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-25",
+    "dataCards": [
+      {
+        "id": "affaires-administratives-ukraine",
+        "kind": "stat",
+        "headline": "Plus de 900 000 affaires administratives par an en Ukraine",
+        "source": {
+          "label": "Ministère ukrainien de la Transformation numérique",
+          "url": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv"
+        },
+        "asOf": "2026-12-25",
+        "note": "Ordre de grandeur donné par le gouvernement : « plus de 900 000 ».",
+        "imageQuery": "courthouse Kyiv",
+        "measure": {
+          "value": 900000,
+          "unit": "affaires",
+          "label": "Affaires administratives jugées chaque année, au minimum",
+          "scope": "Tribunaux ukrainiens",
+          "period": "Par an"
+        },
+        "context": "Chaque décision prend environ quatre heures, selon le ministère."
+      },
+      {
+        "id": "trajet-dossier-ia",
+        "kind": "explication",
+        "headline": "De l'infraction à la décision : le trajet prévu",
+        "source": {
+          "label": "Ministère ukrainien de la Transformation numérique",
+          "url": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv"
+        },
+        "asOf": "2026-12-25",
+        "imageQuery": "police traffic stop car",
+        "steps": [
+          {
+            "label": "Police",
+            "text": "Elle constate l'infraction et envoie les données au tribunal.",
+            "nature": "fait"
+          },
+          {
+            "label": "IA",
+            "text": "Elle vérifie le dossier et rédige un projet de décision.",
+            "nature": "fait"
+          },
+          {
+            "label": "Conducteur",
+            "text": "Il consulte son dossier dans l'application Diia.",
+            "nature": "fait"
+          },
+          {
+            "label": "Juge",
+            "text": "Il signe, corrige ou rejette le projet.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Dans l'essai ukrainien, qui prend la décision finale sur une infraction routière ?",
+        "answer": "Le juge : il peut signer le projet rédigé par l'IA, le modifier, ou le rejeter et suivre la procédure habituelle."
+      }
+    ]
+  },
+  {
+    "slug": "coree-du-sud-goldman-sachs-prend-le-controle-de-tmap-le-gps-prefere-du-pays",
+    "title": "Corée du Sud : Goldman Sachs prend le contrôle de Tmap, le GPS préféré du pays",
+    "summary": "Goldman Sachs Alternatives va acheter 81,5 % de Tmap Mobility, l'éditeur de l'application de navigation la plus utilisée en Corée du Sud. L'opération, annoncée le 24 décembre 2026, vaut environ 600 milliards de wons, soit 449 millions de dollars. Le vendeur, SK Square, gardera 10 %. L'entreprise promet que les données resteront soumises à la loi coréenne.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Goldman Sachs Alternatives achète 81,5 % de Tmap Mobility pour environ 600 milliards de wons, soit près de 449 millions de dollars.",
+      "SK Square, du groupe coréen SK, passe de premier à deuxième actionnaire et conserve 10 % du capital.",
+      "L'objectif affiché est de vendre à l'étranger Tmap Auto, le système de navigation intégré aux voitures."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'opération",
+        "text": "Tmap Mobility a annoncé le 24 décembre 2026 l'arrivée d'un nouveau propriétaire. Goldman Sachs Alternatives, la branche d'investissement non coté de la banque américaine, achètera 81,5 % du capital et prendra le contrôle. Le prix est d'environ 600 milliards de wons. L'entreprise entière est ainsi évaluée à environ 730 milliards de wons."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un achat en deux temps",
+        "text": "SK Square, une société d'investissement du groupe SK, détient aujourd'hui 69,8 %. Elle rachètera d'abord les 21,7 % des fonds Affirma Capital et EastBridge Partners, ce qui la portera à 91,5 %. Elle cédera ensuite 81,5 % à Goldman Sachs. Elle gardera 10 %, et la banque KB Kookmin restera à 7,1 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Bien plus qu'un plan de route",
+        "text": "Tmap est la première application de navigation de Corée du Sud par le nombre d'utilisateurs mensuels. L'entreprise vend aussi des données de mobilité, un système embarqué pour les voitures, Tmap Auto, et des services d'assurance liés à la conduite prudente."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'acheteur espère",
+        "text": "Le marché coréen est déjà largement conquis. Pour grandir, il faut donc vendre ailleurs ou vendre autre chose. Goldman Sachs veut renforcer les liens avec des constructeurs étrangers et développer une navigation pour des voitures dotées d'IA. Un investisseur financier apporte de l'argent et un réseau, mais il cherche en général à revendre un jour avec un gain."
+      },
+      {
+        "kind": "fait",
+        "heading": "La question des données",
+        "text": "Une application de navigation sait où vont ses utilisateurs. Tmap Mobility assure qu'elle restera une société coréenne, qu'elle gérera les données personnelles et de déplacement selon la loi du pays et qu'elle renforcera leur sécurité. Ces engagements viennent de l'entreprise ; il faudra vérifier leur application dans la durée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters, via WHBL — Goldman Sachs to take control of TMAP Mobility, 24 décembre 2026",
+        "url": "https://whbl.com/2026/12/24/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal/"
+      },
+      {
+        "label": "The Korea Times — Goldman Sachs to become largest shareholder of Tmap Mobility, 24 décembre 2026",
+        "url": "https://www.koreatimes.co.kr/business/20261224/goldman-sachs-to-become-largest-shareholder-of-korean-navigation-service-provider-tmap-mobility"
+      },
+      {
+        "label": "DigitalToday — Tmap Mobility control to pass to Goldman Sachs, 24 décembre 2026",
+        "url": "https://www.digitaltoday.co.kr/en/view/143892/tmap-mobility-control-to-pass-to-goldman-sachs-sk-to-remain-second-largest-shareholder"
+      },
+      {
+        "label": "Seoul Economic Daily — Goldman Sachs to buy 81.5% of TMAP Mobility, 25 décembre 2026",
+        "url": "https://en.sedaily.com/society/2026/12/25/goldman-sachs-to-buy-815-percent-of-tmap-mobility-for-600"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Quelle part de Tmap Mobility Goldman Sachs Alternatives va-t-il acheter ?",
+        "answer": "81,5 % du capital, pour environ 600 milliards de wons. SK Square gardera 10 %."
+      }
+    ]
+  },
+  {
+    "slug": "libye-l-aeroport-international-de-tripoli-rouvre-apres-douze-ans-de-fermeture",
+    "title": "Libye : l'aéroport international de Tripoli rouvre après douze ans de fermeture",
+    "summary": "Ravagé par les combats de 2014, le principal aéroport de Libye a rouvert le 24 décembre 2026, jour des 75 ans de l'indépendance. Un premier avion a décollé pour Benghazi le lendemain. Le nouveau terminal peut accueillir six millions de passagers par an. Aucun calendrier n'est encore annoncé pour les vols internationaux.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Premier ministre Abdul Hamid Dbeibah a inauguré le 24 décembre 2026 un terminal prévu pour six millions de passagers par an.",
+      "Le premier vol, assuré par Libyan Airlines, a relié Tripoli à Benghazi le 25 décembre.",
+      "Les compagnies libyennes restent interdites dans le ciel européen pour des raisons de sécurité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une réouverture le jour de l'indépendance",
+        "text": "Le Premier ministre Abdul Hamid Dbeibah, chef du gouvernement de Tripoli, reconnu à l'international, a inauguré le premier terminal lors d'une cérémonie télévisée le 24 décembre 2026. Le lendemain, Libyan Airlines a assuré le premier vol vers Benghazi, la grande ville de l'est, rapporte le média libyen Al-Wasat."
+      },
+      {
+        "kind": "fait",
+        "heading": "Douze ans d'arrêt",
+        "text": "L'aéroport se trouve à environ 25 kilomètres au sud de Tripoli. C'était la première porte aérienne du pays. En juillet 2014, des groupes armés rivaux s'y sont battus. Jusqu'à 20 avions ont été endommagés. Depuis, la capitale dépendait surtout de Mitiga, une ancienne base militaire dont le trafic a souvent été interrompu par des affrontements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un terminal neuf, un second promis",
+        "text": "Le nouveau bâtiment couvre 60 000 mètres carrés, avec 37 comptoirs d'enregistrement et sept passerelles. Un second terminal doit être construit par un partenariat libyen, qatari et turc. Selon Abdul Hamid Dbeibah, la capacité totale atteindrait alors 20 millions de passagers par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le ciel européen reste fermé",
+        "text": "Aucun calendrier n'a été publié pour les vols internationaux. Les compagnies libyennes restent interdites dans l'espace aérien de l'Union européenne, une mesure prise en 2014 pour des raisons de sécurité. Peu de compagnies desservent la Libye, surtout depuis la Tunisie, la Jordanie, la Turquie, l'Égypte, l'Arabie saoudite et le Soudan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un symbole à confirmer dans la durée",
+        "text": "Relier Tripoli à Benghazi a une portée politique : le pays est toujours partagé entre deux administrations rivales, à l'ouest et à l'est. Mais la prudence s'impose. En 2017 déjà, une réouverture avait été célébrée, sans que des vols réguliers suivent. Le vrai test sera la régularité des liaisons et la sécurité autour des pistes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Al Jazeera — Libya reopens Tripoli International Airport, 25 décembre 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+      },
+      {
+        "label": "The National — Libya reopens Tripoli's main airport, 25 décembre 2026",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure/"
+      },
+      {
+        "label": "Reuters, via Arab News — réouverture de l'aéroport de Tripoli, 24 décembre 2026",
+        "url": "https://www.arabnews.com/middle-east/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure-3017703"
+      },
+      {
+        "label": "Al-Wasat — premier vol de Tripoli vers Benghazi, 25 décembre 2026",
+        "url": "https://alwasat.ly/news/489690"
+      },
+      {
+        "label": "Libya Herald — Libyan Airlines to resume flights, 21 décembre 2026",
+        "url": "https://libyaherald.com/2026/12/libyan-airlines-the-first-national-carrier-to-operate-flights-from-tripoli-international-airport-on-25-december"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'aéroport international de Tripoli était-il fermé depuis 2014 ?",
+        "answer": "Des groupes armés rivaux s'y étaient battus en juillet 2014, ce qui avait gravement endommagé le site."
+      }
+    ]
+  },
+  {
+    "slug": "moelle-epiniere-un-implant-vide-seul-la-vessie-de-rats-blesses",
+    "title": "Moelle épinière : un implant vide seul la vessie de rats blessés",
+    "summary": "Une étude parue le 24 décembre 2026 dans la revue Science décrit un anneau souple posé autour d'un nerf du bassin. Chez des rats blessés à la moelle épinière, il repère quand la vessie est pleine et déclenche sa vidange. L'appareil a aussi été adapté au porc. Aucun essai n'a encore eu lieu chez l'humain.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'implant, équipé de 32 électrodes, écoute le nerf pudendal, qui relie les organes du bassin au système nerveux.",
+      "Chez des rats blessés à la moelle épinière, il a détecté une vessie pleine puis provoqué sa vidange.",
+      "Ce sont des essais sur l'animal : la sécurité et la durée de vie de l'implant restent à étudier avant tout usage humain."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un anneau autour d'un nerf",
+        "text": "Des équipes de l'université de Cambridge, au Royaume-Uni, et de l'hôpital Houston Methodist, aux États-Unis, ont mis au point un manchon souple. Il porte 32 électrodes minuscules et entoure le nerf pudendal. Ce nerf transporte des messages entre les organes du bassin et le cerveau. L'étude a été publiée le 24 décembre 2026 dans Science."
+      },
+      {
+        "kind": "fait",
+        "heading": "Lire, puis agir",
+        "text": "Chez des rats endormis, l'appareil a distingué les signaux de la vessie, du rectum et de la peau. En stimulant des zones différentes du nerf, les chercheurs ont augmenté séparément la pression dans la vessie ou dans le rectum. Chez des rats libres de leurs mouvements, il a repéré des changements dans le nerf avant qu'ils n'urinent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le test sur des rats blessés",
+        "text": "Chez des rats atteints d'une lésion de la moelle épinière, l'implant a détecté le signal d'une vessie pleine. Un système de commande simple a alors déclenché la vidange. La vessie est ainsi restée dans des limites saines. Une version agrandie a également été testée sur des porcs, dont l'anatomie est plus proche de la nôtre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un besoin peu visible",
+        "text": "Plus de 15 millions de personnes vivent avec une lésion de la moelle épinière dans le monde, selon l'Organisation mondiale de la santé. Les troubles de la vessie et de l'intestin font partie des conséquences possibles. D'après Cambridge, des enquêtes auprès de patients placent leur contrôle avant la marche parmi les priorités de récupération."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'étude ne montre pas",
+        "text": "La vidange automatique a été démontrée chez le rat, pour la vessie. Pour l'intestin, les résultats décrits portent sur la lecture des signaux et la pression, pas sur un usage quotidien. La présentation ne donne pas le nombre d'animaux étudiés, et elle vient de l'université elle-même. Les chercheurs prévoient de fabriquer une version testable chez l'humain et d'étudier sa sécurité à long terme."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de Cambridge — Nerve implant restores bladder and bowel control in animals, 24 décembre 2026",
+        "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
+      },
+      {
+        "label": "EurekAlert (AAAS) — présentation de l'étude publiée dans Science, 24 décembre 2026",
+        "url": "https://www.eurekalert.org/news-releases/1156901"
+      },
+      {
+        "label": "Organisation mondiale de la santé — Lésions de la moelle épinière, avril 2024",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "À quoi sert le nerf pudendal ?",
+        "answer": "Il transporte des messages entre les organes du bassin, comme la vessie, et le cerveau."
+      }
+    ]
+  },
+  {
     "slug": "cuivre-la-mine-chilienne-de-los-bronces-reste-a-l-arret-apres-une-pollution-de",
     "title": "Cuivre : la mine chilienne de Los Bronces reste à l'arrêt après une pollution de rivière",
     "summary": "Au Chili, l'État a fait arrêter la mine de cuivre de Los Bronces, exploitée par Anglo American. Le 24 décembre 2026, l'entreprise a annoncé que la suspension durerait 15 jours ouvrés, une durée qui peut changer. Des rejets ont pollué une rivière qui rejoint le Mapocho, le cours d'eau de Santiago. L'entreprise invoque des chutes de neige record. Le régulateur de l'environnement relève qu'une panne électrique a causé le premier débordement.",

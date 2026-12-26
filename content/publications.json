@@ -1,5 +1,464 @@
 [
   {
+    "slug": "gps-1er-mai-2000-la-nuit-ou-washington-a-cesse-de-degrader-le-signal-des-civils",
+    "title": "GPS, 1er mai 2000 : la nuit où Washington a cessé de dégrader le signal des civils",
+    "summary": "Pendant des années, l'armée américaine a volontairement dégradé le GPS offert aux civils. Le 1er mai 2000, le président Bill Clinton fait arrêter ce procédé. La position devient jusqu'à dix fois plus précise. Un récit qui corrige aussi une légende : le GPS n'est pas devenu civil après un drame aérien de 1983.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Avant mai 2000, une dégradation volontaire du signal, l'« accès sélectif », limitait la précision du GPS civil à une centaine de mètres.",
+      "Bill Clinton la fait supprimer dans la nuit du 1er au 2 mai 2000. La précision civile passe alors à 10 à 20 mètres ou mieux.",
+      "L'usage civil était prévu dès les années 1970, bien avant la destruction du vol KAL 007 en 1983, souvent présentée comme son origine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un système militaire, deux signaux",
+        "text": "Le ministère américain de la Défense lance le programme GPS en 1973. Des satellites envoient des signaux radio, et un récepteur au sol en déduit sa position. Dès 1974, le plan du programme prévoit un signal en clair, utilisable par les militaires comme par les civils, à côté d'un signal réservé à l'armée."
+      },
+      {
+        "kind": "fait",
+        "heading": "1983 : une promesse après un drame",
+        "text": "En 1983, l'Union soviétique abat un avion de ligne sud-coréen, le vol KAL 007 : 269 morts. Le 16 septembre, la Maison-Blanche annonce que Ronald Reagan est prêt à mettre le GPS à la disposition de l'aviation civile dès qu'il fonctionnera, ce qu'on espère alors pour 1988. Le système n'atteint une première capacité opérationnelle qu'en 1993, avec 24 satellites."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La légende du GPS « offert » en 1983",
+        "text": "On lit souvent que Reagan a ouvert le GPS aux civils après ce drame. Richard Easton, coauteur d'un livre sur l'histoire du GPS, conteste cette version : l'usage civil figurait dans les documents dès 1973 et 1974, et des récepteurs civils existaient avant 1983. L'annonce de Reagan était donc surtout un engagement public envers l'aviation, pas la naissance du GPS civil."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une erreur ajoutée exprès",
+        "text": "Ouvert ne veut pas dire précis. Pour qu'un adversaire ne profite pas du système, les États-Unis dégradent volontairement le signal public. C'est l'accès sélectif. Une voiture n'est alors localisée qu'à une centaine de mètres près : difficile de savoir dans quelle rue elle roule."
+      },
+      {
+        "kind": "fait",
+        "heading": "La nuit du 1er mai 2000",
+        "text": "Bill Clinton ordonne l'arrêt de cette dégradation, effectif peu après minuit, heure de Washington, sur tous les satellites. La précision passe à 10 à 20 mètres ou mieux. La Maison-Blanche compte alors plus de 4 millions d'utilisateurs dans le monde et prévoit un marché doublant en trois ans, de 8 à plus de 16 milliards de dollars. L'armée garde un autre moyen : priver une région du signal si sa sécurité l'exige. En 2007, Washington décide que les satellites de nouvelle génération n'auront même plus cette fonction."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "En 2000, le risque venait du propriétaire du système. Aujourd'hui, il vient surtout de brouilleurs au sol. L'Agence européenne de la sécurité aérienne constate une nette hausse du brouillage et des faux signaux depuis février 2022, notamment autour de la Méditerranée, de la mer Noire, du Moyen-Orient et de la Baltique. Des avions peuvent devoir changer de route. La décision de Clinton a rendu le GPS précis, mais elle ne l'a pas rendu invulnérable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maison-Blanche – Déclaration de Bill Clinton sur le GPS, 1er mai 2000",
+        "url": "https://clintonwhitehouse6.archives.gov/2000/05/2000-05-01-statement-by-president-on-global-positioning-system.html"
+      },
+      {
+        "label": "Maison-Blanche – Fiche sur l'amélioration du GPS, 1er mai 2000",
+        "url": "https://clintonwhitehouse6.archives.gov/2000/05/2000-05-01-fact-sheet-on-improving-the-global-positioning-system.html"
+      },
+      {
+        "label": "GPS.gov – Selective Availability",
+        "url": "https://gps.gov/selective-availability"
+      },
+      {
+        "label": "Bibliothèque présidentielle Reagan – Déclaration du 16 septembre 1983",
+        "url": "https://www.reaganlibrary.gov/research/speeches/91683c"
+      },
+      {
+        "label": "The Space Review – Richard Easton sur l'origine du GPS civil",
+        "url": "https://thespacereview.com/article/3509/1"
+      },
+      {
+        "label": "FAA – Chronologie du GPS",
+        "url": "https://www.faa.gov/sites/faa.gov/files/2022-06/GPS_Timeline_10142021.pdf"
+      },
+      {
+        "label": "Agence européenne de la sécurité aérienne – Brouillage et altérations des signaux satellites",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'était l'accès sélectif du GPS ?",
+        "answer": "Une dégradation volontaire du signal public par les États-Unis, pour des raisons de sécurité."
+      },
+      {
+        "question": "Quelle précision avait le GPS civil avant mai 2000 ?",
+        "answer": "Une centaine de mètres environ, contre 10 à 20 mètres ou mieux après l'arrêt de la dégradation."
+      },
+      {
+        "question": "Le GPS civil est-il né après le drame du vol KAL 007 en 1983 ?",
+        "answer": "Non. L'usage civil était prévu dès 1973 et 1974. Reagan a surtout pris un engagement public envers l'aviation."
+      },
+      {
+        "question": "Quel risque pèse aujourd'hui sur le GPS des avions ?",
+        "answer": "Le brouillage et les faux signaux, en nette hausse depuis février 2022 selon l'agence européenne de la sécurité aérienne."
+      }
+    ]
+  },
+  {
+    "slug": "25-decembre-1985-la-guerre-de-noel-entre-le-mali-et-le-burkina-faso",
+    "title": "25 décembre 1985 : la « guerre de Noël » entre le Mali et le Burkina Faso",
+    "summary": "Le jour de Noël 1985, le Mali attaque le Burkina Faso pour une bande de terre contestée. Cinq jours de combats, des dizaines de morts au moins, puis un cessez-le-feu africain. Un an plus tard, la Cour internationale de justice partage la zone, et les deux pays acceptent. Ils sont aujourd'hui alliés.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Du 25 au 30 décembre 1985, le Mali et le Burkina Faso se battent pour la bande d'Agacher, une zone frontalière mal délimitée.",
+      "Les bilans divergent : plus de 100 Burkinabè et une quarantaine de Maliens tués selon Jeune Afrique, moins selon d'autres décomptes.",
+      "Le 22 décembre 1986, la Cour internationale de justice fixe la frontière à l'unanimité, en s'appuyant sur les limites héritées de la colonisation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une frontière héritée, jamais bien tracée",
+        "text": "Le Mali et la Haute-Volta, devenue Burkina Faso en 1984, étaient deux territoires de l'empire colonial français. À l'indépendance, une partie de leur frontière reste floue, dans une zone sèche appelée bande d'Agacher. En septembre 1983, les deux États choisissent la voie du droit : ils demandent à la Cour internationale de justice, le tribunal de l'ONU à La Haye, de fixer la limite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un recensement met le feu aux poudres",
+        "text": "La décision n'est pas encore rendue quand, en décembre 1985, des agents burkinabè viennent recenser la population de villages que les deux pays revendiquent. La tension est aussi politique. Le président malien Moussa Traoré se méfie de la révolution de Thomas Sankara, au pouvoir à Ouagadougou, qui a appelé en septembre à la révolution au Mali."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq jours de combats",
+        "text": "Le 25 décembre à l'aube, l'armée malienne attaque. Les combats durent cinq jours. Le marché de Ouahigouya, dans le nord du Burkina Faso, est bombardé, et des prisonniers sont exécutés sommairement, selon Jeune Afrique. Une médiation ouest-africaine, conduite par l'Ivoirien Félix Houphouët-Boigny, obtient un cessez-le-feu. Il est daté du 30 décembre par Jeune Afrique et du 31 par la Cour."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan incertain",
+        "text": "Le nombre de morts reste discuté. Jeune Afrique parle de plus de 100 Burkinabè et d'une quarantaine de Maliens tués, civils et militaires. D'autres chiffres, présentés comme officiels et repris par Wikipédia, sont plus bas : 48 Burkinabè et 11 Maliens. Aucune source consultée ne permet de trancher."
+      },
+      {
+        "kind": "fait",
+        "heading": "22 décembre 1986 : la Cour partage",
+        "text": "En janvier 1986, la Cour demande d'abord aux deux pays de respecter le cessez-le-feu et de retirer leurs troupes. Le 17 janvier, à Yamoussoukro, le retrait des belligérants est acté. Le 22 décembre, elle tranche à l'unanimité. Son principe : à l'indépendance, les anciennes limites administratives coloniales deviennent des frontières. Le titre juridique l'emporte sur l'occupation du terrain. La zone est partagée, et même la mare de Soum est coupée en deux parts égales. Les deux États se disent satisfaits."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'épisode montre, et ses limites",
+        "text": "Le recours au juge n'a pas empêché la guerre, puisque l'affaire était déjà à La Haye quand elle a éclaté. Mais il a offert une sortie que les deux camps pouvaient accepter. Le principe retenu a une faiblesse connue : il gèle des lignes dessinées par les colonisateurs, sans demander leur avis aux habitants. Son avantage est d'éviter que chaque indépendance rouvre toutes les frontières."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 23 décembre 2026, à Ouagadougou, les dirigeants du Mali, du Burkina Faso et du Niger ont réuni leur confédération, l'Alliance des États du Sahel. Ils ont adopté des textes sur la coopération entre régions frontalières. Quarante et un ans après la guerre de Noël, l'ancienne ligne de front sépare deux alliés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cour internationale de justice – Différend frontalier Burkina Faso / Mali, aperçu de l'affaire",
+        "url": "https://icj-cij.org/fr/affaire/69"
+      },
+      {
+        "label": "Cour internationale de justice – Résumé de l'ordonnance du 10 janvier 1986",
+        "url": "https://www.icj-cij.org/fr/node/103845"
+      },
+      {
+        "label": "Cour internationale de justice – Résumé de l'arrêt du 22 décembre 1986",
+        "url": "https://www.icj-cij.org/fr/node/103906"
+      },
+      {
+        "label": "Benjamin Roger, Jeune Afrique, 25 décembre 2015 (repris par thomassankara.net) – La « guerre de Noël »",
+        "url": "https://www.thomassankara.net/il-y-a-trente-ans-eclatait-la-guerre-de-noel-entre-le-mali-et-le-burkina-faso/"
+      },
+      {
+        "label": "Wikipédia (en anglais) – Agacher Strip War",
+        "url": "https://en.wikipedia.org/wiki/Agacher_Strip_War"
+      },
+      {
+        "label": "Tchadinfos – Sommet de l'Alliance des États du Sahel, 23 décembre 2026",
+        "url": "https://tchadinfos.com/2026/12/23/aes-abdourahamane-tiani-prend-la-presidence-de-la-confederation-pour-un-an/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la « guerre de Noël » de 1985 ?",
+        "answer": "Cinq jours de combats entre le Mali et le Burkina Faso pour une zone frontalière contestée, la bande d'Agacher."
+      },
+      {
+        "question": "Qui a tranché le différend entre le Mali et le Burkina Faso ?",
+        "answer": "La Cour internationale de justice, à l'unanimité, le 22 décembre 1986."
+      },
+      {
+        "question": "Quel principe la Cour a-t-elle appliqué à cette frontière ?",
+        "answer": "À l'indépendance, les anciennes limites administratives coloniales deviennent des frontières entre États."
+      },
+      {
+        "question": "Quels pays forment l'Alliance des États du Sahel ?",
+        "answer": "Le Mali, le Burkina Faso et le Niger."
+      }
+    ]
+  },
+  {
+    "slug": "vienne-mai-1847-semmelweis-impose-le-lavage-des-mains-et-sauve-des-accouchees",
+    "title": "Vienne, mai 1847 : Semmelweis impose le lavage des mains et sauve des accouchées",
+    "summary": "Dans une maternité de Vienne, les femmes meurent bien plus souvent dans le service des médecins que dans celui des sages-femmes. Ignace Semmelweis soupçonne les mains des soignants et impose un lavage au chlore. Les décès chutent. Pourtant, il ne convainc presque personne de son vivant.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "De 1840 à 1846, le service des médecins de la maternité de Vienne compte 98,4 décès pour 1 000 naissances, contre 36,2 dans celui des sages-femmes.",
+      "Le lavage des mains au chlorure de chaux commence en mai 1847. En 1848, le taux du service des médecins tombe à 12,7 pour 1 000, presque celui des sages-femmes.",
+      "Semmelweis n'est guère suivi de son vivant. La désinfection ne devient courante dans les accouchements que dans les années 1880, à partir des travaux de Joseph Lister."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux services, deux destins",
+        "text": "En 1846, le médecin hongrois Ignace Semmelweis prend un poste à la maternité de Vienne. Elle a deux services, où les femmes sont admises un jour sur deux. Le premier forme les étudiants en médecine, le second les sages-femmes. De 1840 à 1846, on compte 98,4 décès de mères pour 1 000 naissances dans le premier, et 36,2 dans le second. La cause principale est la fièvre puerpérale, une infection qui suit l'accouchement."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mort d'un collègue",
+        "text": "Le 13 mars 1847, le professeur Kolletschka meurt après avoir été blessé au scalpel par un étudiant pendant une autopsie. Ses lésions ressemblent à celles des mères décédées. Semmelweis fait le lien. Les étudiants passent de la salle d'autopsie à la salle d'accouchement. Ils transporteraient sur leurs mains des « particules cadavériques ». Les sages-femmes, elles, n'autopsient pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le chlore fait chuter les décès",
+        "text": "À partir de la mi-mai 1847, les étudiants doivent se laver les mains au chlorure de chaux avant d'entrer dans le service. En avril, 18,3 % des accouchées y étaient mortes, soit 57 sur 312. En juillet, le taux avoisine 3 %. Sur l'année 1848, il est de 12,7 décès pour 1 000 naissances, contre 13,3 chez les sages-femmes. L'écart entre les deux services a disparu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une preuve qui ne convainc pas",
+        "text": "L'idée est mal reçue à l'hôpital. Semmelweis quitte le service en mars 1849. Il attend treize ans pour publier son traité, un livre long, répétitif et souvent blessant pour ses confrères. En 1865, il est interné dans un asile et meurt environ deux semaines plus tard, dans des circonstances encore débattues. L'antisepsie s'impose dans les maternités dans les années 1880, grâce à la méthode du chirurgien Joseph Lister, qui ne connaissait pas Semmelweis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Génie incompris ou mauvais avocat ?",
+        "text": "La légende en fait un martyr de la science. Les historiens nuancent. Semmelweis avait des chiffres solides, mais pas d'explication complète : la théorie des microbes ne s'imposera que des décennies plus tard. Son retard à publier et son ton ont aussi nui à sa cause. Une découverte doit être juste, mais aussi comprise."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le geste reste un combat. Selon l'Organisation mondiale de la santé, environ un patient sur dix contracte une infection liée aux soins. Des programmes de prévention efficaces, dont l'hygiène des mains, peuvent réduire ces infections jusqu'à 70 %. En mai 2026, l'OMS consacrait encore sa journée mondiale à ce sujet."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Irvine Loudon, Journal of the Royal Society of Medicine, 2013",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776"
+      },
+      {
+        "label": "James Lind Library – Semmelweis et la fièvre puerpérale",
+        "url": "https://www.jameslindlibrary.org/?p=1146"
+      },
+      {
+        "label": "Stang, Standl et Poole, European Journal of Epidemiology, 2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209376"
+      },
+      {
+        "label": "OMS – Hygiène des mains, chiffres clés",
+        "url": "https://www.who.int/campaigns/world-hand-hygiene-day/key-facts-and-Figures"
+      },
+      {
+        "label": "OMS – Journée mondiale de l'hygiène des mains, 5 mai 2026",
+        "url": "https://www.who.int/news/item/05-05-2026-world-hand-hygiene-day-2026--action-saves-lives"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que faisaient les étudiants en médecine avant d'aider aux accouchements à Vienne vers 1847 ?",
+        "answer": "Des autopsies. Semmelweis pensait qu'ils transportaient sur leurs mains des « particules cadavériques »."
+      },
+      {
+        "question": "Quelle mesure Semmelweis impose-t-il en mai 1847 ?",
+        "answer": "Le lavage des mains au chlorure de chaux avant d'entrer dans le service d'accouchement."
+      },
+      {
+        "question": "Quel est l'effet du lavage des mains dans le service des médecins de Vienne ?",
+        "answer": "La mortalité des mères passe de 98,4 pour 1 000 naissances en 1840-1846 à 12,7 pour 1 000 en 1848."
+      },
+      {
+        "question": "Pourquoi Semmelweis a-t-il eu du mal à convaincre ses confrères ?",
+        "answer": "Il a publié treize ans plus tard, sur un ton blessant, et la théorie des microbes n'existait pas encore pour expliquer ses résultats."
+      }
+    ]
+  },
+  {
+    "slug": "smig-1950-la-france-fixe-un-salaire-plancher-a-78-francs-de-l-heure-a-paris",
+    "title": "Smig, 1950 : la France fixe un salaire plancher, à 78 francs de l'heure à Paris",
+    "summary": "En rendant aux patrons et aux syndicats la liberté de négocier les salaires, l'État crée en 1950 un plancher pour les plus bas. Le Smig suit ensuite les prix, mais pas la prospérité. Il décroche, puis bondit de 35 % en juin 1968, avant de laisser la place au Smic en 1970.",
+    "topic": "economie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le salaire minimum national interprofessionnel garanti naît avec la loi du 11 février 1950. Le premier montant va de 64 à 78 anciens francs de l'heure selon la zone.",
+      "D'avril 1950 à avril 1969, le Smig horaire progresse de 304 %, contre 405 % pour le salaire moyen, selon un rapport du Sénat. Suivre les prix n'a pas suffi.",
+      "Après Grenelle, le Smig passe de 2,22 à 3 francs de l'heure au 1er juin 1968. Le Smic, créé le 2 janvier 1970, est lié aussi à la hausse des salaires."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plancher contre la liberté des salaires",
+        "text": "La loi du 11 février 1950 rend aux employeurs et aux syndicats la négociation des salaires. En contrepartie, elle crée un « salaire minimum national interprofessionnel garanti », le Smig. Personne ne doit être payé moins. Un décret du 23 août 1950 fixe le premier montant."
+      },
+      {
+        "kind": "fait",
+        "heading": "78 francs à Paris, 64 ailleurs",
+        "text": "À partir du 1er septembre 1950, le Smig vaut 78 anciens francs de l'heure dans la zone sans abattement, celle de Paris. Dans les zones les moins favorisées, il tombe à 64 francs. L'âge des salariés peut aussi réduire le montant. Un rapport du Sénat notera plus tard que ces abattements lui ont fait perdre son caractère national."
+      },
+      {
+        "kind": "fait",
+        "heading": "De quoi a besoin un salarié ?",
+        "text": "Une commission réunissant les partenaires sociaux doit établir un « budget type », couvrant « les besoins individuels et sociaux de la personne humaine ». Elle n'aboutit à un premier résultat qu'en 1953. Entre-temps, la loi du 18 juillet 1952 a choisi une règle plus simple : le Smig suivra le coût de la vie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le décrochage",
+        "text": "Les prix montent, le Smig aussi. Mais les autres salaires montent plus vite. Du 1er avril 1950 au 1er avril 1969, le Smig horaire augmente de 304 % et le salaire moyen de 405 %. Les plus modestes gardent leur pouvoir d'achat sans profiter pleinement de la croissance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Juin 1968, le rattrapage",
+        "text": "Les accords de Grenelle changent la donne d'un coup. Le Smig passe de 2,22 à 3 francs de l'heure au 1er juin 1968, soit environ 35 % de plus. Le minimum agricole gagne environ 50 %. Le même taux s'applique désormais partout en France. La loi du 2 janvier 1970 remplace enfin le Smig par le Smic, le salaire minimum de croissance : il tient compte des prix et aussi des salaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le Smic a atteint 12,51 euros brut de l'heure le 1er décembre 2026, après 12,31 euros. La question de 1950 reste posée : un plancher doit-il seulement protéger des prix, ou aussi partager la croissance ? Les uns y voient une protection des plus modestes, les autres un risque pour l'emploi et les petites entreprises. Le rapport du Sénat jugeait déjà la hausse de 1968 difficile à absorber pour certaines d'entre elles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vie publique – Le Smic en 7 questions",
+        "url": "https://www.vie-publique.fr/questions-reponses/281551-le-smic-en-7-questions"
+      },
+      {
+        "label": "Institut des politiques publiques – Barème historique du Smig",
+        "url": "https://baremes.ipp.eu/parameters/marche-du-travail/marche_travail.salaire_minimum.smig/table/"
+      },
+      {
+        "label": "Sénat – Rapport n° 132 sur le salaire minimum de croissance, 1969-1970",
+        "url": "https://www.senat.fr/rap/1969-1970/i1969_1970_0132.pdf"
+      },
+      {
+        "label": "Insee – Smic horaire brut, série mensuelle",
+        "url": "https://www.insee.fr/fr/statistiques/serie/000822484"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "deux-smig-1950",
+        "kind": "comparaison",
+        "headline": "En 1950, le salaire minimum dépendait de l'endroit où l'on travaillait",
+        "source": {
+          "label": "Institut des politiques publiques – Barème historique du Smig",
+          "url": "https://baremes.ipp.eu/parameters/marche-du-travail/marche_travail.salaire_minimum.smig/table/"
+        },
+        "asOf": "1950-09-01",
+        "imageQuery": "Paris street workers 1950s",
+        "items": [
+          {
+            "value": 78,
+            "unit": "anciens francs",
+            "label": "Smig horaire, zone sans abattement",
+            "scope": "Paris",
+            "period": "1er septembre 1950"
+          },
+          {
+            "value": 64,
+            "unit": "anciens francs",
+            "label": "Smig horaire, abattement maximal",
+            "scope": "Zones les plus abattues",
+            "period": "1er septembre 1950"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "decrochage-smig",
+        "kind": "comparaison",
+        "headline": "En dix-neuf ans, le Smig monte moins vite que le salaire moyen",
+        "source": {
+          "label": "Sénat – Rapport n° 132 sur le salaire minimum de croissance, 1969-1970",
+          "url": "https://www.senat.fr/rap/1969-1970/i1969_1970_0132.pdf"
+        },
+        "asOf": "1969-04-01",
+        "imageQuery": "textile factory workers France",
+        "items": [
+          {
+            "value": 304,
+            "unit": "%",
+            "label": "Hausse du Smig horaire",
+            "scope": "France",
+            "period": "Avril 1950 à avril 1969",
+            "denominator": "niveau du 1er avril 1950"
+          },
+          {
+            "value": 405,
+            "unit": "%",
+            "label": "Hausse du salaire moyen",
+            "scope": "France",
+            "period": "Avril 1950 à avril 1969",
+            "denominator": "niveau du 1er avril 1950"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "bond-1968",
+        "kind": "comparaison",
+        "headline": "Juin 1968 : le Smig bondit d'un coup",
+        "source": {
+          "label": "Institut des politiques publiques – Barème historique du Smig",
+          "url": "https://baremes.ipp.eu/parameters/marche-du-travail/marche_travail.salaire_minimum.smig/table/"
+        },
+        "asOf": "1968-06-01",
+        "imageQuery": "French franc coins",
+        "items": [
+          {
+            "value": 2.22,
+            "unit": "francs",
+            "label": "Smig horaire avant Grenelle",
+            "scope": "Zone sans abattement",
+            "period": "1er janvier 1968",
+            "decimals": 2
+          },
+          {
+            "value": 3,
+            "unit": "francs",
+            "label": "Smig horaire après Grenelle",
+            "scope": "France",
+            "period": "1er juin 1968",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle loi a créé le Smig ?",
+        "answer": "La loi du 11 février 1950, qui rendait en même temps aux employeurs et aux syndicats la liberté de négocier les salaires."
+      },
+      {
+        "question": "Pourquoi le Smig a-t-il décroché du salaire moyen ?",
+        "answer": "Il suivait surtout le coût de la vie, alors que les autres salaires augmentaient plus vite que les prix."
+      },
+      {
+        "question": "De combien le Smig a-t-il augmenté en juin 1968 ?",
+        "answer": "D'environ 35 % : il est passé de 2,22 à 3 francs de l'heure après les accords de Grenelle."
+      },
+      {
+        "question": "Quelle différence entre le Smig et le Smic créé en 1970 ?",
+        "answer": "Le Smig suivait le coût de la vie. Le Smic tient compte des prix et aussi de la hausse des salaires."
+      }
+    ]
+  },
+  {
     "slug": "ukraine-une-heure-apres-la-treve-de-noel-des-missiles-russes-frappent-kiev",
     "title": "Ukraine : une heure après la trêve de Noël, des missiles russes frappent Kiev",
     "summary": "Dans la nuit du 25 au 26 décembre 2026, la Russie a tiré des missiles balistiques sur Kiev, environ une heure après la fin d'une trêve de 48 heures. Les autorités ukrainiennes comptent un mort et au moins 13 blessés dans la capitale. Une partie de la ville a perdu l'eau et l'électricité. Deux autres trêves restent prévues pour le Nouvel An et le Noël orthodoxe. Faits tirés de Reuters, de l'AP, d'Al Jazeera, du Kyiv Independent et de Focus.ua.",

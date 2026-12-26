@@ -1,5 +1,945 @@
 [
   {
+    "slug": "reseau-de-chaleur-une-seule-chaufferie-pour-chauffer-tout-un-quartier",
+    "title": "Réseau de chaleur : une seule chaufferie pour chauffer tout un quartier",
+    "summary": "Au lieu d'une chaudière par immeuble, un réseau de chaleur produit l'eau chaude à un endroit et la distribue par des tuyaux enterrés. La France en compte 1 073, alimentés en majorité par des énergies renouvelables ou de récupération. Le système est efficace en ville dense, mais coûteux à construire ailleurs.",
+    "topic": "energie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un réseau de chaleur relie une ou plusieurs unités de production à des immeubles par des canalisations enterrées.",
+      "En 2025, les réseaux français ont livré 29,4 TWh de chaleur, dont 53 % à des logements.",
+      "Leur intérêt : utiliser la chaleur des déchets, du bois, du sous-sol ou des usines, difficile à exploiter immeuble par immeuble."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une boucle d'eau chaude sous la rue",
+        "text": "Tout part d'une unité de production : chaufferie au bois ou au gaz, usine d'incinération, centrale géothermique. Elle chauffe un fluide, de l'eau ou de la vapeur, qui circule dans des canalisations enterrées. Au pied de chaque immeuble, une sous-station transfère la chaleur au circuit intérieur, celui des radiateurs, au moyen d'un échangeur. Un compteur mesure la chaleur livrée. Le fluide refroidi repart ensuite vers la chaufferie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du village thermal à New York",
+        "text": "L'idée est ancienne. Au Moyen Âge, à Chaudes-Aigues, dans le Cantal, une source géothermale chauffait déjà quelques maisons. Les réseaux modernes apparaissent à la fin du XIXe siècle aux États-Unis. Celui de New York, lancé en 1882, est considéré comme le plus ancien. En France, ils se développent au début du XXe siècle, puis après la guerre et après les chocs pétroliers."
+      },
+      {
+        "kind": "fait",
+        "heading": "Que brûle-t-on dans ces réseaux ?",
+        "text": "En 2025, selon le service statistique du ministère de la Transition écologique, les énergies renouvelables fournissent 49 % de l'énergie consommée par les réseaux français, d'abord grâce au bois et aux autres biomasses. S'y ajoutent environ 17 % d'énergies de récupération, c'est-à-dire une chaleur qui serait sinon perdue, comme une partie de celle des incinérateurs ou des usines. Le gaz naturel pèse encore 32 %. Le charbon et le fioul ont presque disparu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un réseau qui s'étend",
+        "text": "La France comptait 1 073 réseaux de chaleur en 2025, longs de 8 395 kilomètres au total. Ils ont livré 29,4 térawattheures, soit 4 % de plus qu'en 2024. Les logements en reçoivent 53 %, les bureaux, commerces et services publics 34 %. Un térawattheure vaut un milliard de kilowattheures."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi pas partout ?",
+        "text": "Poser un mètre de réseau coûte de l'ordre de 1 000 à 2 000 euros, selon le ministère. Il faut donc beaucoup d'acheteurs de chaleur sur une courte distance : un quartier dense, un hôpital, une piscine. Dans une zone de maisons dispersées, l'investissement se rembourse mal. L'atout du système est sa souplesse : on peut remplacer le gaz par du bois ou de la géothermie dans la chaufferie, sans travaux dans les logements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Se raccorder, parfois une obligation",
+        "text": "Un réseau peut être « classé », notamment s'il est alimenté à au moins 50 % par des énergies renouvelables ou de récupération. Dans certains périmètres, les bâtiments neufs ou lourdement rénovés doivent alors s'y raccorder dès que leur besoin dépasse 30 kilowatts. Des dérogations existent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SDES, ministère de la Transition écologique – Les réseaux de chaleur et froid en 2025",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/les-reseaux-de-chaleur-et-froid-en-2025"
+      },
+      {
+        "label": "Ministère de la Transition écologique – Réseaux de chaleur",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/reseaux-chaleur"
+      },
+      {
+        "label": "Connaissance des énergies – Réseaux de chaleur, fiche pédagogique",
+        "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/reseaux-de-chaleur"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un réseau de chaleur ?",
+        "answer": "Un système qui produit de la chaleur de façon centralisée et la distribue à plusieurs immeubles par des canalisations enterrées."
+      },
+      {
+        "question": "À quoi sert la sous-station d'un réseau de chaleur ?",
+        "answer": "Placée au pied de l'immeuble, elle transfère la chaleur du réseau au circuit intérieur, grâce à un échangeur."
+      },
+      {
+        "question": "Qu'appelle-t-on énergie de récupération ?",
+        "answer": "Une chaleur qui serait sinon perdue, comme une partie de celle des incinérateurs ou des usines."
+      },
+      {
+        "question": "Pourquoi les réseaux de chaleur conviennent-ils surtout aux villes denses ?",
+        "answer": "Parce que poser les tuyaux coûte cher : il faut beaucoup d'acheteurs de chaleur sur une courte distance."
+      }
+    ]
+  },
+  {
+    "slug": "microplastiques-peintures-et-pneus-en-rejettent-bien-plus-que-nos-vetements",
+    "title": "Microplastiques : peintures et pneus en rejettent bien plus que nos vêtements",
+    "summary": "Les microplastiques sont des morceaux de plastique de moins de 5 millimètres. Beaucoup ne viennent pas de déchets jetés, mais de l'usure d'objets courants : peintures, pneus, textiles. L'Union européenne veut réduire ces rejets de 30 % d'ici 2030, mais ils n'ont pas baissé. Leurs effets sur la santé restent mal connus.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un microplastique mesure en général moins de 5 millimètres ; il persiste et se retire très difficilement de la nature.",
+      "Dans l'UE, les peintures et les pneus sont les deux premières sources de rejets involontaires estimées.",
+      "L'objectif européen est une baisse de 30 % entre 2016 et 2030 ; l'estimation actuelle est une hausse d'environ 2 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Moins de 5 millimètres, trois origines",
+        "text": "On appelle microplastiques les morceaux de plastique mesurant en général moins de 5 millimètres. Certains sont ajoutés exprès à des produits, comme des paillettes ou des microbilles. D'autres viennent de gros déchets qui se fragmentent avec le temps. Les derniers se détachent pendant la fabrication, le transport ou l'usage d'un objet : un pneu qui s'use, un vêtement synthétique, une peinture qui s'écaille."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les peintures et les pneus en tête",
+        "text": "L'Agence européenne pour l'environnement a rassemblé des estimations pour 2019 dans l'UE. Les peintures auraient relâché environ 547 000 tonnes, les pneus 450 000 tonnes, les granulés plastiques industriels 112 000 tonnes et les textiles 31 000 tonnes. Ces chiffres sont des ordres de grandeur. Pour l'ensemble des rejets involontaires, la fourchette va de 0,7 à 1,8 million de tonnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où les trouve-t-on ?",
+        "text": "Dans l'air intérieur et extérieur, l'eau potable, les aliments et jusque dans des endroits reculés. Les humains les avalent ou les respirent. Une fois dispersés, ils sont très mobiles et difficiles à retirer. Les stations d'épuration peuvent éliminer plus de 90 % des microplastiques des eaux usées, surtout avec un traitement poussé comme la filtration, indiquait l'Organisation mondiale de la santé en 2019."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dangereux pour la santé ? La science hésite",
+        "text": "En 2019, l'OMS estimait que les microplastiques de l'eau potable ne semblaient pas poser de risque aux niveaux d'alors, tout en soulignant des données limitées. L'agence européenne note que des substances qui s'en échappent, comme certains plastifiants, ont des effets nocifs connus. Pour les particules elles-mêmes, les preuves restent insuffisantes. Les essais en laboratoire utilisent souvent des doses supérieures à celles de l'environnement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que fait l'Europe",
+        "text": "Depuis octobre 2023, l'UE interdit par étapes les microplastiques ajoutés volontairement, en commençant par les paillettes libres et les microbilles. Un règlement de 2025 oblige aussi les entreprises qui manipulent au moins 5 tonnes de granulés plastiques par an à prévenir et nettoyer les pertes. L'essentiel de ses obligations s'applique à partir du 17 décembre 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'objectif s'éloigne",
+        "text": "L'UE vise 30 % de rejets en moins en 2030 par rapport à 2016. Or l'agence estime qu'ils ont augmenté d'environ 2 % entre 2016 et 2024, avec une forte incertitude, et juge l'objectif mal engagé. La difficulté est logique : on peut interdire des paillettes, mais pas l'usure d'un pneu. Il faut changer la composition des matériaux, réduire les frottements ou retenir les particules avant qu'elles n'atteignent l'eau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence européenne pour l'environnement – Microplastics unintentionally released into the environment in the EU",
+        "url": "https://www.eea.europa.eu/en/circularity/sectoral-modules/plastics/microplastics-unintentionally-released-into-the-environment-in-the-eu"
+      },
+      {
+        "label": "Agence européenne pour l'environnement – Microplastic releases to the environment, mise à jour d'octobre 2026",
+        "url": "https://www.eea.europa.eu/en/european-zero-pollution-dashboards/indicators/microplastic-releases-to-the-environment"
+      },
+      {
+        "label": "Commission européenne – Microplastics",
+        "url": "https://environment.ec.europa.eu/topics/plastics/microplastics_en"
+      },
+      {
+        "label": "Agence européenne pour l'environnement – Impacts of microplastics on health",
+        "url": "https://www.eea.europa.eu/en/european-zero-pollution-dashboards/indicators/impacts-of-microplastics-on-health-signal/"
+      },
+      {
+        "label": "ONU Info – L'OMS et les microplastiques dans l'eau potable, août 2019",
+        "url": "https://news.un.org/fr/story/2019/08/1050031"
+      },
+      {
+        "label": "EUR-Lex – Synthèse du règlement (UE) 2025/2365 sur les granulés plastiques",
+        "url": "https://eur-lex.europa.eu/EN/legal-content/summary/reducing-microplastic-pollution-from-plastic-pellets.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "sources-microplastiques-ue",
+        "kind": "comparaison",
+        "headline": "Peintures et pneus dominent les rejets involontaires de microplastiques",
+        "source": {
+          "label": "Agence européenne pour l'environnement – Microplastics unintentionally released into the environment in the EU",
+          "url": "https://www.eea.europa.eu/en/circularity/sectoral-modules/plastics/microplastics-unintentionally-released-into-the-environment-in-the-eu"
+        },
+        "asOf": "2019-12-31",
+        "note": "Estimations approximatives, avec une fiabilité limitée selon l'agence.",
+        "imageQuery": "peeling paint metal",
+        "items": [
+          {
+            "value": 547000,
+            "unit": "tonnes",
+            "label": "Peintures",
+            "scope": "Union européenne",
+            "period": "2019",
+            "decimals": 0
+          },
+          {
+            "value": 450000,
+            "unit": "tonnes",
+            "label": "Pneus",
+            "scope": "Union européenne",
+            "period": "2019",
+            "decimals": 0
+          },
+          {
+            "value": 112000,
+            "unit": "tonnes",
+            "label": "Granulés plastiques",
+            "scope": "Union européenne",
+            "period": "2019",
+            "decimals": 0
+          },
+          {
+            "value": 31000,
+            "unit": "tonnes",
+            "label": "Textiles",
+            "scope": "Union européenne",
+            "period": "2019",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "objectif-microplastiques-2030",
+        "kind": "comparaison",
+        "headline": "L'UE vise une baisse de 30 %, mais les rejets auraient légèrement augmenté",
+        "source": {
+          "label": "Agence européenne pour l'environnement – Microplastic releases to the environment, mise à jour d'octobre 2026",
+          "url": "https://www.eea.europa.eu/en/european-zero-pollution-dashboards/indicators/microplastic-releases-to-the-environment"
+        },
+        "asOf": "2024-12-31",
+        "note": "Hausse estimée avec une forte incertitude.",
+        "imageQuery": "car tyre tread closeup",
+        "items": [
+          {
+            "value": 30,
+            "unit": "%",
+            "label": "Baisse visée",
+            "scope": "Union européenne",
+            "period": "2016-2030",
+            "denominator": "rejets de microplastiques estimés en 2016",
+            "decimals": 0
+          },
+          {
+            "value": 2,
+            "unit": "%",
+            "label": "Hausse estimée",
+            "scope": "Union européenne",
+            "period": "2016-2024",
+            "denominator": "rejets de microplastiques estimés en 2016",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "origines-microplastiques",
+        "kind": "explication",
+        "headline": "Trois chemins mènent aux microplastiques",
+        "source": {
+          "label": "Commission européenne – Microplastics",
+          "url": "https://environment.ec.europa.eu/topics/plastics/microplastics_en"
+        },
+        "asOf": "2026-11-15",
+        "imageQuery": "plastic debris beach sand",
+        "steps": [
+          {
+            "label": "Ajoutés exprès",
+            "text": "Des particules sont mises volontairement dans certains produits.",
+            "nature": "fait"
+          },
+          {
+            "label": "Perdus ou usés",
+            "text": "Granulés industriels perdus, fibres de textiles synthétiques, usure des pneus.",
+            "nature": "fait"
+          },
+          {
+            "label": "Fragmentés",
+            "text": "De gros déchets plastiques se cassent peu à peu en petits morceaux.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la taille maximale habituelle d'un microplastique ?",
+        "answer": "En général moins de 5 millimètres."
+      },
+      {
+        "question": "Quelles sont les deux premières sources estimées de rejets involontaires de microplastiques dans l'UE ?",
+        "answer": "Les peintures, puis les pneus."
+      },
+      {
+        "question": "D'où viennent les microplastiques ?",
+        "answer": "De produits où on les ajoute exprès, de gros déchets qui se fragmentent, ou de pertes et d'usure d'objets comme les pneus et les textiles."
+      },
+      {
+        "question": "Quel est l'objectif européen sur les rejets de microplastiques ?",
+        "answer": "Les réduire de 30 % en 2030 par rapport à 2016."
+      },
+      {
+        "question": "Les microplastiques sont-ils dangereux pour la santé ?",
+        "answer": "Les preuves restent insuffisantes pour les particules elles-mêmes, mais certaines substances qui s'en échappent ont des effets nocifs connus."
+      }
+    ]
+  },
+  {
+    "slug": "5g-pourquoi-le-meme-logo-cache-des-debits-tres-differents-selon-la-frequence",
+    "title": "5G : pourquoi le même logo cache des débits très différents selon la fréquence",
+    "summary": "La 5G circule sur plusieurs bandes de fréquences aux qualités opposées. Les basses portent loin et entrent bien dans les bâtiments, les hautes transportent plus de données mais s'arrêtent vite. En France, la bande des 3,5 GHz sert de compromis, et celle des 26 GHz reste réservée aux essais.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Plus une fréquence est basse, plus l'onde porte loin et traverse les murs ; plus elle est haute, moins elle va loin.",
+      "La bande des 3,5 GHz, dite bande cœur, offre un compromis entre couverture et débit.",
+      "Un téléphone peut donc afficher 5G sans aller beaucoup plus vite qu'en 4G, s'il est connecté à une bande basse."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une onde, une fréquence",
+        "text": "Un téléphone échange avec une antenne par des ondes radio. Leur fréquence se compte en hertz : 700 mégahertz (MHz) pour les plus basses de la 5G française, 3,5 gigahertz (GHz) pour les plus utilisées. L'État découpe ces fréquences en bandes, puis l'Arcep, le régulateur des télécoms, les attribue aux opérateurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les basses vont loin, les hautes vont vite",
+        "text": "Une bande basse comme celle des 700 MHz couvre de vastes zones et entre bien dans les bâtiments. L'AFP rappelle son surnom de « fréquence d'or ». Mais ses gains de débit par rapport à la 4G restent modestes. À 3,5 GHz, le débit possible est plus élevé, mais la portée est plus limitée et l'onde traverse moins bien les murs."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quelques centaines de mètres de différence",
+        "text": "En 2020, l'Agence nationale des fréquences (ANFR) donnait des ordres de grandeur pour la ville. Une antenne porte de 500 mètres à 2 kilomètres dans les bandes basses, de 400 à 800 mètres à 3,5 GHz, et de 150 à 200 mètres seulement à 26 GHz. La portée réelle dépend du relief, des immeubles et du réglage de l'antenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une autoroute plus large",
+        "text": "Le débit dépend aussi de la largeur de bande, c'est-à-dire de la quantité de fréquences dont dispose l'opérateur. C'est comme le nombre de voies d'une autoroute. En 3,5 GHz, Orange dispose de 90 MHz, SFR de 80, Bouygues Telecom et Free de 70 chacun. En 700 MHz, chaque opérateur n'a que deux blocs de 5 ou 10 MHz."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est la France ?",
+        "text": "Au 1er décembre 2026, l'ANFR comptait 51 268 sites 5G techniquement opérationnels. Parmi eux, 34 741 utilisent la bande des 3,5 GHz et 33 125 celle des 700 MHz. Un même site peut en utiliser plusieurs. Opérationnel ne veut pas toujours dire ouvert aux clients. La bande des 26 GHz, elle, n'est pas encore attribuée pour le grand public : elle sert à des expérimentations."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Que retenir face au logo 5G ?",
+        "text": "Le sigle indique une technologie, pas une vitesse. Pour l'usager, trois choses comptent davantage : la bande utilisée par l'antenne voisine, la distance qui l'en sépare et le nombre de personnes connectées. Les bandes se complètent : les basses assurent la couverture, les moyennes absorbent le trafic des zones denses. Les très hautes seraient surtout utiles dans des lieux bondés, comme les gares et les stades, ou dans l'industrie."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ariase – Les fréquences 5G, mis à jour le 16 décembre 2026",
+        "url": "https://www.ariase.com/mobile/dossiers/5g-frequences"
+      },
+      {
+        "label": "Arcep – Grand dossier 5G",
+        "url": "https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-mobiles/la-5g.html"
+      },
+      {
+        "label": "Arcep – Consommation énergétique des réseaux mobiles, foire aux questions",
+        "url": "https://www.arcep.fr/demarches-et-services/professionnels/consommation-energetique-reseaux-mobiles-faq.html"
+      },
+      {
+        "label": "Univers Freebox – 5G : l'ANFR explique les bandes de fréquences utilisées, novembre 2020",
+        "url": "https://www.universfreebox.com/article/59422/5g-l-anfr-explique-les-bandes-de-frequences-utilisees/amp"
+      },
+      {
+        "label": "ID, l'Info Durable, avec l'AFP – 5G : fréquences et ondes hertziennes, mode d'emploi, octobre 2020",
+        "url": "https://www.linfodurable.fr/5g-frequences-et-ondes-hertziennes-mode-demploi-20487"
+      },
+      {
+        "label": "Alloforfait – Observatoire ANFR au 1er décembre 2026",
+        "url": "https://alloforfait.fr/actualites/156025-observatoire-anfr-plus-de-56-900-sites-5g-autorises-orange-a-retire-presque-tous-ses-sites-2g.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "trois-bandes-5g",
+        "kind": "explication",
+        "headline": "Trois familles de fréquences, trois rôles",
+        "source": {
+          "label": "Univers Freebox – 5G : l'ANFR explique les bandes de fréquences utilisées, novembre 2020",
+          "url": "https://www.universfreebox.com/article/59422/5g-l-anfr-explique-les-bandes-de-frequences-utilisees/amp"
+        },
+        "asOf": "2020-11-25",
+        "imageQuery": "cell tower rural landscape",
+        "steps": [
+          {
+            "label": "Bandes basses",
+            "text": "700 MHz et 2,1 GHz : 500 m à 2 km de portée en ville. Elles entrent mieux dans les bâtiments.",
+            "nature": "fait"
+          },
+          {
+            "label": "3,5 GHz",
+            "text": "400 à 800 m de portée en ville. Elle désengorge les zones denses et améliore les débits.",
+            "nature": "fait"
+          },
+          {
+            "label": "26 GHz",
+            "text": "150 à 200 m de portée en ville. Elle ne traverse pas les bâtiments.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      },
+      {
+        "id": "mhz-par-operateur",
+        "kind": "comparaison",
+        "headline": "Orange dispose de la plus large part de la bande des 3,5 GHz",
+        "source": {
+          "label": "Ariase – Les fréquences 5G, mis à jour le 16 décembre 2026",
+          "url": "https://www.ariase.com/mobile/dossiers/5g-frequences"
+        },
+        "asOf": "2026-12-16",
+        "note": "Fréquences attribuées par l'Arcep en 2020.",
+        "imageQuery": "rooftop mobile antenna",
+        "items": [
+          {
+            "value": 90,
+            "unit": "MHz",
+            "label": "Orange",
+            "scope": "France métropolitaine, bande des 3,5 GHz",
+            "period": "attribution de 2020",
+            "decimals": 0
+          },
+          {
+            "value": 80,
+            "unit": "MHz",
+            "label": "SFR",
+            "scope": "France métropolitaine, bande des 3,5 GHz",
+            "period": "attribution de 2020",
+            "decimals": 0
+          },
+          {
+            "value": 70,
+            "unit": "MHz",
+            "label": "Bouygues Telecom",
+            "scope": "France métropolitaine, bande des 3,5 GHz",
+            "period": "attribution de 2020",
+            "decimals": 0
+          },
+          {
+            "value": 70,
+            "unit": "MHz",
+            "label": "Free",
+            "scope": "France métropolitaine, bande des 3,5 GHz",
+            "period": "attribution de 2020",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "sites-5g-par-bande",
+        "kind": "comparaison",
+        "headline": "La bande des 3,5 GHz est la plus répandue sur les sites 5G",
+        "source": {
+          "label": "Alloforfait – Observatoire ANFR au 1er décembre 2026",
+          "url": "https://alloforfait.fr/actualites/156025-observatoire-anfr-plus-de-56-900-sites-5g-autorises-orange-a-retire-presque-tous-ses-sites-2g.html"
+        },
+        "asOf": "2026-12-01",
+        "note": "Sites techniquement opérationnels. Un même site peut utiliser plusieurs bandes : ne pas additionner.",
+        "imageQuery": "telecom technician climbing mast",
+        "items": [
+          {
+            "value": 34741,
+            "unit": "sites",
+            "label": "3,5 GHz",
+            "scope": "France, tous opérateurs",
+            "period": "1er décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 33125,
+            "unit": "sites",
+            "label": "700 MHz",
+            "scope": "France, tous opérateurs",
+            "period": "1er décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 24507,
+            "unit": "sites",
+            "label": "2,1 GHz",
+            "scope": "France, tous opérateurs",
+            "period": "1er décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi une fréquence basse est-elle utile pour la 5G ?",
+        "answer": "Elle porte loin et entre bien dans les bâtiments, même si ses gains de débit restent modestes."
+      },
+      {
+        "question": "Quelle est la bande cœur de la 5G en France ?",
+        "answer": "La bande des 3,5 GHz, qui offre un compromis entre couverture et débit."
+      },
+      {
+        "question": "Qu'est-ce que la largeur de bande d'un opérateur ?",
+        "answer": "La quantité de fréquences dont il dispose. Comme les voies d'une autoroute, plus il y en a, plus le débit possible est grand."
+      },
+      {
+        "question": "À quoi sert la bande des 26 GHz en France ?",
+        "answer": "À des expérimentations : elle n'est pas encore attribuée aux opérateurs pour le grand public."
+      }
+    ]
+  },
+  {
+    "slug": "esperance-de-vie-pourquoi-ce-chiffre-ne-predit-pas-l-age-auquel-vous-mourrez",
+    "title": "Espérance de vie : pourquoi ce chiffre ne prédit pas l'âge auquel vous mourrez",
+    "summary": "En France, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes en 2025. Ce n'est pas une prévision : le calcul imagine une génération qui vivrait toute sa vie avec les risques de décès d'une seule année. Les vraies générations, elles, connaissent des risques qui changent.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'espérance de vie à la naissance décrit la mortalité d'une année, appliquée à une génération fictive.",
+      "Les femmes nées en 1970 pourraient vivre 86 ans en moyenne, dix ans de plus que l'indicateur affiché en 1970.",
+      "L'indicateur sert surtout à comparer des années et des pays dont la population n'a pas le même âge."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une génération qui n'existe pas",
+        "text": "L'Insee définit l'espérance de vie à la naissance comme la durée de vie moyenne d'une génération fictive, soumise aux conditions de mortalité par âge de l'année considérée. Concrètement, pour 1970, on prend le risque de mourir à 0 an en 1970, puis le risque de mourir à 1 an en 1970, et ainsi de suite jusqu'aux âges les plus élevés. Personne ne vit réellement cette vie-là, puisque chacun vieillit en changeant d'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix ans d'écart pour les femmes nées en 1970",
+        "text": "L'Insee calcule aussi une espérance de vie par génération, qui suit les mêmes personnes au fil du temps. En 1970, l'indicateur habituel donnait 76 ans pour les femmes. Celles qui sont nées cette année-là pourraient pourtant vivre 86 ans en moyenne, car la mortalité a baissé pendant leur vie et devrait encore baisser. Une partie de ce résultat repose sur des projections : selon les hypothèses, il va de 84 à 88 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est la France",
+        "text": "En 2025, l'espérance de vie à la naissance est de 85,9 ans pour les femmes et de 80,3 ans pour les hommes, soit 0,1 an de plus qu'en 2024 dans les deux cas. L'écart entre les sexes se réduit : 5,6 ans en 2025, contre 8,1 ans en 1995. Pour l'ensemble de l'Union européenne, Eurostat estime l'espérance de vie à 81,5 ans en 2024, femmes et hommes confondus, contre 83 ans en France. Ces chiffres européens sont provisoires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le chiffre change avec l'âge atteint",
+        "text": "L'espérance de vie peut se calculer à n'importe quel âge : c'est alors le nombre moyen d'années qui restent à vivre. En 2025, elle est de 27,9 ans pour une femme de 60 ans, ce qui mène à 87,9 ans. C'est plus que les 85,9 ans calculés à la naissance, car cette femme a déjà échappé aux risques de décès des âges plus jeunes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À quoi sert l'indicateur",
+        "text": "L'indicateur résume la mortalité d'une année en un seul nombre, sans être faussé par la part de personnes âgées dans la population. En 2025, les décès ont ainsi augmenté de 1,5 % en France alors que l'espérance de vie progressait. En revanche, il réagit vite aux épidémies et aux canicules. Une baisse sur un an ne dit donc pas que les bébés de cette année vivront moins longtemps : mieux vaut regarder la tendance sur plusieurs années."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de l'espérance de vie",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1374"
+      },
+      {
+        "label": "Insee, espérance de vie du moment et par génération, méthode",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/6543680/IR_esp%20gene_methode.pdf"
+      },
+      {
+        "label": "Insee Première n° 1927, espérance de vie par génération",
+        "url": "https://www.insee.fr/fr/statistiques/6655536"
+      },
+      {
+        "label": "Insee Première, bilan démographique 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8719824"
+      },
+      {
+        "label": "Eurostat, espérance de vie par âge et sexe",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+      },
+      {
+        "label": "Blog de l'Insee, l'espérance de vie, un calcul fictif mais utile",
+        "url": "https://blog.insee.fr/wp-content/uploads/2022/01/blogInsee_2022_01-lesperance_de_vie.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'espérance de vie à la naissance ?",
+        "answer": "La durée de vie moyenne d'une génération fictive qui vivrait toute sa vie avec les risques de décès par âge d'une seule année."
+      },
+      {
+        "question": "Pourquoi l'espérance de vie d'une année n'est-elle pas une prévision ?",
+        "answer": "Parce que les risques de décès changent au fil de la vie des vraies générations. Les femmes nées en 1970 pourraient vivre 86 ans, contre 76 ans affichés en 1970."
+      },
+      {
+        "question": "Qu'est-ce que l'espérance de vie à 60 ans ?",
+        "answer": "Le nombre moyen d'années restant à vivre à une personne de 60 ans. En France en 2025, il est de 27,9 ans pour les femmes."
+      },
+      {
+        "question": "Pourquoi l'espérance de vie permet-elle de comparer des pays ?",
+        "answer": "Parce qu'elle n'est pas faussée par la part de personnes âgées dans la population."
+      }
+    ]
+  },
+  {
+    "slug": "notice-rouge-d-interpol-une-alerte-mondiale-pas-un-mandat-d-arret-international",
+    "title": "Notice rouge d'Interpol : une alerte mondiale, pas un mandat d'arrêt international",
+    "summary": "Une notice rouge demande aux polices du monde entier de localiser une personne et de l'arrêter provisoirement. Mais Interpol ne peut obliger aucun pays à agir : chaque État décide de sa valeur. Ce système rend service aux enquêteurs, et certains gouvernements ont cherché à s'en servir contre des opposants.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une notice rouge s'appuie sur un mandat national ; elle n'est pas elle-même un mandat d'arrêt.",
+      "Chacun des 196 pays membres d'Interpol décide de l'effet qu'il donne à une notice rouge.",
+      "Interpol a publié 15 548 notices rouges en 2024, contre 10 195 en 2014."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que demande une notice rouge",
+        "text": "Une notice rouge est une demande adressée aux services de police du monde entier. Elle vise à localiser une personne et à l'arrêter provisoirement, en attendant son extradition ou une mesure comparable. Elle repose sur un mandat d'arrêt ou une décision de justice du pays demandeur. Interpol la publie à la demande du bureau national d'un pays membre. L'organisation le dit elle-même : ce n'est pas un mandat d'arrêt international."
+      },
+      {
+        "kind": "fait",
+        "heading": "Chaque pays décide de sa valeur",
+        "text": "Interpol ne peut forcer aucun pays à arrêter quelqu'un. Chaque État membre fixe la valeur juridique d'une notice rouge sur son sol. Aux États-Unis, elle ne suffit pas à elle seule pour arrêter une personne : elle sert à signaler sa présence. D'autres polices s'en servent au contraire comme seule base d'une première arrestation, selon une étude réalisée pour le Parlement européen."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des notices de plus en plus nombreuses",
+        "text": "Interpol, qui compte 196 pays membres, a publié 15 548 notices rouges en 2024, contre 10 195 en 2014. Toutes ne sont pas visibles du public. En 2020, environ 66 370 notices rouges étaient en circulation, mais seulement 7 669 étaient publiques, d'après l'étude du Parlement européen. Ne pas trouver un nom sur le site d'Interpol ne prouve donc pas l'absence de notice."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les garde-fous contre les abus",
+        "text": "L'article 3 du statut d'Interpol lui interdit toute activité à caractère politique, militaire, religieux ou racial. Depuis 2016, une équipe spéciale examine les demandes avant leur publication. Une personne visée peut aussi saisir gratuitement la Commission de contrôle des fichiers, un organe indépendant qui peut faire effacer des données. Elle a reçu 2 586 nouvelles demandes recevables en 2024, un record. Elle ne juge pas la culpabilité : elle vérifie le respect des règles d'Interpol."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un outil qui repose sur la confiance",
+        "text": "Interpol dépend des informations envoyées par des pays aux justices très différentes. L'étude du Parlement européen juge réel le risque que des gouvernements visent des opposants à l'étranger, avec des conséquences lourdes : arrestation en voyage, compte bancaire refusé, parfois extradition. Les contrôles se sont renforcés, mais l'étude regrette le peu de chiffres publiés sur les refus. Devant l'annonce d'une notice rouge, trois questions aident donc à juger : quel pays l'a demandée, pour quels faits, et que prévoit la loi du pays où se trouve la personne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interpol, notices rouges",
+        "url": "https://www.interpol.int/fr/Notre-action/Notices/Notices-rouges"
+      },
+      {
+        "label": "Interpol, page Red Notices",
+        "url": "https://www.interpol.int/How-we-work/Notices/Red-Notices"
+      },
+      {
+        "label": "Interpol, contribution écrite au Parlement britannique, mars 2025",
+        "url": "https://committees.parliament.uk/writtenevidence/140732/html/"
+      },
+      {
+        "label": "Département américain de la Justice, questions sur Interpol",
+        "url": "https://www.justice.gov/interpol-washington/frequently-asked-questions"
+      },
+      {
+        "label": "Parlement européen, étude sur les abus des notices d'Interpol",
+        "url": "https://www.europarl.europa.eu/RegData/etudes/STUD/2022/708135/IPOL_STU(2022)708135_EN.pdf"
+      },
+      {
+        "label": "Commission de contrôle des fichiers d'Interpol, discours de 2025",
+        "url": "https://www.interpol.int/ar/content/download/23849/file/GA%20-2025-93-CCF%20Chairperson%20and%20Vice%20Chairperson%20Speech.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Une notice rouge d'Interpol est-elle un mandat d'arrêt international ?",
+        "answer": "Non. C'est une demande de localiser et d'arrêter provisoirement une personne, fondée sur un mandat ou une décision de justice d'un pays."
+      },
+      {
+        "question": "Interpol peut-il obliger un pays à arrêter une personne ?",
+        "answer": "Non. Chaque pays membre décide de la valeur juridique d'une notice rouge sur son sol."
+      },
+      {
+        "question": "Que l'article 3 de son statut interdit-il à Interpol ?",
+        "answer": "Toute activité à caractère politique, militaire, religieux ou racial."
+      },
+      {
+        "question": "Que peut faire une personne visée par une notice rouge ?",
+        "answer": "Saisir gratuitement la Commission de contrôle des fichiers d'Interpol, qui vérifie le respect des règles et peut faire effacer des données."
+      }
+    ]
+  },
+  {
+    "slug": "desaisonnaliser-comment-les-statisticiens-retirent-l-effet-noel-des-chiffres",
+    "title": "Désaisonnaliser : comment les statisticiens retirent l'effet Noël des chiffres",
+    "summary": "En décembre 2025, les ventes du commerce de détail en France ont bondi dans les données brutes, mais presque stagné une fois l'effet des fêtes retiré. Ce calcul s'appelle la correction des variations saisonnières. Il permet de comparer un mois au précédent, au prix de chiffres souvent révisés.",
+    "topic": "economie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La correction des variations saisonnières retire les hausses et les baisses qui reviennent chaque année à la même période.",
+      "En France, l'indice brut des ventes au détail passe de 108,4 à 130,9 entre novembre et décembre 2025 ; l'indice corrigé, de 107,9 à 108,1.",
+      "Chaque nouveau mois de données peut modifier légèrement les chiffres corrigés des mois passés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des mois qui ne se ressemblent pas",
+        "text": "L'activité suit un rythme annuel. L'Insee cite les ventes de jouets, qui augmentent toujours fortement entre novembre et décembre à cause de Noël, et la production industrielle, qui connaît un creux en août quand des entreprises ralentissent pour les vacances. Comparer directement deux mois voisins ferait donc croire à un boom chaque décembre et à une crise chaque août."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple des ventes au détail",
+        "text": "Eurostat publie les deux versions. En France, l'indice brut du volume des ventes du commerce de détail, avec une base 100 en 2021, passe de 108,4 en novembre 2025 à 130,9 en décembre, puis retombe à 104,9 en janvier 2026. L'indice corrigé des saisons et du calendrier passe de 107,9 à 108,1, puis à 108,4. La ruée de décembre était donc, pour l'essentiel, la hausse habituelle de fin d'année. Ces données restent provisoires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Séparer la saison du reste",
+        "text": "Les statisticiens étudient la série sur plusieurs années et la découpent en morceaux : la tendance, la saison, l'effet du calendrier et une part irrégulière. Ils retirent ensuite la saison et le calendrier. Ce second effet compte aussi : un mois ou une année avec plus de jours ouvrables produit davantage, sans que l'économie aille mieux. L'Insee avait ainsi estimé que trois dimanches de plus retireraient 0,15 point à la croissance du PIB français de 2023. Les sigles CVS et CJO signalent ces deux corrections."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le passé change",
+        "text": "L'effet saisonnier n'est pas observé : il est estimé. Chaque nouveau mois améliore l'estimation et peut modifier les mois précédents. L'Insee précise que ces méthodes impliquent par nature des révisions sur toute la série, même si elles deviennent très petites au-delà de quelques années. Une révision ne signale donc pas forcément une erreur."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Lire un chiffre corrigé",
+        "text": "Pour comparer un mois au précédent, le chiffre corrigé est le bon outil. Le chiffre brut garde son utilité : il décrit ce qui s'est réellement vendu ou produit. La correction a aussi une limite. Si les habitudes changent, par exemple si des achats de Noël se font plus tôt, le calcul met du temps à l'apprendre. Avant de commenter une hausse, il faut vérifier trois mentions : brut ou corrigé, comparé au mois précédent ou à l'année précédente, provisoire ou définitif."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee, définition de la correction des variations saisonnières",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1599"
+      },
+      {
+        "label": "Eurostat, volume des ventes du commerce de détail",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table"
+      },
+      {
+        "label": "Insee, méthode de correction de l'indice de production industrielle",
+        "url": "https://www.insee.fr/en/statistiques/fichier/5349872/imet133-g.pdf"
+      },
+      {
+        "label": "Insee, effet des jours ouvrables sur le PIB",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/6480902/Note%20effet%20CJO%20sur%20PIB%202021%20-%202024.pdf"
+      },
+      {
+        "label": "Eurostat, métadonnées des statistiques conjoncturelles",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/sts_esms.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que retire la correction des variations saisonnières ?",
+        "answer": "Les hausses et les baisses qui reviennent chaque année à la même période, comme la hausse des ventes de jouets avant Noël."
+      },
+      {
+        "question": "Pourquoi corrige-t-on aussi les chiffres des jours ouvrables ?",
+        "answer": "Parce qu'une période avec plus de jours ouvrables produit davantage, sans que l'économie aille mieux."
+      },
+      {
+        "question": "Pourquoi les chiffres désaisonnalisés sont-ils révisés ?",
+        "answer": "Parce que l'effet de la saison est estimé. Chaque nouveau mois de données améliore l'estimation et peut modifier les mois passés."
+      },
+      {
+        "question": "Quand faut-il utiliser un chiffre corrigé plutôt que brut ?",
+        "answer": "Pour comparer un mois au précédent. Le chiffre brut décrit ce qui s'est réellement vendu ou produit."
+      }
+    ]
+  },
+  {
+    "slug": "euribor-et-str-les-deux-taux-de-reference-caches-derriere-les-credits-en-euros",
+    "title": "Euribor et €STR : les deux taux de référence cachés derrière les crédits en euros",
+    "summary": "L'€STR mesure ce que les banques de la zone euro paient pour emprunter une seule nuit. L'Euribor donne un prix pour des durées d'une semaine à un an. Ces deux taux, calculés chaque jour ouvré, servent de repère à des prêts, à des placements et à des contrats financiers.",
+    "topic": "finance",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'€STR est publié par la BCE à partir d'opérations réelles conclues la veille, pour une seule nuit.",
+      "L'Euribor existe pour cinq durées, d'une semaine à douze mois, et vient d'un groupe de banques.",
+      "Un prêt à taux variable suit souvent l'un de ces taux, auquel la banque ajoute une marge."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "À quoi sert un taux de référence",
+        "text": "Un taux de référence est un taux public, mis à jour régulièrement et calculé par un organisme indépendant. Une banque peut prêter à une entreprise à ce taux majoré de 2 %, par exemple. Si la référence monte, l'emprunt coûte plus cher ; si elle baisse, il coûte moins. La BCE cite aussi les emprunts immobiliers, les découverts et des produits financiers plus complexes. Aucune des deux parties au contrat ne peut fixer la référence à sa guise."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'€STR, le prix d'une nuit",
+        "text": "L'€STR reflète le coût des emprunts en euros sur une nuit, sans garantie, pour les banques de la zone euro. La BCE le publie à 8 heures chaque jour ouvré, à partir des opérations de la veille supérieures à un million d'euros. Elle classe ces opérations par taux, écarte les 25 % du volume aux taux les plus bas et les 25 % aux taux les plus hauts, puis calcule la moyenne du reste. L'€STR est né le 2 octobre 2019 et a remplacé l'Eonia, arrêté le 3 janvier 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'Euribor, le prix de plusieurs mois",
+        "text": "L'Euribor est géré par l'Institut européen des marchés monétaires, un organisme privé. Il estime le taux auquel des banques peuvent emprunter des euros sans garantie pour une semaine, un mois, trois mois, six mois ou douze mois. Un groupe de banques fournit les données. Le calcul part d'abord d'opérations réelles à la bonne durée. S'il en manque, il s'appuie sur des durées voisines ou sur des jours précédents. Les 15 % de réponses les plus hautes et les 15 % les plus basses sont retirées avant la moyenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux chiffres qui bougent avec la BCE",
+        "text": "Le 23 décembre 2026, l'€STR s'établissait à 2,697 %, contre 2,446 % la veille. Ce saut coïncide avec l'entrée en vigueur du nouveau taux de dépôt de la BCE, relevé de 2,50 % à 2,75 %. L'Euribor à trois mois valait déjà 2,79 % en moyenne en novembre 2026, contre 2,63 % en octobre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'un anticipe et l'autre constate",
+        "text": "L'€STR regarde en arrière : il dit ce qu'une nuit vient de coûter. L'Euribor couvre les mois à venir, et contient donc une idée de la direction des taux, ainsi que le risque de prêter plus longtemps à une banque. C'est pourquoi l'Euribor peut monter avant une décision de la BCE. Pour un emprunteur à taux variable, trois éléments du contrat comptent : la référence choisie, la marge ajoutée et la fréquence de révision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BCE, que sont les taux de référence ?",
+        "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/benchmark_rates_qa.fr.html"
+      },
+      {
+        "label": "BCE, présentation de l'€STR",
+        "url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/eurostr_overview.en.html"
+      },
+      {
+        "label": "BCE, méthode de calcul de l'€STR",
+        "url": "https://www.ecb.europa.eu/stats/euro-short-term-rates/interest_rate_benchmarks/shared/pdf/ecb.ESTER_methodology_and_policies.en.pdf"
+      },
+      {
+        "label": "Institut européen des marchés monétaires, méthode de l'Euribor",
+        "url": "https://www.emmi-benchmarks.eu/globalassets/documents/pdf/euribor/d0016g-2019-benchmark-determination-methodology-for-euribor-final.pdf"
+      },
+      {
+        "label": "BCE, série de l'€STR",
+        "url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT"
+      },
+      {
+        "label": "BCE, série de l'Euribor à trois mois",
+        "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA"
+      },
+      {
+        "label": "BCE, série du taux de la facilité de dépôt",
+        "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que mesure l'€STR ?",
+        "answer": "Le coût des emprunts en euros sur une nuit, sans garantie, pour les banques de la zone euro."
+      },
+      {
+        "question": "Pour quelles durées l'Euribor est-il calculé ?",
+        "answer": "Une semaine, un mois, trois mois, six mois et douze mois."
+      },
+      {
+        "question": "Qui publie l'€STR et qui gère l'Euribor ?",
+        "answer": "La BCE publie l'€STR. L'Euribor est géré par l'Institut européen des marchés monétaires, un organisme privé."
+      },
+      {
+        "question": "Que devient un prêt à taux variable quand sa référence monte ?",
+        "answer": "Il coûte plus cher, car son taux est égal à la référence plus une marge."
+      }
+    ]
+  },
+  {
+    "slug": "magnesium-un-element-abondant-mais-un-metal-que-l-europe-achete-presque-tout-a",
+    "title": "Magnésium : un élément abondant, mais un métal que l'Europe achète presque tout à la Chine",
+    "summary": "Le magnésium est l'un des éléments les plus répandus de la croûte terrestre. Pourtant, l'Union européenne dépend de la Chine pour 97 % de son approvisionnement en métal. Le problème n'est pas de trouver le minerai, mais de le transformer à un prix soutenable. En 2021, une coupure en Chine a suffi à alarmer l'industrie.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le magnésium représente environ 2 % de la croûte terrestre : la rareté ne vient pas du sous-sol.",
+      "La Chine aurait produit 950 000 tonnes de métal en 2025, sur 1,1 million estimé dans le monde.",
+      "À l'automne 2021, le prix est passé d'environ 2 000 dollars la tonne à plus de 10 000 en Europe."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un métal pour alléger",
+        "text": "Le magnésium sert surtout à alléger et à renforcer d'autres métaux. On l'ajoute à l'aluminium, notamment pour les canettes. On le coule aussi en pièces de voiture, et il aide à retirer le soufre du fer et de l'acier. Aux États-Unis, les pièces moulées, surtout automobiles, représentaient 69 % de la consommation de métal primaire en 2025, selon une estimation de l'Institut d'études géologiques américain, l'USGS."
+      },
+      {
+        "kind": "fait",
+        "heading": "Abondant dans la nature",
+        "text": "C'est le huitième élément le plus abondant de la croûte terrestre, dont il forme environ 2 %. Il est aussi dissous dans l'eau de mer. On l'extrait de roches comme la dolomie et la magnésite, ou de saumures. Un pays peut donc avoir la matière première sans produire le métal."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux façons d'obtenir le métal",
+        "text": "La Chine utilise surtout le procédé Pidgeon. La dolomie est chauffée, puis mélangée à du ferrosilicium et portée à haute température sous vide : le magnésium s'échappe en vapeur, que l'on refroidit pour récupérer le métal. L'autre voie, l'électrolyse, fait passer un courant dans du chlorure de magnésium fondu, vers 700 °C."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le choc de 2021",
+        "text": "En septembre 2021, des autorités chinoises ont limité la production pour réduire la consommation d'énergie. À Yulin, ville qui fournit plus de 60 % du magnésium chinois, une grande partie des fonderies a reçu l'ordre de s'arrêter ou de ralentir. Le 22 octobre, douze associations industrielles européennes ont alerté : les stocks risquaient d'être épuisés fin novembre. La tonne se négociait alors entre 10 000 et 14 000 dollars, contre environ 2 000 plus tôt dans l'année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où en est la dépendance",
+        "text": "L'USGS estime la production mondiale de 2025 à 1,1 million de tonnes, dont 950 000 en Chine. La Russie suit avec 60 000 tonnes. La Commission européenne chiffre à 97 % la part du magnésium de l'UE venue de Chine. L'Union veut qu'en 2030, aucun pays tiers ne fournisse plus de 65 % de sa consommation d'une matière première stratégique. En octobre 2026, elle a retenu de nouveaux projets, dont certains portent sur le magnésium."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La leçon du magnésium",
+        "text": "Une matière peut être critique sans être rare. Ce qui compte est l'étape la plus concentrée de la chaîne, ici la fonderie. Le retour à des prix bas complique la suite : en 2025, la tonne valait en moyenne 2 500 dollars sur le marché européen. À ce niveau, une nouvelle usine en Europe doit rivaliser avec des concurrents chinois déjà installés. La sécurité d'approvisionnement a donc un coût, que les acheteurs ou les États doivent accepter de payer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, fiche magnésium métal 2026",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf"
+      },
+      {
+        "label": "USGS, présentation du magnésium",
+        "url": "https://www.usgs.gov/index.php/centers/national-minerals-information-center/magnesium-statistics-and-information"
+      },
+      {
+        "label": "Commission européenne, matières premières critiques",
+        "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en"
+      },
+      {
+        "label": "Commission du commerce international des États-Unis, étude sur le magnésium",
+        "url": "https://www.usitc.gov/publications/332/working_papers/magnesium_wp_compliant_.pdf"
+      },
+      {
+        "label": "Eurofer, déclaration commune sur la pénurie de magnésium, octobre 2021",
+        "url": "https://www.eurofer.eu/publications/position-papers/joint-statement-on-magnesium-supply-shortage/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Le magnésium est-il un élément rare ?",
+        "answer": "Non. Il forme environ 2 % de la croûte terrestre. C'est la production du métal qui est concentrée, surtout en Chine."
+      },
+      {
+        "question": "Quelle part du magnésium de l'Union européenne vient de Chine ?",
+        "answer": "97 %, selon la Commission européenne."
+      },
+      {
+        "question": "À quoi sert surtout le magnésium métal ?",
+        "answer": "À alléger et renforcer d'autres métaux, comme l'aluminium, et à fabriquer des pièces moulées pour l'automobile."
+      },
+      {
+        "question": "Qu'est-ce que le procédé Pidgeon ?",
+        "answer": "Une méthode qui chauffe de la dolomie avec du ferrosilicium sous vide pour obtenir une vapeur de magnésium, refroidie ensuite en métal."
+      }
+    ]
+  },
+  {
     "slug": "finlande-l-engin-abattu-etait-tres-probablement-un-missile-de-croisiere-russe",
     "title": "Finlande : l'engin abattu était « très probablement » un missile de croisière russe",
     "summary": "Le 25 décembre 2026, le président finlandais Alexander Stubb a déclaré que l'objet abattu deux jours plus tôt par un chasseur finlandais était « très probablement » un missile de croisière russe Kh-101, chargé d'explosifs. Rien n'indique, selon lui, que la Finlande était visée. L'enquête continue, et Moscou n'a pas donné d'explication. Faits tirés de la radio-télévision publique finlandaise Yle, de Reuters, de l'AFP, du Kyiv Independent et de la Commission européenne.",

@@ -1,5 +1,477 @@
 [
   {
+    "slug": "cuivre-la-mine-chilienne-de-los-bronces-reste-a-l-arret-apres-une-pollution-de",
+    "title": "Cuivre : la mine chilienne de Los Bronces reste à l'arrêt après une pollution de rivière",
+    "summary": "Au Chili, l'État a fait arrêter la mine de cuivre de Los Bronces, exploitée par Anglo American. Le 24 décembre 2026, l'entreprise a annoncé que la suspension durerait 15 jours ouvrés, une durée qui peut changer. Des rejets ont pollué une rivière qui rejoint le Mapocho, le cours d'eau de Santiago. L'entreprise invoque des chutes de neige record. Le régulateur de l'environnement relève qu'une panne électrique a causé le premier débordement.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La mine, qui a produit 164 600 tonnes de cuivre en 2025, est arrêtée pour 15 jours ouvrés à partir du 24 décembre, une durée qui peut être allongée ou raccourcie.",
+      "Une solution acide servant à extraire le cuivre a atteint la rivière San Francisco dès le 25 novembre, puis de nouveau en décembre.",
+      "L'effet sur la production de cuivre n'est pas encore chiffré, et la durée de l'arrêt dépend du feu vert des autorités."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un arrêt qui s'allonge",
+        "text": "Los Bronces se trouve dans les Andes, à environ 65 kilomètres de Santiago. Le 19 décembre, l'autorité environnementale chilienne, la SMA, avait ordonné dix jours d'arrêt avec l'accord d'un tribunal spécialisé. Le 23, l'autorité des mines, Sernageomin, a ordonné à son tour la fermeture temporaire du site, jusqu'à ce que l'entreprise respecte ses exigences. La gestion de l'eau et les travaux d'urgence restent permis. Le lendemain, Anglo American a annoncé que la suspension durerait 15 jours ouvrés à partir du 24 décembre, en ligne avec cette décision. Cette durée pourra être allongée ou raccourcie, avec l'accord des autorités."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui a coulé dans la rivière",
+        "text": "Le 25 novembre, une panne électrique a stoppé des pompes. Pendant environ trois heures, une solution acide a débordé et atteint la rivière San Francisco, un affluent du Mapocho, qui traverse la capitale. Ce liquide sert à dissoudre le cuivre contenu dans la roche. D'autres rejets ont suivi, dont un le 19 décembre au petit matin. La SMA a relevé du manganèse, du cuivre et du fer à des niveaux des centaines de fois supérieurs à la norme chilienne pour l'eau d'irrigation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une alerte sanitaire à Santiago",
+        "text": "Les autorités ont déclaré une alerte sanitaire de précaution dans la région métropolitaine. Elles renforcent les contrôles de l'eau, des sols et des aliments. Selon la SMA, la pollution s'étend sur plusieurs kilomètres en aval, jusqu'à la prise d'eau d'une usine d'eau potable."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux explications différentes",
+        "text": "Anglo American met en avant des chutes de neige record, dont la fonte a gonflé les volumes d'eau du site. La SMA, elle, décrit une panne électrique à l'origine du premier débordement et reproche à l'entreprise de ne pas avoir maîtrisé la situation. Le 23 décembre, elle a maintenu ses mesures et averti que ne pas les respecter pouvait constituer un délit. Le directeur général du groupe, Duncan Wanblad, promet une enquête complète sur les causes et assure que la mine ne repartira pas tant que ce ne sera pas sûr."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change pour le cuivre",
+        "text": "La mine a produit 164 600 tonnes de cuivre en 2025 et 137 000 tonnes sur les neuf premiers mois de 2026. À ce rythme, soit environ 15 000 tonnes par mois, un arrêt de quelques semaines coûterait plusieurs milliers de tonnes. Ce n'est qu'un ordre de grandeur : Anglo American dit qu'il évaluera plus tard l'effet sur la production et les coûts. L'affaire rappelle surtout que l'approvisionnement en cuivre dépend aussi de la gestion de l'eau et de l'accord des autorités locales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anglo American — Update re. Los Bronces, 24 décembre 2026",
+        "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
+      },
+      {
+        "label": "TimesLive, avec Reuters — Anglo extends suspension of Los Bronces, 24 décembre 2026",
+        "url": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/"
+      },
+      {
+        "label": "SMA, autorité environnementale du Chili — Medidas urgentes a Anglo American, 2 décembre 2026",
+        "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+      },
+      {
+        "label": "Diario y Radio Universidad de Chile — SMA ordenó paralización de minera Los Bronces, 19 décembre 2026",
+        "url": "https://radio.uchile.cl/2026/12/19/936313/"
+      },
+      {
+        "label": "BioBioChile — SMA mantiene paralización en Los Bronces, 23 décembre 2026",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/sma-mantiene-paralizacion-en-los-bronces-y-advierte-a-anglo-american-delito-por-incumplir-medidas.shtml"
+      },
+      {
+        "label": "La Tercera — Sernageomin ordena clausura temporal de Los Bronces, 23 décembre 2026",
+        "url": "https://www.latercera.com/nacional/noticia/sernageomin-ordena-clausura-temporal-de-los-bronces-hasta-que-cumpla-exigencias-solicitadas/"
+      },
+      {
+        "label": "BioBioChile — Anglo American acata paralización de Los Bronces, 24 décembre 2026",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/24/anglo-american-acata-paralizacion-de-los-bronces-tras-reunion-con-ministro-mas.shtml"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Quelle solution s'est échappée de la mine de Los Bronces, au Chili ?",
+        "answer": "Une solution acide qui sert à dissoudre le cuivre contenu dans la roche."
+      }
+    ]
+  },
+  {
+    "slug": "opa-comment-on-prend-le-controle-d-une-societe-cotee-en-bourse",
+    "title": "OPA : comment on prend le contrôle d'une société cotée en Bourse",
+    "summary": "Une offre publique d'achat propose à tous les actionnaires d'une société cotée de racheter leurs titres au même prix, pendant une période fixée. En France, elle devient en règle générale obligatoire au-delà de 30 % du capital ou des droits de vote. Ces règles protègent surtout les petits actionnaires, qui restent libres de vendre ou de garder leurs actions.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une OPA se paie en argent ; une offre publique d'échange, ou OPE, se paie en titres d'une autre société.",
+      "En France, franchir 30 % du capital ou des droits de vote d'une société cotée oblige en règle générale à lancer une offre publique.",
+      "Si l'acheteur n'obtient pas plus de la moitié du capital ou des droits de vote, son offre volontaire échoue."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une proposition faite à tous",
+        "text": "Pour prendre le contrôle d'une société cotée, un acheteur peut s'adresser publiquement à l'ensemble de ses actionnaires. S'il paie en argent, on parle d'offre publique d'achat, ou OPA. S'il donne en échange des titres d'une autre société cotée, c'est une offre publique d'échange, ou OPE. Le prix proposé est en général supérieur au dernier cours de Bourse, pour convaincre les actionnaires de vendre."
+      },
+      {
+        "kind": "fait",
+        "heading": "30 %, le seuil qui oblige",
+        "text": "Un investisseur peut acheter des actions peu à peu en Bourse, mais il doit se déclarer dès 5 %, puis à d'autres paliers. S'il franchit 30 % du capital ou des droits de vote, il doit lancer une offre publique. La même obligation vaut s'il détient déjà entre 30 % et la moitié du capital et augmente sa part de plus de 1 % en moins d'un an. Sur Euronext Growth, un autre marché de la Bourse, le seuil est de 50 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vingt-cinq jours pour décider",
+        "text": "Dans la procédure normale, les actionnaires ont 25 jours de Bourse pour apporter leurs titres ou les garder. Ils peuvent consulter le rapport d'un expert indépendant, qui examine notamment le prix. Un concurrent peut lancer une contre-offre, ce qui relance la procédure. Depuis une loi de 2014, l'offre volontaire tombe d'elle-même si l'acheteur ne détient pas plus de 50 % du capital ou des droits de vote à la fin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Amicale ou hostile ?",
+        "text": "L'offre est dite amicale quand la direction de la société visée et ses actionnaires l'approuvent. Elle est hostile quand la direction et les principaux actionnaires la refusent. La cible peut alors chercher un « chevalier blanc », un investisseur ami qui lance une offre concurrente. La meilleure protection reste un actionnaire solide qui détient plus de la moitié des droits de vote."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et si l'on refuse de vendre ?",
+        "text": "Personne n'est obligé d'apporter ses actions à l'offre. Mais si, à la fin, les actionnaires restants ne représentent pas plus de 10 % du capital et des droits de vote, l'acheteur peut déclencher un retrait obligatoire. Leurs titres lui sont alors transférés contre une indemnisation, et l'action quitte la Bourse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une règle européenne d'égalité",
+        "text": "L'idée centrale est d'éviter qu'un gros actionnaire vende cher le contrôle pendant que les petits restent bloqués. Le texte européen voté par le Parlement en décembre 2003 fixe un « prix équitable » : le plus élevé payé par l'acheteur pour les mêmes titres pendant une période de six à douze mois avant l'offre, que chaque pays choisit. Les défenses contre une offre hostile restent en revanche largement laissées aux États. Cet article explique des règles, il ne donne pas de conseil d'investissement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Euronext – Vade-mecum Euronext Growth 2024, obligations juridiques de A à Z",
+        "url": "https://www.euronext.com/sites/default/files/2024-01/Vade-Mecum%20Euronext%20Growth%202024_0.pdf"
+      },
+      {
+        "label": "Soulier Avocats – Loi Florange : décryptage des mesures sur les offres publiques, avril 2014",
+        "url": "https://soulierbunch.com/loi-visant-a-reconquerir-leconomie-reelle-ou-loi-florange-decryptage-des-mesures-relatives-aux-offres-publiques-droits-de-vote-double-et-attributions-gratuites-dacti/"
+      },
+      {
+        "label": "La finance pour tous – Offres publiques : OPA, OPE, OPR",
+        "url": "https://www.lafinancepourtous.com/decryptages/entreprise/bourse-et-actionnaires/offres-publiques-opa-ope-opr/"
+      },
+      {
+        "label": "Parlement européen – Résumé de la directive sur les offres publiques d'acquisition, décembre 2003",
+        "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=79279"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre une OPA et une OPE ?",
+        "answer": "L'OPA est payée en argent. L'OPE est payée en titres d'une autre société cotée."
+      },
+      {
+        "question": "À partir de quel seuil une offre publique devient-elle en règle générale obligatoire en France ?",
+        "answer": "Quand un actionnaire franchit 30 % du capital ou des droits de vote. Sur Euronext Growth, le seuil est de 50 %."
+      },
+      {
+        "question": "Qu'est-ce qu'une offre hostile ?",
+        "answer": "Une offre que la direction et les principaux actionnaires de la société visée refusent."
+      },
+      {
+        "question": "Qu'est-ce que le retrait obligatoire ?",
+        "answer": "Quand il ne reste pas plus de 10 % des titres à l'extérieur, l'acheteur peut se les faire transférer contre indemnisation."
+      },
+      {
+        "question": "Qu'est-ce qu'un chevalier blanc ?",
+        "answer": "Un investisseur ami qui lance une offre concurrente pour aider la société visée à résister."
+      }
+    ]
+  },
+  {
+    "slug": "omvs-un-fleuve-gere-a-quatre-pays-de-grands-barrages-partages-a-trois",
+    "title": "OMVS : un fleuve géré à quatre pays, de grands barrages partagés à trois",
+    "summary": "Depuis 1972, une organisation gère en commun le fleuve Sénégal. Le Mali, la Mauritanie et le Sénégal, ses fondateurs, y ont bâti de grands ouvrages en propriété commune. La Guinée, membre depuis 2006, n'avait pas de part dans les sociétés qui les gèrent ; le principe de son entrée a été acté en décembre 2026. Ce modèle a aussi des limites : pêche en recul, irrigation décevante et factures impayées.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'OMVS a été créée le 11 mars 1972 par le Mali, la Mauritanie et le Sénégal ; la Guinée l'a rejointe en 2006.",
+      "Les grands barrages sont une propriété commune, gérée par des sociétés du Mali, de la Mauritanie et du Sénégal ; la Guinée n'y avait pas de part.",
+      "Le barrage de Manantali fournit de l'électricité à trois pays, mais il a déplacé environ 10 000 personnes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un fleuve international par choix",
+        "text": "Les trois principaux affluents du fleuve Sénégal naissent en Guinée. Son bassin s'étend aussi sur le Mali, la Mauritanie et le Sénégal. Le 11 mars 1972, à Nouakchott, ces trois derniers pays signent deux textes : l'un donne au fleuve un statut international, l'autre crée l'Organisation pour la mise en valeur du fleuve Sénégal, ou OMVS. La Guinée y entre en 2006. Le siège est à Dakar."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des barrages en copropriété",
+        "text": "C'est la grande originalité du système. Les ouvrages réalisés par l'OMVS sont une propriété commune et indivisible, même construits sur le sol d'un seul pays. Chaque État participant finance selon les bénéfices qu'il en tire. Des conventions de 1978 et de 1982 fixent ces règles. Deux sociétés gèrent les grands barrages : la SOGED pour Diama, la SOGEM pour Manantali. Elles ont été créées entre le Mali, la Mauritanie et le Sénégal. Au sein de l'OMVS, les décisions se prennent par consensus, sans vote."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Guinée, membre mais pas actionnaire",
+        "text": "Quand la Guinée a rejoint l'OMVS en 2006, ces sociétés existaient déjà, et elle n'y détenait aucune participation. Selon Guinéenews, le sommet du 21 décembre 2026, à Conakry, a acté l'ouverture de leur capital à l'État guinéen. Les conditions restent à définir : une étude doit encore évaluer les sociétés et le prix d'entrée. Quelques jours plus tôt, les ministres avaient décidé de l'accélérer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du sel arrêté, du courant partagé",
+        "text": "Le barrage de Diama, achevé en 1986 près de l'embouchure, empêche l'eau de mer de remonter dans le fleuve. Celui de Manantali, au Mali, date de 1988 et retient l'eau du Bafing, l'un des affluents. Sa centrale de 200 mégawatts fonctionne depuis 2002. Le Mali reçoit un peu plus de la moitié du courant, le Sénégal 33 % et la Mauritanie 15 %. Deux centrales ont suivi au Mali : Félou, 60 mégawatts, en 2013, puis Gouina, 140 mégawatts, inaugurée en 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un coût humain et écologique",
+        "text": "Une évaluation menée en 2008 avec la KfW, la banque publique allemande de développement, dresse un bilan mitigé. L'Allemagne avait cofinancé le projet. Environ 10 000 personnes de 46 villages et hameaux ont été déplacées. Les poissons du fleuve ont diminué d'environ 90 % après sa régulation. Le document cite aussi, parmi les risques reconnus du barrage, la hausse de maladies liées à l'eau comme la bilharziose. Le volet électricité est jugé satisfaisant, le volet irrigation insatisfaisant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Partager, c'est aussi payer",
+        "text": "En avril 2025, la société commune qui gère Manantali a réclamé à la compagnie publique d'électricité du Mali plus de 94 millions de dollars d'impayés. Son directeur parlait d'une question « de vie ou de mort ». Si l'argent manque, c'est l'entretien d'un équipement utile à trois pays qui est menacé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce modèle intéresse",
+        "text": "Quand un fleuve traverse plusieurs pays, celui d'amont peut être tenté de décider seul. La copropriété change le calcul : chaque État copropriétaire a intérêt à ce que l'ouvrage fonctionne, même s'il se trouve chez le voisin. Mais elle crée aussi une dépendance. Le retard d'un seul partenaire pèse sur tous, et le consensus peut ralentir les décisions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Geneva Water Hub – Organisation pour la mise en valeur du fleuve Sénégal",
+        "url": "https://www.genevawaterhub.org/sites/default/files/atoms/files/organisation_pour_la_mise_en_valeur_du_fleuve_senegal.pdf"
+      },
+      {
+        "label": "OMVS – Présentation de l'organisation, publiée par Strategic Foresight Group",
+        "url": "https://strategicforesight.com/wp-content/uploads/2026/03/Presentation-by-OMVS.pdf"
+      },
+      {
+        "label": "KfW, banque publique allemande de développement – Évaluation du barrage de Manantali, 2008",
+        "url": "https://www.entwicklungsbank.kfw.de/migration/Entwicklungsbank-Startseite/Development-Finance/Evaluation/Results-and-Publications/PDF-Dokumente-R-Z/Senegal_Manatali_2008.pdf"
+      },
+      {
+        "label": "Enerdata – OMVS inaugurates 140 MW Gouina hydropower project, décembre 2022",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/omvs-inaugurates-140-mw-gouina-hydropower-project-southern-mali.html"
+      },
+      {
+        "label": "Africanews – Mali urged to pay enormous outstanding debt for regional hydroelectric dam, mai 2025",
+        "url": "https://www.africanews.com/2025/05/09/mali-urged-to-pay-enormous-outstanding-debt-for-regional-hydroelectric-dam/"
+      },
+      {
+        "label": "Financial Afrik – OMVS : ce que la présidence guinéenne engage, 23 décembre 2026",
+        "url": "https://www.financialafrik.com/2026/12/23/omvs-ce-que-la-presidence-guineenne-de-mamadi-doumbouya-engage/"
+      },
+      {
+        "label": "Guinéenews – OMVS : la Guinée obtient l'ouverture du capital des sociétés de gestion, 23 décembre 2026",
+        "url": "https://guineenews.org/2026/12/23/omvs-la-guinee-obtient-louverture-du-capital-des-societes-de-gestion/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que signifie OMVS ?",
+        "answer": "Organisation pour la mise en valeur du fleuve Sénégal."
+      },
+      {
+        "question": "Quels pays sont membres de l'OMVS ?",
+        "answer": "Le Mali, la Mauritanie et le Sénégal, fondateurs en 1972, et la Guinée, entrée en 2006."
+      },
+      {
+        "question": "Quels pays se partagent les sociétés qui gèrent les barrages de Diama et de Manantali ?",
+        "answer": "Le Mali, la Mauritanie et le Sénégal. La Guinée n'y avait aucune part ; l'ouverture de leur capital à ce pays a été actée en décembre 2026."
+      },
+      {
+        "question": "À quoi sert le barrage de Diama ?",
+        "answer": "Il empêche l'eau de mer de remonter dans le fleuve Sénégal."
+      },
+      {
+        "question": "Quel effet la régulation du fleuve Sénégal a-t-elle eu sur les poissons ?",
+        "answer": "Selon une évaluation de 2008, ils ont diminué d'environ 90 %."
+      }
+    ]
+  },
+  {
+    "slug": "indice-pmi-pourquoi-la-barre-des-50-dit-si-les-usines-accelerent-ou-ralentissent",
+    "title": "Indice PMI : pourquoi la barre des 50 dit si les usines accélèrent ou ralentissent",
+    "summary": "Chaque mois, des responsables d'achats disent si leur activité monte, reste stable ou baisse. Leurs réponses, recueillies pendant le mois lui-même, donnent l'indice PMI. Au-dessus de 50, l'activité progresse par rapport au mois précédent. Mais ce chiffre mesure l'étendue d'une hausse, pas les quantités produites.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un PMI de 50 signifie que rien n'a changé par rapport au mois précédent, pas que l'usine tourne à moitié.",
+      "L'indice industriel de S&P Global combine cinq réponses, dont 30 % pour les nouvelles commandes.",
+      "Des livraisons plus lentes font monter l'indice, même quand elles viennent d'une pénurie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois réponses possibles",
+        "text": "L'indice des directeurs d'achats, ou PMI, naît d'un questionnaire mensuel. Pour chaque sujet, comme la production ou l'emploi, l'entreprise répond : plus que le mois dernier, autant, ou moins. On additionne la part des « plus » et la moitié de la part des « autant ». Si toutes les entreprises répondent « autant », le résultat est 50. Au-dessus, les hausses l'emportent ; en dessous, ce sont les baisses."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq ingrédients",
+        "text": "Dans la version de S&P Global, l'indice de l'industrie combine les nouvelles commandes pour 30 %, la production pour 25 %, l'emploi pour 20 %, les délais de livraison des fournisseurs pour 15 % et les stocks d'achats pour 10 %. Pour la zone euro, environ 3 000 industriels de huit pays sont interrogés. Aux États-Unis, l'institut ISM publie un autre PMI, où les cinq éléments pèsent autant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un exemple américain",
+        "text": "En octobre 2026, le PMI industriel de l'ISM atteignait 55,5, après 54,5 en septembre. Le détail est plus parlant : 59,0 pour la production, 55,5 pour les nouvelles commandes, 52,4 pour l'emploi. Les livraisons des fournisseurs affichaient 59,1, ce qui veut dire qu'elles ralentissaient."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le piège des délais de livraison",
+        "text": "Des délais qui s'allongent font monter l'indice. L'idée est que des fournisseurs débordés signalent une forte demande. Mais un retard peut aussi venir d'une pénurie, d'une grève ou d'un port bloqué. L'indice peut alors monter sans que les usines aillent mieux. D'où l'intérêt de regarder séparément la production et les commandes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'indice ne dit pas",
+        "text": "Le PMI compte des entreprises qui déclarent une hausse, pas des tonnes ni des euros. Un indice de 55 ne signifie pas une hausse de 5 %. Son grand atout est la rapidité : S&P Global recueille les réponses dans la seconde moitié du mois étudié. Une estimation rapide existe aussi : en décembre 2025, celle de la zone euro reposait sur 87 % des réponses définitives. Il se lit donc avec d'autres mesures. L'Insee publie en France un climat des affaires dans l'industrie, issu d'une enquête différente, dont le repère n'est pas 50 mais 100, sa moyenne de longue période. Comparer directement ces deux nombres n'aurait aucun sens."
+      }
+    ],
+    "sources": [
+      {
+        "label": "S&P Global et HCOB, PMI de l'industrie en zone euro, note de méthode",
+        "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/38ef4c8d6fc14b96a25e0db8917cd5b5"
+      },
+      {
+        "label": "ISM, PMI de l'industrie américaine, octobre 2026",
+        "url": "https://www.morningstar.com/news/pr-newswire/20261102la86073/manufacturing-pmi-at-555-october-2026-ism-manufacturing-pmi-report"
+      },
+      {
+        "label": "Insee, climat des affaires dans l'industrie, novembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9147327"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "calcul-du-pmi",
+        "kind": "explication",
+        "headline": "Trois réponses d'entreprise deviennent un indice entre 0 et 100",
+        "source": {
+          "label": "S&P Global et HCOB, PMI de l'industrie en zone euro, note de méthode",
+          "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/38ef4c8d6fc14b96a25e0db8917cd5b5"
+        },
+        "asOf": "2025-12-16",
+        "imageQuery": "clipboard warehouse worker",
+        "steps": [
+          {
+            "label": "La question",
+            "text": "L'entreprise dit si son activité est en hausse, stable ou en baisse par rapport au mois précédent.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le calcul",
+            "text": "On prend toute la part des hausses et la moitié de la part des réponses stables.",
+            "nature": "fait"
+          },
+          {
+            "label": "La lecture",
+            "text": "À 50, rien ne change. Au-dessus, l'activité progresse ; en dessous, elle recule.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "poids-des-composantes",
+        "kind": "comparaison",
+        "headline": "Les nouvelles commandes pèsent le plus dans l'indice industriel de S&P Global",
+        "source": {
+          "label": "S&P Global et HCOB, PMI de l'industrie en zone euro, note de méthode",
+          "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/38ef4c8d6fc14b96a25e0db8917cd5b5"
+        },
+        "asOf": "2025-12-16",
+        "note": "Les stocks d'achats comptent pour les 10 % restants.",
+        "imageQuery": "factory assembly line workers",
+        "items": [
+          {
+            "value": 30,
+            "unit": "%",
+            "label": "Nouvelles commandes",
+            "scope": "PMI industriel de S&P Global",
+            "period": "Pondération en vigueur",
+            "denominator": "Indice PMI total"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "label": "Production",
+            "scope": "PMI industriel de S&P Global",
+            "period": "Pondération en vigueur",
+            "denominator": "Indice PMI total"
+          },
+          {
+            "value": 20,
+            "unit": "%",
+            "label": "Emploi",
+            "scope": "PMI industriel de S&P Global",
+            "period": "Pondération en vigueur",
+            "denominator": "Indice PMI total"
+          },
+          {
+            "value": 15,
+            "unit": "%",
+            "label": "Délais de livraison",
+            "scope": "PMI industriel de S&P Global",
+            "period": "Pondération en vigueur",
+            "denominator": "Indice PMI total"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "octobre-2026-etats-unis",
+        "kind": "comparaison",
+        "headline": "Aux États-Unis, en octobre 2026, la production tire l'indice plus que l'emploi",
+        "source": {
+          "label": "ISM, PMI de l'industrie américaine, octobre 2026",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261102la86073/manufacturing-pmi-at-555-october-2026-ism-manufacturing-pmi-report"
+        },
+        "asOf": "2026-10-31",
+        "note": "50 signifie aucun changement par rapport au mois précédent.",
+        "imageQuery": "steel mill interior",
+        "items": [
+          {
+            "value": 59,
+            "unit": "points",
+            "label": "Production",
+            "scope": "Industrie manufacturière, États-Unis",
+            "period": "Octobre 2026",
+            "denominator": "Échelle de 0 à 100",
+            "decimals": 1
+          },
+          {
+            "value": 55.5,
+            "unit": "points",
+            "label": "Nouvelles commandes",
+            "scope": "Industrie manufacturière, États-Unis",
+            "period": "Octobre 2026",
+            "denominator": "Échelle de 0 à 100",
+            "decimals": 1
+          },
+          {
+            "value": 52.4,
+            "unit": "points",
+            "label": "Emploi",
+            "scope": "Industrie manufacturière, États-Unis",
+            "period": "Octobre 2026",
+            "denominator": "Échelle de 0 à 100",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que signifie un indice PMI de 50 ?",
+        "answer": "Que l'activité n'a pas changé par rapport au mois précédent. Au-dessus de 50 elle progresse, en dessous elle recule."
+      },
+      {
+        "question": "Quel élément pèse le plus dans le PMI industriel de S&P Global ?",
+        "answer": "Les nouvelles commandes, qui comptent pour 30 % de l'indice."
+      },
+      {
+        "question": "Pourquoi une pénurie peut-elle faire monter le PMI ?",
+        "answer": "Parce que des délais de livraison plus longs font monter l'indice, même s'ils viennent d'un manque de pièces et non d'une forte demande."
+      },
+      {
+        "question": "Un PMI de 55 signifie-t-il que la production augmente de 5 % ?",
+        "answer": "Non. Le PMI compte des entreprises qui déclarent une hausse, pas des quantités produites."
+      }
+    ]
+  },
+  {
     "slug": "reseau-de-chaleur-une-seule-chaufferie-pour-chauffer-tout-un-quartier",
     "title": "Réseau de chaleur : une seule chaufferie pour chauffer tout un quartier",
     "summary": "Au lieu d'une chaudière par immeuble, un réseau de chaleur produit l'eau chaude à un endroit et la distribue par des tuyaux enterrés. La France en compte 1 073, alimentés en majorité par des énergies renouvelables ou de récupération. Le système est efficace en ville dense, mais coûteux à construire ailleurs.",

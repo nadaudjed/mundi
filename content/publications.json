@@ -1,5 +1,1163 @@
 [
   {
+    "slug": "chine-les-profits-de-l-industrie-ralentissent-a-4-9-portes-surtout-par-l",
+    "title": "Chine : les profits de l'industrie ralentissent à 4,9 %, portés surtout par l'électronique",
+    "summary": "Les bénéfices des grandes entreprises industrielles chinoises ont augmenté de 4,9 % sur un an en novembre 2026, après 20,1 % en octobre. Sur onze mois, la hausse atteint 14,8 %. Elle cache un grand écart : les profits de l'électronique doublent, ceux de l'automobile reculent de 28,5 %. Faits tirés du Bureau national des statistiques chinois via Xinhua, de Reuters via Free Malaysia Today et de CGTN. Ces chiffres ne couvrent que les entreprises au-dessus d'un certain chiffre d'affaires.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En novembre 2026, les profits industriels chinois progressent de 4,9 % sur un an, le rythme le plus faible depuis trois mois.",
+      "De janvier à novembre, l'électronique apporte à elle seule 10 des 14,8 points de hausse, grâce à la demande liée à l'intelligence artificielle.",
+      "L'automobile perd 28,5 % de ses profits, un recul que Reuters relie à une demande intérieure affaiblie. L'ameublement perd 41,7 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un net coup de frein",
+        "text": "Le 27 décembre, le Bureau national des statistiques chinois a publié les bénéfices de l'industrie. En novembre, ils augmentent de 4,9 % sur un an, contre 20,1 % en octobre. Depuis janvier, ils atteignent environ 7 450 milliards de yuans, soit 14,8 % de plus qu'à la même période de 2025. Fin octobre, la progression cumulée était encore de 16 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'intelligence artificielle tire l'ensemble",
+        "text": "Les fabricants d'ordinateurs, d'équipements de communication et d'autres produits électroniques ont doublé leurs profits. Selon le Bureau des statistiques, ils apportent 10 points de la hausse totale, grâce à la demande de puces et de machines pour l'intelligence artificielle. Les métaux non ferreux, comme le cuivre ou l'aluminium, profitent aussi de l'année : les bénéfices de leur transformation montent de 62,4 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'automobile et les meubles décrochent",
+        "text": "À l'autre bout, les constructeurs automobiles voient leurs profits reculer de 28,5 % en onze mois. L'ameublement perd 41,7 %. Les produits minéraux non métalliques, une branche qui comprend le ciment et le verre, chutent de 44,5 %. Reuters relie le recul de l'automobile à l'affaiblissement de la demande en Chine. L'agence n'avance pas de cause propre à l'ameublement."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une moyenne qui trompe",
+        "text": "Sans l'électronique, il ne resterait qu'environ 5 points de hausse sur les 14,8. Le total donne donc l'image d'une industrie en bonne santé alors que la croissance repose sur peu de secteurs. Les stocks de produits finis ont d'ailleurs augmenté de 13,0 % en un an, plus vite que le chiffre d'affaires, en hausse de 6,6 %. Cela peut indiquer que certaines usines peinent à écouler leur production."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les limites de ces chiffres",
+        "text": "L'enquête porte sur les entreprises dont le chiffre d'affaires annuel atteint au moins 20 millions de yuans, soit environ 3 millions de dollars. Les petits ateliers n'y figurent pas. Les pourcentages sont calculés sur une base comparable, corrigée par le Bureau : ils ne se déduisent pas toujours des montants publiés un an plus tôt. Enfin, un seul mois peut être irrégulier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau national des statistiques, via Xinhua — Profits industriels de janvier à novembre 2026, 27 décembre 2026",
+        "url": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html"
+      },
+      {
+        "label": "Bureau national des statistiques, via Xinhua — Explication des données par Yu Weining, 27 décembre 2026",
+        "url": "https://www.news.cn/fortune/20261227/904b69f70bac4a5bb8c01d45c6ac970b/c.html"
+      },
+      {
+        "label": "Reuters, via Free Malaysia Today — China's industrial profit growth slows to 3-month low, 27 décembre 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+      },
+      {
+        "label": "Reuters, via WHBL — China's industrial profits rise 14.8% in January-November",
+        "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+      },
+      {
+        "label": "CGTN — China's industrial profits rise 14.8% year on year, 27 décembre 2026",
+        "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-27",
+    "dataCards": [
+      {
+        "id": "coup-de-frein",
+        "kind": "comparaison",
+        "headline": "En un mois, la hausse des profits passe de 20,1 % à 4,9 %",
+        "source": {
+          "label": "Reuters, via Free Malaysia Today — China's industrial profit growth slows to 3-month low, 27 décembre 2026",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "factory assembly line workers",
+        "items": [
+          {
+            "value": 20.1,
+            "unit": "%",
+            "label": "Hausse des profits en octobre",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Octobre 2026, sur un an",
+            "denominator": "bénéfices du même mois de 2025",
+            "decimals": 1
+          },
+          {
+            "value": 4.9,
+            "unit": "%",
+            "label": "Hausse des profits en novembre",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Novembre 2026, sur un an",
+            "denominator": "bénéfices du même mois de 2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "grand-ecart-secteurs",
+        "kind": "comparaison",
+        "headline": "Selon le secteur, les profits bondissent ou s'effondrent",
+        "source": {
+          "label": "Bureau national des statistiques, via Xinhua — Profits industriels de janvier à novembre 2026, 27 décembre 2026",
+          "url": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html"
+        },
+        "asOf": "2026-11-30",
+        "imageQuery": "new cars parking lot",
+        "items": [
+          {
+            "value": 62.4,
+            "unit": "%",
+            "label": "Transformation des métaux non ferreux",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Janvier-novembre 2026",
+            "denominator": "bénéfices du même secteur en janvier-novembre 2025",
+            "decimals": 1
+          },
+          {
+            "value": 61,
+            "unit": "%",
+            "label": "Extraction et lavage du charbon",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Janvier-novembre 2026",
+            "denominator": "bénéfices du même secteur en janvier-novembre 2025",
+            "decimals": 1
+          },
+          {
+            "value": -28.5,
+            "unit": "%",
+            "label": "Automobile",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Janvier-novembre 2026",
+            "denominator": "bénéfices du même secteur en janvier-novembre 2025",
+            "decimals": 1
+          },
+          {
+            "value": -44.5,
+            "unit": "%",
+            "label": "Produits minéraux non métalliques",
+            "scope": "Grandes entreprises industrielles, Chine",
+            "period": "Janvier-novembre 2026",
+            "denominator": "bénéfices du même secteur en janvier-novembre 2025",
+            "decimals": 1
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi la hausse moyenne des profits industriels chinois est-elle trompeuse ?",
+        "answer": "Parce que l'électronique apporte à elle seule 10 des 14,8 points de hausse, alors que d'autres secteurs, comme l'automobile, reculent."
+      }
+    ]
+  },
+  {
+    "slug": "ormuz-l-iran-accuse-des-mines-les-armateurs-decrivent-des-drones-et-des-missiles",
+    "title": "Ormuz : l'Iran accuse des mines, les armateurs décrivent des drones et des missiles",
+    "summary": "Le 26 décembre 2026, l'Iran a de nouveau affirmé qu'un pétrolier avait pris feu après avoir heurté une mine près du détroit d'Ormuz. Une analyse de l'AFP parue une semaine plus tôt, portant sur environ 200 attaques, n'a trouvé aucun rapport mentionnant un navire ayant heurté une mine. La question pèse sur une route où passe encore beaucoup de pétrole. Faits tirés de l'AFP via Al-Monitor, du centre naval JMIC, d'IBTimes Australia et de The National.",
+    "topic": "energie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'Iran multiplie les annonces de pétroliers touchés par des mines, sans nommer les navires. Aucune autorité officielle ne les a confirmées.",
+      "Selon l'AFP, des organisations d'armateurs et d'assureurs décrivent des attaques de drones et de missiles, pas des explosions de mines.",
+      "Le pétrole passe encore, mais moins : environ 11,9 millions de barils par jour, soit près de 70 % du niveau d'avant-guerre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une nouvelle annonce iranienne",
+        "text": "Samedi 26 décembre, les forces armées iraniennes ont dit qu'un autre pétrolier brûlait près du détroit d'Ormuz après avoir touché une mine. Al Jazeera, qui les cite, en compte cinq en deux jours. Téhéran reproche à ces navires d'avoir enfreint ses règles de passage. Il n'a donné ni leurs noms, ni de bilan. Le commandement militaire américain avait déjà démenti des annonces semblables, faites le week-end précédent : selon lui, aucun navire n'a jamais heurté de mine dans les voies de navigation internationales du détroit. Ce démenti ne porte donc pas sur l'annonce du 26 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que disent les rapports d'incidents",
+        "text": "L'AFP a examiné les rapports d'environ 200 attaques : aucun ne mentionne un navire ayant heurté une mine. Des mines ventouses, qu'il faut fixer soi-même sur le navire, ont toutefois servi dans deux attaques. Pour Jakob Larsen, responsable de la sécurité du groupement d'armateurs BIMCO, les navires sont touchés par des drones et parfois par des missiles antinavires. Le centre naval JMIC, qui informe les marins, indique le 20 décembre que les rapports officiels citent des projectiles comme cause de toutes les attaques. Il ajoute que des tentatives iraniennes de poser des mines ont échoué, selon l'armée américaine. Le risque n'est pas nul pour autant : des experts cités par l'AFP jugent « très probable » la présence de mines ailleurs dans le détroit, surtout sur la route principale d'avant-guerre. L'armée américaine dit avoir déminé les principales voies."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Pourquoi parler de mines ?",
+        "text": "Des spécialistes interrogés par l'AFP avancent deux explications. Pour l'un, Téhéran veut faire croire que seuls les navires qui suivent ses consignes sont en sécurité. Pour une autre, reconnaître des tirs exposerait l'Iran à des risques juridiques et militaires plus lourds. Ce sont des interprétations, et l'Iran maintient sa version."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un détroit ralenti, pas fermé",
+        "text": "D'après la société Kpler, 11,9 millions de barils par jour ont traversé le détroit en moyenne pendant la semaine achevée le 22 décembre, contre 17,1 millions avant la guerre, commencée le 28 février. Le baril de Brent a terminé à 90,80 dollars le 24 décembre, en hausse de 0,9 % sur la semaine. L'Organisation maritime internationale recensait 27 marins civils tués depuis mars, selon l'AFP du 19 décembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la cause change tout",
+        "text": "Une mine frappe au hasard et peut fermer une route entière, le temps de la nettoyer. Un drone ou un missile suppose un tireur, donc un responsable. Selon la version retenue, armateurs et assureurs n'évaluent pas le même danger. Une prudence s'impose : beaucoup de navires coupent leur signal de position, ce qui rend les passages difficiles à compter et les incidents difficiles à vérifier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AFP, via Al-Monitor — Ships in Hormuz hit by strikes, not mines, 19 décembre 2026",
+        "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+      },
+      {
+        "label": "JMIC, via UKMTO — Bulletin de sécurité maritime n° 124, 20 décembre 2026",
+        "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf"
+      },
+      {
+        "label": "IBTimes Australia — Iran claims more tankers hit mines, 27 décembre 2026",
+        "url": "https://ibtimes.com.au/iran-fifth-tanker-fire-strait-hormuz-shipping-restricted-1881990"
+      },
+      {
+        "label": "The National — Oil settles flat for the week even as Iran escalates ship attacks, 25 décembre 2026",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "dataCards": [
+      {
+        "id": "petrole-par-ormuz",
+        "kind": "comparaison",
+        "headline": "Par Ormuz, le pétrole passe encore, mais moins qu'avant la guerre",
+        "source": {
+          "label": "The National — Oil settles flat for the week even as Iran escalates ship attacks, 25 décembre 2026",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "oil tanker ship sea",
+        "items": [
+          {
+            "value": 17.1,
+            "unit": "millions de barils par jour",
+            "label": "Avant la guerre",
+            "scope": "Détroit d'Ormuz, données Kpler",
+            "period": "Niveau d'avant-guerre",
+            "decimals": 1
+          },
+          {
+            "value": 11.9,
+            "unit": "millions de barils par jour",
+            "label": "Semaine achevée le 22 décembre",
+            "scope": "Détroit d'Ormuz, données Kpler",
+            "period": "7 jours jusqu'au 22 décembre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "deux-versions",
+        "kind": "explication",
+        "headline": "Mines ou tirs : deux versions des mêmes incendies",
+        "source": {
+          "label": "AFP, via Al-Monitor — Ships in Hormuz hit by strikes, not mines, 19 décembre 2026",
+          "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+        },
+        "asOf": "2026-12-19",
+        "imageQuery": "naval mine museum",
+        "steps": [
+          {
+            "label": "Version iranienne",
+            "text": "Les Gardiens de la révolution ont attribué des incidents à des mines plus de 40 fois en trois mois.",
+            "nature": "fait"
+          },
+          {
+            "label": "Rapports examinés par l'AFP",
+            "text": "Sur environ 200 attaques, aucun rapport ne mentionne un navire touché par une mine.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi la cause des attaques de navires à Ormuz est-elle importante ?",
+        "answer": "Une mine frappe au hasard et peut fermer une route entière, alors qu'un drone ou un missile suppose un tireur, donc un responsable."
+      }
+    ]
+  },
+  {
+    "slug": "librairies-le-furet-du-nord-cherche-un-partenaire-ou-un-repreneur-avant-le-1er",
+    "title": "Librairies : le Furet du Nord cherche un partenaire ou un repreneur avant le 1er février",
+    "summary": "Le groupe Nosoli, propriétaire du Furet du Nord, a annoncé le 22 décembre 2026 chercher de nouveaux partenaires ou, à défaut, un acheteur. Les offres sont attendues jusqu'au 1er février 2027. Le groupe est en redressement judiciaire depuis juin et n'a plus que 11 librairies, contre 27 au printemps. Son autre enseigne, Decitre, a disparu à l'automne faute de repreneur.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Deux voies sont ouvertes : un investisseur entre au capital, ou les librairies sont vendues, en tout ou en partie.",
+      "Les 11 librairies restantes portent toutes l'enseigne Furet du Nord ; dix sont dans les Hauts-de-France.",
+      "Le groupe a déjà fermé 11 magasins et prévu jusqu'à 163 suppressions de postes en juin."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un appel d'offres à trois jours de Noël",
+        "text": "Nosoli, basé à Tourcoing, invoque un contexte économique contraint et l'effet de mouvements sociaux récents sur la fréquentation. Le plan est préparé avec les administrateurs judiciaires. Un délégué du syndicat CFDT a regretté que l'annonce tombe trois jours avant Noël."
+      },
+      {
+        "kind": "fait",
+        "heading": "De 27 à 11 librairies en six mois",
+        "text": "Le 1er juin 2026, le groupe entre en redressement judiciaire avec 27 magasins. Fin juin, il annonce la fermeture de 11 d'entre eux, sept Furet du Nord et quatre Decitre. Les cinq derniers Decitre, mis en vente à l'automne, n'ont trouvé aucun acheteur et ont fermé le 31 octobre. L'enseigne lyonnaise remontait à 1907."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une enseigne moins fragile que l'autre",
+        "text": "Selon le site spécialisé ActuaLitté, le Furet a dégagé un bénéfice d'environ 385 000 euros en 2025. Dans le même temps, les pertes de Decitre ont presque doublé, à 2,89 millions d'euros. Le Furet avait racheté Decitre en 2019. Le magasin de la Grand-Place de Lille pèserait à lui seul un quart des ventes, d'après un document interne cité par ce site."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que permet le redressement judiciaire",
+        "text": "Cette procédure protège une entreprise qui ne peut plus payer ses dettes, le temps de chercher une solution. Elle n'est pas une liquidation : l'activité peut continuer. Le tribunal de Lille a prolongé cette période jusqu'au 1er juin 2027. Un repreneur éventuel pourrait n'acheter qu'une partie des magasins ; le nombre d'emplois conservés n'est donc pas connu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Gibert dans la même situation",
+        "text": "Le groupe n'est pas seul en difficulté. Gibert, premier libraire indépendant du pays, est en redressement judiciaire depuis le 28 avril. Il a obtenu mi-décembre six mois de plus pour trouver une solution."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Livres Hebdo, avec l'AFP — Le Furet du Nord en quête de partenaires, 22 décembre 2026",
+        "url": "https://www.livreshebdo.fr/article/groupe-nosoli-apres-la-fin-des-librairies-decitre-le-furet-du-nord-en-quete-de-partenaires"
+      },
+      {
+        "label": "Acteurs du livre — Nosoli cherche des partenaires ou un repreneur, 23 décembre 2026",
+        "url": "https://acteursdulivre.fr/actualites/furet-du-nord-en-redressement-judiciaire-le-groupe-nosoli-cherche-de-nouveaux-partenaires-ou-un-repreneur"
+      },
+      {
+        "label": "ActuaLitté — Le Furet du Nord pourrait être vendu, 22 décembre 2026",
+        "url": "https://actualitte.com/article/136066/librairie/nosoli-apres-la-disparition-de-decitre-le-furet-du-nord-pourrait-etre-vendu"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "dataCards": [
+      {
+        "id": "librairies-restantes",
+        "kind": "comparaison",
+        "headline": "Le groupe a perdu plus de la moitié de ses librairies depuis juin",
+        "source": {
+          "label": "ActuaLitté — Le Furet du Nord pourrait être vendu, 22 décembre 2026",
+          "url": "https://actualitte.com/article/136066/librairie/nosoli-apres-la-disparition-de-decitre-le-furet-du-nord-pourrait-etre-vendu"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "bookstore shelves interior",
+        "items": [
+          {
+            "value": 32,
+            "unit": "librairies",
+            "label": "Janvier 2022",
+            "scope": "Groupe Nosoli, France",
+            "period": "janvier 2022",
+            "decimals": 0
+          },
+          {
+            "value": 27,
+            "unit": "librairies",
+            "label": "Début du redressement judiciaire",
+            "scope": "Groupe Nosoli, France",
+            "period": "1er juin 2026",
+            "decimals": 0
+          },
+          {
+            "value": 11,
+            "unit": "librairies",
+            "label": "Aujourd'hui",
+            "scope": "Groupe Nosoli, France",
+            "period": "décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "deux-voies-reprise",
+        "kind": "explication",
+        "headline": "Deux issues possibles pour les 11 dernières librairies",
+        "source": {
+          "label": "Acteurs du livre — Nosoli cherche des partenaires ou un repreneur, 23 décembre 2026",
+          "url": "https://acteursdulivre.fr/actualites/furet-du-nord-en-redressement-judiciaire-le-groupe-nosoli-cherche-de-nouveaux-partenaires-ou-un-repreneur"
+        },
+        "asOf": "2026-12-23",
+        "imageQuery": "Lille Grand Place",
+        "steps": [
+          {
+            "label": "Un appel d'offres jusqu'au 1er février 2027",
+            "text": "Le groupe, en redressement judiciaire, cherche des partenaires ou, à défaut, un acheteur.",
+            "nature": "fait"
+          },
+          {
+            "label": "Un partenaire entre au capital",
+            "text": "Un investisseur financier ou industriel prend une part du groupe.",
+            "nature": "hypothese"
+          },
+          {
+            "label": "Les librairies sont vendues",
+            "text": "Un ou plusieurs acheteurs reprennent tout ou partie des activités.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert un redressement judiciaire ?",
+        "answer": "À protéger une entreprise qui ne peut plus payer ses dettes, le temps de chercher une solution. Ce n'est pas une liquidation."
+      }
+    ]
+  },
+  {
+    "slug": "tanzanie-le-paiement-electronique-obligatoire-pour-de-nombreux-achats-au-1er",
+    "title": "Tanzanie : le paiement électronique obligatoire pour de nombreux achats au 1er janvier",
+    "summary": "Hôtels, stations-service, frais de scolarité, bus longue distance, loyers : en Tanzanie, les entreprises concernées ont jusqu'au 31 décembre 2026 pour accepter les paiements électroniques. Dans un entretien publié le 24 décembre, le gouverneur de la banque centrale a confirmé que la règle s'appliquerait dès le 1er janvier. Les espèces ne disparaissent pas : la mesure vise une liste précise de transactions, et le texte ne prévoit aucune sanction.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le client comme le vendeur doivent utiliser un moyen électronique pour les transactions de la liste.",
+      "Paiement mobile, carte, virement ou portefeuille électronique : le texte n'impose aucune technologie.",
+      "Les achats aux petits marchands et l'argent envoyé à la famille ne figurent pas dans la liste."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une règle déjà en vigueur",
+        "text": "L'arrêté a été publié le 30 juin 2026 et s'applique depuis le 1er juillet. Il laissait six mois aux professionnels déjà en activité pour s'équiper. Ce délai s'achève le 31 décembre. Le gouverneur de la Banque de Tanzanie, Emmanuel Tutuba, a indiqué au journal The Citizen que l'on passerait à l'application dès janvier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est concerné",
+        "text": "La liste compte neuf catégories. On y trouve les transports, les centres commerciaux, les stations-service, les écoles, les hôtels et restaurants, le tourisme, l'immobilier et les ventes de véhicules. S'y ajoutent les paiements agricoles passant par les coopératives pour six cultures, dont le café, le coton et la noix de cajou."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays qui paie déjà par téléphone",
+        "text": "Le nombre de points de vente acceptant un paiement numérique est passé d'environ 1,33 million en 2024 à 2,79 millions en 2025, selon la banque centrale. Une même entreprise peut y être comptée plusieurs fois. Mais la couverture reste inégale : la seule région de Dar es Salaam, la plus grande ville, en regroupait 23,1 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les zones d'ombre",
+        "text": "Le texte ne fixe pas d'amende. Des juristes notent aussi que des termes comme « centre commercial » ou « services liés au tourisme » n'y sont pas définis. Un commerçant peut donc hésiter sur ses obligations. Le cas des contrats signés avant juillet, avec des paiements étalés, reste discuté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les professionnels du tourisme demandent des ajustements",
+        "text": "L'association des voyagistes Tato soutient le passage au numérique, mais réclame des frais plus bas, un meilleur réseau dans les parcs naturels et des règles claires pour les pourboires. Elle propose un bilan d'ici mars 2027."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EY — Paiement électronique obligatoire pour certaines transactions en Tanzanie, 14 août 2026",
+        "url": "https://taxnews.ey.com/news/2026-1753-tanzania-introduces-mandatory-electronic-payment-for-specific-identified-transactions"
+      },
+      {
+        "label": "Okay News, via Beloud — L'échéance approche pour les entreprises, 27 décembre 2026",
+        "url": "https://www.beloud.com/news/154296022"
+      },
+      {
+        "label": "Bowmans — Analyse juridique de l'arrêté, 2 août 2026",
+        "url": "https://bowmanslaw.com/insights/tanzania-mandates-electronic-payments-for-specified-transactions/"
+      },
+      {
+        "label": "RevenueStack Africa — Données de la Banque de Tanzanie sur les commerçants, 15 octobre 2026",
+        "url": "https://afr.revenuestack.net/intelligence/tanzania-requires-electronic-payment-by-31-december/"
+      },
+      {
+        "label": "The Respondents — Les voyagistes face à l'échéance de janvier, 24 décembre 2026",
+        "url": "https://www.therespondents.co.tz/2026/12/tanzanias-safari-operators-say-yes-to.html"
+      },
+      {
+        "label": "Moses Kemibaro — La Tanzanie et le paiement électronique obligatoire, décembre 2026",
+        "url": "https://moseskemibaro.substack.com/p/tanzania-is-going-cashless-by-law"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "La Tanzanie interdit-elle tous les paiements en espèces au 1er janvier 2027 ?",
+        "answer": "Non. L'obligation de payer par voie électronique vise une liste précise de transactions, comme les hôtels, les écoles ou les stations-service."
+      }
+    ]
+  },
+  {
+    "slug": "brevet-jusqu-a-20-ans-d-exclusivite-a-condition-de-devoiler-son-invention",
+    "title": "Brevet : jusqu'à 20 ans d'exclusivité, à condition de dévoiler son invention",
+    "summary": "Un brevet donne à une entreprise le droit d'interdire aux autres d'exploiter son invention, pour une durée limitée et dans un territoire donné. En échange, elle doit la décrire publiquement. Pour garder ce droit, il faut payer chaque année, et la moindre annonce avant le dépôt peut tout faire perdre.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le brevet est un échange : un monopole de 20 ans au maximum contre la publication de l'invention, 18 mois après le dépôt.",
+      "L'invention doit être nouvelle, inventive et utilisable dans l'industrie ; une idée seule ne se protège pas.",
+      "La protection s'arrête aux frontières du pays, et tombe si l'entreprise cesse de payer la redevance annuelle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un droit d'interdire",
+        "text": "Le brevet est un titre délivré par l'État, en France par l'Institut national de la propriété industrielle, l'INPI. Son titulaire peut interdire à d'autres de fabriquer, d'utiliser ou d'importer l'invention sans son accord. Il peut aussi les y autoriser contre paiement : c'est une licence. S'il découvre une copie, il peut agir en contrefaçon."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois conditions à remplir",
+        "text": "Une idée ne suffit pas. Il faut une solution technique à un problème technique, sous la forme d'un produit ou d'un procédé. Elle doit être nouvelle, relever d'une activité inventive et pouvoir être appliquée dans l'industrie. Les théories scientifiques, les méthodes mathématiques, les créations esthétiques et les méthodes de gestion sont exclues."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le secret avant, la publicité après",
+        "text": "Avant le dépôt, le silence est obligatoire. Si l'invention a été rendue publique, même par son propre inventeur, elle n'est plus nouvelle et ne peut plus être brevetée. Après le dépôt, c'est l'inverse : la demande est rendue publique au bout de 18 mois. Tout le monde peut la lire, y compris les concurrents. Lorsque le brevet expire, l'invention tombe dans le domaine public."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un droit qui se paie chaque année",
+        "text": "À l'INPI, au tarif normal de 2026, le dépôt coûte 26 euros, le rapport de recherche 520 euros et la délivrance 90 euros, hors honoraires d'un conseil. S'y ajoute une redevance annuelle, l'annuité. Elle passe de 38 euros au début à 800 euros la vingtième année. En cas d'oubli, il reste six mois pour payer avec une majoration. Ensuite, le brevet est perdu, sauf recours particulier. Entre le dépôt et la délivrance, il faut compter environ 27 mois en moyenne."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une protection par pays",
+        "text": "Un brevet français ne vaut qu'en France. L'entreprise a 12 mois après son premier dépôt pour l'étendre ailleurs en gardant sa date d'origine. En Europe, elle peut passer par l'Office européen des brevets. Depuis le 1er juin 2023, un brevet dit unitaire permet d'obtenir une protection uniforme dans plusieurs pays de l'Union : ils étaient 18 en octobre 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Breveter ou se taire ?",
+        "text": "Déposer un brevet n'est pas toujours le meilleur choix. Il convient surtout quand un concurrent peut comprendre l'invention en démontant le produit. Quand le procédé reste invisible, certaines entreprises préfèrent le garder secret : cela ne dure que tant que personne ne le découvre, mais rien n'est publié. Le tarif croissant des annuités pousse aussi à trier : garder un brevet inutilisé coûte de plus en plus cher."
+      }
+    ],
+    "sources": [
+      {
+        "label": "INPI – Critères de brevetabilité, novembre 2024",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/criteres-de-brevetabilite"
+      },
+      {
+        "label": "INPI – Le brevet après son dépôt, décembre 2024",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/brevet-apres-son-depot"
+      },
+      {
+        "label": "INPI – Prolonger la validité de son brevet : les annuités",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/prolonger-validite-de-son-brevet-annuites"
+      },
+      {
+        "label": "INPI – Protéger son innovation technique",
+        "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/proteger-son-innovation-technique"
+      },
+      {
+        "label": "Organisation mondiale de la propriété intellectuelle – Questions fréquentes sur les brevets",
+        "url": "https://www.wipo.int/patents/fr/faq_patents.html"
+      },
+      {
+        "label": "Bpifrance Création – Comment protéger une invention",
+        "url": "https://bpifrance-creation.fr/encyclopedie/trouver-proteger-tester-son-idee/proteger-son-idee/comment-proteger-invention"
+      },
+      {
+        "label": "Ministère de l'Économie – Déposer un brevet : mode d'emploi, mai 2025",
+        "url": "https://www.economie.gouv.fr/entreprises/developper-son-entreprise/innover-et-numeriser-son-entreprise/deposer-un-brevet-mode"
+      },
+      {
+        "label": "WebLex – Redevances des procédures INPI 2026, mai 2026",
+        "url": "https://www.weblex.fr/chiffres-cles/redevances-des-procedures-inpi-2026"
+      },
+      {
+        "label": "Ministère de l'Économie – Le brevet unitaire européen, octobre 2025",
+        "url": "https://www.economie.gouv.fr/entreprises/developper-son-entreprise/innover-et-numeriser-son-entreprise/quest-ce-que-le-brevet"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "annuites-du-brevet",
+        "kind": "comparaison",
+        "headline": "Garder un brevet français coûte de plus en plus cher",
+        "source": {
+          "label": "INPI – Prolonger la validité de son brevet : les annuités",
+          "url": "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/prolonger-validite-de-son-brevet-annuites"
+        },
+        "asOf": "2025-05-21",
+        "note": "Tarif normal affiché par l'INPI. Un tarif réduit existe pour certains déposants jusqu'à la 7e annuité.",
+        "imageQuery": "euro banknotes coins",
+        "items": [
+          {
+            "value": 38,
+            "unit": "€",
+            "label": "2e à 5e annuité",
+            "scope": "Brevet déposé en France, tarif normal",
+            "period": "redevance annuelle",
+            "decimals": 0
+          },
+          {
+            "value": 220,
+            "unit": "€",
+            "label": "10e annuité",
+            "scope": "Brevet déposé en France, tarif normal",
+            "period": "redevance annuelle",
+            "decimals": 0
+          },
+          {
+            "value": 460,
+            "unit": "€",
+            "label": "15e annuité",
+            "scope": "Brevet déposé en France, tarif normal",
+            "period": "redevance annuelle",
+            "decimals": 0
+          },
+          {
+            "value": 800,
+            "unit": "€",
+            "label": "20e annuité",
+            "scope": "Brevet déposé en France, tarif normal",
+            "period": "redevance annuelle",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "etapes-du-brevet",
+        "kind": "explication",
+        "headline": "La vie d'un brevet, du secret au domaine public",
+        "source": {
+          "label": "Bpifrance Création – Comment protéger une invention",
+          "url": "https://bpifrance-creation.fr/encyclopedie/trouver-proteger-tester-son-idee/proteger-son-idee/comment-proteger-invention"
+        },
+        "asOf": "2026-06-01",
+        "imageQuery": "technical drawing blueprint",
+        "steps": [
+          {
+            "label": "Avant le dépôt",
+            "text": "L'invention doit rester secrète.",
+            "nature": "fait"
+          },
+          {
+            "label": "Jusqu'à 12 mois",
+            "text": "L'entreprise peut étendre sa protection à l'étranger en gardant sa date de dépôt.",
+            "nature": "fait"
+          },
+          {
+            "label": "À 18 mois",
+            "text": "La demande devient accessible au public.",
+            "nature": "fait"
+          },
+          {
+            "label": "À 20 ans",
+            "text": "Le monopole prend fin au plus tard.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que doit accepter une entreprise en échange d'un brevet ?",
+        "answer": "Que son invention soit rendue publique, 18 mois après le dépôt."
+      },
+      {
+        "question": "Quelle est la durée maximale d'un brevet ?",
+        "answer": "20 ans, à condition de payer la redevance annuelle."
+      },
+      {
+        "question": "Quelles sont les trois conditions pour breveter une invention ?",
+        "answer": "Elle doit être nouvelle, relever d'une activité inventive et pouvoir être appliquée dans l'industrie."
+      },
+      {
+        "question": "Pourquoi faut-il garder le secret avant de déposer un brevet ?",
+        "answer": "Parce qu'une invention déjà rendue publique, même par son inventeur, n'est plus nouvelle et ne peut plus être brevetée."
+      },
+      {
+        "question": "Où un brevet français protège-t-il une invention ?",
+        "answer": "En France seulement. L'entreprise a 12 mois après son premier dépôt pour l'étendre ailleurs en gardant sa date d'origine."
+      }
+    ]
+  },
+  {
+    "slug": "mines-antipersonnel-ce-qu-interdit-le-traite-d-ottawa-et-comment-un-etat-en-sort",
+    "title": "Mines antipersonnel : ce qu'interdit le traité d'Ottawa, et comment un État en sort",
+    "summary": "Signé en 1997, le traité d'Ottawa interdit d'utiliser, de produire, de stocker et de céder des mines antipersonnel. Il lie environ 160 pays, mais ni les États-Unis, ni la Russie, ni la Chine. Cinq pays européens voisins de la Russie l'ont quitté en 2025 et 2026, les premiers départs de son histoire.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le traité vise les mines qui explosent au contact d'une personne, pas les mines antivéhicules.",
+      "Un État membre a quatre ans pour détruire ses stocks et dix ans pour nettoyer ses zones minées.",
+      "Un retrait prend effet six mois après sa notification, sauf si le pays est alors engagé dans un conflit armé."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une arme qui ne choisit pas sa victime",
+        "text": "Une mine antipersonnel explose quand quelqu'un marche dessus ou la déclenche. Elle ne distingue pas un soldat d'un enfant et peut rester active longtemps après la fin des combats. C'est l'argument central du Comité international de la Croix-Rouge (CICR) en faveur de l'interdiction."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que le traité interdit",
+        "text": "La convention a été signée à Ottawa, au Canada, les 3 et 4 décembre 1997 par 122 pays. Elle est entrée en vigueur le 1er mars 1999. Elle interdit d'utiliser, de produire, de stocker et de transférer des mines antipersonnel. Les mines antivéhicules ne sont pas concernées. Les engins déclenchés à distance par un soldat ne le sont pas non plus, tant qu'une victime ne peut pas les faire exploser elle-même."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des délais précis",
+        "text": "Chaque État membre doit détruire ses stocks en quatre ans et dépolluer ses zones minées en dix ans. Il peut garder quelques mines pour former ses démineurs. Le traité prévoit aussi une aide aux victimes : soins, rééducation, réinsertion."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bilan réel, mais incomplet",
+        "text": "Plus de 55 millions de mines stockées ont été détruites. Selon l'Observatoire des mines, 32 États membres ont fini de nettoyer leur territoire depuis 1999. Mais en 2025, mines et restes explosifs ont encore tué ou blessé au moins 6 929 personnes. Parmi les victimes dont le statut est connu, 84 % sont des civils. Le Myanmar, qui n'a pas signé, compte le plus de victimes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment on quitte le traité",
+        "text": "Un État qui veut partir le notifie à l'ONU. Son retrait prend effet six mois plus tard. Il y a un verrou : s'il est en guerre à cette date, il reste lié jusqu'à la fin du conflit. L'Estonie, la Lettonie et la Lituanie sont sorties le 27 décembre 2025, puis la Finlande et la Pologne au début de 2026. Toutes ont invoqué la menace russe."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le cas de l'Ukraine",
+        "text": "En juillet 2025, l'Ukraine a annoncé qu'elle « suspendait » le traité. Les autres États membres ont rejeté cette démarche : le texte ne prévoit pas de suspension. Pour eux, Kiev reste donc tenue par ses obligations. Or l'Observatoire des mines rapporte que l'Ukraine a produit et utilisé de nouvelles mines antipersonnel, y compris larguées par drone, en violation du traité. La Russie, elle, n'a jamais adhéré et utilise largement ces mines en Ukraine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une règle solide, tant que les États la jugent utile",
+        "text": "Le traité a rendu ces armes bien plus rares, sans les faire disparaître. Sa faiblesse est celle de beaucoup de règles internationales : de grandes puissances militaires sont restées dehors. Pour les pays qui partent, renoncer seul à une arme que le voisin emploie est un risque. Pour les défenseurs du traité, ce sont surtout des civils qui paieront le retour des mines."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bibliothèque du Parlement du Canada – The Future of the Ottawa Treaty",
+        "url": "https://lop.parl.ca/en/researchpublications/202520e"
+      },
+      {
+        "label": "CICR – Questions fréquentes sur la Convention d'Ottawa",
+        "url": "https://www.icrc.org/en/article/frequently-asked-questions-anti-personnel-mine-ban-convention-ottawa-treaty"
+      },
+      {
+        "label": "Human Rights Watch – Observatoire des mines 2026, 24 novembre 2026",
+        "url": "https://hrw.org/news/2026/11/24/landmines-new-use-production-undermine-ban-treaty"
+      },
+      {
+        "label": "Arms Control Association – Countries Leave Mine Ban Treaty, janvier 2026",
+        "url": "https://armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty"
+      },
+      {
+        "label": "Human Rights Watch – Five European States Withdraw from Mine Ban Treaty, 1er juillet 2025",
+        "url": "https://www.hrw.org/news/2025/07/01/five-european-states-withdraw-from-mine-ban-treaty"
+      },
+      {
+        "label": "CP24 – Landmine ban treaty facing greatest test, 24 novembre 2026",
+        "url": "https://www.cp24.com/news/world/2026/11/24/landmine-ban-treaty-facing-greatest-test-monitor/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "delais-traite-ottawa",
+        "kind": "explication",
+        "headline": "Trois délais à connaître dans le traité d'Ottawa",
+        "source": {
+          "label": "Bibliothèque du Parlement du Canada – The Future of the Ottawa Treaty",
+          "url": "https://lop.parl.ca/en/researchpublications/202520e"
+        },
+        "asOf": "2026-02-20",
+        "imageQuery": "demining metal detector field",
+        "steps": [
+          {
+            "label": "4 ans",
+            "text": "Pour détruire ses stocks de mines antipersonnel après l'adhésion.",
+            "nature": "fait"
+          },
+          {
+            "label": "10 ans",
+            "text": "Pour nettoyer toutes les zones minées du pays.",
+            "nature": "fait"
+          },
+          {
+            "label": "6 mois",
+            "text": "Pour qu'un retrait prenne effet, sauf si le pays est alors en conflit armé.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      },
+      {
+        "id": "victimes-mines-2025",
+        "kind": "stat",
+        "headline": "Près de 7 000 victimes recensées en 2025",
+        "source": {
+          "label": "Human Rights Watch – Observatoire des mines 2026, 24 novembre 2026",
+          "url": "https://hrw.org/news/2026/11/24/landmines-new-use-production-undermine-ban-treaty"
+        },
+        "asOf": "2025-12-31",
+        "note": "Mines et restes explosifs de guerre. Un minimum : tous les cas ne sont pas recensés.",
+        "imageQuery": "landmine warning sign",
+        "measure": {
+          "value": 6929,
+          "unit": "personnes",
+          "label": "Personnes tuées ou blessées",
+          "scope": "Monde",
+          "period": "2025",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "pays-plus-touches",
+        "kind": "comparaison",
+        "headline": "Le Myanmar et la Syrie concentrent une grande part des victimes",
+        "source": {
+          "label": "Human Rights Watch – Observatoire des mines 2026, 24 novembre 2026",
+          "url": "https://hrw.org/news/2026/11/24/landmines-new-use-production-undermine-ban-treaty"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "prosthetic leg workshop",
+        "items": [
+          {
+            "value": 1891,
+            "unit": "victimes",
+            "label": "Myanmar",
+            "scope": "Tués et blessés recensés",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 1602,
+            "unit": "victimes",
+            "label": "Syrie",
+            "scope": "Tués et blessés recensés",
+            "period": "2025",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles armes le traité d'Ottawa interdit-il ?",
+        "answer": "Les mines antipersonnel, qui explosent au contact d'une personne. Les mines antivéhicules ne sont pas concernées."
+      },
+      {
+        "question": "Quels délais le traité d'Ottawa impose-t-il à ses membres ?",
+        "answer": "Quatre ans pour détruire les stocks de mines et dix ans pour nettoyer les zones minées."
+      },
+      {
+        "question": "Un pays en guerre peut-il quitter le traité d'Ottawa ?",
+        "answer": "Pas tout de suite : s'il est en conflit armé au bout des six mois de préavis, il reste lié jusqu'à la fin du conflit."
+      },
+      {
+        "question": "Quels pays ont quitté le traité d'Ottawa en 2025 et 2026 ?",
+        "answer": "L'Estonie, la Lettonie, la Lituanie, la Finlande et la Pologne, en invoquant la menace russe."
+      }
+    ]
+  },
+  {
+    "slug": "silicium-metal-tire-d-une-roche-banale-il-est-pourtant-juge-critique-par-l",
+    "title": "Silicium métal : tiré d'une roche banale, il est pourtant jugé critique par l'Europe",
+    "summary": "Le silicium est le deuxième élément le plus abondant de la croûte terrestre. Mais il faut un quartz très pur, un four électrique et beaucoup de courant pour en faire un métal utilisable. La Chine en produit l'essentiel, et l'Union européenne l'a classé parmi ses matières premières critiques.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le silicium métal vient du quartz, chauffé avec du carbone dans un four électrique.",
+      "Il sert aux alliages d'aluminium, aux silicones, aux panneaux solaires et à l'électronique.",
+      "La rareté n'est pas dans le sol : elle vient de l'énergie nécessaire et de la concentration de la production en Chine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Partout, mais jamais prêt à l'emploi",
+        "text": "Le silicium représente environ 28 % de la masse de la croûte terrestre. Seul l'oxygène y est plus présent. On l'exploite sous forme de silice, un composé de silicium et d'oxygène qui forme le quartz. Pour obtenir du silicium métal, il faut casser ce lien. Attention aussi aux mots : le silicone, celui des joints et des moules, est un produit fabriqué à partir du silicium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un four et beaucoup de courant",
+        "text": "Les usines utilisent un quartz contenant plus de 98 % de silice. Elles le chauffent avec du charbon ou du coke dans un four à arc électrique. Le carbone capte l'oxygène et laisse le silicium. Selon Mineralinfo, le portail public français des ressources minérales, il faut 2,8 tonnes de quartz par tonne de silicium. Une fiche de 2019 du même portail donne une consommation de 11 à 14 kilowattheures par kilo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi pas le sable ?",
+        "text": "Le sable est lui aussi riche en silice, mais il ne convient pas aux fours. Des gaz doivent circuler entre les morceaux de roche pendant la réaction. Des grains trop fins gênent ce passage. Les usines préfèrent donc des galets ou des blocs de quartz."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois grands clients",
+        "text": "En 2023, le solaire et l'électronique absorbaient 35 % du silicium métal, les alliages, surtout d'aluminium, 33 %, et les silicones 32 %. Tous n'ont pas besoin de la même qualité. Le solaire et les puces exigent un silicium très pur, à 99,99999 % au moins pour les panneaux. Cette purification consomme encore plus d'électricité."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Chine loin devant",
+        "text": "L'institut géologique américain (USGS) estime la production mondiale de silicium métal à 4,6 millions de tonnes en 2025. La Chine en aurait fourni 4 millions. Suivent le Brésil, avec 180 000 tonnes, la Norvège, avec 130 000, et la France, avec 68 000, contre 90 000 en 2024. Les chiffres de 2025 sont des estimations."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une matière critique pour l'Europe",
+        "text": "Le silicium métal figure sur la liste européenne des 34 matières premières critiques publiée en 2023. En France, la filière est en difficulté : en mai 2026, une députée signalait à l'Assemblée nationale que des salariés du producteur Ferroglobe étaient au chômage partiel. Le ministre délégué chargé de l'industrie, Sébastien Martin, lui a répondu que certains pays vendaient leur silicium entre 1 300 et 1 400 euros la tonne, alors que le produire en Europe coûte environ 2 300 euros."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Critique ne veut pas dire rare",
+        "text": "Les ressources en silice sont abondantes, et l'USGS les juge suffisantes pour des décennies. Le point faible est ailleurs : dans le prix de l'électricité, dans les usines et dans la dépendance à un pays dominant. Ouvrir une carrière ne suffirait donc pas. Pour réduire le risque, il faudrait garder des fours compétitifs. Le recyclage aide peu : le silicium des produits usagés n'est en général pas récupéré, car ce n'est pas rentable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, silicium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf"
+      },
+      {
+        "label": "Mineralinfo – Fiche de criticité du silicium métal, 2024",
+        "url": "https://mineralinfo.fr/sites/default/files/2025-06/Fiche_Si_2024_publique_TA.pdf"
+      },
+      {
+        "label": "Mineralinfo – Fiche de criticité du silicium métal, 2019",
+        "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/fiche_criticite_silicium_metal_20190729.pdf"
+      },
+      {
+        "label": "Commission européenne – Matières premières critiques",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+      },
+      {
+        "label": "Assemblée nationale – Question au Gouvernement n° 1550 sur Ferroglobe, 14 mai 2026",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-1550QG.htm"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À partir de quelle roche fabrique-t-on le silicium métal ?",
+        "answer": "À partir de quartz très pur, contenant plus de 98 % de silice."
+      },
+      {
+        "question": "Quelle différence y a-t-il entre silicium et silicone ?",
+        "answer": "Le silicium est un élément chimique. Le silicone, celui des joints et des moules, est un produit fabriqué à partir du silicium."
+      },
+      {
+        "question": "Quels sont les trois grands usages du silicium métal ?",
+        "answer": "Le solaire et l'électronique, les alliages, surtout d'aluminium, et les silicones."
+      },
+      {
+        "question": "Pourquoi le silicium est-il critique alors qu'il est abondant ?",
+        "answer": "Parce que sa production demande beaucoup d'électricité et se concentre surtout en Chine."
+      }
+    ]
+  },
+  {
+    "slug": "haute-tension-pourquoi-l-electricite-voyage-a-400-000-volts-et-arrive-a-230",
+    "title": "Haute tension : pourquoi l'électricité voyage à 400 000 volts et arrive à 230",
+    "summary": "Un câble chauffe quand le courant le traverse, et cette chaleur est de l'énergie perdue. Pour l'éviter sur de longues distances, on élève la tension, ce qui réduit le courant. Des transformateurs la font ensuite redescendre par étapes jusqu'aux prises. En 2025, le réseau de transport français a perdu 11,92 TWh.",
+    "topic": "energie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À puissance égale, doubler la tension divise le courant par deux et les pertes par échauffement par quatre.",
+      "Le transport se fait à 400 000 ou 225 000 volts, puis la tension baisse par paliers jusqu'à 230 volts.",
+      "Les pertes ne disparaissent pas : 11,92 TWh en 2025 sur le réseau de transport français, chiffre provisoire."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un câble qui chauffe",
+        "text": "Quand un courant électrique traverse un fil, le fil chauffe. C'est l'effet Joule. Dans un grille-pain, c'est le but recherché. Sur une ligne de plusieurs centaines de kilomètres, c'est du gaspillage. Selon RTE, qui gère le réseau de transport français, cet échauffement cause environ 78 % des pertes en ligne."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'astuce : plus de volts, moins de courant",
+        "text": "La puissance transportée dépend de deux grandeurs : la tension, en volts, et l'intensité du courant, en ampères. On peut donc transporter autant d'énergie avec une tension forte et un courant faible. Or les pertes suivent le carré de l'intensité. Si on double la tension, le courant est divisé par deux et les pertes par quatre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un calcul pour s'en convaincre",
+        "text": "Comparons deux tensions du réseau : 20 000 et 400 000 volts. La seconde est vingt fois plus élevée. Pour la même puissance et le même câble, le courant serait vingt fois plus faible, et les pertes par échauffement 400 fois plus faibles. Ce calcul est simplifié, mais il montre pourquoi les longues distances se font en très haute tension."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une descente par paliers",
+        "text": "Près des centrales, des transformateurs élèvent la tension. L'électricité parcourt ensuite le réseau à 400 000 ou 225 000 volts. Elle passe à 90 000 ou 63 000 volts pour desservir les régions, puis à 20 000 volts sur le réseau de distribution. Les derniers transformateurs l'abaissent à 400 ou 230 volts pour les logements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui se perd quand même",
+        "text": "En 2025, les pertes du réseau de transport ont atteint 11,92 térawattheures (TWh), selon un chiffre provisoire de la Commission de régulation de l'énergie (CRE). Les compenser a coûté 855,7 millions d'euros. Les pertes sont plus fortes sur les réseaux de distribution, bien plus longs et à tension plus basse. Chez Enedis, elles tournent autour de 24 TWh par an. Une partie ne vient pas de la chaleur, mais de fraudes et d'erreurs de comptage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi ne pas monter encore ?",
+        "text": "La très haute tension a ses contraintes. L'air autour des câbles peut s'ioniser et provoquer d'autres pertes : c'est l'effet couronne, environ 8 % des pertes en ligne. Il faut aussi bien isoler. Les lignes aériennes sont isolées par l'air qui les entoure, et les câbles enterrés par une gaine spéciale."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un compromis entre volts et kilomètres",
+        "text": "La très haute tension n'a d'intérêt que pour de grandes puissances et de longues distances. Près des habitations, une tension basse est plus sûre et plus simple à utiliser. Le réseau est donc un compromis : des autoroutes à 400 000 volts pour la distance, et des rues à 230 volts pour la livraison."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CRE – Délibération n° 2026-104 du 21 mai 2026, évolution du TURPE 7 HTB",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260521_2026-104_Evolution_TURPE_7_HTB.pdf"
+      },
+      {
+        "label": "Éduscol – Le transport de l'électricité : infrastructure physique",
+        "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/13237/13237-concepts-et-chiffres-de-lenergie-le-transport-de-lelectricite-infrastructure-physique-ensps.pdf"
+      },
+      {
+        "label": "Connaissance des énergies – Pertes en ligne en France",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/electricite-combien-selevent-les-pertes-en-ligne-en-france"
+      },
+      {
+        "label": "Connaissance des énergies – Réseaux de transport et de distribution",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/electricite-quelle-est-la-difference-entre-reseaux-de-transport-et-de-distribution-en-france"
+      },
+      {
+        "label": "JeChange – Pertes du réseau électrique, 21 décembre 2026",
+        "url": "https://www.jechange.fr/energie/electricite/news/pertes-reseau-electrique-36-twh-chaleur-6-6-pourcent-abonnement"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "paliers-de-tension",
+        "kind": "comparaison",
+        "headline": "Quatre paliers entre la centrale et la prise",
+        "source": {
+          "label": "Éduscol – Le transport de l'électricité : infrastructure physique",
+          "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/13237/13237-concepts-et-chiffres-de-lenergie-le-transport-de-lelectricite-infrastructure-physique-ensps.pdf"
+        },
+        "asOf": "2026-12-27",
+        "imageQuery": "electrical substation transformer",
+        "items": [
+          {
+            "value": 400,
+            "unit": "kV",
+            "label": "Très haute tension",
+            "scope": "Transport longue distance",
+            "period": "niveau actuel",
+            "decimals": 0
+          },
+          {
+            "value": 63,
+            "unit": "kV",
+            "label": "Haute tension",
+            "scope": "Répartition régionale",
+            "period": "niveau actuel",
+            "decimals": 0
+          },
+          {
+            "value": 20,
+            "unit": "kV",
+            "label": "Moyenne tension",
+            "scope": "Distribution locale",
+            "period": "niveau actuel",
+            "decimals": 0
+          },
+          {
+            "value": 230,
+            "unit": "V",
+            "label": "Basse tension",
+            "scope": "Logements",
+            "period": "niveau actuel",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "longueur-des-reseaux",
+        "kind": "comparaison",
+        "headline": "Les lignes locales sont bien plus longues que les grandes lignes",
+        "source": {
+          "label": "Connaissance des énergies – Réseaux de transport et de distribution",
+          "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/electricite-quelle-est-la-difference-entre-reseaux-de-transport-et-de-distribution-en-france"
+        },
+        "asOf": "2024-08-20",
+        "imageQuery": "wooden utility pole village",
+        "items": [
+          {
+            "value": 105857,
+            "unit": "km",
+            "label": "Haute et très haute tension",
+            "scope": "France, réseau de RTE",
+            "period": "donnée publiée en 2024",
+            "decimals": 0
+          },
+          {
+            "value": 645000,
+            "unit": "km",
+            "label": "Moyenne tension",
+            "scope": "France, réseau d'Enedis (95 % du territoire métropolitain)",
+            "period": "donnée publiée en 2024",
+            "decimals": 0
+          },
+          {
+            "value": 721000,
+            "unit": "km",
+            "label": "Basse tension",
+            "scope": "France, réseau d'Enedis (95 % du territoire métropolitain)",
+            "period": "donnée publiée en 2024",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "pertes-transport-2025",
+        "kind": "stat",
+        "headline": "Ce que le réseau de transport a perdu en 2025",
+        "source": {
+          "label": "CRE – Délibération n° 2026-104 du 21 mai 2026, évolution du TURPE 7 HTB",
+          "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260521_2026-104_Evolution_TURPE_7_HTB.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Chiffre provisoire, à corriger après consolidation des comptages.",
+        "imageQuery": "high voltage pylon sunset",
+        "measure": {
+          "value": 11.92,
+          "unit": "TWh",
+          "label": "Pertes du réseau de transport",
+          "scope": "France, réseau de RTE",
+          "period": "2025",
+          "decimals": 2
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi transporte-t-on l'électricité à haute tension ?",
+        "answer": "Pour réduire le courant dans les câbles, donc leur échauffement et l'énergie perdue."
+      },
+      {
+        "question": "Que deviennent les pertes par échauffement si on double la tension ?",
+        "answer": "Elles sont divisées par quatre, car le courant est divisé par deux et les pertes suivent le carré du courant."
+      },
+      {
+        "question": "Qu'est-ce que l'effet Joule ?",
+        "answer": "L'échauffement d'un fil traversé par un courant électrique."
+      },
+      {
+        "question": "À quoi servent les transformateurs du réseau électrique ?",
+        "answer": "À élever la tension près des centrales, puis à l'abaisser par étapes jusqu'aux logements."
+      }
+    ]
+  },
+  {
     "slug": "tri-optique-comment-une-machine-reconnait-un-plastique-et-pourquoi-le-noir-lui",
     "title": "Tri optique : comment une machine reconnaît un plastique, et pourquoi le noir lui échappe",
     "summary": "Dans un centre de tri, une lumière proche infrarouge éclaire les emballages. Chaque plastique la renvoie à sa façon, ce qui permet de l'identifier, puis de l'éjecter par un jet d'air. Mais un pigment noir courant absorbe cette lumière, et les petits formats passent souvent à travers.",

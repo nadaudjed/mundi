@@ -1,5 +1,585 @@
 [
   {
+    "slug": "soudan-khartoum-denonce-une-declaration-de-guerre-de-l-ethiopie-qui-dement",
+    "title": "Soudan : Khartoum dénonce une « déclaration de guerre » de l'Éthiopie, qui dément",
+    "summary": "Le Soudan accuse l'Éthiopie d'avoir laissé des paramilitaires attaquer depuis son sol le poste-frontière de Gallabat, le 25 décembre 2026. Son ministre des Affaires étrangères parle de « déclaration de guerre ». Addis-Abeba rejette l'accusation et demande un cessez-le-feu. Le Conseil de sécurité de l'ONU doit se réunir en urgence le 28 décembre. Faits tirés de Sudan Tribune, d'IntelliNews, de Dawan Africa et de Koaci, qui citent notamment l'AFP et Al Jazeera.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'armée soudanaise dit avoir repoussé des Forces de soutien rapide venues d'Éthiopie. Les paramilitaires affirment au contraire avoir pris le poste de Gallabat.",
+      "L'Éthiopie refuse qu'on lui attribue les actes des paramilitaires. Elle reconnaît toutefois que la frontière est difficile à contrôler.",
+      "Aucun combat direct entre les deux armées nationales n'est signalé. L'ONU doit examiner la crise le lundi 28 décembre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une attaque à l'aube, à la frontière",
+        "text": "Le vendredi 25 décembre, des combats ont éclaté à Gallabat, dans l'État soudanais de Gedaref, en face de la ville éthiopienne de Metemma. Selon l'armée soudanaise, des combattants des Forces de soutien rapide (FSR) sont arrivés d'Éthiopie. Ces paramilitaires lui font la guerre depuis avril 2023. Des drones ont aussi visé la région. À Gedaref, l'un d'eux a touché une maison et tué trois personnes, selon une source médicale citée par l'AFP."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux versions sur le terrain",
+        "text": "L'armée affirme avoir repoussé les assaillants et avoir tué ou blessé des dizaines d'entre eux. Les FSR disent avoir pris le poste-frontière et continuer d'avancer. Un correspondant d'Al Jazeera à Khartoum rapporte qu'elles l'ont tenu brièvement, avant que l'armée ne le reprenne. Ces bilans n'ont pas pu être vérifiés de façon indépendante. Le passage est fermé jusqu'à nouvel ordre et des milliers de civils ont fui, selon des sources gouvernementales soudanaises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Khartoum accuse, Addis-Abeba dément",
+        "text": "Le ministre soudanais des Affaires étrangères, Mohieldin Salem, a qualifié « l'agression » éthiopienne de déclaration de guerre. Quelques heures avant l'attaque, le Premier ministre éthiopien Abiy Ahmed avait pourtant dit avoir ordonné aux FSR présentes le long de la frontière de s'en éloigner. Le 26 décembre, son ministère des Affaires étrangères a rejeté « catégoriquement » toute responsabilité. Il accuse à son tour l'armée soudanaise de soutenir des groupes armés opposés au gouvernement éthiopien, ce que Khartoum nie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Des mots de guerre, pas une guerre déclarée",
+        "text": "La formule du ministre est une accusation politique : les articles consultés ne font état ni d'une déclaration de guerre formelle du Soudan, ni d'un affrontement direct entre les deux armées. Le risque est ailleurs. Si le front s'installe le long de la frontière, la guerre civile soudanaise pourrait entraîner un deuxième État. Le Soudan demande aussi des réunions urgentes de l'Union africaine et de la Ligue arabe."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'on ne sait pas encore",
+        "text": "Le nombre de victimes des combats, le contrôle exact de la zone et le rôle réel de l'Éthiopie restent disputés. Les articles consultés ne citent aucune enquête indépendante établissant d'où les assaillants sont partis. La réunion du Conseil de sécurité, prévue le lundi 28 décembre à la demande du Soudan, permettra aux deux pays d'exposer leur version."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sudan Tribune — Sudan calls RSF border attacks a declaration of war by Ethiopia, 26 décembre 2026",
+        "url": "https://sudantribune.com/article/322751"
+      },
+      {
+        "label": "IntelliNews, via Yahoo — Sudan says RSF attacked Gallabat from Ethiopia, 26 décembre 2026",
+        "url": "https://www.yahoo.com/news/world/articles/sudan-says-rsf-attacked-gallabat-132116640.html"
+      },
+      {
+        "label": "Dawan Africa — Ethiopia denies links to RSF attacks in eastern Sudan, 26 décembre 2026",
+        "url": "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
+      },
+      {
+        "label": "Koaci — Soudan : Khartoum dénonce une « déclaration de guerre » de l'Éthiopie, 26 décembre 2026",
+        "url": "https://www.koaci.com/article/2026/12/26/soudan/politique/soudan-khartoum-denonce-une-declaration-de-guerre-de-lethiopie-qui-rejette-laccusation_204105.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "flashcards": [
+      {
+        "question": "Qui sont les Forces de soutien rapide au Soudan ?",
+        "answer": "Des paramilitaires en guerre contre l'armée soudanaise depuis avril 2023."
+      }
+    ]
+  },
+  {
+    "slug": "gazole-en-novembre-la-france-a-connu-la-plus-forte-baisse-de-prix-de-l-ue",
+    "title": "Gazole : en novembre, la France a connu la plus forte baisse de prix de l'UE",
+    "summary": "Le prix du gazole a reculé de 8,9 % en France entre octobre et novembre 2026, contre 4,3 % dans l'ensemble de l'Union européenne. C'est la plus forte baisse des Vingt-Sept, selon Eurostat, qui a publié ces chiffres le 22 décembre. Le carburant reste pourtant nettement plus cher qu'un an plus tôt. Faits tirés d'Eurostat, de l'Insee et de l'AFP via Connaissance des énergies. Il s'agit d'indices de prix, et non de prix au litre.",
+    "topic": "economie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En un mois, le gazole a baissé de 8,9 % en France, de 7,3 % aux Pays-Bas et de 6,0 % en Suède, contre 4,3 % en moyenne dans l'UE.",
+      "Sur un an, le gazole coûte encore 28,3 % de plus en France et 30 % de plus dans l'UE.",
+      "La France a puisé dans ses stocks stratégiques de gazole. L'Insee y voit l'une des causes du ralentissement, sans en chiffrer l'effet."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un vrai répit en novembre",
+        "text": "Après un automne très cher, les prix à la pompe ont reculé en novembre dans presque toute l'Europe. Dans l'UE, le gazole a perdu 4,3 % en un mois et l'essence 7,6 %. La France se distingue sur le gazole, avec un recul de 8,9 %. Sur l'essence, elle fait un peu moins bien que la moyenne : 6,6 % de baisse. Le gazole n'a augmenté que dans deux pays, la Hongrie et Chypre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plein reste bien plus cher qu'en 2025",
+        "text": "Cette baisse n'efface pas la flambée de l'année. Pour l'ensemble des carburants et lubrifiants des véhicules personnels, les prix de novembre 2026 dépassent de 19,7 % ceux de novembre 2025 dans l'UE. L'écart était de 29,5 % en octobre et de 31,4 % en septembre. En France, il est de 22,8 %. La Bulgarie subit la plus forte hausse, 34,7 %, et la Hongrie la plus faible, 7,5 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le coup de pouce des stocks stratégiques",
+        "text": "Un pays garde des réserves de carburant pour les crises d'approvisionnement. Le 1er novembre, le gouvernement français a mis 10 millions de barils de gazole de ces stocks à disposition, pour atténuer la hausse des prix liée au conflit au Moyen-Orient. D'après une analyse de l'AFP portant sur plus de 9 000 stations, le litre de gazole est passé de 2,36 euros en moyenne en octobre à 2,16 euros en novembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une cause parmi d'autres",
+        "text": "L'Insee écrit que la libération des stocks a « notamment » contribué au ralentissement du gazole. Il ne dit pas de combien. Les prix ont aussi baissé dans la plupart des autres pays de l'UE, ce qui montre qu'un mouvement plus large était à l'œuvre. On ne peut donc pas attribuer toute la baisse française à cette décision."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce classement ne dit pas",
+        "text": "Eurostat compare des évolutions, pas des prix au litre. La plus forte baisse ne signifie pas que le gazole français est le moins cher d'Europe : il avait aussi davantage augmenté que la moyenne sur un an en octobre. Ces chiffres s'arrêtent enfin à novembre et ne décrivent pas les prix de cette fin décembre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat — Evolution of fuel prices in November 2026, 22 décembre 2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-2"
+      },
+      {
+        "label": "Eurostat, base prc_hicp_minr — Prix à la consommation harmonisés, gazole, essence et carburants, novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+      },
+      {
+        "label": "Insee — En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an, 11 décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9189458"
+      },
+      {
+        "label": "AFP, via Connaissance des énergies — Rebond des ventes de carburants routiers en novembre, 14 décembre 2026",
+        "url": "https://www.connaissancedesenergies.org/afp/rebond-des-ventes-de-carburants-routiers-en-novembre-avec-le-recul-des-prix-261214"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi une forte baisse d'indice ne prouve-t-elle pas que le gazole est moins cher qu'ailleurs ?",
+        "answer": "Parce qu'Eurostat compare ici des évolutions, et non des prix au litre."
+      }
+    ]
+  },
+  {
+    "slug": "or-apres-son-record-de-janvier-le-metal-file-vers-sa-pire-annee-depuis-2013",
+    "title": "Or : après son record de janvier, le métal file vers sa pire année depuis 2013",
+    "summary": "Le 24 décembre 2026, l'once d'or valait environ 3 640 dollars, en baisse de plus de 15 % depuis le 1er janvier. Elle avait dépassé 5 500 dollars fin janvier. La hausse des taux américains et un dollar plus fort ont rendu le métal moins attirant. Les banques centrales, elles, ont continué d'en acheter. Faits tirés de Reuters via Kitco, du Conseil mondial de l'or et de U.S. Bank. L'année n'est pas terminée : le bilan définitif peut encore bouger.",
+    "topic": "finance",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'or a perdu près de 35 % depuis son record de fin janvier, à 5 594,82 dollars l'once. Il se dirige vers sa plus forte baisse annuelle depuis 2013.",
+      "La banque centrale américaine a relevé ses taux deux fois en 2026. Comme il ne verse pas d'intérêt, l'or souffre quand les emprunts d'État rapportent plus.",
+      "Les banques centrales ont acheté 675 tonnes d'or en neuf mois, soit 6 % de plus qu'à la même période de 2025."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "D'un sommet historique à la chute",
+        "text": "Le 24 décembre, l'or s'échangeait à 3 641,19 dollars l'once en milieu de journée, selon Reuters. Il gagnait 0,5 % sur la séance, mais restait en route vers une troisième semaine de baisse. Fin janvier, il avait atteint un record de 5 594,82 dollars. Depuis le début de l'année, il recule de plus de 15 %. En 2013, sa pire année récente, il avait perdu 27 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux en hausse, un dollar plus fort",
+        "text": "La Réserve fédérale, la banque centrale américaine, a relevé ses taux en septembre puis en décembre 2026. Ils se situent désormais entre 4 % et 4,25 %. Le Conseil mondial de l'or, organisme professionnel du secteur, cite aussi le dollar plus fort et la hausse des rendements des emprunts américains. Il ajoute un facteur moins visible : l'élan des investisseurs, qui s'est retourné."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'or craint les taux élevés",
+        "text": "Un lingot ne rapporte ni intérêt ni dividende. Quand un emprunt d'État paie davantage, garder de l'or revient à renoncer à ce revenu : c'est son « coût d'opportunité ». Le dollar joue aussi. Comme l'once est cotée dans cette monnaie, elle coûte plus cher aux acheteurs qui paient en euros ou en yuans lorsque le dollar monte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les banques centrales achètent toujours",
+        "text": "Au troisième trimestre, elles ont acheté environ 321 tonnes d'or, 42 % de plus qu'un an plus tôt. La Chine a déclaré 63 tonnes supplémentaires et la Pologne 40. Une grande part de ces achats, environ 63 %, n'est toutefois pas déclarée : elle est estimée. Les fonds cotés adossés à l'or ont eux aussi reçu de l'argent cette année, près de 40 milliards de dollars."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et en 2027 ?",
+        "text": "Le Conseil mondial de l'or envisage trois scénarios : un prix presque stable, à 5 % près, si l'économie suit les attentes ; un rebond de 10 % à 20 % si elle se dégrade ; une nouvelle baisse d'environ 10 % si l'inflation, les taux ou le dollar montent encore. Ce sont des hypothèses, publiées par un organisme qui défend le marché de l'or, et non un conseil de placement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters, via Kitco — Gold heads for third straight weekly loss on Fed rate hike concerns, 24 décembre 2026",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+      },
+      {
+        "label": "Reuters, via MarketScreener — Gold rises as dollar eases; Fed rate hike concerns linger, 24 décembre 2026",
+        "url": "https://www.marketscreener.com/news/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger-ce7959dbd98ff125"
+      },
+      {
+        "label": "Conseil mondial de l'or — Gold's 2027 Outlook, communiqué du 10 décembre 2026",
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks"
+      },
+      {
+        "label": "Conseil mondial de l'or — 2027 Outlook, communiqué complet en PDF, 10 décembre 2026",
+        "url": "https://www.gold.org/download/file/21470/2027-Outlook-Press-Release.pdf"
+      },
+      {
+        "label": "Conseil mondial de l'or — Gold Demand Trends, 3e trimestre 2026, banques centrales",
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+      },
+      {
+        "label": "U.S. Bank — Federal Reserve interest rate, décembre 2026",
+        "url": "https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'or souffre-t-il souvent quand les taux d'intérêt montent ?",
+        "answer": "Parce qu'il ne rapporte ni intérêt ni dividende : garder de l'or revient à renoncer au revenu d'un emprunt d'État qui paie davantage."
+      }
+    ]
+  },
+  {
+    "slug": "terres-rares-en-chine-depasser-son-quota-de-30-impose-l-arret-de-la-production",
+    "title": "Terres rares : en Chine, dépasser son quota de 30 % impose l'arrêt de la production",
+    "summary": "Le 23 décembre 2026, le ministère chinois de l'Industrie a publié un barème de sanctions pour le secteur des terres rares. Plus un producteur dépasse son quota, plus l'amende grimpe : jusqu'à dix fois les gains illégaux, avec arrêt de la production dans les cas graves. Les amendes existaient déjà depuis 2024 ; le barème dit comment les appliquer. Faits tirés du ministère chinois de l'Industrie, du gouvernement chinois, du Global Times et de MLQ.ai.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Au-delà de 130 % du quota, l'amende va de huit à dix fois les gains illégaux et la production doit s'arrêter.",
+      "Le barème s'applique depuis le 23 décembre 2026. Il précise un règlement entré en vigueur le 1er octobre 2024, sans créer de nouvelle amende maximale.",
+      "Le texte vise la production, le négoce et la traçabilité en Chine. Il ne modifie pas les règles d'exportation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un barème par paliers",
+        "text": "En Chine, l'extraction et la séparation des terres rares sont soumises à des quotas, réservés aux entreprises désignées par l'État. Le nouveau barème fixe la sanction selon l'ampleur du dépassement. Jusqu'à 110 % du quota, l'amende représente six à sept fois les gains illégaux. Entre 110 % et 130 %, elle passe à sept à huit fois. Au-delà, elle atteint huit à dix fois ces gains, et la production est arrêtée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les récidivistes aussi",
+        "text": "Le palier le plus sévère ne concerne pas que les gros dépassements. Il vise aussi les entreprises qui produisent sans quota, celles qui commettent au moins deux infractions en cinq ans et celles qui refusent de corriger leur situation. Dans tous les cas, les produits et les gains illégaux sont confisqués. Si ces gains sont nuls ou inférieurs à 500 000 yuans, l'amende est fixée en yuans, entre un et cinq millions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas une nouvelle loi",
+        "text": "Le règlement chinois sur les terres rares prévoit déjà des amendes de cinq à dix fois les gains illégaux. Il est en vigueur depuis le 1er octobre 2024 et affirme que ces ressources appartiennent à l'État. Le barème, daté du 6 novembre et publié le 23 décembre, laisse moins de liberté aux administrations locales : pour une même faute, la sanction doit être comparable d'une province à l'autre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela compte hors de Chine",
+        "text": "Un contrôle plus strict des quotas peut réduire la production qui échappe aux règles et donner à Pékin une vue plus précise des quantités disponibles. L'effet sur les prix dépendra du volume réellement produit hors quota, que les documents consultés ne chiffrent pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À ne pas confondre avec l'exportation",
+        "text": "Ce texte arrive alors que les terres rares sont au cœur des tensions entre Pékin et Washington. Mais il ne parle ni d'exportations ni des États-Unis. Rien, dans les documents consultés, ne permet d'y voir une mesure de représailles. Reste à savoir comment les provinces l'appliqueront : aucune sanction prise selon ce barème n'est citée à ce stade."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère chinois de l'Industrie (MIIT) — Avis n° 262 de 2026 sur le barème des sanctions, 23 décembre 2026",
+        "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html"
+      },
+      {
+        "label": "Ministère chinois de l'Industrie (MIIT) — Barème des sanctions sur les terres rares, PDF",
+        "url": "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/26cb00b64ed340818b06baac84d2eef0.pdf"
+      },
+      {
+        "label": "Gouvernement chinois — Règlement sur la gestion des terres rares, décret n° 785, 2024",
+        "url": "https://www.gov.cn/zhengce/content/202406/content_6960152.htm"
+      },
+      {
+        "label": "Global Times — China unveils penalty standards for unlawful rare-earth operations, 23 décembre 2026",
+        "url": "https://www.globaltimes.cn/page/202612/1376800.shtml"
+      },
+      {
+        "label": "MLQ.ai — China orders shutdowns for rare earth miners 30% over quota, 26 décembre 2026",
+        "url": "https://mlq.ai/news/china-orders-shutdowns-for-rare-earth-miners-30-over-quota-fines-up-to-10x/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-23",
+    "flashcards": [
+      {
+        "question": "Que risque un producteur chinois de terres rares qui dépasse 130 % de son quota ?",
+        "answer": "Une amende de huit à dix fois ses gains illégaux, la confiscation des produits et l'arrêt de la production."
+      }
+    ]
+  },
+  {
+    "slug": "plastique-la-finlande-autorise-une-usine-de-pyrolyse-mais-seulement-jusqu-en",
+    "title": "Plastique : la Finlande autorise une usine de pyrolyse, mais seulement jusqu'en 2031",
+    "summary": "Le 21 décembre 2026, l'autorité finlandaise LVV a accordé un permis environnemental à Corsair Finland, qui veut transformer des déchets plastiques en huile à Kaipola, dans le centre du pays. L'usine pourra traiter 12 000 tonnes par an. Le permis est limité à cinq ans, car l'administration juge les effets de cette technique encore trop mal connus. L'entreprise n'a pas donné de date de démarrage.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le permis court jusqu'au 31 décembre 2031 et porte sur 12 000 tonnes de déchets plastiques par an.",
+      "L'huile produite ne sera plus classée comme un déchet ; le charbon résiduel, lui, le reste.",
+      "En octobre, dernier mois de son permis d'essai, l'usine n'a mené qu'un test, avec environ 1 100 kilos de plastique, selon la chaîne publique Yle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une ancienne papeterie reconvertie",
+        "text": "L'usine occupe une ancienne papeterie de Kaipola, à Jämsä. Corsair y chauffe des déchets plastiques pour les décomposer : c'est la pyrolyse. On obtient une huile, du gaz et un résidu de charbon. L'huile est destinée à la fabrication de nouveaux plastiques. L'entreprise indique avoir un accord de fourniture avec une filiale de Shell aux Pays-Bas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le permis est temporaire",
+        "text": "L'autorité LVV invoque des incertitudes sur la technologie, les émissions et l'évaluation des nuisances. On ne sait pas encore bien comment la qualité du plastique reçu modifie le gaz produit. Elle estime toutefois que le dossier décrit assez les émissions et les moyens de les contenir. Pour continuer après 2031, Corsair devra déposer une nouvelle demande au moins un an avant l'échéance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des doutes locaux",
+        "text": "En juin, l'autorité environnementale de la ville de Jämsä avait réclamé un contrôle strict. Les mesures d'avril 2025, faites pendant les essais, dépassaient les limites fixées pour le monoxyde de carbone et les composés organiques volatils. L'usine se trouve au bord du lac Päijänne : la ville demandait aussi des protections contre une fuite d'huile."
+      },
+      {
+        "kind": "analyse",
+        "heading": "De l'essai à l'échelle industrielle",
+        "text": "L'écart reste grand entre l'autorisation et la pratique. Corsair dit avoir produit plus de 70 000 litres d'huile en 24 mois d'essais. En octobre, un seul essai a été mené. Fin octobre, son permis d'essai a expiré et l'usine s'est arrêtée. Un permis donne le droit de produire ; il ne prouve pas que l'usine tournera à pleine capacité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays en retard sur le plastique",
+        "text": "La Finlande a recyclé 26,9 % de ses emballages plastiques en 2024, contre 42,3 % en moyenne dans l'Union européenne, selon Eurostat. Le chiffre finlandais est provisoire et marque une rupture de série : il se compare mal aux années précédentes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yle — Permis environnemental temporaire pour l'usine de Kaipola, 21 décembre 2026 (en finnois)",
+        "url": "https://yle.fi/a/74-20263449?origin=rss"
+      },
+      {
+        "label": "RecyclingInside — Permis finlandais de Corsair, 22 décembre 2026",
+        "url": "https://recyclinginside.com/news/corsair-secures-landmark-finnish-permit-for-commercial-recycling-of-plastic-waste/"
+      },
+      {
+        "label": "Yle — Jämsä réclame une surveillance stricte, 9 juin 2026 (en finnois)",
+        "url": "https://yle.fi/a/74-20230637"
+      },
+      {
+        "label": "Yle — Corsair attend toujours son permis, 3 novembre 2026 (en finnois)",
+        "url": "https://yle.fi/a/74-20254647?origin=rss"
+      },
+      {
+        "label": "Eurostat — Taux de recyclage des emballages, par matière",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspacr/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Que produit la pyrolyse des déchets plastiques ?",
+        "answer": "Une huile, du gaz et un résidu de charbon, obtenus en chauffant le plastique pour le décomposer."
+      }
+    ]
+  },
+  {
+    "slug": "philippines-271-tortues-marines-mortes-a-romblon-et-toujours-pas-d-explication",
+    "title": "Philippines : 271 tortues marines mortes à Romblon, et toujours pas d'explication",
+    "summary": "Le bilan a encore augmenté le 26 décembre 2026 : 271 tortues marines ont été retrouvées mortes dans la province philippine de Romblon. La plupart sont des tortues vertes. L'autopsie d'un animal évoque une noyade et des saignements intestinaux, mais la cause reste inconnue. Deux sénateurs ont demandé une enquête parlementaire.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Sur 271 tortues mortes, 225 sont des tortues vertes ; 30 n'ont pas pu être identifiées.",
+      "Filets de pêche, toxines, métaux lourds, eau trop chaude : plusieurs pistes sont étudiées, aucune n'est confirmée.",
+      "Les tortues seraient mortes ailleurs, avant d'être portées vers Romblon par les courants."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un bilan qui monte depuis un mois",
+        "text": "Les autorités provinciales comptaient 206 tortues mortes le 17 décembre, puis 263 le 24 et 271 le 26. Elles ont été trouvées dans onze communes. Outre les tortues vertes, on compte 14 tortues imbriquées et 2 tortues olivâtres. Le ministère de l'Environnement a toutefois observé, le 22 décembre, que les échouages ralentissaient."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que montre l'autopsie",
+        "text": "Une tortue a été transportée à Quezon City et examinée. Ses lésions sont compatibles avec une noyade, et ses intestins présentaient des saignements. Les premiers résultats n'orientent pas nettement vers une maladie infectieuse. Une tortue respire de l'air : prise dans un filet, elle peut se noyer faute de pouvoir remonter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des analyses difficiles à lire",
+        "text": "Les résultats sur les toxines marines sont arrivés. Mais les services de l'État n'ont pas de valeurs de référence propres aux tortues pour les interpréter ; des experts philippins et étrangers les aident. Les analyses de métaux lourds étaient encore attendues le 23 décembre. L'effet d'eaux plus chaudes, liées à El Niño, est aussi étudié."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le lieu n'est pas la cause",
+        "text": "Un modèle des courants désigne deux zones d'origine probables : la mer au nord de Magdiwang et la côte ouest et sud-ouest de l'île de Burias. Il aide à savoir où chercher, pas à dire de quoi les animaux sont morts. Les herbiers et la qualité de l'eau suivis dans la région étaient jugés bons, ce qui n'exclut pas une menace locale."
+      },
+      {
+        "kind": "fait",
+        "heading": "La pêche sous surveillance",
+        "text": "Le ministre de l'Agriculture a cité une hypothèse, celle de tortues piégées dans des pièges à poissons fixes. L'usage de filets dérivants a été interdit pour 30 jours dans des eaux de Romblon et de Masbate. Au Sénat, Raffy Tulfo puis Erwin Tulfo ont déposé chacun une résolution pour qu'une commission enquête."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GMA News — Demande d'enquête au Sénat sur les tortues de Romblon, 27 décembre 2026",
+        "url": "https://gmanetwork.com/news/topstories/regions/1013838/erwin-tulfo-seeks-senate-probe-into-deaths-of-sea-turtles-in-romblon/story"
+      },
+      {
+        "label": "ByteWire News — 271 tortues mortes dans onze communes, 26 décembre 2026",
+        "url": "https://bytewire.news/romblon-sea-turtle-deaths-climb-271-across-11-towns/"
+      },
+      {
+        "label": "Philippine News Agency — Toxines et filets parmi les causes possibles, 24 décembre 2026",
+        "url": "https://www.pna.gov.ph/article/denr-probes-toxins-fishing-nets-as-possible-cause-of-massive-sea-turtle-deaths"
+      },
+      {
+        "label": "Ministère philippin de l'Agriculture — Enquête sur 206 tortues mortes, décembre 2026",
+        "url": "https://www.da.gov.ph/da-denr-probe-206-sea-turtle-deaths-in-romblon/"
+      },
+      {
+        "label": "GMA News — La cause toujours recherchée, 22 décembre 2026",
+        "url": "https://www.gmanetwork.com/news/topstories/regions/1013446/denr-still-searching-for-cause-of-sea-turtle-deaths/story/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "flashcards": [
+      {
+        "question": "Pourquoi un filet de pêche peut-il noyer une tortue marine ?",
+        "answer": "Parce qu'elle respire de l'air : prise dans un filet, elle ne peut plus remonter à la surface."
+      }
+    ]
+  },
+  {
+    "slug": "linux-une-porte-derobee-cachee-pendant-un-an-dans-un-outil-livre-avec-ubuntu-26",
+    "title": "Linux : une porte dérobée cachée pendant un an dans un outil livré avec Ubuntu 26.10",
+    "summary": "Google a révélé le 24 décembre 2026 un code malveillant dissimulé dans Anacron, un petit programme qui lance des tâches automatiques sous Linux. Présent depuis décembre 2025, il permettait à une personne ayant déjà un accès à la machine d'en prendre le contrôle total. Ubuntu 26.10 et les versions de test de Debian sont touchées. Des correctifs sont disponibles. On ignore si la faille a servi.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le code malveillant est entré dans Anacron le 18 décembre 2025, dans une mise à jour présentée comme une amélioration.",
+      "Ubuntu 26.10 est touchée ; Debian 13 et les versions à long terme 24.04 et 26.04 d'Ubuntu ne le sont pas.",
+      "Une mise à jour normale du système supprime la porte dérobée, mais ne dit pas si elle a été utilisée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un programme discret, mais puissant",
+        "text": "Anacron exécute des tâches de routine, comme des nettoyages, même si l'ordinateur était éteint à l'heure prévue. Il fonctionne avec les droits d'administrateur, les plus élevés du système. Son code d'origine n'est plus entretenu : Debian, dont Ubuntu est dérivé, tient à jour sa propre version."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment le piège fonctionnait",
+        "text": "Le programme cherchait un fichier de 4 kilo-octets, au nom particulier, dans un dossier temporaire. Si ce fichier correspondait à une empreinte secrète, cachée dans un message d'erreur, son contenu était exécuté avec tous les droits. Une seule charge précise pouvait donc ouvrir la porte. Google n'a pas retrouvé ce fichier et ignore ce qu'il devait faire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui doit agir",
+        "text": "Les versions 2.3-46 à 2.3-53 d'Anacron sont concernées. Debian a publié un correctif le 24 décembre, Ubuntu le 25, et Kali Linux a repris celui de Debian. La version corrigée est la 2.3-50ubuntu1.1 pour Ubuntu 26.10 et la 2.3-53.1 pour Debian en test. Le paquet n'est pas installé sur toutes les machines."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un risque réel, mais limité",
+        "text": "Le piège ne permet pas, à lui seul, d'attaquer une machine à distance. Il faut déjà un compte sur l'ordinateur, ou une autre faille pour y déposer le fichier. Le danger tient surtout à la méthode : un ajout présenté comme utile a franchi les contrôles d'un projet très utilisé. La société de sécurité Tenable compare l'affaire à celle de XZ Utils, en 2024."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des questions sans réponse",
+        "text": "Google n'a pas établi si l'auteur de la modification a voulu piéger le programme ou si son ajout a été altéré. Aucune attaque n'a été signalée dans son rapport. Cela ne prouve pas qu'il n'y en a pas eu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Security — Signalement sur la liste oss-security, 24 décembre 2026",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "label": "Ubuntu — Avis de sécurité USN-9926-1, 25 décembre 2026",
+        "url": "https://ubuntu.com/security/notices/USN-9926-1"
+      },
+      {
+        "label": "Debian — Journal des modifications d'Anacron 2.3-53.1",
+        "url": "https://tracker.debian.org/media/packages/a/anacron/changelog-2.3-53.1"
+      },
+      {
+        "label": "Tenable — Questions fréquentes sur CVE-2026-159651, 25 décembre 2026",
+        "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+      },
+      {
+        "label": "BleepingComputer — Une porte dérobée dans Anacron, 25 décembre 2026",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une porte dérobée, dans le cas d'Anacron ?",
+        "answer": "Un code caché qui permettait à une personne ayant déjà un accès à la machine d'en prendre le contrôle total."
+      }
+    ]
+  },
+  {
+    "slug": "prehistoire-des-dents-revelent-des-menus-de-saison-il-y-a-4-millions-d-annees",
+    "title": "Préhistoire : des dents révèlent des menus de saison il y a 4 millions d'années",
+    "summary": "Des chercheurs ont analysé au laser l'émail de dents fossiles du Kenya, vieilles de 4,1 à 1,5 million d'années. Certains de nos lointains cousins changeaient d'alimentation en quelques mois, selon les saisons. Une espèce, Paranthropus boisei, mangeait au contraire surtout des herbes toute l'année. L'étude a paru le 14 décembre 2026 dans la revue PNAS. Elle porte sur 25 dents, un petit échantillon.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'émail se forme peu à peu et garde la trace chimique des repas : c'est un journal de l'alimentation sur environ un an.",
+      "Australopithecus anamensis mangeait des herbes et des plantes voisines à certaines saisons, pas à d'autres.",
+      "Le menu peu varié de Paranthropus boisei a pu contribuer à sa disparition, mais l'étude ne le prouve pas."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un laser pour lire l'émail",
+        "text": "Jusqu'ici, on faisait en général une seule mesure par dent, ce qui donnait une moyenne. L'équipe de Scott Blumenthal, de l'université de l'Oregon, a prélevé des points d'environ un demi-millimètre de large le long de la couronne. Un modèle de croissance de l'émail permet ensuite de reconstituer l'alimentation au fil d'une année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la chimie distingue",
+        "text": "Les herbes tropicales et les plantes voisines, comme certains carex, n'ont pas la même signature en carbone que les arbres et les arbustes. En suivant cette signature, on voit si l'individu changeait de nourriture. La méthode a une limite : elle ne sépare pas toujours celui qui mange l'herbe de celui qui mange un animal nourri d'herbe."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des espèces souples, une autre beaucoup moins",
+        "text": "Il y a environ 4 millions d'années, certains Australopithecus anamensis passaient d'une alimentation presque sans herbes à environ la moitié. Les premiers représentants du genre Homo variaient aussi. Paranthropus boisei, lui, tirait toute l'année l'essentiel de sa nourriture de cette famille de plantes."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une piste pour expliquer une disparition",
+        "text": "Pour les auteurs, cette spécialisation a pu devenir un handicap quand le milieu a changé. À l'inverse, la souplesse a pu aider les premiers Homo dans des savanes très saisonnières. Ce sont des interprétations : des dents ne disent pas pourquoi une espèce s'éteint."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il faut garder en tête",
+        "text": "L'étude repose sur 25 dents provenant de 24 individus, répartis sur plus de deux millions d'années. Quelques individus ne représentent pas forcément toute leur espèce. Selon l'université, c'est toutefois la première fois que des changements aussi rapides sont documentés chez ces lignées en Afrique de l'Est."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de l'Oregon, via EurekAlert — L'alimentation saisonnière dans notre évolution, 14 décembre 2026",
+        "url": "https://www.eurekalert.org/news-releases/1155486"
+      },
+      {
+        "label": "Sci.News — Des régimes changeants il y a 4 millions d'années, 26 décembre 2026",
+        "url": "https://www.sci.news/othersciences/anthropology/ancient-hominin-diets-15291.html"
+      },
+      {
+        "label": "Nautilus — L'avantage possible d'une alimentation saisonnière, 15 décembre 2026",
+        "url": "https://nautil.us/seasonal-eating-may-have-given-our-prehistoric-ancestors-an-evolutionary-edge-1287644/"
+      },
+      {
+        "label": "Nature World News — Des dents fossiles et leurs limites, 16 décembre 2026",
+        "url": "https://www.natureworldnews.com/articles/74577/20261216/fossil-teeth-show-early-human-relatives-changed-their-diets-seasons-41-million-years-ago.htm"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-14",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'émail des dents renseigne-t-il sur l'alimentation d'un fossile ?",
+        "answer": "Parce qu'il se forme peu à peu et garde la trace chimique des repas."
+      },
+      {
+        "question": "Pourquoi une seule mesure par dent ne suffisait-elle pas ?",
+        "answer": "Elle donnait une moyenne, qui cachait les changements d'alimentation au fil de l'année."
+      }
+    ]
+  },
+  {
     "slug": "batteries-au-lithium-le-japon-impose-un-tri-separe-apres-39-282-departs-de-feu",
     "title": "Batteries au lithium : le Japon impose un tri séparé après 39 282 départs de feu ou fumées",
     "summary": "Le Japon a promulgué le 23 décembre 2026 de nouvelles règles pour les batteries au lithium jetées et les objets qui en contiennent. À partir du 1er avril 2027, il faudra les collecter à part des autres déchets, sans les renverser, les faire tomber ni les heurter. En un an, les communes ont signalé 39 282 incidents liés, selon elles, à ces batteries.",

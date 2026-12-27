@@ -1,5 +1,914 @@
 [
   {
+    "slug": "turquie-le-salaire-minimum-augmente-de-30-au-1er-janvier-a-peine-l-inflation",
+    "title": "Turquie : le salaire minimum augmente de 30 % au 1er janvier, à peine l'inflation",
+    "summary": "Le salaire minimum turc passera à 36 521 livres net par mois au 1er janvier 2027, soit environ 710 dollars. La hausse de 30 %, annoncée le 22 décembre 2026, correspond presque exactement à l'inflation des douze derniers mois. Le principal syndicat a boycotté les discussions et juge le montant inacceptable. L'État aidera davantage les employeurs. Faits tirés de l'agence Anadolu, de Turkish Minute et de Xinhua.",
+    "topic": "economie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le salaire minimum net passe de 28 075,50 à 36 521 livres turques par mois au 1er janvier 2027.",
+      "Les prix ont augmenté de 30,08 % sur un an en novembre : la hausse compense surtout le pouvoir d'achat perdu.",
+      "Selon le syndicat Türk-İş, une famille de quatre personnes a besoin de 39 508 livres par mois rien que pour se nourrir correctement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui change au 1er janvier",
+        "text": "Le ministre du Travail, Vedat Işıkhan, a annoncé le nouveau montant mardi 22 décembre, après une réunion d'environ quatre heures. Le salaire minimum net sera de 36 521 livres par mois, contre 28 075,50 livres en 2026. Avant cotisations, il atteint 42 966 livres. Pour l'employeur, le coût total monte à 53 170 livres. L'État augmente aussi son aide aux entreprises : 2 270 livres par mois et par salarié, au lieu de 1 270."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une décision prise sans les syndicats",
+        "text": "La commission qui fixe le salaire minimum compte quinze membres : cinq pour l'État, cinq pour le patronat et cinq pour le syndicat Türk-İş. Elle décide à la majorité. L'État et les employeurs peuvent donc se passer de l'accord des salariés. Türk-İş a boycotté les réunions pour cette raison. C'est la deuxième année de suite que le montant est fixé sans lui. Le ministre promet des discussions début 2027 pour réformer cette commission."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un montant jugé trop bas",
+        "text": "Türk-İş demandait 46 000 livres, avec une nouvelle hausse en juillet. Selon ses calculs, il fallait 39 508 livres en novembre pour nourrir correctement une famille de quatre personnes à Ankara, sans compter le loyer ni l'énergie. Le nouveau salaire minimum reste en dessous. Ce seuil est calculé par le syndicat, pas par l'État. Il compare aussi un seul salaire aux besoins de quatre personnes : un foyer peut avoir d'autres revenus."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi 30 % de plus ne rend pas plus riche",
+        "text": "En novembre, les prix avaient augmenté de 30,08 % en un an, et l'alimentation de 31,5 %. Une hausse de 30 % rattrape donc à peu près ce que l'inflation a repris. L'économiste Mahfi Eğilmez y voit une simple compensation. Il prévient que l'inflation recommencera à ronger ce salaire dès le début de 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le dilemme du gouvernement",
+        "text": "Le ministre dit vouloir protéger les salariés sans menacer la production et l'emploi. Si les salaires montent très vite, les entreprises peuvent répercuter ce coût sur leurs prix. S'ils montent trop peu, les ménages s'appauvrissent. Pour İrem Talaşlı, stratégiste d'İş Asset Management, 30 % était le chiffre attendu par les marchés et ne devrait pas empêcher l'inflation de reculer en 2027. C'est une prévision, pas un résultat acquis."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence Anadolu — Asgari ücret 2027 yılı için net 36 bin 521 lira olarak belirlendi, 22 décembre 2026",
+        "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
+      },
+      {
+        "label": "Turkish Minute — Turkish gov't raises minimum wage by 30 percent, keeping it below hunger line, 23 décembre 2026",
+        "url": "https://www.turkishminute.com/2026/12/23/turkish-govt-raises-minimum-wage-by-30-percent-keeping-it-below-hunger-line/"
+      },
+      {
+        "label": "Xinhua — Türkiye's minimum wage increase for 2027 sparks concerns over rising living costs, 24 décembre 2026",
+        "url": "https://english.news.cn/20261224/99f2da2577454e5b8cb6dd6d43775643/c.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi une hausse de salaire de 30 % peut-elle ne rien rapporter en Turquie ?",
+        "answer": "Parce que les prix ont augmenté d'autant : 30,08 % sur un an en novembre 2026. La hausse rattrape à peu près ce que l'inflation a repris."
+      }
+    ]
+  },
+  {
+    "slug": "chine-l-etat-et-le-monopole-du-tabac-injectent-260-milliards-de-yuans-dans-deux",
+    "title": "Chine : l'État et le monopole du tabac injectent 260 milliards de yuans dans deux banques",
+    "summary": "Deux des plus grandes banques chinoises, ICBC et Agricultural Bank of China, ont annoncé le 24 décembre 2026 avoir levé 260 milliards de yuans, environ 39 milliards de dollars. Les acheteurs des nouvelles actions sont presque un cercle fermé : le ministère des Finances et le groupe public du tabac. L'argent doit renforcer leur réserve contre les pertes et leur permettre de prêter davantage. Faits tirés de The Edge, de BigGo Finance, de BusinessToday et de Xinhua.",
+    "topic": "finance",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "ICBC a levé 100 milliards de yuans et Agricultural Bank of China 160 milliards, en vendant de nouvelles actions.",
+      "Le ministère des Finances apporte 200 milliards ; China National Tobacco et ses filiales, 60 milliards.",
+      "Les six grandes banques publiques chinoises ont maintenant toutes été renforcées depuis 2025."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Qui a payé quoi",
+        "text": "Les deux banques ont créé de nouvelles actions et les ont vendues à des investisseurs choisis d'avance. Le ministère des Finances a mis 130 milliards de yuans dans Agricultural Bank et 70 milliards dans ICBC. Le reste vient du monopole public du tabac, China National Tobacco, et de ses filiales : 30 milliards dans chaque banque. Pour ICBC, le détail par acheteur vient surtout du plan présenté en septembre. Chez Agricultural Bank, les acheteurs ne pourront pas revendre leurs actions avant cinq ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "À quoi sert cet argent",
+        "text": "La somme va aux fonds propres « durs », c'est-à-dire l'argent des actionnaires qui absorbe les pertes en premier. Les règles bancaires exigent d'en détenir une part minimale par rapport aux crédits et aux autres risques. D'après les comptes de fin juin, ce ratio passerait de 13,21 % à 13,54 % chez ICBC et de 10,80 % à 11,41 % chez Agricultural Bank. Ce sont des estimations, pas encore des résultats publiés."
+      },
+      {
+        "kind": "fait",
+        "heading": "La fin d'un grand plan",
+        "text": "En 2025, l'État avait déjà renforcé quatre autres banques : Bank of China, China Construction Bank, Bank of Communications et Postal Savings Bank. Avec ICBC et Agricultural Bank, les six grandes banques publiques ont toutes reçu ce soutien. Pour le financer cette année, Pékin a prévu 300 milliards de yuans d'obligations spéciales. Elles servent aussi à des assureurs et à une banque publique d'export."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi aider des banques qui gagnent de l'argent",
+        "text": "ICBC a dégagé 285,64 milliards de yuans de bénéfice en neuf mois. Ce n'est donc pas un sauvetage. Mais l'écart entre ce que les banques gagnent sur les prêts et ce qu'elles paient sur les dépôts se réduit. Elles fabriquent moins facilement leur propre capital, alors que Pékin leur demande de soutenir l'économie. Plus de capital leur donne de la marge pour prêter."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'opération ne garantit pas",
+        "text": "Des banques plus solides ne créent pas à elles seules des clients prêts à emprunter. Et l'argent circule surtout à l'intérieur de l'État : un ministère et un monopole public achètent des actions de banques publiques. Les investisseurs privés ont peu participé. L'opération renforce la sécurité du système, mais ne dit pas comment le marché, seul, évaluerait ces banques."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Edge for Economic Consultancy — ICBC and Agricultural Bank of China raise CNY 260 billion, 24 décembre 2026",
+        "url": "https://edgeconsultancykw.com/icbc-agricultural-bank-china-260-billion-yuan-a-share-placements/"
+      },
+      {
+        "label": "BigGo Finance — ICBC, Agricultural Bank of China complete 260 billion yuan private placements, décembre 2026",
+        "url": "https://finance.biggo.com/news/90b32281-607e-44ce-b72b-34a1d0e77aa6"
+      },
+      {
+        "label": "BusinessToday Malaysia — China's top two banks raise US$39 billion, 25 décembre 2026",
+        "url": "https://www.businesstoday.com.my/2026/12/25/chinas-top-two-banks-raise-us39-billion-through-a-shares-to-strengthen-capital-and-financial-stability/"
+      },
+      {
+        "label": "Xinhua, via China Daily — Major Chinese banks plan A-share placements to boost core capital, 6 septembre 2026",
+        "url": "https://www.chinadailyasia.com/hk/article/639100"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "À quoi servent les fonds propres « durs » d'une banque ?",
+        "answer": "C'est l'argent des actionnaires, qui absorbe les pertes en premier. Les règles bancaires imposent d'en détenir une part minimale par rapport aux risques."
+      }
+    ]
+  },
+  {
+    "slug": "automobile-en-chine-honda-et-nissan-produisent-moitie-moins-de-voitures-qu-il-y",
+    "title": "Automobile : en Chine, Honda et Nissan produisent moitié moins de voitures qu'il y a un an",
+    "summary": "Toyota, Honda et Nissan ont publié le 24 décembre 2026 leurs chiffres de novembre. Tous trois reculent fortement en Chine : la production y chute de 27,4 % chez Toyota, de 56,2 % chez Honda et de 66,6 % chez Nissan. Les acheteurs chinois abandonnent la voiture à essence, spécialité de ces marques. Ailleurs, les résultats sont bien plus variés. Faits tirés de CBT News, de China EV Home, de JBizNews et de BigGo Finance.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En novembre, la production en Chine a baissé de 27,4 % chez Toyota, de 56,2 % chez Honda et de 66,6 % chez Nissan.",
+      "Les ventes de voitures à carburant classique en Chine ont chuté de 52,6 % en un an, à 469 000 unités.",
+      "La part des marques japonaises dans les ventes au détail chinoises est tombée à 9,2 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois constructeurs, un même problème",
+        "text": "Honda a produit 29 940 véhicules en Chine en novembre, 56,2 % de moins qu'un an plus tôt. Nissan en a produit 26 522, en baisse de 66,6 %, et ses ventes y ont reculé de 65,4 %. Toyota résiste mieux, mais souffre aussi : 120 610 voitures vendues dans le pays, soit 22 % de moins, et une production en recul de 27,4 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ailleurs, un tableau plus contrasté",
+        "text": "La production mondiale de Honda a augmenté de 24,6 %, sa première hausse de l'année, grâce à l'Amérique du Nord. Celle de Toyota a progressé de 1,5 %, mais ses ventes mondiales ont baissé de 7,6 %, à 832 301 véhicules avec Lexus. Nissan a vendu 6,3 % de voitures en plus aux États-Unis, sans compenser la Chine : ses ventes mondiales reculent de 19,3 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La voiture à essence s'effondre",
+        "text": "Ces marques ont bâti leur succès chinois sur des modèles à essence. Or les ventes de voitures à carburant classique y ont été divisées par deux en un an : 469 000 en novembre, soit 52,6 % de moins. Cui Dongshu, de l'association chinoise CPCA, explique que le rebond habituel de fin d'année a presque disparu à cause du prix élevé de l'essence. Les voitures électriques et hybrides rechargeables dominent désormais, avec 1,246 million de ventes au détail le même mois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les Japonais ne sont pas seuls",
+        "text": "Tout le marché chinois faiblit : les ventes intérieures de voitures ont baissé de 24,3 % en novembre. Les marques étrangères qui produisent avec un partenaire local perdent davantage, avec des ventes au détail en recul de 40 %. Les marques japonaises ne représentent plus que 9,2 % du marché, soit 2,4 points de moins en un an. Les allemandes perdent 3,2 points, à 10,8 %."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui pourrait suivre",
+        "text": "Des usines qui tournent à moitié coûtent cher, car il faut payer les bâtiments et les machines même à l'arrêt. Si la tendance dure, les constructeurs pourraient réduire leurs capacités ou s'appuyer davantage sur leurs partenaires chinois. Nissan a déjà abaissé sa prévision de ventes mondiales pour l'année, en citant la Chine. Mais un seul mois ne suffit pas à juger : les chiffres mensuels dépendent aussi du calendrier et des changements de modèles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "China EV Home — Honda global output rises 24.6% in November, China production falls 56.2%, 24 décembre 2026",
+        "url": "https://chinaevhome.com/2026/12/24/honda-global-output-rises-24-6-in-november-china-production-falls-56-2/"
+      },
+      {
+        "label": "JBizNews — Nissan's global sales fall 19.3% in November as China slump outweighs U.S. gain, 24 décembre 2026",
+        "url": "https://jbiznews.com/nissan-global-sales-fall-november-china-us-gain/"
+      },
+      {
+        "label": "CBT News — Toyota November 2026 production and sales analysis, 24 décembre 2026",
+        "url": "https://www.cbtnews.com/toyota-november-2026-production-and-sales-analysis"
+      },
+      {
+        "label": "BigGo Finance, d'après les associations CAAM et CPCA — China's November gasoline passenger car sales halved, 10 décembre 2026",
+        "url": "https://finance.biggo.com/news/baa11d3e-1506-4470-8400-a831a496652e"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Pourquoi les constructeurs japonais reculent-ils autant en Chine ?",
+        "answer": "Leur succès y reposait sur des voitures à essence, dont les ventes ont été divisées par deux en un an, tandis que les modèles électriques et hybrides rechargeables dominent désormais."
+      }
+    ]
+  },
+  {
+    "slug": "lithium-le-nigeria-inaugure-une-usine-a-200-millions-de-dollars-pour-trier-son",
+    "title": "Lithium : le Nigeria inaugure une usine à 200 millions de dollars pour trier son minerai",
+    "summary": "Le Nigeria a inauguré le 22 décembre 2026, près d'Abuja, une usine de lithium de 200 millions de dollars. Le gouvernement la présente comme la première portée par une entreprise du pays. Elle peut traiter 1,6 million de tonnes de minerai par an, mais elle ne fabrique pas de batteries. Aucune date de pleine production ni aucun client n'ont été donnés. Faits tirés de Voice of Nigeria, de ThisDay, de Within Nigeria, du Rio Times et de bne IntelliNews.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'usine peut recevoir 1,6 million de tonnes de minerai par an : c'est ce qui entre, pas la quantité de lithium qui sort.",
+      "Une autre usine de lithium, plus grande et financée par des investisseurs chinois, avait ouvert dans le pays en juillet 2026.",
+      "Le pays veut transformer ses minerais sur place au lieu de les exporter bruts, mais plusieurs chiffres clés manquent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une usine aux portes de la capitale",
+        "text": "Le site se trouve dans le district de Wasa, à Abuja. Il a été construit par ASBA and Wisdom International, à partir d'avril 2024. Le ministre des Mines, Dele Alake, y représentait le président Bola Tinubu. L'usine possède des lignes pour le lithium, l'étain et le tantale, ainsi que sa propre centrale au gaz. L'entreprise annonce plus de 1 200 emplois directs et indirects quand elle tournera à plein régime."
+      },
+      {
+        "kind": "fait",
+        "heading": "Séparer le minerai, pas fabriquer des batteries",
+        "text": "Une usine de séparation trie la roche pour obtenir un produit plus riche en lithium. Il faut ensuite d'autres usines chimiques pour en tirer un composé assez pur pour une batterie. Le chiffre de 1,6 million de tonnes désigne donc le minerai traité, pas du lithium prêt à l'emploi. L'entreprise n'a pas publié la quantité de produit fini attendue."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une usine plus grande depuis juillet",
+        "text": "En juillet, un autre site a ouvert dans l'État voisin de Nasarawa : l'usine Diamond New Energy, d'environ 250 millions de dollars, avec des investisseurs chinois. Elle peut traiter 6 000 tonnes de minerai par jour. Selon Dele Alake, des entreprises chinoises ont investi plus de 1,3 milliard de dollars dans le traitement du lithium nigérian depuis septembre 2023."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi garder la transformation chez soi",
+        "text": "« Nous sommes déterminés à ce que le Nigeria ne reste pas un simple fournisseur de matières premières », a déclaré le président dans son discours. Vendre un produit transformé rapporte en principe plus que vendre de la roche, et crée des emplois sur place. D'autres pays africains suivent cette voie : le Zimbabwe a prévu d'interdire l'exportation de lithium concentré à partir de janvier 2027, et ses mineurs réclament un délai."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'on ne sait pas encore",
+        "text": "L'inauguration ne prouve pas que l'usine produit déjà beaucoup. Ni date de pleine production, ni acheteur, ni répartition du capital n'ont été annoncés. L'approvisionnement est une autre question : une grande partie des mines du pays sont informelles, alors qu'une usine a besoin d'un minerai régulier et dont on connaît l'origine. Les emplois promis et la valeur de la production, estimée à 350 millions de dollars par an, restent des projections."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Voice of Nigeria — President Tinubu commissions $200m lithium plant in Abuja, 22 décembre 2026",
+        "url": "https://von.gov.ng/president-tinubu-commissions-200m-lithium-plant-in-abuja/"
+      },
+      {
+        "label": "ThisDay — FG inaugurates $200m indigenous lithium processing plant in Abuja, 23 décembre 2026",
+        "url": "https://www.thisdaylive.com/2026/12/23/fg-inaugurates-200m-indigenous-lithium-processing-plant-in-abuja/"
+      },
+      {
+        "label": "Within Nigeria — Nigeria inaugurates $200m lithium processing plant in Abuja, 25 décembre 2026",
+        "url": "https://www.withinnigeria.com/2026/12/25/nigeria-inaugurates-200m-lithium-processing-plant-in-abuja-capacity-jobs-and-what-it-means-for-the-economy/"
+      },
+      {
+        "label": "The Rio Times — Nigeria opens $200m lithium plant in Abuja, 22 décembre 2026",
+        "url": "https://riotimesonline.com/nigeria-opens-200m-lithium-plant-abuja"
+      },
+      {
+        "label": "bne IntelliNews — Nigeria opens Chinese-built $250mn lithium plant, 9 juillet 2026",
+        "url": "https://www.intellinews.com/nigeria-opens-chinese-built-250mn-lithium-plant-targets-leading-role-in-battery-supply-chain-453719/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Que fait une usine de séparation du lithium ?",
+        "answer": "Elle trie la roche pour obtenir un produit plus riche en lithium. D'autres usines chimiques doivent ensuite en tirer un composé assez pur pour une batterie."
+      }
+    ]
+  },
+  {
+    "slug": "etats-unis-le-plus-grand-reseau-electrique-ne-trouve-pas-assez-de-centrales-pour",
+    "title": "États-Unis : le plus grand réseau électrique ne trouve pas assez de centrales pour 2029",
+    "summary": "PJM, qui gère l'électricité de 67 millions d'Américains, a publié le 22 décembre 2026 le résultat de son enchère pour 2029-2030. Il manque 16 313 mégawatts pour atteindre son objectif de sécurité, plus du double des deux fois précédentes. Les centres de données font grimper la demande plus vite que les centrales ne se construisent. Le surveillant indépendant du marché veut stopper leurs raccordements. Faits tirés de l'APPA, de POWER, d'Investing.com et de l'État de Pennsylvanie.",
+    "topic": "energie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour l'année qui commence en juin 2029, il manque 16 313 MW par rapport à l'objectif de sécurité de PJM.",
+      "La marge de réserve prévue tombe à 8,0 %, alors que l'objectif est de 20,4 %.",
+      "PJM prévient que des coupures contrôlées sont possibles dans certaines zones dès l'été 2027, les jours de forte demande."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une enchère pour acheter de la sécurité",
+        "text": "PJM coordonne le réseau de treize États et de la capitale, Washington. Plusieurs années à l'avance, il organise une enchère : des centrales s'engagent à être disponibles les jours où la demande est la plus forte, et sont payées pour cela. Cette fois, le compte n'y est pas. Il manque 16 313 MW, contre environ 6 800 et 6 500 MW lors des deux enchères précédentes. Le prix a pourtant atteint le plafond autorisé, 337,83 dollars par mégawatt et par jour."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus de demande, moins d'offre",
+        "text": "La demande maximale prévue atteint 171 916 MW, environ 6 000 de plus que dans la prévision précédente. En même temps, les centrales ont proposé 6 061 MW de moins. Les nouvelles installations et les agrandissements n'apportent que 1 344 MW. Selon David Mills, le patron de PJM, la demande des centres de données et de l'électrification augmente deux fois plus vite que l'on ne construit les équipements."
+      },
+      {
+        "kind": "fait",
+        "heading": "Faut-il arrêter de brancher des centres de données ?",
+        "text": "Oui, répond Joseph Bowring, qui dirige Monitoring Analytics, le surveillant indépendant du marché. Il demande à PJM de cesser immédiatement d'en raccorder de nouveaux, et voudrait qu'ils construisent leurs propres centrales. C'est un avis, pas une décision. PJM propose une autre voie : les nouveaux gros clients venus sans leur propre production seraient débranchés avant les habitations en cas de pénurie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Manquer de réserve ne veut pas dire coupure certaine",
+        "text": "Un réseau garde toujours plus de moyens que la demande prévue, au cas où une centrale tombe en panne ou qu'il fasse très chaud. Cette marge ne serait que de 8,0 %, au lieu des 20,4 % visés. Selon PJM, cela correspond à environ trois épisodes de tension par an, sans que les clients soient forcément coupés. Il reste aussi deux ans et demi pour trouver des solutions, dont un achat de secours que PJM propose pour mars."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et la facture ?",
+        "text": "Sans plafond, le prix aurait pu dépasser 594 dollars, d'après une simulation de PJM. La Pennsylvanie estime que ce plafond a évité 16,2 milliards de dollars de dépenses aux consommateurs de la zone pour cette seule année. Mais il ne s'applique plus après cette enchère. La prochaine est prévue en mai 2027. PJM juge qu'un prix plafonné pousse aussi des centrales à vendre ailleurs, directement à de gros clients."
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Public Power Association — Capacity auction results: PJM, 22 décembre 2026",
+        "url": "https://www.publicpower.org/periodical/article/capacity-auction-underscores-urgent-need-new-electricity-supply-pjm"
+      },
+      {
+        "label": "POWER — PJM capacity shortfall surges to 16.3 GW, décembre 2026",
+        "url": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/"
+      },
+      {
+        "label": "Investing.com, d'après Bloomberg — PJM grid watchdog urges halt to new data center connections, 23 décembre 2026",
+        "url": "https://uk.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5050211"
+      },
+      {
+        "label": "Gouverneur de Pennsylvanie — Communiqué sur l'enchère de PJM, 23 décembre 2026",
+        "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-s-legal-action-saves-another--16-2-billion-in-lates"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "dataCards": [
+      {
+        "id": "manque-de-capacite",
+        "kind": "comparaison",
+        "headline": "Le manque de centrales a plus que doublé en une enchère",
+        "source": {
+          "label": "American Public Power Association — Capacity auction results: PJM, 22 décembre 2026",
+          "url": "https://www.publicpower.org/periodical/article/capacity-auction-underscores-urgent-need-new-electricity-supply-pjm"
+        },
+        "asOf": "2026-12-22",
+        "note": "Les deux premières valeurs sont arrondies par la source.",
+        "imageQuery": "gas power station turbines",
+        "items": [
+          {
+            "value": 6500,
+            "unit": "MW",
+            "label": "Enchère 2027-2028",
+            "scope": "Zone du réseau PJM, États-Unis",
+            "period": "Livraison 2027-2028"
+          },
+          {
+            "value": 6800,
+            "unit": "MW",
+            "label": "Enchère 2028-2029",
+            "scope": "Zone du réseau PJM, États-Unis",
+            "period": "Livraison 2028-2029"
+          },
+          {
+            "value": 16313,
+            "unit": "MW",
+            "label": "Enchère 2029-2030",
+            "scope": "Zone du réseau PJM, États-Unis",
+            "period": "Livraison 2029-2030"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "marge-de-reserve",
+        "kind": "comparaison",
+        "headline": "Une marge de réserve très loin de l'objectif",
+        "source": {
+          "label": "American Public Power Association — Capacity auction results: PJM, 22 décembre 2026",
+          "url": "https://www.publicpower.org/periodical/article/capacity-auction-underscores-urgent-need-new-electricity-supply-pjm"
+        },
+        "asOf": "2026-12-22",
+        "imageQuery": "high voltage transmission towers",
+        "items": [
+          {
+            "value": 20.4,
+            "unit": "%",
+            "label": "Objectif",
+            "scope": "Zone du réseau PJM, États-Unis",
+            "period": "Livraison 2029-2030",
+            "denominator": "demande maximale prévue",
+            "decimals": 1
+          },
+          {
+            "value": 8,
+            "unit": "%",
+            "label": "Prévision après l'enchère",
+            "scope": "Zone du réseau PJM, États-Unis",
+            "period": "Livraison 2029-2030",
+            "denominator": "demande maximale prévue",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi un réseau électrique garde-t-il une marge de réserve ?",
+        "answer": "Pour disposer de plus de moyens que la demande prévue, au cas où une centrale tombe en panne ou qu'il fasse très chaud."
+      }
+    ]
+  },
+  {
+    "slug": "japon-l-etat-veut-garantir-des-prets-pour-garder-ses-matieres-recyclees",
+    "title": "Japon : l'État veut garantir des prêts pour garder ses matières recyclées",
+    "summary": "Le 22 décembre 2026, le ministère japonais de l'Environnement a publié un plan de soutien aux usines de recyclage : subventions, prêts longs à taux bas, garanties publiques et capitaux publics-privés. Le pays exporte environ 7 millions de tonnes de ferraille par an et brûle l'essentiel de ses déchets plastiques. Mais ni budget ni date de lancement ne sont annoncés.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le rapport propose de combiner subventions, prêts longs à taux bas, garanties d'emprunt et fonds publics-privés.",
+      "Le Japon n'a recyclé et réutilisé chez lui que 430 000 tonnes de plastique en 2024, sur environ 9 millions de tonnes de déchets plastiques par an.",
+      "Ce sont des propositions : le ministère doit encore bâtir le dispositif, sans calendrier ni montant publié."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un plan préparé en six réunions",
+        "text": "Le ministère de l'Environnement et celui de l'Économie ont créé un groupe d'étude en juillet 2026. En six réunions, il a entendu des experts, des banques, des industriels et des collectivités. Son rapport vise les projets qui relient la collecte, le tri et les usines capables de réemployer la matière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des matières qui partent ou qui brûlent",
+        "text": "Selon le rapport, environ 7 millions de tonnes de ferraille d'acier et 440 000 tonnes de déchets d'aluminium quittent le Japon chaque année. Côté plastique, environ 70 % des quelque 9 millions de tonnes jetées par an servent surtout à produire de la chaleur. Seules 430 000 tonnes ont été recyclées et réutilisées dans le pays en 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des garanties jugées trop faibles",
+        "text": "Le rapport constate que la garantie publique actuelle, plafonnée à 500 millions de yens par emprunt, ne suffit pas à couvrir les besoins. Il propose donc de l'élargir. Un nouveau système d'agrément distinguerait les projets capables d'assurer des livraisons stables et de longue durée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Rassurer les banques et les acheteurs",
+        "text": "Une usine de recyclage doit trouver à la fois des déchets de bonne qualité et des clients réguliers. Si l'un des deux manque, prêter devient risqué. En partageant ce risque, l'État espère attirer l'argent privé. Le Japon vise environ 1 000 milliards de yens d'investissements publics et privés d'ici 2030."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste à prouver",
+        "text": "Le plan pourrait garder davantage de métaux et de plastiques dans le pays. Cela dépendra du budget accordé, des prix payés à l'étranger et de l'envie des industriels d'acheter du recyclé. Aucun de ces points n'est réglé par le rapport."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère japonais de l'Environnement — Communiqué du 22 décembre 2026",
+        "url": "https://www.env.go.jp/press/press_05969.html"
+      },
+      {
+        "label": "Ministères japonais de l'Environnement et de l'Économie — Rapport, décembre 2026",
+        "url": "https://www.env.go.jp/content/000452148.pdf"
+      },
+      {
+        "label": "ESG News — Le Japon propose prêts et garanties, 23 décembre 2026",
+        "url": "https://esgnews.com/japan-recycled-resources-supply-chain-support/"
+      },
+      {
+        "label": "Zenbird — 1 000 milliards de yens pour les ressources recyclées, 8 mai 2026",
+        "url": "https://zenbird.media/japan-to-invest-1-trillion-yen-in-recycled-resource-supply-chain/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi une garantie publique aide-t-elle une usine de recyclage à emprunter ?",
+        "answer": "Elle fait partager le risque à l'État, ce qui peut rassurer les banques et attirer l'argent privé."
+      }
+    ]
+  },
+  {
+    "slug": "danemark-toute-peche-sera-interdite-dans-16-nouvelles-zones-marines",
+    "title": "Danemark : toute pêche sera interdite dans 16 nouvelles zones marines",
+    "summary": "Le 22 décembre 2026, le Danemark a annoncé un accord politique pour protéger strictement 16 zones de plus en mer, soit environ 2 150 km². Pêche, chasse en bateau à moteur et jet-ski y seront interdits. La part des eaux danoises strictement protégées doit atteindre 8 % en 2028. Les pêcheurs côtiers dénoncent une « catastrophe ». L'interdiction ne s'applique pas encore.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les zones couvrent environ 2 % de la mer danoise, surtout dans le Kattegat, la mer du Nord et le Skagerrak.",
+      "Tous les types de pêche seront interdits, y compris la pêche de loisir ; naviguer et se baigner resteront permis.",
+      "Le plan maritime doit d'abord être modifié et soumis à consultation, et l'accord négocié avec les pays voisins."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accord très large",
+        "text": "Le gouvernement a signé avec six partis, de la gauche à la droite. L'accord complète le plan maritime de 2023, qui fixe un objectif de 10 % d'eaux strictement protégées en 2030. Il en manquera encore 2 points après ces nouvelles zones."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui sera interdit",
+        "text": "Dans ces zones, personne ne pourra pêcher, ni chasser depuis un bateau à moteur, ni faire du jet-ski. L'extraction de sable et de gravier sera aussi exclue. Les bateaux pourront toujours passer et jeter l'ancre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les pêcheurs côtiers en colère",
+        "text": "Allan Kiilsholm Petersen, qui préside l'association des pêcheurs du Jutland du Nord, parle de catastrophe pour la pêche côtière. Selon lui, certaines des meilleures zones de pêche vont fermer. À l'inverse, l'association danoise de protection de la nature salue un jour historique pour la vie marine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Protéger sur la carte ne suffit pas",
+        "text": "Une zone déjà classée n'est pas forcément à l'abri. Selon une analyse de l'institut DTU Aqua, les navires danois ont pêché en 2025 environ quatre fois plus intensément dans les zones Natura 2000 du pays qu'en dehors. D'où l'idée d'interdire toute pêche dans certains secteurs."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un effet encore incertain",
+        "text": "Les quotas ne baisseront pas : les pêcheurs pourront prendre autant de poisson, mais ailleurs. La pression pourrait donc se déplacer vers d'autres eaux. Le bénéfice réel dépendra aussi de la date d'application, qui n'est pas fixée, et des discussions avec les pays de l'UE qui ont des droits de pêche sur place."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère danois des Entreprises — 2 150 km² de mer protégés, 22 décembre 2026",
+        "url": "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet"
+      },
+      {
+        "label": "The Copenhagen Post — Pêche interdite dans 16 zones, 22 décembre 2026",
+        "url": "https://cphpost.dk/2026-12-22/news/round-up/denmark-to-ban-fishing-in-16-more-marine-areas-as-part-of-biodiversity-agreement"
+      },
+      {
+        "label": "Faktor — 16 nouvelles zones marines protégées, 22 décembre 2026",
+        "url": "https://faktor.dk/nye-strengt-beskyttede-havomraader-fiskeri-forbud/"
+      },
+      {
+        "label": "TV2 Nord — La réaction des pêcheurs du Jutland du Nord, 22 décembre 2026",
+        "url": "https://www.tv2nord.dk/nordjylland/det-er-ret-beset-en-katastrofe-2f697"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Que sera-t-il encore permis de faire dans les 16 zones marines protégées du Danemark ?",
+        "answer": "Naviguer, jeter l'ancre et se baigner. Toute pêche, la chasse en bateau à moteur et le jet-ski seront interdits."
+      }
+    ]
+  },
+  {
+    "slug": "ia-et-justice-des-tribunaux-britanniques-limitent-la-longueur-des-dossiers",
+    "title": "IA et justice : des tribunaux britanniques limitent la longueur des dossiers",
+    "summary": "Le 21 décembre 2026, les tribunaux du travail d'Angleterre et du pays de Galles ont publié des consignes sur l'intelligence artificielle. Elle reste autorisée, mais pas pour écrire ou renforcer un témoignage. Pour freiner les dossiers interminables, des plafonds de mots s'appliqueront aux documents finalisés après le 21 février 2027, rédigés avec une IA ou non.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un plaignant peut s'aider de l'IA, mais il reste responsable de tout ce qu'il envoie au tribunal.",
+      "Chaque témoin devra confirmer que l'IA n'a ni produit ni influencé le fond de sa déclaration.",
+      "Une plainte courante sera limitée à 1 000 mots, avec ou sans IA."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trop de texte, parfois inventé",
+        "text": "Le président de ces tribunaux, le juge Barry Clarke, décrit des plaintes simples qui deviennent de longues listes de griefs, des décisions de justice inventées et de gros documents produits en quelques minutes. Ses consignes visent les salariés, les employeurs, leurs représentants, les témoins et les experts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est permis, ce qui ne l'est pas",
+        "text": "Une IA peut corriger l'orthographe ou numéroter des paragraphes. Elle ne doit pas ajouter de contenu à un témoignage ni créer une preuve. Il ne faut pas confier d'informations privées à un outil public. Et demander à une IA si une décision de justice existe ne compte pas comme une vérification : il faut la retrouver sur un site fiable et la lire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des plafonds pour tous",
+        "text": "Dans une affaire de la catégorie standard, la plainte et la réponse seront limitées à 1 000 mots chacune. Les témoignages de chaque camp ne devront pas dépasser 7 500 mots au total, et le dossier de preuves 250 pages. Les affaires les plus complexes auront droit à davantage. Un tribunal pourra accorder une dérogation."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Contrôler le résultat plutôt que l'outil",
+        "text": "Prouver qu'un texte vient d'une IA est difficile. Limiter sa longueur est plus simple, et la règle est la même pour tous. L'IA garde un intérêt : elle peut aider une personne sans avocat à présenter sa demande. Le texte ne prévoit d'ailleurs aucune sanction pour le seul fait de l'utiliser."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Des effets à mesurer",
+        "text": "Ces plafonds pourraient alléger le travail des juges. Ils pourraient aussi gêner des plaignants qui peinent à trier l'essentiel. Les consignes ne sont pas une loi : les tribunaux doivent en tenir compte, sans être tenus de les suivre à la lettre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tribunaux du travail d'Angleterre et du pays de Galles — Consignes sur l'IA",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf"
+      },
+      {
+        "label": "Ashtons Legal — L'IA devant le tribunal du travail, 23 décembre 2026",
+        "url": "https://www.ashtonslegal.co.uk/insights/business-news/ai-in-the-employment-tribunal-new-presidential-guidance-and-what-it-means-for-employers"
+      },
+      {
+        "label": "Anthony Collins — Les tribunaux du travail face à l'IA, 22 décembre 2026",
+        "url": "https://www.anthonycollins.com/blog/102ofes/less-is-more-employment-tribunals-tackle-use-of-ai-head-on-in-new-guidance/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-21",
+    "flashcards": [
+      {
+        "question": "Pourquoi demander à une IA si une décision de justice existe ne suffit-il pas ?",
+        "answer": "Parce que cela ne compte pas comme une vérification : il faut retrouver la décision sur un site fiable et la lire."
+      }
+    ]
+  },
+  {
+    "slug": "inde-spicejet-clouee-au-sol-cherche-55-milliards-de-roupies-pour-revoler",
+    "title": "Inde : SpiceJet, clouée au sol, cherche 55 milliards de roupies pour revoler",
+    "summary": "La compagnie indienne à bas prix SpiceJet a suspendu ses vols réguliers le 5 décembre 2026, et au moins jusqu'au 31. Le 26 décembre, elle a assuré travailler à sa relance, avec une levée de fonds pouvant atteindre 55 milliards de roupies. Aucun investisseur n'est confirmé. Des salariés réclament des mois de salaires, et l'action ne se négocie plus à la Bourse de Bombay.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "SpiceJet ne faisait plus voler que six avions avant l'arrêt, contre 114 dans sa flotte en mars 2020.",
+      "Son patron espère une reprise en janvier, mais aucun investisseur n'a été annoncé.",
+      "En dix ans, onze compagnies régulières indiennes ont fermé ou suspendu leurs vols, sans compter SpiceJet."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un arrêt prolongé deux fois",
+        "text": "L'arrêt des vols réguliers devait se terminer le 10 décembre. Il court maintenant jusqu'au 31 décembre. Du 7 au 10 décembre, l'aviation civile indienne a contrôlé l'entretien des avions et relevé 46 points à corriger. Leur gravité n'a pas été rendue publique."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'argent manque partout",
+        "text": "SpiceJet a perdu environ 18 milliards de roupies sur l'exercice clos en mars 2026. Les sommes dues au personnel sont estimées à 4,5 milliards. Des salariés ont manifesté le 21 décembre au siège, près de New Delhi. Des loueurs réclament aussi six Boeing 737."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Bourse et les comptes",
+        "text": "La Bourse de Bombay a suspendu l'action le 10 décembre, après des résultats trimestriels non publiés à temps. L'auditeur a démissionné et le gendarme boursier examine les comptes, sans conclusion à ce jour. La compagnie rejette par ailleurs des accusations contre sa direction, contenues dans une lettre dont l'auteur n'est pas établi."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le cercle vicieux d'une compagnie à l'arrêt",
+        "text": "Une compagnie qui ne vole pas ne vend presque plus rien, mais ses dettes restent. Et si les loueurs reprennent les avions, il devient plus dur de repartir. Six des onze compagnies indiennes disparues en dix ans se sont arrêtées après la reprise de leurs appareils."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une reprise en janvier ?",
+        "text": "SpiceJet pourrait revoler si elle trouve l'argent et satisfait les contrôleurs. Elle a déjà frôlé l'arrêt en décembre 2014 avant de se redresser. Mais sa situation est cette fois plus dure : elle ne pesait plus qu'environ 1 % du trafic intérieur indien en octobre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Daily Jagran — SpiceJet répond aux accusations, 26 décembre 2026",
+        "url": "https://thedailyjagran.com/india/news/spicejet-rejects-fund-diversion-claims-against-chairman-as-unpaid-salaries-and-flight-suspensions-deepen-crisis-10341430"
+      },
+      {
+        "label": "Outlook India — La crise de SpiceJet expliquée, décembre 2026",
+        "url": "https://www.outlookindia.com/national/what-went-wrong-with-spicejet-financial-crisis-flight-suspension-dgca"
+      },
+      {
+        "label": "The Pioneer — Chronologie de SpiceJet, 23 décembre 2026",
+        "url": "https://dailypioneer.com/business/spicejet-from-rs-99-fares-to-a-grounded-fleet-the-full-timeline-and-what-it-says-about-indian-skies"
+      },
+      {
+        "label": "The Tribune — Onze compagnies disparues en dix ans, 25 décembre 2026",
+        "url": "https://tribuneindia.com/news/business/11-airlines-go-off-radar-in-a-decade-cash-strapped-spicejet-latest-to-suspend-flights"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "flashcards": [
+      {
+        "question": "Pourquoi la reprise des avions par les loueurs menace-t-elle une compagnie à l'arrêt ?",
+        "answer": "Sans ses appareils, il lui est plus dur de recommencer à voler, alors que ses dettes restent."
+      }
+    ]
+  },
+  {
+    "slug": "ebola-en-rdc-plus-de-7-000-morts-le-nord-kivu-en-premiere-ligne",
+    "title": "Ebola en RDC : plus de 7 000 morts, le Nord-Kivu en première ligne",
+    "summary": "L'épidémie d'Ebola en République démocratique du Congo a tué 7 021 personnes sur 13 946 cas confirmés, selon un bilan rendu public le 26 décembre 2026 et arrêté au 24. Ce jour-là, 50 des 71 nouveaux cas venaient du Nord-Kivu, province en guerre. À l'inverse, quatre provinces n'ont plus de nouveau cas depuis au moins 42 jours.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Environ un malade confirmé sur deux est mort depuis la déclaration de l'épidémie, le 15 mai 2026.",
+      "L'Ituri compte le plus de cas depuis mai, mais le Nord-Kivu en a signalé plus que toute autre province le 24 décembre.",
+      "Sud-Kivu, Nord-Ubangi, Sud-Ubangi et Bas-Uélé ont passé 42 jours sans nouveau cas."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux provinces, presque tous les nouveaux cas",
+        "text": "Le 24 décembre, les autorités ont confirmé 71 cas : 50 au Nord-Kivu, 20 en Ituri et 1 dans la Tshopo. Depuis mai, l'Ituri reste la plus touchée, avec 8 816 cas et 4 224 morts. Le Nord-Kivu en compte 4 358, mais on y meurt plus souvent : 57,2 % des malades confirmés, contre 47,9 % en Ituri."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des morts loin des centres de soins",
+        "text": "Sur les 43 décès enregistrés le 24 décembre, 28 ont eu lieu hors des centres de traitement. C'est un signe inquiétant : un malade qui meurt chez lui n'a pas été isolé à temps et a pu contaminer ses proches. Ce même jour, environ 80 % des personnes à surveiller après un contact ont été vues."
+      },
+      {
+        "kind": "fait",
+        "heading": "La guerre freine la riposte",
+        "text": "L'ONU a recensé 119 attaques contre des structures de santé entre mai et la mi-décembre. Le chef de l'Organisation mondiale de la santé réclame une trêve d'au moins six mois. Le virus en cause, de type Bundibugyo, n'a ni vaccin ni traitement spécifique approuvé ; des essais sont en cours."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un recul réel, mais inégal",
+        "text": "Les premiers signes apparaissent 2 à 21 jours après la contamination. Quarante-deux jours, c'est donc deux fois la durée maximale. Passer ce cap suggère que la transmission s'est arrêtée dans une province. La carte se resserre donc, mais là où soigner est le plus dangereux."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un bilan à lire avec prudence",
+        "text": "Les chiffres d'une seule journée varient beaucoup et ne font pas une tendance. Le total ne compte que les cas confirmés : il pourrait sous-estimer la réalité dans les zones difficiles d'accès. L'épidémie ouest-africaine de 2014 à 2016 reste la plus meurtrière, avec plus de 11 000 morts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institut national de santé publique de RDC — Rapport 224, copie Ebola Tracker",
+        "url": "https://ebola-tracker.org/reports/SITREP_MVE_224.pdf"
+      },
+      {
+        "label": "Radio Okapi — La barre de 7 000 décès franchie, 27 décembre 2026",
+        "url": "https://www.radiookapi.net/2026/12/27/actualite/sante/ebola-en-rdc-la-barre-de-7-000-deces-franchie"
+      },
+      {
+        "label": "ABC News Australie — Plus de 7 000 morts en RDC, 26 décembre 2026",
+        "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+      },
+      {
+        "label": "Organisation mondiale de la santé — Fiche sur la maladie à virus Ebola",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease"
+      },
+      {
+        "label": "ONU Info — Ebola recule loin des violences, 17 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1160034"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-26",
+    "dataCards": [
+      {
+        "id": "deces-confirmes-ebola",
+        "kind": "stat",
+        "headline": "Plus de 7 000 morts confirmés en RDC",
+        "source": {
+          "label": "Institut national de santé publique de RDC — Rapport 224, copie Ebola Tracker",
+          "url": "https://ebola-tracker.org/reports/SITREP_MVE_224.pdf"
+        },
+        "asOf": "2026-12-24",
+        "imageQuery": "ebola treatment center tents",
+        "measure": {
+          "value": 7021,
+          "unit": "décès",
+          "label": "Décès confirmés",
+          "scope": "République démocratique du Congo",
+          "period": "15 mai au 24 décembre 2026"
+        },
+        "context": "Sur 13 946 cas confirmés depuis la déclaration de l'épidémie."
+      },
+      {
+        "id": "nouveaux-cas-par-province",
+        "kind": "comparaison",
+        "headline": "Le Nord-Kivu signale le plus de nouveaux cas",
+        "source": {
+          "label": "Institut national de santé publique de RDC — Rapport 224, copie Ebola Tracker",
+          "url": "https://ebola-tracker.org/reports/SITREP_MVE_224.pdf"
+        },
+        "asOf": "2026-12-24",
+        "note": "Chiffres d'une seule journée, qui varient beaucoup.",
+        "imageQuery": "Goma city street",
+        "items": [
+          {
+            "value": 50,
+            "unit": "cas",
+            "label": "Nord-Kivu",
+            "scope": "Nouveaux cas confirmés",
+            "period": "24 décembre 2026"
+          },
+          {
+            "value": 20,
+            "unit": "cas",
+            "label": "Ituri",
+            "scope": "Nouveaux cas confirmés",
+            "period": "24 décembre 2026"
+          },
+          {
+            "value": 1,
+            "unit": "cas",
+            "label": "Tshopo",
+            "scope": "Nouveaux cas confirmés",
+            "period": "24 décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "letalite-par-province",
+        "kind": "comparaison",
+        "headline": "On meurt plus souvent d'Ebola au Nord-Kivu",
+        "source": {
+          "label": "Institut national de santé publique de RDC — Rapport 224, copie Ebola Tracker",
+          "url": "https://ebola-tracker.org/reports/SITREP_MVE_224.pdf"
+        },
+        "asOf": "2026-12-24",
+        "imageQuery": "protective suit health worker",
+        "items": [
+          {
+            "value": 57.2,
+            "unit": "%",
+            "label": "Nord-Kivu",
+            "scope": "Part des malades confirmés qui sont morts",
+            "period": "Mai au 24 décembre 2026",
+            "denominator": "cas confirmés de la province",
+            "decimals": 1
+          },
+          {
+            "value": 47.9,
+            "unit": "%",
+            "label": "Ituri",
+            "scope": "Part des malades confirmés qui sont morts",
+            "period": "Mai au 24 décembre 2026",
+            "denominator": "cas confirmés de la province",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi attend-on 42 jours sans nouveau cas d'Ebola ?",
+        "answer": "C'est deux fois la durée maximale entre la contamination et les premiers signes : la transmission s'est alors sans doute arrêtée."
+      }
+    ]
+  },
+  {
+    "slug": "atlantique-une-cheminee-cachee-fait-remonter-l-eau-des-abysses-de-2-000-metres",
+    "title": "Atlantique : une « cheminée » cachée fait remonter l'eau des abysses de 2 000 mètres",
+    "summary": "Une étude parue le 16 décembre 2026 dans la revue Nature décrit un raccourci au fond de l'Atlantique. De l'eau très froide venue de l'Antarctique y remonte d'environ 2 000 mètres le long d'une faille, puis passe du côté africain. Deux chercheurs l'ont montré en suivant pendant 22 ans un gaz libéré en 1996. Les effets sur le climat ne sont pas chiffrés.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le passage suit la zone de fracture de Rio de Janeiro, une entaille dans la chaîne de montagnes sous-marine de l'Atlantique.",
+      "Un gaz repérable en quantités infimes, libéré à environ 4 000 mètres de fond en 1996, a servi de marqueur.",
+      "L'eau y monte d'une vingtaine de mètres par an : à ce rythme, gravir 2 000 mètres prend environ un siècle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Suivre l'eau à la trace",
+        "text": "En février 1996, des scientifiques ont libéré 115 kilos d'hexafluorure de soufre dans l'Atlantique Sud, à environ 4 000 mètres de profondeur. Des navires sont ensuite revenus prélever de l'eau pendant 22 ans. Marie-José Messias, de l'université d'Exeter, et Herlé Mercier, du laboratoire de Brest associé à l'Ifremer, ont analysé ces mesures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un raccourci à travers la montagne",
+        "text": "Une longue chaîne de montagnes sous-marine sépare l'Atlantique en deux. L'eau marquée a grimpé le long d'une faille jusqu'à la crête, puis a débordé à l'est, dans le bassin de l'Angola. Elle y forme une couche épaisse d'environ 1 200 mètres. Selon l'université d'Exeter, c'est la plus grande remontée d'eau des abysses jamais découverte."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela compte",
+        "text": "L'océan fonctionne comme un immense tapis roulant : de l'eau froide plonge près des pôles, puis finit par remonter. Ce mouvement aide à stocker de la chaleur et du carbone en profondeur. On savait mal où et comment l'eau du fond remontait. Connaître ces passages peut aider à améliorer les modèles de l'océan."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que l'étude ne dit pas",
+        "text": "Les campagnes les plus récentes n'ont couvert qu'une partie de la zone, et certaines quantités sont donc estimées. Les auteurs pensent que d'autres failles pourraient jouer le même rôle, mais cela reste à confirmer. L'étude ne mesure pas non plus l'effet de ce raccourci sur le climat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ifremer, archive Archimer — A shortcut in Atlantic overturning, Nature, 2026",
+        "url": "https://archimer.ifremer.fr/doc/01114/122591/"
+      },
+      {
+        "label": "Université d'Exeter — Une « cheminée » d'eau antarctique, 16 décembre 2026",
+        "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
+      },
+      {
+        "label": "Scienmag — Un raccourci dans les abysses de l'Atlantique, 16 décembre 2026",
+        "url": "https://scienmag.com/decades-long-tracer-record-reveals-an-atlantic-abyssal-shortcut/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-16",
+    "flashcards": [
+      {
+        "question": "Comment les chercheurs ont-ils suivi l'eau du fond de l'Atlantique ?",
+        "answer": "Avec un gaz, l'hexafluorure de soufre, libéré à environ 4 000 mètres de fond en 1996 et recherché pendant 22 ans."
+      }
+    ]
+  },
+  {
     "slug": "chine-les-profits-de-l-industrie-ralentissent-a-4-9-portes-surtout-par-l",
     "title": "Chine : les profits de l'industrie ralentissent à 4,9 %, portés surtout par l'électronique",
     "summary": "Les bénéfices des grandes entreprises industrielles chinoises ont augmenté de 4,9 % sur un an en novembre 2026, après 20,1 % en octobre. Sur onze mois, la hausse atteint 14,8 %. Elle cache un grand écart : les profits de l'électronique doublent, ceux de l'automobile reculent de 28,5 %. Faits tirés du Bureau national des statistiques chinois via Xinhua, de Reuters via Free Malaysia Today et de CGTN. Ces chiffres ne couvrent que les entreprises au-dessus d'un certain chiffre d'affaires.",

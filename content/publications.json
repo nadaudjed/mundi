@@ -1,5 +1,912 @@
 [
   {
+    "slug": "tri-optique-comment-une-machine-reconnait-un-plastique-et-pourquoi-le-noir-lui",
+    "title": "Tri optique : comment une machine reconnaît un plastique, et pourquoi le noir lui échappe",
+    "summary": "Dans un centre de tri, une lumière proche infrarouge éclaire les emballages. Chaque plastique la renvoie à sa façon, ce qui permet de l'identifier, puis de l'éjecter par un jet d'air. Mais un pigment noir courant absorbe cette lumière, et les petits formats passent souvent à travers.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le tri optique identifie un plastique à la lumière proche infrarouge qu'il renvoie, puis un jet d'air l'oriente vers le bon flux.",
+      "Le noir de carbone, pigment courant des emballages sombres, absorbe cette lumière : la machine ne reçoit aucun signal.",
+      "La taille compte aussi : les petits emballages sont nettement moins bien captés que les grands dans les centres de tri français."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Avant l'œil, les cribles et les aimants",
+        "text": "Le tri commence par la mécanique. Au centre de Damazan, dans le Lot-et-Garonne, des machines retirent d'abord les gros cartons, puis séparent les papiers et les emballages fins. Un tri dit balistique sépare ensuite les objets creux, comme les bouteilles, des objets plats. Un aimant attrape les boîtes en acier. Pour l'aluminium, qui n'est pas attiré par un aimant ordinaire, on utilise des courants de Foucault, des courants électriques créés dans le métal par un champ magnétique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une signature dans l'infrarouge",
+        "text": "Viennent alors les trieurs optiques. Ils éclairent les objets avec une lumière proche infrarouge, invisible pour nous. Le PET des bouteilles, le polyéthylène, le polypropylène et le polystyrène n'en renvoient pas les mêmes longueurs d'onde. Un capteur lit ce signal, un logiciel en déduit la matière, et des jets d'air dirigent l'objet vers le bon tapis. À Damazan, les tapis avancent à 4 mètres par seconde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le noir pose problème",
+        "text": "Beaucoup d'emballages sombres sont colorés avec du noir de carbone. Ce pigment absorbe la lumière du trieur et ne renvoie pas de signal. Selon Citeo, l'éco-organisme français des emballages, ces objets non identifiés partent dans les refus de tri, pour être brûlés avec récupération d'énergie. Il y a une exception : si le noir de carbone est caché dans une couche interne, entre deux couches de plastique, la détection reste possible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les petits formats s'échappent",
+        "text": "Une étude dont Citeo a publié la synthèse mesure ce que les centres de tri français parviennent à capter. Pour les emballages valorisables de plus de 100 millimètres, la moyenne est de 81,7 %. Elle tombe à 67,4 % entre 50 et 100 millimètres. En dessous de 50 millimètres, les données sont jugées peu fiables, mais la captation paraît bien plus faible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Que contiennent les refus ?",
+        "text": "La même étude évalue les refus de tri à 750 000 tonnes par an en France. Environ 71 % de leur contenu ne correspond pas aux matières recherchées. Le reste, ce sont des papiers, des cartons, des plastiques et des métaux qui auraient pu être recyclés. Ces chiffres sont des estimations, que l'étude recommande de confirmer par des essais."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un recyclage qui se joue dès la conception",
+        "text": "Le tri optique montre que la recyclabilité ne dépend pas seulement de la matière. Un même plastique peut être recyclé ou perdu selon sa couleur et sa taille. Des colorants sombres détectables existent, mais Citeo estimait en 2020 leur surcoût entre 8 et 25 % pour l'emballage. En France, un malus financier a été appliqué aux emballages rigides sombres non détectables mis sur le marché en 2020. L'autre voie consiste à utiliser d'autres capteurs, comme l'infrarouge moyen, mais ils sont décrits comme plus lents et plus chers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Citeo – Foire aux questions sur les emballages sombres non détectables, septembre 2020",
+        "url": "https://www.citeo.com/wp-content/uploads/2025/01/20200922_FAQ_web_Emballages_sombres_non-detectables.pdf"
+      },
+      {
+        "label": "Citeo – Synthèse du rapport OCAPEM, amélioration du tri des petits emballages, février 2026",
+        "url": "https://www.citeo.com/wp-content/uploads/2026/02/Synthese-du-Rapport-OCAPEM-Amelioration-du-tri-des-petits-emballages.pdf"
+      },
+      {
+        "label": "Futura – Visite du centre de tri de Damazan",
+        "url": "https://www.futura-sciences.com/planete/actualites/developpement-durable-metamorphose-nos-dechets-mis-poubelle-jaune-decouvrez-leur-vie-apres-108143/"
+      },
+      {
+        "label": "Commission européenne, CORDIS – Projet NIRSort, compte rendu",
+        "url": "https://cordis.europa.eu/project/id/760642/reporting"
+      },
+      {
+        "label": "Plastics Engineering – When Color Becomes Waste, février 2026",
+        "url": "https://www.plasticsengineering.org/2026/02/when-color-becomes-waste-010718/"
+      },
+      {
+        "label": "Citeo – Infographie sur le parcours des emballages, décembre 2025",
+        "url": "https://citoyens.citeo.com/wp-content/uploads/2026/01/251218_CITEO_Infog_EMBALLAGES.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment un trieur optique reconnaît-il un plastique ?",
+        "answer": "Il l'éclaire en proche infrarouge. Chaque plastique renvoie cette lumière à sa façon, ce qui permet de l'identifier."
+      },
+      {
+        "question": "Pourquoi un emballage noir échappe-t-il souvent au tri optique ?",
+        "answer": "Son pigment, le noir de carbone, absorbe la lumière du trieur et ne renvoie pas de signal."
+      },
+      {
+        "question": "Comment un centre de tri récupère-t-il l'aluminium ?",
+        "answer": "Grâce aux courants de Foucault, des courants électriques créés dans le métal par un champ magnétique."
+      },
+      {
+        "question": "Qu'est-ce qu'un refus de tri ?",
+        "answer": "Ce que le centre de tri n'a pas orienté vers une filière de recyclage, y compris des objets recyclables non identifiés."
+      }
+    ]
+  },
+  {
+    "slug": "pluies-acides-d-ou-elles-viennent-et-pourquoi-on-en-parle-beaucoup-moins",
+    "title": "Pluies acides : d'où elles viennent, et pourquoi on en parle beaucoup moins",
+    "summary": "Le soufre et l'azote rejetés par la combustion du charbon, du pétrole et du gaz peuvent se changer en acides dans l'air, puis retomber très loin. Des accords internationaux ont fait chuter les rejets de soufre en Europe et en Amérique du Nord. Mais les lacs et les sols guérissent lentement.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le dioxyde de soufre et les oxydes d'azote réagissent dans l'air avec l'eau et l'oxygène, et forment des acides sulfurique et nitrique.",
+      "Le vent transporte ces polluants à travers les frontières : le problème n'a pu être traité que par des accords entre pays.",
+      "Les émissions de soufre ont baissé d'au moins 80 % en Europe depuis leur pic, mais l'acidification passée durera encore des décennies."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pluie normale est déjà un peu acide",
+        "text": "L'acidité se mesure par le pH, sur une échelle de 0 à 14 : 7 est neutre, et plus le chiffre est bas, plus c'est acide. Une pluie ordinaire tourne autour de 5,6, car elle dissout un peu du CO2 de l'air. Les pluies dites acides descendent plus bas, le plus souvent entre 4,2 et 4,4 selon l'agence américaine de l'environnement, l'EPA."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la cheminée au nuage",
+        "text": "Deux familles de gaz sont en cause : le dioxyde de soufre et les oxydes d'azote. Ils viennent surtout de la combustion d'énergies fossiles, dans les centrales électriques, les véhicules et les usines. Les volcans en émettent aussi une petite part. Dans l'air, ces gaz réagissent avec l'eau et l'oxygène. Ils forment des acides, qui retombent avec la pluie, la neige ou le brouillard, mais aussi à sec, sous forme de gaz et de poussières."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des dégâts loin de la source",
+        "text": "L'eau acide arrache de l'aluminium aux sols et l'entraîne vers les lacs. À un pH de 5, la plupart des œufs de poissons ne peuvent plus éclore. Les arbres perdent des éléments nutritifs dont ils ont besoin, la pierre et le métal s'usent. Les terrains ne sont pas égaux : les roches dures comme le granit neutralisent mal l'acide, ce qui rend vulnérable une grande partie du Canada."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un problème sans frontières",
+        "text": "Le chimiste Robert Angus Smith décrivait déjà les pluies de Manchester en 1852. Il a fallu attendre 1967 et le Suédois Svante Odén pour que le sujet s'impose : il reliait l'acidité croissante des pluies aux rejets de soufre en Europe. Un programme norvégien, mené de 1972 à 1980, a ensuite montré que du soufre venu de loin tuait saumons et truites. En 1979, des pays d'Europe et d'Amérique du Nord ont signé une convention sur cette pollution qui traverse les frontières. En 1985, un protocole a imposé une baisse d'au moins 30 % des rejets de soufre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui a changé",
+        "text": "En Europe, les émissions de dioxyde de soufre ont reculé d'au moins 80 % par rapport à leur pic des années 1980 à 1990. Aux États-Unis, les retombées de sulfates par la pluie ont baissé de plus de 70 % entre 1989-1991 et 2020-2022. Sur la même période, le nombre de lacs et de rivières suivis qui reçoivent trop d'acide a diminué de 81 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un succès, pas une page tournée",
+        "text": "Les pluies acides rappellent qu'une pollution peut reculer quand sa cause est identifiée et que les pays voisins agissent ensemble. Trois limites demeurent. Les sols et les eaux gardent la trace des rejets passés pour des décennies. L'ammoniac, surtout agricole, n'a baissé que de 20 à 30 % en Europe. Et en 2020, des chercheurs relevaient que les émissions de soufre augmentaient encore en Inde."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA (agence américaine de l'environnement) – What is Acid Rain?",
+        "url": "https://www.epa.gov/acidrain/what-acid-rain"
+      },
+      {
+        "label": "EPA – Effects of Acid Rain",
+        "url": "https://www.epa.gov/acidrain/effects-acid-rain"
+      },
+      {
+        "label": "EPA – Acid Rain Program Results, mis à jour en février 2026",
+        "url": "https://epa.gov/acidrain/acid-rain-program-results"
+      },
+      {
+        "label": "Gouvernement du Canada – Pluies acides : causes et effets",
+        "url": "https://www.canada.ca/fr/environnement-changement-climatique/services/pollution-atmospherique/enjeux/pluies-acides-causes-effets.html"
+      },
+      {
+        "label": "Revue Ambio, 2020 – Acid rain and air pollution: 50 years of progress in environmental science and policy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7028813"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels gaz sont à l'origine des pluies acides ?",
+        "answer": "Le dioxyde de soufre et les oxydes d'azote, issus surtout de la combustion d'énergies fossiles."
+      },
+      {
+        "question": "Pourquoi une pluie normale est-elle légèrement acide ?",
+        "answer": "Parce qu'elle dissout un peu du CO2 de l'air. Son pH tourne autour de 5,6."
+      },
+      {
+        "question": "Comment les pluies acides nuisent-elles aux poissons ?",
+        "answer": "À un pH de 5, la plupart de leurs œufs ne peuvent plus éclore. L'eau acide entraîne aussi de l'aluminium des sols vers les lacs."
+      },
+      {
+        "question": "Pourquoi a-t-il fallu un accord international contre les pluies acides ?",
+        "answer": "Parce que le vent transporte les polluants très loin : une convention a été signée en 1979 par des pays d'Europe et d'Amérique du Nord."
+      }
+    ]
+  },
+  {
+    "slug": "pue-le-chiffre-qui-dit-combien-d-energie-un-centre-de-donnees-depense-hors",
+    "title": "PUE : le chiffre qui dit combien d'énergie un centre de données dépense hors calcul",
+    "summary": "Un centre de données consomme de l'électricité pour ses serveurs, mais aussi pour les refroidir et les alimenter. Le PUE compare le total à la seule part informatique. Plus il approche de 1, moins il y a de pertes. Mais il ne dit ni si les serveurs servent à quelque chose, ni combien d'eau est utilisée.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le PUE divise l'énergie totale d'un centre de données par celle de ses équipements informatiques : 1 serait la valeur parfaite.",
+      "La moyenne mondiale déclarée est de 1,52 en 2026 et ne progresse presque plus depuis sept ans.",
+      "Un bon PUE n'indique ni la consommation totale, ni l'eau utilisée, ni l'utilité des calculs."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un rapport entre deux compteurs",
+        "text": "PUE signifie en anglais « power usage effectiveness », ou efficacité dans l'utilisation de l'énergie. L'indicateur a été lancé en 2007 par le Green Grid, un groupement du secteur. On divise l'énergie totale du bâtiment par celle qui alimente les serveurs, le stockage et le réseau. Avec un PUE de 2, chaque watt utile au calcul en demande un second pour le reste. Avec un PUE de 1, tout irait à l'informatique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Où part le reste ?",
+        "text": "Une bonne part va au refroidissement, car les serveurs dégagent beaucoup de chaleur. L'Agence internationale de l'énergie évalue sa part à environ 7 % de la consommation dans les très grands centres efficaces, mais à plus de 30 % dans des centres d'entreprise moins performants. S'y ajoutent notamment les pertes de la distribution électrique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une moyenne qui stagne",
+        "text": "L'Uptime Institute, un organisme spécialisé, interroge chaque année les exploitants. Son enquête de 2026 donne un PUE moyen de 1,52, dans la lignée de sept années presque stables. Les progrès avaient été rapides de 2007 à 2014, quand les mesures les plus simples ont été prises. Les sites récents font mieux et descendent souvent à 1,3 ou moins, mais beaucoup d'anciens bâtiments restent en service."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les géants affichent bien moins",
+        "text": "Google déclare un PUE de 1,09 en 2025 pour l'ensemble de ses grands centres, calculé en continu sur toute l'année. La comparaison avec la moyenne du secteur demande de la prudence. Ce chiffre vient de l'entreprise, qui conçoit des sites neufs et immenses, alors que l'enquête repose sur les réponses d'exploitants très divers."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le PUE ne dit pas",
+        "text": "Le PUE mesure le bâtiment, pas ce qui s'y calcule. Un centre peut afficher un excellent score avec des serveurs qui tournent presque à vide. Il peut même voir son PUE se dégrader en installant des serveurs plus sobres : si le refroidissement ne baisse pas autant, sa part augmente. L'indicateur ignore aussi l'eau, alors que certains refroidissements en consomment pour économiser de l'électricité. L'Uptime Institute conseille donc de s'en servir pour suivre un même site dans le temps, pas pour départager quelques bâtiments."
+      },
+      {
+        "kind": "fait",
+        "heading": "Bientôt une étiquette européenne",
+        "text": "En septembre 2026, la Commission européenne a transmis au Conseil un projet d'étiquette pour les centres de données, où le PUE figure parmi les indicateurs. Elle donne un ordre de grandeur : passer de 1,6 à 1,2 réduirait de 25 % la consommation d'électricité d'un centre. Le texte prévoit de premières étiquettes au plus tard le 15 août 2027. Selon l'Agence internationale de l'énergie, les centres de données ont consommé environ 415 térawattheures en 2024, soit 1,5 % de l'électricité mondiale."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uptime Institute – Global Data Center Survey 2026",
+        "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf?version=0"
+      },
+      {
+        "label": "Uptime Institute – Growing PUE advantage of larger data centers, août 2026",
+        "url": "https://intelligence.uptimeinstitute.com/resource/growing-pue-advantage-larger-data-centers"
+      },
+      {
+        "label": "Google – Efficacité énergétique des centres de données",
+        "url": "https://www.datacenters.google/efficiency"
+      },
+      {
+        "label": "Agence internationale de l'énergie – Energy and AI, demande d'énergie de l'IA",
+        "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+      },
+      {
+        "label": "Conseil de l'UE – Projet de règlement délégué de la Commission sur la notation des centres de données, septembre 2026",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/fr/pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "calcul-du-pue",
+        "kind": "explication",
+        "headline": "Comment on obtient un PUE",
+        "source": {
+          "label": "Uptime Institute – Global Data Center Survey 2026",
+          "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf?version=0"
+        },
+        "asOf": "2026-07-28",
+        "imageQuery": "electricity meter panel",
+        "steps": [
+          {
+            "label": "Mesurer le total",
+            "text": "On relève toute l'énergie qui entre dans le bâtiment.",
+            "nature": "fait"
+          },
+          {
+            "label": "Isoler l'informatique",
+            "text": "On relève la part qui alimente les équipements informatiques.",
+            "nature": "fait"
+          },
+          {
+            "label": "Diviser",
+            "text": "Total divisé par informatique. Plus le résultat approche de 1, moins il y a de dépenses annexes.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "pue-moyen-2026",
+        "kind": "stat",
+        "headline": "La moyenne du secteur reste au-dessus de 1,5",
+        "source": {
+          "label": "Uptime Institute – Global Data Center Survey 2026",
+          "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf?version=0"
+        },
+        "asOf": "2026-05-31",
+        "note": "Enquête déclarative menée en ligne d'avril à mai 2026.",
+        "imageQuery": "server room cooling units",
+        "measure": {
+          "value": 1.52,
+          "unit": "PUE",
+          "label": "PUE moyen déclaré",
+          "scope": "Exploitants de centres de données interrogés dans le monde",
+          "period": "2026",
+          "denominator": "énergie consommée par les équipements informatiques",
+          "decimals": 2
+        }
+      },
+      {
+        "id": "google-et-moyenne",
+        "kind": "comparaison",
+        "headline": "En 2025, Google affichait un PUE bien plus bas que la moyenne du secteur",
+        "source": {
+          "label": "Google – Efficacité énergétique des centres de données",
+          "url": "https://www.datacenters.google/efficiency"
+        },
+        "asOf": "2025-12-31",
+        "note": "Le chiffre de Google vient de l'entreprise ; la moyenne vient d'une enquête de l'Uptime Institute. Les périmètres diffèrent.",
+        "imageQuery": "industrial cooling towers",
+        "items": [
+          {
+            "value": 1.09,
+            "unit": "PUE",
+            "label": "Google",
+            "scope": "Grands centres de données de Google dans le monde",
+            "period": "2025",
+            "denominator": "énergie consommée par les équipements informatiques",
+            "decimals": 2
+          },
+          {
+            "value": 1.54,
+            "unit": "PUE",
+            "label": "Moyenne du secteur",
+            "scope": "Enquête mondiale de l'Uptime Institute",
+            "period": "2025",
+            "denominator": "énergie consommée par les équipements informatiques",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment calcule-t-on le PUE d'un centre de données ?",
+        "answer": "On divise l'énergie totale du bâtiment par celle qui alimente les équipements informatiques."
+      },
+      {
+        "question": "Que signifie un PUE de 2 ?",
+        "answer": "Chaque watt utile au calcul demande un second watt pour le reste, comme le refroidissement."
+      },
+      {
+        "question": "Quel est le PUE moyen déclaré dans l'enquête 2026 de l'Uptime Institute ?",
+        "answer": "1,52, un niveau presque stable depuis sept ans."
+      },
+      {
+        "question": "Que ne mesure pas le PUE ?",
+        "answer": "Il ne dit rien de l'eau utilisée, de l'efficacité des serveurs ni de l'utilité des calculs."
+      }
+    ]
+  },
+  {
+    "slug": "cour-africaine-des-droits-de-l-homme-qui-peut-la-saisir-et-qui-l-ecoute",
+    "title": "Cour africaine des droits de l'homme : qui peut la saisir, et qui l'écoute ?",
+    "summary": "Installée à Arusha, en Tanzanie, la Cour africaine des droits de l'homme et des peuples peut condamner un État. Mais 34 pays sur 55 seulement ont ratifié son protocole, et sept laissent leurs citoyens la saisir directement. Ses décisions sont obligatoires, mais rarement appliquées en entier.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La Cour compte 11 juges élus et peut dire qu'un État a violé les droits garantis par la Charte africaine.",
+      "Un citoyen ne peut la saisir directement que si son pays l'a accepté par une déclaration : sept États le permettent en 2026.",
+      "Selon la Cour, moins de 10 % de ses décisions étaient mises en œuvre fin 2024."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une cour pour tout un continent",
+        "text": "La Cour juge des États, pas des personnes. Elle vérifie s'ils respectent la Charte africaine des droits de l'homme et des peuples, adoptée en 1981. Sa création a été décidée en 1998, après le génocide des Tutsi au Rwanda et les guerres au Liberia et en Sierra Leone. Son protocole est entré en vigueur en 2004 et ses premiers juges ont pris leurs fonctions en 2006. Ils sont 11, élus pour six ans par les dirigeants de l'Union africaine, avec un seul renouvellement possible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une porte à deux verrous",
+        "text": "Pour qu'un État relève de la Cour, il doit d'abord ratifier le protocole : 34 des 55 membres de l'Union africaine l'ont fait. Mais cela ne suffit pas pour qu'un citoyen ou une ONG la saisisse directement. L'État doit aussi déposer une déclaration spéciale, prévue par l'article 34(6). Sinon, l'affaire doit passer par la Commission africaine des droits de l'homme. En vingt ans, selon Amnesty International, celle-ci n'en a transmis que trois."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq pays ont refermé la porte",
+        "text": "Une douzaine d'États ont déposé cette déclaration à un moment ou à un autre. Le Rwanda l'a retirée en 2016, la Tanzanie en 2019, le Bénin et la Côte d'Ivoire en 2020. La Tunisie a annoncé son retrait en mars 2025, avec effet un an plus tard. Restent le Burkina Faso, la Gambie, le Ghana, la Guinée-Bissau, le Malawi, le Mali et le Niger. Un retrait n'efface pas les affaires déjà déposées."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des décisions qui ont compté",
+        "text": "En 2014, la Cour a condamné le Burkina Faso dans l'affaire du journaliste Norbert Zongo, et l'enquête a ensuite été relancée. En 2017, elle a donné raison au peuple ogiek contre le Kenya. En 2023, elle s'est prononcée contre la Côte d'Ivoire dans l'affaire du Probo Koala, un navire dont les déchets toxiques avaient été déversés dans le pays. En vingt ans, elle a traité plus de 250 affaires et constaté au moins une violation dans près de 150."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le point faible : l'exécution",
+        "text": "Les décisions de la Cour sont obligatoires, mais elle n'a pas de police pour les faire appliquer. Dans son rapport d'activité pour 2024, elle indique que moins de 10 % d'entre elles ont été mises en œuvre. Amnesty International reproche aux organes politiques de l'Union africaine de ne pas pousser assez les États à s'y conformer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une autorité qui dépend des États",
+        "text": "La Cour illustre une difficulté commune à la justice internationale : ceux qu'elle juge décident aussi d'y entrer, d'en limiter l'accès ou de l'ignorer. Les retraits ne la ferment pas, mais ils réduisent le nombre de personnes qui peuvent s'adresser à elle. Même mal appliquée, une décision garde un poids : elle établit publiquement qu'un droit a été violé, et avocats ou associations peuvent s'en servir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amnesty International – La Cour africaine a 20 ans, juillet 2026",
+        "url": "https://www.amnesty.org/fr/latest/news/2026/07/africa-court-support/"
+      },
+      {
+        "label": "Cour africaine des droits de l'homme et des peuples – Rapport d'activité 2024",
+        "url": "https://www.african-court.org/wpafc/wp-content/uploads/2025/04/EX-CL-1574-XLVI-_F.pdf"
+      },
+      {
+        "label": "Centre d'études stratégiques de l'Afrique – L'importance de la Cour africaine, mis à jour en mars 2025",
+        "url": "https://africacenter.org/fr/spotlight/cour-africaine-des-droits-lhomme-peuples/"
+      },
+      {
+        "label": "Commission internationale de juristes – Déclaration commune sur le retrait de la Tunisie, 2025",
+        "url": "https://www.icj.org/joint-statement-tunisias-withdrawal-of-individuals-and-ngos-access-to-the-african-court-marks-a-serious-setback-for-human-rights-accountability/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Où siège la Cour africaine des droits de l'homme et des peuples ?",
+        "answer": "À Arusha, en Tanzanie."
+      },
+      {
+        "question": "Que doit faire un État pour que ses citoyens saisissent directement la Cour africaine ?",
+        "answer": "Ratifier le protocole, puis déposer une déclaration spéciale prévue par l'article 34(6)."
+      },
+      {
+        "question": "Combien d'États laissaient leurs citoyens saisir directement la Cour africaine en 2026 ?",
+        "answer": "Sept, après le retrait de cinq pays, dont la Tunisie."
+      },
+      {
+        "question": "Quel est le principal point faible de la Cour africaine ?",
+        "answer": "L'exécution : selon son rapport pour 2024, moins de 10 % de ses décisions ont été mises en œuvre."
+      }
+    ]
+  },
+  {
+    "slug": "kilogramme-pourquoi-il-ne-depend-plus-d-un-cylindre-de-metal-garde-pres-de-paris",
+    "title": "Kilogramme : pourquoi il ne dépend plus d'un cylindre de métal gardé près de Paris",
+    "summary": "Pendant 130 ans, le kilogramme a été la masse d'un objet unique, un cylindre de platine et d'iridium. Problème : ses copies ne pesaient plus tout à fait pareil. Depuis le 20 mai 2019, l'unité repose sur une constante de la physique, la même partout. Au quotidien, rien n'a changé.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "De 1889 à 2019, le kilogramme était par définition la masse d'un seul objet, le prototype international.",
+      "En un siècle environ, ses copies ont pris en moyenne 50 microgrammes par rapport à lui, sans qu'on sache lequel avait changé.",
+      "Depuis le 20 mai 2019, l'unité est fixée par la constante de Planck, un nombre fondamental de la physique."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un objet pour toute la planète",
+        "text": "En 1889, on a décidé qu'un cylindre fait de 90 % de platine et de 10 % d'iridium pèserait exactement un kilogramme, par définition. Ce prototype international, surnommé le Grand K, est conservé près de Paris, au Bureau international des poids et mesures. Six copies officielles l'accompagnent. Les balances du monde entier étaient reliées à lui par une longue chaîne de comparaisons."
+      },
+      {
+        "kind": "fait",
+        "heading": "50 microgrammes de trop, ou de moins",
+        "text": "Le Grand K n'est sorti que rarement. Lors des contrôles, on a constaté que la plupart des copies avaient pris du poids par rapport à lui : environ 50 microgrammes en moyenne en un siècle, soit 50 millionièmes de gramme. Avaient-elles grossi ? Le prototype avait-il maigri ? Impossible de trancher : par définition, il pesait toujours exactement un kilogramme."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une constante à la place d'un objet",
+        "text": "Le 16 novembre 2018, à Versailles, les États réunis en Conférence générale des poids et mesures ont voté le changement. Il est entré en vigueur le 20 mai 2019. Le kilogramme est désormais défini à partir de la constante de Planck, notée h, un nombre fondamental de la physique quantique. Sa valeur a été fixée une fois pour toutes : 6,62607015 × 10⁻³⁴ kilogramme mètre carré par seconde. Le mètre et la seconde reposaient déjà sur des phénomènes naturels."
+      },
+      {
+        "kind": "fait",
+        "heading": "Peser avec de l'électricité",
+        "text": "Comment passer d'un nombre minuscule à une masse réelle ? L'un des moyens est la balance de Kibble, imaginée en 1975 par le Britannique Bryan Kibble. Elle compense le poids d'un objet par la force d'une bobine électrique placée dans un champ magnétique. En mesurant le courant, la tension, la vitesse de la bobine et la gravité, on relie la masse à la constante de Planck. Une autre méthode passe par la mesure de cristaux de silicium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et le kilo de farine ?",
+        "text": "Il pèse autant qu'avant : la valeur de la constante a été choisie pour que l'unité reste la même. Le Grand K est toujours au Bureau international, mais sa masse se mesure maintenant comme celle de n'importe quel objet, avec une petite incertitude. L'ampère, le kelvin et la mole, unités du courant, de la température et de la quantité de matière, ont été redéfinis le même jour."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi se donner tant de mal ?",
+        "text": "Une unité liée à un objet peut se perdre, s'abîmer ou dériver. Une constante de la physique est la même à Paris, à Nairobi ou sur Mars. En principe, tout laboratoire bien équipé peut donc réaliser le kilogramme sans venir comparer son étalon à celui de Paris. Le gain est invisible dans une cuisine, mais utile là où l'on pèse des quantités infimes, comme dans l'industrie du médicament."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau international des poids et mesures – Questions fréquentes sur la révision du SI",
+        "url": "https://www.bipm.org/utils/fr/pdf/SI_FAQs_FR.pdf"
+      },
+      {
+        "label": "NIST (institut américain de métrologie) – Vote historique sur le kilogramme, novembre 2018",
+        "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
+      },
+      {
+        "label": "NIST – Kilogram: Present",
+        "url": "https://www.nist.gov/si-redefinition/kilogram-present"
+      },
+      {
+        "label": "NIST – Le kilogramme et la constante de Planck",
+        "url": "https://www.nist.gov/node/1338221"
+      },
+      {
+        "label": "NIST – Kilogram: The Kibble Balance",
+        "url": "https://www.nist.gov/si-redefinition/kilogram-kibble-balance"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Comment le kilogramme était-il défini avant 2019 ?",
+        "answer": "Par la masse d'un objet unique, un cylindre de platine et d'iridium conservé près de Paris."
+      },
+      {
+        "question": "Sur quoi repose la définition du kilogramme depuis le 20 mai 2019 ?",
+        "answer": "Sur la constante de Planck, un nombre fondamental de la physique dont la valeur a été fixée."
+      },
+      {
+        "question": "Pourquoi a-t-on abandonné le prototype du kilogramme ?",
+        "answer": "Ses copies avaient pris environ 50 microgrammes en un siècle par rapport à lui, sans qu'on sache lequel avait changé."
+      },
+      {
+        "question": "À quoi sert une balance de Kibble ?",
+        "answer": "À relier une masse à la constante de Planck, en compensant un poids par une force électrique et magnétique."
+      }
+    ]
+  },
+  {
+    "slug": "avantage-comparatif-pourquoi-un-pays-moins-bon-en-tout-gagne-quand-meme-a",
+    "title": "Avantage comparatif : pourquoi un pays moins bon en tout gagne quand même à échanger",
+    "summary": "Un pays peut produire moins efficacement que son voisin dans tous les domaines et profiter malgré tout du commerce. Il lui suffit de se concentrer sur ce qu'il fait le moins mal. L'idée, formulée par David Ricardo, reste à la base de la théorie du commerce international, mais elle ne dit pas qui perd au passage.",
+    "topic": "economie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'avantage absolu, c'est produire avec moins de travail ; l'avantage comparatif, c'est renoncer à moins de choses pour produire.",
+      "Dans l'exemple de Ricardo, le Portugal est meilleur en vin et en drap, mais gagne à acheter son drap à l'Angleterre.",
+      "Le gain vaut pour chaque pays dans son ensemble : certaines entreprises et certains salariés peuvent y perdre."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'énigme",
+        "text": "Imaginez deux pays. Le premier fabrique tout mieux que le second. Pourquoi lui achèterait-il quoi que ce soit ? L'intuition dit qu'il n'y a aucune raison. L'économiste David Ricardo a montré le contraire. L'Organisation mondiale du commerce (OMC) y voit l'une des idées les plus puissantes de l'économie, et l'une des plus mal comprises."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du vin et du drap",
+        "text": "Ricardo prend l'Angleterre et le Portugal. Pour une certaine quantité de drap, il faut le travail annuel de 100 personnes en Angleterre et de 90 au Portugal. Pour une certaine quantité de vin, il en faut 120 en Angleterre et 80 au Portugal. Le Portugal est donc plus efficace pour les deux produits : il a l'avantage absolu partout."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Faisons le calcul",
+        "text": "Si chaque pays produit une part de vin et une part de drap, l'Angleterre mobilise 220 personnes et le Portugal 170. Supposons maintenant que chacun se spécialise. L'Angleterre fait deux parts de drap : 200 personnes suffisent. Le Portugal fait deux parts de vin : 160 personnes. Ils échangent une part contre une part. Chacun a la même chose qu'avant, avec 20 personnes de moins d'un côté et 10 de moins de l'autre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La clé : ce à quoi on renonce",
+        "text": "Pour le Portugal, fabriquer du drap coûte cher, car ces bras auraient pu faire du vin, son point fort. Les économistes parlent de coût d'opportunité : la valeur de ce qu'on abandonne. Avoir un avantage comparatif, c'est avoir le coût d'opportunité le plus bas. C'est différent d'être le meilleur. Un pays ne peut donc pas être « comparativement » meilleur en tout."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'où vient cet avantage ?",
+        "text": "Le Fonds monétaire international (FMI) rappelle une explication classique : un pays tend à exporter ce qui utilise beaucoup la ressource qu'il possède en abondance, comme la main-d'œuvre, la terre ou le capital. D'autres facteurs jouent aussi. Et cet avantage bouge : selon l'OMC, le succès commercial d'un pays n'est jamais figé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que la théorie ne règle pas",
+        "text": "Le raisonnement compare des pays entiers. À l'intérieur, tout le monde ne gagne pas. Quand un client achète un produit étranger moins cher, le producteur local perd une vente. Le FMI précise que l'acheteur gagne en général plus que le vendeur ne perd, mais que le commerce bouscule les entreprises et les secteurs les moins compétitifs. Ricardo notait aussi une condition : les capitaux passent moins facilement d'un pays à l'autre qu'à l'intérieur d'un même pays."
+      },
+      {
+        "kind": "analyse",
+        "heading": "À retenir face à l'actualité",
+        "text": "L'avantage comparatif explique pourquoi l'échange peut profiter aux deux côtés. Il ne dit pas comment partager les gains, ni comment aider ceux qui perdent leur emploi. Il ne tient pas compte non plus du risque de dépendre d'un seul fournisseur. C'est souvent là que portent les débats sur les droits de douane."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Econlib – David Ricardo, Des principes de l'économie politique, chapitre 7 (texte en anglais)",
+        "url": "https://www.econlib.org/library/Ricardo/ricP2a.html"
+      },
+      {
+        "label": "OMC – Comprendre l'OMC : les arguments en faveur d'un commerce ouvert",
+        "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact3_e.htm"
+      },
+      {
+        "label": "FMI – Finances & Développement, L'ABC de l'économie : pourquoi les pays commercent",
+        "url": "https://www.imf.org/external/pubs/ft/fandd/basics/40-international-trade.htm"
+      },
+      {
+        "label": "Econlib – Benefits of Trade and Comparative Advantage",
+        "url": "https://www.econlib.org/library/Topics/HighSchool/BenefitsofTradeComparativeAdvantage.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un avantage comparatif ?",
+        "answer": "C'est le fait de produire un bien en renonçant à moins de choses que les autres, même si on n'est pas le meilleur dans l'absolu."
+      },
+      {
+        "question": "Quel exemple Ricardo utilise-t-il pour expliquer le commerce ?",
+        "answer": "Le vin et le drap échangés entre le Portugal et l'Angleterre."
+      },
+      {
+        "question": "Qu'est-ce que le coût d'opportunité ?",
+        "answer": "La valeur de ce qu'on abandonne quand on choisit de produire une chose plutôt qu'une autre."
+      },
+      {
+        "question": "Tout le monde gagne-t-il au commerce international ?",
+        "answer": "Non. Chaque pays peut y gagner dans son ensemble, mais des entreprises et des salariés locaux peuvent y perdre."
+      }
+    ]
+  },
+  {
+    "slug": "swap-de-taux-echanger-un-taux-variable-contre-un-taux-fixe-sans-toucher-au",
+    "title": "Swap de taux : échanger un taux variable contre un taux fixe sans toucher au capital",
+    "summary": "Un swap de taux permet à une entreprise ou à une banque d'échanger des intérêts variables contre des intérêts fixes, ou l'inverse. Le capital, lui, ne change jamais de mains. Fin 2025, ces contrats portaient sur 545 000 milliards de dollars, un montant théorique bien supérieur aux sommes réellement en jeu.",
+    "topic": "finance",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans un swap de taux, deux parties échangent des intérêts calculés sur un même montant, appelé notionnel.",
+      "Seule la différence entre le taux fixe et le taux variable est payée à chaque échéance.",
+      "Le swap protège d'une hausse des taux, mais prive aussi du gain si les taux baissent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le problème de départ",
+        "text": "Une entreprise a emprunté à taux variable. Si les taux montent, ses intérêts montent aussi. Elle préférerait savoir à l'avance ce qu'elle paiera. Renégocier son prêt n'est pas toujours possible. Elle peut alors signer, à côté de ce prêt, un contrat d'échange : le swap de taux d'intérêt."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le principe",
+        "text": "Deux parties se mettent d'accord sur un montant de référence, une durée, un taux fixe et un taux variable, souvent l'Euribor en Europe. L'une paie le taux fixe, l'autre le taux variable. Le montant de référence s'appelle le notionnel. Il sert seulement au calcul et n'est jamais versé. À chaque échéance, on compare les deux taux, et celui qui doit le plus paie la différence."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un exemple inventé, pour voir",
+        "text": "Prenons un notionnel de 10 millions d'euros et un taux fixe de 3 % par an. Si le taux variable monte à 4 %, l'entreprise qui paie le fixe reçoit l'écart : 1 %, soit 100 000 euros sur l'année. Cette somme compense la hausse de son emprunt. Si le taux variable tombe à 2 %, c'est elle qui verse 100 000 euros. Dans les deux cas, son coût reste proche de 3 %, hors marge de la banque."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des montants qui donnent le vertige",
+        "text": "Fin décembre 2025, le notionnel des swaps de taux atteignait 545 000 milliards de dollars, selon l'ISDA, l'association professionnelle du secteur. Cela représente 81,4 % des dérivés de taux négociés de gré à gré, c'est-à-dire directement entre les parties. Pour l'ensemble des dérivés de gré à gré, le notionnel était de 844 600 milliards, mais leur valeur de marché brute de 22 800 milliards seulement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché qui s'accélère",
+        "text": "La Banque des règlements internationaux (BRI) mesure les échanges tous les trois ans. En avril 2025, il s'est négocié en moyenne 7 900 milliards de dollars de dérivés de taux par jour, contre 5 000 milliards en avril 2022. L'euro est devenu la première monnaie de ce marché, avec 38 % des échanges, devant le dollar, à 31 %. Le Royaume-Uni en concentre environ la moitié."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les risques",
+        "text": "Celui qui s'est couvert renonce à profiter d'une évolution favorable des taux. Le swap vit aussi sa propre vie : si l'emprunt est remboursé plus tôt, le contrat continue, sauf à le dénouer, parfois à un coût élevé. Enfin, l'autre partie peut faire défaut. Pour réduire ce risque, la majorité des dérivés de taux passe par des chambres de compensation, qui s'intercalent entre l'acheteur et le vendeur."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Assurance ou pari ?",
+        "text": "Le même contrat peut servir à se protéger ou à spéculer. Tout dépend de ce qu'il y a en face. Avec un emprunt à couvrir, le swap réduit l'incertitude. Sans emprunt ni placement derrière, c'est un pari sur les taux."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Guichet.lu – L'échange de taux d'intérêt (interest rate swap)",
+        "url": "https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/risques/taux-interet/interest-rate-swap.html"
+      },
+      {
+        "label": "ISDA – Marchés dérivés de gré à gré, second semestre 2025",
+        "url": "https://www.isda.org/a/rGkiE/Key-Trends-in-the-Size-and-Composition-of-OTC-Derivatives-Markets-in-the-Second-Half-of-2025.pdf"
+      },
+      {
+        "label": "BRI – Enquête triennale 2025, dérivés de taux d'intérêt",
+        "url": "https://www.bis.org/statistics/rpfx25_ir.pdf"
+      },
+      {
+        "label": "BRI – OTC derivatives statistics at end-June 2025",
+        "url": "https://www.bis.org/publ/otc_hy2512.htm"
+      },
+      {
+        "label": "IG – Qu'est-ce qu'un swap et quelle est sa fonction ?",
+        "url": "https://www.ig.com/fr/strategies-de-trading/qu_est-ce-qu_un-swap-et-quelle-est-sa-fonction---210520"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "swap-en-quatre-etapes",
+        "kind": "explication",
+        "headline": "Un swap de taux en quatre étapes",
+        "source": {
+          "label": "Guichet.lu – L'échange de taux d'intérêt (interest rate swap)",
+          "url": "https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/risques/taux-interet/interest-rate-swap.html"
+        },
+        "asOf": "2026-12-27",
+        "imageQuery": "signing contract pen desk",
+        "steps": [
+          {
+            "label": "Accord",
+            "text": "Les deux parties fixent un montant de référence et une durée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Deux taux",
+            "text": "L'une s'engage sur un taux fixe, l'autre sur un taux variable.",
+            "nature": "fait"
+          },
+          {
+            "label": "Comparaison",
+            "text": "À chaque échéance, on compare les deux taux.",
+            "nature": "fait"
+          },
+          {
+            "label": "Règlement",
+            "text": "Seule la différence est versée. Le capital ne bouge pas.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "derives-taux-par-jour",
+        "kind": "comparaison",
+        "headline": "Les échanges quotidiens de dérivés de taux ont bondi en trois ans",
+        "source": {
+          "label": "BRI – Enquête triennale 2025, dérivés de taux d'intérêt",
+          "url": "https://www.bis.org/statistics/rpfx25_ir.pdf"
+        },
+        "asOf": "2025-04-30",
+        "note": "Dérivés de taux négociés de gré à gré, tous contrats confondus.",
+        "imageQuery": "trading room computer screens",
+        "items": [
+          {
+            "value": 5000,
+            "unit": "milliards de dollars",
+            "label": "Avril 2022",
+            "scope": "Monde, moyenne par jour",
+            "period": "avril 2022",
+            "decimals": 0
+          },
+          {
+            "value": 7900,
+            "unit": "milliards de dollars",
+            "label": "Avril 2025",
+            "scope": "Monde, moyenne par jour",
+            "period": "avril 2025",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "part-monnaies-derives-taux",
+        "kind": "comparaison",
+        "headline": "L'euro passe devant le dollar",
+        "source": {
+          "label": "BRI – Enquête triennale 2025, dérivés de taux d'intérêt",
+          "url": "https://www.bis.org/statistics/rpfx25_ir.pdf"
+        },
+        "asOf": "2025-04-30",
+        "imageQuery": "euro dollar banknotes",
+        "items": [
+          {
+            "value": 38,
+            "unit": "%",
+            "label": "Euro",
+            "scope": "Monde",
+            "period": "avril 2025",
+            "denominator": "échanges quotidiens de dérivés de taux de gré à gré",
+            "decimals": 0
+          },
+          {
+            "value": 31,
+            "unit": "%",
+            "label": "Dollar",
+            "scope": "Monde",
+            "period": "avril 2025",
+            "denominator": "échanges quotidiens de dérivés de taux de gré à gré",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un swap de taux ?",
+        "answer": "Un contrat où deux parties échangent des intérêts à taux fixe contre des intérêts à taux variable, calculés sur un même montant."
+      },
+      {
+        "question": "Qu'est-ce que le notionnel d'un swap ?",
+        "answer": "Le montant de référence qui sert à calculer les intérêts. Il n'est jamais versé."
+      },
+      {
+        "question": "Que paie-t-on à chaque échéance d'un swap de taux ?",
+        "answer": "Seulement la différence entre le taux fixe et le taux variable, appliquée au notionnel."
+      },
+      {
+        "question": "Quel est l'inconvénient d'un swap pour celui qui se couvre ?",
+        "answer": "Il renonce à profiter d'une évolution favorable des taux."
+      }
+    ]
+  },
+  {
+    "slug": "galvanisation-comment-une-fine-couche-de-zinc-empeche-l-acier-de-rouiller",
+    "title": "Galvanisation : comment une fine couche de zinc empêche l'acier de rouiller",
+    "summary": "Glissières d'autoroute, pylônes, charpentes : beaucoup d'acier est plongé dans du zinc fondu avant d'aller dehors. Le zinc fait écran, puis se laisse ronger à la place de l'acier si la couche est rayée. C'est le premier usage de ce métal dans le monde.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'acier nettoyé est trempé dans du zinc fondu à environ 450 °C, et les deux métaux forment des couches d'alliage.",
+      "Le zinc protège deux fois : il isole l'acier, puis se corrode à sa place en cas de rayure.",
+      "La durée de protection dépend surtout du lieu : elle est plus longue à la campagne qu'en zone industrielle."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le problème : la rouille",
+        "text": "Laissé dehors, l'acier rouille. Les dégâts de la corrosion coûtent cher : l'association américaine des galvaniseurs les estime à environ 3 % de la richesse produite chaque année aux États-Unis. La peinture protège, mais une rayure suffit à laisser entrer l'eau. L'industrie utilise donc une autre solution : le zinc."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un bain à 450 °C",
+        "text": "Avant le bain, la pièce est dégraissée, puis décapée à l'acide pour enlever la rouille. Elle passe ensuite dans une solution qui empêche l'acier de s'oxyder de nouveau. Puis elle plonge dans le zinc fondu. Ce métal fond à 419 °C, et le bain est en général maintenu entre 440 et 460 °C."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus qu'une peinture",
+        "text": "Dans le bain, le zinc réagit avec le fer de l'acier. Plusieurs couches d'alliage se forment, de plus en plus riches en zinc vers l'extérieur. Le revêtement est donc soudé à la pièce, et pas seulement posé dessus. Certaines de ces couches sont même plus dures que l'acier qu'elles recouvrent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le zinc se sacrifie",
+        "text": "Tant que la couche est intacte, elle isole l'acier de l'air et de l'eau. Si elle est rayée, une seconde protection prend le relais. Le zinc se corrode plus facilement que l'acier : il s'use donc en premier, et l'acier mis à nu reste protégé autour d'un petit défaut. On parle de protection cathodique, ou d'anode sacrificielle."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien de temps cela dure-t-il ?",
+        "text": "Avec le temps, le zinc se couvre d'une fine pellicule qui ralentit son usure. La vitesse dépend ensuite du lieu. Un fabricant français de fixations donne ces ordres de grandeur : 0,5 à 1,5 micromètre perdu par an à la campagne, 1,5 à 4 en bord de mer, 3 à 8 en zone industrielle. Un micromètre est un millième de millimètre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les limites",
+        "text": "Des pièces mal stockées, humides et sans air entre elles, peuvent se couvrir de « rouille blanche », un dépôt qui ne protège pas. Le ministère des Transports du Québec demande de rejeter les pièces quand le zinc est consommé et que des taches rouges apparaissent. Les gros défauts obligent à réparer ou à galvaniser de nouveau."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cela compte",
+        "text": "Environ 60 % du zinc utilisé dans le monde sert à la galvanisation, selon le gouvernement canadien. La demande de zinc suit donc de près la construction, les routes et l'automobile. La galvanisation a un coût au départ, mais elle réduit l'entretien. Son intérêt est le plus net pour les ouvrages difficiles à repeindre, comme un pylône ou un pont."
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Galvanizers Association – Galvanisation à chaud pour la protection contre la corrosion",
+        "url": "https://galvanizeit.org/uploads/publications/Galvanisation_a_Chaud_pour_la_Protection_Contre_la_Corrosion.pdf"
+      },
+      {
+        "label": "Émile Maurin – Fiche technique : galvanisation à chaud",
+        "url": "https://fixation.emile-maurin.fr/custom/docs/modele/70604_f1/galvanisation-chaud-pdf-150-ko-70604-lmod2.pdf"
+      },
+      {
+        "label": "Ministère des Transports du Québec – Guide de contrôle de la qualité de la galvanisation",
+        "url": "https://www.transports.gouv.qc.ca/fr/entreprises-partenaires/entreprises-reseaux-routier/guides-formulaires/documents-assurancequalite/guide-controle-qualite-galvanisation.pdf"
+      },
+      {
+        "label": "Ressources naturelles Canada – Faits sur le zinc",
+        "url": "https://natural-resources.canada.ca/minerals-mining/mining-data-statistics-analysis/minerals-metals-facts/zinc-facts"
+      },
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, zinc",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zinc.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quelle température galvanise-t-on l'acier à chaud ?",
+        "answer": "Dans un bain de zinc fondu en général maintenu entre 440 et 460 °C. Le zinc fond à 419 °C."
+      },
+      {
+        "question": "Pourquoi l'acier galvanisé résiste-t-il à une rayure ?",
+        "answer": "Le zinc se corrode plus facilement que l'acier : il s'use en premier et protège l'acier mis à nu autour d'un petit défaut."
+      },
+      {
+        "question": "Quel est le premier usage du zinc dans le monde ?",
+        "answer": "La galvanisation, avec environ 60 % des utilisations."
+      },
+      {
+        "question": "Qu'est-ce que la rouille blanche ?",
+        "answer": "Un dépôt qui se forme sur des pièces galvanisées mal stockées, dans l'humidité et sans air. Il ne protège pas."
+      }
+    ]
+  },
+  {
     "slug": "soudan-khartoum-denonce-une-declaration-de-guerre-de-l-ethiopie-qui-dement",
     "title": "Soudan : Khartoum dénonce une « déclaration de guerre » de l'Éthiopie, qui dément",
     "summary": "Le Soudan accuse l'Éthiopie d'avoir laissé des paramilitaires attaquer depuis son sol le poste-frontière de Gallabat, le 25 décembre 2026. Son ministre des Affaires étrangères parle de « déclaration de guerre ». Addis-Abeba rejette l'accusation et demande un cessez-le-feu. Le Conseil de sécurité de l'ONU doit se réunir en urgence le 28 décembre. Faits tirés de Sudan Tribune, d'IntelliNews, de Dawan Africa et de Koaci, qui citent notamment l'AFP et Al Jazeera.",

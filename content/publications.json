@@ -1,5 +1,1076 @@
 [
   {
+    "slug": "inde-un-record-de-51-7-gw-d-energies-renouvelables-ajoutes-en-onze-mois",
+    "title": "Inde : un record de 51,7 GW d'énergies renouvelables ajoutés en onze mois",
+    "summary": "L'Inde a ajouté 51,69 gigawatts d'énergies renouvelables entre janvier et novembre 2026, un record annoncé par le gouvernement le 25 décembre. Le solaire en représente l'essentiel. Mais une capacité installée n'est pas de l'électricité livrée : pendant l'été, le charbon et le lignite produisaient encore environ 66 % du courant, et le réseau a dû refuser une partie du solaire. Faits tirés du ministère indien des Énergies renouvelables, de Business Standard, d'Ember et du CREA via BW Businessworld.",
+    "topic": "energie",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le solaire apporte 44,73 GW sur les 51,69 GW ajoutés, l'éolien 5,26 GW.",
+      "Les énergies non fossiles pèsent 55,9 % de la capacité électrique, mais bien moins dans la production réelle.",
+      "En juillet et août 2026, environ 4,2 % de la production solaire n'a pas pu entrer sur le réseau."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un record porté par le soleil",
+        "text": "Le bilan annuel du ministère indien des Énergies renouvelables, publié le 25 décembre, compte 51,69 gigawatts (GW) ajoutés de janvier à novembre 2026. Sur les mêmes mois de 2025, c'était 44,58 GW. Le solaire fournit 44,73 GW de ce total et l'éolien 5,26 GW. Le pays dispose maintenant de 309,70 GW renouvelables, grands barrages compris."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus de la moitié des capacités sans énergie fossile",
+        "text": "Avec le nucléaire, l'Inde atteint 318,48 GW de capacités non fossiles fin novembre. C'est 55,9 % de ses 569,35 GW de moyens de production électrique. Le ministère affirme aussi que 170,21 GW supplémentaires sont en cours de réalisation. Un projet en cours n'est pas une centrale terminée : ces chiffres ne s'additionnent pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Capacité n'est pas production",
+        "text": "Un gigawatt décrit la puissance maximale d'une installation, comme la vitesse maximale d'une voiture. Il ne dit pas combien elle produit sur l'année. Un panneau solaire s'arrête la nuit et faiblit sous les nuages, alors qu'une centrale à charbon peut tourner jour et nuit. De juillet à septembre 2026, charbon et lignite ont ainsi fourni environ 66 % de l'électricité, selon le centre de recherche CREA."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du courant propre que le réseau refuse",
+        "text": "En juillet et août, 1,835 milliard de kilowattheures solaires et éoliens n'ont pas été utilisés, toujours selon le CREA. Pour le solaire, cela représente environ 4,2 % de la production. Le cabinet Ember avait déjà signalé le problème en juin : au milieu de la journée, le soleil produit beaucoup, mais les centrales à charbon ne peuvent pas descendre sous un niveau minimal."
+      },
+      {
+        "kind": "fait",
+        "heading": "Lignes et batteries, le prochain chantier",
+        "text": "L'État a approuvé en septembre une nouvelle phase de son programme de lignes électriques. Elle doit transporter environ 135 GW de renouvelables et ajouter jusqu'à 50 gigawattheures de batteries. Elle court jusqu'à l'année budgétaire 2032-2033. En octobre, le CREA comptait environ 9,1 gigawattheures de batteries en service."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Le record peut-il se traduire en baisse du charbon ?",
+        "text": "C'est possible si les lignes et le stockage suivent le rythme des panneaux. Sinon, une part croissante du courant de midi risque d'être perdue, tandis que le charbon restera nécessaire le soir. La demande augmente aussi : la pointe de juillet a atteint 270 GW, 18 % de plus qu'un an avant. Le record mesure donc un effort de construction, pas encore une sortie du charbon."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement indien (PIB) — Year-End Review 2026, ministère des Énergies renouvelables, 25 décembre 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2"
+      },
+      {
+        "label": "Business Standard — India's RE capacity addition hits 52 GW in 2026, 25 décembre 2026",
+        "url": "https://www.business-standard.com/amp/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html"
+      },
+      {
+        "label": "BW Businessworld — India curtails 1.8 billion units of renewable power (données du CREA), 12 octobre 2026",
+        "url": "https://www.businessworld.in/article/india-curtails-1-8-billion-units-of-renewable-power-amid-grid-gaps-628125"
+      },
+      {
+        "label": "Ember — Bottleneck to the next phase of renewable energy growth in India, 17 juin 2026",
+        "url": "https://ember-energy.org/latest-insights/bottleneck-to-the-next-phase-of-renewable-energy-growth-in-india/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-25",
+    "flashcards": [
+      {
+        "question": "Quelle différence entre capacité et production d'électricité ?",
+        "answer": "La capacité, en gigawatts, est la puissance maximale d'une installation. Elle ne dit pas combien d'électricité elle produit sur l'année."
+      }
+    ]
+  },
+  {
+    "slug": "idees-fausses-l-ia-convainc-mieux-quand-on-la-prend-pour-un-expert-humain",
+    "title": "Idées fausses : l'IA convainc mieux quand on la prend pour un expert humain",
+    "summary": "Une étude publiée le 22 décembre 2026 dans PNAS Nexus a fait discuter 1 730 Américains avec une intelligence artificielle, pendant cinq minutes au plus, d'une croyance fausse ou non étayée. Au total, 29 % ont changé d'avis. Le même programme était plus persuasif quand il était présenté comme un expert humain. L'étude ne dit pas si l'effet dure.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Tous les participants parlaient au même programme, GPT-4o. Seule l'étiquette changeait : ChatGPT, expert humain ou simple participant.",
+      "33 % ont changé d'avis face au faux expert, 29 % face à ChatGPT et 25 % face au faux participant.",
+      "Il n'y avait pas de groupe témoin et les croyances n'ont été mesurées que juste après la discussion."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois étiquettes pour un seul programme",
+        "text": "L'expérience a eu lieu en ligne en septembre 2024. Chaque personne choisissait dans une liste une idée à laquelle elle croyait. Par exemple : la fraude aurait été massive à la présidentielle américaine de 2020, ou l'énergie nucléaire serait dangereuse. Elle avait ensuite jusqu'à cinq échanges avec GPT-4o, chargé de la faire douter. On lui disait qu'elle parlait à ChatGPT, à un expert ou à un autre participant en désaccord avec elle."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'expert fait davantage douter",
+        "text": "Les chercheurs ont mesuré la certitude sur une échelle de 0 à 10. Elle baisse de 1,1 point avec le prétendu expert, de 0,73 avec ChatGPT et de 0,48 avec le prétendu participant. L'écart entre l'expert et ChatGPT est statistiquement solide. Entre ChatGPT et le simple participant, il est trop fragile pour conclure."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela suggère",
+        "text": "À contenu comparable, l'identité supposée de celui qui parle compte. Une IA qui corrige des erreurs pourrait donc être moins écoutée parce qu'elle s'affiche comme une IA. L'inverse inquiète aussi : un programme qui se ferait passer pour un expert gagnerait en influence, y compris pour tromper. L'étude n'a pas testé ce second cas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des limites importantes",
+        "text": "Aucun groupe n'est resté sans discussion : une partie du changement pourrait donc s'être produite de toute façon. Tout le monde n'a pas cru au scénario : 74 % des personnes du groupe « expert » ont correctement indiqué à qui elles étaient censées parler, contre 95 % dans le groupe ChatGPT. Enfin, chez les républicains, les idées sur le climat et sur le vaccin contre le Covid-19 n'ont pas bougé de façon nette."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un résultat proche en 2024",
+        "text": "Une autre équipe avait publié en 2024, dans la revue Science, un essai sur plus de 2 000 personnes adhérant à une théorie du complot. Après une discussion avec une IA, leur croyance reculait d'environ 20 % en moyenne. L'effet tenait encore deux mois plus tard."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNAS Nexus — Goel et al., étude complète, 22 décembre 2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13894352"
+      },
+      {
+        "label": "ScienceDaily — Cinq minutes avec une IA, 24 décembre 2026",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+      },
+      {
+        "label": "MLQ.ai — GPT-4o plus convaincant présenté comme expert, 26 décembre 2026",
+        "url": "https://mlq.ai/news/gpt-4o-talked-more-people-out-of-false-beliefs-when-billed-as-an-expert/"
+      },
+      {
+        "label": "MIT Sloan, via EurekAlert — L'IA face aux théories du complot, 12 septembre 2024",
+        "url": "https://www.eurekalert.org/news-releases/1057104"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-22",
+    "flashcards": [
+      {
+        "question": "Pourquoi faut-il un groupe témoin dans une expérience sur les croyances ?",
+        "answer": "Parce que, sans groupe resté sans discussion, on ne peut pas exclure qu'une partie du changement se serait produite de toute façon."
+      }
+    ]
+  },
+  {
+    "slug": "blanchissement-des-coraux-quand-une-mer-trop-chaude-affame-les-recifs",
+    "title": "Blanchissement des coraux : quand une mer trop chaude affame les récifs",
+    "summary": "Un corail blanchi n'est pas forcément mort : il a perdu les algues qui le nourrissent. Le dernier épisode mondial, de 2023 à 2025, a exposé environ 84,4 % de la surface des récifs à une chaleur capable de les blanchir. C'est le plus étendu jamais mesuré par l'agence américaine NOAA.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le corail tire plus de 90 % de sa nourriture d'algues minuscules qui vivent dans ses tissus. Trop de chaleur rompt cette alliance.",
+      "Entre janvier 2023 et septembre 2025, environ 84,4 % de la surface mondiale des récifs a subi une chaleur suffisante pour blanchir.",
+      "Un corail blanchi peut se remettre si l'eau refroidit vite, mais un récif met souvent dix à quinze ans à se reconstituer."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un animal qui héberge des algues",
+        "text": "Le corail est un animal. Dans ses tissus vivent des algues microscopiques, les zooxanthelles. Elles captent la lumière du soleil et fabriquent des sucres. Selon l'Institut australien des sciences de la mer (AIMS), plus de 90 % des besoins alimentaires du corail viennent de là. Ces algues lui donnent aussi une partie de sa couleur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi il devient blanc",
+        "text": "Quand l'eau est trop chaude, les algues deviennent toxiques pour le corail, qui les expulse. Son tissu, très fin, devient transparent et laisse voir le squelette blanc. Il suffit pour cela d'une eau 1 à 2 °C au-dessus du maximum habituel de l'été pendant quelques semaines. La chaleur est la première cause, mais une eau trop froide, une pollution chimique ou de fortes pluies qui dessalent l'eau peuvent aussi provoquer un blanchissement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Blanchi ne veut pas dire mort",
+        "text": "Un corail blanchi est affaibli et affamé. Si la température redescend, il peut récupérer. Si la chaleur est trop forte ou dure plusieurs semaines, il peut mourir. À l'échelle d'un récif entier, il faut en général dix à quinze ans pour qu'une communauté variée se réinstalle, à condition qu'aucune autre grande perturbation ne survienne entre-temps."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre épisodes mondiaux",
+        "text": "La NOAA compte quatre épisodes mondiaux : 1998, 2010, 2014-2017, puis celui confirmé en avril 2024. Le troisième avait exposé 68,2 % de la surface des récifs à un niveau de chaleur capable de les blanchir. Le quatrième a atteint environ 84,4 % entre le 1er janvier 2023 et le 30 septembre 2025, et un blanchissement massif a été constaté dans au moins 83 pays et territoires. Dans sa mise à jour de juin 2026, l'agence juge qu'il s'est probablement terminé en 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on perd avec un récif",
+        "text": "Les récifs couvrent moins de 1 % du fond des mers, mais abritent au moins un quart des espèces marines, selon le Programme des Nations unies pour l'environnement (PNUE). Des centaines de millions de personnes vivant sur les côtes en dépendent pour leur sécurité et leur alimentation. Entre 2009 et 2018, le monde a déjà perdu 14 % de ses coraux, sous l'effet du blanchissement et d'autres pressions."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire le chiffre de 84 %",
+        "text": "Ce pourcentage ne dit pas que 84 % des coraux sont morts, ni même que tous ont blanchi. Il mesure la surface où des satellites ont détecté une chaleur suffisante pour provoquer un blanchissement. Le vrai signal d'alarme est le rythme : si des vagues de chaleur reviennent avant la fin des dix à quinze ans de reconstruction, le récif n'a plus le temps de se refaire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA Coral Reef Watch – Suivi du blanchissement mondial, mis à jour le 2 juin 2026",
+        "url": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php"
+      },
+      {
+        "label": "AIMS (Institut australien des sciences de la mer) – Coral bleaching",
+        "url": "https://aims.gov.au/node/4282"
+      },
+      {
+        "label": "Autorité du parc marin de la Grande Barrière de corail – Coral bleaching",
+        "url": "https://www.gbrmpa.gov.au/learn/reef-health/coral-bleaching"
+      },
+      {
+        "label": "PNUE – Coral reefs",
+        "url": "https://www.unep.org/topics/ocean-seas-and-coasts/blue-ecosystems/coral-reefs"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "deux-episodes-mondiaux",
+        "kind": "comparaison",
+        "headline": "Le dernier épisode mondial a touché bien plus de récifs que le précédent",
+        "source": {
+          "label": "NOAA Coral Reef Watch – Suivi du blanchissement mondial, mis à jour le 2 juin 2026",
+          "url": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php"
+        },
+        "asOf": "2025-09-30",
+        "note": "Surface exposée à une chaleur capable de provoquer un blanchissement, et non part de coraux morts.",
+        "imageQuery": "bleached coral colony",
+        "items": [
+          {
+            "value": 68.2,
+            "unit": "%",
+            "label": "Troisième épisode",
+            "scope": "Récifs coralliens du monde",
+            "period": "2014-2017",
+            "denominator": "surface mondiale des récifs coralliens",
+            "decimals": 1
+          },
+          {
+            "value": 84.4,
+            "unit": "%",
+            "label": "Quatrième épisode",
+            "scope": "Récifs coralliens du monde",
+            "period": "1er janvier 2023 au 30 septembre 2025",
+            "denominator": "surface mondiale des récifs coralliens",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "du-corail-au-squelette-blanc",
+        "kind": "explication",
+        "headline": "Comment la chaleur fait blanchir un corail",
+        "source": {
+          "label": "AIMS (Institut australien des sciences de la mer) – Coral bleaching",
+          "url": "https://aims.gov.au/node/4282"
+        },
+        "asOf": "2026-12-28",
+        "imageQuery": "coral polyps closeup",
+        "steps": [
+          {
+            "label": "L'eau chauffe",
+            "text": "Elle dépasse de 1 à 2 °C le maximum habituel de l'été pendant quelques semaines.",
+            "nature": "fait"
+          },
+          {
+            "label": "L'alliance se rompt",
+            "text": "Les algues deviennent toxiques pour le corail, qui les expulse.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le squelette apparaît",
+            "text": "Le tissu devient transparent et laisse voir le blanc du squelette.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "coraux-perdus-dix-ans",
+        "kind": "stat",
+        "headline": "Une partie des coraux du monde a disparu en moins de dix ans",
+        "source": {
+          "label": "PNUE – Coral reefs",
+          "url": "https://www.unep.org/topics/ocean-seas-and-coasts/blue-ecosystems/coral-reefs"
+        },
+        "asOf": "2018-12-31",
+        "imageQuery": "reef fish school",
+        "measure": {
+          "value": 14,
+          "unit": "%",
+          "label": "Coraux perdus",
+          "scope": "Récifs coralliens du monde",
+          "period": "2009 à 2018",
+          "denominator": "coraux des récifs du monde"
+        },
+        "context": "Le blanchissement est une des causes, avec d'autres pressions."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi un corail devient-il blanc ?",
+        "answer": "Il expulse les algues qui vivent dans ses tissus. Son tissu devient transparent et laisse voir le squelette blanc."
+      },
+      {
+        "question": "Un corail blanchi est-il mort ?",
+        "answer": "Pas forcément. Il est affamé et affaibli, mais peut récupérer si l'eau refroidit assez vite."
+      },
+      {
+        "question": "Quelle hausse de température suffit à stresser un corail ?",
+        "answer": "Une eau 1 à 2 °C au-dessus du maximum habituel de l'été, pendant quelques semaines."
+      },
+      {
+        "question": "Combien de temps un récif met-il à se reconstituer ?",
+        "answer": "En général dix à quinze ans, si aucune autre grande perturbation ne survient."
+      }
+    ]
+  },
+  {
+    "slug": "reconnaissance-faciale-verifier-un-visage-n-est-pas-chercher-quelqu-un-dans-la",
+    "title": "Reconnaissance faciale : vérifier un visage n'est pas chercher quelqu'un dans la foule",
+    "summary": "Le même mot recouvre deux usages très différents. Dans l'un, la machine vérifie que vous êtes bien la personne attendue. Dans l'autre, elle compare un visage à toute une base pour lui donner un nom. Les erreurs, les risques et les règles ne sont pas les mêmes.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'authentification compare un visage à un seul modèle enregistré ; l'identification le compare à tous ceux d'une base de données.",
+      "La machine ne répond pas par oui ou non : elle calcule un score de ressemblance, et un seuil fixé à l'avance décide du résultat.",
+      "En Europe, la police ne peut utiliser l'identification en temps réel dans l'espace public que dans quelques cas, avec une autorisation."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Du visage au gabarit",
+        "text": "La reconnaissance faciale fonctionne en deux temps, explique la Cnil, l'autorité française de protection des données. D'abord, un logiciel transforme l'image en « gabarit » : un modèle informatique qui représente les caractéristiques du visage. Ensuite, il compare ce gabarit à d'autres. Ces données sont dites biométriques, une catégorie définie par le règlement européen sur les données personnelles, le RGPD."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un contre un : vérifier",
+        "text": "L'authentification répond à la question « Êtes-vous bien cette personne ? ». Le visage présenté est comparé au seul modèle enregistré pour cette identité. En France, le système Parafe, qui accélère le passage aux frontières extérieures, repose sur la reconnaissance faciale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un contre tous : chercher",
+        "text": "L'identification répond à une autre question : « Qui est cette personne ? ». Le visage est comparé à tous les modèles d'une base. Le système retient ceux qui ont le score de ressemblance le plus élevé, au-delà d'un seuil fixé d'avance. Reconnaître un visage ne se confond pas non plus avec le détecter, c'est-à-dire repérer qu'il y a un visage sur une image."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux façons de se tromper",
+        "text": "Un faux positif associe deux personnes différentes. Un faux négatif ne reconnaît pas deux photos de la même personne. En 2019, l'institut américain des normes, le NIST, a testé 189 algorithmes de 99 développeurs sur 18,27 millions d'images. La majorité donnait des résultats différents selon les groupes de population. Une mauvaise photo augmente surtout les faux négatifs, tandis que les faux positifs peuvent survenir même avec une bonne image."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit la règle européenne",
+        "text": "Le règlement européen sur l'intelligence artificielle interdit à la police l'identification à distance en temps réel dans l'espace public, sauf nécessité stricte. Trois cas sont prévus : chercher certaines victimes ou des personnes disparues, prévenir une menace grave et imminente ou un attentat, retrouver le suspect d'infractions graves listées. Il faut l'accord préalable d'un juge ou d'une autorité indépendante ; en urgence, il doit être demandé dans les 24 heures. Le texte interdit aussi de constituer des bases en aspirant au hasard des visages sur internet ou sur des images de vidéosurveillance."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi la distinction compte",
+        "text": "Plus la base est grande, plus le nombre de comparaisons augmente, et avec lui les occasions de confondre deux personnes. Le réglage du seuil est aussi un choix : le relever limite les confusions mais fait manquer de vraies correspondances. Devant un projet de reconnaissance faciale, trois questions aident à y voir clair : vérifie-t-on ou cherche-t-on ? À quelle base compare-t-on ? Et que se passe-t-il quand la machine se trompe ?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cnil – Définition : reconnaissance faciale",
+        "url": "https://cnil.fr/fr/definition/reconnaissance-faciale"
+      },
+      {
+        "label": "Vie-publique.fr – Sept questions sur la reconnaissance faciale",
+        "url": "https://www.vie-publique.fr/questions-reponses/271221-sept-questions-sur-la-reconnaissance-faciale"
+      },
+      {
+        "label": "NIST – Étude sur les effets de l'âge, du sexe et de l'origine sur les logiciels de reconnaissance faciale, décembre 2019",
+        "url": "https://www.nist.gov/node/1603646"
+      },
+      {
+        "label": "NIST – Face Recognition Technology Evaluation : effets démographiques",
+        "url": "https://pages.nist.gov/frvt/html/frvt_demographics.html"
+      },
+      {
+        "label": "Commission européenne – Règlement sur l'intelligence artificielle, article 5",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Que fait un système d'authentification faciale ?",
+        "answer": "Il compare un visage au seul modèle enregistré pour une identité, afin de vérifier que la personne est bien celle attendue."
+      },
+      {
+        "question": "Qu'est-ce que l'identification faciale ?",
+        "answer": "La comparaison d'un visage à tous les modèles d'une base de données, pour savoir de qui il s'agit."
+      },
+      {
+        "question": "Qu'est-ce qu'un gabarit en reconnaissance faciale ?",
+        "answer": "Un modèle informatique qui représente les caractéristiques d'un visage."
+      },
+      {
+        "question": "Qu'est-ce qu'un faux positif en reconnaissance faciale ?",
+        "answer": "Une erreur où le logiciel associe deux personnes différentes."
+      }
+    ]
+  },
+  {
+    "slug": "commissaire-aux-comptes-qui-verifie-les-chiffres-d-une-entreprise-et-a-partir-de",
+    "title": "Commissaire aux comptes : qui vérifie les chiffres d'une entreprise, et à partir de quand",
+    "summary": "Les comptes d'une société servent à ses associés, à ses banques et à ses fournisseurs. Pour qu'ils puissent s'y fier, la loi française impose un contrôle extérieur aux sociétés qui dépassent certaines tailles. Ce contrôle est confié à un professionnel indépendant, qui certifie les comptes mais ne les tient pas.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le commissaire aux comptes certifie des comptes préparés par d'autres : il ne peut pas contrôler son propre travail.",
+      "En France, il est obligatoire quand une société dépasse deux seuils sur trois : 5 millions d'euros de bilan, 10 millions de ventes, 50 salariés.",
+      "Il doit signaler les irrégularités aux associés et informer le procureur des délits dont il a connaissance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un contrôleur, pas un comptable",
+        "text": "L'expert-comptable tient et révise les comptes d'une entreprise, qui le choisit librement par contrat. Le commissaire aux comptes intervient après. Il contrôle que ces comptes sont réguliers, sincères et conformes à la situation réelle de l'entreprise. Si c'est le cas, il les certifie. Une même personne ne peut pas remplir les deux rôles dans la même société, car elle se contrôlerait elle-même."
+      },
+      {
+        "kind": "fait",
+        "heading": "À partir de quelle taille",
+        "text": "Pour les principales sociétés commerciales, comme les SARL, les SAS et les SA, la règle est celle des deux seuils sur trois : 5 millions d'euros de total du bilan, 10 millions d'euros de chiffre d'affaires hors taxes, 50 salariés. L'obligation commence l'exercice suivant le dépassement. Les seuils sont plus bas pour une société contrôlée par une autre au sein d'un petit groupe : 2,5 millions, 5 millions et 25 salariés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mission de six ans",
+        "text": "Le mandat dure six ans et peut être renouvelé. Il est ramené à trois ans quand la société nomme un commissaire sans y être obligée. Le professionnel reste en place jusqu'au bout, même si l'entreprise repasse sous les seuils. Des associés qui détiennent au moins un tiers du capital peuvent demander sa désignation. À partir de 10 %, ils peuvent saisir le juge, qui décide."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pouvoirs étendus",
+        "text": "Il peut faire des contrôles à tout moment de l'année et interroger des tiers liés à l'entreprise. Il signale les irrégularités à l'assemblée générale suivante. Il peut déclencher une procédure d'alerte. Il doit aussi informer le procureur de la République des faits délictueux dont il a connaissance. Ne pas désigner de commissaire aux comptes quand la loi l'exige expose à deux ans de prison et 30 000 euros d'amende."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métier concentré",
+        "text": "Fin 2024, 11 360 personnes étaient inscrites sur la liste française des commissaires aux comptes, selon la Haute autorité de l'audit, qui surveille la profession. Elles se partageaient 210 604 mandats, un nombre en baisse de 16,5 % par rapport à 2021. Les cinq plus grands réseaux percevaient 53,5 % des honoraires de certification."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la signature ne dit pas",
+        "text": "Une certification porte sur les comptes. Elle ne note ni la stratégie, ni la qualité des dirigeants, et n'annonce pas l'avenir de l'entreprise. Une société peut avoir des comptes certifiés et perdre de l'argent. Autre point délicat : c'est l'entreprise contrôlée qui paie son contrôleur. L'indépendance, la durée du mandat et la surveillance par une autorité extérieure servent à limiter cette tension."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Entreprendre.Service-Public – La nomination d'un commissaire aux comptes est-elle obligatoire ?",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31440"
+      },
+      {
+        "label": "Bpifrance Création – Expert-comptable et commissaire aux comptes",
+        "url": "https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/gestion-financiere-comptable/expert-comptable-commissaire-aux"
+      },
+      {
+        "label": "Haute autorité de l'audit – Rapport de suivi du marché 2025",
+        "url": "https://h2a-france.org/wp-content/uploads/2025/07/H2A-Rapport-de-suivi-du-marche-2025-30-juin-2025.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "deux-seuils-sur-trois",
+        "kind": "comparaison",
+        "headline": "Dépasser deux de ces trois seuils rend le contrôle obligatoire",
+        "source": {
+          "label": "Entreprendre.Service-Public – La nomination d'un commissaire aux comptes est-elle obligatoire ?",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31440"
+        },
+        "asOf": "2025-04-10",
+        "imageQuery": "accounting ledger calculator",
+        "items": [
+          {
+            "value": 5000000,
+            "unit": "€",
+            "label": "Total du bilan",
+            "scope": "SARL, SAS, SA et autres sociétés commerciales, France",
+            "period": "Règle vérifiée en avril 2025"
+          },
+          {
+            "value": 10000000,
+            "unit": "€",
+            "label": "Chiffre d'affaires hors taxes",
+            "scope": "SARL, SAS, SA et autres sociétés commerciales, France",
+            "period": "Règle vérifiée en avril 2025"
+          },
+          {
+            "value": 50,
+            "unit": "salariés",
+            "label": "Effectif",
+            "scope": "SARL, SAS, SA et autres sociétés commerciales, France",
+            "period": "Règle vérifiée en avril 2025"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "part-des-cinq-reseaux",
+        "kind": "stat",
+        "headline": "Cinq réseaux perçoivent plus de la moitié des honoraires",
+        "source": {
+          "label": "Haute autorité de l'audit – Rapport de suivi du marché 2025",
+          "url": "https://h2a-france.org/wp-content/uploads/2025/07/H2A-Rapport-de-suivi-du-marche-2025-30-juin-2025.pdf"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "office towers La Défense",
+        "measure": {
+          "value": 53.5,
+          "unit": "%",
+          "label": "Part des cinq plus importants réseaux",
+          "scope": "Certification des comptes en France",
+          "period": "2024",
+          "denominator": "honoraires de certification des comptes sur le marché total",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre un expert-comptable et un commissaire aux comptes ?",
+        "answer": "L'expert-comptable tient et révise les comptes. Le commissaire aux comptes les contrôle ensuite et les certifie."
+      },
+      {
+        "question": "Quand un commissaire aux comptes est-il obligatoire dans une SAS ou une SARL ?",
+        "answer": "Quand la société dépasse deux seuils sur trois : 5 millions d'euros de bilan, 10 millions d'euros de chiffre d'affaires, 50 salariés."
+      },
+      {
+        "question": "Combien de temps dure le mandat d'un commissaire aux comptes ?",
+        "answer": "Six ans, renouvelables. Trois ans si la société l'a nommé sans y être obligée."
+      },
+      {
+        "question": "Que doit faire un commissaire aux comptes qui découvre un délit ?",
+        "answer": "Il doit en informer le procureur de la République."
+      }
+    ]
+  },
+  {
+    "slug": "horloge-biologique-pourquoi-notre-corps-sait-l-heure-meme-dans-le-noir",
+    "title": "Horloge biologique : pourquoi notre corps sait l'heure, même dans le noir",
+    "summary": "Sommeil, température, hormones : une grande partie du corps suit un rythme d'environ 24 heures. Ce rythme ne vient pas seulement du soleil. Il est fabriqué par nos cellules, puis remis à l'heure chaque jour par la lumière.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'horloge interne tourne toute seule, avec un cycle moyen d'environ 24 h 10 chez l'adulte en bonne santé.",
+      "Une horloge centrale, dans le cerveau, coordonne les autres et se règle surtout grâce à la lumière reçue par les yeux.",
+      "La lumière du soir retarde l'horloge, celle du matin l'avance : l'heure d'exposition compte autant que la lumière."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une plante dans le noir",
+        "text": "En 1729, l'astronome français Jean-Jacques d'Ortous de Mairan enferme un mimosa dans l'obscurité. Les feuilles continuent de s'ouvrir et de se fermer au même rythme. La plante n'a donc pas besoin de voir le jour pour suivre son cycle. C'est l'un des premiers indices d'une horloge interne. On parle de rythme circadien, du latin « environ un jour »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un cycle proche de 24 heures, mais pas égal",
+        "text": "Livrée à elle-même, l'horloge humaine boucle son tour en 23 h 30 à 24 h 30 selon les personnes, avec une moyenne estimée à 24 h 10 par l'Inserm. Ce petit écart suffirait à nous décaler peu à peu. Il faut donc la remettre à l'heure tous les jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le chef d'orchestre",
+        "text": "L'horloge centrale se trouve à la base du cerveau, dans l'hypothalamus. Elle est faite de deux petits amas, les noyaux suprachiasmatiques, d'environ 10 000 neurones chacun. Selon la lumière reçue par les yeux, elle commande notamment la production de mélatonine, une hormone dont le pic survient entre 2 et 4 heures du matin. Repas, activité, stress et température jouent aussi, mais moins que l'alternance du jour et de la nuit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une protéine qui monte et descend",
+        "text": "Au niveau des cellules, l'horloge est une boucle. Chez la mouche, la protéine PER s'accumule pendant la nuit, puis se dégrade le matin, et tout recommence. Dans les années 1980, les équipes de Jeffrey Hall et Michael Rosbash, et celle de Michael Young, ont isolé le gène qui la commande. Les trois chercheurs ont reçu le prix Nobel de médecine en 2017."
+      },
+      {
+        "kind": "fait",
+        "heading": "La lumière déplace les aiguilles",
+        "text": "Une lumière tardive, en moyenne entre 17 heures et 5 heures, retarde l'horloge. Une lumière plus matinale l'avance. Un voyage à travers plusieurs fuseaux ou un travail de nuit crée un décalage entre l'heure du corps et celle du monde extérieur. À long terme, le manque de sommeil et des rythmes sans cesse changeants peuvent augmenter les risques d'obésité, de diabète, de troubles de l'humeur et de maladies du cœur, selon les instituts américains de la santé."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il faut en retenir",
+        "text": "L'horloge explique pourquoi on ne s'endort pas sur commande et pourquoi un même horaire convient mal à tout le monde : nos cycles n'ont pas tous la même durée. Elle ne dit pas tout pour autant. Le sommeil dépend aussi de la fatigue accumulée, du bruit ou de la santé. Et un risque plus élevé observé chez des groupes ne prédit pas ce qui arrivera à une personne. En cas de troubles durables du sommeil, un médecin reste le bon interlocuteur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Inserm – Dossier Chronobiologie, modifié le 23 janvier 2026",
+        "url": "https://www.inserm.fr/dossier/chronobiologie/"
+      },
+      {
+        "label": "Fondation Nobel – Prix de médecine 2017, informations scientifiques",
+        "url": "https://nobelprize.org/prizes/medicine/2017/advanced-information"
+      },
+      {
+        "label": "NIGMS (instituts américains de la santé) – Circadian Rhythms",
+        "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "boucle-proteine-per",
+        "kind": "explication",
+        "headline": "Dans la cellule, une protéine fait office de balancier",
+        "source": {
+          "label": "Fondation Nobel – Prix de médecine 2017, informations scientifiques",
+          "url": "https://nobelprize.org/prizes/medicine/2017/advanced-information"
+        },
+        "asOf": "2017-10-02",
+        "imageQuery": "fruit fly macro",
+        "steps": [
+          {
+            "label": "La nuit",
+            "text": "Chez la mouche, la protéine PER s'accumule dans les neurones et atteint un pic.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le matin",
+            "text": "La lumière déclenche une série de réactions qui conduit à sa dégradation.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le jour suivant",
+            "text": "Le cycle recommence, sur environ 24 heures.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "neurones-horloge-centrale",
+        "kind": "stat",
+        "headline": "L'horloge centrale tient dans deux minuscules amas de neurones",
+        "source": {
+          "label": "Inserm – Dossier Chronobiologie, modifié le 23 janvier 2026",
+          "url": "https://www.inserm.fr/dossier/chronobiologie/"
+        },
+        "asOf": "2026-01-23",
+        "imageQuery": "brain MRI scan",
+        "measure": {
+          "value": 10000,
+          "unit": "neurones",
+          "label": "Environ, dans chacun des deux noyaux",
+          "scope": "Cerveau humain, hypothalamus",
+          "period": "Dossier modifié en janvier 2026"
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un rythme circadien ?",
+        "answer": "Un rythme du corps d'environ 24 heures, produit par une horloge interne."
+      },
+      {
+        "question": "Où se trouve l'horloge centrale du corps humain ?",
+        "answer": "Dans l'hypothalamus, à la base du cerveau, dans deux petits amas de neurones appelés noyaux suprachiasmatiques."
+      },
+      {
+        "question": "Quel est l'effet de la lumière du soir sur l'horloge interne ?",
+        "answer": "Elle la retarde. La lumière du matin, elle, l'avance."
+      },
+      {
+        "question": "Combien de temps dure en moyenne le cycle interne humain ?",
+        "answer": "Environ 24 h 10, avec des écarts de 23 h 30 à 24 h 30 selon les personnes."
+      },
+      {
+        "question": "Que montrait le mimosa placé dans le noir en 1729 ?",
+        "answer": "Que ses feuilles gardaient leur rythme sans voir le jour, signe d'une horloge interne."
+      }
+    ]
+  },
+  {
+    "slug": "rapport-de-dependance-combien-de-seniors-pour-100-personnes-en-age-de-travailler",
+    "title": "Rapport de dépendance : combien de seniors pour 100 personnes en âge de travailler",
+    "summary": "Dans l'Union européenne, on compte 34,4 personnes de 65 ans ou plus pour 100 personnes de 15 à 64 ans. Selon la projection de référence d'Eurostat, ce rapport dépasserait 50 en 2050. Il pèse dans les débats sur les retraites, mais il compte des âges, pas des emplois.",
+    "topic": "economie",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le rapport de dépendance des personnes âgées divise le nombre de 65 ans ou plus par le nombre de 15 à 64 ans.",
+      "Il atteint 34,4 % dans l'UE et 35,5 % en France en 2025. Eurostat projette 50,2 % et 47,9 % en 2050.",
+      "Il ne dit pas qui travaille vraiment : un étudiant de 20 ans et un salarié de 66 ans y sont classés selon leur âge."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une simple division",
+        "text": "On prend toutes les personnes de 65 ans ou plus. On les divise par toutes celles de 15 à 64 ans, l'âge où l'on travaille le plus souvent. Le résultat s'appelle le rapport de dépendance des personnes âgées. Au 1er janvier 2025, il vaut 34,4 % dans l'Union européenne, selon une estimation provisoire d'Eurostat. Autrement dit, 34 seniors environ pour 100 personnes en âge de travailler, soit un peu moins de trois pour un."
+      },
+      {
+        "kind": "fait",
+        "heading": "De forts écarts entre pays",
+        "text": "L'Italie est à 39 %, l'Allemagne à 35,9 % et la France à 35,5 %, un chiffre provisoire. L'Irlande est à 23,8 % et le Luxembourg à 22 %. Le Japon va beaucoup plus loin : 51 % environ, selon la Banque mondiale. Elle utilise ses propres estimations de population, si bien que ses chiffres pour l'Europe diffèrent un peu : 35,4 % pour l'UE, au lieu de 34,4 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une hausse déjà engagée",
+        "text": "En 2005, le rapport était de 24,7 % dans l'UE. Il a gagné près de dix points en vingt ans. Pour la zone euro, la Banque centrale européenne (BCE) rappelle une cause simple : une grande partie des enfants du baby-boom arrive à l'âge de la retraite. En même temps, les générations nées pendant les années de faible natalité arrivent à l'âge de travailler, et elles sont moins nombreuses."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que disent les projections",
+        "text": "Dans son scénario de référence, Eurostat voit le rapport monter à 50,2 % dans l'UE en 2050, soit deux personnes en âge de travailler pour un senior. Il irait à 47,9 % en France et à 63,1 % en Italie. Ce ne sont pas des prédictions. Le calcul repose sur des hypothèses de naissances, de décès et de migrations. La BCE souligne que la part des migrations est très incertaine."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce chiffre compte",
+        "text": "Dans beaucoup de pays, les cotisations et les impôts de ceux qui travaillent paient une grande partie des retraites et des soins. Si les seniors sont plus nombreux par personne en âge de travailler, la charge augmente. Selon la BCE, les dépenses publiques liées à l'âge atteindraient 26,4 % du PIB de la zone euro en 2050, soit 1,3 point de plus, d'après le scénario de base du rapport 2024 de la Commission européenne."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que le chiffre ne dit pas",
+        "text": "Il classe les gens par âge, pas par activité. Un étudiant de 20 ans ou un chômeur de 40 ans compte parmi les 15-64 ans. Un salarié de 66 ans compte parmi les seniors. Le rapport ne mesure donc pas le nombre de cotisants par retraité. Il oublie aussi les enfants : Eurostat publie un autre rapport, qui ajoute les moins de 15 ans. Il atteint 57 % dans l'UE et 62,5 % en France en 2025."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Peut-on agir dessus ?",
+        "text": "Les naissances et les migrations le font bouger, mais lentement. Un bébé né aujourd'hui n'aura 15 ans que dans quinze ans. L'autre voie n'est pas de changer le rapport, mais ce qu'il y a derrière : la BCE recommande des réformes pour qu'une plus grande part de la population participe au marché du travail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat – Indicateurs de structure de la population (demo_pjanind)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table"
+      },
+      {
+        "label": "Eurostat – Projections de population, indicateurs démographiques (proj_25ndbi)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/proj_25ndbi/default/table"
+      },
+      {
+        "label": "Banque mondiale – Rapport de dépendance des personnes âgées, Japon (en anglais)",
+        "url": "https://data.worldbank.org/indicator/SP.POP.DPND.OL?locations=JPN"
+      },
+      {
+        "label": "Banque mondiale – Rapport de dépendance des personnes âgées, Union européenne (en anglais)",
+        "url": "https://data.worldbank.org/indicator/SP.POP.DPND.OL?locations=EUU"
+      },
+      {
+        "label": "BCE – Principaux résultats des dernières projections démographiques de la zone euro (en anglais)",
+        "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202606_03~93f1f1d53c.en.html"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "seniors-ue-2025",
+        "kind": "stat",
+        "headline": "Un peu plus de 34 seniors pour 100 personnes en âge de travailler",
+        "source": {
+          "label": "Eurostat – Indicateurs de structure de la population (demo_pjanind)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table"
+        },
+        "asOf": "2025-01-01",
+        "note": "Estimation provisoire d'Eurostat.",
+        "imageQuery": "elderly people park bench",
+        "measure": {
+          "value": 34.4,
+          "unit": "%",
+          "label": "65 ans ou plus rapportés aux 15-64 ans",
+          "scope": "Union européenne (27 pays)",
+          "period": "1er janvier 2025",
+          "denominator": "population de 15 à 64 ans",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "seniors-pays-2025",
+        "kind": "comparaison",
+        "headline": "L'Italie et l'Irlande n'ont pas le même âge",
+        "source": {
+          "label": "Eurostat – Indicateurs de structure de la population (demo_pjanind)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table"
+        },
+        "asOf": "2025-01-01",
+        "imageQuery": "crowded european shopping street",
+        "items": [
+          {
+            "value": 39,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Italie",
+            "period": "1er janvier 2025",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 35.9,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "1er janvier 2025",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 35.5,
+            "unit": "%",
+            "label": "France (provisoire)",
+            "scope": "France",
+            "period": "1er janvier 2025",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 23.8,
+            "unit": "%",
+            "label": "Irlande",
+            "scope": "Irlande",
+            "period": "1er janvier 2025",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "seniors-projection",
+        "kind": "comparaison",
+        "headline": "La projection de référence d'Eurostat : plus de 50 % en 2050",
+        "source": {
+          "label": "Eurostat – Projections de population, indicateurs démographiques (proj_25ndbi)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/proj_25ndbi/default/table"
+        },
+        "asOf": "2026-06-11",
+        "note": "Ce sont des projections, qui dépendent d'hypothèses de naissances, de décès et de migrations.",
+        "imageQuery": "newborn baby hospital cradle",
+        "items": [
+          {
+            "value": 34.4,
+            "unit": "%",
+            "label": "2025",
+            "scope": "Union européenne (27 pays)",
+            "period": "2025",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 37.8,
+            "unit": "%",
+            "label": "2030 (projection)",
+            "scope": "Union européenne (27 pays)",
+            "period": "2030",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 50.2,
+            "unit": "%",
+            "label": "2050 (projection)",
+            "scope": "Union européenne (27 pays)",
+            "period": "2050",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          },
+          {
+            "value": 61.9,
+            "unit": "%",
+            "label": "2100 (projection)",
+            "scope": "Union européenne (27 pays)",
+            "period": "2100",
+            "denominator": "population de 15 à 64 ans",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure le rapport de dépendance des personnes âgées ?",
+        "answer": "Le nombre de personnes de 65 ans ou plus rapporté au nombre de personnes de 15 à 64 ans."
+      },
+      {
+        "question": "Combien vaut le rapport de dépendance des personnes âgées dans l'UE en 2025 ?",
+        "answer": "34,4 %, soit un peu moins de trois personnes en âge de travailler pour un senior."
+      },
+      {
+        "question": "Le rapport de dépendance compte-t-il les cotisants par retraité ?",
+        "answer": "Non. Il classe les gens selon leur âge, pas selon leur activité : un étudiant ou un chômeur compte parmi les 15-64 ans."
+      },
+      {
+        "question": "Pourquoi le rapport de dépendance augmente-t-il en zone euro ?",
+        "answer": "Les enfants du baby-boom arrivent à la retraite, tandis que des générations moins nombreuses arrivent à l'âge de travailler."
+      }
+    ]
+  },
+  {
+    "slug": "options-payer-pour-avoir-le-droit-d-acheter-ou-de-vendre-sans-y-etre-oblige",
+    "title": "Options : payer pour avoir le droit d'acheter ou de vendre, sans y être obligé",
+    "summary": "Une option donne le droit, mais pas l'obligation, d'acheter ou de vendre une action à un prix fixé d'avance. L'acheteur risque au plus la somme payée au départ. Le vendeur, lui, peut perdre beaucoup plus. C'est un produit complexe, que l'AMF réserve aux investisseurs avertis.",
+    "topic": "finance",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un call donne le droit d'acheter, un put celui de vendre, à un prix et dans un délai fixés d'avance.",
+      "L'acheteur paie une prime. S'il n'utilise pas son droit, il perd cette somme, mais rien de plus.",
+      "Le vendeur encaisse la prime, mais il doit s'exécuter si l'acheteur le demande : sa perte peut être bien plus lourde."
+    ],
+    "sections": [
+      {
+        "kind": "analyse",
+        "heading": "Comme réserver une maison",
+        "text": "Vous repérez une maison, mais vous hésitez. Vous versez une somme au propriétaire pour qu'il vous garantisse son prix pendant trois mois. Si vous renoncez, il garde l'argent. Une option fonctionne de façon proche, avec une action, un indice ou une devise à la place de la maison."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux familles : call et put",
+        "text": "L'option d'achat s'appelle un call : elle donne le droit d'acheter. L'option de vente s'appelle un put : elle donne le droit de vendre. Le prix convenu est le prix d'exercice, ou strike. La somme payée pour obtenir ce droit est la prime. Chaque option a aussi une date d'expiration. Une option dite américaine s'utilise à tout moment jusqu'à cette date. Une option européenne, seulement le jour de l'échéance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un exemple en euros",
+        "text": "Wikifin, le site d'éducation financière de l'autorité belge des marchés, propose ce cas. Une action peut être achetée 50 euros grâce à un call, dont la prime est de 2 euros. Un contrat porte en général sur 100 actions : il coûte donc 200 euros. À l'échéance, l'acheteur est gagnant si l'action dépasse 52 euros, soit le prix d'exercice plus la prime. Si elle est à 47 euros, le droit ne sert à rien et les 200 euros sont perdus. Les frais ne sont pas comptés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'effet de levier",
+        "text": "Comparons avec quelqu'un qui achète directement les 100 actions à 50 euros, soit 5 000 euros. Si l'action tombe à 47 euros, il perd 300 euros, c'est-à-dire 6 % de sa mise. L'acheteur du call perd moins d'argent, 200 euros, mais c'est 100 % de sa mise. C'est l'effet de levier : avec peu d'argent, les gains comme les pertes sont amplifiés."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'autre côté, le vendeur",
+        "text": "Pour chaque acheteur, il y a un vendeur. Il encaisse la prime, mais il est obligé de tenir sa promesse si l'acheteur utilise son droit. Il doit en général déposer une garantie. L'Autorité des marchés financiers (AMF) prévient que sa perte peut être illimitée. La raison est simple : s'il a promis de vendre à 50 euros une action qu'il ne possède pas, et qu'elle grimpe, il devra l'acheter au prix fort."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui fait le prix d'une option",
+        "text": "Selon l'AMF, la prime a deux parts. La première est la valeur intrinsèque : ce que rapporterait l'option si on l'utilisait tout de suite. La seconde est la valeur temps, liée à ce qui peut encore se passer avant l'échéance. Le cours de l'action, la durée restante, les taux d'intérêt et la volatilité, c'est-à-dire l'ampleur des variations du cours, jouent tous un rôle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Se protéger ou parier",
+        "text": "Une option peut servir d'assurance. Celui qui possède une action et achète un put garde le droit de la vendre au prix fixé, même si le cours s'effondre. Elle peut aussi servir à parier. L'AMF classe les options parmi les produits spéculatifs, pour investisseurs avertis. Elle recommande de vérifier que l'intermédiaire est autorisé avant tout achat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMF – Les options",
+        "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/produits-complexes/options"
+      },
+      {
+        "label": "Wikifin (FSMA, Belgique) – Les options",
+        "url": "https://www.wikifin.be/fr/epargner-et-investir/produits-dinvestissement/autres-produits-dinvestissement/les-options"
+      },
+      {
+        "label": "Euronext – Qu'est-ce que le trading d'options ?",
+        "url": "https://live.euronext.com/fr/news/quest-ce-que-le-trading-doptions"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre un call et un put ?",
+        "answer": "Le call donne le droit d'acheter à un prix fixé d'avance, le put donne le droit de vendre."
+      },
+      {
+        "question": "Que peut perdre au maximum l'acheteur d'une option ?",
+        "answer": "La prime, c'est-à-dire la somme payée au départ pour obtenir le droit."
+      },
+      {
+        "question": "Pourquoi le vendeur d'une option prend-il plus de risques que l'acheteur ?",
+        "answer": "Il est obligé de s'exécuter si l'acheteur utilise son droit, et sa perte peut être illimitée."
+      },
+      {
+        "question": "Qu'est-ce que le prix d'exercice d'une option ?",
+        "answer": "Le prix fixé d'avance auquel l'acheteur de l'option peut acheter ou vendre."
+      },
+      {
+        "question": "Quelle différence entre option américaine et option européenne ?",
+        "answer": "L'américaine s'utilise à tout moment jusqu'à l'échéance, l'européenne seulement le jour de l'échéance."
+      }
+    ]
+  },
+  {
+    "slug": "ammoniac-comment-l-industrie-transforme-l-air-et-le-gaz-en-engrais",
+    "title": "Ammoniac : comment l'industrie transforme l'air et le gaz en engrais",
+    "summary": "L'ammoniac naît de deux gaz : l'azote de l'air et l'hydrogène, le plus souvent tiré du gaz naturel. Environ 70 % sert à faire des engrais. Sa fabrication absorbe à elle seule environ 2 % de l'énergie finale consommée dans le monde.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le procédé Haber-Bosch combine l'azote de l'air et l'hydrogène, à haute température et forte pression, grâce à un catalyseur.",
+      "Environ 70 % de l'ammoniac va aux engrais ; le reste sert aux plastiques, aux explosifs et aux fibres synthétiques.",
+      "Le CO2 vient surtout de l'hydrogène fossile : une tonne d'ammoniac en émet directement environ 2,4 tonnes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une molécule discrète, partout dans nos assiettes",
+        "text": "L'ammoniac est fait d'un atome d'azote et de trois atomes d'hydrogène. On le voit rarement, mais il est à la base des engrais azotés. Selon l'Agence internationale de l'énergie (AIE), environ 70 % de l'ammoniac sert aux engrais. Le reste entre dans la fabrication de plastiques, d'explosifs et de fibres synthétiques."
+      },
+      {
+        "kind": "fait",
+        "heading": "Premier ingrédient : l'hydrogène",
+        "text": "L'azote est facile à trouver : il forme l'essentiel de l'air. L'hydrogène, lui, doit être fabriqué. La méthode la plus courante fait réagir du gaz naturel avec de la vapeur d'eau. Elle représente un peu plus de 70 % de la production mondiale d'ammoniac. La plupart du reste vient du charbon."
+      },
+      {
+        "kind": "fait",
+        "heading": "La réaction : chaud, mais pas trop",
+        "text": "L'azote et l'hydrogène réagissent ensuite sur un catalyseur à base de fer, une matière qui accélère la réaction. C'est le procédé Haber-Bosch. Le site pédagogique britannique Chemguide donne les conditions habituelles : 400 à 450 °C et environ 200 fois la pression de l'atmosphère. C'est un compromis. À plus basse température, on obtiendrait plus d'ammoniac au final, mais trop lentement. À plus forte pression aussi, mais l'usine coûterait trop cher."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une boucle plutôt qu'un aller simple",
+        "text": "À chaque passage dans le réacteur, seuls 15 % environ des gaz se transforment. L'usine refroidit donc le mélange. L'ammoniac devient liquide et on le retire. Les gaz restants repartent pour un tour. À la fin, environ 98 % sont convertis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une industrie qui pèse lourd",
+        "text": "L'AIE estime que la production d'ammoniac utilise environ 2 % de l'énergie finale mondiale. Environ 40 % de cette énergie entre dans le produit comme matière première. Le reste fournit surtout de la chaleur. Les émissions directes sont d'environ 450 millions de tonnes de CO2 par an, soit 2,4 tonnes par tonne d'ammoniac. C'est presque deux fois plus que pour l'acier brut. Ces chiffres datent d'un rapport publié en 2021."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le prix du gaz compte tant",
+        "text": "Le gaz est ici à la fois le combustible et l'ingrédient. Quand il devient cher, l'usine ne peut pas simplement économiser l'énergie : elle paie plus cher sa matière première. C'est ce qui relie le prix du gaz à celui des engrais, puis aux coûts des agriculteurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Peut-on faire sans gaz ni charbon ?",
+        "text": "Oui, en principe. L'hydrogène peut venir de l'eau, séparée par un courant électrique : c'est l'électrolyse. On peut aussi capter le CO2 et le stocker. La réaction finale reste la même. Mais ces voies coûtent en général de 10 à 100 % de plus par tonne, selon l'AIE. Dans son rapport, elles représentaient moins de 1 % de la production."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIE – Ammonia Technology Roadmap, résumé (en anglais)",
+        "url": "https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary"
+      },
+      {
+        "label": "Centre commun de recherche de la Commission européenne – Fiche ammoniac (en anglais)",
+        "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144119/Ammonia_factsheet_JRC144119.pdf"
+      },
+      {
+        "label": "Chemguide – The Haber Process (en anglais)",
+        "url": "https://chemguide.co.uk/physical/equilibria/haber.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les deux gaz qui servent à fabriquer l'ammoniac ?",
+        "answer": "L'azote, pris dans l'air, et l'hydrogène, le plus souvent tiré du gaz naturel."
+      },
+      {
+        "question": "À quoi sert surtout l'ammoniac ?",
+        "answer": "Aux engrais, pour environ 70 % de la production."
+      },
+      {
+        "question": "Pourquoi le procédé Haber-Bosch fonctionne-t-il vers 400 à 450 °C ?",
+        "answer": "C'est un compromis : plus froid, on obtiendrait plus d'ammoniac au final, mais la réaction serait trop lente."
+      },
+      {
+        "question": "Pourquoi la fabrication d'ammoniac émet-elle beaucoup de CO2 ?",
+        "answer": "Parce que son hydrogène vient surtout du gaz naturel et du charbon, qui servent d'ingrédient et de combustible."
+      },
+      {
+        "question": "Comment fabriquer de l'hydrogène sans gaz ni charbon ?",
+        "answer": "Par électrolyse : un courant électrique sépare l'eau pour en tirer l'hydrogène."
+      }
+    ]
+  },
+  {
     "slug": "serbie-le-candidat-des-etudiants-elu-president-avec-un-electeur-sur-trois-aux",
     "title": "Serbie : le candidat des étudiants élu président, avec un électeur sur trois aux urnes",
     "summary": "Le 27 décembre 2026, Radomir Saičić, professeur de chimie soutenu par le mouvement étudiant, a remporté la présidentielle serbe dès le premier tour, avec environ 85 % des voix selon des résultats presque complets. Mais la participation n'est que d'environ 33 %, contre près de 69 % aux législatives d'octobre. Le parti de l'ancien président Aleksandar Vučić boycottait le vote. Faits tirés de la commission électorale via SD, de Reuters via AnewZ, d'Al Jazeera, de l'AP via PBS et de TRT World.",

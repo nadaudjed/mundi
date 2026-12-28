@@ -1,5 +1,681 @@
 [
   {
+    "slug": "afrique-subsaharienne-pres-d-un-jeune-enfant-sur-deux-absent-de-l-etat-civil",
+    "title": "Afrique subsaharienne : près d'un jeune enfant sur deux absent de l'état civil",
+    "summary": "Être inscrit à l'état civil est la première preuve d'identité. En Afrique subsaharienne, seuls 51 % des enfants de moins de cinq ans le sont, selon l'Unicef. Les écarts sont immenses d'une région à l'autre, et plusieurs pays montrent que le retard peut se rattraper.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Environ 90 millions d'enfants de moins de cinq ans ne sont pas enregistrés en Afrique subsaharienne, plus de la moitié du total mondial.",
+      "L'enregistrement atteint 88 % en Afrique australe, mais 41 % en Afrique de l'Est comme en Afrique centrale.",
+      "Le coût, la distance et la méconnaissance de la démarche freinent les familles. Inscrire les bébés là où ils naissent aide à y remédier."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Naître et être enregistré, deux choses distinctes",
+        "text": "L'enregistrement est l'inscription officielle de la naissance par l'État. L'acte de naissance est le document qui le prouve. On peut donc être inscrit sans avoir le papier : c'est le cas de 21 millions de jeunes enfants d'Afrique subsaharienne. Avec les 90 millions qui ne sont pas inscrits du tout, plus de 110 millions d'enfants de moins de cinq ans n'ont pas d'acte de naissance."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi ce papier change une vie",
+        "text": "L'acte prouve l'âge et l'identité. Selon l'Unicef, il peut aider à protéger un enfant du travail précoce, du mariage avant l'âge et du recrutement de mineurs. Plus tard, l'absence de papiers se paie autrement. La Banque mondiale note qu'une preuve d'identité est exigée pour activer une carte SIM dans environ 160 économies. Elle est aussi souvent demandée pour les aides sociales, les soins, un compte en banque ou un emploi déclaré."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quatre Afriques très différentes",
+        "text": "En Afrique australe, 88 % des moins de cinq ans sont enregistrés. En Afrique de l'Ouest, 63 %. En Afrique de l'Est et en Afrique centrale, 41 %. La moyenne mondiale est de 77 %. Les pays varient encore plus : 96 % en Côte d'Ivoire en 2021 et 90 % en Sierra Leone en 2019, contre environ 26 % au Tchad en 2019. La Banque mondiale cite aussi l'Éthiopie et la Somalie, où moins d'un enfant sur dix est inscrit."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui bloque",
+        "text": "Les familles se heurtent à des frais trop élevés, à des bureaux éloignés où il faut revenir plusieurs fois, et à une démarche mal connue. S'y ajoutent un engagement politique parfois faible et des discriminations liées au sexe, à l'origine ou à la religion."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui marche",
+        "text": "L'Unicef recommande trois leviers. Le premier est de relier l'état civil aux services que les familles fréquentent déjà, comme les maternités et les écoles. Le deuxième est de rapprocher les guichets des villages. Le troisième est de passer au numérique. L'Afrique de l'Ouest a connu la plus forte progression d'Afrique subsaharienne en quinze ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une course contre la démographie",
+        "text": "Le pourcentage peut stagner et le nombre d'enfants sans papiers augmenter, car il naît toujours plus de bébés. L'Unicef prévoit que l'Afrique comptera un tiers des naissances mondiales en 2050. Si les niveaux actuels se maintiennent, plus de 100 millions d'enfants pourraient être non enregistrés après 2030. Ces chiffres restent des estimations. Ils viennent d'enquêtes d'années différentes selon les pays et peuvent dater de plusieurs années."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Unicef – Birth Registration in Sub-Saharan Africa: Current levels and trends, mars 2025",
+        "url": "https://data.unicef.org/wp-content/uploads/2025/03/UNICEF_Birth-Registration-in-SSA_FNL_March-2025.pdf"
+      },
+      {
+        "label": "Unicef – Enregistrement des naissances dans le monde, communiqué du 11 décembre 2024",
+        "url": "https://www.unicefusa.org/press/birth-registration-steadily-increases-worldwide-150-million-children-still-invisible-unicef"
+      },
+      {
+        "label": "Unicef – Every Child Counted: Advancing Birth Registration in Africa, août 2025",
+        "url": "https://www.unicef.org/esa/press-releases/every-child-counted-advancing-birth-registration-africa%C2%A0policy-paper-launched"
+      },
+      {
+        "label": "Banque mondiale – Why legal identification matters for global development",
+        "url": "https://data360.worldbank.org/en/atlas/why-legal-identification-matters-for-global-development/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "quatre-regions-comparees",
+        "kind": "comparaison",
+        "headline": "L'enregistrement des naissances varie du simple au double selon la région",
+        "source": {
+          "label": "Unicef – Birth Registration in Sub-Saharan Africa: Current levels and trends, mars 2025",
+          "url": "https://data.unicef.org/wp-content/uploads/2025/03/UNICEF_Birth-Registration-in-SSA_FNL_March-2025.pdf"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "mother newborn clinic Africa",
+        "items": [
+          {
+            "value": 88,
+            "unit": "%",
+            "label": "Afrique australe",
+            "scope": "Afrique australe",
+            "period": "Dernières données disponibles, estimation 2023",
+            "denominator": "enfants de moins de cinq ans"
+          },
+          {
+            "value": 63,
+            "unit": "%",
+            "label": "Afrique de l'Ouest",
+            "scope": "Afrique de l'Ouest",
+            "period": "Dernières données disponibles, estimation 2023",
+            "denominator": "enfants de moins de cinq ans"
+          },
+          {
+            "value": 41,
+            "unit": "%",
+            "label": "Afrique de l'Est",
+            "scope": "Afrique de l'Est",
+            "period": "Dernières données disponibles, estimation 2023",
+            "denominator": "enfants de moins de cinq ans"
+          },
+          {
+            "value": 41,
+            "unit": "%",
+            "label": "Afrique centrale",
+            "scope": "Afrique centrale",
+            "period": "Dernières données disponibles, estimation 2023",
+            "denominator": "enfants de moins de cinq ans"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-leviers-unicef",
+        "kind": "explication",
+        "headline": "Trois leviers pour inscrire chaque enfant",
+        "source": {
+          "label": "Unicef – Every Child Counted: Advancing Birth Registration in Africa, août 2025",
+          "url": "https://www.unicef.org/esa/press-releases/every-child-counted-advancing-birth-registration-africa%C2%A0policy-paper-launched"
+        },
+        "asOf": "2025-08-07",
+        "imageQuery": "village health center building",
+        "steps": [
+          {
+            "label": "Relier",
+            "text": "Intégrer l'état civil à la santé, à l'école et à la protection sociale.",
+            "nature": "fait"
+          },
+          {
+            "label": "Rapprocher",
+            "text": "Installer les services plus près des habitants.",
+            "nature": "fait"
+          },
+          {
+            "label": "Numériser",
+            "text": "Partager les données plus vite grâce aux outils numériques.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle part des jeunes enfants est enregistrée en Afrique subsaharienne ?",
+        "answer": "51 % des enfants de moins de cinq ans, contre 77 % en moyenne dans le monde, selon l'Unicef."
+      },
+      {
+        "question": "Quelle différence entre enregistrement et acte de naissance ?",
+        "answer": "L'enregistrement est l'inscription officielle par l'État. L'acte de naissance est le document qui la prouve."
+      },
+      {
+        "question": "Qu'est-ce qui empêche des familles de déclarer une naissance ?",
+        "answer": "Des frais trop élevés, des bureaux éloignés et une démarche mal connue."
+      },
+      {
+        "question": "Pourquoi relier l'état civil aux maternités et aux écoles ?",
+        "answer": "Parce que les familles fréquentent déjà ces services : l'inscription devient plus simple."
+      }
+    ]
+  },
+  {
+    "slug": "niobium-la-pincee-de-metal-qui-renforce-l-acier-et-qui-vient-presque-toute-du",
+    "title": "Niobium : la pincée de métal qui renforce l'acier, et qui vient presque toute du Brésil",
+    "summary": "Quelques centaines de grammes de niobium par tonne suffisent à rendre un acier plus résistant. Le Brésil en extrait environ 93 % dans le monde. L'Europe classe ce métal parmi ses matières critiques, alors que les réserves connues sont vastes : le risque vient de la concentration, pas de la rareté.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le niobium s'ajoute à l'acier à très faible dose, entre 0,02 % et 0,11 %, pour le rendre plus résistant.",
+      "Le Brésil assure environ 93 % de la production minière mondiale en 2025, loin devant le Canada, à 5 %.",
+      "Les réserves connues dépassent 21 millions de tonnes, pour 112 000 tonnes extraites par an : le métal n'est pas près de manquer."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pincée qui change l'acier",
+        "text": "Le niobium est un métal que presque personne ne connaît. Pourtant, environ 10 % des aciers du monde en contiennent, selon le Bureau de recherches géologiques et minières (BRGM). La dose est minuscule : entre 0,02 % et 0,11 %. Elle suffit à augmenter la force que l'acier supporte avant de se déformer pour de bon."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est utile",
+        "text": "Si l'acier est plus résistant, il en faut moins pour le même travail. Une voiture, un pont ou un tuyau peuvent être plus légers. Selon le BRGM, la construction et les transports absorbent chacun 34 % du niobium. Les gros tuyaux de transport en prennent 15 %, l'aéronautique et la défense 13 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métal pour les moteurs et les aimants",
+        "text": "Le niobium entre aussi dans les superalliages, des métaux conçus pour tenir à très haute température, dans les moteurs d'avion par exemple. Refroidi près du zéro absolu, un alliage de niobium et de titane conduit le courant sans résistance. Le grand collisionneur du CERN, près de Genève, compte plus de 9 000 aimants. Les bobines de ses aimants supraconducteurs utilisent des fils de cet alliage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un pays domine tout",
+        "text": "L'Institut d'études géologiques des États-Unis (USGS) estime la production minière mondiale à 112 000 tonnes en 2025. Le Brésil en fournit 104 000, le Canada 6 000. L'agence minière brésilienne situe la part du pays à 94 %, avec une méthode un peu différente. Le BRGM décrit un marché largement contrôlé par une entreprise brésilienne, CBMM."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Critique ne veut pas dire rare",
+        "text": "Les réserves mondiales dépassent 21 millions de tonnes. Au rythme actuel, c'est plus d'un siècle de production. Le danger est ailleurs : une grève, un accident ou une décision politique dans un seul pays toucherait presque tout le monde en même temps. L'Union européenne a inscrit le niobium sur sa liste de 34 matières premières critiques. Il ne figure pas sur sa liste plus courte des matières stratégiques. Les États-Unis, eux, importent tout ce qu'ils consomment."
+      },
+      {
+        "kind": "fait",
+        "heading": "Peut-on le remplacer ou le recycler ?",
+        "text": "Le vanadium, le molybdène ou le titane peuvent le remplacer dans certains aciers. L'USGS prévient que le résultat peut être moins bon ou plus cher. Quant au recyclage, l'acier au niobium est bien refondu, mais le niobium n'est presque jamais récupéré pour lui-même : il reste dilué dans le nouvel acier."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un prix sans Bourse",
+        "text": "Le niobium ne se négocie pas en Bourse, contrairement au cuivre ou au nickel. Producteurs et clients fixent les prix par contrat. L'USGS indique une valeur moyenne de 26 dollars le kilo pour le ferroniobium en 2025, l'alliage de fer et de niobium qu'achètent les aciéries. C'était 21 dollars en 2021."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Mineral Commodity Summaries 2026, niobium (en anglais)",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf"
+      },
+      {
+        "label": "BRGM / MineralInfo – Fiche de criticité du niobium, 2024",
+        "url": "https://mineralinfo.fr/sites/default/files/2025-06/Fiche_Nb_2024_publique_TA.pdf"
+      },
+      {
+        "label": "Agence nationale des mines du Brésil – Brazilian Mineral Summary 2026, niobium (en anglais)",
+        "url": "https://www.gov.br/anm/en/brazilian-mineral-summary-2026/niobium.pdf"
+      },
+      {
+        "label": "EIT RawMaterials – Liste des 34 matières premières critiques de l'UE (en anglais)",
+        "url": "https://eitrawmaterials.eu/sites/default/files/2026-02/List%20of%2034%20Critical%20Raw%20Materials%20Annex%20II%20CRMA%202023.pdf"
+      },
+      {
+        "label": "Cour des comptes européenne – Rapport spécial 04/2026 sur les matières premières critiques",
+        "url": "https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf"
+      },
+      {
+        "label": "CERN – Large Hadron Collider (en anglais)",
+        "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+      },
+      {
+        "label": "CERN – Cryogenics: Low temperatures, high performance (en anglais)",
+        "url": "https://home.cern/science/engineering/cryogenics-low-temperatures-high-performance/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "niobium-pays-producteurs",
+        "kind": "comparaison",
+        "headline": "Le Brésil extrait bien plus de niobium que tous les autres pays réunis",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026, niobium (en anglais)",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Production minière, en tonnes de niobium contenu.",
+        "imageQuery": "open pit mine Brazil",
+        "items": [
+          {
+            "value": 104000,
+            "unit": "tonnes",
+            "label": "Brésil",
+            "scope": "Brésil",
+            "period": "2025 (estimation)"
+          },
+          {
+            "value": 6000,
+            "unit": "tonnes",
+            "label": "Canada",
+            "scope": "Canada",
+            "period": "2025 (estimation)"
+          },
+          {
+            "value": 970,
+            "unit": "tonnes",
+            "label": "RD Congo",
+            "scope": "République démocratique du Congo",
+            "period": "2025 (estimation)"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "niobium-usages",
+        "kind": "comparaison",
+        "headline": "Construction et transports se partagent les deux tiers du niobium",
+        "source": {
+          "label": "BRGM / MineralInfo – Fiche de criticité du niobium, 2024",
+          "url": "https://mineralinfo.fr/sites/default/files/2025-06/Fiche_Nb_2024_publique_TA.pdf"
+        },
+        "asOf": "2024-06-30",
+        "imageQuery": "steel pipeline construction welding",
+        "items": [
+          {
+            "value": 34,
+            "unit": "%",
+            "label": "Acier de construction",
+            "scope": "Monde",
+            "period": "Fiche de 2024",
+            "denominator": "usages mondiaux du niobium"
+          },
+          {
+            "value": 34,
+            "unit": "%",
+            "label": "Automobile et transports",
+            "scope": "Monde",
+            "period": "Fiche de 2024",
+            "denominator": "usages mondiaux du niobium"
+          },
+          {
+            "value": 15,
+            "unit": "%",
+            "label": "Pipelines",
+            "scope": "Monde",
+            "period": "Fiche de 2024",
+            "denominator": "usages mondiaux du niobium"
+          },
+          {
+            "value": 13,
+            "unit": "%",
+            "label": "Aérospatial et défense",
+            "scope": "Monde",
+            "period": "Fiche de 2024",
+            "denominator": "usages mondiaux du niobium"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "niobium-critique-pas-rare",
+        "kind": "explication",
+        "headline": "Pourquoi un métal abondant peut être jugé critique",
+        "source": {
+          "label": "USGS – Mineral Commodity Summaries 2026, niobium (en anglais)",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "steel mill molten metal",
+        "steps": [
+          {
+            "label": "Des réserves vastes",
+            "text": "Plus de 21 millions de tonnes connues dans le monde.",
+            "nature": "fait"
+          },
+          {
+            "label": "Une production concentrée",
+            "text": "Le Brésil fournit environ 93 % du niobium extrait en 2025.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le risque",
+            "text": "Un arrêt dans ce seul pays toucherait presque tous les acheteurs à la fois.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert surtout le niobium ?",
+        "answer": "À renforcer l'acier, à très faible dose, pour la construction, les transports et les gros tuyaux."
+      },
+      {
+        "question": "Quel pays domine la production de niobium ?",
+        "answer": "Le Brésil, avec environ 93 % de la production minière mondiale en 2025 selon l'USGS."
+      },
+      {
+        "question": "Pourquoi le niobium est-il jugé critique alors que ses réserves sont vastes ?",
+        "answer": "Parce que presque toute la production vient d'un seul pays : un problème au Brésil toucherait presque tout le monde."
+      },
+      {
+        "question": "Comment le prix du niobium est-il fixé ?",
+        "answer": "Par contrat entre producteurs et clients : le niobium ne se négocie pas en Bourse."
+      }
+    ]
+  },
+  {
+    "slug": "cogeneration-produire-de-l-electricite-sans-jeter-la-chaleur",
+    "title": "Cogénération : produire de l'électricité sans jeter la chaleur",
+    "summary": "Une centrale à combustible classique perd environ les deux tiers de son énergie en chaleur. La cogénération récupère cette chaleur pour chauffer des logements ou alimenter une usine. Le rendement total peut atteindre 85 %, à condition d'avoir un client pour la chaleur tout près.",
+    "topic": "energie",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une centrale thermique classique transforme environ 35 % de l'énergie du combustible en électricité ; le reste part en chaleur.",
+      "La cogénération récupère une grande partie de cette chaleur : le rendement total peut monter jusqu'à 85 %.",
+      "Sa limite est la distance : la chaleur voyage mal, il faut donc un réseau de chaleur ou une usine à proximité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le gaspillage au cœur des centrales",
+        "text": "Pour faire de l'électricité, une centrale thermique brûle un combustible, fabrique de la vapeur et fait tourner une turbine. Mais seuls 35 % environ de l'énergie deviennent de l'électricité, selon EDF. Les 65 % restants partent en chaleur, le plus souvent perdue. L'Agence américaine de protection de l'environnement (EPA) donne un chiffre voisin pour les centrales fossiles des États-Unis : 36 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'idée : vendre les deux",
+        "text": "La cogénération produit de l'électricité et de la chaleur utile dans la même installation, avec le même combustible. Un échangeur capte la chaleur qui sort du moteur ou de la turbine et la transmet à un circuit d'eau. Cette eau chaude ou cette vapeur sert ensuite à chauffer des immeubles, à fournir de l'eau chaude ou à alimenter une usine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qu'on y gagne",
+        "text": "EDF et le site Connaissance des énergies parlent d'un rendement total qui peut atteindre 85 %. L'EPA situe la plupart des installations entre 65 et 80 %. Pour comparer honnêtement, il faut regarder la solution séparée : une centrale pour le courant et une chaudière pour la chaleur. Selon l'EPA, ce couple atteint 50 à 55 %. Le vrai gain se mesure donc par rapport à ce chiffre, pas par rapport à 35 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une part importante du courant européen",
+        "text": "Eurostat classe les centrales selon leur type. En 2024, celles qui peuvent produire à la fois chaleur et électricité ont fourni environ 520 térawattheures de courant dans l'UE, sur 2 819 au total. Cela fait environ 18 %. En France, la part est inférieure à 4 %. Attention : ce chiffre compte tout le courant de ces centrales, même quand leur chaleur n'est pas récupérée. Les données de 2025 existent, mais elles montrent en Allemagne un bond difficile à interpréter : de 73 à 192 térawattheures en un an pour les producteurs dont la cogénération est l'activité principale. Mieux vaut donc s'en tenir à 2024."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le seuil européen",
+        "text": "Toutes les cogénérations ne se valent pas. Pour être dite « à haut rendement » en Europe, une installation de plus d'un mégawatt électrique doit économiser au moins 10 % d'énergie primaire par rapport à une production séparée. L'énergie primaire est celle du combustible, avant toute transformation. Pour les petites unités, toute économie, même faible, remplit ce critère. Une autre condition vise les installations à combustible fossile neuves ou fortement rénovées : elles doivent émettre moins de 270 grammes de CO2 par kilowattheure d'énergie produite."
+      },
+      {
+        "kind": "analyse",
+        "heading": "La contrainte : trouver un voisin",
+        "text": "L'électricité parcourt des centaines de kilomètres. La chaleur, elle, se perd vite en route. L'installation doit donc être proche de ses clients. Il faut aussi que le besoin existe au bon moment : un réseau de chauffage demande beaucoup en hiver et peu en été, alors qu'une usine de papier ou de chimie peut en avoir besoin toute l'année."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Efficace ne veut pas dire sans carbone",
+        "text": "La cogénération réduit la quantité de combustible, donc les émissions. Mais si elle brûle du gaz, elle émet toujours du CO2. Avec du bois, du biogaz ou des déchets, le bilan change selon l'origine du combustible. C'est une façon de mieux utiliser une énergie, pas une source d'énergie en soi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDF – La cogénération",
+        "url": "https://www.edf.fr/groupe-edf/comprendre/production/thermique/cogeneration"
+      },
+      {
+        "label": "Connaissance des énergies – Qu'est-ce que la cogénération ?",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/quest-ce-que-la-cogeneration"
+      },
+      {
+        "label": "EPA (États-Unis) – CHP Benefits (en anglais)",
+        "url": "https://epa.gov/chp/chp-benefits"
+      },
+      {
+        "label": "Eurostat – Production d'électricité et de chaleur par type de centrale (nrg_bal_peh)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+      },
+      {
+        "label": "Conseil de l'UE – Document ST 11645/2023 de la Commission sur la cogénération à haut rendement",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-11645-2023-INIT/fr/pdf"
+      },
+      {
+        "label": "Directive (UE) 2023/1791, annexe III, texte reproduit par Iberley (en espagnol)",
+        "url": "https://www.iberley.es/legislacion/anexo-3-eficiencia-energetica"
+      },
+      {
+        "label": "JASPERS / Banque européenne d'investissement – Guide sur la décarbonation des réseaux de chaleur, 2024 (en anglais)",
+        "url": "https://jaspers.eib.org/files/library/2024/jaspers-guide-to-decarbonisation-of-district-heating-systems.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la cogénération ?",
+        "answer": "La production d'électricité et de chaleur utile dans la même installation, avec le même combustible."
+      },
+      {
+        "question": "Quelle part de l'énergie une centrale thermique classique transforme-t-elle en électricité ?",
+        "answer": "Environ 35 % ; le reste part en chaleur, le plus souvent perdue."
+      },
+      {
+        "question": "Pourquoi une cogénération doit-elle être proche de ses clients ?",
+        "answer": "Parce que la chaleur voyage mal : elle se perd vite en route, contrairement à l'électricité."
+      },
+      {
+        "question": "Quand une grande cogénération est-elle dite à haut rendement en Europe ?",
+        "answer": "Quand elle économise au moins 10 % d'énergie primaire par rapport à une production séparée. Si elle est neuve ou fortement rénovée et brûle un combustible fossile, elle doit aussi émettre moins de 270 g de CO2 par kWh produit."
+      }
+    ]
+  },
+  {
+    "slug": "voitures-en-fin-de-vie-89-recyclees-ou-reutilisees-mais-des-millions",
+    "title": "Voitures en fin de vie : 89 % recyclées ou réutilisées, mais des millions disparaissent",
+    "summary": "Dans l'Union européenne, 89 % de la masse des voitures envoyées à la casse est réutilisée ou recyclée. Ce bon score ne porte que sur les véhicules déclarés. Bruxelles estime qu'environ 3,5 millions d'autres disparaissent chaque année sans laisser de trace.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un véhicule hors d'usage est un déchet dangereux : il faut d'abord retirer ses huiles, son carburant et sa batterie.",
+      "En 2024, l'UE a traité environ 4,7 millions de véhicules, dont 89 % de la masse a été réutilisée ou recyclée.",
+      "Un nouveau règlement européen imposera du plastique recyclé dans les nouveaux types de voitures : au moins 15 % à partir de septembre 2032, puis 25 % à partir de 2036."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quand une voiture devient un déchet",
+        "text": "Une voiture trop vieille ou trop abîmée devient un véhicule hors d'usage, ou VHU. Elle contient des huiles, du carburant et une batterie. Tant que rien n'est retiré, le droit européen la classe comme déchet dangereux. Elle doit aller dans un centre agréé, qui remet un certificat de destruction au dernier propriétaire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les étapes à la casse",
+        "text": "Première étape, la dépollution : on retire les fluides, la batterie, le gaz de climatisation et les pièces explosives comme les airbags. Ensuite, le démontage : on garde les pièces encore bonnes, on sépare les pneus et le pot catalytique. Enfin, la carcasse passe au broyeur. Des machines trient l'acier, les autres métaux et le reste."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un taux élevé, et un objectif atteint",
+        "text": "La règle européenne demande que 85 % de la masse soit réutilisée ou recyclée. Avec les déchets brûlés pour produire de l'énergie, le total doit atteindre 95 %. En 2024, Eurostat estime le premier taux à 89 % dans l'UE et le second à 94 %, un point sous l'objectif. La France est à 88,5 % et 96,6 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le score est si bon",
+        "text": "Le taux se calcule en poids. Or une voiture est surtout faite de métal, lourd et facile à refondre. Le plastique et le verre prennent beaucoup de place, mais pèsent moins. L'université de Cambridge rappelle qu'on les recycle bien plus mal : ils finissent souvent dans le résidu de broyage. Un taux de 89 % peut donc cacher un faible recyclage du plastique. C'est pourquoi l'Europe a ajouté un objectif séparé : recycler 30 % du plastique des véhicules hors d'usage, après une période de transition de trois ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les voitures fantômes",
+        "text": "La Commission européenne estime que 10 à 12 millions de véhicules arrivent en fin de vie chaque année en Europe. Environ 3,5 millions disparaissent sans laisser de trace, soit à peu près un tiers. Les statistiques de recyclage ne disent rien d'eux. Plus de 800 000 voitures d'occasion sont aussi exportées chaque année hors de l'UE, surtout vers l'Afrique."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Où peuvent-elles aller ?",
+        "text": "Une voiture qui échappe au circuit peut être démontée par un atelier sans autorisation, ou exportée comme occasion alors qu'elle ne roule plus. Dans les deux cas, les huiles peuvent finir dans le sol et les pièces utiles échappent au recyclage officiel. Par nature, personne ne sait dire combien prennent chaque chemin."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui va changer",
+        "text": "Un nouveau règlement européen a été publié le 24 juillet 2026. Il s'appliquera à partir du 1er septembre 2028, mais plusieurs obligations viendront plus tard. À partir de septembre 2031, seules les voitures d'occasion en état de rouler pourront être exportées hors de l'UE. Pour les nouveaux types de véhicules homologués à partir de septembre 2032, au moins 15 % du plastique devra être recyclé, puis 25 % à partir de 2036. Jusqu'en septembre 2028, les anciennes règles restent en vigueur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat – Véhicules en fin de vie : réutilisation, recyclage et valorisation (env_waselvt)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waselvt/default/table"
+      },
+      {
+        "label": "Eurostat – Métadonnées sur les véhicules en fin de vie (en anglais)",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/en/env_waselvt_esms.htm"
+      },
+      {
+        "label": "Commission européenne – End-of-Life Vehicles (en anglais)",
+        "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en"
+      },
+      {
+        "label": "Commission européenne – End-of-life vehicles Regulation (en anglais)",
+        "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles/end-life-vehicles-regulation_en"
+      },
+      {
+        "label": "Règlement (UE) 2026/1738 du 8 juillet 2026, texte reproduit par l'Observatoire MAP",
+        "url": "https://www.observatoire-map.org/img/cms/PDF/R%C3%A9glement%202026-1738%20du%20Parlement%20Europ%C3%A9en%20et%20du%20Conseil.pdf"
+      },
+      {
+        "label": "Université de Cambridge (DoITPoMS) – Automobile recycling (en anglais)",
+        "url": "https://doitpoms.ac.uk/tlplib/recycling-metals/auto_recycling.php"
+      },
+      {
+        "label": "EPA (Irlande) – End-of-life vehicles (en anglais)",
+        "url": "https://www.epa.ie/our-services/monitoring--assessment/waste/national-waste-statistics/end-of-life-vehicles/"
+      },
+      {
+        "label": "Commission européenne – New rules for a more circular European automotive sector, 12 août 2026 (en anglais)",
+        "url": "https://environment.ec.europa.eu/news/new-rules-more-circular-european-automotive-sector-2026-08-12_en"
+      },
+      {
+        "label": "EY – Entrée en vigueur du règlement (UE) 2026/1738 (en espagnol)",
+        "url": "https://www.ey.com/es_es/technical/novedades-regulatorias-sobre-sostenibilidad/union-europea-entra-en-vigor-el-reglamento-ue-2026-1738"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "vhu-taux-ue-france",
+        "kind": "comparaison",
+        "headline": "Près de neuf dixièmes de la masse sont réutilisés ou recyclés",
+        "source": {
+          "label": "Eurostat – Véhicules en fin de vie : réutilisation, recyclage et valorisation (env_waselvt)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waselvt/default/table"
+        },
+        "asOf": "2024-12-31",
+        "note": "Ce taux ne porte que sur les véhicules déclarés et traités. L'objectif européen est de 85 %.",
+        "imageQuery": "crushed cars scrapyard stack",
+        "items": [
+          {
+            "value": 89,
+            "unit": "%",
+            "label": "Union européenne (estimation)",
+            "scope": "Union européenne (27 pays)",
+            "period": "2024",
+            "denominator": "masse des véhicules hors d'usage",
+            "decimals": 1
+          },
+          {
+            "value": 88.5,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2024",
+            "denominator": "masse des véhicules hors d'usage",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "vhu-disparus",
+        "kind": "stat",
+        "headline": "Des millions de véhicules sortent des radars chaque année",
+        "source": {
+          "label": "Commission européenne – End-of-life vehicles Regulation (en anglais)",
+          "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles/end-life-vehicles-regulation_en"
+        },
+        "asOf": "2026-12-20",
+        "imageQuery": "abandoned rusty car field",
+        "measure": {
+          "value": 3.5,
+          "unit": "millions de véhicules",
+          "label": "Véhicules qui disparaissent sans trace",
+          "scope": "Union européenne",
+          "period": "Par an, estimation de la Commission",
+          "decimals": 1
+        }
+      },
+      {
+        "id": "vhu-etapes",
+        "kind": "explication",
+        "headline": "De la voiture au métal neuf, en trois étapes",
+        "source": {
+          "label": "EPA (Irlande) – End-of-life vehicles (en anglais)",
+          "url": "https://www.epa.ie/our-services/monitoring--assessment/waste/national-waste-statistics/end-of-life-vehicles/"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "mechanic draining engine oil",
+        "steps": [
+          {
+            "label": "Dépolluer",
+            "text": "On retire les huiles, le carburant, la batterie, le gaz de climatisation et les airbags.",
+            "nature": "fait"
+          },
+          {
+            "label": "Démonter",
+            "text": "On récupère les pièces réutilisables, les pneus et le pot catalytique.",
+            "nature": "fait"
+          },
+          {
+            "label": "Broyer et trier",
+            "text": "La carcasse est broyée, puis on sépare l'acier, les autres métaux et le reste.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un véhicule hors d'usage ?",
+        "answer": "Une voiture en fin de vie devenue un déchet. Tant qu'elle n'est pas dépolluée, elle est classée comme déchet dangereux."
+      },
+      {
+        "question": "Quelle est la première étape du traitement d'une voiture à la casse ?",
+        "answer": "La dépollution : on retire les fluides, la batterie, le gaz de climatisation et les airbags."
+      },
+      {
+        "question": "Pourquoi le taux de recyclage des voitures est-il élevé ?",
+        "answer": "Il se calcule en poids, et une voiture est surtout faite de métal, lourd et facile à refondre."
+      },
+      {
+        "question": "Combien de véhicules disparaissent chaque année dans l'UE ?",
+        "answer": "Environ 3,5 millions, soit à peu près un tiers, selon la Commission européenne."
+      },
+      {
+        "question": "Quelle part de plastique recyclé faudra-t-il dans les nouveaux types de voitures dans l'UE ?",
+        "answer": "Au moins 15 % du plastique pour les types homologués à partir de septembre 2032, puis 25 % à partir de 2036."
+      }
+    ]
+  },
+  {
     "slug": "inde-un-record-de-51-7-gw-d-energies-renouvelables-ajoutes-en-onze-mois",
     "title": "Inde : un record de 51,7 GW d'énergies renouvelables ajoutés en onze mois",
     "summary": "L'Inde a ajouté 51,69 gigawatts d'énergies renouvelables entre janvier et novembre 2026, un record annoncé par le gouvernement le 25 décembre. Le solaire en représente l'essentiel. Mais une capacité installée n'est pas de l'électricité livrée : pendant l'été, le charbon et le lignite produisaient encore environ 66 % du courant, et le réseau a dû refuser une partie du solaire. Faits tirés du ministère indien des Énergies renouvelables, de Business Standard, d'Ember et du CREA via BW Businessworld.",

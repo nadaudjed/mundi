@@ -1,5 +1,755 @@
 [
   {
+    "slug": "etats-unis-deficit-commercial-record-de-162-7-milliards-de-dollars-pour-les",
+    "title": "États-Unis : déficit commercial record de 162,7 milliards de dollars pour les biens",
+    "summary": "En novembre 2026, les États-Unis ont acheté à l'étranger bien plus de marchandises qu'ils n'en ont vendu. L'écart, de 162,7 milliards de dollars, est le plus élevé jamais mesuré en un mois. Les achats d'équipements pour les entreprises tirent la hausse, sans doute portés par l'intelligence artificielle. Ces premiers chiffres du Bureau du recensement ne comptent pas les services et pourront être révisés.",
+    "topic": "economie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le déficit des biens passe de 149,7 milliards de dollars en octobre à 162,7 milliards en novembre.",
+      "Les importations atteignent un record de 373,6 milliards de dollars, tandis que les exportations reculent à 210,9 milliards.",
+      "Les équipements pour les entreprises représentent 181,5 milliards de dollars d'achats, en hausse de 5,2 % en un mois."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un écart jamais vu",
+        "text": "Le Bureau du recensement américain a publié lundi 28 décembre ses premiers chiffres du commerce de novembre. Le déficit des biens atteint 162,7 milliards de dollars, soit 13 milliards de plus qu'en octobre. L'ancien record, 161,5 milliards, datait de mars 2025. En janvier 2026, le déficit n'était encore que de 79 milliards."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus d'achats, moins de ventes",
+        "text": "Les importations ont augmenté de 6,5 milliards de dollars en un mois, à 373,6 milliards. Les exportations ont baissé de 6,6 milliards, à 210,9 milliards. Les ventes de produits alimentaires ont reculé de 10,1 % et celles de matières et fournitures industrielles, pétrole compris, de 5,4 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "L'intelligence artificielle en toile de fond",
+        "text": "La hausse vient surtout des biens d'équipement : ordinateurs, puces, machines. Ces achats ont augmenté de 5,2 % en un mois, à 181,5 milliards de dollars. L'agence Reuters y voit l'effet des investissements dans l'intelligence artificielle. C'est une interprétation plausible, mais le document officiel n'a pas de ligne « intelligence artificielle »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un déficit freine-t-il la croissance ?",
+        "text": "Le produit intérieur brut mesure ce qui est produit dans le pays. On en retire donc les importations, fabriquées ailleurs. Au troisième trimestre, le commerce extérieur a retiré plus de 3 points à la croissance américaine, qui a quand même atteint 4,3 % en rythme annuel. Mais importer des machines n'est pas forcément un mauvais signe : elles peuvent servir à produire davantage demain."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faut surveiller",
+        "text": "La banque de réserve fédérale d'Atlanta estime pour l'instant la croissance du quatrième trimestre à 0,8 %, avec un commerce extérieur qui pèse encore lourd. Cette estimation change à chaque nouvelle donnée. Le bilan complet de novembre, avec les services, est attendu le 7 janvier. Les chiffres présentés ici sont corrigés des variations saisonnières, mais pas de la hausse des prix."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau du recensement des États-Unis — Advance Economic Indicators Report, novembre 2026",
+        "url": "https://www.census.gov/econ/indicators/advance_report.pdf"
+      },
+      {
+        "label": "Reuters, via WKZO — US goods trade deficit hits a record on AI-led imports surge, 28 décembre 2026",
+        "url": "https://wkzo.com/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/"
+      },
+      {
+        "label": "Stock Analysis — US goods trade deficit widens to $162.7B in November, 28 décembre 2026",
+        "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+      },
+      {
+        "label": "The Factum — US goods trade deficit hits record $162.7 billion, décembre 2026",
+        "url": "https://thefactum.ai/articles/6a183c77-4ad6-4aa6-8220-2042386a178c"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "dataCards": [
+      {
+        "id": "biens-achetes-et-vendus",
+        "kind": "comparaison",
+        "headline": "Les États-Unis achètent bien plus de marchandises qu'ils n'en vendent",
+        "source": {
+          "label": "Bureau du recensement des États-Unis — Advance Economic Indicators Report, novembre 2026",
+          "url": "https://www.census.gov/econ/indicators/advance_report.pdf"
+        },
+        "asOf": "2026-11-30",
+        "note": "Premiers chiffres, corrigés des variations saisonnières, sans les services.",
+        "imageQuery": "container ship port cranes",
+        "items": [
+          {
+            "value": 373.6,
+            "unit": "milliards de dollars",
+            "label": "Importations de biens",
+            "scope": "États-Unis",
+            "period": "novembre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 210.9,
+            "unit": "milliards de dollars",
+            "label": "Exportations de biens",
+            "scope": "États-Unis",
+            "period": "novembre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "record-du-deficit",
+        "kind": "comparaison",
+        "headline": "Le déficit des biens s'est creusé de 13 milliards de dollars en un mois",
+        "source": {
+          "label": "Bureau du recensement des États-Unis — Advance Economic Indicators Report, novembre 2026",
+          "url": "https://www.census.gov/econ/indicators/advance_report.pdf"
+        },
+        "asOf": "2026-11-30",
+        "note": "Différence entre les achats et les ventes de marchandises.",
+        "imageQuery": "data center server racks",
+        "items": [
+          {
+            "value": 149.7,
+            "unit": "milliards de dollars",
+            "label": "Octobre",
+            "scope": "États-Unis",
+            "period": "octobre 2026",
+            "decimals": 1
+          },
+          {
+            "value": 162.7,
+            "unit": "milliards de dollars",
+            "label": "Novembre",
+            "scope": "États-Unis",
+            "period": "novembre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi retire-t-on les importations du calcul du produit intérieur brut ?",
+        "answer": "Parce que le produit intérieur brut mesure ce qui est produit dans le pays, alors que les importations sont fabriquées ailleurs."
+      }
+    ]
+  },
+  {
+    "slug": "autriche-l-automobile-concentre-un-tiers-des-suppressions-d-emplois-de-2026",
+    "title": "Autriche : l'automobile concentre un tiers des suppressions d'emplois de 2026",
+    "summary": "Environ 6 300 emplois ont été touchés par des suppressions de postes en Autriche en 2026, selon l'institut Momentum, proche des syndicats. Plus de 2 100 dépendent de six entreprises de l'automobile. Ce bilan, publié le 28 décembre, s'appuie sur des articles de presse et de grandes faillites. Ce n'est pas une statistique officielle, et une partie des postes ne disparaîtra qu'en 2027.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Six entreprises de l'automobile représentent à elles seules environ un tiers des emplois touchés.",
+      "Les faillites pèsent lourd : douze grands cas concernent 2 363 emplois.",
+      "Dans l'industrie autrichienne, 24,4 % des entreprises disent être freinées par le manque de commandes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Quarante cas recensés",
+        "text": "L'institut Momentum a compté les annonces faites entre le 1er janvier et le 18 décembre 2026. Il arrive à 40 cas. Les réductions d'effectifs annoncées concernent 3 004 emplois, douze grandes faillites 2 363, et sept fermetures de sites jusqu'à 912. Quand des emplois ont été sauvés, ils sont retirés du total."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des équipementiers en première ligne",
+        "text": "Le pays fabrique surtout des pièces et des systèmes pour les constructeurs. ZKW, spécialiste des phares, et AVL List, qui travaille sur les moteurs et les transmissions, suppriment ensemble environ 1 130 postes. Nemak et Veritas ferment chacun une usine. Les faillites de Pollmann et d'Eitek touchent 565 emplois, une fois retirés les 215 qui ont été sauvés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi l'Autriche souffre avec ses clients",
+        "text": "Une usine de pièces dépend des commandes des grands constructeurs : quand elles baissent, elle tourne moins. Oliver Picek, l'économiste en chef de l'institut, met en cause le passage tardif des constructeurs allemands à la voiture électrique. Il cite aussi les droits de douane américains, la concurrence chinoise et une demande européenne faible. Cette lecture est la sienne : le recensement compte des emplois, il ne mesure pas le poids de chaque cause."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les commandes manquent plus que les bras",
+        "text": "Une enquête européenne va dans le même sens. Au quatrième trimestre 2026, 24,4 % des entreprises industrielles autrichiennes citent une demande insuffisante parmi les freins à leur production, selon Eurostat. Mais tout n'est pas à l'arrêt : 51,1 % ne signalent aucun frein particulier."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que ce bilan ne dit pas",
+        "text": "Le recensement repose sur les cas connus de la presse. Les petites suppressions de postes peuvent donc lui échapper, et les embauches n'y figurent pas. L'institut demande un plan de relance pour le logement public et la rénovation. C'est une proposition politique, dont l'effet sur l'emploi industriel reste à démontrer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Momentum Institut — Stellenabbau 2026, carte des suppressions d'emplois, 28 décembre 2026",
+        "url": "https://www.momentum-institut.at/news/stellenabbau-2026-oesterreich-karte-gibt-ueberblick-ueber-jobverluste/"
+      },
+      {
+        "label": "APA, via Salzburger Nachrichten — Jeder dritte Jobabbau 2026 entfällt auf die Autobranche, 28 décembre 2026",
+        "url": "https://www.sn.at/wirtschaft/oesterreich/jeder-dritte-jobabbau-2026-entfaellt-auf-die-autobranche-art-691371"
+      },
+      {
+        "label": "Der Standard — Jeder dritte Jobabbau 2026 entfällt auf die Autobranche, décembre 2026",
+        "url": "https://www.derstandard.at/story/3000000356065/jeder-dritte-jobabbau-2026-entf228llt-auf-die-autobranche"
+      },
+      {
+        "label": "Eurostat — Industrie, résultats des enquêtes trimestrielles (ei_bsin_q_r2), mise à jour du 27 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ei_bsin_q_r2/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "dataCards": [
+      {
+        "id": "origine-des-suppressions",
+        "kind": "comparaison",
+        "headline": "D'où viennent les suppressions d'emplois recensées en Autriche",
+        "source": {
+          "label": "Momentum Institut — Stellenabbau 2026, carte des suppressions d'emplois, 28 décembre 2026",
+          "url": "https://www.momentum-institut.at/news/stellenabbau-2026-oesterreich-karte-gibt-ueberblick-ueber-jobverluste/"
+        },
+        "asOf": "2026-12-18",
+        "note": "Recensement à partir de la presse et des grandes faillites, pas une statistique officielle.",
+        "imageQuery": "abandoned factory hall",
+        "items": [
+          {
+            "value": 3004,
+            "unit": "emplois",
+            "label": "Réductions annoncées",
+            "scope": "Autriche",
+            "period": "1er janvier au 18 décembre 2026"
+          },
+          {
+            "value": 2363,
+            "unit": "emplois",
+            "label": "Douze grandes faillites",
+            "scope": "Autriche",
+            "period": "1er janvier au 18 décembre 2026"
+          },
+          {
+            "value": 912,
+            "unit": "emplois",
+            "label": "Sept fermetures de sites (maximum)",
+            "scope": "Autriche",
+            "period": "1er janvier au 18 décembre 2026"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "manque-de-commandes",
+        "kind": "stat",
+        "headline": "Près d'une entreprise industrielle autrichienne sur quatre manque de commandes",
+        "source": {
+          "label": "Eurostat — Industrie, résultats des enquêtes trimestrielles (ei_bsin_q_r2), mise à jour du 27 novembre 2026",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ei_bsin_q_r2/default/table"
+        },
+        "asOf": "2026-11-27",
+        "imageQuery": "car headlight assembly",
+        "measure": {
+          "value": 24.4,
+          "unit": "%",
+          "label": "Demande insuffisante citée comme frein à la production",
+          "scope": "Industrie, Autriche",
+          "period": "4e trimestre 2026",
+          "denominator": "entreprises industrielles interrogées",
+          "decimals": 1
+        }
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi un fabricant de pièces automobiles dépend-il des grands constructeurs ?",
+        "answer": "Parce que son activité dépend de leurs commandes : quand elles baissent, ses usines tournent moins."
+      }
+    ]
+  },
+  {
+    "slug": "cuba-un-tresor-de-cobalt-sous-terre-mais-une-grande-mine-a-l-arret-depuis-juin",
+    "title": "Cuba : un trésor de cobalt sous terre, mais une grande mine à l'arrêt depuis juin",
+    "summary": "Les frappes américaines du 28 décembre ont remis en lumière le nickel et le cobalt cubains. L'île détient environ 4 % des réserves mondiales de cobalt, mais pèse moins de 1 % de la production. Sa mine de Moa ne tourne plus depuis juin, faute de carburant et sous l'effet des sanctions américaines. Rien n'établit que ces métaux expliquent l'attaque.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Cuba possède 500 000 tonnes de réserves de cobalt, sur environ 12 millions dans le monde.",
+      "Le pays n'en a extrait que 2 000 tonnes en 2025, contre 230 000 tonnes en République démocratique du Congo.",
+      "Pour relancer Moa, le canadien Sherritt a encore besoin d'une autorisation des États-Unis."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une action qui bondit, une mine qui ne tourne pas",
+        "text": "Lundi 28 décembre, l'action du groupe minier canadien Sherritt a gagné jusqu'à 57 % sur la plateforme allemande Tradegate. La Bourse de Toronto, elle, était fermée. Sherritt détient la moitié de la mine de Moa, avec l'État cubain. Pourtant, le site n'extrait plus rien. Les frappes annoncées visaient des installations militaires à La Havane, pas la mine."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment Moa s'est arrêtée",
+        "text": "En février 2026, le manque de carburant a forcé Sherritt à réduire l'activité. En mai, un décret américain a élargi les sanctions contre Cuba, et le groupe a suspendu sa participation directe. Le 22 juin, sa raffinerie canadienne n'avait plus de minerai cubain à traiter. L'extraction a cessé à la fin du même mois."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Avoir des réserves n'est pas produire",
+        "text": "Les réserves sont les quantités que l'on peut extraire de façon rentable. Avec 500 000 tonnes, Cuba est l'un des pays les mieux dotés, selon le service géologique américain. Mais il faut aussi de l'énergie, des pièces, de l'argent et des clients. La production cubaine est passée de 3 450 tonnes en 2024 à 2 000 tonnes en 2025. La République démocratique du Congo fournit à elle seule 73 % du cobalt extrait dans le monde."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Washington s'y intéresse",
+        "text": "Le cobalt sert aux batteries et à des alliages très résistants. La Chine en raffine plus de 75 %, selon l'Agence internationale de l'énergie. Un investisseur proche de Donald Trump, Ray Washburne, négocie une entrée au capital de Sherritt. L'accord de principe lui donnerait jusqu'à 55 % du groupe, mais rien de définitif n'est signé. Il assure avoir agi seul, sans rôle du gouvernement."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Une relance possible, pas certaine",
+        "text": "En octobre, Washington a autorisé des livraisons de carburant et de soufre à la mine. Il faut encore une deuxième licence pour redémarrer, et Sherritt prévient qu'elle n'est pas garantie. Le politologue Daniel Schatz juge trop tôt pour dire que l'accès aux ressources a motivé la frappe. La Maison-Blanche parle, elle, de drones et de missiles, ce que Cuba dément."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, service géologique des États-Unis — Mineral Commodity Summaries 2026, cobalt",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf"
+      },
+      {
+        "label": "Sherritt International — rapport du troisième trimestre 2026, 13 novembre 2026",
+        "url": "https://sherritt.com/wp-content/uploads/2026/11/Q3-2026-Interim-Report-Final.pdf"
+      },
+      {
+        "label": "Reuters, via Yahoo Finance — Key mineral exports from Cuba, 28 décembre 2026",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/factbox-key-mineral-exports-cuba-160609984.html"
+      },
+      {
+        "label": "The Nation Thailand — US strikes put Cuba's nickel and cobalt reserves in focus, 29 décembre 2026",
+        "url": "https://www.nationthailand.com/news/world/40075192"
+      },
+      {
+        "label": "Trend & Ticker — Cuba cobalt reserves and why the Moa mine is idle, 28 décembre 2026",
+        "url": "https://trendandticker.com/news/markets/materials/2026-12-28/cuba-cobalt-reserves-moa-mine-idle-sanctions"
+      },
+      {
+        "label": "Nacionale — What happens at Sherritt's shareholder meeting, décembre 2026",
+        "url": "https://www.nacionale.com/en/articles/what-happens-at-sherritt-shareholder-meeting-december-29-who-will-control-sherritt"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "Que sont les réserves d'un métal ?",
+        "answer": "Les quantités que l'on peut extraire de façon rentable. En posséder ne veut pas dire que l'on produit."
+      }
+    ]
+  },
+  {
+    "slug": "electricite-et-gaz-ce-que-votre-facture-devra-afficher-des-le-1er-janvier-2027",
+    "title": "Électricité et gaz : ce que votre facture devra afficher dès le 1er janvier 2027",
+    "summary": "À partir du 1er janvier 2027, les factures d'électricité et de gaz devront montrer le prix du kilowattheure toutes taxes comprises, celui de l'abonnement et la consommation annuelle. La Répression des fraudes l'a rappelé le 28 décembre 2026. Le but est d'aider les ménages et les petits professionnels à comparer les offres. La règle change la facture, pas le prix de l'énergie.",
+    "topic": "energie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le prix réel du kilowattheure et celui de l'abonnement devront apparaître toutes taxes comprises.",
+      "La consommation annuelle, déjà indiquée pour le gaz, devra aussi figurer sur les factures d'électricité.",
+      "Un lien mènera vers le comparateur public gratuit du médiateur national de l'énergie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui change sur le papier",
+        "text": "Un arrêté publié le 18 août 2026 modifie les règles d'affichage des factures. Les fournisseurs devront y indiquer le prix du kilowattheure et l'abonnement mensuel, taxes comprises. Ils préciseront aussi la consommation annuelle, passée ou prévue, qui sert à leurs estimations. La facture dira enfin comment transmettre un relevé de compteur et comment passer à la facture électronique."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est concerné",
+        "text": "La règle s'applique aux particuliers et aux professionnels dont la puissance électrique est inférieure à 36 kVA, ou qui consomment moins de 30 000 kilowattheures de gaz par an, indique la Répression des fraudes. Le kVA mesure la puissance maximale que l'on peut utiliser en même temps. Les gros consommateurs, qui négocient souvent leurs prix, ne sont pas visés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi regarder deux prix",
+        "text": "Une facture additionne une part fixe, l'abonnement, et une part qui dépend de la consommation. Prenons deux offres inventées. La première coûte 15 euros par mois et 0,22 euro le kilowattheure. La seconde coûte 20 euros par mois et 0,20 euro. Pour 200 kilowattheures, la première revient à 59 euros, contre 60. Pour 500 kilowattheures, c'est l'inverse : 125 euros contre 120. L'offre au kilowattheure le moins cher n'est donc pas toujours la meilleure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un comparateur public",
+        "text": "La facture renverra vers le comparateur du médiateur national de l'énergie, un service indépendant des fournisseurs. Le médiateur avait lui-même demandé ces changements. Il annonce qu'il surveillera leur application. Pour l'électricité, l'outil couvre les offres jusqu'à 36 kVA."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Plus clair, mais pas moins cher",
+        "text": "Ce texte ne baisse aucun tarif. Le prix repère du gaz augmente même de 3,9 % au 1er janvier. L'effet dépendra des clients : mieux informés, certains changeront peut-être d'offre. Il est trop tôt pour savoir combien, et si toutes les factures seront à jour dès les premiers envois de janvier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DGCCRF, ministère de l'Économie — Consommation : ce qui va changer en 2027, 28 décembre 2026",
+        "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/consommation-ce-qui-va-changer-en-2027"
+      },
+      {
+        "label": "Énergie-info — Factures d'électricité et de gaz : ce qui change pour les consommateurs, 25 août 2026",
+        "url": "https://www.energie-info.fr/factures-changement-consommateurs/"
+      },
+      {
+        "label": "Médiateur national de l'énergie — Des avancées en faveur des consommateurs, août 2026",
+        "url": "https://www.energie-mediateur.fr/factures-delectricite-et-de-gaz-des-avancees-en-faveur-des-consommateurs/"
+      },
+      {
+        "label": "L'EnerGeek — ce que les factures devront indiquer dès le 1er janvier 2027, 29 décembre 2026",
+        "url": "https://lenergeek.com/2026/12/29/factures-electricite-gaz-nouvelles-mentions-janvier-2027/"
+      },
+      {
+        "label": "Énergie-info — Janvier 2027 : augmentation de 3,9 % TTC du prix repère du gaz",
+        "url": "https://www.energie-info.fr/janvier-2027-augmentation-de-39-ttc-du-prix-repere-du-gaz/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'offre au kilowattheure le moins cher n'est-elle pas toujours la meilleure ?",
+        "answer": "Parce que la facture comprend aussi un abonnement fixe. Pour une petite consommation, il peut peser plus que le prix du kilowattheure."
+      }
+    ]
+  },
+  {
+    "slug": "automobile-cie-rachete-zanini-specialiste-de-l-enjoliveur-pour-230-millions-d",
+    "title": "Automobile : CIE rachète Zanini, spécialiste de l'enjoliveur, pour 230 millions d'euros",
+    "summary": "L'équipementier basque CIE Automotive a annoncé le 28 décembre 2026 l'achat de Zanini, un groupe familial catalan qui fabrique des enjoliveurs et des logos de voitures. L'opération valorise l'entreprise à environ 230 millions d'euros. CIE paiera en liquide, avec sa trésorerie. Il manque encore des autorisations, dont celle des autorités de la concurrence.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "CIE reprend 100 % de Zanini à la famille Torras, propriétaire depuis 1976. Le montant avancé est d'environ 230 millions d'euros.",
+      "Zanini emploie environ 1 800 personnes dans 14 usines et dix pays, dont la France.",
+      "L'achat n'est pas encore finalisé : il dépend notamment du feu vert des autorités de la concurrence."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une pièce discrète, présente partout",
+        "text": "Zanini est né en 1965 à Parets del Vallès, près de Barcelone. Le groupe fabrique des enjoliveurs, ces caches fixés sur les roues, ainsi que des logos et d'autres finitions en plastique. Selon l'entreprise, environ un véhicule sur trois produit dans le monde porte l'un de ses caches de roue. Ce chiffre vient du groupe lui-même et n'a pas été vérifié de façon indépendante."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que CIE achète",
+        "text": "CIE Automotive, coté à la Bourse espagnole, a signé pour 100 % du capital. Zanini compte environ 1 800 salariés et 14 usines, en Espagne, en France, en Italie, au Maroc, en République tchèque, en Inde, en Chine, aux États-Unis, au Mexique et au Brésil. Ses ventes de 2026 devraient approcher 300 millions d'euros."
+      },
+      {
+        "kind": "analyse",
+        "heading": "230 millions, mais pas forcément pour les vendeurs",
+        "text": "Le magazine Capital précise que 230 millions est une valeur d'entreprise. Ce montant additionne la valeur des actions et les dettes, une fois la trésorerie déduite. Si Zanini a des dettes, la famille recevra donc moins. La somme équivaut à environ cinq fois l'EBITDA prévu pour 2026, c'est-à-dire le résultat avant intérêts, impôts et amortissements. C'est une prévision, pas un résultat constaté."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi miser sur les logos",
+        "text": "CIE a créé récemment une division consacrée à l'image de marque : logos, finitions, éléments visibles. Son directeur général, Jesús María Herrera, veut lui donner une taille mondiale. Ces pièces ont un atout : une voiture électrique n'a pas besoin de pot d'échappement, mais elle porte toujours un logo et des roues. Les pièces visibles dépendent donc moins du type de moteur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un acheteur qui enchaîne les opérations",
+        "text": "Le 17 décembre, CIE avait déjà annoncé l'achat de 82,5 % du brésilien Paranoá, spécialiste du caoutchouc. Le groupe a réalisé 3 141 millions d'euros de ventes et 275 millions de bénéfice net sur les neuf premiers mois de 2026. Sa dette nette atteignait 956,9 millions fin septembre, contre 912,8 millions fin 2025."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faudra surveiller",
+        "text": "Aucune date de clôture n'est donnée dans les articles consultés. Ils n'évoquent pas non plus d'éventuelles réorganisations dans les usines. Si les autorités de la concurrence demandent des changements, le calendrier pourrait s'allonger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "elDiario.es — CIE Automotive sigue creciendo con la compra de Zanini, 28 décembre 2026",
+        "url": "https://www.eldiario.es/motor/sector_y_mercado/cie-automotive-sigue-creciendo-compra-zanini-nueva-division_1_13762143.html"
+      },
+      {
+        "label": "Capital — CIE acuerda comprar Zanini, 28 décembre 2026",
+        "url": "https://capital.es/empresas/cie-acuerda-comprar-zanini-con-una-valoracion-de-230-millones-de-euros/244698"
+      },
+      {
+        "label": "ON Economia — La vasca CIE Automotive compra el 100% de la catalana Zanini, 28 décembre 2026",
+        "url": "https://www.elnacional.cat/oneconomia/es/empresas/cie-automotive-compra-catalana-zanini-230-millones_1745724_102.html"
+      },
+      {
+        "label": "elDiario.es Euskadi — CIE Automotive adquiere el 100% de Zanini, 28 décembre 2026",
+        "url": "https://www.eldiario.es/euskadi/vasca-cie-automotive-adquiere-100-grupo-catalan-zanini-230-millones-euros_1_13761162.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "dataCards": [
+      {
+        "id": "zanini-en-bref",
+        "kind": "comparaison",
+        "headline": "Zanini, un géant discret des finitions automobiles",
+        "source": {
+          "label": "elDiario.es — CIE Automotive sigue creciendo con la compra de Zanini, 28 décembre 2026",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/cie-automotive-sigue-creciendo-compra-zanini-nueva-division_1_13762143.html"
+        },
+        "asOf": "2026-12-28",
+        "note": "Effectif et ventes arrondis ; les ventes sont une prévision.",
+        "imageQuery": "car wheel hubcap",
+        "items": [
+          {
+            "value": 1800,
+            "unit": "salariés",
+            "label": "Effectif, environ",
+            "scope": "Groupe Zanini",
+            "period": "2026"
+          },
+          {
+            "value": 14,
+            "unit": "usines",
+            "label": "Sites de production",
+            "scope": "Groupe Zanini, dix pays",
+            "period": "2026"
+          },
+          {
+            "value": 300,
+            "unit": "millions d'euros",
+            "label": "Ventes attendues, près de",
+            "scope": "Groupe Zanini",
+            "period": "2026, prévision"
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "dette-de-cie",
+        "kind": "comparaison",
+        "headline": "La dette de l'acheteur a un peu augmenté en 2026",
+        "source": {
+          "label": "Capital — CIE acuerda comprar Zanini, 28 décembre 2026",
+          "url": "https://capital.es/empresas/cie-acuerda-comprar-zanini-con-una-valoracion-de-230-millones-de-euros/244698"
+        },
+        "asOf": "2026-09-30",
+        "note": "Avant le rachat de Zanini.",
+        "imageQuery": "euro banknotes stack",
+        "items": [
+          {
+            "value": 912.8,
+            "unit": "millions d'euros",
+            "label": "Fin 2025",
+            "scope": "Dette financière nette de CIE Automotive",
+            "period": "31 décembre 2025",
+            "decimals": 1
+          },
+          {
+            "value": 956.9,
+            "unit": "millions d'euros",
+            "label": "Fin septembre 2026",
+            "scope": "Dette financière nette de CIE Automotive",
+            "period": "30 septembre 2026",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "etapes-du-rachat",
+        "kind": "explication",
+        "headline": "Du contrat signé à l'usine qui change de mains",
+        "source": {
+          "label": "Capital — CIE acuerda comprar Zanini, 28 décembre 2026",
+          "url": "https://capital.es/empresas/cie-acuerda-comprar-zanini-con-una-valoracion-de-230-millones-de-euros/244698"
+        },
+        "asOf": "2026-12-28",
+        "imageQuery": "signing contract pen",
+        "steps": [
+          {
+            "label": "Signature",
+            "text": "CIE et les propriétaires de Zanini signent l'accord, le 28 décembre 2026.",
+            "nature": "fait"
+          },
+          {
+            "label": "Autorisation",
+            "text": "Les autorités de la concurrence doivent encore donner leur accord.",
+            "nature": "fait"
+          },
+          {
+            "label": "Paiement",
+            "text": "CIE paie en liquide, avec sa trésorerie, le jour de la clôture.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que mesure la valeur d'entreprise lors d'un rachat ?",
+        "answer": "La valeur des actions plus les dettes, une fois la trésorerie déduite. Les vendeurs peuvent donc toucher moins que ce montant."
+      }
+    ]
+  },
+  {
+    "slug": "soudan-la-guerre-rattrape-gedaref-refuge-de-plus-de-200-000-personnes",
+    "title": "Soudan : la guerre rattrape Gedaref, refuge de plus de 200 000 personnes",
+    "summary": "Longtemps épargné par le pire de la guerre, l'État de Gedaref, dans l'est du Soudan, voit à son tour ses habitants fuir. Le 27 décembre 2026, l'ONU a prévenu que les combats menacent plus de 55 000 réfugiés et 150 000 déplacés qui s'y étaient abrités. Plus de 6 000 personnes ont quitté la zone frontalière de Gallabat, selon l'Organisation internationale pour les migrations.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 25 décembre, 4 975 personnes ont fui Gallabat en une seule journée, selon l'Organisation internationale pour les migrations (OIM).",
+      "Gedaref abritait déjà plus de 55 000 réfugiés et 150 000 déplacés venus d'autres régions en guerre.",
+      "Des volontaires sur place disent n'avoir reçu aucune aide, alors que des familles dorment sur un marché."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des villages vidés en deux jours",
+        "text": "Le vendredi 25 décembre, l'armée soudanaise et les Forces de soutien rapide (FSR), un groupe paramilitaire, se sont affrontées près de Gallabat, une ville à la frontière éthiopienne. L'OIM, une agence de l'ONU, a compté 4 975 départs ce jour-là. Le 27, elle parlait de plus de 6 000 personnes. Selon Sudan Tribune, les habitants d'environ sept villages sont partis en deux jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "À pied, en tracteur ou en tuk-tuk",
+        "text": "Les familles arrivent avec ce qu'elles trouvent : tracteur, tuk-tuk, animal, ou à pied. Plus de 600 familles ont atteint la zone de Rashid le 27 décembre, d'après des volontaires cités par Sudan Tribune. Certaines dorment sur le marché, d'autres dans une école ou chez des habitants. Un volontaire affirme qu'aucune aide, ni publique ni humanitaire, n'était encore arrivée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un refuge qui n'en est plus un",
+        "text": "L'État de Gedaref est une grande région agricole. Il était devenu un abri pour ceux qui fuyaient les combats ailleurs. La coordinatrice humanitaire de l'ONU au Soudan, Denise Brown, estime que plus de 55 000 réfugiés et 150 000 déplacés y sont désormais en danger. Dans la ville de Gedaref, des frappes de drones ont tué trois personnes, selon une source hospitalière citée par l'AFP. Des familles partent pour Khartoum ou l'État d'Al-Jazira."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi fuir une deuxième fois est plus dur",
+        "text": "Beaucoup de personnes menacées ont déjà tout quitté une fois. Un nouveau départ épuise ce qui leur reste : argent, réserves, proches capables d'héberger. Le danger touche aussi la nourriture. Un analyste militaire interrogé par le média soudanais Ayin craint l'arrêt des cultures dans une soixantaine de villages frontaliers, essentiels à l'agriculture de la région."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui tient Gallabat ? Les versions s'opposent",
+        "text": "L'armée dit avoir repoussé l'attaque. Une alliance proche des FSR affirme avoir pris la ville. L'AFP n'a pu vérifier aucune des deux versions. Le 27 décembre, Ayin décrivait le poste-frontière comme une zone que personne ne contrôlait. Le Soudan accuse l'Éthiopie d'avoir laissé passer les assaillants, ce qu'elle dément. Le Conseil de sécurité de l'ONU devait en discuter le 28 décembre, finalement à huis clos."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui reste incertain",
+        "text": "Les chiffres de déplacés sont des estimations faites en pleins combats, et ils peuvent vite changer. Si les affrontements gagnent la ville de Gedaref, le nombre de personnes sur les routes pourrait être bien plus élevé. Pour l'instant, une partie de la vie continue : le porte-parole de l'État assure que l'eau, les soins et l'école fonctionnent en ville."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Escalating violence forces thousands to flee in Sudan, 27 décembre 2026",
+        "url": "https://news.un.org/en/story/2026/12/1169076"
+      },
+      {
+        "label": "ONU Info — Soudan : la guerre gagne l'est du pays, 27 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1160071"
+      },
+      {
+        "label": "AFP, via Free Malaysia Today — Thousands flee as fighting rages near Sudan-Ethiopia border",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border"
+      },
+      {
+        "label": "Middle East Eye — Nearly 5,000 flee Gallabat, 27 décembre 2026",
+        "url": "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat"
+      },
+      {
+        "label": "Sudan Tribune — Residents of seven villages flee Sudan-Ethiopia border, 28 décembre 2026",
+        "url": "https://sudantribune.com/article/322857"
+      },
+      {
+        "label": "Ayin — Gedaref: A city under pressure, 27 décembre 2026",
+        "url": "https://3ayin.com/en/gedaref-5-/"
+      },
+      {
+        "label": "Sudan Tribune — Sudan criticises UN Security Council over closed-door border meeting",
+        "url": "https://sudantribune.com/article/322883"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-27",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'État soudanais de Gedaref comptait-il déjà tant de déplacés ?",
+        "answer": "Longtemps épargné par le pire de la guerre, il servait de refuge à ceux qui fuyaient les combats dans d'autres régions du Soudan."
+      }
+    ]
+  },
+  {
+    "slug": "se-reperer-en-ville-un-jeu-video-revele-onze-zones-du-cerveau-a-l-uvre",
+    "title": "Se repérer en ville : un jeu vidéo révèle onze zones du cerveau à l'œuvre",
+    "summary": "Six volontaires ont conduit pendant des heures dans une ville virtuelle, allongés dans un scanner. Des chercheurs de Berkeley, en Californie, en tirent une carte de onze zones du cortex qui travaillent ensemble quand on cherche son chemin. L'étude a paru le 15 décembre 2026 dans Nature Neuroscience et a été présentée par l'université le 28. Elle ne porte que sur six personnes : un test médical reste une idée lointaine.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Onze zones du cortex s'activent chez les six participants : cinq à l'avant du cerveau, trois sur les côtés, trois dans la région visuelle.",
+      "Chaque volontaire a conduit de six à sept heures dans une ville virtuelle de 2 kilomètres sur 3.",
+      "Avec six participants, l'étude décrit un mécanisme. Elle ne permet pas de diagnostiquer une maladie."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un taxi virtuel dans un scanner",
+        "text": "Tianjiao Zhang, de l'université de Californie à Berkeley, a construit lui-même le jeu : une ville avec ses rues, ses voitures, ses piétons et sa météo. Les volontaires devaient rejoindre des adresses précises avec un volant et des pédales sans métal, car le scanner contient un aimant très puissant. L'appareil suivait l'activité du cerveau toutes les deux secondes, en environ 60 000 points."
+      },
+      {
+        "kind": "fait",
+        "heading": "Onze zones, dont cinq à l'avant",
+        "text": "L'équipe a repéré onze zones du cortex, la couche externe du cerveau, actives chez tous les participants. Trois servent à la vision et trois se trouvent dans le lobe pariétal, vers l'arrière et le haut du crâne. Les cinq autres sont dans le cortex préfrontal, à l'avant, lié à la planification. Selon les auteurs, huit de ces zones étaient inconnues ou mal localisées jusque-là."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le GPS du cerveau n'est pas seul",
+        "text": "On savait déjà que l'hippocampe, enfoui en profondeur dans le cerveau, sert de carte. À Londres, des travaux ont montré qu'une partie de cette région est plus grosse chez les chauffeurs de taxi, qui apprennent environ 25 000 rues. Ces chercheurs utilisaient déjà un jeu vidéo, The Getaway. L'hippocampe intervient aussi dans la nouvelle étude, en plus des onze zones du cortex."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi un jeu plutôt qu'un labyrinthe",
+        "text": "Beaucoup de connaissances viennent de rats dans des labyrinthes ou de tâches très simples. Conduire oblige à tout faire à la fois : voir, se souvenir, choisir une route, éviter les autres. Les auteurs ont comparé l'activité du cerveau à 38 séries d'informations tirées du jeu, comme la position ou la scène visible. Leur modèle a ensuite été testé sur des données mises de côté."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Six personnes, est-ce assez ?",
+        "text": "L'étude compte peu de participants, mais des heures de mesures pour chacun. Les six étaient jeunes et tous étudiants ou chercheurs, dont l'auteur principal. Une synthèse publiée en janvier 2026 rappelle qu'il faut bien plus de monde pour des modèles solides et généralisables, parfois des centaines de personnes. Elle déconseille l'usage médical de modèles fondés sur quelques dizaines de sujets."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un test pour Alzheimer ? Pas encore",
+        "text": "Les chercheurs imaginent un examen capable de repérer tôt une maladie comme Alzheimer. Ils pensent aussi aux voitures autonomes. Ce sont des pistes, sans preuve à ce stade. Rester allongé supprime par ailleurs les sensations de mouvement qui nous aident à nous orienter. L'équipe veut maintenant scanner davantage de personnes, avec un appareil plus puissant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de Californie à Berkeley, via EurekAlert — communiqué du 28 décembre 2026",
+        "url": "https://www.eurekalert.org/news-releases/1157409"
+      },
+      {
+        "label": "Crossref — notice de l'article de Nature Neuroscience, 15 décembre 2026",
+        "url": "https://api.crossref.org/works/10.1038/s41593-026-02528-1"
+      },
+      {
+        "label": "bioRxiv — version préliminaire de l'étude, décembre 2025",
+        "url": "https://www.biorxiv.org/content/10.64898/2025.12.16.694742v1.full.pdf"
+      },
+      {
+        "label": "University College London — Talent in the taxi, 2009",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2677577"
+      },
+      {
+        "label": "Imaging Neuroscience — synthèse sur la fiabilité des petites études d'IRM, 7 janvier 2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779752/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-15",
+    "flashcards": [
+      {
+        "question": "À quoi sert l'hippocampe quand on se déplace ?",
+        "answer": "Cette région enfouie en profondeur dans le cerveau sert de carte. Elle est en partie plus grosse chez les chauffeurs de taxi de Londres."
+      },
+      {
+        "question": "Pourquoi une étude sur six personnes ne suffit-elle pas pour créer un test médical ?",
+        "answer": "Un modèle solide et généralisable demande bien plus de participants, parfois des centaines."
+      }
+    ]
+  },
+  {
     "slug": "egypte-a-saqqara-trois-sarcophages-menent-sur-la-piste-d-un-fils-de-ramses-ii",
     "title": "Égypte : à Saqqara, trois sarcophages mènent sur la piste d'un fils de Ramsès II",
     "summary": "Le 21 décembre 2026, l'Égypte a présenté trois sarcophages trouvés dans un ensemble funéraire souterrain, dans le sud de Saqqara. On y accède par un puits d'environ 11 mètres. Deux portent le nom du prince Khâemouaset, fils de Ramsès II, et le troisième est attribué à sa mère. La découverte pourrait éclairer une vieille énigme : on ne sait toujours pas avec certitude où ce prince a été enterré.",

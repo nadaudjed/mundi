@@ -1,5 +1,770 @@
 [
   {
+    "slug": "cles-d-acces-comment-se-connecter-a-un-site-sans-mot-de-passe-a-se-faire-voler",
+    "title": "Clés d'accès : comment se connecter à un site sans mot de passe à se faire voler",
+    "summary": "Une clé d'accès, ou « passkey », remplace le mot de passe par deux clés numériques. Le site ne garde que la clé publique. La clé privée reste chez vous et se débloque avec une empreinte, un visage ou un code. Cela protège bien du hameçonnage, mais pas de tout.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une clé d'accès repose sur deux clés : une publique, gardée par le site, et une privée, gardée par l'utilisateur.",
+      "Elle ne fonctionne que sur le site où elle a été créée : une fausse page ne peut pas la récupérer comme un mot de passe.",
+      "Le point faible se déplace : une connexion de secours par mot de passe, par exemple, réduit la sécurité de l'ensemble."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le défaut du mot de passe",
+        "text": "Un mot de passe est un secret partagé. Vous le connaissez, et vous devez le donner au site pour entrer. Une fausse page peut donc vous le demander. C'est le hameçonnage. La clé d'accès supprime ce geste : aucun mot de passe n'est transmis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux clés au lieu d'un secret partagé",
+        "text": "À l'inscription, votre appareil crée une paire de clés numériques. Le Centre canadien pour la cybersécurité résume le partage : la clé privée est à vous, la clé publique est conservée par le fournisseur du service. La clé publique seule ne permet pas de se connecter. Le site n'a donc plus de mot de passe à stocker pour ce compte."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que vous faites en pratique",
+        "text": "Le téléphone ou l'ordinateur vérifie d'abord que c'est bien vous : empreinte, visage ou code de l'écran. Puis il utilise la clé privée. L'alliance FIDO, qui publie le standard, précise que les données biométriques restent sur l'appareil et ne sont jamais envoyées à un serveur distant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi le faux site échoue",
+        "text": "Une clé d'accès est propre à un service. Elle ne marche que sur le site ou l'application où elle a été enregistrée. Une copie de la page de votre banque a une autre adresse : la clé n'y sert à rien. Le centre britannique de cybersécurité, le NCSC, juge ces clés résistantes au hameçonnage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Et si je perds mon téléphone ?",
+        "text": "Il existe deux familles. Les clés synchronisées sont copiées par un gestionnaire sur vos autres appareils de confiance. Vous les retrouvez donc après une perte. Les clés liées à un appareil n'en sortent jamais, comme celles d'une clé de sécurité physique. Il faut alors prévoir un autre moyen d'accès."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la clé ne règle pas",
+        "text": "Le Centre canadien rappelle plusieurs limites. Si quelqu'un obtient votre clé privée, il peut se faire passer pour vous. Une session déjà ouverte peut aussi être détournée. Enfin, beaucoup de services gardent un mot de passe en secours : cette porte reste ouverte, et elle affaiblit l'ensemble. Le compte qui synchronise vos clés devient lui aussi précieux, et mérite d'être bien protégé."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Centre canadien pour la cybersécurité – Considérations liées à la sécurité des clés d'accès",
+        "url": "https://www.cyber.gc.ca/fr/orientation/considerations-liees-securite-cles-dacces-itsap30033?wbdisable=true"
+      },
+      {
+        "label": "NCSC (Royaume-Uni) – Passkeys: what you need to know (en anglais)",
+        "url": "https://www.ncsc.gov.uk/information/passkeys-what-you-need-to-know"
+      },
+      {
+        "label": "FIDO Alliance – Passkeys (en anglais)",
+        "url": "https://fidoalliance.org/passkeys/"
+      },
+      {
+        "label": "Google for Developers – Clés d'accès",
+        "url": "https://developers.google.com/identity/passkeys?hl=fr"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quelles sont les deux clés d'une clé d'accès ?",
+        "answer": "Une clé publique, conservée par le site, et une clé privée, gardée par l'utilisateur."
+      },
+      {
+        "question": "Pourquoi une clé d'accès résiste-t-elle au hameçonnage ?",
+        "answer": "Elle ne fonctionne que sur le site ou l'application où elle a été enregistrée, et aucun mot de passe n'est transmis."
+      },
+      {
+        "question": "L'empreinte digitale est-elle envoyée au site avec une clé d'accès ?",
+        "answer": "Non. Les données biométriques restent sur l'appareil. Elles servent seulement à vérifier que c'est bien vous."
+      },
+      {
+        "question": "Quelle différence entre clé d'accès synchronisée et clé liée à un appareil ?",
+        "answer": "La première est copiée sur vos autres appareils de confiance. La seconde ne quitte jamais son appareil."
+      }
+    ]
+  },
+  {
+    "slug": "temperature-ressentie-pourquoi-le-vent-gele-la-peau-mais-pas-votre-voiture",
+    "title": "Température ressentie : pourquoi le vent gèle la peau, mais pas votre voiture",
+    "summary": "Par -10 °C avec du vent, on peut ressentir l'équivalent de -20. Cet indice mesure la vitesse à laquelle la peau perd sa chaleur. Il aide à éviter les gelures, mais il ne décrit pas la température réelle de l'air, et il ne vaut que pour les êtres vivants.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le vent emporte la chaleur de la peau : l'indice de refroidissement éolien traduit cet effet en une température équivalente.",
+      "Un objet n'est pas concerné : par -20 °C, il ne descend pas sous -20 °C, même en plein vent.",
+      "À partir d'un indice de -28, la peau exposée peut geler en 10 à 30 minutes, selon le gouvernement du Canada."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que fait le vent",
+        "text": "Notre corps produit de la chaleur. Elle réchauffe un peu l'air juste au contact de la peau. Quand le vent souffle, il chasse cet air tiède et le remplace par de l'air froid. La peau se refroidit donc plus vite. C'est le même geste que souffler sur une soupe."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un indice, pas une température",
+        "text": "Un thermomètre ne peut pas mesurer cet effet. On le calcule à partir de deux données : la température de l'air et la vitesse du vent. Par -15 °C avec un vent de 20 km/h, l'indice canadien est de -24. Cela veut dire que la peau perd sa chaleur comme s'il faisait -24 °C sans vent notable. L'air, lui, reste à -15 °C."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la voiture ne gèle pas plus",
+        "text": "Un objet inerte ne produit pas de chaleur. Le vent peut le refroidir plus vite, mais seulement jusqu'à la température de l'air. Par -20 °C, avec un indice de -30, une voiture ou un tuyau s'arrête à -20 °C. De même, la peau ne peut pas geler si l'air est au-dessus de 0 °C, même avec un indice négatif."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand le danger commence",
+        "text": "Le gouvernement du Canada publie une échelle. De -28 à -39, la peau exposée peut geler en 10 à 30 minutes. De -40 à -47, en 5 à 10 minutes. À -55 et au-delà, en moins de 2 minutes. Les doigts, les orteils, les oreilles et le bout du nez sont les plus touchés."
+      },
+      {
+        "kind": "fait",
+        "heading": "De l'Antarctique à la soufflerie",
+        "text": "L'idée vient de l'explorateur Paul Siple, en 1939. Avec Charles Passel, il a mesuré en Antarctique le temps que mettait de l'eau à geler dans un récipient, selon le vent. Mais l'eau gèle plus vite que la chair. En 2001, un nouvel indice a donc été testé à Toronto sur douze volontaires, six femmes et six hommes. Ils marchaient sur un tapis roulant dans une soufflerie froide. Les services météo américains l'utilisent depuis le 1er novembre 2001."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les limites de l'indice",
+        "text": "Il repose sur un cas type : un adulte qui marche, avec un vent estimé à hauteur du visage. Les enfants n'ont pas été testés. L'âge, la santé, les vêtements mouillés ou le soleil changent ce que chacun ressent. L'indice est donc un bon signal d'alerte, pas une mesure exacte de votre propre confort. Et il ne sert que par temps froid."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gouvernement du Canada – Refroidissement éolien et indice de refroidissement éolien",
+        "url": "https://www.canada.ca/fr/services/environnement/meteo/conditionsdangereuses/indice-refroidissement-eolien.html"
+      },
+      {
+        "label": "National Weather Service (États-Unis) – Wind Chill Chart (en anglais)",
+        "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+      },
+      {
+        "label": "National Weather Service – Brochure sur le refroidissement éolien (en anglais)",
+        "url": "https://www.weather.gov/media/owlie/wind-chill-brochure.pdf"
+      },
+      {
+        "label": "L'Encyclopédie canadienne – Refroidissement éolien",
+        "url": "https://www.thecanadianencyclopedia.ca/fr/article/refroidissement-eolien"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi le vent donne-t-il plus froid ?",
+        "answer": "Il chasse l'air tiède au contact de la peau, qui perd alors sa chaleur plus vite."
+      },
+      {
+        "question": "Le vent peut-il refroidir une voiture sous la température de l'air ?",
+        "answer": "Non. Un objet inerte refroidit plus vite avec le vent, mais il s'arrête à la température de l'air."
+      },
+      {
+        "question": "Peut-on avoir une gelure quand l'air est au-dessus de 0 °C ?",
+        "answer": "Non. La peau ne peut pas geler si l'air est au-dessus de 0 °C, même avec un indice de refroidissement négatif."
+      },
+      {
+        "question": "Que mesuraient Siple et Passel en Antarctique ?",
+        "answer": "Le temps que mettait de l'eau à geler dans un récipient, selon le vent."
+      }
+    ]
+  },
+  {
+    "slug": "convention-de-montreux-qui-peut-faire-entrer-ses-navires-de-guerre-en-mer-noire",
+    "title": "Convention de Montreux : qui peut faire entrer ses navires de guerre en mer Noire",
+    "summary": "Depuis 1936, un traité règle le passage du Bosphore et des Dardanelles. Les navires marchands passent librement. Les navires de guerre, eux, sont soumis à des limites de taille, de nombre et de durée. En temps de guerre, la Turquie tient la clé.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Signée le 20 juillet 1936, la convention garantit le libre passage des navires marchands dans les détroits turcs.",
+      "Les navires de guerre des pays sans côte sur la mer Noire ne peuvent pas y rester plus de 21 jours.",
+      "Si la Turquie est neutre dans une guerre, elle ferme en principe le passage aux navires de guerre des pays qui se battent."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une seule porte vers la mer Noire",
+        "text": "Pour passer par la mer de la Méditerranée à la mer Noire, il faut franchir deux passages étroits : les Dardanelles, puis le Bosphore, qui traverse Istanbul. Les deux sont en Turquie. Qui contrôle ces détroits peut donc peser sur tous les pays de la mer Noire."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un compromis de 1936",
+        "text": "La convention est signée à Montreux, en Suisse, le 20 juillet 1936. Elle remplace un accord conclu à Lausanne en 1923. Parmi les signataires figurent la Turquie, l'Union soviétique, le Royaume-Uni, la France et le Japon. Elle affirme la liberté de passage, mais elle laisse à la Turquie le soin d'appliquer les règles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Navires marchands : libres en temps de paix",
+        "text": "En temps de paix, un cargo passe de jour comme de nuit, quels que soient son drapeau et sa cargaison. Même en temps de guerre, si la Turquie n'y participe pas, cette liberté demeure."
+      },
+      {
+        "kind": "fait",
+        "heading": "Navires de guerre : des plafonds précis",
+        "text": "Il faut prévenir la Turquie : huit jours avant pour un pays riverain de la mer Noire, quinze pour les autres. Les forces étrangères en transit ne peuvent pas dépasser neuf navires et 15 000 tonnes au total, sauf exceptions pour les riverains. Une fois en mer Noire, les pays non riverains sont limités ensemble à 45 000 tonnes, et chacun à 30 000. Aucun ne peut y rester plus de 21 jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "En temps de guerre, trois cas",
+        "text": "Si la Turquie est neutre, les navires des pays en guerre ne passent pas, sauf notamment pour rentrer à leur base. Si la Turquie est elle-même en guerre, elle décide seule. Si elle se juge menacée d'une guerre imminente, elle peut agir de même, mais elle doit en informer les autres pays signataires."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'exemple de février 2022",
+        "text": "Après l'invasion de l'Ukraine, la Turquie qualifie le conflit de guerre. Le 28 février 2022, son ministre des Affaires étrangères, Mevlüt Çavuşoğlu, annonce la fermeture aux navires de guerre de tous les pays, riverains ou non. Une exception demeure : un navire basé en mer Noire peut rentrer chez lui. L'annonce allait donc au-delà des seuls pays en guerre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un équilibre ancien et discuté",
+        "text": "La convention devait durer vingt ans. Elle se prolonge tant qu'aucun pays ne la dénonce, avec un préavis de deux ans. Elle protège la Russie et ses voisins contre de grandes flottes venues d'ailleurs. Elle peut aussi gêner la Russie, qui ne peut plus renforcer librement sa flotte par ce passage en temps de guerre. Des juristes soulignent que ses plafonds, pensés pour les navires de 1936, s'appliquent mal aux bâtiments modernes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de Perpignan – Texte de la convention de Montreux, 20 juillet 1936",
+        "url": "https://mjp.univ-perp.fr/traites/1936montreux.htm"
+      },
+      {
+        "label": "Ministère turc des Affaires étrangères – Application de la convention de Montreux (en anglais)",
+        "url": "https://mfa.gov.tr/implementation-of-the-montreux-convention.en.mfa"
+      },
+      {
+        "label": "USNI News – La Turquie ferme le Bosphore et les Dardanelles aux navires de guerre, 28 février 2022 (en anglais)",
+        "url": "https://news.usni.org/2022/02/28/turkey-closes-bosphorus-dardanelles-straits-to-warships"
+      },
+      {
+        "label": "Just Security – La guerre en Ukraine, la mer Noire et la convention de Montreux (en anglais)",
+        "url": "https://www.justsecurity.org/80384/the-russia-ukraine-conflict-the-black-sea-and-the-montreux-convention"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels passages la convention de Montreux règle-t-elle ?",
+        "answer": "Les détroits turcs, dont les Dardanelles et le Bosphore, entre la Méditerranée et la mer Noire."
+      },
+      {
+        "question": "Combien de temps un navire de guerre non riverain peut-il rester en mer Noire ?",
+        "answer": "21 jours au plus."
+      },
+      {
+        "question": "Que prévoit Montreux si la Turquie est neutre dans une guerre ?",
+        "answer": "Les navires de guerre des pays qui se battent ne passent pas, sauf notamment pour rentrer à leur base."
+      },
+      {
+        "question": "Les navires marchands sont-ils libres de passer les détroits turcs en temps de paix ?",
+        "answer": "Oui, de jour comme de nuit, quels que soient leur drapeau et leur cargaison."
+      }
+    ]
+  },
+  {
+    "slug": "taeg-le-taux-qui-dit-ce-qu-un-credit-coute-vraiment-frais-compris",
+    "title": "TAEG : le taux qui dit ce qu'un crédit coûte vraiment, frais compris",
+    "summary": "Le taux affiché en grand par une banque ne dit pas tout. Le taux annuel effectif global (TAEG) y ajoute les frais obligatoires : dossier, garantie, assurance exigée. C'est lui qu'il faut comparer entre deux offres. C'est aussi lui que la loi plafonne en France, avec le taux d'usure.",
+    "topic": "finance",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le taux nominal ne compte que les intérêts. Le TAEG ajoute tous les frais obligatoires pour obtenir le crédit.",
+      "Les frais de notaire et les indemnités de remboursement anticipé n'entrent pas dans le TAEG.",
+      "En France, le TAEG ne peut pas dépasser le taux d'usure : 5,40 % au quatrième trimestre 2026 pour un prêt immobilier à taux fixe de 20 ans ou plus."
+    ],
+    "sections": [
+      {
+        "kind": "analyse",
+        "heading": "Le prix sur l'étiquette, et le prix à la caisse",
+        "text": "Vous réservez un billet d'avion à 50 euros. Au moment de payer, il faut ajouter le bagage et les frais de dossier. Avec un crédit, c'est pareil. Le taux nominal est le prix sur l'étiquette. Le taux annuel effectif global, ou TAEG, est le prix à la caisse, ramené à un pourcentage par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est compté",
+        "text": "Le TAEG part des intérêts versés à la banque. Il y ajoute ce que vous êtes obligé de payer pour obtenir l'argent : les frais de dossier, la commission du courtier, l'assurance quand la banque l'exige, et la garantie, c'est-à-dire l'hypothèque ou la caution. Si la banque impose un compte chez elle, ses frais de tenue comptent aussi."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui reste dehors",
+        "text": "Les frais de notaire n'y sont pas. Les indemnités à payer si vous remboursez plus tôt que prévu non plus. Pour un logement acheté sur plan, les intérêts versés pendant la construction sont eux aussi exclus. Le TAEG n'est donc pas le coût total d'un achat immobilier. C'est le coût du crédit seul."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un petit calcul pour voir la différence",
+        "text": "Imaginons un prêt de 1 000 euros à 5 %, remboursé en une seule fois au bout d'un an. Vous rendez 1 050 euros. Ajoutons 20 euros de frais, retenus au départ : vous ne recevez que 980 euros, mais vous en rendez toujours 1 050. Rapporté à ce que vous avez vraiment reçu, le coût monte à environ 7,1 %. Le taux nominal, lui, est resté à 5 %. Cet exemple est un calcul de MUNDI, simplifié pour montrer le mécanisme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi c'est lui qu'il faut comparer",
+        "text": "Une banque qui affiche 2 % peut coûter plus cher qu'une autre à 2,2 %, si ses frais sont plus lourds. Regarder le TAEG évite ce piège. En France, il doit figurer dans les publicités, dans l'offre et dans le contrat. S'il manque ou s'il est faux, l'emprunteur peut demander à un juge d'annuler tout ou partie des intérêts. Il devra quand même rembourser la somme empruntée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un plafond : le taux d'usure",
+        "text": "La loi interdit de prêter trop cher. Un prêt est dit usuraire si son taux effectif dépasse de plus d'un tiers la moyenne pratiquée par les banques au trimestre précédent. La Banque de France publie ces plafonds. Pour un prêt immobilier à taux fixe de 20 ans ou plus, la moyenne était de 4,05 % au troisième trimestre 2026. Le plafond du quatrième trimestre est donc de 5,40 %. Les seuils changent chaque trimestre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ses limites",
+        "text": "Le TAEG a des angles morts. Pour un prêt à taux variable, il est calculé avec le taux de départ, sans savoir ce qu'il deviendra. Il suppose aussi que vous irez jusqu'au bout du prêt. Or, si vous remboursez plus tôt, les frais payés au début pèsent sur moins d'années. Enfin, deux offres ne comptent pas toujours les mêmes frais : il faut demander le détail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Justice.fr – Taux annuel effectif global (TAEG), page à jour au 16 avril 2025",
+        "url": "https://www.justice.fr/fiche/taux-annuel-effectif-globaltaeg"
+      },
+      {
+        "label": "Les clés de la banque (Fédération bancaire française) – Le TAEG",
+        "url": "https://www.lesclesdelabanque.com/particulier/le-taux-annuel-effectif-global-teg/"
+      },
+      {
+        "label": "Banque de France – Taux d'usure, 4e trimestre 2026",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/taux-dusure-2026-q4"
+      },
+      {
+        "label": "Institut national de la consommation – Taux nominal ou réel, TAEG, taux d'usure",
+        "url": "https://www.inc-conso.fr/content/taux-nominal-ou-reel-taeg-taux-dusure-quest-ce-que-cest"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "plafonds-usure-immobilier",
+        "kind": "comparaison",
+        "headline": "Plus le prêt immobilier est long, plus le plafond légal est haut",
+        "source": {
+          "label": "Banque de France – Taux d'usure, 4e trimestre 2026",
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/taux-dusure-2026-q4"
+        },
+        "asOf": "2026-10-01",
+        "imageQuery": "house keys on table",
+        "items": [
+          {
+            "value": 4.09,
+            "unit": "%",
+            "label": "Moins de 10 ans",
+            "scope": "Prêt immobilier à taux fixe, France",
+            "period": "4e trimestre 2026",
+            "denominator": "Montant emprunté, par an",
+            "decimals": 2
+          },
+          {
+            "value": 4.68,
+            "unit": "%",
+            "label": "De 10 à moins de 20 ans",
+            "scope": "Prêt immobilier à taux fixe, France",
+            "period": "4e trimestre 2026",
+            "denominator": "Montant emprunté, par an",
+            "decimals": 2
+          },
+          {
+            "value": 5.4,
+            "unit": "%",
+            "label": "20 ans et plus",
+            "scope": "Prêt immobilier à taux fixe, France",
+            "period": "4e trimestre 2026",
+            "denominator": "Montant emprunté, par an",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "ce-que-compte-le-taeg",
+        "kind": "explication",
+        "headline": "Ce que le TAEG ajoute au taux affiché",
+        "source": {
+          "label": "Les clés de la banque (Fédération bancaire française) – Le TAEG",
+          "url": "https://www.lesclesdelabanque.com/particulier/le-taux-annuel-effectif-global-teg/"
+        },
+        "asOf": "2026-12-29",
+        "imageQuery": "signing loan contract",
+        "steps": [
+          {
+            "label": "Au départ, les intérêts",
+            "text": "C'est ce que mesure le taux nominal, affiché par la banque.",
+            "nature": "fait"
+          },
+          {
+            "label": "Plus les frais obligatoires",
+            "text": "Dossier, garantie, assurance exigée, intermédiaires.",
+            "nature": "fait"
+          },
+          {
+            "label": "Mais pas tout",
+            "text": "Les frais de notaire et les indemnités de remboursement anticipé restent en dehors.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre le taux nominal et le TAEG ?",
+        "answer": "Le taux nominal ne compte que les intérêts. Le TAEG ajoute tous les frais obligatoires pour obtenir le crédit."
+      },
+      {
+        "question": "Les frais de notaire sont-ils compris dans le TAEG ?",
+        "answer": "Non. Le TAEG mesure le coût du crédit seul, pas celui de tout l'achat immobilier."
+      },
+      {
+        "question": "Qu'est-ce que le taux d'usure ?",
+        "answer": "Le plafond légal du taux d'un crédit : la moyenne pratiquée par les banques au trimestre précédent, augmentée d'un tiers."
+      },
+      {
+        "question": "Que peut faire un emprunteur si le TAEG manque ou est faux ?",
+        "answer": "Demander à un juge d'annuler tout ou partie des intérêts. Il doit quand même rembourser la somme empruntée."
+      }
+    ]
+  },
+  {
+    "slug": "vapocraquage-le-four-a-850-c-d-ou-sort-la-matiere-de-nos-plastiques",
+    "title": "Vapocraquage : le four à 850 °C d'où sort la matière de nos plastiques",
+    "summary": "Avant d'être un sac, une bouteille ou un tuyau, le plastique est souvent un gaz : l'éthylène. On l'obtient en chauffant très fort un dérivé du pétrole ou du gaz, avec de la vapeur d'eau. Cette étape, le vapocraquage, est au cœur de la chimie et consomme énormément d'énergie.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le vapocraquage casse de grosses molécules de pétrole ou de gaz en petites molécules, à très haute température et sans catalyseur.",
+      "Son principal produit est l'éthylène. On obtient aussi du propylène, du butadiène et du benzène, selon ce qu'on met dans le four.",
+      "En 2007, le Giec le décrivait comme le procédé le plus gourmand en énergie de la chimie. Des fours électriques sont testés en Allemagne."
+    ],
+    "sections": [
+      {
+        "kind": "analyse",
+        "heading": "Casser pour mieux reconstruire",
+        "text": "Prenez une longue guirlande de trombones. Si vous la secouez assez fort, elle se brise en petits morceaux, que vous pouvez ensuite raccrocher comme vous voulez. Le vapocraquage fait la même chose avec des molécules. Il casse celles du pétrole ou du gaz pour obtenir de petites briques. L'industrie les assemble ensuite en plastiques, en fibres, en caoutchoucs ou en détergents."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un four, de la vapeur, pas de catalyseur",
+        "text": "La matière passe dans des tubes, à l'intérieur d'un four. Il y fait en général autour de 850 °C. À cette température, les molécules se rompent toutes seules : pas besoin de catalyseur, ce produit qui aide une réaction à se faire. On ajoute de la vapeur d'eau. Elle dilue le mélange et limite la formation de goudrons et de coke, un dépôt de carbone. À la sortie, on sépare les produits par distillation."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'éthylène, brique de base",
+        "text": "Le produit vedette est l'éthylène, une petite molécule à deux atomes de carbone. Il sert surtout à fabriquer du polyéthylène, un des plastiques les plus courants. Du four sortent aussi du propylène, du butadiène et du benzène, qui ont chacun leurs usages."
+      },
+      {
+        "kind": "fait",
+        "heading": "Gaz ou pétrole : la recette change tout",
+        "text": "On peut nourrir le four avec du naphta, un liquide léger tiré du pétrole, ou avec de l'éthane, tiré du gaz naturel. Selon un rapport des Académies nationales américaines, environ 80 % de l'éthane devient de l'éthylène, contre environ 30 % du naphta. Mais le naphta donne aussi davantage d'autres produits utiles, comme le propylène et le butadiène."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une affaire de géographie",
+        "text": "Aux États-Unis, l'éthane est bon marché, et les nouvelles usines ont été conçues pour lui. En Europe, le naphta reste la matière la plus utilisée : il fournit un peu plus de la moitié de l'éthylène de l'Union européenne, selon l'organisation Clean Air Task Force. Les deux régions ne partent donc pas avec les mêmes coûts. L'organisation compte 36 vapocraqueurs en service dans l'Union. Ils tournent à 70 ou 75 % de leur capacité, et plusieurs ont fermé depuis 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une énorme facture d'énergie",
+        "text": "Chauffer à ce niveau demande beaucoup d'énergie, encore fournie en grande partie par des combustibles fossiles. Dans son rapport de 2007, le Giec, le groupe d'experts de l'ONU sur le climat, en faisait le procédé le plus gourmand de la chimie. Il estimait ses émissions à environ 180 millions de tonnes de CO2 par an dans le monde. Ce chiffre est ancien. Pour l'Union européenne seule, Clean Air Task Force donne aujourd'hui 25 à 30 millions de tonnes par an."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Vers des fours électriques ?",
+        "text": "À Ludwigshafen, en Allemagne, BASF, SABIC et Linde ont mis en service en 2024 deux fours d'essai chauffés à l'électricité. Ils traitent ensemble environ 4 tonnes de matière par heure, avec 6 mégawatts d'électricité renouvelable. Les entreprises pensent pouvoir réduire les émissions de CO2 d'au moins 90 % par rapport aux fours classiques. C'est leur estimation. Il reste à prouver que la technique tient à grande échelle, à un coût acceptable. Et même un four propre partirait encore de pétrole ou de gaz."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Techniques de l'ingénieur – Vapocraquage",
+        "url": "https://www.techniques-ingenieur.fr/glossaire/Vapocraquage"
+      },
+      {
+        "label": "Académies nationales des États-Unis – The Changing Landscape of Hydrocarbon Feedstocks, chapitre 3",
+        "url": "https://www.nationalacademies.org/read/23555/chapter/3"
+      },
+      {
+        "label": "EIA (États-Unis) – Consommation d'éthane et production d'éthylène, 2022",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=51938"
+      },
+      {
+        "label": "EIA (États-Unis) – Vapocraqueurs d'éthylène : éthane ou naphta",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=19771"
+      },
+      {
+        "label": "Giec – Quatrième rapport d'évaluation (2007), groupe III, section 7.4.3.1 Éthylène",
+        "url": "https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch7s7-4-3-1.html"
+      },
+      {
+        "label": "Clean Air Task Force – Building Blocks: EU Petrochemicals, juin 2026",
+        "url": "https://www.catf.us/wp-content/uploads/2026/06/Building-Blocks-EU-Petrochemicals-Foundations-and-Pressures-CATF.pdf"
+      },
+      {
+        "label": "BASF – Fours de vapocraquage électriques à Ludwigshafen, 17 avril 2024",
+        "url": "https://www.basf.com/global/en/media/news-releases/2024/04/p-24-177.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert le vapocraquage ?",
+        "answer": "À casser des molécules de pétrole ou de gaz en petites molécules, comme l'éthylène, qui servent à fabriquer des plastiques."
+      },
+      {
+        "question": "Pourquoi ajoute-t-on de la vapeur d'eau dans le four ?",
+        "answer": "Elle dilue le mélange et limite la formation de goudrons et de coke, un dépôt de carbone."
+      },
+      {
+        "question": "Quelle matière donne le plus d'éthylène : l'éthane ou le naphta ?",
+        "answer": "L'éthane : environ 80 % devient de l'éthylène, contre environ 30 % pour le naphta."
+      },
+      {
+        "question": "Pourquoi le vapocraquage émet-il beaucoup de CO2 ?",
+        "answer": "Il faut chauffer autour de 850 °C, et cette chaleur vient encore en grande partie de combustibles fossiles."
+      }
+    ]
+  },
+  {
+    "slug": "dechets-du-batiment-la-plus-grosse-poubelle-d-europe-recyclee-surtout-en-sous",
+    "title": "Déchets du bâtiment : la plus grosse poubelle d'Europe, recyclée surtout en sous-couche",
+    "summary": "Béton, briques, tuiles, plâtre, bois : construire et démolir produit le plus gros tas de déchets d'Europe. Sur le papier, l'Europe en récupère une grande partie. En réalité, beaucoup finissent sous une route ou au fond d'une carrière, et non dans un nouveau bâtiment.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La construction a produit environ 840 millions de tonnes de déchets dans l'Union européenne en 2024, soit 38 % du total.",
+      "L'objectif européen de 70 % compte aussi le remblayage, c'est-à-dire le fait de boucher des trous avec des gravats.",
+      "Pour faire mieux, il faut trier dès la démolition et réemployer des éléments entiers avant de les broyer."
+    ],
+    "sections": [
+      {
+        "kind": "analyse",
+        "heading": "Un château de cartes qu'on ne reconstruit pas",
+        "text": "Quand un enfant démonte une tour en briques de jouet, il garde les pièces pour la suivante. Quand on démolit un immeuble, on fait souvent l'inverse : on casse tout ensemble. Le béton, le plâtre, le bois et l'isolant se mélangent. Plus le mélange est grand, moins il vaut cher."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le premier flux de déchets d'Europe",
+        "text": "Selon Eurostat, le secteur de la construction a produit 839,6 millions de tonnes de déchets dans l'Union européenne en 2024, sur 2 195,8 millions au total. C'est environ 38 %. Ce chiffre, en partie estimé, comprend aussi les terres déplacées par les chantiers. Si on garde seulement les déchets minéraux de construction et de démolition, comme le béton et les briques, on compte environ 323 millions de tonnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "En France, 42 millions de tonnes pour le bâtiment",
+        "text": "Le ministère de la Transition écologique estime que le bâtiment produit environ 42 millions de tonnes de déchets par an, à peu près autant que l'ensemble des ménages. Les trois quarts sont dits inertes : ils ne brûlent pas et ne pourrissent pas, comme le béton ou les tuiles. Environ 2 % sont dangereux, par exemple l'amiante."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le piège du mot « valorisation »",
+        "text": "Depuis 2008, une directive européenne fixe un objectif de 70 % de valorisation pour 2020. La plupart des pays l'avaient déjà dépassé en 2016. Mais ce mot est large. Il compte le recyclage, et aussi le remblayage, qui consiste à combler un trou ou un terrain avec des gravats. En France, le ministère estime ce taux proche de 70 % pour le bâtiment. Pourtant, seuls 30 % des déchets inertes sont vraiment recyclés en matière."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le béton devient rarement du béton",
+        "text": "Broyé, le vieux béton donne des granulats, de petits cailloux. Le plus souvent, ils servent de sous-couche sous une route. On peut en remettre dans du béton neuf, mais les normes limitent la part selon l'usage. Selon le projet français Recybéton, jusqu'à 15 % de gravillons recyclés de bonne qualité, les calculs habituels du béton armé ne changent pas. Au-delà, il faut des vérifications, car ce béton se déforme davantage."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le caillou neuf est souvent moins cher",
+        "text": "L'Agence européenne pour l'environnement cite d'autres freins. Les matériaux neufs coûtent souvent moins cher que les recyclés. Les acheteurs se méfient de la qualité. Des substances dangereuses, cachées dans les vieux bâtiments, compliquent le tri. Et on sait rarement ce que contient un immeuble construit il y a cinquante ans."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Trier avant de casser",
+        "text": "Des solutions existent. On peut inspecter un bâtiment avant de le démolir, puis le déposer pièce par pièce. Une porte, une poutre ou un radiateur encore bons peuvent resservir tels quels. En France, une loi de 2020 fait payer les fabricants de matériaux pour la fin de vie de leurs produits, avec une reprise sans frais des déchets triés. L'effet pour un immeuble conçu aujourd'hui pour être démonté ne se verra que dans des décennies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurostat – Déchets générés par catégorie et activité (env_wasgen), mise à jour du 28 octobre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasgen/default/table"
+      },
+      {
+        "label": "Agence européenne pour l'environnement – Construction and demolition waste: challenges and opportunities",
+        "url": "https://www.eea.europa.eu/publications/construction-and-demolition-waste-challenges/at_download/file"
+      },
+      {
+        "label": "Ministère de la Transition écologique – Produits et matériaux de construction du secteur du bâtiment",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/produits-materiaux-construction-du-secteur-du-batiment-pmcb"
+      },
+      {
+        "label": "Centre commun de recherche de la Commission européenne – Construction and demolition waste",
+        "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/circular-resource-management/construction-and-demolition-waste_en"
+      },
+      {
+        "label": "Association française de génie civil – Spécificités des bétons de granulats recyclés, 2023",
+        "url": "https://www.afgc.asso.fr/app/uploads/2023/02/4_7_RECO_Specificites_des_betons_de_granulats_recycles_saison-2-20230214.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "batiment-france-tonnage",
+        "kind": "stat",
+        "headline": "Le bâtiment français jette à peu près autant que tous les ménages",
+        "source": {
+          "label": "Ministère de la Transition écologique – Produits et matériaux de construction du secteur du bâtiment",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/produits-materiaux-construction-du-secteur-du-batiment-pmcb"
+        },
+        "asOf": "2024-04-18",
+        "imageQuery": "demolition excavator rubble",
+        "measure": {
+          "value": 42,
+          "unit": "millions de tonnes",
+          "label": "Déchets du bâtiment, environ",
+          "scope": "France, hors travaux publics",
+          "period": "Par an, estimation du ministère",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "valorise-ne-veut-pas-dire-recycle",
+        "kind": "comparaison",
+        "headline": "Valorisé ne veut pas dire recyclé",
+        "source": {
+          "label": "Ministère de la Transition écologique – Produits et matériaux de construction du secteur du bâtiment",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/produits-materiaux-construction-du-secteur-du-batiment-pmcb"
+        },
+        "asOf": "2024-04-18",
+        "imageQuery": "crushed concrete aggregate",
+        "items": [
+          {
+            "value": 70,
+            "unit": "%",
+            "label": "Taux global de valorisation, environ",
+            "scope": "Bâtiment, France, remblayage compris",
+            "period": "Estimation du ministère",
+            "denominator": "Ensemble des déchets du bâtiment",
+            "decimals": 0
+          },
+          {
+            "value": 30,
+            "unit": "%",
+            "label": "Déchets inertes recyclés en matière",
+            "scope": "Bâtiment, France",
+            "period": "Estimation du ministère",
+            "denominator": "Déchets inertes du bâtiment",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quel secteur produit le plus de déchets dans l'Union européenne ?",
+        "answer": "La construction : environ 38 % du total en 2024, terres des chantiers comprises."
+      },
+      {
+        "question": "Qu'est-ce que le remblayage ?",
+        "answer": "Combler un trou ou un terrain avec des gravats. Il compte dans l'objectif européen de 70 % de valorisation."
+      },
+      {
+        "question": "Que devient le plus souvent le béton broyé ?",
+        "answer": "Des granulats, utilisés surtout comme sous-couche sous les routes, et rarement dans du béton neuf."
+      },
+      {
+        "question": "Pourquoi trier avant de démolir ?",
+        "answer": "Parce qu'une fois mélangés, le béton, le plâtre, le bois et l'isolant valent moins et se recyclent mal."
+      }
+    ]
+  },
+  {
+    "slug": "pollution-lumineuse-quand-la-nuit-s-efface-les-insectes-et-les-etoiles-aussi",
+    "title": "Pollution lumineuse : quand la nuit s'efface, les insectes et les étoiles aussi",
+    "summary": "Un tiers de l'humanité ne voit plus la Voie lactée. Nos lampadaires, vitrines et façades éclairent aussi le ciel, et dérangent les animaux qui vivent la nuit. C'est pourtant une des rares pollutions qui s'arrête dès qu'on appuie sur l'interrupteur.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le ciel nocturne serait devenu environ 9,6 % plus lumineux chaque année entre 2011 et 2022, selon plus de 50 000 observations de bénévoles.",
+      "La lumière attire et piège des insectes. Dans des prairies éclairées, les visites des pollinisateurs de nuit ont chuté de 62 %.",
+      "En France, un arrêté de 2018 interdit d'éclairer vers le ciel et fixe des heures d'extinction, notamment pour les monuments."
+    ],
+    "sections": [
+      {
+        "kind": "analyse",
+        "heading": "Regarder les étoiles avec une lampe dans les yeux",
+        "text": "Essayez de voir par la fenêtre, la nuit, avec la lumière du salon allumée : vous voyez surtout votre reflet. Pour le ciel, c'est pareil. La lumière de nos villes rebondit sur l'air, les poussières et les nuages. Elle forme un voile clair, et les étoiles les plus faibles disparaissent derrière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une nuit de plus en plus claire",
+        "text": "En 2016, un atlas mondial a montré qu'un tiers des humains ne pouvait plus voir la Voie lactée depuis chez lui. En 2023, une étude parue dans la revue Science a utilisé plus de 50 000 observations faites à l'œil nu par des bénévoles. Le ciel y devient plus lumineux d'environ 9,6 % par an en moyenne, et de 6,5 % en Europe. À ce rythme moyen, un enfant né là où l'on voit 250 étoiles n'en verrait plus que 100 à 18 ans."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que les satellites ne voient pas",
+        "text": "Un détail a surpris les chercheurs. Aux mêmes endroits, les satellites mesuraient, eux, une légère baisse de la lumière. L'explication proposée : ils captent mal la lumière qui part à l'horizontale, comme celle des enseignes et des façades. Ils voient mal aussi la lumière bleue des lampes LED blanches, qui remplacent les anciennes lampes orange. L'étude a ses limites : la plupart des bénévoles vivent en Amérique du Nord, en Europe ou au Japon."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les insectes en première ligne",
+        "text": "Beaucoup d'insectes sont attirés par les lampes, puis tournent autour sans pouvoir repartir. Une équipe européenne, avec un chercheur du CNRS, a éclairé des prairies pour mesurer l'effet sur les fleurs. Les papillons de nuit et certains coléoptères y venaient 62 % moins souvent. Une plante étudiée, le cirse maraîcher, a donné 13 % de fruits en moins, alors que les abeilles continuaient à la visiter le jour."
+      },
+      {
+        "kind": "fait",
+        "heading": "Oiseaux, chauves-souris et humains",
+        "text": "Une note scientifique du Parlement français cite aussi des centaines de millions d'oiseaux tués chaque année à cause de cette lumière. Les chauves-souris sont sensibles à la lumière bleue, et certaines refusent de traverser une zone éclairée. Chez l'humain, être éclairé la nuit dérègle l'horloge interne et peut abîmer le sommeil. La note évoque des liens avec d'autres maladies, mais un lien statistique ne prouve pas à lui seul une cause."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit la loi en France",
+        "text": "Le pays compte environ 11 millions de points lumineux, un nombre estimé. Un arrêté du 27 décembre 2018 encadre l'éclairage extérieur. Il interdit la lumière dirigée vers le haut. L'éclairage du patrimoine et des parcs publics doit s'éteindre au plus tard à 1 heure du matin, ou une heure après la fermeture. Les chantiers doivent éteindre une heure après la fin de l'activité. C'est en général le maire qui fait respecter ces règles."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une pollution réversible",
+        "text": "Éteindre une lampe a un effet immédiat, ce qui n'est pas le cas d'un sol pollué. Près de 12 000 communes françaises coupent déjà une partie de l'éclairage au milieu de la nuit. On peut aussi diriger la lumière vers le sol, baisser l'intensité et choisir une couleur plus chaude. Reste à trouver l'équilibre avec le sentiment de sécurité des habitants, souvent au centre des débats locaux."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFZ Potsdam – La visibilité des étoiles baisse plus vite que prévu, 19 janvier 2023",
+        "url": "https://www.gfz.de/en/press/news/details/die-sichtbarkeit-von-sternen-am-nachthimmel-nimmt-schneller-ab-als-bislang-angenommen"
+      },
+      {
+        "label": "CIRES, université du Colorado – La Voie lactée cachée à un tiers de l'humanité, 10 juin 2016",
+        "url": "https://cires.colorado.edu/news/milky-way-now-hidden-one-third-humanity"
+      },
+      {
+        "label": "CNRS – La lumière artificielle, nouvelle menace pour la pollinisation, août 2017",
+        "url": "https://www.cnrs.fr/en/press/new-threat-pollination-dark-side-artificial-light"
+      },
+      {
+        "label": "Office parlementaire d'évaluation des choix scientifiques – La pollution lumineuse, note scientifique",
+        "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/ots/l16b0769_rapport-information.pdf"
+      },
+      {
+        "label": "Ministère de la Transition écologique – Pollution lumineuse",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/pollution-lumineuse"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi voit-on moins d'étoiles en ville ?",
+        "answer": "La lumière artificielle rebondit dans l'air et forme un voile clair qui cache les étoiles les plus faibles."
+      },
+      {
+        "question": "Quel effet la lumière a-t-elle eu sur les pollinisateurs de nuit étudiés par des chercheurs européens ?",
+        "answer": "Leurs visites aux fleurs ont baissé de 62 % dans les prairies éclairées."
+      },
+      {
+        "question": "Pourquoi les satellites sous-estiment-ils la pollution lumineuse ?",
+        "answer": "Ils captent mal la lumière horizontale, comme celle des façades, et la lumière bleue des LED."
+      },
+      {
+        "question": "Que fait l'arrêté français du 27 décembre 2018 ?",
+        "answer": "Il encadre l'éclairage extérieur : pas de lumière dirigée vers le ciel et des heures d'extinction."
+      }
+    ]
+  },
+  {
     "slug": "etats-unis-deficit-commercial-record-de-162-7-milliards-de-dollars-pour-les",
     "title": "États-Unis : déficit commercial record de 162,7 milliards de dollars pour les biens",
     "summary": "En novembre 2026, les États-Unis ont acheté à l'étranger bien plus de marchandises qu'ils n'en ont vendu. L'écart, de 162,7 milliards de dollars, est le plus élevé jamais mesuré en un mois. Les achats d'équipements pour les entreprises tirent la hausse, sans doute portés par l'intelligence artificielle. Ces premiers chiffres du Bureau du recensement ne comptent pas les services et pourront être révisés.",

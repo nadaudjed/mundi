@@ -1,5 +1,615 @@
 [
   {
+    "slug": "titane-a-madagascar-la-mine-de-rio-tinto-reste-fermee-apres-des-discussions-sans",
+    "title": "Titane : à Madagascar, la mine de Rio Tinto reste fermée après des discussions sans accord",
+    "summary": "À Madagascar, la mine de Mandena ne produit plus depuis le 9 décembre 2026. On y extrait l'ilménite, un minerai de titane. Des habitants contestent l'usage d'un fonds de 4 millions de dollars par an versé par l'exploitant, filiale de Rio Tinto. Une première réunion s'est terminée sans accord le 24 décembre. Au 28 décembre, la mine était toujours à l'arrêt.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La mine de Mandena est suspendue depuis le 9 décembre, et ses salariés ont été mis en congé.",
+      "Des manifestants veulent que l'argent soit versé aux habitants ; l'entreprise veut financer des projets collectifs.",
+      "Madagascar pèse environ 3 % de l'ilménite extraite dans le monde en 2025, d'après les estimations du service géologique américain."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une route bloquée, puis une mine fermée",
+        "text": "Le 9 décembre, des manifestants ont bloqué la route de Mandena, près de Fort-Dauphin, dans le sud-est de l'île. L'exploitant, QMM, a arrêté la production. Le 19 décembre, il a fermé le site et ses bureaux de la capitale, et mis tous ses salariés en congé. La route a rouvert le 21 décembre, mais pas la mine. QMM veut d'abord des garanties de sécurité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un désaccord sur 4 millions de dollars",
+        "text": "QMM s'est engagé à verser 4 millions de dollars par an pendant 25 ans aux communes et à la région. Des manifestants demandent que l'argent aille directement aux habitants. L'entreprise refuse : pour elle, il doit payer des projets collectifs. Le 24 décembre, une réunion avec les autorités et les habitants s'est achevée sans accord. La direction affirme que plus de 7 millions ont déjà été décaissés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le partage est si difficile",
+        "text": "Les deux positions ont leur logique. Un versement direct se voit tout de suite dans le budget d'une famille. Une école ou une route sert plus longtemps, mais à condition d'être bien choisie et vraiment construite. La question est donc aussi celle de la confiance : qui décide, et qui contrôle ? Les discussions portent d'ailleurs sur la gestion du fonds."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Quel effet sur le titane ?",
+        "text": "L'ilménite sert surtout à fabriquer une poudre blanche, le dioxyde de titane, utilisée dans la peinture et le papier. Le service géologique américain compte la production selon le dioxyde de titane contenu dans le minerai, et non selon le poids du minerai. Sur cette base, Madagascar en a fourni environ 300 000 tonnes en 2025, sur 9,4 millions dans le monde, soit à peu près 3 %. La Chine en produit plus de dix fois plus. Un arrêt court se remarquerait donc peu à l'échelle mondiale. Il compte davantage pour l'usine canadienne de Rio Tinto, qui reçoit ce minerai."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mine déjà arrêtée cet été",
+        "text": "Ce n'est pas le premier blocage. Fin août, un autre barrage avait interrompu la production pendant onze jours. Le site emploie environ 1 800 personnes, presque toutes malgaches, selon Rio Tinto. Des fournisseurs locaux en dépendent aussi."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Prochaine étape le 6 janvier",
+        "text": "Un comité de plusieurs ministères doit examiner les propositions le 6 janvier 2027. Elles iront ensuite à Rio Tinto. Un accord rapide permettrait une reprise en début d'année. Mais aucune date n'est fixée, et un nouveau blocage reste possible si les habitants ne se sentent pas entendus."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shanghai Metals Market — Madagascar's ilmenite supply faces disruption, 29 décembre 2026",
+        "url": "https://news.metal.com/newscontent/CZ5LEJAH7OZ47TQGH6Y4A5LYRLEHIGYWKMYGCSI-titanium-madagascars-ilmenite-supply-faces-disruption-following-mine-suspension"
+      },
+      {
+        "label": "Afreeque — Rio Tinto maintains suspension of its Mandena mine, décembre 2026",
+        "url": "https://afreeque.com/en/news/rio-tinto-maintains-suspension-of-its-mandena-mine-in-madagascar"
+      },
+      {
+        "label": "Afreeque, d'après L'Express de Madagascar — Social funds meeting ends without agreement, 28 décembre 2026",
+        "url": "https://afreeque.com/en/news/qit-madagascar-minerals-social-funds-meeting-ends-without-agreement"
+      },
+      {
+        "label": "L'Express de Madagascar, via AllAfrica — QMM ferme ses bureaux, 19 décembre 2026",
+        "url": "https://fr.allafrica.com/stories/202612200045.html"
+      },
+      {
+        "label": "Madagascar Newsroom — QMM, nouvelle phase de concertation, 26 décembre 2026",
+        "url": "https://www.madagascarnewsroom.com/2026/12/qmm-rse-nouvelle-phase-de-concertation.html"
+      },
+      {
+        "label": "USGS, service géologique des États-Unis — Mineral Commodity Summaries 2026, minerais de titane",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium-minerals.pdf"
+      },
+      {
+        "label": "Rio Tinto — QIT Madagascar Minerals, présentation du site",
+        "url": "https://www.riotinto.com/en/operations/madagascar/qit-madagascar-minerals"
+      },
+      {
+        "label": "Madagascar-Tribune — QMM de nouveau à l'arrêt après des blocages routiers, 10 décembre 2026",
+        "url": "https://www.madagascar-tribune.com/Fort-Dauphin-QMM-de-nouveau-a-l-arret-apres-des-blocages-routiers.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "dataCards": [
+      {
+        "id": "ilmenite-par-pays",
+        "kind": "comparaison",
+        "headline": "Madagascar pèse peu face aux grands producteurs d'ilménite",
+        "source": {
+          "label": "USGS, service géologique des États-Unis — Mineral Commodity Summaries 2026, minerais de titane",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium-minerals.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Estimations du service géologique américain, en dioxyde de titane (TiO2) contenu dans le minerai, pas en poids de minerai.",
+        "imageQuery": "mineral sands dredge",
+        "items": [
+          {
+            "value": 3200,
+            "unit": "milliers de tonnes de TiO2 contenu",
+            "label": "Chine",
+            "scope": "Chine",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 1900,
+            "unit": "milliers de tonnes de TiO2 contenu",
+            "label": "Mozambique",
+            "scope": "Mozambique",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 1300,
+            "unit": "milliers de tonnes de TiO2 contenu",
+            "label": "Afrique du Sud",
+            "scope": "Afrique du Sud",
+            "period": "2025, estimation"
+          },
+          {
+            "value": 300,
+            "unit": "milliers de tonnes de TiO2 contenu",
+            "label": "Madagascar",
+            "scope": "Madagascar",
+            "period": "2025, estimation"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "calendrier-mandena",
+        "kind": "explication",
+        "headline": "De la fermeture à la décision attendue sur le fonds",
+        "source": {
+          "label": "Afreeque — Rio Tinto maintains suspension of its Mandena mine, décembre 2026",
+          "url": "https://afreeque.com/en/news/rio-tinto-maintains-suspension-of-its-mandena-mine-in-madagascar"
+        },
+        "asOf": "2026-12-28",
+        "imageQuery": "dirt road Madagascar",
+        "steps": [
+          {
+            "label": "21 décembre",
+            "text": "La route d'accès rouvre, mais la mine reste arrêtée.",
+            "nature": "fait"
+          },
+          {
+            "label": "24 décembre",
+            "text": "Une réunion élargie est prévue ; ce premier échange finit sans accord.",
+            "nature": "fait"
+          },
+          {
+            "label": "6 janvier",
+            "text": "Un comité de plusieurs ministères doit recevoir les propositions.",
+            "nature": "fait"
+          },
+          {
+            "label": "Ensuite",
+            "text": "Rio Tinto examine le texte. La reprise dépend des garanties de sécurité.",
+            "nature": "hypothese"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "À quoi sert surtout l'ilménite ?",
+        "answer": "À fabriquer du dioxyde de titane, une poudre blanche utilisée dans la peinture et le papier."
+      }
+    ]
+  },
+  {
+    "slug": "ukraine-autour-de-kiev-plus-de-21-heures-par-jour-sans-electricite",
+    "title": "Ukraine : autour de Kiev, plus de 21 heures par jour sans électricité",
+    "summary": "Le 29 décembre 2026, Kiev subit des coupures d'urgence. Dans la région autour de la capitale, des habitants peuvent rester plus de 21 heures par jour sans courant, et certains groupes jusqu'à 23 heures. Le gestionnaire du réseau, Ukrenergo, dit que les lignes abîmées par les attaques russes ne peuvent plus alimenter tout le monde. Neuf régions ont aussi été touchées par de nouvelles frappes. La situation peut changer vite.",
+    "topic": "energie",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la région de Kiev, les horaires publiés prévoient plus de 21 heures de coupure par jour pour certains habitants.",
+      "Ukrenergo explique que le réseau endommagé ne peut plus transporter assez d'électricité.",
+      "Le ministère ukrainien de l'Énergie compte plus de 100 attaques russes contre le réseau en une semaine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Kiev, le point le plus difficile",
+        "text": "Mardi 29 décembre, les coupures d'urgence continuent dans la capitale. La région qui l'entoure suit des horaires de coupure par heure. Selon le Kyiv Post, des habitants peuvent y passer 21 heures et demie par jour sans courant. Le journal ajoute que, pour certains groupes de consommateurs, la coupure peut durer de 19 à 23 heures. Ces horaires sont mis à jour souvent. Des équipes ont travaillé toute la nuit pour réparer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Neuf régions touchées dans la nuit",
+        "text": "De nouvelles attaques russes ont privé des habitants d'électricité dans neuf régions, a indiqué Artem Nekrasov, premier vice-ministre de l'Énergie. Dans celle d'Odessa, plus de 15 000 foyers ont perdu le courant, selon l'entreprise DTEK. La veille, une frappe contre un site énergétique de la région de Soumy a tué deux employés et en a blessé huit."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Produire ne suffit pas, il faut transporter",
+        "text": "Le problème cité par Ukrenergo est le transport. Imaginez une ville reliée par quatre routes. Si trois sont détruites, les camions pleins ne passent plus, même si les entrepôts débordent. C'est pareil pour l'électricité : les lignes et les postes électriques ont une limite. Quand il en reste trop peu, on doit couper certains quartiers pour en alimenter d'autres."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux sortes de coupures",
+        "text": "La coupure programmée suit un horaire publié. On peut s'organiser : charger un téléphone, cuisiner, faire tourner une machine. La coupure d'urgence tombe sans horaire fiable, quand le réseau risque de lâcher. C'est le cas à Kiev, où les horaires habituels ne s'appliquent plus. Dans la plupart des régions, l'industrie doit aussi limiter sa consommation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des réparations sous la menace",
+        "text": "Le ministère de l'Énergie compte plus de 100 attaques contre le réseau en une semaine. Les alertes aériennes et les nouvelles frappes ralentissent les réparations. Ces bilans viennent des autorités et des entreprises ukrainiennes. Ils n'ont pas été vérifiés sur place par une source indépendante dans les articles consultés."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Quand le courant reviendra-t-il ?",
+        "text": "Ukrenergo ne donne pas de date. Tout dépendra des réparations et de l'état général du réseau. Si les équipes avancent sans nouvelle frappe, les heures avec courant pourraient s'allonger. Une nouvelle attaque massive aurait l'effet inverse."
+      }
+    ],
+    "sources": [
+      {
+        "label": "LB.ua — Russian attacks cut power across nine Ukrainian regions, 29 décembre 2026",
+        "url": "https://en.lb.ua/news/2026/12/29/56704_russian_attacks_cut_power_across.html"
+      },
+      {
+        "label": "Kyiv Post — Kyiv region faces over 21 hours without power, 29 décembre 2026",
+        "url": "https://www.kyivpost.com/post/94154"
+      },
+      {
+        "label": "Censor.net, d'après Ukrenergo — Situation à Kiev et dans sa région, 29 décembre 2026",
+        "url": "https://censor.net/en/news/4041101/technical-capabilities-do-not-allow-us-to-meet-needs-of-all-consumers-in-kyiv-and-region-ukrenergo"
+      },
+      {
+        "label": "Ukrinform — Russian attack damages energy facility in Odesa region, 29 décembre 2026",
+        "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html"
+      },
+      {
+        "label": "UNN, via MY.UA — Emergency power outages in Kyiv, 29 décembre 2026",
+        "url": "https://my.ua/en/news/cluster/2026-12-29-emergency-power-outages-are-in-effect-in-kyiv-and-parts-of-the-region-situation-as-of-december-29"
+      },
+      {
+        "label": "Slovo i Dilo — Situation électrique à Kiev et dans sa région, 29 décembre 2026",
+        "url": "https://www.slovoidilo.ua/2026/12/29/novyna/suspilstvo/kyyevi-ta-oblasti-zberihayetsya-skladna-sytuacziya-svitlom-kazhut-ukrenerho"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-29",
+    "flashcards": [
+      {
+        "question": "Quelle est la différence entre une coupure programmée et une coupure d'urgence ?",
+        "answer": "La coupure programmée suit un horaire publié ; la coupure d'urgence tombe sans horaire fiable, quand le réseau risque de lâcher."
+      }
+    ]
+  },
+  {
+    "slug": "pfas-des-peintures-murales-en-liberent-dans-l-air-en-sechant-meme-zero-cov",
+    "title": "PFAS : des peintures murales en libèrent dans l'air en séchant, même « zéro COV »",
+    "summary": "Des chimistes de l'université de Buffalo, aux États-Unis, ont testé cinq peintures pour la maison. Toutes ont rejeté dans l'air des PFAS, ces « polluants éternels ». L'une des peintures suivies pendant le séchage était pourtant vendue comme « zéro COV ». L'étude, présentée le 28 décembre 2026, ne mesure pas les quantités. Elle ne dit donc pas s'il y a un danger.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les cinq peintures testées ont toutes libéré des PFAS dans l'air, quels que soient leur prix, leur lieu de fabrication ou leur base.",
+      "Deux peintures suivies pendant 24 heures sur une plaque de plâtre en ont émis, dont une vendue comme « zéro COV ».",
+      "Les quantités n'ont pas été mesurées : on ne sait pas combien une personne en respirerait, ni avec quel effet."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Cinq peintures, cinq résultats positifs",
+        "text": "L'étude a été menée autour de la chimiste Emanuela Gionfriddo. Son équipe a analysé cinq peintures liquides pour la maison, à base d'acrylique ou de latex, de prix et d'origines différents. Toutes ont rejeté des PFAS dans l'air. Les chercheurs ont repéré des dizaines de composés fluorés volatils et des centaines d'autres sans fluor. L'article est paru le 30 novembre 2026 dans Environmental Science & Technology. La Société américaine de chimie l'a présenté le 28 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le test du mur qui sèche",
+        "text": "L'équipe a ensuite passé deux couches de peinture sur des plaques de plâtre, dans des enceintes fermées. Elle a comparé une peinture coquille d'œuf dite « zéro COV » et une semi-brillante. Pendant 24 heures, les deux ont émis plusieurs types de composés fluorés. La semi-brillante en a libéré davantage de sortes au début. Les émissions de l'autre ont duré plus longtemps."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi il y en a dans un pot de peinture",
+        "text": "Les composés fluorés aident à obtenir une surface lisse ou brillante. Les COV, ou composés organiques volatils, sont des substances qui s'évaporent facilement. L'étude montre qu'une étiquette « zéro COV » ne garantit pas une peinture sans aucune émission. Les PFAS inquiètent car certains ont été associés à un risque accru de certains cancers, à des défenses immunitaires plus faibles et à des troubles hormonaux."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un premier signal existait déjà",
+        "text": "Une étude antérieure, publiée dans la même revue, avait testé 27 peintures du commerce. Un PFAS volatil appelé 6:2 FTOH a été détecté dans 14 d'entre elles, 9 d'intérieur et 5 d'extérieur, entre 0,9 et 83 microgrammes par gramme. Il n'a donc pas été trouvé dans toutes. Environ 40 % de ce composé disparaissait au séchage. Dans un modèle d'exposition, une peinture dépassait la dose de référence retenue par les auteurs."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'on peut faire, ce qu'on ignore",
+        "text": "Le nouveau travail est petit et exploratoire. Il identifie des substances sans mesurer leur concentration, ni dans le pot ni dans l'air. Pour Emanuela Gionfriddo, il est trop tôt pour conseiller ou déconseiller un produit. Elle recommande de bien aérer pendant et après les travaux. Il faudra d'autres mesures pour savoir combien on en respire vraiment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EurekAlert / American Chemical Society — Some house paints can release airborne 'forever chemicals', 28 décembre 2026",
+        "url": "https://www.eurekalert.org/news-releases/1157251"
+      },
+      {
+        "label": "AZoCleantech — New Study Finds PFAS Emissions From Drying Paints in Indoor Environments, 28 décembre 2026",
+        "url": "https://www.azocleantech.com/news.aspx?newsID=36973"
+      },
+      {
+        "label": "PubMed (National Library of Medicine) — Paints: A Source of Volatile PFAS in Air",
+        "url": "https://www.pubmed.gov/36367233/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "Une peinture « zéro COV » est-elle garantie sans émission de PFAS ?",
+        "answer": "Non. Dans l'étude présentée le 28 décembre 2026, une peinture vendue comme « zéro COV » a libéré des composés fluorés pendant son séchage."
+      }
+    ]
+  },
+  {
+    "slug": "franc-suisse-15-janvier-2015-la-banque-centrale-lache-tout-des-courtiers-coulent",
+    "title": "Franc suisse, 15 janvier 2015 : la banque centrale lâche tout, des courtiers coulent",
+    "summary": "Pendant plus de trois ans, la Banque nationale suisse a juré qu'un euro ne vaudrait jamais moins de 1,20 franc. Le 15 janvier 2015, elle renonce sans prévenir. Le franc bondit, des particuliers se retrouvent à devoir de l'argent à leur courtier, et la banque centrale elle-même finit l'année avec une perte d'environ 23 milliards de francs.",
+    "topic": "finance",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 6 septembre 2011, la Banque nationale suisse promet d'acheter des devises « en quantité illimitée » pour empêcher l'euro de passer sous 1,20 franc.",
+      "Le 15 janvier 2015, elle abandonne ce plancher sans avertissement : le franc gagne jusqu'à 41 % face à l'euro dans la journée, selon Bloomberg.",
+      "Le courtier Alpari UK devient insolvable ; chez l'américain FXCM, les clients doivent environ 225 millions de dollars."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une promesse sans limite",
+        "text": "En 2011, le franc suisse atteint des sommets : la banque centrale le juge exceptionnellement surévalué. Une monnaie trop chère gêne un pays dont les exportations dépassent 70 % du PIB. Le 6 septembre 2011, la Banque nationale suisse (BNS) annonce donc un plancher : elle ne tolérera plus un euro à moins de 1,20 franc. Elle se dit prête à acheter des devises en quantité illimitée. La Banque centrale européenne en prend acte et précise que la décision relève de la seule BNS."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi tenir un plancher coûte de plus en plus cher",
+        "text": "Pour empêcher sa monnaie de monter, une banque centrale en crée et la vend contre des devises étrangères. Elle ne risque pas d'en manquer. Mais son bilan gonfle, rempli d'euros qui perdront de la valeur si le plancher cède. Selon le service de recherche du Congrès américain, le bilan de la BNS a atteint 85 % du PIB suisse."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le jeudi où tout s'arrête",
+        "text": "Le 15 janvier 2015, la BNS supprime le plancher avec effet immédiat. Pour décourager les achats de francs, elle abaisse en même temps à -0,75 % le taux appliqué aux dépôts des banques chez elle. Le franc s'envole : jusqu'à 41 % de hausse face à l'euro en séance, du jamais-vu selon Bloomberg, avant de se calmer autour de 15 % sur la journée. La Bourse suisse perd 8,7 % ce jour-là, sa plus forte baisse en une journée depuis 25 ans, selon l'Irish Times."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des pertes plus grandes que la mise",
+        "text": "Sur le marché des changes, un particulier américain pouvait alors parier en ne déposant que 2 % de la somme engagée. C'est l'effet de levier : il multiplie les gains, mais aussi les pertes. Le franc a bougé trop vite et certains clients ont perdu bien plus que leur dépôt. Alpari UK devient insolvable. Le néo-zélandais Global Brokers NZ ferme. L'américain FXCM, à qui ses clients doivent environ 225 millions de dollars, est sauvé par un prêt de 300 millions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une facture aussi pour la banque centrale",
+        "text": "La BNS détenait beaucoup d'euros, qui valent soudain moins de francs. En janvier 2016, elle annonce pour 2015 une perte d'environ 23 milliards de francs. Les devises en expliquent l'essentiel, environ 20 milliards ; l'or lui coûte aussi 4 milliards. En juillet, elle parlait encore de 50,1 milliards : la remontée du dollar a ensuite réduit l'ardoise."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Fallait-il prévenir ?",
+        "text": "La BNS s'est justifiée ainsi : l'euro s'affaiblissait durablement et le plancher n'aurait tenu qu'au prix d'interventions « rapidement croissantes ». L'annoncer à l'avance aurait sans doute invité tout le marché à parier contre elle. Ses critiques retiennent surtout la surprise. Une promesse de banque centrale est crédible jusqu'au jour où elle ne l'est plus."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 10 décembre 2026, la BNS a gardé son taux à 0 % et répété qu'elle restait prête à intervenir sur le marché des changes si nécessaire. Le cours du franc reste donc un sujet central à Berne et à Zurich, mais sans plancher chiffré. L'épisode de 2015 rappelle qu'une monnaie calme pendant des années peut basculer en une seule journée."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque nationale suisse – Communiqué du 6 septembre 2011 fixant le cours plancher",
+        "url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2011/pre_20110906/publications0_en/pre_20110906.en.pdf"
+      },
+      {
+        "label": "Banque centrale européenne – Communiqué du 6 septembre 2011",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr110906.fr.html"
+      },
+      {
+        "label": "Thomas Jordan, président de la BNS – Les raisons de l'abandon du cours plancher (via la BRI)",
+        "url": "https://www.bis.org/review/r150116a.htm"
+      },
+      {
+        "label": "Banque nationale suisse – Discours du 24 avril 2015",
+        "url": "https://www.snb.ch/en/publications/communication/speeches/2015/ref_20150424_tjn"
+      },
+      {
+        "label": "Service de recherche du Congrès américain – Note du 11 février 2015",
+        "url": "https://www.everycrsreport.com/files/20150211_IN10230_fbd6178a37df59924423af5f8ec3545533730cb8.html"
+      },
+      {
+        "label": "Bloomberg via Swissinfo – FXCM et Alpari frappés par le choc suisse",
+        "url": "https://www.swissinfo.ch/eng/bloomberg/fxcm-faces-losses-as-swiss-shock-leaves-alpari--uk--insolvent/41219974"
+      },
+      {
+        "label": "Swissinfo – La BNS annonce 23 milliards de francs de perte pour 2015",
+        "url": "https://www.swissinfo.ch/eng/business/balance-sheet_snb-reports-chf23-billion-loss/41881084"
+      },
+      {
+        "label": "Bloomberg via Swissinfo – La BNS garde son taux à zéro, 10 décembre 2026",
+        "url": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388"
+      },
+      {
+        "label": "Irish Times – Swiss roll throws markets into turmoil, janvier 2015",
+        "url": "https://www.irishtimes.com/business/markets/swiss-roll-throws-markets-into-turmoil-1.2067776"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Quel plancher la Banque nationale suisse a-t-elle fixé en septembre 2011 ?",
+        "answer": "Un euro ne devait plus valoir moins de 1,20 franc suisse."
+      },
+      {
+        "question": "Comment une banque centrale empêche-t-elle sa monnaie de monter ?",
+        "answer": "Elle crée sa propre monnaie et la vend contre des devises étrangères."
+      },
+      {
+        "question": "Qu'est-ce que l'effet de levier sur le marché des changes ?",
+        "answer": "Le fait de parier une grosse somme avec un petit dépôt, ce qui multiplie les gains comme les pertes."
+      },
+      {
+        "question": "Pourquoi la Banque nationale suisse a-t-elle perdu de l'argent en 2015 ?",
+        "answer": "Surtout parce qu'elle détenait beaucoup d'euros, qui ont valu moins de francs après la fin du plancher."
+      }
+    ]
+  },
+  {
+    "slug": "windhoek-1968-la-premiere-ville-a-faire-de-l-eau-potable-avec-ses-eaux-usees",
+    "title": "Windhoek, 1968 : la première ville à faire de l'eau potable avec ses eaux usées",
+    "summary": "En 1968, la capitale de l'actuelle Namibie manque d'eau et tente ce qu'aucune ville n'avait fait : nettoyer ses eaux usées et les renvoyer directement au robinet. L'usine a été remplacée en 2002, mais le principe n'a jamais été abandonné. Le plus dur n'a pas toujours été la technique.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "À partir de 1968, l'usine de Goreangab transforme les eaux usées de Windhoek en eau potable, après huit ans d'essais.",
+      "L'usine ouverte en 2002 produit jusqu'à 21 000 m³ par jour ; l'eau recyclée a d'abord été limitée à 35 % du mélange distribué, puis à 50 %.",
+      "Une étude menée de 1974 à 1983 n'a pas trouvé plus de maladies diarrhéiques chez les consommateurs de cette eau."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une capitale sans fleuve",
+        "text": "Windhoek reçoit en moyenne 360 millimètres de pluie par an, et le soleil peut en évaporer près de dix fois plus. Aucun grand fleuve ne coule à proximité : le plus proche est à plus de 700 kilomètres, selon une étude de cas du réseau SuSanA. En 1957, la ville connaît une crise de l'eau. Elle cherche alors une ressource qui ne dépende pas du ciel. Il en existe une, disponible chaque jour : ce qui sort des égouts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Huit ans d'essais, puis le robinet",
+        "text": "Des pilotes tournent de 1960 à 1968. L'usine de Goreangab entre alors en service, avec une capacité de 4 300 m³ par jour. Certaines sources datent ce démarrage de 1969. C'est la première au monde à produire de l'eau potable directement à partir d'eaux usées, sans la laisser d'abord séjourner dans une rivière ou une nappe."
+      },
+      {
+        "kind": "fait",
+        "heading": "Prévenus un mois plus tard",
+        "text": "Selon le média HumAngle, le maire n'a annoncé la nouveauté qu'un mois après que les habitants avaient commencé à boire cette eau. La méthode serait jugée douteuse aujourd'hui. Le chercheur Lucas van Vuuren a laissé une formule souvent reprise : l'eau ne doit pas être jugée sur son histoire, mais sur sa qualité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Beaucoup de barrières, pas une seule",
+        "text": "En 2002, une nouvelle usine prend le relais, avec 21 000 m³ par jour. L'eau passe par l'ozone, des filtres, du charbon actif, des membranes très fines, puis du chlore. Si une étape échoue, une autre doit rattraper. Les eaux des industries sont traitées à part. L'eau recyclée est ensuite mélangée à d'autres ressources. Le plafond, fixé d'abord à 35 %, a été relevé à 50 % après de bons résultats de qualité. Si les contrôles détectent une anomalie, l'usine cesse de livrer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Est-ce sûr ?",
+        "text": "Une étude de dix ans, de 1974 à 1983, a comparé les maladies diarrhéiques chez ceux qui buvaient cette eau et chez les autres. Elle n'a pas trouvé de hausse. Une étude de cas australienne ne signale aucune épidémie liée à l'usine. Elle précise toutefois que l'exploitant ne lui a pas fourni ses mesures réelles de qualité. L'expérience est donc rassurante, longue, mais pas une garantie pour n'importe quelle ville : tout dépend du contrôle permanent."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi ce récit éclaire l'actualité",
+        "text": "Le 22 décembre 2026, l'agence de l'environnement anglaise a annoncé des poursuites contre la compagnie Wessex Water, pour des violations présumées de son permis. Mal traitées, les eaux usées polluent. À Windhoek, elles sont devenues une ressource. Des villes américaines comme El Paso et Phoenix ont lancé des projets comparables, et la capitale namibienne en prévoit une seconde."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Water360 – Étude de cas australienne sur Windhoek",
+        "url": "https://water360.com.au/wp-content/uploads/2022/12/WQCaseStudy4-WindhoekNamibia100815-1.pdf"
+      },
+      {
+        "label": "SuSanA – Étude de cas : réutilisation potable directe à Windhoek",
+        "url": "https://rrtoolbox.susana.org/en/toolbox?tool=94"
+      },
+      {
+        "label": "HumAngle – Ce que le monde peut apprendre de Windhoek",
+        "url": "https://www.humanglemedia.com/what-the-world-can-learn-from-africas-cradle-of-water-reclamation"
+      },
+      {
+        "label": "Veolia, exploitant – Municipalité de Windhoek",
+        "url": "https://www.veolia.com/en/our-customers/achievements/windhoek-municipality-namibia"
+      },
+      {
+        "label": "Environment Agency (GOV.UK) – Poursuites contre Wessex Water, 22 décembre 2026",
+        "url": "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+      },
+      {
+        "label": "Lahnsteiner et Lempert, Water Science & Technology, 2007 – Water management in Windhoek, Namibia",
+        "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Water%20management%20in%20Windhoek_2007.pdf"
+      },
+      {
+        "label": "iAgua, Rafael Mujeriego – Réutilisation potable directe en Namibie : passé et futur",
+        "url": "https://www.iagua.es/blogs/rafael-mujeriego/reutilizacion-potable-directa-namibia-pasado-y-futuro"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "capacite-deux-usines",
+        "kind": "comparaison",
+        "headline": "De 4 300 à 21 000 m³ par jour entre les deux usines",
+        "source": {
+          "label": "iAgua, Rafael Mujeriego – Réutilisation potable directe en Namibie : passé et futur",
+          "url": "https://www.iagua.es/blogs/rafael-mujeriego/reutilizacion-potable-directa-namibia-pasado-y-futuro"
+        },
+        "asOf": "2002-08-31",
+        "note": "Capacités de production, pas volumes réellement distribués.",
+        "imageQuery": "water treatment plant basins",
+        "items": [
+          {
+            "value": 4300,
+            "unit": "m³ par jour",
+            "label": "Première usine",
+            "scope": "Windhoek, Goreangab",
+            "period": "au démarrage, fin des années 1960",
+            "decimals": 0
+          },
+          {
+            "value": 21000,
+            "unit": "m³ par jour",
+            "label": "Nouvelle usine",
+            "scope": "Windhoek, Goreangab",
+            "period": "2002",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "part-maximale",
+        "kind": "stat",
+        "headline": "Au départ, l'eau recyclée était limitée à 35 % de l'eau distribuée",
+        "source": {
+          "label": "Lahnsteiner et Lempert, Water Science & Technology, 2007 – Water management in Windhoek, Namibia",
+          "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Water%20management%20in%20Windhoek_2007.pdf"
+        },
+        "asOf": "2007-12-31",
+        "imageQuery": "glass of tap water",
+        "measure": {
+          "value": 35,
+          "unit": "%",
+          "label": "Plafond initial d'eau recyclée",
+          "scope": "Windhoek",
+          "period": "plafond initial de la nouvelle usine, relevé ensuite à 50 %",
+          "denominator": "eau potable distribuée, toutes ressources mélangées",
+          "decimals": 0
+        }
+      },
+      {
+        "id": "barrieres-successives",
+        "kind": "explication",
+        "headline": "Du bassin au robinet : plusieurs barrières à la suite",
+        "source": {
+          "label": "Lahnsteiner et Lempert, Water Science & Technology, 2007 – Water management in Windhoek, Namibia",
+          "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Water%20management%20in%20Windhoek_2007.pdf"
+        },
+        "asOf": "2007-12-31",
+        "imageQuery": "ultrafiltration membrane modules",
+        "steps": [
+          {
+            "label": "Ozone et coagulation",
+            "text": "Les saletés s'agglomèrent, puis flottent et sont retirées.",
+            "nature": "fait"
+          },
+          {
+            "label": "Filtres et charbon actif",
+            "text": "Le sable puis le charbon retiennent une partie de ce qui reste.",
+            "nature": "fait"
+          },
+          {
+            "label": "Membranes",
+            "text": "L'eau traverse des membranes très fines, une étape appelée ultrafiltration.",
+            "nature": "fait"
+          },
+          {
+            "label": "Chlore et mélange",
+            "text": "L'eau est désinfectée, puis mélangée à d'autres ressources.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle ville a la première produit de l'eau potable directement à partir d'eaux usées ?",
+        "answer": "Windhoek, dans l'actuelle Namibie, à partir de 1968."
+      },
+      {
+        "question": "Quel plafond d'eau recyclée Windhoek a-t-elle fixé dans l'eau distribuée ?",
+        "answer": "35 % du mélange au départ, puis 50 % après de bons résultats de qualité."
+      },
+      {
+        "question": "Pourquoi l'usine de Windhoek utilise-t-elle plusieurs traitements à la suite ?",
+        "answer": "Pour que, si une étape échoue, une autre puisse rattraper."
+      },
+      {
+        "question": "Qu'a montré l'étude de santé menée à Windhoek de 1974 à 1983 ?",
+        "answer": "Elle n'a pas trouvé plus de maladies diarrhéiques chez ceux qui buvaient l'eau recyclée."
+      }
+    ]
+  },
+  {
     "slug": "29-decembre-1959-feynman-promet-1-000-dollars-a-qui-saura-ecrire-en-minuscule",
     "title": "29 décembre 1959 : Feynman promet 1 000 dollars à qui saura écrire en minuscule",
     "summary": "Il y a 67 ans, le physicien Richard Feynman lance deux défis : réduire une page de livre 25 000 fois, et fabriquer un moteur presque invisible. Le moteur arrive en quelques mois, la page en 1985. On en a fait l'acte de naissance des nanotechnologies. Les chercheurs du domaine racontent une histoire moins simple.",

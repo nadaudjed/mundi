@@ -38,6 +38,41 @@ test("semaine ISO et échéance du dimanche 18 h, heure de Paris, en hiver et en
   assert.equal(weekStatus(new Date("2026-12-05T19:00:00Z"), PARIS).due, false);
 });
 
+test("déclenchement retardé par GitHub : la semaine de l'échéance est quand même décidée", () => {
+  // Cas réel : les déclenchements du dimanche 13 décembre 2026 ont tourné le lundi 14 entre 6 h 20 et 8 h 33 UTC.
+  const monday = weekStatus(new Date("2026-12-14T06:20:00Z"), PARIS);
+  assert.equal(monday.week, "2026-W51");
+  assert.equal(monday.editionWeek, "2026-W50");
+  assert.equal(monday.due, true);
+  assert.equal(monday.late, true);
+  // À l'heure : la semaine en cours est la semaine de l'échéance.
+  const sunday = weekStatus(new Date("2026-12-13T17:07:00Z"), PARIS);
+  assert.equal(sunday.editionWeek, "2026-W50");
+  assert.equal(sunday.late, false);
+  // Fenêtre de rattrapage de 72 h : fermée le mercredi 18 h (Paris).
+  assert.equal(weekStatus(new Date("2026-12-16T16:30:00Z"), PARIS).due, true);
+  assert.equal(weekStatus(new Date("2026-12-16T17:05:00Z"), PARIS).due, false);
+  // Le dimanche suivant avant 18 h, la semaine précédente n'est pas rouverte : pas deux décisions le même jour.
+  assert.equal(weekStatus(new Date("2026-12-20T16:07:00Z"), PARIS).due, false);
+  assert.equal(weekStatus(new Date("2026-12-20T17:07:00Z"), PARIS).editionWeek, "2026-W51");
+  // Rattrapage au passage de l'année : échéance du dimanche 3 janvier 2027 (2026-W53), décidée le lundi.
+  assert.equal(weekStatus(new Date("2027-01-04T07:00:00Z"), PARIS).editionWeek, "2026-W53");
+});
+
+test("rattrapage : la réserve validée est publiée sous la semaine manquée", () => {
+  const late = weekStatus(new Date("2026-12-14T07:10:00Z"), PARIS);
+  const reserve = [{ file: "gaz.json", study: study("test-gaz-2009", "Coupure du gaz en Europe"), verification: pass }];
+  const d = decideWeek({ week: late.editionWeek, published, draft: null, reserve, known });
+  assert.equal(d.outcome, "reserve");
+  assert.equal(d.week, "2026-W50");
+  const { file: next, changed } = applyDecision(file, d, late.date);
+  assert.equal(changed, true);
+  assert.equal(next.studies[0].edition, "2026-W50");
+  // Le dimanche suivant, la semaine 2026-W51 reste libre pour sa propre étude.
+  const d2 = decideWeek({ week: "2026-W51", published: next.studies, draft: null, reserve: [], known });
+  assert.notEqual(d2.outcome, "deja-publiee");
+});
+
 test("semaine normale : l'étude vérifiée est publiée", () => {
   const draft = { study: study("canal-de-suez-1956", "Suez 1956 : la crise qui a déplacé les puissances"), verification: pass };
   const d = decideWeek({ week: "2026-W49", published, draft, reserve: [], known });

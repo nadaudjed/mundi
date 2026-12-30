@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import {readFileSync} from "node:fs";
-import { expect, scrollFeedTo, test, TODAY_SLUGS } from "./fixtures";
+import { EDITION_SLUGS, expect, scrollFeedTo, test, TODAY_SLUGS } from "./fixtures";
 const PHOTO_INDEX = JSON.parse(readFileSync("content/editorial-images.json","utf8")) as {slug:string}[];
 const TEXTILES = "dechets-textiles-europe-2024-23-millions-tonnes";
 
@@ -24,7 +24,10 @@ test.describe("Site normal : fonds approuvés, sans médias de test", () => {
     // The article has either its original approved abstract scenes, or a
     // credited Commons documentary illustration added after publication.
     const textiles = page.locator('[data-testid="verified-card"][data-publication="' + TEXTILES + '"]');
-    if(TODAY_SLUGS.includes(TEXTILES)){
+    // Édition courte (#146) : le récit textiles n'est dans le fil que s'il fait partie de l'édition.
+    if(!EDITION_SLUGS.includes(TEXTILES)){
+      await expect(textiles).toHaveCount(0);
+    }else if(TODAY_SLUGS.includes(TEXTILES)){
       // Sujet du jour (pilote) : sa carte montre le graphique du sujet, ni photo ni fond.
       await expect(page.locator(`[data-testid="today-card"][data-publication="${TEXTILES}"]`).getByTestId("card-visual")).toHaveAttribute("data-visual-kind","graphique");
     }else if(PHOTO_INDEX.some(p=>p.slug===TEXTILES)){

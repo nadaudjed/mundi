@@ -19,34 +19,39 @@ test.describe("Accueil", () => {
     await expect(page).toHaveURL(new RegExp(href!.replace(/#.*$/, "").replace(/[/]/g, "\\/")));
   });
 
-  test("pas de doublon, premier lot dans la page, lots suivants à la demande", async ({ page, request }) => {
+  test("édition courte : la une puis la suite, huit publications au plus, sans doublon, puis une fin explicite", async ({ page, request }) => {
     const html = await (await request.get("/")).text();
     // Page légère : bien moins d'articles qu'avant (110 sur l'ancien fil plein écran).
     expect((html.match(/<article/g) ?? []).length).toBeLessThanOrEqual(3);
     await page.goto("/");
     const top = await page.getByTestId("home-topic").evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")));
     const rows = page.getByTestId("home-latest-item");
-    await expect(rows).toHaveCount(12);
-    const { items } = (await (await request.get("/accueil.json")).json()) as { items: { slug: string }[] };
-    const total = items.filter((i) => !top.includes(i.slug)).length;
-    await expect(page.getByTestId("home-latest-count")).toHaveText(`12 sur ${total} publications`);
-    await page.getByTestId("home-more").click();
-    await expect(rows).toHaveCount(Math.min(24, total));
-    const all = [...top, ...(await rows.evaluateAll((els) => els.map((e) => e.getAttribute("data-publication"))))];
+    const rest = await rows.evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")));
+    const all = [...top, ...rest];
+    expect(all.length).toBeGreaterThanOrEqual(Math.min(6, all.length));
+    expect(all.length).toBeLessThanOrEqual(8);
     expect(new Set(all).size, "aucune publication en double").toBe(all.length);
+    // Même sélection que le fil (/edition.json).
+    const { slugs } = (await (await request.get("/edition.json")).json()) as { slugs: string[] };
+    expect(all).toEqual(slugs);
+    // Plus de lots à charger : la fin de l'édition mène à Explorer et à l'archive.
+    await expect(page.getByTestId("home-more")).toHaveCount(0);
+    await expect(page.getByTestId("edition-count")).toContainText(`${all.length} publications`);
+    await expect(page.getByTestId("edition-explore")).toHaveAttribute("href", "/explorer/");
+    await expect(page.getByTestId("edition-archive")).toHaveAttribute("href", "/actualites/");
+    await page.getByTestId("edition-explore").click();
+    await expect(page).toHaveURL(/\/explorer\/$/);
   });
 
-  test("le retour arrière retrouve les lots ouverts et la position", async ({ page }) => {
+  test("le retour arrière ramène à la publication ouverte dans la suite de l'édition", async ({ page }) => {
     await page.goto("/");
-    await page.getByTestId("home-more").click();
-    const target = page.getByTestId("home-latest-item").nth(18);
+    const target = page.getByTestId("home-latest-item").last();
     await target.scrollIntoViewIfNeeded();
     const slug = await target.getAttribute("data-publication");
     const before = await page.evaluate(() => window.scrollY);
     await target.getByRole("link").click();
-    await expect(page).toHaveURL(new RegExp(`/actualites/${slug}/`));
+    await expect(page).toHaveURL(new RegExp(`/${slug}/`));
     await page.goBack();
-    await expect(page.getByTestId("home-latest-item")).toHaveCount(24);
     await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(before - 80);
     await expect(page.locator(`[data-testid="home-latest-item"][data-publication="${slug}"]`)).toBeInViewport();
   });

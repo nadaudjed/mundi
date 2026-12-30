@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
-import { expect, LIVE_FEED_DATA_CARDS, scrollFeedTo, test, TODAY_SLUGS } from "./fixtures";
+import { expect, LIVE_FEED_DATA_CARDS, scrollFeedTo, test } from "./fixtures";
 
 /**
  * Cartes de données (ticket #25). Toutes les valeurs utilisées ici sont
@@ -13,24 +13,10 @@ const FIRST = "test-publication-energie";
 const VALID = readFileSync("tests/fixtures/data-cards/valide.json", "utf8");
 
 test.describe("Site normal : cartes vérifiées Eurostat", () => {
-  test("le fil public présente toutes ses cartes chiffrées et aucune source fictive", async ({ page, request }) => {
+  test("le fil de l'édition présente ses cartes chiffrées (bornées) et aucune source fictive", async ({ page, request }) => {
     await page.goto("/fil/");
     await expect(page.locator('[data-index="0"]')).toBeVisible();
     await expect(page.getByTestId("data-card")).toHaveCount(LIVE_FEED_DATA_CARDS);
-    // Sujet du jour : le chiffre et son dénominateur sont sur sa carte « Aujourd'hui » (graphique).
-    if (TODAY_SLUGS.includes("dechets-textiles-europe-2024-23-millions-tonnes")) {
-      const today = page.locator('[data-testid="today-card"][data-publication="dechets-textiles-europe-2024-23-millions-tonnes"]');
-      await expect(today.getByTestId("decryptage-visual")).toContainText("Répartition des 1,4 Mt traitées");
-      await expect(today.getByTestId("decryptage-visual")).toContainText("78");
-      expect(await (await request.get("/fil/")).text()).not.toContain("donnees.mundi.test");
-      return;
-    }
-    // Les publications automatiques peuvent précéder le récit Eurostat : on cible sa carte par son contenu.
-    const card = page
-      .getByTestId("data-card")
-      .filter({ hasText: "déchets textiles traités" })
-      .filter({ has: page.getByTestId("stat-value").filter({ hasText: "78" }) });
-    await expect(card).toHaveCount(1);
     const html = await (await request.get("/fil/")).text();
     expect(html).not.toContain("donnees.mundi.test");
   });

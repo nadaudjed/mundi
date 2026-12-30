@@ -16,10 +16,22 @@ async function pullFeed(page: Page, distance: number) {
 
 test.describe("Tirer pour actualiser le Fil", () => {
   // Le service worker prend la main sur la page dès qu'il est prêt (clients.claim) :
-  // ses requêtes vers /fil.json échappent alors à page.route, et le test ne voit
+  // ses requêtes vers /edition.json échappent alors à page.route, et le test ne voit
   // jamais les « nouveaux articles » simulés (échec intermittent en CI).
   test.use({ serviceWorkers: "block" });
   test.beforeEach(({ page }) => test.skip(!isMobile(page), "Geste tactile : téléphone"));
+
+  test("ouvrir le fil ne télécharge jamais le catalogue complet (#146)", async ({ page }) => {
+    const heavy: string[] = [];
+    page.on("request", (r) => { if (/\/(fil|accueil)\.json/.test(r.url())) heavy.push(r.url()); });
+    await page.goto("/fil/");
+    await expect(page.locator("[data-feed]")).toHaveAttribute("data-motion", "ready");
+    await page.waitForLoadState("networkidle");
+    await pullFeed(page, 200);
+    await expect(page.getByTestId("feed-refresh")).toBeVisible();
+    await page.waitForLoadState("networkidle");
+    expect(heavy).toEqual([]);
+  });
 
   test("sans nouvel article : « Vous êtes à jour »", async ({ page }) => {
     await page.goto("/fil/");
@@ -32,7 +44,7 @@ test.describe("Tirer pour actualiser le Fil", () => {
 
   test("un petit geste ne déclenche rien", async ({ page }) => {
     let calls = 0;
-    await page.route("**/fil.json", (route) => { calls++; return route.continue(); });
+    await page.route("**/edition.json", (route) => { calls++; return route.continue(); });
     await page.goto("/fil/");
     await expect(page.locator("[data-feed]")).toHaveAttribute("data-motion", "ready");
     // Le Fil peut se réorganiser juste après l'affichage (préférences, photos) : on attend la fin du chargement.
@@ -47,7 +59,7 @@ test.describe("Tirer pour actualiser le Fil", () => {
     await expect(page.locator("[data-feed]")).toHaveAttribute("data-motion", "ready");
     // Le Fil peut se réorganiser juste après l'affichage (préférences, photos) : on attend la fin du chargement.
     await page.waitForLoadState("networkidle");
-    await page.route("**/fil.json", async (route) => {
+    await page.route("**/edition.json", async (route) => {
       const res = await route.fetch();
       const body = (await res.json()) as { slugs: string[] };
       await route.fulfill({ json: { slugs: ["nouvel-article-de-test", ...body.slugs] } });
@@ -63,7 +75,7 @@ test.describe("Tirer pour actualiser le Fil", () => {
     await expect(page.locator("[data-feed]")).toHaveAttribute("data-motion", "ready");
     // Le Fil peut se réorganiser juste après l'affichage (préférences, photos) : on attend la fin du chargement.
     await page.waitForLoadState("networkidle");
-    await page.route("**/fil.json", async (route) => {
+    await page.route("**/edition.json", async (route) => {
       const res = await route.fetch();
       const body = (await res.json()) as { slugs: string[] };
       await route.fulfill({ json: { slugs: ["a-test", "b-test", ...body.slugs] } });

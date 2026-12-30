@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { dossierIndex, dossierPath, dossiers } from "@/lib/dossiers";
-import { HOME_BATCH, formatOf, latestAfter, stakeOf, toHomeItem } from "@/lib/home";
+import { formatOf, stakeOf, toHomeItem } from "@/lib/home";
+import { selectEdition } from "@/lib/edition";
 import { publicationPath } from "@/lib/publication-links";
 import { resolveToday, type ResolvedToday, type TodayConfig } from "@/lib/today";
 import { editionNow } from "@/lib/edition-clock";
@@ -34,9 +35,11 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
   // Édition datée (#125) : la sélection de la rédaction le jour même (heure de Paris) ; sinon un repli
   // explicite sur les publications les plus récentes, une actualité en tête.
   const edition = resolveToday(publications, today, now);
-  const picks = edition.picks.map((p) => p.publication);
+  // Édition courte (#146) : la une puis la suite de la même sélection, huit publications au plus.
+  const selection = selectEdition(publications, edition);
+  const picks = selection.une.map((p) => p.publication);
   const [main, ...secondary] = picks;
-  const latest = latestAfter(publications, picks.map((p) => p.slug)).map(toHomeItem);
+  const rest = selection.rest.map(toHomeItem);
   const date = editionDate(edition.edition);
   const looks = editionLooks(picks.map((p) => p.slug));
 
@@ -84,14 +87,16 @@ export function HomeEdition({ publications, today, now = editionNow() }: { publi
         </p>
       )}
 
-      {latest.length > 0 && (
+      {rest.length > 0 && (
         <section aria-labelledby="home-latest-title" className="mt-10">
-          <h2 id="home-latest-title" className="font-serif text-[1.75rem] leading-tight text-ink md:text-[2.1rem]">Dernières publications</h2>
+          <h2 id="home-latest-title" className="font-serif text-[1.75rem] leading-tight text-ink md:text-[2.1rem]">Aussi dans l&apos;édition</h2>
           {/* Après la une : le sujet principal reste visible sans défiler à l'arrivée. */}
           <FirstVisitTopics />
-          <LatestPublications initial={latest.slice(0, HOME_BATCH)} total={latest.length} exclude={picks.map((p) => p.slug)} />
+          <LatestPublications initial={rest} total={rest.length} exclude={picks.map((p) => p.slug)} />
         </section>
       )}
+
+      {main && <EditionEnd count={selection.all.length} earlier={selection.earlier} />}
     </div>
   );
 }
@@ -155,6 +160,35 @@ function Topic({ publication: p, rank, size, lead = false, look }: { publication
         <Icon name="chevron-right" className="home-arrow size-4" />
       </Link>
     </article>
+  );
+}
+
+/**
+ * Fin explicite de l'édition (#146) : le reste du catalogue est dans Explorer et dans l'archive,
+ * jamais supprimé.
+ */
+function EditionEnd({ count, earlier }: { count: number; earlier: number }) {
+  return (
+    <section aria-labelledby="edition-end-title" className="mt-10 border-t-[3px] border-ink pt-5" data-testid="edition-end">
+      <p className="text-[0.75rem] font-semibold tracking-[0.12em] text-accent uppercase" data-testid="edition-count">
+        Fin de l&apos;édition · {count} publication{count > 1 ? "s" : ""}
+      </p>
+      <h2 id="edition-end-title" className="mt-1.5 font-serif text-[1.5rem] leading-[1.1] text-ink md:text-[1.75rem]">Vous avez fait le tour de l&apos;édition</h2>
+      <p className="mt-2 max-w-2xl text-[0.92rem] leading-relaxed text-muted">
+        {earlier > 0
+          ? `Journée calme : ${earlier > 1 ? `les ${earlier} dernières publications viennent` : "la dernière publication vient"} des jours précédents. `
+          : ""}
+        Toutes les publications restent consultables dans Explorer, la carte du monde et l&apos;archive.
+      </p>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <Link href="/explorer/" className="btn btn-primary min-h-11" data-testid="edition-explore">
+          Explorer tous les articles <Icon name="chevron-right" className="size-4" />
+        </Link>
+        <Link href="/actualites/" className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-accent" data-testid="edition-archive">
+          Archives par mois
+        </Link>
+      </div>
+    </section>
   );
 }
 

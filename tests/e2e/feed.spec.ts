@@ -35,11 +35,15 @@ test.describe("Fil de découverte", () => {
     // Les sujets sont rangés derrière un seul bouton, sur tous les écrans.
     await page.getByRole("button", { name: /Choisir un sujet/ }).click();
     const group = page.getByRole("group", { name: "Filtrer le fil par sujet" });
-    await group.getByRole("button", { name: "Énergie" }).click();
+    // Les sujets proposés sont ceux de l'édition (#146) : on prend le premier.
+    const choice = group.getByRole("button").nth(1);
+    const name = (await choice.textContent())?.trim() ?? "";
+    await choice.click();
     await expect(group).toBeHidden();
     const cards = page.locator("[data-publication]");
     await expect(cards.first()).toBeVisible();
     const topics = await page.locator('[data-testid="verified-card"]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.topic));
-    expect(new Set(topics)).toEqual(new Set(["energie"]));
+    expect(new Set(topics).size).toBe(1);
+    await expect(page.getByRole("button", { name: /Choisir un sujet/ })).toContainText(name);
   });
 });

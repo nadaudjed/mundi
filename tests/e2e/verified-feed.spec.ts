@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
-import { expect, FIRST_FEED_INDEX, LIVE_FEED_DATA_CARDS, scrollFeedTo, test, TODAY_SLUGS } from "./fixtures";
+import { EDITION_SLUGS, expect, FIRST_FEED_INDEX, LIVE_FEED_DATA_CARDS, scrollFeedTo, test, TODAY_SLUGS } from "./fixtures";
 
 /**
  * Publications vérifiées dans le fil immersif.
@@ -20,18 +20,24 @@ const LIVE = (JSON.parse(readFileSync("content/publications.json", "utf8")) as {
 const TEXTILES = "dechets-textiles-europe-2024-23-millions-tonnes";
 
 test.describe("Site normal : première publication Eurostat approuvée", () => {
-  test("le fil montre les vraies publications et leurs cartes de données, sans démonstration", async ({ page }) => {
+  test("le fil montre l'édition : la une, puis la suite et leurs cartes de données, sans démonstration", async ({ page }) => {
     await page.goto("/fil/");
     await expect(page.locator('[data-index="0"]')).toBeVisible();
     await expect(page.locator(`[data-index="${FIRST_FEED_INDEX}"]`)).toHaveAttribute("data-testid", "verified-card");
-    // Les sujets du jour sont en tête, une seule fois : le reste du fil suit, sans doublon.
+    // Édition courte (#146) : les sujets du jour en tête, une seule fois, puis la suite de l'édition.
     await expect(page.getByTestId("today-card")).toHaveCount(TODAY_SLUGS.length);
-    await expect(page.getByTestId("verified-card")).toHaveCount(LIVE - TODAY_SLUGS.length);
+    await expect(page.getByTestId("verified-card")).toHaveCount(EDITION_SLUGS.length - TODAY_SLUGS.length);
+    expect(EDITION_SLUGS.length).toBeLessThanOrEqual(8);
     await expect(page.getByTestId("data-card")).toHaveCount(LIVE_FEED_DATA_CARDS);
     await expect(page.getByTestId("demo-divider")).toHaveCount(0);
     await expect(page.locator("[data-story]")).toHaveCount(0);
-    await expect(page.locator(`[data-publication="${TEXTILES}"]:is([data-testid="verified-card"], [data-testid="today-card"])`)).toHaveCount(1);
-    await expect(page.getByTestId("verified-count")).toHaveText(LIVE === 1 ? "1 publication sourcée disponible." : `${LIVE} publications sourcées disponibles.`);
+    const shown = await page.locator('[data-testid="verified-card"], [data-testid="today-card"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")));
+    expect(shown).toEqual(EDITION_SLUGS);
+    // Fin de l'édition : son compte, et l'accès à tout le catalogue dans Explorer.
+    await expect(page.getByTestId("verified-count")).toHaveText(`${EDITION_SLUGS.length} publications dans cette édition.`);
+    await expect(page.getByTestId("feed-explore-all")).toHaveAttribute("href", "/explorer/");
+    // Le catalogue complet (plus de 1 000 publications) n'est jamais envoyé au fil.
+    expect(LIVE).toBeGreaterThan(EDITION_SLUGS.length);
   });
 
   test("seule une partie des articles est en cartes, et chaque carte a sa propre photo, jamais celle de l'article", async ({ page }) => {

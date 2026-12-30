@@ -1,9 +1,12 @@
 import { readFileSync } from "node:fs";
-import { expect, test } from "./fixtures";
+import { expect, expectResults, inNewsWindow, test } from "./fixtures";
 
 const publicArticles = (JSON.parse(readFileSync("content/publications.json", "utf8")) as
-  { slug: string; title: string; status: string; topic: string; kind?: "actualite" | "concept" | "recit" }[])
+  { slug: string; title: string; status: string; topic: string; publishedAt: string; kind?: "actualite" | "concept" | "recit" }[])
   .filter((p) => p.status === "published");
+/** Ce qu'Explorer montre sans recherche ni période : actualités des 30 derniers jours, tout le reste (#146). */
+const shownByDefault = publicArticles.filter(inNewsWindow);
+const newsByDefault = shownByDefault.filter((p) => (p.kind ?? "actualite") === "actualite");
 const news = publicArticles.filter((p) => (p.kind ?? "actualite") === "actualite");
 const concepts = publicArticles.filter((p) => p.kind === "concept");
 
@@ -13,7 +16,7 @@ test("Explorer searches actual published articles and offers their full page", a
   await page.goto("/explorer/");
   // Tous les formats par défaut.
   await expect(page.getByRole("heading", { name: "Toutes les publications" })).toBeVisible();
-  await expect(page.getByTestId("publication-tile")).toHaveCount(publicArticles.length);
+  await expectResults(page, shownByDefault.length);
 
   const word = article.title.split(/\W+/).find((w) => w.length > 5);
   test.skip(!word, "No usable search term in article title");
@@ -28,27 +31,27 @@ test("Explorer filtre par format (Tous par défaut), sans aucun contenu de démo
   test.skip(!concepts.length, "No published concept");
   await page.goto("/explorer/");
   await expect(page.getByTestId("genre-tous")).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("publication-tile")).toHaveCount(publicArticles.length);
+  await expectResults(page, shownByDefault.length);
   await page.getByTestId("genre-actualites").click();
   await expect(page.getByTestId("genre-actualites")).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("genre-actualites")).toContainText(String(news.length));
+  await expect(page.getByTestId("genre-actualites")).toContainText(String(newsByDefault.length));
   await expect(page.getByTestId("genre-concepts")).toContainText(String(concepts.length));
-  await expect(page.getByTestId("publication-tile")).toHaveCount(news.length);
+  await expectResults(page, newsByDefault.length);
   await expect(page.getByText(/démonstration|Contenus fictifs/i)).toHaveCount(0);
 
   await page.getByTestId("genre-concepts").click();
   await expect(page.getByRole("heading", { name: "Les concepts à connaître" })).toBeVisible();
-  await expect(page.getByTestId("publication-tile")).toHaveCount(concepts.length);
+  await expectResults(page, concepts.length);
   await expect(page.getByTestId("publication-tile").filter({ hasText: concepts[0].title })).toContainText("Concept");
   await expect(page).toHaveURL(/genre=concepts/);
   await page.reload();
-  await expect(page.getByTestId("publication-tile")).toHaveCount(concepts.length);
+  await expectResults(page, concepts.length);
 
   await page.getByRole("searchbox").fill("termequinexistepas123");
   await expect(page.getByText(/^Aucun résultat/)).toBeVisible();
   await page.getByRole("button", { name: "Tout afficher" }).click();
   await expect(page.getByTestId("genre-tous")).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("publication-tile")).toHaveCount(publicArticles.length);
+  await expectResults(page, shownByDefault.length);
 });
 
 test("shareable topics filter public articles and persist on reload", async ({ page }) => {
@@ -91,7 +94,7 @@ test("Explorer : une recherche trouve tous les formats, et « Effacer les filtre
   await expect(page.getByTestId("explore-clear")).toBeVisible();
   await page.getByTestId("explore-clear").click();
   await expect(page).toHaveURL(/\/explorer\/$/);
-  await expect(page.getByTestId("publication-tile")).toHaveCount(publicArticles.length);
+  await expectResults(page, shownByDefault.length);
   await expect(page.getByTestId("explore-clear")).toHaveCount(0);
   // Une recherche sans filtre couvre tous les formats.
   const kinds = new Set(publicArticles.map((p) => p.kind ?? "actualite"));

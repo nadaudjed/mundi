@@ -1,4 +1,5 @@
-import { expect, test } from "./fixtures";
+import { readFileSync } from "node:fs";
+import { EDITION_SLUGS, expect, test } from "./fixtures";
 
 /** Couvertures MUNDI pour les contenus sans photo (ticket 136), sur le site normal. */
 const HERSTATT = "herstatt-26-juin-1974-la-faillite-qui-a-fait-naitre-le-comite-de-bale";
@@ -12,17 +13,18 @@ const feedCard = (page: import("@playwright/test").Page, slug: string) =>
 
 test("fil : chaque contenu sans photo reçoit sa couverture, une photo approuvée reste en place", async ({ page }) => {
   await page.goto("/fil/");
-  const herstatt = feedCard(page, HERSTATT).locator('[data-visual="couverture"]');
-  await expect(herstatt).toHaveAttribute("data-cover", "date");
-  await expect(herstatt.getByTestId("cover-date")).toHaveText("1974");
-  await expect(herstatt).toHaveAttribute("aria-hidden", "true");
-  await expect(feedCard(page, FRANCHISE).locator('[data-visual="couverture"]')).toHaveAttribute("data-cover", "concept");
-  await expect(feedCard(page, GAZ).locator('[data-visual="couverture"]')).toHaveAttribute("data-cover", "actualite");
-  const euro = feedCard(page, EURO).locator('[data-visual="couverture"]');
-  await expect(euro).toHaveAttribute("data-cover", "chiffre");
-  await expect(euro).toContainText("Source : BCE");
-  await expect(feedCard(page, AMOCO).locator('[data-visual="couverture"]')).toHaveCount(0);
-  await expect(feedCard(page, AMOCO).getByTestId("editorial-photo")).toHaveCount(1);
+  // Édition courte (#146) : le fil ne montre que l'édition. Chaque carte a soit une photo, soit une couverture.
+  for (const slug of EDITION_SLUGS) {
+    const visual = feedCard(page, slug);
+    await expect(visual).toHaveCount(1);
+    const photos = await visual.getByTestId("editorial-photo").count() + await visual.locator("img").count();
+    const covers = await visual.locator('[data-visual="couverture"]').count();
+    const other = ["graphique", "illustration"].includes((await visual.getAttribute("data-visual-kind")) ?? "");
+    expect(photos > 0 || covers > 0 || other, `visuel manquant : ${slug}`).toBe(true);
+  }
+  // Les traitements précis (date, concept, chiffre) sont vérifiés sur l'article et dans tests/covers.test.mjs.
+  if (EDITION_SLUGS.includes(HERSTATT)) await expect(feedCard(page, HERSTATT).locator('[data-visual="couverture"]')).toHaveAttribute("data-cover", "date");
+  if (EDITION_SLUGS.includes(AMOCO)) await expect(feedCard(page, AMOCO).getByTestId("editorial-photo")).toHaveCount(1);
   // Décor dessiné en ligne : aucune image téléchargée pour les couvertures.
   await expect(page.locator('[data-visual="couverture"] img')).toHaveCount(0);
 });
@@ -41,7 +43,12 @@ test.describe("repli", () => {
   test("photo introuvable : la couverture MUNDI prend sa place, jamais une image cassée", async ({ page }) => {
     await page.route("**/media/editorial/**", (route) => route.fulfill({ status: 404, body: "" }));
     await page.goto("/fil/");
-    const card = page.locator(`[data-publication="${AMOCO}"]`).first();
+    // Le fil ne montre que l'édition (#146) : une de ses cartes dont la photo est approuvée.
+    const slugs = await page.getByTestId("verified-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-publication")!));
+    const photos = new Set((JSON.parse(readFileSync("content/editorial-images.json", "utf8")) as { slug: string }[]).map((p) => p.slug));
+    const withPhoto = slugs.find((s) => photos.has(s));
+    test.skip(!withPhoto, "Aucune publication avec photo dans la suite de l'édition du jour");
+    const card = page.locator(`[data-testid="verified-card"][data-publication="${withPhoto}"]`);
     await card.scrollIntoViewIfNeeded();
     await expect(card.getByTestId("card-visual").locator('[data-visual="couverture"]')).toBeVisible();
     await expect(card.getByTestId("card-visual").locator("img")).toHaveCount(0);

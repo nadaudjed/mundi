@@ -1,5 +1,653 @@
 [
   {
+    "slug": "secret-des-affaires-proteger-une-recette-ou-un-fichier-clients-sans-deposer-de",
+    "title": "Secret des affaires : protéger une recette ou un fichier clients sans déposer de brevet",
+    "summary": "Une formule, un procédé, une liste de clients : une entreprise peut protéger ces informations sans rien déposer ni rien publier. La loi française pose trois conditions. En échange, la protection est fragile : elle tombe dès que le secret est découvert honnêtement.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En France, une information est un secret des affaires si elle est peu connue, si elle a de la valeur parce qu'elle est secrète, et si elle est protégée.",
+      "La protection n'a pas de durée fixe. Mais un concurrent qui retrouve seul la même information a le droit de l'utiliser.",
+      "Ce secret ne peut pas être opposé à la presse, ni à un lanceur d'alerte de bonne foi qui révèle une activité illégale."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "De quoi parle-t-on ?",
+        "text": "Une entreprise détient souvent des informations qu'elle ne veut pas voir chez ses concurrents. Certaines sont techniques : un procédé de fabrication, un code source, une recette. D'autres sont commerciales : une liste de clients ou de fournisseurs, une stratégie de publicité. L'Organisation mondiale de la propriété intellectuelle (OMPI) cite un exemple célèbre : la formule du Coca-Cola."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois conditions à remplir",
+        "text": "Le code de commerce français, à l'article L. 151-1, fixe trois critères. L'information ne doit pas être généralement connue, ou facile à trouver, pour les gens du métier. Elle doit avoir une valeur commerciale parce qu'elle est secrète. Enfin, l'entreprise doit prendre des mesures de protection raisonnables. Si une seule condition manque, la loi ne protège pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Protéger, concrètement",
+        "text": "Quelles mesures prendre ? L'OMPI en cite plusieurs : repérer les documents confidentiels, limiter les accès, sécuriser l'informatique, et réduire le nombre de personnes au courant. Les entreprises ajoutent aussi des clauses de confidentialité dans les contrats de travail, et font signer des accords à leurs partenaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "Secret ou brevet : deux paris opposés",
+        "text": "Un brevet se dépose, et l'invention est publiée. En échange, son titulaire peut interdire à d'autres de l'exploiter pendant une durée limitée. Le secret, lui, ne se dépose pas. Il dure tant qu'il n'est pas percé. Mais il ne donne pas d'exclusivité. Un concurrent qui trouve la même chose par ses propres moyens peut s'en servir, et même la breveter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est permis, ce qui est interdit",
+        "text": "Créer la même chose de son côté est licite. Démonter et étudier un produit acheté dans le commerce l'est aussi, sauf si un contrat l'interdit. En revanche, celui qui obtient, utilise ou divulgue un secret de façon illicite engage sa responsabilité civile. Le juge peut interdire la vente de produits, les faire rappeler ou détruire, et accorder des dommages et intérêts. L'action se prescrit par cinq ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des limites pour protéger l'information du public",
+        "text": "La loi du 30 juillet 2018, qui applique une directive européenne de 2016, prévoit des exceptions. Le secret ne peut pas être opposé à la liberté de la presse. Il ne l'est pas non plus à celui qui révèle de bonne foi, dans l'intérêt général, une activité illégale. Et une entreprise qui abuse des procès risque une amende civile, jusqu'à 20 % des dommages demandés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dans les tribunaux, l'ancien salarié en première ligne",
+        "text": "Une étude réalisée pour l'Office de l'Union européenne pour la propriété intellectuelle (EUIPO) a examiné 695 procédures, publiées entre 2017 et octobre 2022. Dans 38 % des cas, le défendeur est clairement identifié comme un ancien salarié. Les informations disputées sont plus souvent commerciales que techniques. Et gagner est difficile : quand le juge a tranché sur l'atteinte au secret, le plaignant ne l'a emporté que dans 27 % des procédures."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment choisir ?",
+        "text": "Le brevet convient mieux à ce qu'un concurrent peut comprendre en démontant le produit. Le secret convient mieux à ce qui reste invisible, comme un réglage d'usine ou un fichier. Les chiffres de l'EUIPO ont une limite : ils ne comptent que les affaires jugées et publiées. Les fuites jamais découvertes, ou réglées à l'amiable, n'y sont pas."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Autorité de la concurrence – Textes applicables en matière de secret des affaires (article L. 151-1)",
+        "url": "https://www.autoritedelaconcurrence.fr/sites/default/files/Les%20textes%20applicables%20en%20matie%CC%80re%20de%20secret%20des%20affaires.pdf"
+      },
+      {
+        "label": "Actu-Juridique – Présentation de la loi du 30 juillet 2018 sur le secret des affaires",
+        "url": "https://www.actu-juridique.fr/affaires/presentation-de-la-loi-n-2018-670-du-30-juillet-2018-relative-a-la-protection-du-secret-des-affaires/"
+      },
+      {
+        "label": "OMPI – Questions fréquentes sur les secrets d'affaires",
+        "url": "https://www.wipo.int/tradesecrets/fr/tradesecrets_faqs.html"
+      },
+      {
+        "label": "EUIPO / Université de Turin – Trade Secrets Litigation Trends in the EU, 2023 (en anglais)",
+        "url": "https://iris.unito.it/retrieve/handle/2318/1928879/1183146/2023_Trade_Secrets_Litigation_Trends_Study_FullR_en.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "trois-conditions",
+        "kind": "explication",
+        "headline": "Une information devient un secret des affaires si elle remplit trois conditions",
+        "source": {
+          "label": "Autorité de la concurrence – Textes applicables en matière de secret des affaires (article L. 151-1)",
+          "url": "https://www.autoritedelaconcurrence.fr/sites/default/files/Les%20textes%20applicables%20en%20matie%CC%80re%20de%20secret%20des%20affaires.pdf"
+        },
+        "asOf": "2018-07-30",
+        "note": "Les trois conditions doivent être réunies en même temps. Date : loi du 30 juillet 2018.",
+        "imageQuery": "bank vault door",
+        "steps": [
+          {
+            "label": "Peu connue",
+            "text": "Elle n'est pas généralement connue ou aisément accessible pour les gens du métier.",
+            "nature": "fait"
+          },
+          {
+            "label": "Précieuse car secrète",
+            "text": "Elle a une valeur commerciale, effective ou potentielle, du fait de son caractère secret.",
+            "nature": "fait"
+          },
+          {
+            "label": "Protégée",
+            "text": "Son détenteur légitime prend des mesures de protection raisonnables.",
+            "nature": "fait"
+          }
+        ]
+      },
+      {
+        "id": "commercial-ou-technique",
+        "kind": "comparaison",
+        "headline": "Au tribunal, on se dispute surtout des informations commerciales",
+        "source": {
+          "label": "EUIPO / Université de Turin – Trade Secrets Litigation Trends in the EU, 2023 (en anglais)",
+          "url": "https://iris.unito.it/retrieve/handle/2318/1928879/1183146/2023_Trade_Secrets_Litigation_Trends_Study_FullR_en.pdf"
+        },
+        "asOf": "2022-10-31",
+        "imageQuery": "filing cabinet folders",
+        "items": [
+          {
+            "value": 62,
+            "unit": "%",
+            "label": "Informations qualifiées de commerciales",
+            "scope": "Union européenne, 27 pays",
+            "period": "jugements de 2017 à octobre 2022",
+            "denominator": "procédures étudiées"
+          },
+          {
+            "value": 33,
+            "unit": "%",
+            "label": "Informations qualifiées de techniques",
+            "scope": "Union européenne, 27 pays",
+            "period": "jugements de 2017 à octobre 2022",
+            "denominator": "procédures étudiées"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "anciens-salaries",
+        "kind": "stat",
+        "headline": "Le défendeur est souvent un ancien salarié",
+        "source": {
+          "label": "EUIPO / Université de Turin – Trade Secrets Litigation Trends in the EU, 2023 (en anglais)",
+          "url": "https://iris.unito.it/retrieve/handle/2318/1928879/1183146/2023_Trade_Secrets_Litigation_Trends_Study_FullR_en.pdf"
+        },
+        "asOf": "2022-10-31",
+        "imageQuery": "empty office desk",
+        "measure": {
+          "value": 38,
+          "unit": "%",
+          "label": "Défendeurs explicitement identifiés comme anciens salariés",
+          "scope": "Union européenne, 27 pays",
+          "period": "jugements de 2017 à octobre 2022",
+          "denominator": "défendeurs des procédures étudiées"
+        },
+        "context": "L'étude ne compte que les affaires jugées et publiées."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelles sont les trois conditions du secret des affaires en France ?",
+        "answer": "L'information est peu connue dans le métier, elle a une valeur commerciale parce qu'elle est secrète, et l'entreprise la protège par des mesures raisonnables."
+      },
+      {
+        "question": "Combien de temps dure la protection d'un secret des affaires ?",
+        "answer": "Elle n'a pas de durée fixe : elle dure tant que le secret n'est pas percé."
+      },
+      {
+        "question": "Un concurrent peut-il démonter un produit acheté pour en percer le secret ?",
+        "answer": "Oui, c'est licite si le produit est dans le commerce, sauf si un contrat l'interdit."
+      },
+      {
+        "question": "Peut-on opposer le secret des affaires à un lanceur d'alerte ?",
+        "answer": "Non, s'il révèle de bonne foi, dans l'intérêt général, une activité illégale."
+      },
+      {
+        "question": "Quelle est la grande différence entre un brevet et un secret ?",
+        "answer": "Le brevet est déposé et publié, et donne une exclusivité limitée dans le temps. Le secret ne se dépose pas, mais ne donne pas d'exclusivité."
+      }
+    ]
+  },
+  {
+    "slug": "transhumance-pourquoi-des-troupeaux-franchissent-les-frontieres-d-afrique-de-l",
+    "title": "Transhumance : pourquoi des troupeaux franchissent les frontières d'Afrique de l'Ouest",
+    "summary": "Chaque année, des troupeaux quittent les zones sèches pour trouver de l'eau et de l'herbe, parfois dans un autre pays. Depuis 1998, la CEDEAO autorise ces passages, avec un certificat et des règles. Sur le terrain, elles s'appliquent mal, et certains États ferment leur porte.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La transhumance est un déplacement saisonnier du bétail vers l'eau et les pâturages. Elle s'adapte à des pluies très irrégulières.",
+      "La CEDEAO autorise depuis 1998 le passage des frontières, avec un certificat qui indique le troupeau, les vaccins et l'itinéraire.",
+      "L'accès aux terres et à l'eau se réduit. Les règles régionales s'appliquent mal, et le Bénin a interdit l'entrée des troupeaux fin 2019."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Suivre la pluie",
+        "text": "Dans les zones sèches d'Afrique, la pluie varie beaucoup d'une année et d'un lieu à l'autre. L'herbe aussi. Les éleveurs déplacent donc leurs bêtes selon les saisons : c'est la transhumance. L'Union africaine décrit cette mobilité comme un moyen d'utiliser efficacement les pâturages. Rester sur place aurait un coût : selon une note de l'Agence française de développement (AFD), un pâturage continu dans la durée abîme le milieu."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un mode de vie qui pèse lourd",
+        "text": "Vivre surtout de l'élevage mobile s'appelle le pastoralisme. En 2010, l'Union africaine estimait que 268 millions de personnes en vivaient sur le continent, soit plus d'un quart de la population d'alors. Les zones concernées couvriraient environ 43 % des terres africaines. Ces chiffres sont des ordres de grandeur, et ils datent. Au Sahel, l'élevage mobile couvre 90 % des besoins en viande rouge et 70 % des besoins en lait, selon l'AFD."
+      },
+      {
+        "kind": "fait",
+        "heading": "1998 : un passeport pour les troupeaux",
+        "text": "Les frontières coupent des routes plus anciennes qu'elles. Le 31 octobre 1998, à Abuja, les pays de la CEDEAO, la communauté économique ouest-africaine, adoptent donc une règle commune. Bovins, moutons, chèvres, chameaux et ânes peuvent passer d'un État à l'autre. L'éleveur doit présenter un certificat international de transhumance. Ce document indique la composition du troupeau, les vaccins faits, l'itinéraire et les postes frontières."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des règles précises sur la route",
+        "text": "Le troupeau suit des pistes fixées par les États et ne passe la frontière que de jour. Il faut au moins un gardien pour 50 têtes, et deux au minimum pour franchir une frontière. Un troupeau sans certificat est mis en quarantaine, aux frais du propriétaire. Chaque pays d'accueil choisit ses dates d'entrée et de sortie. En cas de litige avec un agriculteur, une commission de conciliation est saisie avant le tribunal."
+      },
+      {
+        "kind": "fait",
+        "heading": "Sur le terrain, un droit fragile",
+        "text": "Selon le réseau Inter-réseaux, qui suit le monde rural africain, ces règles peinent à s'appliquer. Les décrets nationaux n'existent pas toujours, et le certificat est mal accepté. Des États restreignent les passages. Le 26 décembre 2019, un arrêté du Bénin a interdit l'entrée à tout troupeau transhumant. Après négociation, 50 000 bovins venus du Niger ont été admis à titre exceptionnel."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi des conflits éclatent",
+        "text": "Les champs s'étendent et occupent des espaces de pâturage. Des industries et des ranchs privés prennent aussi des terres. L'accès à certains puits devient payant. Les sécheresses et l'insécurité, surtout depuis la crise malienne de 2012, compliquent encore les trajets. L'AFD invite toutefois à garder la mesure : 2 % seulement de la violence totale en Afrique serait directement liée aux conflits entre agriculteurs et éleveurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Fixer les troupeaux, une solution ?",
+        "text": "Certains pays misent sur des ranchs. Au Nigeria, 299 réserves de pâturage avaient été proposées, mais 23 seulement ont été créées. L'idée de fixer les troupeaux se heurte à une réalité simple : quand la pluie change de place, l'herbe aussi. À l'inverse, défendre la mobilité ne suffit pas. Sans pistes balisées, sans points d'eau et sans règles acceptées par les agriculteurs, les tensions restent."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CEDEAO – Décision A/DEC.5/10/98 sur la transhumance entre États membres (FAOLEX)",
+        "url": "https://faolex.fao.org/docs/pdf/eco147525.pdf"
+      },
+      {
+        "label": "CEDEAO – Même décision, copie publiée par le CSAN-Niger",
+        "url": "https://www.csan-niger.com/wp-content/uploads/2017/12/Decision-Reglementation-Transhumance-Etats-Membres-CEDEAO.pdf"
+      },
+      {
+        "label": "Union africaine – Cadre politique pour le pastoralisme en Afrique, octobre 2010 (en anglais)",
+        "url": "https://achpr.au.int/sites/default/files/files/2021-09/policyframeworkforpastoralism.pdf"
+      },
+      {
+        "label": "Agence française de développement – Note sur l'élevage pastoral, 2026",
+        "url": "https://www.afd.fr/sites/default/files/2026-02/afd-noteagripastorale-a4-pap_web.pdf"
+      },
+      {
+        "label": "Inter-réseaux Développement rural – Synthèse n° 31 sur la réglementation de la transhumance",
+        "url": "https://www.inter-reseaux.org/wp-content/uploads/synthese31_reglementation-transhumance-vf.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la transhumance ?",
+        "answer": "Le déplacement saisonnier des troupeaux vers l'eau et les pâturages, parfois dans un autre pays."
+      },
+      {
+        "question": "Quel document un troupeau doit-il avoir pour passer une frontière de la CEDEAO ?",
+        "answer": "Un certificat international de transhumance, qui indique le troupeau, les vaccins, l'itinéraire et les postes frontières."
+      },
+      {
+        "question": "En quelle année la CEDEAO a-t-elle fixé ses règles sur la transhumance ?",
+        "answer": "En 1998, à Abuja."
+      },
+      {
+        "question": "Qui intervient d'abord en cas de litige entre éleveur transhumant et agriculteur ?",
+        "answer": "Une commission de conciliation, avant le tribunal."
+      },
+      {
+        "question": "Pourquoi la transhumance devient-elle plus difficile ?",
+        "answer": "Les champs s'étendent sur les pâturages, l'accès à certains puits devient payant, et les sécheresses et l'insécurité compliquent les trajets."
+      }
+    ]
+  },
+  {
+    "slug": "effet-doppler-pourquoi-la-sirene-change-de-note-quand-l-ambulance-passe",
+    "title": "Effet Doppler : pourquoi la sirène change de note quand l'ambulance passe",
+    "summary": "Une sirène paraît plus aiguë quand elle approche, puis plus grave quand elle s'éloigne. Pourtant, elle émet toujours le même son. Ce décalage, décrit en 1842 par Christian Doppler, sert aujourd'hui à mesurer la vitesse des voitures, des vents et des étoiles.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Quand une source approche, ses ondes arrivent plus serrées et le son paraît plus aigu. Quand elle s'éloigne, il paraît plus grave.",
+      "Christian Doppler présente l'idée en 1842. Des trompettistes installés sur un train la confirment en 1845, près d'Utrecht.",
+      "Le même effet existe pour la lumière et les ondes radio. Il sert aux radars routiers, à la météo et à la recherche de planètes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on entend",
+        "text": "Une ambulance approche : sa sirène paraît aiguë. Elle passe devant vous, et la note descend d'un coup. Le conducteur, lui, n'entend aucun changement, car il se déplace avec la sirène. Ce qui change, c'est la fréquence qui arrive à votre oreille, c'est-à-dire le nombre de vibrations reçues par seconde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des ondes serrées, puis étirées",
+        "text": "Le son voyage sous forme d'ondes. Si la source avance vers vous, chaque onde part d'un peu plus près que la précédente. Les ondes arrivent donc plus serrées : la note monte. Si la source s'éloigne, elles arrivent plus espacées : la note baisse. C'est l'effet Doppler. Il vaut pour tous les types d'ondes, sonores ou lumineuses."
+      },
+      {
+        "kind": "fait",
+        "heading": "1842 : une bonne formule, un mauvais exemple",
+        "text": "Le 25 mai 1842, à Prague, Christian Doppler lit son texte devant cinq membres d'une société savante. Il y parle de la couleur des étoiles. Son calcul du décalage est juste. Mais il se trompe sur un point : il croit que le mouvement d'une étoile change nettement la couleur que nous lui voyons."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des trompettes sur un train",
+        "text": "En 1845, le Néerlandais Christophorus Buys Ballot veut vérifier l'idée avec du son. Un premier essai, en février, est gâché par la grêle et la neige. Il recommence en juin, près d'Utrecht. Des trompettistes tiennent une note sur un train en marche, et d'autres écoutent au bord de la voie. Résultat : la note paraît plus haute d'environ un demi-ton à l'approche, et plus basse quand le train s'éloigne."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la moquerie à la preuve",
+        "text": "Tout le monde n'est pas convaincu. En octobre 1852, l'Académie des sciences de Vienne juge la théorie fausse, et Doppler perd la direction de son institut. Il meurt quelques mois plus tard. Entre-temps, en 1848, le Français Hippolyte Fizeau a compris où regarder : dans les fines raies de la lumière des étoiles, et non dans leur couleur. En 1868, l'astronome William Huggins annonce un tel décalage pour l'étoile Sirius."
+      },
+      {
+        "kind": "fait",
+        "heading": "À quoi il sert aujourd'hui",
+        "text": "Le radar routier envoie une onde vers une voiture. L'écart entre l'onde envoyée et l'onde renvoyée donne la vitesse. Les radars météo mesurent de la même façon les vents qui approchent ou s'éloignent. En astronomie, la lumière d'une étoile qui vient vers nous est décalée vers le bleu, et vers le rouge si elle s'éloigne. Quand une planète fait osciller son étoile, ce va-et-vient trahit sa présence et aide à estimer sa masse."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qu'il ne dit pas",
+        "text": "L'effet Doppler a un angle mort. Il ne mesure que le mouvement vers nous ou à l'opposé. Un vent qui souffle en travers du faisceau d'un radar donne une vitesse nulle, même s'il est violent. La vitesse lue est donc presque toujours inférieure à la vitesse réelle. C'est pourquoi les météorologues interprètent ces images au lieu de les lire au premier degré."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Physics Today (American Institute of Physics) – The fall and rise of the Doppler effect (en anglais)",
+        "url": "https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect"
+      },
+      {
+        "label": "MIT News – Explained: the Doppler effect (en anglais)",
+        "url": "https://news.mit.edu/2010/explained-doppler-0803"
+      },
+      {
+        "label": "NASA – Doppler shift of a star's spectrum (en anglais)",
+        "url": "https://science.nasa.gov/asset/webb/doppler-shift-of-a-stars-spectrum/"
+      },
+      {
+        "label": "NOAA JetStream – Radar images: velocity (en anglais)",
+        "url": "https://noaa.gov/jetstream/velocity"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi une sirène qui approche paraît-elle plus aiguë ?",
+        "answer": "Parce que ses ondes arrivent plus serrées : l'oreille reçoit plus de vibrations par seconde."
+      },
+      {
+        "question": "Qui a décrit l'effet Doppler, et en quelle année ?",
+        "answer": "Christian Doppler, en 1842, dans un texte lu à Prague."
+      },
+      {
+        "question": "Comment l'effet Doppler a-t-il été vérifié avec du son en 1845 ?",
+        "answer": "Des trompettistes ont tenu une note sur un train en marche, près d'Utrecht, pendant que d'autres écoutaient au bord de la voie."
+      },
+      {
+        "question": "Que devient la lumière d'une étoile qui s'éloigne de nous ?",
+        "answer": "Elle est décalée vers le rouge. Si l'étoile approche, elle est décalée vers le bleu."
+      },
+      {
+        "question": "Quelle est la limite d'un radar Doppler ?",
+        "answer": "Il ne mesure que le mouvement vers lui ou à l'opposé. Un vent qui souffle en travers du faisceau donne une vitesse nulle."
+      }
+    ]
+  },
+  {
+    "slug": "responsabilite-de-proteger-quand-un-etat-laisse-massacrer-sa-population-qui-doit",
+    "title": "Responsabilité de protéger : quand un État laisse massacrer sa population, qui doit agir ?",
+    "summary": "En 2005, les États de l'ONU ont promis de ne plus laisser commettre de génocide ou de crimes contre l'humanité. La force reste possible, mais seulement avec l'accord du Conseil de sécurité. L'intervention en Libye, en 2011, a montré la portée de ce principe, et ses limites.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Chaque État doit protéger sa population de quatre crimes : génocide, crimes de guerre, nettoyage ethnique et crimes contre l'humanité.",
+      "Si un État échoue de façon manifeste, les autres se disent prêts à agir ensemble, par le Conseil de sécurité de l'ONU.",
+      "C'est un engagement politique. Le veto et le souvenir de la Libye en 2011 freinent souvent son application."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une question née du Rwanda et de Srebrenica",
+        "text": "Dans les années 1990, la communauté internationale n'empêche ni le génocide au Rwanda, ni le massacre de Srebrenica, en Bosnie. En 2000, le secrétaire général de l'ONU, Kofi Annan, pose la question : si intervenir est une atteinte inacceptable à la souveraineté, comment répondre à de telles tragédies ? Fin 2001, une commission internationale créée par le Canada propose une réponse, et un nom : la responsabilité de protéger."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le renversement de l'idée",
+        "text": "Jusque-là, on débattait d'un « droit d'intervenir » des pays extérieurs. La commission part de l'autre bout. Être souverain, c'est d'abord avoir le devoir de protéger sa population. Les autres États n'ont qu'une responsabilité de second rang. Elle joue quand l'État concerné ne peut pas ou ne veut pas agir."
+      },
+      {
+        "kind": "fait",
+        "heading": "2005 : la promesse des États",
+        "text": "Lors du Sommet mondial de 2005, les États de l'ONU reprennent l'idée, en la cadrant. Elle ne vise que quatre crimes : le génocide, les crimes de guerre, le nettoyage ethnique et les crimes contre l'humanité. Une catastrophe naturelle ou un coup d'État n'y figurent pas. Les États se disent prêts à une action collective, par le Conseil de sécurité, si les moyens pacifiques ne suffisent pas et si l'État échoue de façon manifeste."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois piliers",
+        "text": "Depuis un rapport de 2009, l'ONU parle de trois piliers. Le premier : chaque État protège sa population. Le deuxième : les autres l'aident à le faire, avant que la crise n'éclate. Le troisième : ils agissent ensemble, à temps et avec fermeté, si cela échoue. Agir ne veut pas forcément dire faire la guerre. La diplomatie et l'aide humanitaire en font partie, et la force doit rester le dernier recours."
+      },
+      {
+        "kind": "fait",
+        "heading": "Libye, 2011 : le tournant",
+        "text": "Le 17 mars 2011, le Conseil de sécurité adopte la résolution 1973. Elle autorise « toutes les mesures nécessaires » pour protéger les civils libyens, mais exclut une force d'occupation. Dix pays votent pour. Cinq s'abstiennent : l'Allemagne, le Brésil, la Chine, l'Inde et la Russie. Ensuite, des États accusent ceux qui sont intervenus d'avoir dépassé leur mandat. Le Brésil propose alors une « responsabilité en protégeant », pour mieux encadrer l'usage de la force."
+      },
+      {
+        "kind": "fait",
+        "heading": "Vingt ans après, un bilan sévère",
+        "text": "En avril 2025, le secrétaire général de l'ONU juge le principe toujours pertinent. Mais il reconnaît que les critiques nées de la Libye ont nui aux réponses suivantes. Il dénonce aussi un « deux poids deux mesures » et un Conseil de sécurité souvent paralysé par le veto. Le monde comptait 37 millions de personnes déplacées de force en 2005. Elles étaient 123 millions en 2024, un record."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce principe peut, et ne peut pas",
+        "text": "La responsabilité de protéger n'oblige pas le Conseil de sécurité à agir. C'est un principe politique, pas un mécanisme automatique. Ses défenseurs y voient une norme utile, surtout pour prévenir. Ses critiques craignent un prétexte pour intervenir chez les plus faibles. Les deux reproches opposés, en faire trop ou pas assez, visent en fait le même point : la décision reste entre les mains de quelques États."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU – À propos de la responsabilité de protéger (texte en anglais)",
+        "url": "https://www.un.org/fr/node/218466"
+      },
+      {
+        "label": "ONU – Rapport du Secrétaire général A/68/947, 2014",
+        "url": "https://digitallibrary.un.org/record/775455/files/A_68_947_S_2014_449-FR.pdf"
+      },
+      {
+        "label": "Global Centre for the Responsibility to Protect – Rapport du Secrétaire général de 2014, en français",
+        "url": "https://www.globalr2p.org/wp-content/uploads/2019/10/2014-UNSG-R2PReport-Fr.pdf"
+      },
+      {
+        "label": "ONU – Rapport du Secrétaire général A/66/874, 2012",
+        "url": "https://static.un.org/fr/genocideprevention/documents/A_66_874_S_2012_578-FR.pdf"
+      },
+      {
+        "label": "ONU – Communiqué SC/10200 sur la résolution 1973, 17 mars 2011 (en anglais)",
+        "url": "https://press.un.org/en/node/164554"
+      },
+      {
+        "label": "ONU – Rapport du Secrétaire général A/79/875, 22 avril 2025",
+        "url": "https://tunisia.un.org/sites/default/files/2025-06/Responsabilit%C3%A9%20de%20prot%C3%A9ger_Rapport%20du%20SG_avril%202025.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Quels sont les quatre crimes visés par la responsabilité de protéger ?",
+        "answer": "Le génocide, les crimes de guerre, le nettoyage ethnique et les crimes contre l'humanité."
+      },
+      {
+        "question": "Quand les États de l'ONU ont-ils adopté la responsabilité de protéger ?",
+        "answer": "Lors du Sommet mondial de 2005."
+      },
+      {
+        "question": "Quels sont les trois piliers de la responsabilité de protéger ?",
+        "answer": "Chaque État protège sa population ; les autres l'aident à le faire ; ils agissent ensemble si cela échoue."
+      },
+      {
+        "question": "Que permettait la résolution 1973 sur la Libye, en 2011 ?",
+        "answer": "Elle autorisait toutes les mesures nécessaires pour protéger les civils, mais excluait une force d'occupation."
+      },
+      {
+        "question": "Qui peut autoriser l'usage de la force au nom de la responsabilité de protéger ?",
+        "answer": "Le Conseil de sécurité de l'ONU, où le veto bloque souvent la décision."
+      }
+    ]
+  },
+  {
+    "slug": "stockage-de-gaz-comment-la-france-garde-sous-terre-une-reserve-pour-l-hiver",
+    "title": "Stockage de gaz : comment la France garde sous terre une réserve pour l'hiver",
+    "summary": "En été, la France injecte du gaz dans le sous-sol. En hiver, elle le ressort. Ces réserves se cachent dans des roches poreuses ou des cavités creusées dans le sel. Mais une bonne partie du gaz doit rester en place, et tous les sites ne se vident pas à la même vitesse.",
+    "topic": "energie",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les stocks se remplissent en été, quand on consomme peu, et se vident en hiver, quand la demande grimpe.",
+      "La France compte 16 sites : 11 dans des nappes aquifères, 4 dans des cavités de sel et 1 dans un ancien gisement.",
+      "Dans un stockage en aquifère, environ la moitié du gaz ne ressort pas : ce « gaz coussin » maintient la pression."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Pourquoi stocker",
+        "text": "En France, la demande de gaz est cinq fois plus forte en hiver qu'en été, selon l'opérateur Storengy. Les livraisons, elles, ne suivent pas ce rythme. On profite donc de l'été pour remplir des réserves souterraines. Le 10 janvier 2024, lors d'un pic de froid, elles ont couvert 65 % de la consommation du pays."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trois sortes de réservoirs",
+        "text": "Le plus courant en France est l'aquifère : une roche poreuse pleine d'eau, coiffée d'une roche imperméable. Le gaz injecté sous pression s'y loge, et le couvercle le retient. Deuxième solution, la cavité saline : on dissout du sel en profondeur pour créer un vide, entre 300 et 1 500 mètres sous terre. Troisième solution, l'ancien gisement de gaz ou de pétrole, épuisé puis réutilisé. C'est la plus fréquente dans le monde."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le gaz qui ne sort jamais",
+        "text": "Dans un aquifère, environ la moitié du gaz reste en permanence dans la roche. On l'appelle le gaz coussin. Il garde assez de pression pour pousser le reste vers la surface. Seul le « gaz utile » sert aux clients. En France, cette capacité utile est d'environ 124 térawattheures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Gros réservoir ou robinet rapide",
+        "text": "Les aquifères gardent de grands volumes pour toute la saison. Les cavités salines contiennent moins, mais se vident vite. Un document du régulateur, la CRE, permet de comparer deux sites en 2023. Étrez, en cavité saline, offrait 7,9 térawattheures et pouvait livrer 360 gigawattheures par jour. Le grand site de Lussagnet-Izaute offrait 33,1 térawattheures, mais 555 gigawattheures par jour seulement."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des risques encadrés",
+        "text": "L'Ineris, l'institut public des risques industriels, cite surtout les fuites, avec un danger d'incendie et d'explosion. Les puits sont le point sensible. En France, chaque accès doit avoir deux vannes de sécurité. Ces sites relèvent aussi des règles Seveso, qui encadrent les installations dangereuses."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment lire un taux de remplissage",
+        "text": "Un stock rempli à 50 % ne garantit pas la moitié de l'hiver. Tout dépend du froid à venir et des livraisons qui continuent en parallèle. La vitesse compte aussi : lors d'un pic de froid, il faut pouvoir sortir beaucoup de gaz en un jour, pas seulement en avoir en réserve. Un stock est donc une assurance, pas une source de gaz : il faut l'avoir rempli avant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Connaissance des énergies, Stockage du gaz",
+        "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/stockage-du-gaz"
+      },
+      {
+        "label": "Ineris, Le stockage souterrain dans le contexte de la transition énergétique (2016)",
+        "url": "https://www.ineris.fr/fr/ineris-reference-stockage-souterrain-contexte-transition-energetique"
+      },
+      {
+        "label": "CRE, délibération du 26 juillet 2023 sur les capacités de stockage",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/import/230726_2023-210_Dvpt_capacites_de_stockage.pdf"
+      },
+      {
+        "label": "EDF, Le stockage du gaz",
+        "url": "https://particulier.edf.fr/fr/accueil/guide-energie/gaz/stockage-gaz.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi stocke-t-on du gaz en été ?",
+        "answer": "Parce qu'on en consomme peu. La réserve sert ensuite en hiver, quand la demande est bien plus forte."
+      },
+      {
+        "question": "Qu'est-ce que le gaz coussin ?",
+        "answer": "Le gaz qui reste en permanence dans le stockage pour maintenir la pression. Dans un aquifère, c'est environ la moitié du total."
+      },
+      {
+        "question": "Quel est l'avantage d'une cavité saline pour stocker du gaz ?",
+        "answer": "Elle contient moins de gaz qu'un aquifère, mais se vide vite."
+      },
+      {
+        "question": "Où loge le gaz dans un stockage en aquifère ?",
+        "answer": "Dans une roche poreuse pleine d'eau, sous une roche imperméable qui sert de couvercle."
+      }
+    ]
+  },
+  {
+    "slug": "vieux-frigo-pourquoi-sa-mousse-isolante-menace-le-climat-autant-que-son-circuit",
+    "title": "Vieux frigo : pourquoi sa mousse isolante menace le climat autant que son circuit de froid",
+    "summary": "Un vieux réfrigérateur contient des gaz nocifs à deux endroits : dans le circuit qui fait le froid et dans la mousse des parois. Les récupérer est la première tâche des recycleurs, avant même le métal. C'est aussi la plus délicate, car la mousse relâche son gaz si on la broie à l'air libre.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les gaz d'un vieux frigo se trouvent dans le circuit de froid, mais aussi dans la mousse isolante des parois.",
+      "Pour 1 000 vieux appareils, l'agence américaine EPA estime à 1 920 tonnes de CO2 l'effet évité côté mousse, contre 1 940 côté circuit.",
+      "Plus de la moitié du poids d'un frigo est du métal ferreux, qui se recycle ; la mousse, elle, est surtout brûlée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux cachettes pour le gaz",
+        "text": "Le premier gaz est connu : il circule dans les tuyaux et produit le froid. Le second est caché dans les parois. La mousse isolante a été gonflée avec un gaz, resté prisonnier de ses bulles. Dans les vieux appareils, il s'agit souvent de CFC, qui abîment la couche d'ozone et réchauffent le climat. L'office suisse de l'environnement signale leur présence dans les frigos vendus jusqu'en 1994."
+      },
+      {
+        "kind": "fait",
+        "heading": "La mousse pèse aussi lourd",
+        "text": "L'EPA, l'agence américaine de l'environnement, a fait le calcul pour 1 000 réfrigérateurs de plus de vingt ans, contenant des CFC. Récupérer le gaz du circuit évite 1 940 tonnes d'équivalent CO2. Traiter celui de la mousse en évite 1 920. Pour la couche d'ozone, la mousse compte même davantage. Pourtant, la loi fédérale américaine oblige à récupérer le premier gaz, pas le second."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'abord dépolluer",
+        "text": "Le recycleur commence par vérifier si l'appareil peut resservir. Sinon, il retire les gaz, les huiles, le compresseur et les condensateurs, de petites pièces électriques. Certains condensateurs anciens contiennent des PCB, des produits toxiques détruits à très haute température."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ensuite broyer, à l'abri de l'air",
+        "text": "L'appareil est ensuite broyé, et la mousse séparée du reste. Si cette mousse est broyée puis mise en décharge, son gaz part dans l'atmosphère, rappelle l'EPA. En Suisse, cette étape se fait dans des installations fermées, qui récupèrent les CFC presque sans perte. Ces gaz sont ensuite incinérés dans un four pour déchets spéciaux."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui redevient matière",
+        "text": "Selon l'éco-organisme français ecosystem, les métaux ferreux font 56,3 % du poids moyen d'un appareil, et les plastiques 30,2 %. L'acier peut finir en armature de béton. Le cuivre et l'aluminium repartent vers les câbles ou l'automobile. La mousse résiste mieux : 69,2 % sont brûlés pour produire de l'énergie, 9 % seulement sont recyclés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le bon circuit compte",
+        "text": "Un frigo abandonné sur un trottoir intéresse surtout pour son métal. Celui qui le démonte sans équipement laisse partir les gaz, sans que cela se voie. Un bon taux de recyclage en poids ne dit donc pas tout : les gaz pèsent très peu, mais leur effet est lourd. Les appareils récents emploient des gaz moins nocifs. Le problème diminuera, mais lentement, car un frigo dure longtemps. Et les chiffres de l'EPA valent pour de vieux modèles américains : ils ne s'appliquent pas tels quels à un appareil neuf."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPA, Communicating RAD Program Benefits (2020)",
+        "url": "https://www.epa.gov/system/files/documents/2022-05/RAD_Communicating_RAD_Program_Benefits_2020.pdf"
+      },
+      {
+        "label": "EPA, rapport des 15 ans du programme RAD (2021)",
+        "url": "https://www.epa.gov/system/files/documents/2021-12/epa-rad-15-year-anniversary-report.pdf"
+      },
+      {
+        "label": "Office fédéral suisse de l'environnement, Appareils de réfrigération",
+        "url": "https://www.bafu.admin.ch/fr/appareils-de-refrigeration"
+      },
+      {
+        "label": "ecosystem, fiche sur le recyclage des réfrigérateurs et congélateurs",
+        "url": "https://www.ecosystem.eco/document/86"
+      },
+      {
+        "label": "Ecologic, Le traitement du gros électroménager froid",
+        "url": "https://www.ecologic-france.com/images/medias/document/20041/affiche-traitement-ecologic-gef-min.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Où se cachent les gaz nocifs d'un vieux réfrigérateur ?",
+        "answer": "À deux endroits : dans le circuit qui produit le froid et dans la mousse isolante des parois."
+      },
+      {
+        "question": "Pourquoi broyer un vieux frigo dans une installation fermée ?",
+        "answer": "Parce que la mousse libère son gaz quand on la broie. L'installation fermée permet de le récupérer."
+      },
+      {
+        "question": "Quel matériau pèse le plus dans un réfrigérateur ?",
+        "answer": "Les métaux ferreux, avec 56,3 % du poids moyen selon ecosystem."
+      },
+      {
+        "question": "Que devient surtout la mousse isolante des frigos en France ?",
+        "answer": "Elle est surtout brûlée pour produire de l'énergie : 69,2 %, contre 9 % recyclés."
+      }
+    ]
+  },
+  {
     "slug": "cuba-a-l-onu-la-france-et-le-royaume-uni-ne-suivent-pas-washington-aucun-vote",
     "title": "Cuba à l'ONU : la France et le Royaume-Uni ne suivent pas Washington, aucun vote",
     "summary": "Le Conseil de sécurité de l'ONU s'est réuni en urgence le 29 décembre 2026, au lendemain des frappes américaines sur La Havane. Les États-Unis invoquent leur défense. Paris parle d'une violation du droit international et Londres dit ne pas avoir vu de preuves suffisantes. La réunion s'est terminée sans vote ni décision. Article établi le 30 décembre au matin.",

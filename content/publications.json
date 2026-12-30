@@ -1,5 +1,964 @@
 [
   {
+    "slug": "espagne-l-inflation-retombe-a-3-5-en-decembre-grace-aux-carburants",
+    "title": "Espagne : l'inflation retombe à 3,5 % en décembre grâce aux carburants",
+    "summary": "Les prix espagnols ont augmenté de 3,5 % en un an en décembre 2026, contre 4 % en novembre, selon la première estimation de l'institut national de statistique, l'INE. Les carburants sont la première cause du ralentissement. Mais l'inflation sans l'énergie ni les produits frais reste bloquée à 2,6 %. Chiffres provisoires, à confirmer le 14 janvier 2027.",
+    "topic": "economie",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'inflation annuelle espagnole passe de 4 % en novembre à 3,5 % en décembre 2026.",
+      "La baisse vient surtout des carburants, dont le prix a plus reculé qu'en décembre 2025.",
+      "L'inflation sous-jacente, sans énergie ni produits frais, ne bouge pas : 2,6 %."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un demi-point de moins en un mois",
+        "text": "L'INE a publié mercredi 30 décembre sa première estimation. En décembre, les prix sont supérieurs de 3,5 % à ceux de décembre 2025. En novembre, l'écart était de 4 %. En septembre et en octobre, il atteignait 4,9 %. Sur un seul mois, entre novembre et décembre, les prix ont même baissé de 0,2 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Moins d'inflation ne veut pas dire des prix bas",
+        "text": "Prenez un panier de courses à 100 euros en décembre 2025. Avec 3,5 % d'inflation, un panier moyen coûte 103,50 euros un an plus tard. L'inflation ralentit, mais le panier reste plus cher. Pour revenir à 100 euros, il faudrait que les prix baissent vraiment."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'essence, première cause de la baisse",
+        "text": "L'INE cite d'abord les carburants et lubrifiants pour les voitures. Leurs prix ont plus baissé qu'en décembre 2025. Les voyages organisés jouent aussi, un peu moins : ils ont augmenté, mais moins qu'un an plus tôt. Une baisse de taxe de 20 centimes par litre sur l'essence et le gazole était encore en place à la mi-décembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le noyau dur ne bouge pas",
+        "text": "L'inflation sous-jacente retire l'énergie et les aliments non transformés, car leurs prix sautent beaucoup. Elle montre la tendance de fond. Elle reste à 2,6 %, comme en novembre. C'est son plus bas niveau de l'année, mais elle ne recule plus. Le mieux de décembre dépend donc surtout de la pompe à essence."
+      },
+      {
+        "kind": "fait",
+        "heading": "Au-dessus de la zone euro en novembre",
+        "text": "Pour comparer les pays, l'Europe utilise un indice commun. En novembre, il montait de 4,1 % en Espagne, contre 3,7 % dans la zone euro et 3,1 % en France. En décembre, l'indice espagnol tomberait à 3,4 %. Les chiffres de décembre des autres pays ne figurent pas dans les données consultées."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et pour les ménages ?",
+        "text": "Les retraites contributives augmenteront de 3,5 % au 1er janvier 2027. Ce taux est une moyenne sur douze mois, de décembre 2025 à novembre 2026. Il ne faut donc pas le confondre avec le chiffre du jour, même s'il est identique. Si le pétrole remontait, l'inflation pourrait repartir. Le chiffre définitif de décembre est attendu le 14 janvier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Estrella Digital, d'après l'INE — Inflation de décembre, 30 décembre 2026",
+        "url": "https://www.estrelladigital.es/economia/espana-cerraria-2026-inflacion-35-abaratamiento-carburantes/20261230121630456029.html"
+      },
+      {
+        "label": "FashionUnited, d'après l'INE — Le bilan de l'année, 30 décembre 2026",
+        "url": "https://fashionunited.es/noticias/empresas/el-ipc-cierra-2026-creciendo-un-3-5-por-ciento/2026123051674"
+      },
+      {
+        "label": "El Cotidiano, avec EFE — L'inflation ralentit, 30 décembre 2026",
+        "url": "https://elcotidiano.es/inflacion-ipc-avance-diciembre-2026-espana/"
+      },
+      {
+        "label": "Demócrata — Inflation de novembre et retraites de 2027, 15 décembre 2026",
+        "url": "https://www.democrata.es/economia/ipc-noviembre-2026-inflacion-pensiones/"
+      },
+      {
+        "label": "Eurostat — Indice des prix à la consommation harmonisé, novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "dataCards": [
+      {
+        "id": "espagne-inflation-totale-et-noyau",
+        "kind": "comparaison",
+        "headline": "Décembre : 3,5 % d'inflation au total, 2,6 % sans énergie ni produits frais",
+        "source": {
+          "label": "Estrella Digital, d'après l'INE",
+          "url": "https://www.estrelladigital.es/economia/espana-cerraria-2026-inflacion-35-abaratamiento-carburantes/20261230121630456029.html"
+        },
+        "asOf": "2026-12-30",
+        "note": "Estimation provisoire de l'INE.",
+        "imageQuery": "petrol station fuel pump",
+        "items": [
+          {
+            "value": 3.5,
+            "unit": "%",
+            "label": "Inflation totale",
+            "scope": "Espagne",
+            "period": "décembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 2.6,
+            "unit": "%",
+            "label": "Inflation sous-jacente",
+            "scope": "Espagne",
+            "period": "décembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "inflation-europe-novembre",
+        "kind": "comparaison",
+        "headline": "En novembre, l'Espagne dépassait la France et la moyenne de la zone euro",
+        "source": {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+        },
+        "asOf": "2026-11-30",
+        "note": "Indice harmonisé, le même calcul pour tous les pays.",
+        "imageQuery": "supermarket shopping cart",
+        "items": [
+          {
+            "value": 5.6,
+            "unit": "%",
+            "label": "Italie",
+            "scope": "Italie",
+            "period": "novembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 4.1,
+            "unit": "%",
+            "label": "Espagne",
+            "scope": "Espagne",
+            "period": "novembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 3.7,
+            "unit": "%",
+            "label": "Zone euro",
+            "scope": "Zone euro",
+            "period": "novembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          },
+          {
+            "value": 3.1,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "novembre 2026",
+            "denominator": "prix du même mois un an plus tôt",
+            "decimals": 1
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que retire-t-on pour calculer l'inflation sous-jacente en Espagne ?",
+        "answer": "L'énergie et les aliments non transformés, car leurs prix sautent beaucoup."
+      },
+      {
+        "question": "Une inflation qui ralentit fait-elle baisser les prix sur un an ?",
+        "answer": "Non. Les prix continuent d'augmenter sur un an, mais moins vite."
+      }
+    ]
+  },
+  {
+    "slug": "philippines-l-aide-aux-banques-sur-leurs-pertes-de-dette-publique-va-vers-sa-fin",
+    "title": "Philippines : l'aide aux banques sur leurs pertes de dette publique va vers sa fin",
+    "summary": "Depuis avril 2026, les banques philippines pouvaient laisser de côté une partie de leurs pertes sur les obligations d'État dans le calcul de leur solidité. Cette aide doit s'arrêter le 31 décembre. Selon Bloomberg, cité le 28 décembre, aucune banque n'a demandé de prolongation. Pourtant, les taux restent bien plus élevés qu'en janvier. La banque centrale dit qu'elle étudie encore les données.",
+    "topic": "finance",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'aide permettait d'exclure du capital réglementaire certaines pertes non réalisées sur la dette publique en pesos.",
+      "Les règles normales doivent revenir le 1er janvier 2027, sauf décision contraire de la banque centrale.",
+      "Cinq grandes banques privées affichaient environ 96 milliards de pesos de pertes non réalisées après neuf mois."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une aide née de la crise",
+        "text": "En juin 2026, la banque centrale des Philippines a accordé un répit aux banques. Les marchés étaient secoués par le conflit au Moyen-Orient. La mesure s'applique du 1er avril au 31 décembre. Elle permet de ne pas compter certaines pertes sur les obligations d'État en pesos dans le capital exigé par les règles. Les banques doivent quand même publier ces pertes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Perdre de l'argent sans rien vendre",
+        "text": "Une obligation est un prêt qui rapporte un intérêt fixe. Imaginez que vous en détenez une à 5 %. Si les nouvelles obligations rapportent 7,5 %, personne ne vous rachètera la vôtre au prix de départ. Sa valeur baisse. Tant que vous ne vendez pas, la perte reste sur le papier. Si vous la gardez jusqu'au bout et que l'État rembourse, vous récupérez votre mise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des taux encore hauts",
+        "text": "Le 25 décembre, l'État philippin empruntait à dix ans à 7,549 %. C'est moins que les 8,33 % du 4 novembre, un sommet depuis mai 2010. Mais c'est encore 1,48 point de plus qu'au début de 2026. L'inflation a grimpé à 7,8 % en octobre, puis 7,4 % en novembre. La banque centrale a relevé son taux cinq fois depuis avril, jusqu'à 5,75 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien cela pèse",
+        "text": "Les titres d'État représentaient environ 30 % des actifs des banques en mars, selon l'agence de notation Moody's. Cinq grandes banques privées déclaraient environ 96 milliards de pesos de pertes non réalisées sur neuf mois, soit 1,49 milliard de dollars. Attention : ce total compte aussi des titres que l'aide ne couvrait pas, comme des obligations d'entreprises."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le capital compte",
+        "text": "Le capital est le coussin d'une banque : il absorbe les coups avant que les clients soient touchés. Si les pertes reviennent dans le calcul, le coussin paraît plus mince. Une analyste de Moody's prévient que les banques les moins bien dotées pourraient être freinées pour prêter ou verser des dividendes. Elle juge aussi que les banques philippines restent bien capitalisées."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un retour à la normale, sauf surprise",
+        "text": "Le fait qu'aucune banque n'ait demandé plus de temps peut être un signe de confiance. Mais l'information vient de sources anonymes citées par Bloomberg. La banque centrale peut encore changer d'avis. Si les taux remontaient fortement, les pertes grossiraient sans amortisseur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "bne IntelliNews — Vers la fin de l'aide sur les pertes obligataires, 29 décembre 2026",
+        "url": "https://www.intellinews.com/philippines-set-to-let-banks-bond-loss-relief-lapse-with-yields-still-high/"
+      },
+      {
+        "label": "Briefs Finance — La banque centrale laisserait expirer la mesure, 28 décembre 2026",
+        "url": "https://www.briefs.co/news/bsp-to-let-june-capital-relief-lapse-at-end-of-december/"
+      },
+      {
+        "label": "The Philippine Star — L'avis de Moody's sur la mesure, 25 juin 2026",
+        "url": "https://www.philstar.com/business/2026/06/25/2537565/bsp-regulatory-relief-credit-negative-banks"
+      },
+      {
+        "label": "Daily Tribune — La banque centrale assouplit les règles, 23 juin 2026",
+        "url": "https://tribune.net.ph/2026/06/23/bsp-eases-capital-rules-amid-market-volatility-2"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une perte non réalisée sur une obligation ?",
+        "answer": "Une baisse de valeur qui reste sur le papier tant que l'obligation n'est pas vendue."
+      },
+      {
+        "question": "Pourquoi une obligation perd-elle de la valeur quand les taux montent ?",
+        "answer": "Parce que les nouvelles obligations rapportent plus : personne ne rachète l'ancienne au prix de départ."
+      }
+    ]
+  },
+  {
+    "slug": "thailande-l-electronique-et-l-auto-font-bondir-la-production-des-usines-de-7-66",
+    "title": "Thaïlande : l'électronique et l'auto font bondir la production des usines de 7,66 %",
+    "summary": "Les usines thaïlandaises ont produit 7,66 % de plus en novembre 2026 qu'un an plus tôt. C'est la plus forte hausse de l'année. La demande liée à la technologie et le redémarrage des usines après les inondations d'octobre expliquent ce rebond. Mais la chimie et les climatiseurs reculent, et près de 40 % des capacités restent inutilisées. Chiffres publiés le 28 décembre par l'Office thaïlandais d'économie industrielle.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La production manufacturière a augmenté de 7,66 % sur un an en novembre, contre 0,79 % en octobre.",
+      "Les équipements de communication bondissent de 78,26 % et l'automobile de 12,78 %.",
+      "Les usines ne tournent qu'à 61,05 % de leurs capacités, et plusieurs secteurs reculent nettement."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le meilleur mois de 2026",
+        "text": "L'indice de production manufacturière a atteint 102,08 en novembre, contre 94,82 un an plus tôt. La hausse est de 7,66 %. En octobre, elle n'était que de 0,79 %. Les économistes interrogés par Reuters attendaient 4,80 %. C'est le douzième mois d'affilée de progression sur un an, selon l'Office thaïlandais d'économie industrielle."
+      },
+      {
+        "kind": "fait",
+        "heading": "La technologie en tête",
+        "text": "La production d'équipements de communication a gagné 78,26 %. Elle est tirée par les émetteurs-récepteurs optiques. Ces petites pièces transforment un signal électrique en lumière, pour l'envoyer dans une fibre. Les composants et circuits électroniques progressent, eux, de 18,52 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un rebond après l'eau",
+        "text": "Des inondations avaient arrêté des usines en octobre. L'automobile a ensuite redémarré : sa production a bondi de 63,83 % en un seul mois, et de 12,78 % sur un an. C'est comme un magasin fermé deux semaines : le mois de la réouverture paraît excellent, car le précédent était très mauvais. Une partie du bond de novembre est donc un rattrapage."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des secteurs qui souffrent",
+        "text": "Tout le monde n'en profite pas. Les engrais et composés azotés chutent de 35,20 %. Les climatiseurs perdent 17,97 %, car des lignes de production ont été déplacées. Les plastiques de base et le caoutchouc synthétique reculent de 10,98 %, les vêtements de 9,43 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Quatre machines sur dix au repos",
+        "text": "Les usines utilisent 61,05 % de leurs capacités. C'est mieux qu'en octobre, à 59,73 %, mais loin du pic de mars, à 68,09 %. Une usine peu remplie paie quand même son loyer, ses machines et une partie de ses équipes. Elle a peu de raisons d'investir pour s'agrandir."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un élan qui reste à confirmer",
+        "text": "Le directeur de l'Office cite plusieurs freins : des ménages très endettés, des crédits difficiles à obtenir, les conflits et les taux élevés. Si l'effet de rattrapage disparaît, la hausse pourrait être plus faible en décembre. Pour 2027, le ministère de l'Industrie prévoit une hausse de 2 % à 2,8 %. Les prochains chiffres sont attendus le 29 janvier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xinhua — La production industrielle thaïlandaise accélère, 28 décembre 2026",
+        "url": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html"
+      },
+      {
+        "label": "Poland Insight, d'après l'Office thaïlandais d'économie industrielle — 28 décembre 2026",
+        "url": "https://polandinsight.com/thailand-manufacturing-output-ai-november-2026/"
+      },
+      {
+        "label": "BigGo Finance — Une hausse bien au-dessus des attentes, 28 décembre 2026",
+        "url": "https://finance.biggo.com/news/296014d4-493c-47cb-81df-accac4738a6d"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "À quoi sert un émetteur-récepteur optique ?",
+        "answer": "Il transforme un signal électrique en lumière, pour l'envoyer dans une fibre."
+      }
+    ]
+  },
+  {
+    "slug": "magnesium-la-chine-ralentit-ses-fonderies-et-le-prix-remonte-a-16-000-yuans-la",
+    "title": "Magnésium : la Chine ralentit ses fonderies et le prix remonte à 16 000 yuans la tonne",
+    "summary": "Le magnésium valait 16 000 yuans la tonne en Chine le 30 décembre 2026, soit environ 6 % de plus que son point bas de novembre. Les fonderies perdaient de l'argent et ont réduit leur production. L'Europe est concernée : 97 % de son magnésium vient de Chine. Mais les stocks sont élevés et la demande faible. Les prix viennent d'un seul fournisseur de données, Shanghai Metals Market.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le magnésium chinois finit l'année à 16 000 yuans la tonne, contre 15 050 au plus bas, le 4 novembre.",
+      "La production chinoise de décembre est attendue 36 % sous son pic de l'année.",
+      "L'Union européenne tire 97 % de son magnésium de Chine."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un petit rebond de fin d'année",
+        "text": "Le 30 décembre, la tonne de magnésium se négociait en moyenne à 16 000 yuans dans les villes chinoises de Fugu et Shenmu. Elle était tombée à 15 050 yuans le 4 novembre. Sur toute l'année, la hausse n'est que de 1,59 %. On reste loin du sommet d'avril, à 17 500 yuans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Produire à perte, puis lever le pied",
+        "text": "En novembre, la plupart des usines perdaient environ 500 yuans par tonne vendue. Le charbon et les matières premières coûtaient plus cher. Beaucoup ont donc réduit la cadence. La production de décembre est attendue à 71 000 tonnes, soit 36,03 % de moins que le pic de l'année."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi moins de métal fait monter le prix",
+        "text": "Imaginez un marché où dix boulangers vendent leur pain trop peu cher. Quatre ferment. Les clients se partagent alors moins de pains, et le prix cesse de tomber. C'est ce que cherchent les fonderies. Mais cela marche seulement si les réserves se vident. Or les stocks des usines et des marchands restent élevés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métal très chinois",
+        "text": "La Chine a produit environ 950 000 tonnes de magnésium en 2025, sur 1,1 million dans le monde, estime l'institut géologique américain, l'USGS. L'Union européenne en dépend pour 97 % de son approvisionnement. Ce métal léger sert à alléger des voitures et des avions. On l'ajoute aussi à l'aluminium."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'Europe doit surveiller",
+        "text": "Une hausse de quelques pour cent ne menace pas une usine européenne. Le vrai sujet est la dépendance. Quand presque tout vient d'un seul pays, une décision prise dans quelques villes chinoises peut toucher un fabricant de pièces automobiles à l'autre bout du monde."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Le rebond peut s'essouffler",
+        "text": "SMM s'attend à des prix proches de 16 000 yuans jusqu'au Nouvel An. Pour aller plus haut, il faudrait davantage de commandes. Or les acheteurs étrangers sont peu actifs. Certaines usines prévoient encore des arrêts début janvier. Si elles redémarrent toutes ensemble en 2027, le prix pourrait rebaisser."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shanghai Metals Market (SMM) — Le magnésium en fin d'année, 30 décembre 2026",
+        "url": "https://news.metal.com/newscontent/IQ4Z4L47PRJ5QEPWMAT7WPRD4VI67G54JG4PHYQ-magnesium-prices-rally-at-year-end-back-to-16000-edge-up-159-for-the-full-year-how-will-the-market-play-out-smm-analysis"
+      },
+      {
+        "label": "Shanghai Metals Market (SMM) — Bilan 2026 du magnésium, 24 décembre 2026",
+        "url": "https://news.metal.com/newscontent/5CJX4Y632X2SGP7IWCFT2U66PBC3PTS74EESCQA-2026-magnesium-flashpoints-two-wheeler-de-magging-hormuz-blockade-coal-spark-what-drove-prices"
+      },
+      {
+        "label": "Shanghai Metals Market (SMM) — Baisses de production, 15 décembre 2026",
+        "url": "https://news.metal.com/newscontent/BBW7QEUU4V3CMSAQSWM5O7N6F5AMMHLMD7WW4PA-supply-side-production-cuts-evident-magnesium-prices-up-nearly-6-over-a-month-where-is-the-market-headed-smm-commentary"
+      },
+      {
+        "label": "USGS — Mineral Commodity Summaries 2026, magnésium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf"
+      },
+      {
+        "label": "Commission européenne — Matières premières critiques",
+        "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "flashcards": [
+      {
+        "question": "Pourquoi les fonderies chinoises de magnésium ont-elles réduit leur production fin 2026 ?",
+        "answer": "Parce que la plupart perdaient de l'argent, avec un charbon et des matières premières plus chers."
+      }
+    ]
+  },
+  {
+    "slug": "ukraine-kharkiv-dans-le-noir-les-centrales-nucleaires-forcees-de-ralentir",
+    "title": "Ukraine : Kharkiv dans le noir, les centrales nucléaires forcées de ralentir",
+    "summary": "Dans la nuit du 29 au 30 décembre 2026, une attaque russe massive a provoqué une panne en chaîne du réseau électrique ukrainien. Kharkiv et Kryvyï Rih ont perdu tout leur courant. Les centrales nucléaires ont dû réduire leur production. À Kryvyï Rih, 223 mineurs bloqués sous terre ont été remontés. L'attaque a eu lieu quelques heures avant une trêve. Article établi le 30 décembre en début d'après-midi, la situation change vite.",
+    "topic": "energie",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Kharkiv et Kryvyï Rih ont été entièrement privées d'électricité dans la nuit du 29 au 30 décembre.",
+      "Les centrales nucléaires ukrainiennes ont dû baisser leur production après les frappes sur le réseau.",
+      "Les 223 mineurs bloqués sous terre à Kryvyï Rih ont tous été ramenés à la surface."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une panne en chaîne",
+        "text": "Vers 2 h 55, heure de Kiev, le réseau a lâché dans plusieurs régions. Kharkiv, Kryvyï Rih et la région de Kirovohrad ont perdu tout leur courant. À Kharkiv, la mairie explique que les frappes ont touché des installations de régions voisines. Au matin, des habitants de douze régions étaient sans électricité, selon le ministère de l'Énergie."
+      },
+      {
+        "kind": "fait",
+        "heading": "223 mineurs sous terre",
+        "text": "À Kryvyï Rih, la coupure a bloqué 223 mineurs au fond. Les secours en ont d'abord remonté 77. En fin de matinée, le chef de la défense de la ville, Oleksandr Vilkoul, a annoncé que tous étaient à la surface. Le courant revenait alors par étapes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une attaque de grande ampleur",
+        "text": "La Russie a lancé 55 missiles et 350 drones, selon l'armée de l'air ukrainienne, qui dit en avoir arrêté la plupart. ABC News rapporte qu'environ 420 000 familles ont perdu le courant. Une personne a été tuée dans la région de Kiev. Moscou affirme avoir visé des sites militaires, industriels et énergétiques."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le nucléaire ralentit",
+        "text": "Le ministère dit que les centrales nucléaires ont dû réduire leur production. Il ne détaille pas la raison technique. Mais le principe est connu : l'électricité se stocke mal en grande quantité, il faut donc la consommer au moment où on la produit. Si les lignes tombent, le courant ne peut plus partir. C'est comme un robinet ouvert sur un tuyau bouché : il faut fermer un peu."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une ville éteinte sans être touchée",
+        "text": "Un réseau électrique relie toutes les régions. C'est sa force : on s'entraide. C'est aussi sa faiblesse : quand plusieurs grandes lignes cassent ensemble, le déséquilibre se propage. Kharkiv a pu être coupée par des frappes tombées ailleurs."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "La trêve aidera-t-elle à réparer ?",
+        "text": "Une trêve de 48 heures doit commencer mercredi à 23 heures environ, heure locale. Si elle tient, les équipes pourront travailler sans alerte. Mais le gestionnaire du réseau, Ukrenergo, dit que tout dépend de la vitesse des réparations et de la sécurité. Deux jours ne suffiront sans doute pas à tout remettre en état."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The New Voice of Ukraine — Les centrales nucléaires réduisent leur production, 30 décembre 2026",
+        "url": "https://english.nv.ua/nation/russian-attack-forces-ukraine-s-nuclear-power-plants-to-cut-electricity-output-50672047.html"
+      },
+      {
+        "label": "Ukrinform, d'après le ministère de l'Énergie — 30 décembre 2026",
+        "url": "https://www.ukrinform.net/rubric-economy/4200282-ukraines-nuclear-power-plants-scale-back-generation-following-massive-russian-attack.html"
+      },
+      {
+        "label": "ABC News — Attaque sur Kiev avant la trêve, 30 décembre 2026",
+        "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"
+      },
+      {
+        "label": "Meduza — Kryvyï Rih et Kharkiv privées de courant, 30 décembre 2026",
+        "url": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power"
+      },
+      {
+        "label": "RegioNews — Tous les mineurs sont remontés, 30 décembre 2026",
+        "url": "https://regionews.ua/ukr/news/dnepropetrovshchina/1798627859-usi-shahtari-vzhe-na-poverhni-u-krivomu-rozi-zavershili-ryatuvalnu-operatsiyu"
+      },
+      {
+        "label": "h.ua — Panne générale du réseau après l'attaque, 30 décembre 2026",
+        "url": "https://en.h.ua/2026/12/30/ukraine-system-wide-power-grid-failure"
+      },
+      {
+        "label": "Censor.net, d'après Ukrenergo — Coupures du 30 décembre 2026",
+        "url": "https://censor.net/en/news/4041291/widespread-power-outages-on-december-30-energy-workers-are-addressing-aftermath-of-nighttime-attack"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "flashcards": [
+      {
+        "question": "Pourquoi une centrale doit-elle réduire sa production quand les lignes électriques tombent ?",
+        "answer": "Parce que l'électricité se consomme au moment où on la produit : si les lignes tombent, le courant ne peut plus partir."
+      },
+      {
+        "question": "Pourquoi une ville peut-elle perdre le courant sans être frappée ?",
+        "answer": "Parce que le réseau relie toutes les régions : quand plusieurs grandes lignes cassent ensemble, le déséquilibre se propage."
+      }
+    ]
+  },
+  {
+    "slug": "vetements-usages-la-france-impose-de-recycler-165-000-tonnes-par-an-a-partir-de",
+    "title": "Vêtements usagés : la France impose de recycler 165 000 tonnes par an à partir de 2031",
+    "summary": "Les nouvelles règles du recyclage textile ont été publiées au Journal officiel le 30 décembre 2026. Dès le 1er janvier 2027, la filière devra viser bien plus haut : 330 000 tonnes collectées par an à partir de 2029, puis 460 000 à partir de 2031. Les marques jugent l'ambition légitime, mais les objectifs disproportionnés.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La collecte des vêtements, du linge et des chaussures devra atteindre 460 000 tonnes par an à partir de 2031.",
+      "En 2025, seuls 31,6 % des textiles et chaussures vendus en France ont été collectés, selon l'Ademe.",
+      "Le recyclage devra tripler entre 2029 et 2031, alors que cette industrie est encore toute petite en France."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Ce qui change au 1er janvier 2027",
+        "text": "Un vêtement jeté coûte de l'argent à trier et à traiter. En France, depuis 2007, ce sont les marques qui paient, selon le principe du pollueur-payeur. Un organisme commun, Refashion, organise la collecte pour elles. Le 30 décembre 2026, l'État a publié la nouvelle feuille de route de cette filière. Elle s'applique au 1er janvier 2027 et fixe des objectifs en tonnes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des objectifs en deux marches",
+        "text": "Pour la collecte, il faudra atteindre 330 000 tonnes par an à partir de 2029, puis 460 000 à partir de 2031. Pour le recyclage, le minimum est de 55 000 tonnes à partir de 2029, puis de 165 000 à partir de 2031. Un troisième objectif vise la poubelle ordinaire : les textiles qui échappent à la collecte séparée devront baisser de 35 % d'ici 2031, par rapport à 2024."
+      },
+      {
+        "kind": "analyse",
+        "heading": "D'où part-on ?",
+        "text": "En 2025, environ 911 500 tonnes de textiles et de chaussures ont été mises en vente en France. Selon l'Ademe, l'agence publique de la transition écologique, 31,6 % ont été collectées. Cela représente environ 288 000 tonnes, d'après un calcul de MUNDI. La marche de 2029 n'est donc pas la plus haute. Celle de 2031 l'est bien davantage. Et collecter ne veut pas dire recycler : un vêtement encore portable peut aussi être porté de nouveau."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un vêtement collecté devient un déchet",
+        "text": "Un décret du 26 décembre précise aussi le statut des vieux habits. Ceux qui sont collectés séparément sont considérés comme des déchets dès leur collecte. Il y a une exception : les vêtements remis directement à un organisme de réemploi, qui les juge encore portables. À partir du 17 juin 2027, l'évaluation et le tri deviendront obligatoires. Des documents devront aussi accompagner les ballots envoyés à l'étranger. Sans eux, le chargement pourra être traité comme un transfert illicite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les marques protestent",
+        "text": "Dans un communiqué commun de la mi-décembre, les grandes fédérations du secteur, dont celle du commerce et de la distribution, jugent l'ambition « légitime » mais les objectifs « disproportionnés ». Elles dénoncent des sanctions financières très élevées si les 165 000 tonnes ne sont pas atteintes. Elles rappellent que le commerce de l'habillement a perdu 45 000 emplois entre 2014 et 2024."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Le vrai test sera industriel",
+        "text": "Des bornes de collecte peuvent s'installer assez vite. Des usines capables de refaire du fil, de l'isolant ou du rembourrage demandent des investissements et des clients. Si ces débouchés n'apparaissent pas d'ici 2031, la filière risque de collecter plus de vêtements qu'elle ne sait en transformer. À l'inverse, un objectif ferme peut convaincre des industriels d'investir. Rien ne permet encore de trancher."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boursorama / AFP — Textile : le gouvernement durcit les règles du recyclage, 30 décembre 2026",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/textile-le-gouvernement-durcit-les-regles-du-recyclage-a-compter-du-1er-janvier-35180e34bcaf78fa1a3c42c6d93e0744"
+      },
+      {
+        "label": "FashionUnited / AFP — Recyclage des vêtements : les nouvelles orientations, 30 décembre 2026",
+        "url": "https://fashionunited.fr/actualite/business/recyclage-des-vetements-les-nouvelles-orientations-du-gouvernement-en-vigueur-au-1er-janvier/2026123043950"
+      },
+      {
+        "label": "Cabinet Gossement Avocats — analyse du décret n° 2026-1307 du 26 décembre 2026 sur les déchets textiles",
+        "url": "https://www.gossement-avocats.com/blog/dechets-textiles-le-decret-n-2026-1307-du-26-decembre-2026-modifie-les-regles-de-la-filiere-rep-voici-ce-quil-faut-en-retenir/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "dataCards": [
+      {
+        "id": "part-collectee-2025",
+        "kind": "stat",
+        "headline": "Moins d'un tiers des textiles vendus est collecté",
+        "source": {
+          "label": "Boursorama / AFP — Textile : le gouvernement durcit les règles du recyclage, 30 décembre 2026",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/textile-le-gouvernement-durcit-les-regles-du-recyclage-a-compter-du-1er-janvier-35180e34bcaf78fa1a3c42c6d93e0744"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "clothing donation bin",
+        "measure": {
+          "value": 31.6,
+          "unit": "%",
+          "label": "Textiles et chaussures collectés",
+          "scope": "France",
+          "period": "2025",
+          "denominator": "tonnages mis sur le marché français",
+          "decimals": 1
+        },
+        "context": "Environ 911 500 tonnes ont été mises sur le marché en 2025."
+      },
+      {
+        "id": "objectifs-de-collecte",
+        "kind": "comparaison",
+        "headline": "Collecte : la marche la plus haute est en 2031",
+        "source": {
+          "label": "Boursorama / AFP — Textile : le gouvernement durcit les règles du recyclage, 30 décembre 2026",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/textile-le-gouvernement-durcit-les-regles-du-recyclage-a-compter-du-1er-janvier-35180e34bcaf78fa1a3c42c6d93e0744"
+        },
+        "asOf": "2026-12-30",
+        "note": "Objectifs fixés par l'État, pas des résultats.",
+        "imageQuery": "sorting used clothes warehouse",
+        "items": [
+          {
+            "value": 330000,
+            "unit": "tonnes par an",
+            "label": "À partir de 2029",
+            "scope": "France",
+            "period": "2029"
+          },
+          {
+            "value": 460000,
+            "unit": "tonnes par an",
+            "label": "À partir de 2031",
+            "scope": "France",
+            "period": "2031"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "objectifs-de-recyclage",
+        "kind": "comparaison",
+        "headline": "Recyclage : l'objectif triple en deux ans",
+        "source": {
+          "label": "Boursorama / AFP — Textile : le gouvernement durcit les règles du recyclage, 30 décembre 2026",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/textile-le-gouvernement-durcit-les-regles-du-recyclage-a-compter-du-1er-janvier-35180e34bcaf78fa1a3c42c6d93e0744"
+        },
+        "asOf": "2026-12-30",
+        "note": "Minimums à atteindre par la filière.",
+        "imageQuery": "textile fiber bales",
+        "items": [
+          {
+            "value": 55000,
+            "unit": "tonnes",
+            "label": "À partir de 2029",
+            "scope": "France",
+            "period": "2029"
+          },
+          {
+            "value": 165000,
+            "unit": "tonnes",
+            "label": "À partir de 2031",
+            "scope": "France",
+            "period": "2031"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qui paie la fin de vie des vêtements vendus en France ?",
+        "answer": "Les marques, depuis 2007, selon le principe du pollueur-payeur. Un organisme commun, Refashion, organise la collecte pour elles."
+      }
+    ]
+  },
+  {
+    "slug": "climat-19-des-24-catastrophes-etudiees-en-2026-portent-la-marque-du",
+    "title": "Climat : 19 des 24 catastrophes étudiées en 2026 portent la marque du réchauffement",
+    "summary": "Le réseau scientifique World Weather Attribution a publié son bilan annuel le 29 décembre 2026. Sur 24 événements extrêmes étudiés en détail, 19 ont été rendus plus probables ou plus violents par le changement climatique. Pour trois autres, aucun effet n'a été trouvé. El Niño et les choix humains, comme construire en zone à risque, ont aussi pesé.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le lien avec le climat est établi pour 19 événements sur 24, incertain pour deux et absent pour trois.",
+      "En Méditerranée occidentale, une canicule marine comme celle de juillet reviendrait maintenant tous les cinq ans environ.",
+      "Ces 24 cas ont été choisis parmi 142 événements graves : ils ne représentent pas toute la météo de l'année."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un bilan sur six continents",
+        "text": "Une inondation ou un incendie a-t-il été aggravé par le réchauffement ? Un réseau de chercheurs, World Weather Attribution, tente d'y répondre pour chaque grande catastrophe. En 2026, il a repéré 142 événements assez graves pour être examinés, surtout des inondations et des tempêtes. Il en a étudié 24 en détail. Le changement climatique a joué un rôle dans 19 cas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Comment on arrive à ce résultat",
+        "text": "L'idée est de comparer deux mondes : le nôtre, et celui d'avant l'ère industrielle, sans le réchauffement causé par les humains. Si l'événement est plus fréquent ou plus fort dans le nôtre, le climat a pesé. Le résultat s'exprime donc en probabilités. Il ne dit jamais que le réchauffement est la seule cause d'une catastrophe."
+      },
+      {
+        "kind": "fait",
+        "heading": "La chaleur, marque de l'année",
+        "text": "Dans l'ouest de la Méditerranée, une canicule marine comme celle de juillet serait survenue environ une fois tous les 2 000 ans sans changement climatique. On l'attend maintenant à peu près tous les cinq ans. Dans le centre de l'Espagne, des conditions aussi favorables au feu que celles de juillet sont au moins 20 fois plus probables qu'avant l'ère industrielle. En Europe, 44 % des 854 villes analysées ont battu cet été leur record de stress thermique, c'est-à-dire de chaleur difficile à supporter pour le corps."
+      },
+      {
+        "kind": "fait",
+        "heading": "El Niño n'explique pas tout",
+        "text": "L'année a aussi connu un fort El Niño, un réchauffement naturel de l'océan Pacifique qui dérègle la météo mondiale. En Indonésie, il explique l'essentiel du manque de pluie. Mais la chaleur, elle, vient surtout du changement climatique. Selon les chercheurs, beaucoup des pires événements de 2026 se sont produits sans lien avec El Niño."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le danger dépend aussi de nos choix",
+        "text": "À Juiz de Fora, au Brésil, environ 130 000 personnes vivaient déjà dans des zones à haut risque avant les inondations de février. Là, le rôle du climat dans les pluies n'a pas pu être établi. Au Chili, des plantations de pins, parfois proches des maisons, ont ajouté au danger des incendies. La météo déclenche, mais l'urbanisme et la pauvreté décident en partie du nombre de victimes."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que ce chiffre ne dit pas",
+        "text": "Il ne faut pas lire « 19 sur 24 » comme « 80 % des catastrophes du monde ». Les cas étudiés ont été choisis parmi les plus graves. Une autre sélection donnerait sans doute une autre proportion. La tendance, elle, est confirmée par d'autres mesures : selon le service européen Copernicus, 2026 est pour l'instant la deuxième année la plus chaude jamais enregistrée, et pourrait finir première."
+      }
+    ],
+    "sources": [
+      {
+        "label": "World Weather Attribution — bilan 2026 « Living on a shifting baseline »",
+        "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/"
+      },
+      {
+        "label": "Al Jazeera — Climate change linked to 19 of 24 extreme weather events, 29 décembre 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+      },
+      {
+        "label": "Copernicus — bulletin climatique de novembre 2026, 9 décembre 2026",
+        "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+      },
+      {
+        "label": "Garowe Online — Climate change intensified 19 of 24 events, 30 décembre 2026",
+        "url": "https://www.garoweonline.com/en/environment/climate-change/climate-change-intensified-19-of-24-extreme-weather-events-studied-in-2026"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-29",
+    "flashcards": [
+      {
+        "question": "Comment les chercheurs relient-ils une catastrophe au changement climatique ?",
+        "answer": "Ils comparent notre monde à celui d'avant l'ère industrielle. Si l'événement est plus fréquent ou plus fort dans le nôtre, le climat a pesé. Le résultat s'exprime en probabilités."
+      }
+    ]
+  },
+  {
+    "slug": "google-un-pirate-a-copie-le-code-de-deux-modeles-d-ia-gemini-pendant-noel",
+    "title": "Google : un pirate a copié le code de deux modèles d'IA Gemini pendant Noël",
+    "summary": "Google a révélé le 29 décembre 2026 qu'un pirate s'était introduit dans un de ses espaces de test, les 24 et 25 décembre. Il a copié du code de deux modèles, Gemini 4 Hydrogen et Gemini 4 Carbon. Google ne voit aucun signe d'accès aux données des utilisateurs. Mais il ne dit pas si l'essentiel, les « poids » des modèles, a aussi été pris.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'intrusion a eu lieu les 24 et 25 décembre, grâce à une faille liée à l'identifiant d'un employé.",
+      "Google dit n'avoir trouvé aucun signe d'accès aux données des clients, des utilisateurs ou d'entraînement.",
+      "L'entreprise parle de « code » et ne précise pas si les poids des modèles ont été copiés."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une intrusion la veille de Noël",
+        "text": "Les 24 et 25 décembre 2026, un pirate est entré dans un espace informatique de Google réservé aux essais. Il a profité d'une faille liée à l'identifiant d'un employé. Il en est ressorti avec du code de deux modèles d'intelligence artificielle déjà ouverts au public : Gemini 4 Hydrogen et Gemini 4 Carbon. Google l'a annoncé le 29 décembre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que Google dit avoir protégé",
+        "text": "L'entreprise affirme avoir coupé l'accès du pirate. Elle dit n'avoir vu aucun signe de modification de ses modèles, ni de complicité interne. Elle n'a pas trouvé non plus d'accès aux données des clients, des utilisateurs ou d'entraînement. Les modèles pas encore sortis n'auraient pas été touchés, et ses services fonctionnent normalement. Ces affirmations viennent de Google seul, et l'enquête est en cours."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le code n'est pas toute l'IA",
+        "text": "Un modèle d'IA, c'est d'abord un code, qui décrit sa structure. Ce sont ensuite des « poids » : une masse de nombres réglés pendant l'entraînement, où se trouve ce que le modèle a appris. Avec le code seul, on a le plan de la machine. Avec les poids, on peut s'approcher de la machine elle-même, et retirer plus facilement ses protections."
+      },
+      {
+        "kind": "fait",
+        "heading": "La question restée sans réponse",
+        "text": "Ni le communiqué de Google, ni le document remis au gendarme de la Bourse américaine n'emploie le mot « poids ». Les deux parlent de « code ». Selon le site The Decoder, une personne proche du dossier juge difficile de recréer l'un des modèles avec le seul code volé. Google n'a pas dit non plus quelle quantité a été copiée, ni combien de temps le pirate est resté."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une affaire jugée importante",
+        "text": "Alphabet, la maison mère de Google, a classé l'incident comme « important » dans son document boursier. Aux États-Unis, une entreprise cotée doit signaler ce type d'attaque à ses investisseurs. Google dit travailler avec les forces de l'ordre pour identifier l'auteur. D'après le Financial Times, cité par The Decoder, le FBI enquête. Personne n'est désigné à ce stade."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que cela peut changer",
+        "text": "Si seul du code a fui, le dommage pourrait surtout être commercial : un concurrent apprendrait comment Google construit ses modèles. Si les poids étaient aussi partis, le risque serait plus large, car une copie pourrait circuler sans les garde-fous d'origine. Pour les utilisateurs, Google ne signale aujourd'hui aucune fuite de données personnelles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google — communiqué sur l'intrusion dans un environnement de test, 29 décembre 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "label": "PPC Land — Google had a Christmas break-in, 29 décembre 2026",
+        "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+      },
+      {
+        "label": "The Decoder — Alphabet calls the Gemini code theft “material”, 30 décembre 2026",
+        "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+      },
+      {
+        "label": "The Hacker News — Google confirms hackers stole Gemini 4 AI model code, 29 décembre 2026",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-29",
+    "dataCards": [
+      {
+        "id": "chronologie-de-l-intrusion",
+        "kind": "explication",
+        "headline": "De l'intrusion à l'annonce : cinq jours",
+        "source": {
+          "label": "Google — communiqué sur l'intrusion, 29 décembre 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        "asOf": "2026-12-29",
+        "imageQuery": "server room corridor",
+        "steps": [
+          {
+            "label": "24 et 25 décembre",
+            "text": "Un pirate entre dans un espace de test et copie du code de deux modèles.",
+            "nature": "fait"
+          },
+          {
+            "label": "Accès coupé",
+            "text": "Les équipes de sécurité de Google bloquent son accès.",
+            "nature": "fait"
+          },
+          {
+            "label": "29 décembre",
+            "text": "Google rend l'intrusion publique et dit travailler avec les forces de l'ordre.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "code-ou-poids",
+        "kind": "explication",
+        "headline": "Code ou poids : pourquoi la différence compte",
+        "source": {
+          "label": "PPC Land — Google had a Christmas break-in, 29 décembre 2026",
+          "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+        },
+        "asOf": "2026-12-29",
+        "imageQuery": "source code screen",
+        "steps": [
+          {
+            "label": "Un modèle copié ?",
+            "text": "Un modèle d'IA réunit un code et des poids. Tout dépend de ce qui a été pris.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le code",
+            "text": "Il décrit la structure du modèle. Google confirme qu'une partie a été copiée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Les poids",
+            "text": "Ce sont les réglages appris pendant l'entraînement. Google ne dit pas s'ils ont été pris.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Quelle différence y a-t-il entre le code et les poids d'un modèle d'IA ?",
+        "answer": "Le code décrit la structure du modèle. Les poids sont une masse de nombres réglés pendant l'entraînement, où se trouve ce que le modèle a appris."
+      }
+    ]
+  },
+  {
+    "slug": "batteries-stellantis-vend-sa-part-d-une-usine-americaine-a-samsung-sdi",
+    "title": "Batteries : Stellantis vend sa part d'une usine américaine à Samsung SDI",
+    "summary": "Stellantis a annoncé le 30 décembre 2026 la vente de ses 49 % de StarPlus Energy, une coentreprise de batteries installée dans l'Indiana. Son partenaire coréen Samsung SDI paiera 812 millions de dollars et en deviendra le seul propriétaire. L'usine, pensée pour la voiture électrique, se tourne en partie vers le stockage d'électricité. La vente doit encore être approuvée.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Samsung SDI passe de 51 % à 100 % du capital de StarPlus Energy, pour 812 millions de dollars.",
+      "La voiture électrique se vend moins bien que prévu aux États-Unis : l'usine livre aussi du stockage d'électricité.",
+      "Le ministère américain de l'Énergie doit donner son accord ; la vente est attendue en 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un mariage qui prend fin",
+        "text": "En 2022, le constructeur automobile Stellantis et le coréen Samsung SDI créent une société commune, StarPlus Energy. Son but : fabriquer des batteries à Kokomo, dans l'Indiana. Quatre ans plus tard, Stellantis s'en va. Le propriétaire de Peugeot, Fiat et Jeep a annoncé le 30 décembre 2026 la vente de ses 49 %. Samsung SDI, qui détenait déjà 51 %, aura tout."
+      },
+      {
+        "kind": "fait",
+        "heading": "812 millions de dollars, un prix donné par l'acheteur",
+        "text": "Le montant figure dans un document boursier de Samsung SDI. Le communiqué de Stellantis ne donne aucun prix. La vente n'est pas encore faite : le ministère américain de l'Énergie doit l'approuver, et les conditions habituelles de ce type d'opération doivent être remplies. Samsung SDI prévoit de conclure en 2027."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi partir maintenant",
+        "text": "Aux États-Unis, la demande de voitures électriques a ralenti, et des constructeurs ont réduit leurs projets. Une usine de batteries coûte cher, même quand elle tourne peu. En février, Stellantis avait déjà inscrit 22,2 milliards d'euros de charges dans ses comptes en réduisant ses ambitions électriques. Le groupe dit chercher plus de souplesse financière. Il veut investir à la fois dans l'électrique, l'hybride et le moteur thermique."
+      },
+      {
+        "kind": "fait",
+        "heading": "De la voiture au réseau électrique",
+        "text": "L'usine ne ferme pas. Une partie de ses lignes passe des batteries de voiture aux grandes batteries de stockage. Ces armoires géantes gardent l'électricité pour la rendre plus tard, par exemple quand le vent tombe. StarPlus a commencé à en livrer en décembre. D'autres fabricants coréens font le même virage aux États-Unis."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que chacun y gagne",
+        "text": "Stellantis récupère de l'argent et n'est plus lié à une usine dont il a moins besoin. Il perd en échange une part de contrôle sur ses futures batteries. Samsung SDI pourra décider seul de l'usage des lignes, mais portera aussi seul le risque. Les deux groupes disent vouloir continuer à travailler ensemble sur la fourniture de batteries."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un pari sur le stockage",
+        "text": "Le choix de Samsung SDI sera gagnant si les besoins de stockage continuent d'augmenter aux États-Unis. Si la voiture électrique repart, l'entreprise aura aussi une usine prête. Dans le cas contraire, elle se retrouvera avec de grandes capacités à remplir. Les communiqués consultés ne disent rien des effets sur les emplois à Kokomo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stellantis — communiqué du 30 décembre 2026 sur StarPlus Energy",
+        "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+      },
+      {
+        "label": "Reuters, via KFGO — Samsung SDI to take full control of US battery venture, 30 décembre 2026",
+        "url": "https://kfgo.com/2026/12/30/samsung-sdi-to-take-full-control-of-us-battery-venture-with-stellantis/"
+      },
+      {
+        "label": "The Korea Times — Samsung SDI to take full ownership of US battery plant, 30 décembre 2026",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "dataCards": [
+      {
+        "id": "prix-de-la-part",
+        "kind": "stat",
+        "headline": "Le prix de la sortie de Stellantis",
+        "source": {
+          "label": "Reuters, via KFGO — Samsung SDI to take full control of US battery venture, 30 décembre 2026",
+          "url": "https://kfgo.com/2026/12/30/samsung-sdi-to-take-full-control-of-us-battery-venture-with-stellantis/"
+        },
+        "asOf": "2026-12-30",
+        "note": "Prix publié par Samsung SDI ; vente attendue en 2027.",
+        "imageQuery": "lithium battery cells",
+        "measure": {
+          "value": 812,
+          "unit": "millions de dollars",
+          "label": "Prix des 49 % de StarPlus Energy",
+          "scope": "États-Unis",
+          "period": "Annonce du 30 décembre 2026"
+        }
+      },
+      {
+        "id": "capital-avant-la-vente",
+        "kind": "comparaison",
+        "headline": "Avant la vente, Samsung SDI avait déjà la majorité",
+        "source": {
+          "label": "Reuters, via KFGO — Samsung SDI to take full control of US battery venture, 30 décembre 2026",
+          "url": "https://kfgo.com/2026/12/30/samsung-sdi-to-take-full-control-of-us-battery-venture-with-stellantis/"
+        },
+        "asOf": "2026-12-30",
+        "note": "Après la vente, Samsung SDI détiendra 100 %.",
+        "imageQuery": "battery energy storage containers",
+        "items": [
+          {
+            "value": 51,
+            "unit": "%",
+            "label": "Samsung SDI",
+            "scope": "StarPlus Energy",
+            "period": "Avant la vente",
+            "denominator": "capital de StarPlus Energy"
+          },
+          {
+            "value": 49,
+            "unit": "%",
+            "label": "Stellantis",
+            "scope": "StarPlus Energy",
+            "period": "Avant la vente",
+            "denominator": "capital de StarPlus Energy"
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ]
+  },
+  {
     "slug": "ormuz-un-methanier-geant-du-qatar-touche-le-sixieme-navire-de-gaz-vise-en",
     "title": "Ormuz : un méthanier géant du Qatar touché, le sixième navire de gaz visé en décembre",
     "summary": "Le 28 décembre 2026, le Bu Samra, un très grand navire qatarien de transport de gaz liquéfié, a été frappé par plusieurs objets non identifiés dans le détroit d'Ormuz. L'équipage est indemne, le navire est endommagé. Les méthaniers sont devenus des cibles fréquentes ce mois-ci, alors que le Qatar tente de relancer ses exportations et que les stocks de gaz européens sont bas pour la saison.",

@@ -1,5 +1,779 @@
 [
   {
+    "slug": "carbone-14-comment-un-reste-de-bois-ou-d-os-revele-son-age",
+    "title": "Carbone 14 : comment un reste de bois ou d'os révèle son âge",
+    "summary": "Tout être vivant contient un peu de carbone 14, un atome radioactif. À sa mort, ce stock diminue à un rythme connu : la moitié disparaît en 5 730 ans. Mesurer ce qui reste donne un âge, jusqu'à environ 50 000 ans. Mais il faut ensuite corriger ce résultat.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un organisme vivant absorbe du carbone 14. Après sa mort, il n'en reçoit plus, et la moitié disparaît tous les 5 730 ans environ.",
+      "La méthode date des matières qui ont été vivantes, comme le bois, le cuir ou le papier de roseau, jusqu'à environ 50 000 ans.",
+      "L'âge brut doit être corrigé, car la quantité de carbone 14 dans l'air a varié. Les cernes des arbres servent de repère."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un atome venu du ciel",
+        "text": "Le carbone 14 est une forme radioactive du carbone. Il naît dans la haute atmosphère, quand les rayons cosmiques, des particules venues de l'espace, frappent l'azote de l'air. Il passe ensuite dans le CO2. Les plantes l'absorbent, puis les animaux qui les mangent. Tant qu'un organisme vit, il renouvelle son stock."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une horloge qui démarre à la mort",
+        "text": "Quand l'organisme meurt, il n'absorbe plus rien. Son carbone 14 se désintègre peu à peu. Au bout d'environ 5 730 ans, il en reste la moitié. C'est ce qu'on appelle la demi-vie. Après 5 730 ans de plus, il en reste un quart. Au bout de 40 000 ans, il en reste moins de 1 %. En mesurant ce reste, on calcule le temps écoulé depuis la mort."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que l'on peut dater",
+        "text": "L'objet doit avoir été vivant : bois, cuir, papier de roseau. La limite tourne autour de 50 000 ans, car il reste ensuite trop peu d'atomes à compter. La moindre pollution devient alors trompeuse. L'université de Chicago donne un exemple : un échantillon vieux d'un million d'années, pollué par un peu de carbone récent, pourrait sembler avoir 40 000 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "De plusieurs grammes à quelques milligrammes",
+        "text": "Le chimiste Willard Libby met au point la méthode à Chicago à la fin des années 1940. Il teste notamment un morceau de bateau funéraire égyptien. Il reçoit le prix Nobel de chimie en 1960. La méthode classique demande 10 à 100 grammes de matière. Depuis les années 1970, une autre technique compte directement les atomes avec un accélérateur de particules. Il suffit alors de 20 à 50 milligrammes. L'échantillon est détruit dans les deux cas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi il faut corriger l'âge",
+        "text": "Libby pensait que la quantité de carbone 14 dans l'air restait constante. C'est faux. Elle change avec le rayonnement cosmique et le champ magnétique. Les chercheurs comparent donc leurs mesures à des repères datés autrement, comme les cernes des arbres, que l'on peut compter un par un. La courbe de référence IntCal20 permet ainsi de convertir les dates jusque vers 55 000 ans."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une précision qui dépend de l'époque",
+        "text": "Pour certaines périodes, une même mesure correspond à un très large intervalle de dates réelles. C'est le cas au début de l'âge du Fer. Les scientifiques parlent de plateau. Autre piège, l'expression « avant le présent », notée BP : ce présent est fixé à 1950, pas à l'année en cours. Une date au carbone 14 s'accompagne donc toujours d'une marge et d'une méthode de correction."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Le pétrole brouille l'horloge",
+        "text": "Le charbon et le pétrole sont si vieux qu'ils ne contiennent plus de carbone 14. Les brûler dilue celui de l'air, qui paraît plus vieux. Selon une étude présentée en 2015 par l'Imperial College de Londres, si les émissions continuaient de croître au même rythme, un tee-shirt neuf en 2050 aurait le même âge au carbone 14 qu'un vêtement vieux de mille ans. Avec une baisse rapide des émissions, l'écart ne serait que d'environ cent ans."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Laboratoire des sciences du climat et de l'environnement (CEA-CNRS-UVSQ) – La méthode du carbone 14",
+        "url": "https://www.lsce.ipsl.fr/14c/methode/"
+      },
+      {
+        "label": "Collège de France – Article d'Archéologia sur le carbone 14 et la courbe IntCal20, 2020",
+        "url": "https://www.college-de-france.fr/media/edouard-bard/UPL5534222124945103424_Bard20Archeologia.pdf"
+      },
+      {
+        "label": "Université de Chicago – La datation au carbone 14 expliquée (en anglais)",
+        "url": "https://news.uchicago.edu/explainer/carbon-14-dating-explained"
+      },
+      {
+        "label": "Imperial College London – Les énergies fossiles vont compliquer la datation, 2015 (en anglais)",
+        "url": "https://www.imperial.ac.uk/news/166732/fossil-fuel-emissions-will-complicate-radiocarbon/"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la demi-vie du carbone 14 ?",
+        "answer": "Le temps au bout duquel il en reste la moitié : environ 5 730 ans."
+      },
+      {
+        "question": "Pourquoi la mort d'un organisme déclenche-t-elle l'horloge du carbone 14 ?",
+        "answer": "Parce qu'il n'absorbe plus de carbone 14 : son stock diminue ensuite à un rythme connu."
+      },
+      {
+        "question": "Jusqu'à quel âge peut-on dater avec le carbone 14 ?",
+        "answer": "Jusqu'à environ 50 000 ans. Au-delà, il reste trop peu d'atomes à compter."
+      },
+      {
+        "question": "Pourquoi faut-il corriger un âge obtenu au carbone 14 ?",
+        "answer": "Parce que la quantité de carbone 14 dans l'air a varié au cours du temps."
+      },
+      {
+        "question": "Que veut dire BP dans une date au carbone 14 ?",
+        "answer": "« Avant le présent », un présent fixé à 1950."
+      }
+    ]
+  },
+  {
+    "slug": "salaire-moyen-ou-median-2-797-ou-2-238-euros-deux-facons-de-lire-la-paie",
+    "title": "Salaire moyen ou médian : 2 797 ou 2 238 euros, deux façons de lire la paie",
+    "summary": "En 2025, le salaire net moyen du secteur privé en France est de 2 797 euros par mois. Le salaire médian est de 2 238 euros. Les deux chiffres sont justes, mais ils ne disent pas la même chose : l'un partage la somme des salaires, l'autre coupe les salariés en deux moitiés. Tous sont calculés en équivalent temps plein.",
+    "topic": "economie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le salaire moyen divise la somme des salaires par le nombre de salariés. Le salaire médian est celui du milieu : la moitié gagne moins, l'autre plus.",
+      "En France, dans le privé, la médiane est inférieure de 20 % à la moyenne en 2025, car quelques salaires très élevés tirent la moyenne vers le haut.",
+      "Eurostat part de la médiane pour repérer les bas salaires : ceux qui ne dépassent pas les deux tiers du salaire horaire médian du pays."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux façons de résumer des millions de salaires",
+        "text": "Pour obtenir le salaire moyen, on additionne tous les salaires et on divise par le nombre de salariés. Pour la médiane, on range les salariés du moins payé au mieux payé, puis on regarde celui du milieu. La moitié gagne moins, l'autre moitié gagne plus. En 2025, l'Insee compte 2 797 euros net par mois en moyenne dans le privé, et 2 238 euros pour la médiane."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un exemple inventé pour comprendre",
+        "text": "Imaginez une entreprise de dix personnes. Neuf gagnent 2 000 euros, et la dixième 12 000 euros. Le salaire moyen est de 3 000 euros, alors que personne ne gagne cette somme. La médiane reste à 2 000 euros. Si la dixième personne passe à 22 000 euros, la moyenne grimpe à 4 000 euros. La médiane, elle, ne bouge pas. Pourtant, rien n'a changé pour les neuf autres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la moyenne est presque toujours plus haute",
+        "text": "Les salaires ont un plancher, le Smic, mais pas de plafond. Quelques très hauts salaires suffisent donc à tirer la moyenne vers le haut. L'Insee en conclut que la moyenne est généralement supérieure à la médiane. En 2025, 1 % des salariés du privé gagnent plus de 10 552 euros net par mois. À l'autre bout, un sur dix gagne moins de 1 519 euros."
+      },
+      {
+        "kind": "fait",
+        "heading": "Attention à l'équivalent temps plein",
+        "text": "Ces montants ne sont pas toujours ceux qui arrivent sur le compte en banque. L'Insee les calcule en équivalent temps plein : un salaire à mi-temps est compté comme si la personne travaillait à temps complet. Cela permet de comparer les niveaux de paie. Mais une personne à temps partiel touche en réalité moins. Le calcul laisse aussi de côté les salariés de l'agriculture et ceux des particuliers employeurs."
+      },
+      {
+        "kind": "fait",
+        "heading": "La médiane sert aussi à repérer les bas salaires",
+        "text": "Eurostat, l'office statistique européen, parle de bas salaire quand une personne gagne au plus les deux tiers du salaire horaire brut médian de son pays. En 2022, c'était le cas de 14,7 % des salariés de l'Union européenne. La part était de 9,7 % en France et de 19 % en Allemagne. Ce seuil change d'un pays à l'autre. Il mesure donc un écart à l'intérieur de chaque pays, pas un niveau de vie."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Lequel choisir ?",
+        "text": "Pour savoir ce que gagne un salarié ordinaire, la médiane est plus parlante. Pour connaître la masse totale des salaires versés, la moyenne est utile. Aucun des deux ne suffit pour décrire les inégalités. Il faut alors regarder les extrêmes. En 2025, le seuil des 10 % les mieux payés est 2,92 fois plus haut que celui des 10 % les moins payés. Il était de 2,91 un an plus tôt."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Insee – Les salaires dans le secteur privé en 2025",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9087193/ip2132.pdf"
+      },
+      {
+        "label": "Insee – Définition de la médiane",
+        "url": "https://www.insee.fr/fr/metadonnees/definition/c1376"
+      },
+      {
+        "label": "Eurostat – Un salarié sur sept touche un bas salaire dans l'UE, février 2025 (en anglais)",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250227-1"
+      },
+      {
+        "label": "Eurostat – Part des salariés à bas salaire, 2022",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_ses_pub1s/default/table"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "echelle-des-salaires-2025",
+        "kind": "comparaison",
+        "headline": "Du bas au haut de l'échelle : quatre repères pour situer un salaire du privé",
+        "source": {
+          "label": "Insee – Les salaires dans le secteur privé en 2025",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9087193/ip2132.pdf"
+        },
+        "asOf": "2025-12-31",
+        "note": "Montants en équivalent temps plein, hors agriculture et particuliers employeurs.",
+        "imageQuery": "payslip calculator desk",
+        "items": [
+          {
+            "value": 1519,
+            "unit": "euros net par mois",
+            "label": "10 % gagnent moins de",
+            "scope": "France, salariés du secteur privé, en équivalent temps plein",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 2238,
+            "unit": "euros net par mois",
+            "label": "Médiane : la moitié gagne moins",
+            "scope": "France, salariés du secteur privé, en équivalent temps plein",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 4441,
+            "unit": "euros net par mois",
+            "label": "10 % gagnent plus de",
+            "scope": "France, salariés du secteur privé, en équivalent temps plein",
+            "period": "2025",
+            "decimals": 0
+          },
+          {
+            "value": 10552,
+            "unit": "euros net par mois",
+            "label": "1 % gagnent plus de",
+            "scope": "France, salariés du secteur privé, en équivalent temps plein",
+            "period": "2025",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "bas-salaires-ue-2022",
+        "kind": "comparaison",
+        "headline": "Bas salaires : la France sous la moyenne européenne, l'Allemagne au-dessus",
+        "source": {
+          "label": "Eurostat – Part des salariés à bas salaire, 2022",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_ses_pub1s/default/table"
+        },
+        "asOf": "2022-12-31",
+        "note": "Bas salaire : au plus les deux tiers du salaire horaire brut médian du pays.",
+        "imageQuery": "supermarket cashier checkout",
+        "items": [
+          {
+            "value": 9.68,
+            "unit": "%",
+            "label": "France",
+            "scope": "France",
+            "period": "2022",
+            "denominator": "salariés, hors apprentis, des entreprises de 10 salariés ou plus",
+            "decimals": 2
+          },
+          {
+            "value": 14.72,
+            "unit": "%",
+            "label": "Union européenne",
+            "scope": "Union européenne à 27",
+            "period": "2022",
+            "denominator": "salariés, hors apprentis, des entreprises de 10 salariés ou plus",
+            "decimals": 2
+          },
+          {
+            "value": 18.98,
+            "unit": "%",
+            "label": "Allemagne",
+            "scope": "Allemagne",
+            "period": "2022",
+            "denominator": "salariés, hors apprentis, des entreprises de 10 salariés ou plus",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que le salaire médian ?",
+        "answer": "Le salaire du milieu : la moitié des salariés gagne moins, l'autre moitié gagne plus."
+      },
+      {
+        "question": "Pourquoi le salaire moyen dépasse-t-il en général le salaire médian ?",
+        "answer": "Parce que les salaires ont un plancher mais pas de plafond : quelques très hauts salaires tirent la moyenne vers le haut."
+      },
+      {
+        "question": "Que veut dire « équivalent temps plein » pour un salaire ?",
+        "answer": "Un salaire à temps partiel est compté comme si la personne travaillait à temps complet."
+      },
+      {
+        "question": "Comment Eurostat définit-il un bas salaire ?",
+        "answer": "Un salaire horaire brut qui ne dépasse pas les deux tiers du salaire médian du pays."
+      }
+    ]
+  },
+  {
+    "slug": "repo-l-emprunt-de-quelques-jours-garanti-par-des-titres-qui-irrigue-la-finance",
+    "title": "Repo : l'emprunt de quelques jours garanti par des titres qui irrigue la finance",
+    "summary": "Une banque qui a besoin d'argent pour une nuit peut vendre des obligations et promettre de les racheter le lendemain. C'est un repo, ou pension livrée. Discret, ce marché pèse environ 16 000 milliards de dollars dans le monde. Il rend le crédit plus sûr, mais peut aussi propager une crise.",
+    "topic": "finance",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans un repo, une partie vend des titres contre de l'argent et s'engage à les racheter plus tard, à un prix fixé d'avance.",
+      "Les titres servent de garantie : si l'emprunteur ne rembourse pas, le prêteur peut les vendre pour récupérer son argent.",
+      "Ce marché rend service au quotidien, mais des prêts très courts et des appels de garantie peuvent aggraver une crise."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Vendre aujourd'hui, racheter demain",
+        "text": "Repo est l'abréviation de l'anglais repurchase agreement, un accord de rachat. En français, on parle souvent de pension livrée. Une partie vend des titres, le plus souvent des obligations, et reçoit de l'argent. Elle promet de les racheter à une date et à un prix fixés à l'avance. En droit, c'est une vente suivie d'un rachat. Pour l'économie, c'est un prêt garanti."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un exemple inventé",
+        "text": "Une banque possède des obligations qui valent 100 millions d'euros. Il lui manque de l'argent jusqu'à demain. Elle les cède contre 98 millions, puis les rachète le lendemain un peu plus cher. Ce petit supplément est le prix du prêt. On l'exprime en pourcentage annuel : c'est le taux repo. La banque a obtenu de l'argent sans se séparer pour de bon de ses titres."
+      },
+      {
+        "kind": "fait",
+        "heading": "La décote, une marge de sécurité",
+        "text": "Dans cet exemple, le prêteur donne 98 pour des titres qui valent 100. Cet écart de 2 % s'appelle une décote, ou haircut en anglais. Il protège le prêteur si les titres perdent de la valeur avant d'être revendus. Plus la garantie est risquée, plus la décote est forte. Mais elle n'est pas toujours appliquée. Selon la Banque de France, 50 à 70 % des transactions négociées directement entre deux parties sur des obligations d'État européennes se feraient sans décote."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un marché géant et très court",
+        "text": "La Banque de France estime l'encours mondial à environ 16 000 milliards de dollars. Près de 80 % sont garantis par de la dette d'État. En Europe, une enquête de l'ICMA, une association professionnelle du secteur, a relevé 13 651 milliards d'euros le 10 décembre 2025, auprès de 59 établissements. Plus d'un quart arrivait à échéance dès le lendemain. Les deux chiffres n'ont pas le même périmètre et ne s'additionnent pas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui s'en sert, et pourquoi",
+        "text": "Les banques gèrent ainsi leur trésorerie. Les fonds monétaires y placent de l'argent avec une garantie. L'Agence France Trésor, qui gère la dette de l'État français, y place aussi sa trésorerie. D'autres utilisent le repo dans l'autre sens, pour emprunter un titre précis dont ils ont besoin. Les hedge funds, des fonds spéculatifs, sont depuis mi-2024 les principaux emprunteurs nets, selon la Banque de France."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand la mécanique s'emballe",
+        "text": "La Banque de France décrit le repo comme un puissant canal de contagion en période de tension. Si la valeur des garanties baisse, les prêteurs en réclament davantage. Des emprunteurs doivent alors vendre des titres en urgence, ce qui fait encore baisser les prix. Le rôle exact du repo dans la crise de 2007-2008 reste discuté. Deux chercheurs, Gorton et Metrick, y ont vu une panique comparable à une ruée vers les guichets. L'ICMA conteste cette lecture."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un garant entre les deux",
+        "text": "Pour limiter le risque, une partie des repos passe par une chambre de compensation. Elle se place entre l'acheteur et le vendeur, et répond de la défaillance de l'un ou de l'autre. Cela concerne environ 40 % du marché mondial, selon la Banque de France. Le reste se négocie directement entre les parties. Le risque ne disparaît donc pas : il dépend de la qualité des garanties, de la durée du prêt et de la solidité de chacun."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France – Dossier thématique de la Revue de la stabilité financière sur le repo, juin 2026",
+        "url": "https://www.banque-france.fr/system/files/2026-06/THEMATIQUE_RSF_JUIN_2026_VF.pdf"
+      },
+      {
+        "label": "ICMA – Qu'est-ce qu'un repo ? (en anglais)",
+        "url": "https://www.icmagroup.org/market-practice-and-regulatory-policy/repo-and-collateral-markets/icma-ercc-publications/frequently-asked-questions-on-repo/1-what-is-a-repo"
+      },
+      {
+        "label": "ICMA – À quoi sert le repo ? (en anglais)",
+        "url": "https://www.icmagroup.org/market-practice-and-regulatory-policy/repo-and-collateral-markets/icma-ercc-publications/frequently-asked-questions-on-repo/2-what-does-repo-do"
+      },
+      {
+        "label": "ICMA – Qu'est-ce qu'une décote ? (en anglais)",
+        "url": "https://www.icmagroup.org/market-practice-and-regulatory-policy/repo-and-collateral-markets/icma-ercc-publications/frequently-asked-questions-on-repo/21-what-is-a-haircut"
+      },
+      {
+        "label": "ICMA – Enquête sur le marché européen du repo, décembre 2025 (en anglais)",
+        "url": "https://www.icmagroup.org/assets/documents/Regulatory/Repo/Surveys/ICMA-European-Repo-Market-Survey-number-50-conducted-December-2025-published-March-2026-260326.pdf"
+      },
+      {
+        "label": "ICMA – Le repo a-t-il causé la crise de 2007 ? (en anglais)",
+        "url": "https://www.icmagroup.org/market-practice-and-regulatory-policy/repo-and-collateral-markets/icma-ercc-publications/frequently-asked-questions-on-repo/35-was-a-run-on-repo-the-cause-of-the-great-financial-crisis-in-2007"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un repo, ou pension livrée ?",
+        "answer": "Une vente de titres contre de l'argent, avec la promesse de les racheter à une date et à un prix fixés à l'avance."
+      },
+      {
+        "question": "À quoi servent les titres dans un repo ?",
+        "answer": "De garantie : si l'emprunteur ne rembourse pas, le prêteur peut les vendre pour récupérer son argent."
+      },
+      {
+        "question": "Qu'est-ce qu'une décote, ou haircut ?",
+        "answer": "L'écart entre la valeur des titres et l'argent prêté. Il protège le prêteur si les titres perdent de la valeur."
+      },
+      {
+        "question": "Pourquoi le repo peut-il propager une crise ?",
+        "answer": "Si les garanties perdent de la valeur, les prêteurs en réclament plus. Des emprunteurs vendent alors en urgence, ce qui fait encore baisser les prix."
+      }
+    ]
+  },
+  {
+    "slug": "heures-creuses-pourquoi-le-courant-moins-cher-glisse-de-la-nuit-vers-l-apres",
+    "title": "Heures creuses : pourquoi le courant moins cher glisse de la nuit vers l'après-midi",
+    "summary": "Pendant huit heures par jour, des millions de foyers français paient leur électricité moins cher. Ces heures étaient surtout placées la nuit, quand le pays consomme peu. Avec l'essor des panneaux solaires, l'après-midi devient lui aussi un bon moment. Le calendrier change donc peu à peu, jusqu'à la fin de 2027.",
+    "topic": "energie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'option partage la journée en 16 heures pleines et 8 heures creuses, avec deux prix différents.",
+      "Environ 14,5 millions de foyers ont cette option, et 11 millions voient leurs horaires changer, au moins l'été.",
+      "Au moins 5 heures creuses d'affilée restent la nuit ; 3 au plus peuvent passer l'après-midi."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Deux prix pour une même journée",
+        "text": "Avec l'option heures creuses, la journée se coupe en deux : 16 heures pleines, plus chères, et 8 heures creuses, moins chères. L'abonnement coûte un peu plus que l'option de base. En France, le système remonte aux années 1960. Il s'est étendu aux particuliers dans les années 1970 et 1980."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi récompenser la nuit",
+        "text": "Un réseau électrique doit être assez solide pour les moments où tout le monde consomme en même temps. Le reste du temps, une partie de ses moyens dort. Un prix plus bas pousse à déplacer certains usages vers ces moments calmes. La nuit était le choix logique, car c'est là que la consommation est la plus faible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le chauffe-eau, champion du décalage",
+        "text": "Un ballon d'eau chaude peut chauffer à une heure et servir à une autre. C'est l'appareil idéal pour ce système. L'hiver 2022-2023 l'a montré. Pour éviter des coupures, le gestionnaire de réseau Enedis a suspendu la chauffe des ballons entre 12 h et 14 h chez 4,3 millions de clients. À 12 h 30, la baisse atteignait 2,4 gigawatts, l'équivalent de la consommation de Paris selon Enedis."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le soleil change le calcul",
+        "text": "Les panneaux solaires produisent surtout en milieu de journée. L'après-midi devient donc favorable, en particulier l'été. À l'inverse, le début de matinée et le début de soirée le sont moins. Le régulateur de l'énergie, la CRE, a demandé de retirer peu à peu les heures creuses placées entre 7 h et 11 h ou entre 17 h et 23 h. Une partie va entre 11 h et 17 h, surtout d'avril à octobre."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui est concerné",
+        "text": "Le changement a commencé en novembre 2025 et s'étale jusqu'à la fin de 2027. Le nombre d'heures creuses reste de huit. Le fournisseur doit prévenir au moins un mois avant. L'option Tempo, la Corse et l'outre-mer ne sont pas concernés. Les horaires dépendent du réseau local : on ne les choisit pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela change chez soi",
+        "text": "L'option n'est intéressante que si l'on déplace vraiment sa consommation : eau chaude, lave-linge, recharge d'une voiture. Un ballon branché sur le signal du compteur suit seul les nouveaux horaires. Un appareil réglé avec une minuterie, lui, doit être reprogrammé. Sinon, il risque de tourner au prix fort sans que l'on s'en rende compte."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CRE, Focus sur l'évolution du placement des heures creuses, 6 février 2025",
+        "url": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250206_Annexe_CP_TURPE_7_HPHC.pdf"
+      },
+      {
+        "label": "CRE, Questions-réponses sur les heures pleines et creuses, février 2025",
+        "url": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250206_FAQ_HP-HC.pdf"
+      },
+      {
+        "label": "EDF, Nouvelles heures creuses",
+        "url": "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/nouvelles-heures-creuses.html"
+      },
+      {
+        "label": "EDF, Comprendre les heures creuses, novembre 2026",
+        "url": "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/comprendre-heures-creuses.html"
+      },
+      {
+        "label": "Enedis, Le décalage de la chauffe des ballons d'eau chaude, hiver 2022-2023",
+        "url": "https://www.enedis.fr/sites/default/files/documents/pdf/cp-enedis-hiver-2022-2023-le-decalage-de-la-chauffe-des-ballons-d-eau-chaude-a-la-nuit-prouve-son-efficacite.pdf"
+      },
+      {
+        "label": "Connaissance des énergies, Comment vont évoluer les heures creuses, 6 février 2025",
+        "url": "https://www.connaissancedesenergies.org/electricite-la-cre-precise-comment-vont-evoluer-les-heures-creuses"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien d'heures creuses compte une journée ?",
+        "answer": "Huit heures creuses, moins chères, pour seize heures pleines, plus chères."
+      },
+      {
+        "question": "Pourquoi les heures creuses étaient-elles surtout placées la nuit ?",
+        "answer": "Parce que c'est le moment où la consommation d'électricité est la plus faible."
+      },
+      {
+        "question": "Pourquoi des heures creuses passent-elles l'après-midi ?",
+        "answer": "Parce que les panneaux solaires produisent surtout en milieu de journée, ce qui rend l'après-midi favorable, en particulier l'été."
+      },
+      {
+        "question": "Pourquoi un chauffe-eau se prête-t-il bien aux heures creuses ?",
+        "answer": "Parce qu'il peut chauffer l'eau à une heure et la garder pour une autre."
+      }
+    ]
+  },
+  {
+    "slug": "memoire-flash-comment-une-cle-usb-garde-vos-photos-sans-pile-et-pourquoi-elle-s",
+    "title": "Mémoire flash : comment une clé USB garde vos photos sans pile, et pourquoi elle s'use",
+    "summary": "Téléphones, clés USB et disques SSD gardent leurs données même éteints. Leur secret : de minuscules pièges à électrons. Mais chaque effacement abîme un peu ces pièges. Une puce électronique passe donc son temps à répartir l'usure.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une cellule de mémoire flash retient des électrons dans une zone isolée, même sans courant.",
+      "Plus on range de bits par cellule, moins la mémoire coûte cher, mais moins elle supporte d'effacements.",
+      "Un SSD n'est pas fait pour garder des données des années au fond d'un tiroir sans être branché."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des électrons pris au piège",
+        "text": "Une mémoire flash contient un très grand nombre de cellules. Dans chacune, une petite zone est entourée d'un isolant très fin. Pour écrire, on applique une tension qui pousse des électrons à travers cet isolant. Ils restent ensuite piégés. Pour lire, l'appareil regarde si la cellule est chargée ou non. Pour effacer, une tension les fait ressortir. Couper le courant ne change rien : les électrons restent là."
+      },
+      {
+        "kind": "fait",
+        "heading": "Écrire petit, effacer grand",
+        "text": "La mémoire flash a une contrainte étrange. On y écrit par petits morceaux, mais on l'efface seulement par blocs entiers. Il faut aussi effacer avant de réécrire. Pour remplacer un petit fichier, l'appareil doit donc parfois déplacer d'autres données. Il écrit alors plus que ce que vous lui avez demandé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi elle s'use",
+        "text": "À chaque écriture suivie d'un effacement, l'isolant se dégrade un peu. Un jour, il ne retient plus assez bien la charge. Les anciennes cellules à un seul bit supportent jusqu'à 100 000 effacements, selon IBM. Celles à trois bits n'en tiennent que 3 000 environ. Ce sont des ordres de grandeur, qui varient selon la génération des puces."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi on l'accepte quand même",
+        "text": "Mettre plus de bits dans une cellule permet de stocker davantage pour moins cher. Avec un bit, il suffit de distinguer deux niveaux de charge. Avec trois bits, il en faut huit ; avec quatre, seize. Les écarts deviennent très fins, et la moindre usure gêne la lecture. Le fabricant échange donc de la durée de vie contre de la capacité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le chef d'orchestre caché",
+        "text": "Une petite puce, le contrôleur, étale les écritures sur toute la mémoire. Aucun bloc ne s'use alors beaucoup plus vite que les autres. Le disque garde aussi une réserve d'espace invisible. Enfin, des calculs corrigent les erreurs de lecture, jusqu'à une certaine limite."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Et dans un tiroir ?",
+        "text": "Les électrons peuvent finir par s'échapper. La norme du secteur demande à un SSD grand public, une fois son quota d'écritures atteint, de garder ses données un an éteint à 30 °C. C'est un minimum, pas une date de panne. Mais cela rappelle une règle simple : un SSD ou une clé USB ne doit pas être la seule copie de souvenirs importants."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IBM, What is NAND flash memory?",
+        "url": "https://www.ibm.com/think/topics/nand-flash"
+      },
+      {
+        "label": "TechTarget, NAND flash memory",
+        "url": "https://www.techtarget.com/searchstorage/definition/NAND-flash-memory"
+      },
+      {
+        "label": "Kioxia, SSD NAND Endurance Tech Brief",
+        "url": "https://americas.kioxia.com/content/dam/kioxia/en-us/business/memory/asset/KIOXIA-SSD-NAND-Endurance-Tech-Brief.pdf"
+      },
+      {
+        "label": "SNIA, How Controllers Maximize SSD Life",
+        "url": "https://www.snia.org/sites/default/files/SSSITECHNOTES_HowControllersMaximizeSSDLife.pdf"
+      },
+      {
+        "label": "Seagate, note technique sur les normes JEDEC des disques SSD, 2010",
+        "url": "https://www.seagate.com/files/staticfiles/docs/pdf/whitepaper/tp618-ssd-tech-paper-us.pdf"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "ecrire-lire-effacer",
+        "kind": "explication",
+        "headline": "Écrire, garder, effacer : la vie d'une cellule de mémoire flash",
+        "source": {
+          "label": "IBM, What is NAND flash memory?",
+          "url": "https://www.ibm.com/think/topics/nand-flash"
+        },
+        "asOf": "2026-12-29",
+        "imageQuery": "USB flash drive circuit board",
+        "steps": [
+          {
+            "label": "Écrire",
+            "text": "Une tension pousse des électrons à travers un isolant très fin.",
+            "nature": "fait"
+          },
+          {
+            "label": "Garder",
+            "text": "Les électrons restent piégés, même quand le courant est coupé.",
+            "nature": "fait"
+          },
+          {
+            "label": "Effacer",
+            "text": "Les électrons piégés sont libérés, par blocs entiers de cellules.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "cycles-par-cellule",
+        "kind": "comparaison",
+        "headline": "Trois bits par cellule : plus de place, mais bien moins d'effacements",
+        "source": {
+          "label": "IBM, What is NAND flash memory?",
+          "url": "https://www.ibm.com/think/topics/nand-flash"
+        },
+        "asOf": "2026-12-29",
+        "note": "Ordres de grandeur : ils varient selon la génération des puces.",
+        "imageQuery": "M.2 solid state drive",
+        "items": [
+          {
+            "value": 100000,
+            "unit": "cycles d'effacement",
+            "label": "1 bit par cellule, au maximum",
+            "scope": "Mémoire flash NAND",
+            "period": "ordre de grandeur, page consultée en décembre 2026",
+            "decimals": 0
+          },
+          {
+            "value": 3000,
+            "unit": "cycles d'effacement",
+            "label": "3 bits par cellule",
+            "scope": "Mémoire flash NAND",
+            "period": "ordre de grandeur, page consultée en décembre 2026",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment une mémoire flash garde-t-elle ses données sans courant ?",
+        "answer": "Elle piège des électrons dans une petite zone entourée d'un isolant. Ils y restent même appareil éteint."
+      },
+      {
+        "question": "Pourquoi une mémoire flash s'use-t-elle ?",
+        "answer": "Chaque écriture suivie d'un effacement dégrade un peu l'isolant, qui finit par moins bien retenir la charge."
+      },
+      {
+        "question": "Quel est l'inconvénient de mettre plus de bits par cellule ?",
+        "answer": "La mémoire supporte moins d'effacements, même si elle stocke davantage pour moins cher."
+      },
+      {
+        "question": "À quoi sert le contrôleur d'un SSD ?",
+        "answer": "Il étale les écritures sur toute la mémoire pour qu'aucun bloc ne s'use beaucoup plus vite que les autres."
+      }
+    ]
+  },
+  {
+    "slug": "lbo-racheter-une-entreprise-a-credit-et-lui-faire-rembourser-l-emprunt",
+    "title": "LBO : racheter une entreprise à crédit, et lui faire rembourser l'emprunt",
+    "summary": "Un acheteur peut prendre une entreprise en payant une petite partie de sa poche et en empruntant le reste. C'est le LBO, ou rachat avec effet de levier. L'argent gagné par l'entreprise rachetée sert ensuite à rembourser la dette. Le gain peut être élevé, mais l'entreprise devient plus fragile.",
+    "topic": "entreprises",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans un LBO, la dette couvre en général de 60 à 90 % du financement, selon la Banque de France.",
+      "L'emprunt est porté par une société créée exprès, remboursée grâce aux dividendes de l'entreprise achetée.",
+      "Un an après, la probabilité de défaut de ces entreprises dépasse de 44 % celle d'entreprises comparables."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une société créée pour acheter",
+        "text": "Les acheteurs créent d'abord une société, appelée holding. C'est elle qui emprunte et qui achète l'entreprise visée. Cette entreprise verse ensuite une partie de ses bénéfices à la holding, sous forme de dividendes. La holding s'en sert pour rembourser les banques. Le sigle vient de l'anglais « leveraged buy-out »."
+      },
+      {
+        "kind": "analyse",
+        "heading": "D'où vient le levier",
+        "text": "Prenons un exemple inventé. Une entreprise coûte 100. L'acheteur met 30 et emprunte 70. Quelques années plus tard, la dette est remboursée et l'entreprise vaut toujours 100. Avec 30 de départ, l'acheteur possède donc 100, sans compter les intérêts. Mais si la valeur tombe à 60 avant tout remboursement, elle ne couvre même plus la dette. Le levier grossit les gains comme les pertes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Qui l'utilise",
+        "text": "Il y a d'abord les fonds d'investissement, qui revendent au bout de quelques années. Mais des cadres peuvent aussi racheter leur propre entreprise de cette façon, par exemple quand le patron part à la retraite. La loi prévoit un avantage : sous conditions, les intérêts de l'emprunt réduisent l'impôt. En Europe, les LBO pesaient 73 % des sommes gérées par le capital-investissement en 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une entreprise plus fragile",
+        "text": "La Banque de France a comparé 383 entreprises européennes rachetées par LBO à 337 autres, entre 2018 et 2023. Un an après l'opération, leur dette bancaire dépassait de 35 % celle des entreprises comparables. Leur probabilité de défaut, c'est-à-dire de ne plus rembourser, était supérieure de 44 %. Ce n'est pas un taux de faillite : c'est un risque estimé."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment cela finit",
+        "text": "L'acheteur cherche ensuite la sortie. En Europe, de 2013 à 2023, 43 % des LBO ont été revendus à un autre fonds et 42 % à une entreprise. Seuls 14 % ont fini en Bourse. Une même entreprise peut donc passer d'un fonds à l'autre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Bon ou mauvais outil ?",
+        "text": "Tout dépend du prix, de la dette et de l'activité. Une entreprise aux revenus réguliers supporte mieux un emprunt qu'une entreprise soumise aux modes ou aux crises. La Banque de France juge ces montages vulnérables par nature : si les bénéfices baissent, la dette, elle, ne baisse pas. À l'inverse, un LBO peut aider à transmettre une entreprise saine ou lui apporter de quoi investir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banque de France, Bulletin n° 260/4, Les rachats à effet de levier, septembre-octobre 2025",
+        "url": "https://www.banque-france.fr/system/files/2025-10/BDF260-4_LBO.pdf"
+      },
+      {
+        "label": "Banque de France, Référentiel des financements des entreprises, fiche 431, avril 2022",
+        "url": "https://www.banque-france.fr/system/files/2024-04/823415-Fiche-431.pdf"
+      },
+      {
+        "label": "Service public Entreprendre, LBO ou rachat avec effet de levier, décembre 2023",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31712"
+      },
+      {
+        "label": "La finance pour tous, LBO, octobre 2024",
+        "url": "https://www.lafinancepourtous.com/decryptages/marches-financiers/produits-financiers/lbo/"
+      }
+    ],
+    "kind": "concept",
+    "dataCards": [
+      {
+        "id": "lbo-en-etapes",
+        "kind": "explication",
+        "headline": "Un rachat à crédit en quatre étapes",
+        "source": {
+          "label": "Service public Entreprendre, LBO ou rachat avec effet de levier, décembre 2023",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31712"
+        },
+        "asOf": "2023-12-19",
+        "imageQuery": "signing contract pen desk",
+        "steps": [
+          {
+            "label": "Créer",
+            "text": "Les acheteurs fondent une société holding.",
+            "nature": "fait"
+          },
+          {
+            "label": "Emprunter",
+            "text": "La holding s'endette fortement pour réunir le prix.",
+            "nature": "fait"
+          },
+          {
+            "label": "Acheter",
+            "text": "Elle prend le contrôle de l'entreprise visée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Rembourser",
+            "text": "Les dividendes de l'entreprise servent à payer la dette.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "sorties-lbo-europe",
+        "kind": "comparaison",
+        "headline": "Après un LBO, la Bourse reste une sortie rare en Europe",
+        "source": {
+          "label": "Banque de France, Bulletin n° 260/4, Les rachats à effet de levier, septembre-octobre 2025",
+          "url": "https://www.banque-france.fr/system/files/2025-10/BDF260-4_LBO.pdf"
+        },
+        "asOf": "2023-12-31",
+        "imageQuery": "stock exchange building facade",
+        "items": [
+          {
+            "value": 43,
+            "unit": "%",
+            "label": "Vente à un autre fonds",
+            "scope": "Europe",
+            "period": "2013-2023",
+            "denominator": "sorties de LBO",
+            "decimals": 0
+          },
+          {
+            "value": 42,
+            "unit": "%",
+            "label": "Vente à une entreprise",
+            "scope": "Europe",
+            "period": "2013-2023",
+            "denominator": "sorties de LBO",
+            "decimals": 0
+          },
+          {
+            "value": 14,
+            "unit": "%",
+            "label": "Entrée en Bourse",
+            "scope": "Europe",
+            "period": "2013-2023",
+            "denominator": "sorties de LBO",
+            "decimals": 0
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un LBO ?",
+        "answer": "Le rachat d'une entreprise financé surtout par un emprunt, que les bénéfices de l'entreprise achetée servent à rembourser."
+      },
+      {
+        "question": "À quoi sert la holding dans un LBO ?",
+        "answer": "C'est la société créée pour acheter : elle emprunte, possède l'entreprise et rembourse les banques avec ses dividendes."
+      },
+      {
+        "question": "Pourquoi parle-t-on d'effet de levier dans un rachat ?",
+        "answer": "Parce que l'emprunt grossit les gains de l'acheteur par rapport à sa mise, mais aussi ses pertes."
+      },
+      {
+        "question": "Pourquoi un LBO peut-il fragiliser une entreprise ?",
+        "answer": "Parce que si ses bénéfices baissent, la dette à rembourser, elle, ne baisse pas."
+      }
+    ]
+  },
+  {
     "slug": "birmanie-trois-puissantes-armees-rebelles-boudent-les-pourparlers-du-pouvoir",
     "title": "Birmanie : trois puissantes armées rebelles boudent les pourparlers du pouvoir",
     "summary": "Du 28 au 30 décembre 2026, le pouvoir birman, soutenu par l'armée, a réuni des groupes armés dans plusieurs régions pour préparer une conférence de paix en février. Mais les Kachins, les Karens et l'Armée de l'Arakan, parmi les plus puissants, n'y étaient pas. Des analystes doutent qu'un accord sans eux puisse arrêter la guerre. Faits tirés de Reuters et de Radio Free Asia.",

@@ -1,5 +1,681 @@
 [
   {
+    "slug": "tri-des-emballages-120-millions-d-euros-par-an-pour-des-contrats-avec-les-villes",
+    "title": "Tri des emballages : 120 millions d'euros par an pour des contrats avec les villes",
+    "summary": "Un arrêté publié au Journal officiel le 30 décembre 2026 crée des contrats sur mesure entre les collectivités volontaires et les organismes qui financent le recyclage des emballages. Au moins 120 millions d'euros par an sont prévus de 2027 à 2029. La France part de loin : 27,4 % de ses emballages plastiques étaient recyclés en 2024, contre 42,3 % dans l'Union européenne, selon Eurostat.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les contrats, réservés aux collectivités volontaires, doivent être signés avant le 30 septembre 2027.",
+      "Selon Citeo, 20 % des collectivités concentrent les deux tiers des emballages et papiers jetés dans la mauvaise poubelle.",
+      "Une lettre spécialisée conteste que cet argent soit vraiment nouveau pour les collectivités."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un contrat par territoire",
+        "text": "Trier ses emballages dépend beaucoup de l'endroit où l'on vit. Le gouvernement veut donc sortir du modèle unique. Un arrêté du 15 décembre 2026, publié le 30 décembre, prévoit des contrats individualisés. Ils lieront une collectivité volontaire et un éco-organisme, c'est-à-dire une société payée par les fabricants pour financer la fin de vie de leurs emballages. Les nouvelles règles s'appliquent au 1er janvier 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "D'abord un diagnostic, puis des travaux",
+        "text": "Tout commence par un état des lieux du territoire, payé par l'éco-organisme : quantités collectées, organisation de la collecte et du tri. Les deux parties choisissent ensuite les actions. Elles peuvent par exemple installer plus de conteneurs de tri ou faire payer les ordures selon la quantité jetée. En cas de désaccord, un comité technique donne un avis, sans pouvoir l'imposer."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien d'argent, et pour quand",
+        "text": "L'enveloppe est d'au moins 120 millions d'euros par an en 2027, 2028 et 2029, selon l'analyse du cabinet d'avocats Gossement. Les aides doivent couvrir au moins 80 % des coûts de la collectivité, pour l'investissement comme pour le fonctionnement. Les contrats doivent être signés avant le 30 septembre 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un retard sur le reste de l'Europe",
+        "text": "En 2024, la France a recyclé 27,4 % de ses emballages plastiques, contre 25,7 % en 2023. Eurostat signale une rupture de série en 2024 : la comparaison avec les années précédentes demande donc de la prudence. La moyenne de l'Union européenne était de 42,3 %. Le plastique non recyclé a aussi un prix : chaque État membre verse au budget européen 80 centimes par kilo d'emballages plastiques non recyclés. Ce n'est pas une amende, mais une contribution qui dépend de ce poids."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi viser quelques territoires",
+        "text": "Citeo, le principal éco-organisme, indiquait en octobre que 20 % des collectivités, surtout des villes denses, concentrent les deux tiers des emballages et papiers jetés avec les ordures ménagères. Aider d'abord ces territoires peut donc rapporter plus que de répartir la même somme partout. La limite est claire : le contrat est volontaire. Une ville très en retard peut choisir de ne pas signer."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un argent pas forcément nouveau",
+        "text": "La lettre spécialisée Déchets Infos critiquait le projet dès le 4 novembre. Selon elle, l'enveloppe avait été présentée à tort comme nouvelle, et les collectivités ne recevraient rien de plus au total. Elle parlait aussi d'une baisse d'environ 30 millions d'euros par rapport au projet d'août. Cette critique est antérieure au texte final."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce que l'habitant pourrait voir",
+        "text": "Si les contrats sont signés à temps, des conteneurs plus proches ou de nouvelles règles de collecte pourraient apparaître dans les villes concernées. Les effets sur le taux de recyclage ne se verront pas tout de suite, car les chiffres européens paraissent avec environ deux ans de décalage. L'argent vient des fabricants, qui répercutent en général ce coût dans leurs prix."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cabinet Gossement Avocats — analyse de l'arrêté du 15 décembre 2026 sur les emballages ménagers et papiers",
+        "url": "https://www.gossement-avocats.com/blog/dechets-demballages-menagers-et-papiers-larrete-du-15-decembre-2026-remplace-les-cahiers-des-charges-de-la-filiere-rep-a-compter-du-1er-janvier-2027/"
+      },
+      {
+        "label": "Boursorama — Collecte et tri des emballages : vers des contrats sur mesure, 30 décembre 2026",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/collecte-et-tri-des-emballages-vers-des-contrats-sur-mesure-avec-les-collectivites-des-2027-63e48bdf2f58d3233d0efe69cefe8a50"
+      },
+      {
+        "label": "Premium Beauty News — Déchets d'emballages : le gouvernement veut une prise en charge plus ciblée, 30 décembre 2026",
+        "url": "https://www.premiumbeautynews.com/fr/dechets-d-emballages-le,28760"
+      },
+      {
+        "label": "Eurostat — taux de recyclage des déchets d'emballages par type (env_waspacr), mise à jour du 10 novembre 2026",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspacr/default/table"
+      },
+      {
+        "label": "Déchets Infos n° 328 — résumé public de l'enquête sur les contrats individualisés, 4 novembre 2026",
+        "url": "https://dechets-infos.com/emballages-menagers-comment-le-ministere-a-enfume-la-presse-et-les-collectivites-4934307.html"
+      },
+      {
+        "label": "Vie-publique.fr — Taxe plastique européenne : des débuts difficiles",
+        "url": "https://www.vie-publique.fr/en-bref/295420-taxe-plastique-europeenne-des-debuts-difficiles"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'un éco-organisme ?",
+        "answer": "Une société payée par les fabricants pour financer la fin de vie de leurs emballages."
+      },
+      {
+        "question": "Quelle part de ses emballages plastiques la France a-t-elle recyclée en 2024 ?",
+        "answer": "27,4 %, contre 42,3 % en moyenne dans l'Union européenne, selon Eurostat."
+      }
+    ]
+  },
+  {
+    "slug": "bois-le-monde-n-a-jamais-produit-autant-de-papier-mais-il-scie-moins-de-planches",
+    "title": "Bois : le monde n'a jamais produit autant de papier, mais il scie moins de planches",
+    "summary": "La production mondiale de papier et de carton a atteint un record de 424 millions de tonnes en 2025, selon un rapport de la FAO, l'agence de l'ONU pour l'alimentation et l'agriculture, présenté le 29 décembre 2026. Les emballages compensent le recul du papier à imprimer. Dans le même temps, le bois scié a baissé de 12 % depuis 2021. Le commerce mondial de ces produits s'est stabilisé à 489 milliards de dollars.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La production de granulés de bois bat aussi un record, mais deux organismes n'avancent pas le même chiffre.",
+      "La consommation de bois scié a chuté de 22 % en Chine et de 9 % aux États-Unis depuis 2021.",
+      "Ces chiffres mesurent la production et le commerce, pas l'état de santé des forêts."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Moins de feuilles, plus de cartons",
+        "text": "On imprime moins, mais on emballe plus. En 2025, le monde a produit 424 millions de tonnes de papier et de carton. C'est un record, selon la FAO. Les emballages et le papier hygiénique ont compensé le recul du papier graphique, celui des journaux et des bureaux. La consommation a reculé en Allemagne, au Japon et aux États-Unis, mais augmenté en Chine et en Inde. Le communiqué de la FAO ne précise pas sur quelle période. Le taux de récupération du papier reste stable, à 58 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les planches reculent",
+        "text": "La production de bois scié, celui des charpentes et des meubles, a baissé de 1 % en 2025, à 442 millions de mètres cubes. Le recul atteint 12 % depuis 2021. Sur cette période, la consommation a chuté de 22 % en Chine et de 9 % aux États-Unis. Les panneaux à base de bois résistent mieux : ils ont progressé de 1 %, à 403 millions de mètres cubes. La Chine en fabrique 45 %."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une carte des coupes qui bouge",
+        "text": "Les coupes de bois destiné à l'industrie ont baissé de 1,1 % en 2025, à 1,96 milliard de mètres cubes. En quatre ans, elles ont augmenté de 16 % en Amérique latine et dans les Caraïbes. Elles ont reculé de plus de 10 % en Europe et en Amérique du Nord. Côté commerce, la Chine a le plus gros excédent, à 19 milliards de dollars. Les États-Unis ont le plus gros déficit, à 38 milliards."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les granulés : un record, deux chiffres",
+        "text": "La FAO compte 50 millions de tonnes de granulés de bois produits en 2025, soit 7 % de plus en un an. Près de la moitié vient d'Europe. L'association professionnelle Bioenergy Europe donne un autre total : 53,5 millions de tonnes, en hausse de 10 %. Les deux parlent d'un record. L'écart rappelle que ces statistiques sont des estimations, établies avec des méthodes et des sources différentes."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ces chiffres ne disent pas",
+        "text": "Une production qui monte ne veut pas dire que les forêts vont mal, et une production qui baisse ne veut pas dire qu'elles vont mieux. Tout dépend de l'endroit où l'on coupe, de la façon de le faire et de ce qui repousse. Le carton peut aussi venir de fibres recyclées. Pour juger l'effet sur la nature, il faudrait suivre la surface des forêts et leur état, ce que ces chiffres de production ne mesurent pas."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qu'il faudra regarder",
+        "text": "Si la construction repart en Chine et aux États-Unis, la demande de planches pourrait remonter. Si les achats livrés à domicile continuent de progresser, le carton pourrait encore gagner du terrain. Ce sont des pistes, pas des prévisions de la FAO. Le commerce mondial, lui, n'a augmenté que de 0,3 % en 2025 et reste sous son record de 2022, à 549 milliards de dollars."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ONU Info — Produits forestiers : le commerce mondial se stabilise, les équilibres régionaux évoluent, 29 décembre 2026",
+        "url": "https://news.un.org/fr/story/2026/12/1160080"
+      },
+      {
+        "label": "Global Agriculture — reprise du communiqué de la FAO sur les produits forestiers, décembre 2026",
+        "url": "https://www.global-agriculture.com/global-agriculture/global-forest-products-sector-consolidates-momentum-amid-regional-shifts/"
+      },
+      {
+        "label": "Mirage News — communiqué de la FAO sur les produits forestiers, 29 décembre 2026",
+        "url": "https://www.miragenews.com/forest-products-sector-gains-momentum-amid-1800762/"
+      },
+      {
+        "label": "Bioenergy Insight — rapport de Bioenergy Europe sur les granulés de bois, 25 juin 2026",
+        "url": "https://www.bioenergy-news.com/news/global-wood-pellet-production-hits-record-53-5-million-tonnes-in-2025/"
+      },
+      {
+        "label": "FAO — communiqué sur les produits forestiers, décembre 2026 (en anglais)",
+        "url": "https://www.fao.org/newsroom/detail/global-forest-products-sector-consolidates-momentum-amid-regional-shifts/en"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-29",
+    "dataCards": [
+      {
+        "id": "papier-carton-record",
+        "kind": "stat",
+        "headline": "Papier et carton : un record mondial en 2025",
+        "source": {
+          "label": "ONU Info, d'après la FAO, 29 décembre 2026",
+          "url": "https://news.un.org/fr/story/2026/12/1160080"
+        },
+        "asOf": "2025-12-31",
+        "imageQuery": "cardboard boxes stack",
+        "measure": {
+          "value": 424,
+          "unit": "millions de tonnes",
+          "label": "Papier et carton produits",
+          "scope": "Monde",
+          "period": "2025"
+        },
+        "context": "Les emballages et le papier hygiénique compensent le recul du papier graphique."
+      },
+      {
+        "id": "planches-et-panneaux",
+        "kind": "comparaison",
+        "headline": "Planches et panneaux de bois : des volumes proches",
+        "source": {
+          "label": "ONU Info, d'après la FAO, 29 décembre 2026",
+          "url": "https://news.un.org/fr/story/2026/12/1160080"
+        },
+        "asOf": "2025-12-31",
+        "note": "Sur un an, le bois scié baisse de 1 % et les panneaux augmentent de 1 %.",
+        "imageQuery": "sawmill lumber planks",
+        "items": [
+          {
+            "value": 442,
+            "unit": "millions de m³",
+            "label": "Bois scié",
+            "scope": "Monde",
+            "period": "2025"
+          },
+          {
+            "value": 403,
+            "unit": "millions de m³",
+            "label": "Panneaux à base de bois",
+            "scope": "Monde",
+            "period": "2025"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "granules-record-fao",
+        "kind": "stat",
+        "headline": "Granulés de bois : 50 millions de tonnes selon la FAO",
+        "source": {
+          "label": "ONU Info, d'après la FAO, 29 décembre 2026",
+          "url": "https://news.un.org/fr/story/2026/12/1160080"
+        },
+        "asOf": "2025-12-31",
+        "note": "Bioenergy Europe avance un total plus élevé.",
+        "imageQuery": "wood pellets pile",
+        "measure": {
+          "value": 50,
+          "unit": "millions de tonnes",
+          "label": "Granulés de bois produits",
+          "scope": "Monde",
+          "period": "2025"
+        },
+        "context": "Près de la moitié est produite en Europe."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi la production mondiale de papier bat-elle un record alors qu'on imprime moins ?",
+        "answer": "Parce que les emballages et le papier hygiénique compensent le recul du papier graphique, celui des journaux et des bureaux."
+      }
+    ]
+  },
+  {
+    "slug": "puces-d-ia-une-loi-americaine-ferme-la-chine-aux-modeles-avances-des-le-1er",
+    "title": "Puces d'IA : une loi américaine ferme la Chine aux modèles avancés dès le 1er janvier",
+    "summary": "Une loi américaine doit interdire à partir du 1er janvier 2027 la vente à la Chine des puces d'intelligence artificielle les plus avancées. Donald Trump a annoncé le 27 décembre qu'il ne la signerait pas, mais qu'il la laisserait passer. Des puces moins puissantes, comme la H200 de Nvidia, restent autorisées sous conditions. Pékin promet des contre-mesures.",
+    "topic": "technologie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'interdiction des puces les plus avancées passe d'une règle du gouvernement à une loi, plus difficile à défaire.",
+      "D'ici un an, les puces de centres de données exportées devront permettre de vérifier qu'elles n'ont pas été détournées.",
+      "La Chine envisagerait de limiter encore ses exportations de terres rares, selon des sources citées par Reuters."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une loi sans signature",
+        "text": "Le Congrès a adopté le texte en décembre, sans aucune opposition. Il s'appelle l'Export Controls Modernization Act. Le 27 décembre, Donald Trump a jugé la loi « malavisée » et refusé de la signer, trois jours après avoir dit qu'il le ferait. Il n'a pas non plus mis son veto. Aux États-Unis, un texte devient alors une loi après dix jours, dimanches non compris. Son entrée en vigueur est attendue le 1er janvier 2027."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce qui est interdit, ce qui reste permis",
+        "text": "Le ministère du Commerce devra refuser toute licence de vente des processeurs d'IA les plus avancés vers la Chine, mais aussi la Biélorussie, Cuba, l'Iran, la Corée du Nord et la Russie. Les puces Blackwell de Nvidia sont visées. Des modèles moins puissants, comme la H200, peuvent encore être vendus à la Chine. Depuis janvier 2026, ces demandes sont examinées au cas par cas, avec des conditions."
+      },
+      {
+        "kind": "fait",
+        "heading": "Suivre les puces à la trace",
+        "text": "Des puces avancées sont arrivées en Chine malgré les règles déjà en place. La loi vise donc aussi la contrebande. D'ici un an, les puces et serveurs de centres de données exportés devront comporter un moyen de vérifier qu'ils n'ont pas été détournés. Les amendes civiles augmentent aussi. Le plafond fixe passe d'environ 374 000 dollars à 1,2 million de dollars par infraction. Il peut monter plus haut : jusqu'à quatre fois la valeur de la transaction, contre deux fois auparavant. L'État aura jusqu'à dix ans pour poursuivre, contre cinq auparavant."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pékin prépare sa réponse",
+        "text": "La Chine a promis des « contre-mesures résolues ». Selon des sources citées par Reuters, elle pourrait restreindre encore ses exportations de terres rares, voire les interdire. Ces métaux servent à de nombreux appareils électroniques. Rien n'était officiel dans les sources consultées. Le 29 décembre, le concepteur chinois Moore Threads a présenté une puce destinée à entraîner de grands modèles d'IA. Il n'a pas donné de calendrier de production."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi une loi change la donne",
+        "text": "Les ventes de puces très avancées à la Chine étaient déjà bloquées par des règles du gouvernement. Mais un président peut modifier ces règles seul. Une loi, elle, ne se défait qu'avec un vote du Congrès. C'est le vrai changement. L'effet immédiat sur Nvidia pourrait rester limité : selon CBS News, ses prévisions pour le quatrième trimestre n'incluent pas de ventes aux centres de données chinois. L'analyste Dan Ives, lui, parle d'un secteur qui a déjà réduit sa dépendance à la Chine."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Frein ou accélérateur pour la Chine ?",
+        "text": "Deux scénarios s'opposent. Dans le premier, la Chine manque de puces puissantes et prend du retard en IA. Dans le second, que Donald Trump met en avant, elle construit plus vite sa propre industrie. Le résultat dépendra surtout de la capacité des fabricants chinois à produire en grande quantité, et de l'efficacité réelle de la lutte contre la contrebande."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS News — A new law will bar advanced AI chip sales to China starting Jan. 1, 30 décembre 2026",
+        "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+      },
+      {
+        "label": "Reuters, via TimesLIVE — Trump will not sign China AI chip bill, 28 décembre 2026",
+        "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"
+      },
+      {
+        "label": "Associated Press, via Spectrum News — Chip export controls to become law without Trump signature, 28 décembre 2026",
+        "url": "https://spectrumlocalnews.com/nys/rochester/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature"
+      },
+      {
+        "label": "Voice of America — adoption du texte par le Sénat, 21 décembre 2026",
+        "url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html"
+      },
+      {
+        "label": "Fortune — la nouvelle puce d'IA de Moore Threads, 30 décembre 2026",
+        "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
+      },
+      {
+        "label": "Federal Register — règle du ministère américain du Commerce sur les puces, 15 janvier 2026",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm"
+      },
+      {
+        "label": "Greenberg Traurig — analyse de l'Export Controls Modernization Act, décembre 2026 (en anglais)",
+        "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-27",
+    "dataCards": [
+      {
+        "id": "amende-par-infraction",
+        "kind": "comparaison",
+        "headline": "Exporter malgré l'interdiction pourra coûter bien plus cher",
+        "source": {
+          "label": "CBS News, 30 décembre 2026",
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+        },
+        "asOf": "2026-12-30",
+        "note": "Le plafond réel peut être plus élevé : quatre fois la valeur de la transaction avec la loi, deux fois avant.",
+        "imageQuery": "cargo containers customs inspection",
+        "items": [
+          {
+            "value": 374000,
+            "unit": "dollars",
+            "label": "Plafond fixe avant la loi, environ",
+            "scope": "États-Unis",
+            "period": "Avant le 1er janvier 2027",
+            "denominator": "par infraction"
+          },
+          {
+            "value": 1200000,
+            "unit": "dollars",
+            "label": "Plafond fixe avec la loi",
+            "scope": "États-Unis",
+            "period": "À partir du 1er janvier 2027",
+            "denominator": "par infraction"
+          }
+        ],
+        "presentation": "echelle-commune"
+      },
+      {
+        "id": "trois-regles-puces",
+        "kind": "explication",
+        "headline": "Ce que la loi change pour les puces d'IA",
+        "source": {
+          "label": "CBS News, 30 décembre 2026",
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+        },
+        "asOf": "2026-12-30",
+        "imageQuery": "server rack data center",
+        "steps": [
+          {
+            "label": "Puces les plus avancées",
+            "text": "Les licences de vente vers la Chine doivent être refusées.",
+            "nature": "fait"
+          },
+          {
+            "label": "Puces moins puissantes",
+            "text": "Des modèles comme la H200 de Nvidia restent éligibles à la vente.",
+            "nature": "fait"
+          },
+          {
+            "label": "Puces exportées ailleurs",
+            "text": "D'ici un an, elles devront permettre de vérifier qu'elles n'ont pas été détournées.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Comment un texte peut-il devenir une loi aux États-Unis sans la signature du président ?",
+        "answer": "Si le président ne le signe pas et n'y met pas son veto, il devient une loi après dix jours, dimanches non compris."
+      }
+    ]
+  },
+  {
+    "slug": "apatridie-que-se-passe-t-il-quand-aucun-pays-ne-vous-reconnait-comme-citoyen",
+    "title": "Apatridie : que se passe-t-il quand aucun pays ne vous reconnaît comme citoyen ?",
+    "summary": "Une personne apatride n'a aucune nationalité. Fin 2025, l'agence de l'ONU pour les réfugiés en estimait le nombre à 4,5 millions, sans doute bien moins que la réalité. Deux traités existent pour les protéger et éviter de nouveaux cas, mais chaque État décide de ses lois sur la nationalité.",
+    "topic": "geopolitique",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Un apatride est une personne qu'aucun État ne considère comme son citoyen selon sa loi. On peut naître apatride ou le devenir.",
+      "L'ONU estimait le nombre d'apatrides à 4,5 millions fin 2025. Beaucoup ne sont pas enregistrés, donc pas comptés.",
+      "Le traité de 1954 protège les apatrides. Celui de 1961 cherche à éviter de nouveaux cas, par exemple à la naissance."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Sans pays, selon la loi",
+        "text": "Le mot désigne une situation précise. Selon la convention de New York de 1954, un apatride est une personne qu'aucun État ne considère comme son citoyen par application de sa législation. Il ne faut pas le confondre avec un réfugié, qui a fui son pays et peut avoir gardé sa nationalité. Mais on peut être les deux à la fois. L'Agence des Nations unies pour les réfugiés (HCR) comptait environ 1,6 million d'apatrides également déplacés fin 2025."
+      },
+      {
+        "kind": "fait",
+        "heading": "Combien sont-ils ?",
+        "text": "Fin 2025, le HCR estimait leur nombre à 4,5 millions. Il prévient que le vrai total est sans doute bien plus élevé, car beaucoup d'apatrides ne sont pas enregistrés. Sept sur dix vivent dans quatre pays : le Bangladesh, la Côte d'Ivoire, la Birmanie et la Thaïlande. Le groupe le plus nombreux est celui des Rohingyas, une minorité de Birmanie. Ils sont 1,8 million, soit 41 % des apatrides recensés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Comment devient-on apatride ?",
+        "text": "Certains le sont dès la naissance. D'autres perdent leur nationalité sans en obtenir une nouvelle. Cela arrive quand un pays la retire à un groupe ethnique ou religieux, ou quand de nouveaux États naissent. En Syrie, un recensement de 1962 dans la région d'Hassaké a privé de nationalité environ 120 000 Kurdes, selon le HCR. Un décret de janvier 2026 a annulé ces mesures. Environ 9 000 demandes ont été déposées depuis son entrée en vigueur, en avril 2026."
+      },
+      {
+        "kind": "fait",
+        "heading": "Quand la mère ne peut pas transmettre sa nationalité",
+        "text": "En mars 2026, le HCR comptait 28 pays où les femmes n'ont pas les mêmes droits que les hommes pour transmettre leur nationalité à leurs enfants. Les règles varient d'un pays à l'autre. Dans 24 de ces pays, la différence touche des mères qui ont la nationalité depuis leur naissance. Si le père est inconnu, mort ou lui-même apatride, l'enfant risque de n'avoir aucune nationalité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des obstacles très concrets",
+        "text": "La nationalité ouvre la porte à beaucoup d'autres droits. Sans elle, il peut être impossible d'aller à l'école, d'ouvrir un compte en banque, de circuler librement ou d'acheter un logement. Un apatride n'a pas non plus d'État pour le protéger. La Déclaration universelle des droits de l'homme de 1948 affirme pourtant que tout individu a droit à une nationalité."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux traités, des progrès lents",
+        "text": "La convention de 1954 donne un statut et une protection aux apatrides. Celle de 1961 vise à réduire leur nombre. Environ 94 pays prévoient, à des degrés divers, une garantie pour les enfants nés sur leur sol qui seraient sinon apatrides. Depuis 2014, plus de 600 000 personnes ont obtenu une nationalité ou l'ont vue confirmée. En 2025, 46 100 apatrides en ont acquis une, selon le HCR."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le problème dure",
+        "text": "Une campagne de l'ONU lancée en 2014 voulait mettre fin à l'apatridie avant 2024. L'objectif n'a pas été atteint. La raison est en partie politique : décider qui est citoyen reste le choix de chaque État. Un traité peut fixer des règles, mais il faut ensuite changer la loi, puis délivrer les papiers. Certains pays montrent que c'est possible. Selon le HCR, le Turkménistan a réglé tous les cas connus sur son sol, avec un décret de 2024."
+      }
+    ],
+    "sources": [
+      {
+        "label": "HCR – Tendances mondiales 2025, juin 2026 (en anglais)",
+        "url": "https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf"
+      },
+      {
+        "label": "HCR – Point sur l'apatridie, comité permanent, juin 2026",
+        "url": "https://www.unhcr.org/sites/default/files/2026-06/crp-11-statelessness-96-sc-french.pdf"
+      },
+      {
+        "label": "Vie-publique.fr – Qu'est-ce que l'apatridie ?",
+        "url": "https://www.vie-publique.fr/fiches/271193-apatridie-et-consequences"
+      },
+      {
+        "label": "HCR – Définition de l'apatride et protection",
+        "url": "https://emergency.unhcr.org/fr/print/pdf/node/640"
+      },
+      {
+        "label": "HCR – Égalité femmes-hommes et lois sur la nationalité, mars 2026 (en anglais)",
+        "url": "https://www.refworld.org/sites/default/files/2026-03/background_note_gender-20269mar2678.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une personne apatride ?",
+        "answer": "Une personne qu'aucun État ne considère comme son citoyen par application de sa loi."
+      },
+      {
+        "question": "Combien d'apatrides le HCR estimait-il dans le monde fin 2025 ?",
+        "answer": "4,5 millions, mais le vrai total est sans doute bien plus élevé."
+      },
+      {
+        "question": "Quelle différence entre un apatride et un réfugié ?",
+        "answer": "L'apatride n'a aucune nationalité. Le réfugié a fui son pays et peut avoir gardé la sienne. On peut être les deux."
+      },
+      {
+        "question": "Quel est le plus grand groupe d'apatrides au monde ?",
+        "answer": "Les Rohingyas, une minorité de Birmanie : 1,8 million de personnes."
+      },
+      {
+        "question": "À quoi servent les conventions de 1954 et de 1961 ?",
+        "answer": "Celle de 1954 protège les apatrides. Celle de 1961 vise à réduire leur nombre."
+      }
+    ]
+  },
+  {
+    "slug": "salle-blanche-l-usine-ou-l-on-chasse-des-poussieres-invisibles",
+    "title": "Salle blanche : l'usine où l'on chasse des poussières invisibles",
+    "summary": "Une poussière invisible peut abîmer une puce électronique. Pour l'éviter, des usines travaillent dans des salles où l'air est filtré en continu et circule du plafond vers le sol. Cette idée simple date du début des années 1960, et une norme mondiale classe aujourd'hui ces salles de 1 à 9.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Une salle blanche est une pièce où la quantité de poussières dans l'air est limitée et mesurée, pour protéger ce que l'on fabrique.",
+      "L'air très filtré descend du plafond et sort par le sol. Il emporte les poussières au lieu de les laisser se poser.",
+      "La norme ISO 14644-1 classe l'air de 1, le plus propre, à 9. Chaque classe fixe un nombre maximal de particules par mètre cube."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "L'ennemi : un grain que personne ne voit",
+        "text": "Les circuits d'une puce sont si fins qu'une poussière, un cheveu ou une cellule de peau peut créer un défaut. L'imec, un centre de recherche belge spécialisé dans les puces, le rappelle : toute contamination compte. Dans les salles les plus propres, on surveille des particules de 0,1 micromètre. Un micromètre est un millième de millimètre."
+      },
+      {
+        "kind": "fait",
+        "heading": "1960 : laisser l'air faire le ménage",
+        "text": "À la fin des années 1950, des poussières font échouer des pièces complexes aux États-Unis, dont des composants d'armes nucléaires. Willis Whitfield, physicien au laboratoire Sandia, cherche une solution. Son idée tient en une phrase : laisser l'air faire le ménage. De l'air très filtré traverse la pièce sans arrêt et pousse les poussières vers le sol. Il est ensuite filtré, puis remis en circulation."
+      },
+      {
+        "kind": "fait",
+        "heading": "Mille fois plus propre",
+        "text": "Le prototype de 1961 contient en moyenne 750 particules par pied cube d'air, soit environ 28 litres. Les salles propres de l'époque dépassaient souvent le million. Le résultat est si bon que certains en doutent. L'air se renouvelle environ dix fois par minute, à une vitesse comparable à celle que l'on ressent en marchant dans une pièce calme. Le brevet américain est délivré le 24 novembre 1964."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une échelle de 1 à 9",
+        "text": "La norme internationale ISO 14644-1 classe les salles selon le nombre de particules par mètre cube. En classe ISO 1, la plus stricte, l'air contient au plus 10 particules de 0,1 micromètre ou plus. En classe ISO 5, la limite monte à 100 000. À chaque classe, la limite est multipliée par dix. La norme compte les particules, mais ne dit pas de quoi elles sont faites. Elle ne distingue pas, par exemple, une poussière d'un microbe."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'être humain, à surveiller de près",
+        "text": "Les personnes apportent elles-mêmes des poussières. Avant d'entrer, elles mettent une blouse, des gants, un masque, parfois une combinaison complète. Le maquillage et les bijoux sont interdits. Il faut aussi bouger lentement, pour ne pas soulever de particules. La température reste en général entre 20 et 22 °C, et l'humidité est contrôlée."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pas seulement pour les puces",
+        "text": "L'électronique n'est pas seule concernée. L'industrie pharmaceutique et des salles d'opération ont adopté le même principe. RCA, General Motors et les laboratoires Bell ont été parmi les premiers utilisateurs."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Une propreté qui se choisit",
+        "text": "Une salle blanche n'est jamais totalement propre. Elle garantit seulement un maximum de particules, d'une taille donnée. Viser la classe la plus stricte partout n'aurait pas de sens : filtrer et faire circuler l'air en continu demande des équipements et de l'énergie. Chaque usine doit donc choisir le niveau qui correspond à son produit, puis vérifier par des mesures qu'elle le respecte."
+      }
+    ],
+    "sources": [
+      {
+        "label": "imec – Dans la salle blanche (en anglais)",
+        "url": "https://www.imec-int.com/en/semiconductor-education-and-workforce-development/microchips/how-are-microchips-made/cleanroom"
+      },
+      {
+        "label": "Laboratoires Sandia – Les 50 ans de la salle blanche (en anglais)",
+        "url": "https://newsreleases.sandia.gov/cleanroom_50th/"
+      },
+      {
+        "label": "Laboratoires Sandia – Portrait de Willis Whitfield, 2024 (en anglais)",
+        "url": "https://www.sandia.gov/labnews/2024/04/04/willis-whitfield-a-simple-man-with-a-simple-solution-that-changed-the-world/"
+      },
+      {
+        "label": "ISO – Norme ISO 14644-1:2015, extrait public (tableau des classes)",
+        "url": "https://cdn.standards.iteh.ai/samples/53394/6c81da9eb0ac4e9b96dd26d0ac9bda1f/ISO-14644-1-2015.pdf"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une salle blanche ?",
+        "answer": "Une pièce où la quantité de poussières dans l'air est limitée et mesurée, pour protéger ce que l'on fabrique."
+      },
+      {
+        "question": "Comment l'air circule-t-il dans une salle blanche moderne ?",
+        "answer": "Très filtré, il descend du plafond, sort par le sol et emporte les poussières."
+      },
+      {
+        "question": "Qui a inventé la salle blanche moderne ?",
+        "answer": "Willis Whitfield, physicien au laboratoire américain Sandia, au début des années 1960."
+      },
+      {
+        "question": "Dans la norme ISO 14644-1, quelle classe est la plus propre ?",
+        "answer": "La classe ISO 1. L'échelle va jusqu'à ISO 9."
+      },
+      {
+        "question": "Pourquoi faut-il bouger lentement dans une salle blanche ?",
+        "answer": "Pour ne pas soulever de particules."
+      }
+    ]
+  },
+  {
+    "slug": "vanadium-une-pincee-durcit-l-acier-une-cuve-entiere-stocke-l-electricite",
+    "title": "Vanadium : une pincée durcit l'acier, une cuve entière stocke l'électricité",
+    "summary": "Le vanadium est un métal que l'on voit rarement seul. Ajouté en très petite dose, il rend l'acier plus dur et plus résistant. Dissous dans un liquide, il sert aussi à fabriquer de grandes batteries pour le réseau. Sa production dépend surtout de la Chine, et de l'industrie de l'acier.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Neuf dixièmes du vanadium, environ, finissent dans l'acier, où moins de 0,15 % suffit souvent.",
+      "La Chine a produit environ 82 000 des 110 000 tonnes extraites dans le monde en 2025, selon une estimation américaine.",
+      "Dans une batterie à flux, le vanadium est dissous dans deux cuves : plus elles sont grandes, plus on stocke d'électricité."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un durcisseur à petite dose",
+        "text": "Le vanadium sert d'abord à durcir l'acier. Il l'aide à résister aux chocs et à l'usure. Les aciers dits microalliés en contiennent en général moins de 0,15 %. Certains aciers très alliés peuvent monter jusqu'à 5 %. Les fondeurs l'ajoutent souvent sous forme de ferrovanadium, un mélange de fer et de vanadium."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un métal qui sort avec le fer",
+        "text": "On ouvre rarement une mine pour le seul vanadium. Il se trouve surtout dans des minerais de fer qui contiennent aussi du titane. Quand on en tire de l'acier, le vanadium se concentre dans les scories, les résidus de l'aciérie. On le récupère là. Selon le BRGM, le service géologique français, ces résidus fournissaient environ 70 % de la production dans son étude de 2019."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une production très concentrée",
+        "text": "L'institut géologique américain, l'USGS, estime la production mondiale de 2025 à 110 000 tonnes. La Chine en a fourni environ 82 000, la Russie 21 000, le Brésil 5 300 et l'Afrique du Sud 5 000. Ces chiffres sont des estimations. D'autres organismes en donnent de plus élevés : l'institut suisse Paul Scherrer parle d'environ 150 000 tonnes par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "La batterie à deux cuves",
+        "text": "Le vanadium peut prendre plusieurs états électriques. Une batterie à flux en profite. Deux cuves contiennent chacune un liquide chargé de vanadium. Des pompes font passer ces liquides de part et d'autre d'une membrane, et un courant circule. La taille de la membrane fixe la puissance. La taille des cuves fixe la quantité d'énergie stockée."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi elle ne remplace pas le lithium",
+        "text": "Cette batterie a de vrais atouts. Son liquide, riche en eau, ne prend pas feu. Elle peut tenir jusqu'à 20 000 cycles de charge, et presque tout le vanadium se récupère à la fin. Mais elle coûte plus cher, prend plus de place et perd jusqu'à 20 % de l'énergie. Elle convient donc mieux à un site fixe, près d'un réseau, qu'à une voiture."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un marché qui suit le bâtiment",
+        "text": "Comme l'acier absorbe presque tout, le prix du vanadium dépend des chantiers, surtout chinois. En novembre 2018, une nouvelle norme chinoise sur les barres d'acier du béton armé a encouragé les aciéries à utiliser plus d'alliages. Les prix à l'exportation avaient atteint un record en octobre. Ils ont chuté en 2019 : il y avait plus de vanadium disponible, la demande faiblissait et des aciéries sont passées au niobium. Le manganèse peut aussi en remplacer une partie dans l'acier. Dans les alliages de titane de l'aéronautique, il n'a pas de remplaçant acceptable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS, Mineral Commodity Summaries 2026, Vanadium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-vanadium.pdf"
+      },
+      {
+        "label": "USGS, Minerals Yearbook 2023, Vanadium",
+        "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-vanadium.pdf"
+      },
+      {
+        "label": "BRGM / MineralInfo, Fiche de criticité du vanadium (2019)",
+        "url": "https://mineralinfo.fr/sites/default/files/2023-03/fiche_criticite_vanadium_publique_190114.pdf"
+      },
+      {
+        "label": "Institut Paul Scherrer, Data for a better vanadium flow, 1er octobre 2025",
+        "url": "https://www.psi.ch/en/news/media-releases/data-for-a-better-vanadium-flow"
+      },
+      {
+        "label": "Université de Washington, Clean Energy Institute, Flow battery",
+        "url": "https://www.cei.washington.edu/research/energy-storage/flow-battery"
+      },
+      {
+        "label": "Fastmarkets, analyse de la chute des prix chinois du vanadium, 2019 (en anglais)",
+        "url": "https://www.fastmarkets.com/insights/focus-why-have-chinese-vanadium-prices-fallen-so-sharply-after-lunar-new-year/"
+      },
+      {
+        "label": "Argus Media, bilan du marché chinois du vanadium en 2019 (en anglais)",
+        "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2040287-viewpoint-v-falls-on-higher-availability"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "À quoi sert surtout le vanadium ?",
+        "answer": "À durcir l'acier. Une très petite dose, souvent moins de 0,15 %, l'aide à résister aux chocs et à l'usure."
+      },
+      {
+        "question": "D'où vient la plus grande partie du vanadium ?",
+        "answer": "Des scories d'aciérie : il sort avec le fer de certains minerais, puis on le récupère dans ces résidus."
+      },
+      {
+        "question": "Dans une batterie à flux, que change la taille des cuves ?",
+        "answer": "Elle fixe la quantité d'énergie stockée. La puissance, elle, dépend de la taille de la membrane."
+      },
+      {
+        "question": "Quel pays produit le plus de vanadium ?",
+        "answer": "La Chine, avec environ 82 000 des 110 000 tonnes produites dans le monde en 2025, selon une estimation de l'USGS."
+      }
+    ]
+  },
+  {
     "slug": "carbone-14-comment-un-reste-de-bois-ou-d-os-revele-son-age",
     "title": "Carbone 14 : comment un reste de bois ou d'os révèle son âge",
     "summary": "Tout être vivant contient un peu de carbone 14, un atome radioactif. À sa mort, ce stock diminue à un rythme connu : la moitié disparaît en 5 730 ans. Mesurer ce qui reste donne un âge, jusqu'à environ 50 000 ans. Mais il faut ensuite corriger ce résultat.",

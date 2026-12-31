@@ -1,5 +1,691 @@
 [
   {
+    "slug": "nigeria-apres-un-crash-qui-a-tue-cinq-personnes-la-compagnie-xejet-cloue-ses",
+    "title": "Nigeria : après un crash qui a tué cinq personnes, la compagnie XEJet cloue ses avions",
+    "summary": "La compagnie nigériane XEJet a suspendu tous ses vols réguliers le 30 décembre 2026. Deux jours plus tôt, l'un de ses avions s'était écrasé près d'Owerri, dans le sud-est du pays. Les cinq membres d'équipage sont morts, la dernière à l'hôpital. Il n'y avait aucun passager. La cause reste inconnue.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'avion, un Embraer ERJ-145 venu d'Abuja, s'est écrasé le 28 décembre 2026 près de l'aéroport d'Owerri.",
+      "XEJet dit avoir arrêté ses vols de sa propre initiative, sans ordre du régulateur de l'aviation civile.",
+      "Les deux enregistreurs de vol ont été retrouvés ; un rapport préliminaire est attendu sous trente jours."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un accident à l'approche d'Owerri",
+        "text": "Lundi 28 décembre 2026, un avion de XEJet arrivait d'Abuja, la capitale du Nigeria. Il s'est écrasé dans un village proche de l'aéroport Sam Mbakwe d'Owerri, dans l'État d'Imo. Cinq personnes étaient à bord, toutes membres d'équipage. Quatre sont mortes dans l'accident. La copilote, gravement brûlée, est décédée à l'hôpital dans la nuit du 29 au 30 décembre, a annoncé le ministre de l'Aviation, Festus Keyamo."
+      },
+      {
+        "kind": "fait",
+        "heading": "Tous les vols réguliers suspendus",
+        "text": "Le 30 décembre, XEJet a retiré du service ses avions Embraer ERJ-145 et Bombardier CRJ-200. Ces deux modèles forment toute sa flotte de vols réguliers. La compagnie veut revoir ses systèmes et ses procédures. Elle affirme que cet arrêt est volontaire et que le régulateur, consulté, ne l'a pas imposé. Aucune date de reprise n'est fixée : il faudra d'abord finir l'examen interne et obtenir les feux verts nécessaires."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'enquête commence par les boîtes noires",
+        "text": "Le bureau nigérian d'enquête sur la sécurité, le NSIB, a récupéré les deux enregistreurs de l'avion. L'un garde les données du vol, l'autre les sons du poste de pilotage. Ils sont analysés à Abuja. Les enquêteurs étudieront aussi l'épave, les échanges avec les contrôleurs, l'entretien de l'appareil et la météo. Un rapport préliminaire est attendu dans les trente jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un incident deux ans plus tôt",
+        "text": "En mai 2024, un autre ERJ-145 de XEJet était sorti de la piste après son atterrissage à Lagos. Personne n'était mort. Rien, dans les sources consultées, ne relie cet épisode à l'accident d'Owerri."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi il faut attendre avant d'accuser",
+        "text": "Un accident d'avion a souvent plusieurs causes qui s'enchaînent. C'est pourquoi l'enquête suit des règles internationales, et le NSIB demande de ne pas spéculer. Retrouver les boîtes noires ne suffit pas à expliquer le drame. Un rapport préliminaire présente d'abord les faits établis : il ne donne pas toujours la cause."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Ce qui peut se passer ensuite",
+        "text": "Si l'examen interne révèle un problème, l'arrêt pourrait durer. Sinon, la reprise dépendra des autorisations. En attendant, les voyageurs devront se reporter sur d'autres compagnies. Le président Bola Tinubu a demandé une enquête complète."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nairametrics (Nigeria) — la copilote de XEJet est décédée, 30 décembre 2026",
+        "url": "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/"
+      },
+      {
+        "label": "Premium Times via AllAfrica — XEJet suspend ses vols réguliers, 30 décembre 2026",
+        "url": "https://allafrica.com/stories/202612300131.html"
+      },
+      {
+        "label": "AllAfrica — le NSIB récupère les boîtes noires, 30 décembre 2026",
+        "url": "https://allafrica.com/stories/202612300097.html"
+      },
+      {
+        "label": "Air Data News — XEJet suspend ses vols après l'accident, 30 décembre 2026",
+        "url": "https://www.airdatanews.com/nigerias-xe-jet-suspends-scheduled-flights-after-fatal-embraer-erj-145-crash/"
+      },
+      {
+        "label": "The Guardian Nigeria — XEJet retire deux types d'avions, 30 décembre 2026",
+        "url": "https://guardian.ng/news/nigeria/metro/crash-xejet-suspends-operations-withdraws-two-aircraft/"
+      },
+      {
+        "label": "Parrot Nigeria — le président Tinubu demande une enquête, 30 décembre 2026",
+        "url": "https://parrotnigeria.com/2026/12/30/xejet-suspends-flights-as-tinubu-orders-probe-into-imo-plane-crash/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-30",
+    "dataCards": [
+      {
+        "id": "trois-jours-xejet",
+        "kind": "explication",
+        "headline": "De l'accident à l'arrêt des vols : trois jours pour XEJet",
+        "source": {
+          "label": "Nairametrics, 30 décembre 2026",
+          "url": "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/"
+        },
+        "asOf": "2026-12-30",
+        "imageQuery": "airport departure board",
+        "steps": [
+          {
+            "label": "28 décembre",
+            "text": "Un ERJ-145 s'écrase près d'Owerri avec cinq membres d'équipage.",
+            "nature": "fait"
+          },
+          {
+            "label": "30 décembre, dans la nuit",
+            "text": "La seule survivante, la copilote, meurt à l'hôpital.",
+            "nature": "fait"
+          },
+          {
+            "label": "30 décembre",
+            "text": "XEJet suspend tous ses vols réguliers.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "ce-que-l-enquete-examine",
+        "kind": "explication",
+        "headline": "Ce que les enquêteurs vont examiner",
+        "source": {
+          "label": "Nairametrics, 30 décembre 2026",
+          "url": "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/"
+        },
+        "asOf": "2026-12-30",
+        "imageQuery": "flight data recorder",
+        "steps": [
+          {
+            "label": "L'avion",
+            "text": "L'épave et les documents d'entretien.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le vol",
+            "text": "Les boîtes noires et les échanges avec les contrôleurs aériens.",
+            "nature": "fait"
+          },
+          {
+            "label": "Les conditions",
+            "text": "Les informations météo au moment de l'approche.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "alternatives"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que contiennent les deux enregistreurs de vol d'un avion ?",
+        "answer": "L'un garde les données du vol, l'autre les sons du poste de pilotage."
+      }
+    ]
+  },
+  {
+    "slug": "tanganyika-1947-1951-le-plan-geant-d-arachides-qui-a-coute-36-millions-de-livres",
+    "title": "Tanganyika, 1947-1951 : le plan géant d'arachides qui a coûté 36 millions de livres",
+    "summary": "En 1947, Londres veut couvrir d'arachides un immense territoire de l'actuelle Tanzanie, pour nourrir une Grande-Bretagne en manque de matières grasses. Terres trop sèches, tracteurs en panne, étude bâclée : moins de 7 % de la surface prévue est défrichée. Le projet est abandonné en janvier 1951.",
+    "topic": "afrique",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le plan prévoyait 107 champs de 30 000 acres chacun et 600 000 à 800 000 tonnes d'arachides par an à partir de 1950.",
+      "Le premier site, Kongwa, était connu sur place comme un « pays de sécheresse perpétuelle ». Moins de 7 % de la surface prévue a été défrichée.",
+      "Londres a abandonné le projet en janvier 1951. Près de 36 millions de livres ont été passés en pertes."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un manque de margarine à Londres",
+        "text": "Après la guerre, le monde manque d'huiles et de matières grasses. En Grande-Bretagne, elles sont rationnées. Une filiale du groupe Unilever, la United Africa Company, propose une solution : cultiver des arachides à grande échelle au Tanganyika, un territoire alors administré par Londres, aujourd'hui en Tanzanie. Le gouvernement travailliste lance le projet en 1947, puis le confie à une société publique, l'Overseas Food Corporation."
+      },
+      {
+        "kind": "fait",
+        "heading": "107 champs géants sur le papier",
+        "text": "Le plan est immense. Il prévoit 107 champs de 30 000 acres chacun, soit environ 12 000 hectares par champ. À partir de 1950, il promet de 600 000 à 800 000 tonnes d'arachides par an. Les investissements sont estimés à 24 millions de livres. Le défrichage et la culture doivent reposer sur de gros engins."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un site choisi trop vite",
+        "text": "Les travaux commencent à Kongwa. Or les habitants connaissent cette région comme un « pays de sécheresse perpétuelle ». Les relevés météo disponibles la classaient aussi parmi les plus sèches du territoire, raconte l'historien Stefan Esselborn. Pendant la saison sèche, le sol devient si dur qu'il use les socs des charrues en quelques heures."
+      },
+      {
+        "kind": "fait",
+        "heading": "Les tracteurs tombent en panne",
+        "text": "Beaucoup d'engins sont d'occasion. Parmi ceux qui arrivent jusqu'aux champs, jusqu'à 75 % sont par moments hors service. Fin 1947, seulement 5 % du défrichage prévu pour l'année est fait. La même année, une grève de travailleurs africains est réprimée par la force."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des récoltes très loin du compte",
+        "text": "En juillet 1950, le ministre de l'Alimentation Maurice Webb donne aux députés les premiers résultats de l'année : à Kongwa, 214 livres d'arachides décortiquées par acre, soit environ 240 kilos par hectare. Il reconnaît que le projet a avancé à une vitesse « casse-cou ». Selon Stefan Esselborn, on a acheté et importé plus d'arachides comme semences que le projet n'en a jamais produit."
+      },
+      {
+        "kind": "fait",
+        "heading": "La fin en janvier 1951",
+        "text": "Le 9 janvier 1951, le gouvernement renonce. Près de 36 millions de livres sont passés en pertes. Moins de 7 % de la surface prévue a été défrichée, et l'essentiel de ces terres s'est révélé impropre aux cultures."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire parle encore",
+        "text": "Elle éclaire un débat actuel : comment nourrir plus de monde en Afrique, où la faim reste massive dans plusieurs pays. Pour Stefan Esselborn, l'échec ne vient pas de la seule malchance. Les erreurs pouvaient être évitées avec les connaissances de l'époque. Il y voit un excès de confiance dans la technique et dans les décisions prises de loin. Le plan visait d'abord un besoin britannique, même s'il promettait aussi de développer le territoire. Sa leçon tient en peu de mots : tester en petit et écouter ceux qui connaissent la terre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stefan Esselborn – Environment and Planning in Colonial Africa, Global Environment 11 (en anglais)",
+        "url": "https://environmentandsociety.org/sites/default/files/key_docs/ge11_esselborn.pdf"
+      },
+      {
+        "label": "Parlement britannique – Débat du 18 juillet 1950 sur l'Overseas Food Corporation (en anglais)",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1950/jul/18/overseas-food-corporation"
+      },
+      {
+        "label": "History Today – Britain Abandons the Groundnuts Scheme (en anglais)",
+        "url": "https://www.historytoday.com/archive/britain-abandons-groundnuts-scheme"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "cout-prevu-cout-final",
+        "kind": "comparaison",
+        "headline": "Un budget prévu de 24 millions de livres, une perte de près de 36 millions",
+        "source": {
+          "label": "Stefan Esselborn – Environment and Planning in Colonial Africa, Global Environment 11 (en anglais)",
+          "url": "https://environmentandsociety.org/sites/default/files/key_docs/ge11_esselborn.pdf"
+        },
+        "asOf": "1951-01-09",
+        "note": "La source écrit « près de 36 millions ». Livres de l'époque, sans correction de l'inflation.",
+        "imageQuery": "old pound sterling banknotes",
+        "items": [
+          {
+            "value": 24,
+            "unit": "millions de livres",
+            "label": "Investissement prévu",
+            "scope": "Plan arachides du Tanganyika",
+            "period": "Estimation du plan",
+            "decimals": 0
+          },
+          {
+            "value": 36,
+            "unit": "millions de livres",
+            "label": "Somme passée en pertes",
+            "scope": "Plan arachides du Tanganyika",
+            "period": "Après l'abandon de 1951",
+            "decimals": 0
+          }
+        ],
+        "presentation": "valeurs-distinctes"
+      },
+      {
+        "id": "de-l-idee-a-l-abandon",
+        "kind": "explication",
+        "headline": "Du plan géant à l'abandon, en quatre étapes",
+        "source": {
+          "label": "Stefan Esselborn – Environment and Planning in Colonial Africa, Global Environment 11 (en anglais)",
+          "url": "https://environmentandsociety.org/sites/default/files/key_docs/ge11_esselborn.pdf"
+        },
+        "asOf": "1951-01-09",
+        "imageQuery": "vintage tractor ploughing field",
+        "steps": [
+          {
+            "label": "Le plan",
+            "text": "107 champs de 30 000 acres chacun sont prévus.",
+            "nature": "fait"
+          },
+          {
+            "label": "1947",
+            "text": "Seulement 5 % du défrichage prévu pour l'année est fait.",
+            "nature": "fait"
+          },
+          {
+            "label": "1950",
+            "text": "Un groupe de travail conseille d'abandonner la production mécanisée à grande échelle.",
+            "nature": "fait"
+          },
+          {
+            "label": "Début 1951",
+            "text": "Londres se retire du projet.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi Londres voulait-il cultiver des arachides au Tanganyika en 1947 ?",
+        "answer": "Pour faire face au manque d'huiles et de matières grasses après la guerre. En Grande-Bretagne, elles étaient rationnées."
+      },
+      {
+        "question": "Quel pays actuel correspond au Tanganyika du plan arachides ?",
+        "answer": "La Tanzanie."
+      },
+      {
+        "question": "Quelle part de la surface prévue a été défrichée par le plan arachides ?",
+        "answer": "Moins de 7 %."
+      },
+      {
+        "question": "Pourquoi le site de Kongwa était-il un mauvais choix ?",
+        "answer": "C'était l'une des régions les plus sèches du territoire, avec un sol très dur pendant la saison sèche."
+      },
+      {
+        "question": "Combien le plan arachides a-t-il coûté au Royaume-Uni ?",
+        "answer": "Près de 36 millions de livres, passés en pertes après l'abandon de janvier 1951."
+      }
+    ]
+  },
+  {
+    "slug": "1er-janvier-1995-la-vague-de-25-6-metres-qui-a-donne-raison-aux-marins",
+    "title": "1er janvier 1995 : la vague de 25,6 mètres qui a donné raison aux marins",
+    "summary": "Le jour de l'an 1995, un laser installé sur une plateforme de la mer du Nord mesure une vague deux fois plus haute que les grosses vagues voisines. Les récits de vagues géantes, longtemps traités comme des légendes, deviennent un sujet scientifique. Leur origine exacte reste discutée.",
+    "topic": "sciences-societe",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 1er janvier 1995, la plateforme Draupner mesure une vague de 25,6 mètres, dont 18,5 mètres au-dessus du niveau de l'eau au repos.",
+      "Une vague scélérate dépasse deux fois la taille des vagues qui l'entourent. Avant 1995, on la connaissait surtout par des récits de marins.",
+      "Des chercheurs l'ont recréée en bassin en croisant deux groupes de vagues à environ 120 degrés. C'est une explication solide, mais pas la seule étudiée."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un jour de l'an agité en mer du Nord",
+        "text": "Le 1er janvier 1995, une tempête secoue la mer du Nord. Au large de la Norvège, un laser pointé vers l'eau surveille les vagues sous la plateforme gazière Draupner. Vers 15 heures en temps universel, il enregistre un mur d'eau de 25,6 mètres, du creux jusqu'à la crête. La crête monte à 18,5 mètres au-dessus du niveau de l'eau au repos."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux fois plus haute que ses voisines",
+        "text": "Le chiffre étonne surtout par comparaison. À ce moment-là, la hauteur moyenne du tiers des vagues les plus hautes est estimée à près de 12 mètres. La vague de Draupner fait donc plus du double. C'est la définition d'une vague scélérate selon l'agence américaine de l'océan, la NOAA : plus de deux fois la taille des vagues autour d'elle. Elle est aussi imprévisible et peut venir d'une autre direction que le vent."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des récits que l'on ne croyait pas",
+        "text": "Des marins racontaient depuis longtemps ce genre de rencontre. Au XIXe siècle, l'explorateur français Dumont d'Urville avait décrit des vagues de plus de 100 pieds, soit plus de 30 mètres. Trois témoins l'appuyaient. Le savant François Arago s'est moqué de lui en public, rapporte la Société américaine de physique. En 1964, l'océanographe Laurence Draper publie un premier article scientifique sur ces vagues « monstres »."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi cette mesure change tout",
+        "text": "Avec Draupner, il ne s'agit plus d'un souvenir de marin, mais d'un relevé fait par un instrument. Pour le chercheur Mark McAllister, de l'université d'Oxford, ces vagues sont alors passées du folklore à un phénomène crédible. Plus tard, des relevés par satellite radar ont appuyé l'idée qu'elles sont moins rares que ne le prévoyaient les anciens modèles."
+      },
+      {
+        "kind": "fait",
+        "heading": "Recréer la vague dans un bassin",
+        "text": "En 2019, des équipes d'Oxford et d'Édimbourg annoncent l'avoir reproduite en miniature. Elles utilisent un bassin rond de 25 mètres de diamètre, entouré de machines à vagues. Deux groupes de vagues s'y croisent. La forme mesurée en 1995 réapparaît quand ils se rencontrent à environ 120 degrés. En temps normal, une vague trop haute se brise et perd de la hauteur. Quand les vagues se croisent fortement, cette limite ne joue plus de la même façon."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce qui reste discuté",
+        "text": "L'expérience montre un chemin possible, pas une preuve de ce qui s'est passé ce jour-là. Les reconstitutions météo ne sont pas toutes d'accord. Certaines trouvent deux systèmes de vagues à Draupner, d'autres non, peut-être faute de précision. Le centre météo européen a mis en cause une petite dépression descendue très vite depuis le large de la Norvège. L'enjeu reste concret pour les navires et les plateformes : une crête peut dépasser largement ce que suggère l'état moyen de la mer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Centre européen de prévision météo (ECMWF) – What conditions led to the Draupner freak wave? (en anglais)",
+        "url": "https://www.ecmwf.int/node/16792"
+      },
+      {
+        "label": "NOAA – What is a rogue wave? (en anglais)",
+        "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+      },
+      {
+        "label": "American Physical Society – This Month in Physics History (en anglais)",
+        "url": "https://aps.org/apsnews/2018/01/existence-rogue-waves"
+      },
+      {
+        "label": "Université d'Oxford – La vague recréée en laboratoire, 22 janvier 2019 (en anglais)",
+        "url": "https://www.ox.ac.uk/node/1434407"
+      },
+      {
+        "label": "McAllister et al. – Journal of Fluid Mechanics, 2019 (en anglais)",
+        "url": "https://www.cambridge.org/core/product/65EA3294DAFD97A50C8046140B45F759"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce qu'une vague scélérate ?",
+        "answer": "Une vague de plus de deux fois la taille de celles qui l'entourent, et imprévisible."
+      },
+      {
+        "question": "Où et quand la vague de Draupner a-t-elle été mesurée ?",
+        "answer": "Le 1er janvier 1995, sous une plateforme gazière de la mer du Nord, au large de la Norvège."
+      },
+      {
+        "question": "Quelle était la hauteur totale de la vague de Draupner ?",
+        "answer": "25,6 mètres, du creux à la crête."
+      },
+      {
+        "question": "Comment des chercheurs ont-ils recréé la vague de Draupner en bassin ?",
+        "answer": "En faisant se croiser deux groupes de vagues à un angle d'environ 120 degrés."
+      }
+    ]
+  },
+  {
+    "slug": "15-aout-1971-nixon-bloque-les-prix-et-les-salaires-pendant-90-jours",
+    "title": "15 août 1971 : Nixon bloque les prix et les salaires pendant 90 jours",
+    "summary": "Pour casser l'inflation, le président américain interdit d'un coup la plupart des hausses de prix, de loyers et de salaires. La mesure est bien accueillie et l'inflation ralentit d'abord. Mais les contrôles durent près de trois ans et finissent avec des prix en hausse de plus de 11 % par an.",
+    "topic": "economie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 15 août 1971, un décret bloque prix, loyers et salaires pour 90 jours. Les produits agricoles bruts ne sont pas concernés.",
+      "L'inflation passe d'un peu moins de 4 % à environ 3 % par an la première année, puis dépasse 11 % à la fin des contrôles.",
+      "En 1973, un second blocage perturbe l'alimentation : des éleveurs retiennent leurs bêtes. Les contrôles s'arrêtent en avril 1974."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un discours un dimanche soir",
+        "text": "Le 15 août 1971, Richard Nixon parle à la télévision, un dimanche, avant l'ouverture des marchés. On retient souvent de ce soir-là la fin de l'échange du dollar contre de l'or. Mais une autre annonce touche directement les Américains : prix, loyers et salaires sont bloqués pour 90 jours. Le président avait pourtant promis de ne jamais faire cela, encore en juin 1971."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que dit le décret",
+        "text": "La règle est simple. Personne ne peut demander plus que le prix pratiqué pendant les 30 jours précédents. Une exception importante est prévue : les produits agricoles bruts, comme ceux que vend un fermier, restent libres. Un Conseil du coût de la vie surveille l'ensemble. Une violation volontaire peut coûter jusqu'à 5 000 dollars d'amende."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi un tel choix",
+        "text": "Les États-Unis connaissent alors un mélange inhabituel : l'inflation et le chômage montent ensemble. On parlera de stagflation. Les prix augmentaient d'environ 1,5 % par an au début des années 1960. Le rythme était ensuite monté vers 5 %. Freiner l'économie pour calmer les prix risquait d'aggraver le chômage. Le blocage semblait offrir une sortie sans douleur. Le lendemain, la Bourse de New York gagne 32,9 points, sa plus forte hausse en points jusque-là."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un succès, au début",
+        "text": "Les 90 jours passés, l'État garde des règles plus souples sur les hausses. La première année, les prix à la consommation augmentent d'environ 3 % par an, contre un peu moins de 4 % juste avant. Puis l'étau se desserre en janvier 1973, au moment où les prix de l'alimentation s'envolent."
+      },
+      {
+        "kind": "fait",
+        "heading": "1973 : les rayons se vident",
+        "text": "En juin 1973, Nixon bloque de nouveau les prix. Cette fois, les éleveurs cessent d'envoyer leur bétail au marché, des fermiers détruisent des poulets et des clients vident les rayons. Les contrôles prennent fin en avril 1974. Dans leurs huit derniers mois, les prix montaient de 11,5 % par an. Dans les huit mois suivants, le rythme est de 12,2 %."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Les contrôles ont-ils causé l'inflation ?",
+        "text": "Pas à eux seuls. Deux économistes, Marvin Kosters et Dawson Ahalt, ont étudié la période. Ils estiment que l'effet des contrôles sur l'inflation a été limité. La flambée de 1973 vient surtout de l'alimentation, de la baisse du dollar, d'une forte demande mondiale et du choc pétrolier. Le blocage a aussi pu retarder la prise de conscience du problème."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cela éclaire aujourd'hui",
+        "text": "Quand la vie devient chère, l'idée de bloquer les prix revient dans le débat public. L'épisode montre ses deux faces. Un blocage court peut calmer les hausses et rassurer. S'il dure, et si produire coûte plus cher que le prix permis, certains vendeurs préfèrent ne plus vendre. Cet exemple ne suffit pas pour juger toutes les formes de contrôle : durée, produits visés et aides aux producteurs changent beaucoup le résultat."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The American Presidency Project – Décret 11615 du 15 août 1971 (en anglais)",
+        "url": "https://www.presidency.ucsb.edu/documents/executive-order-11615-providing-for-stabilization-prices-rents-wages-and-salaries"
+      },
+      {
+        "label": "Kosters et Ahalt, NBER – Controls and Inflation: An Overview (en anglais)",
+        "url": "https://www.nber.org/chapters/c0992.pdf"
+      },
+      {
+        "label": "PBS, Commanding Heights – Nixon, Price Controls, and the Gold Standard (en anglais)",
+        "url": "https://www.pbs.org/wgbh/commandingheights/shared/minitextlo/ess_nixongold.html"
+      },
+      {
+        "label": "EBSCO – Ninety-day freeze on wages and prices (en anglais)",
+        "url": "https://www.ebsco.com/research-starters/politics-and-government/ninety-day-freeze-wages-and-prices"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que Nixon bloque pendant 90 jours le 15 août 1971 ?",
+        "answer": "Les prix, les loyers et les salaires."
+      },
+      {
+        "question": "Quels produits échappaient au blocage des prix de 1971 ?",
+        "answer": "Les produits agricoles bruts."
+      },
+      {
+        "question": "Qu'est-ce que la stagflation ?",
+        "answer": "Une situation où l'inflation et le chômage montent en même temps."
+      },
+      {
+        "question": "Que se passe-t-il aux États-Unis pendant le blocage des prix de juin 1973 ?",
+        "answer": "Des éleveurs cessent d'envoyer leur bétail au marché et des clients vident les rayons."
+      },
+      {
+        "question": "Quel effet les contrôles de Nixon ont-ils eu sur l'inflation, selon Kosters et Ahalt ?",
+        "answer": "Un effet limité. La flambée de 1973 vient surtout de l'alimentation, du dollar, de la demande mondiale et du pétrole."
+      }
+    ]
+  },
+  {
+    "slug": "radium-girls-1928-les-ouvrieres-empoisonnees-qui-ont-fait-plier-leur-usine",
+    "title": "Radium Girls, 1928 : les ouvrières empoisonnées qui ont fait plier leur usine",
+    "summary": "Dans les années 1920, des ouvrières américaines peignent des cadrans lumineux au radium et affinent leur pinceau avec les lèvres. Beaucoup tombent malades. En juin 1928, cinq d'entre elles obtiennent un accord avec leur ancien employeur. Leur histoire a aidé à fixer des limites pour protéger les salariés.",
+    "topic": "industrie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Pour peindre des chiffres fins sur les cadrans, des ouvrières lissaient leur pinceau avec les lèvres et avalaient un peu de radium.",
+      "Le 4 juin 1928, cinq anciennes ouvrières du New Jersey acceptent un accord : 10 000 dollars, une rente de 600 dollars par an et leurs soins payés.",
+      "En 1941, un guide officiel américain interdit de porter le pinceau à la bouche et fixe une limite de radium dans le corps."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des cadrans qui brillent dans le noir",
+        "text": "En 1917, une entreprise ouvre une usine à Orange, dans le New Jersey. Elle prendra le nom de U.S. Radium Corporation. Des femmes y peignent des chiffres lumineux sur des montres et des instruments militaires. Leur peinture contient du radium, un métal radioactif découvert en 1898. Des années 1910 aux années 1920, plus de 3 000 jeunes femmes font ce travail dans le pays."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le pinceau entre les lèvres",
+        "text": "Les chiffres sont minuscules. Pour garder une pointe fine, on apprend aux ouvrières à passer le pinceau entre leurs lèvres. À chaque fois, elles avalent un peu de peinture. Certaines demandent si c'est dangereux. On leur répond que non. Or le corps confond le radium avec le calcium : il le stocke dans les os, où il continue d'émettre des rayons."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des mâchoires qui se brisent",
+        "text": "Mollie Maggia a travaillé quatre ans à Orange. Elle perd ses dents, puis sa mâchoire se brise pendant un examen. Elle meurt en 1922. Un dentiste, Theodor Blum, décrit bientôt une maladie de la mâchoire liée au radium. En 1925, un rapport de Harvard fait lui aussi le lien. L'entreprise, elle, paie des experts pour soutenir que ces femmes souffrent d'autre chose."
+      },
+      {
+        "kind": "fait",
+        "heading": "Cinq femmes contre une entreprise",
+        "text": "Grace Fryer, Katherine Schaub, Edna Hussman, Quinta McDonald et Albina Larice attaquent leur ancien employeur. En avril 1928, une ancienne assistante d'un laboratoire public, Elizabeth Hughes, témoigne : leur souffle contient de la radioactivité. L'entreprise propose d'abord 10 000 dollars, frais de médecin et d'avocat déduits. Elles refusent."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'accord du 4 juin 1928",
+        "text": "Elles acceptent une offre meilleure : 10 000 dollars chacune, une rente de 600 dollars par an et le paiement de leurs frais médicaux. L'entreprise ne reconnaît aucune faute. Dans l'Illinois, d'autres ouvrières mènent leur propre combat. Catherine Donohue et ses collègues gagnent en 1938. Elle meurt la même année. En octobre 1939, la Cour suprême refuse d'examiner le dernier recours de l'entreprise."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une limite inscrite dans un guide",
+        "text": "En mai 1941, le bureau américain des normes publie un guide sur la peinture lumineuse. Il interdit d'affiner un pinceau avec les lèvres et juge cette habitude responsable de nombreux morts. Il fixe aussi une limite : au-delà de 0,1 microgramme de radium dans le corps, une personne doit changer tout de suite de travail."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que cette histoire nous dit",
+        "text": "Elle éclaire une question toujours actuelle dans l'industrie : qui doit prouver qu'un produit est dangereux, et quand ? Ici, les victimes ont dû le faire elles-mêmes, une fois malades. La bibliothèque du Congrès voit dans ces affaires une étape importante pour les règles de santé au travail. Le progrès n'a pas été immédiat. Il a fallu treize ans entre l'accord de 1928 et la limite de 1941."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST – New Jersey's Radium Girls and the NIST-trained scientist (en anglais)",
+        "url": "https://nist.gov/blogs/taking-measure/new-jerseys-radium-girls-and-nist-trained-scientist-who-came-their-aid"
+      },
+      {
+        "label": "Archives nationales américaines – The Radium Girls at the National Archives (en anglais)",
+        "url": "https://text-message.blogs.archives.gov/2018/01/04/the-radium-girls-at-the-national-archives"
+      },
+      {
+        "label": "Bibliothèque du Congrès – Radium Girls: Living Dead Women (en anglais)",
+        "url": "https://blogs.loc.gov/headlinesandheroes/2019/03/radium-girls-living-dead-women/"
+      },
+      {
+        "label": "Bureau américain des normes – Guide H27, mai 1941 (en anglais)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook27.pdf"
+      },
+      {
+        "label": "The National Bureau of Standards and the Radium Dial Painters (en anglais)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046820/"
+      },
+      {
+        "label": "Martinez et al. – Radium dial workers: back to the future (en anglais)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563809"
+      },
+      {
+        "label": "Atomic Heritage Foundation – Radium Girls (en anglais)",
+        "url": "https://ahf.nuclearmuseum.org/ahf/history/radium-girls/"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Pourquoi les ouvrières des cadrans avalaient-elles du radium ?",
+        "answer": "Elles affinaient leur pinceau avec les lèvres pour peindre des chiffres très fins."
+      },
+      {
+        "question": "Pourquoi le radium avalé est-il si dangereux pour les os ?",
+        "answer": "Le corps le confond avec le calcium et le stocke dans les os, où il continue d'émettre des rayons."
+      },
+      {
+        "question": "Qu'obtiennent les cinq ouvrières du New Jersey le 4 juin 1928 ?",
+        "answer": "10 000 dollars chacune, une rente de 600 dollars par an et le paiement de leurs frais médicaux."
+      },
+      {
+        "question": "Quelle limite de radium dans le corps le guide américain de 1941 fixe-t-il ?",
+        "answer": "0,1 microgramme. Au-delà, il faut changer tout de suite de travail."
+      }
+    ]
+  },
+  {
+    "slug": "31-decembre-1879-edison-invite-la-foule-a-voir-un-village-eclaire-a-l",
+    "title": "31 décembre 1879 : Edison invite la foule à voir un village éclairé à l'électricité",
+    "summary": "Le soir du Nouvel An, des trains supplémentaires amènent les curieux à Menlo Park, un hameau du New Jersey. Edison y présente ses ampoules à filament de carbone. Il n'est pas le premier à en fabriquer. Son vrai pari est ailleurs : vendre tout un réseau.",
+    "topic": "energie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 31 décembre 1879, Edison ouvre au public son laboratoire de Menlo Park, éclairé par 25 lampes, avec d'autres dans la rue et les maisons.",
+      "Il n'a pas inventé seul l'ampoule : le Britannique Joseph Swan y travaillait depuis des décennies.",
+      "La démonstration reste une maquette. La première centrale commerciale d'Edison n'ouvre à New York qu'en septembre 1882."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un fil qui tient treize heures",
+        "text": "À l'automne 1879, l'équipe d'Edison cherche un filament qui brille sans se consumer aussitôt. En octobre, un fil de coton carbonisé tient plus de treize heures dans une ampoule vidée de son air. Pour les lampes montrées au public, l'équipe choisit un petit fer à cheval en carton carbonisé, long d'environ cinq centimètres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des actionnaires d'abord, la foule ensuite",
+        "text": "Le 21 décembre, le New York Herald annonce la nouvelle. L'équipe câble le laboratoire, des maisons et une rangée de lampadaires, tous reliés à une génératrice dans l'atelier. Le 27 décembre, les investisseurs ont droit à leur démonstration. Puis les visiteurs affluent, sans attendre l'ouverture officielle."
+      },
+      {
+        "kind": "fait",
+        "heading": "La nuit du Nouvel An",
+        "text": "Le 31 décembre, il faut ajouter des trains. Le laboratoire brille avec 25 lampes, le bureau avec huit. Une vingtaine d'autres éclairent le chemin de la gare et quelques maisons. Combien de curieux ? Des centaines, selon les historiens des archives Edison. Des milliers, selon le musée Henry Ford. Huit ampoules disparaissent, volées en souvenir. Le lendemain, la cohue est telle qu'Edison ferme le laboratoire au public."
+      },
+      {
+        "kind": "fait",
+        "heading": "La Bourse s'emballe avant les rues",
+        "text": "L'annonce fait trembler l'éclairage au gaz : ses actions auraient perdu 15 % en un mois. À l'inverse, les titres de la société d'Edison, émis à 100 dollars, se seraient échangés à 4 500 dollars, d'après un journal de l'époque. Edison n'a pourtant encore aucune centrale commerciale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Edison, inventeur de l'ampoule ?",
+        "text": "Pas tout à fait. Une lampe à incandescence est brevetée en Angleterre dès 1841. Joseph Swan a un modèle qui fonctionne en 1860, mais le vide est mauvais et le courant manque. Il obtient un brevet britannique en 1880. Les deux rivaux finissent associés : leurs sociétés anglaises fusionnent sous le nom d'Ediswan."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Le vrai produit, c'était le réseau",
+        "text": "Edison ne vendait pas seulement une ampoule. Il montrait une génératrice, des câbles et des lampes qui fonctionnaient ensemble. Restait à passer du hameau à la ville. Un filament en bambou porte ensuite la durée de vie à 1 200 heures, et la centrale de Pearl Street démarre à New York en septembre 1882."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "Les nouvelles technologies de l'énergie se présentent encore ainsi : un site pilote, des investisseurs, des caméras. Menlo Park rappelle la question à poser devant un prototype. Fonctionne-t-il à petite échelle, ou peut-il servir une ville entière, à un prix que les gens acceptent ? Il a fallu près de trois ans à Edison pour commencer à répondre."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thomas A. Edison Papers, université Rutgers – Demonstrating the New Light",
+        "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/demonstrating-the-new-light"
+      },
+      {
+        "label": "History – When Edison Turned Night into Day",
+        "url": "https://www.history.com/articles/when-edison-turned-night-into-day"
+      },
+      {
+        "label": "Musée Henry Ford – lampe de la démonstration du Nouvel An 1879",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/83459"
+      },
+      {
+        "label": "Département américain de l'Énergie – The History of the Light Bulb",
+        "url": "https://www.energy.gov/articles/history-light-bulb?"
+      },
+      {
+        "label": "Engineering and Technology History Wiki – Edison's Incandescent Lamp",
+        "url": "https://ethw.org/Edison%27s_Incandescent_Lamp"
+      },
+      {
+        "label": "National Park Service – biographie d'Edison",
+        "url": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm?simple=True"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Que montre Edison au public le 31 décembre 1879 ?",
+        "answer": "Son laboratoire et des rues de Menlo Park éclairés par des ampoules électriques."
+      },
+      {
+        "question": "Edison a-t-il été le premier à breveter une lampe à incandescence ?",
+        "answer": "Non. Une lampe de ce type est brevetée en Angleterre dès 1841, et Joseph Swan avait un modèle qui fonctionnait en 1860."
+      },
+      {
+        "question": "De quoi était fait le filament des lampes montrées à Menlo Park ?",
+        "answer": "De carton carbonisé, en forme de fer à cheval."
+      },
+      {
+        "question": "Quel matériau a porté la durée des ampoules d'Edison à 1 200 heures ?",
+        "answer": "Le bambou carbonisé."
+      },
+      {
+        "question": "Que vendait Edison en plus de l'ampoule ?",
+        "answer": "Tout un système : une génératrice, des câbles et des lampes qui fonctionnent ensemble."
+      }
+    ]
+  },
+  {
     "slug": "riyad-un-missile-houthi-intercepte-apres-une-menace-contre-une-tour-de-54-etages",
     "title": "Riyad : un missile houthi intercepté, après une menace contre une tour de 54 étages",
     "summary": "Dans la nuit du 30 au 31 décembre 2026, une explosion a été entendue dans la capitale saoudienne. La coalition menée par Riyad dit avoir détruit un missile balistique tiré par les Houthis du Yémen. Quelques heures plus tôt, ceux-ci avaient appelé à évacuer une grande tour commerciale. Ils menacent aussi les ports saoudiens de la mer Rouge.",

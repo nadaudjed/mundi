@@ -1,5 +1,782 @@
 [
   {
+    "slug": "bourses-2026-finit-en-hausse-modeste-avec-un-fosse-entre-taiwan-et-hong-kong",
+    "title": "Bourses : 2026 finit en hausse modeste, avec un fossé entre Taïwan et Hong Kong",
+    "summary": "Les actions mondiales ont gagné environ 7 % en 2026, leur plus petit mouvement annuel depuis 2016, selon Reuters. Derrière ce calme apparent, les écarts sont énormes : Taïwan bondit de 34 %, Hong Kong perd plus de 11 %, et Séoul a presque tout connu en un an. Bilan établi au matin du 31 décembre, avant la clôture de certaines places.",
+    "topic": "finance",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Les actions mondiales ont pris environ 7 % en 2026, après une année de guerre au Moyen-Orient et de taux en hausse.",
+      "Taïwan gagne 34 % sur l'année, tandis que Hong Kong recule de plus de 11 %.",
+      "La Bourse de Séoul avait doublé en six mois, avant de rendre environ les trois quarts de ce gain."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une moyenne qui cache beaucoup",
+        "text": "Dans le détail, l'Europe a fait mieux que la moyenne : l'indice STOXX 600, qui suit 600 entreprises du continent, gagne près de 12 %. À Londres, le FTSE 100 avance de 10 %. À New York, le Nasdaq, riche en entreprises technologiques, prend environ 8 %, son année la plus faible depuis 2022."
+      },
+      {
+        "kind": "fait",
+        "heading": "Séoul, l'année des montagnes russes",
+        "text": "L'indice sud-coréen Kospi a gagné 101,4 % au premier semestre, porté par les fabricants de puces Samsung et SK hynix. Le 19 juin, il a touché un record à 9 385,59 points. Puis la chute a été rude : 4 586,80 points le 23 novembre. Il finit l'année à 5 177,80 points, en hausse de 22,9 %. Celui qui a acheté en juin perd donc beaucoup, malgré une année positive."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'or déçoit, les taux montent",
+        "text": "L'or passe pour un refuge. Il perd pourtant environ 17 % sur l'année et 36 % depuis son record de janvier. Une raison : les taux ont monté. L'État américain emprunte désormais à dix ans à environ 5 %. Or l'or ne verse aucun intérêt. Quand les obligations rapportent plus, il attire moins."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi Londres s'en sort bien",
+        "text": "La Bourse de Londres compte peu d'entreprises technologiques, mais beaucoup de banques, de mines et de laboratoires. Elle a attiré des investisseurs méfiants devant l'engouement pour l'intelligence artificielle. En 2026, le choix du marché a compté autant que la tendance générale."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et en 2027 ?",
+        "text": "Une bonne ou une mauvaise année ne dit rien de sûr sur la suivante. Les marchés attendent encore des hausses de taux aux États-Unis en 2027, ce qui pourrait peser sur les actions. Le prix du pétrole et la guerre au Moyen-Orient restent les grandes inconnues. Ce texte n'est pas un conseil de placement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters, repris par BOE Report — Markets in 2026: Bombs, bonds and bots, 30 décembre 2026",
+        "url": "https://boereport.com/2026/12/30/markets-in-2026-bombs-bonds-and-bots/"
+      },
+      {
+        "label": "Euronews, avec l'AFP — Oil prices jump more than 5% as crude heads for biggest annual gain in five years, 31 décembre 2026",
+        "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+      },
+      {
+        "label": "Yonhap, repris par The Korea Herald — Bilan 2026 de la Bourse de Séoul, 27 décembre 2026",
+        "url": "https://koreaherald.com/article/10980837"
+      },
+      {
+        "label": "The Guardian, repris par KioskNews — FTSE 100 heads for 10% gain in 2026, 31 décembre 2026",
+        "url": "https://kiosknews.app/article/fcb7a4334824c273"
+      },
+      {
+        "label": "Seoul Economic Daily — le Kospi termine 2026 à 5 177,80 points, 30 décembre 2026",
+        "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-31",
+    "dataCards": [
+      {
+        "id": "actions-mondiales-2026",
+        "kind": "stat",
+        "headline": "Les actions mondiales ont peu bougé en 2026",
+        "source": {
+          "label": "Reuters, repris par BOE Report — Markets in 2026: Bombs, bonds and bots, 30 décembre 2026",
+          "url": "https://boereport.com/2026/12/30/markets-in-2026-bombs-bonds-and-bots/"
+        },
+        "asOf": "2026-12-30",
+        "imageQuery": "stock market display board",
+        "measure": {
+          "value": 7,
+          "unit": "%",
+          "label": "Hausse des actions mondiales sur l'année",
+          "scope": "Monde",
+          "period": "année 2026, au 30 décembre",
+          "denominator": "niveau de fin 2025",
+          "decimals": 0
+        },
+        "context": "C'est leur plus petit mouvement annuel depuis 2016."
+      },
+      {
+        "id": "kospi-sommet-creux",
+        "kind": "comparaison",
+        "headline": "Séoul : du record de juin au creux de novembre",
+        "source": {
+          "label": "Yonhap, repris par The Korea Herald — Bilan 2026 de la Bourse de Séoul, 27 décembre 2026",
+          "url": "https://koreaherald.com/article/10980837"
+        },
+        "asOf": "2026-12-27",
+        "imageQuery": "Seoul Yeouido financial district",
+        "items": [
+          {
+            "value": 9385.59,
+            "unit": "points",
+            "label": "Record en séance",
+            "scope": "Indice Kospi",
+            "period": "19 juin 2026",
+            "decimals": 2
+          },
+          {
+            "value": 4586.8,
+            "unit": "points",
+            "label": "Point bas",
+            "scope": "Indice Kospi",
+            "period": "23 novembre 2026",
+            "decimals": 2
+          }
+        ],
+        "presentation": "echelle-commune"
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi l'or attire-t-il moins quand les taux d'intérêt montent ?",
+        "answer": "L'or ne verse aucun intérêt. Quand les obligations rapportent plus, il devient moins intéressant en comparaison."
+      }
+    ]
+  },
+  {
+    "slug": "petrole-le-brent-finit-2026-sur-sa-plus-forte-hausse-annuelle-depuis-cinq-ans",
+    "title": "Pétrole : le Brent finit 2026 sur sa plus forte hausse annuelle depuis cinq ans",
+    "summary": "Le 31 décembre 2026 au matin, le baril de Brent dépassait 88 dollars, en hausse de plus de 5 % dans la journée. Le New York Times rapporte que Donald Trump envisage de nouvelles frappes contre l'Iran. Sur l'année, le pétrole gagne environ 46 %. Pourtant, les analystes s'attendent à un excédent de pétrole en 2027.",
+    "topic": "energie",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le Brent, référence mondiale, s'échangeait à 88,83 dollars vers 10 heures à Paris, soit environ 46 % de plus qu'il y a un an.",
+      "Il reste loin de son sommet d'avril, à 126,41 dollars, au plus fort de la crise d'Ormuz.",
+      "Les analystes interrogés par Reuters prévoient un prix moyen de 82,33 dollars en 2027."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un dernier jour agité",
+        "text": "La veille, le baril avait perdu environ 3 %, car les stocks américains avaient grossi de 5 millions de barils en une semaine, à la surprise des analystes. Tout a changé dans la nuit. Selon le New York Times, Donald Trump étudie une reprise des frappes contre l'Iran. Aucune décision finale n'est prise."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'année du détroit d'Ormuz",
+        "text": "La guerre en Iran a commencé le 28 février. Environ un cinquième du pétrole mondial passe d'habitude par le détroit d'Ormuz, à la sortie du Golfe. Sa fermeture de fait a privé le marché d'une partie de l'offre et poussé les prix vers le haut. Pour tenir, le monde a puisé des centaines de millions de barils dans ses réserves."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi le prix n'est pas resté à 126 dollars",
+        "text": "Plusieurs forces ont joué dans l'autre sens. La Chine a nettement réduit ses achats. Les États-Unis, le Brésil et le Guyana ont produit plus que jamais. Les exportations du Golfe se sont aussi redressées, mais les avis divergent sur l'ampleur. Reuters les dit presque revenues au niveau d'avant-guerre. L'Agence internationale de l'énergie, elle, les voyait encore 28 % plus bas en novembre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un marché sans coussin",
+        "text": "Les réserves stratégiques américaines sont au plus bas depuis le début des relevés, en 1982. Quand les réserves sont minces, la moindre alerte fait bondir les prix, car il y a peu de barils pour compenser une coupure. C'est ce qu'on a vu ce 31 décembre."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Un baril moins cher en 2027 ?",
+        "text": "Les 29 analystes interrogés par Reuters attendent un excédent d'environ 2,5 millions de barils par jour. Cela devrait calmer les prix. Mais les carburants, comme le gazole, pourraient mettre plus de temps à redevenir abondants. Et une nouvelle escalade avec l'Iran remettrait ces prévisions en cause."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Euronews, avec l'AFP — Oil prices jump more than 5% as crude heads for biggest annual gain in five years, 31 décembre 2026",
+        "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+      },
+      {
+        "label": "Bloomberg, repris par Energy Connects — Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats, 31 décembre 2026",
+        "url": "https://www.energyconnects.com/news/oil/2026/december/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats/"
+      },
+      {
+        "label": "Reuters, repris par Yahoo Finance — Oil prices seen easing in 2027 as supply set to grow, 31 décembre 2026",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html"
+      },
+      {
+        "label": "The National — les exportations du Golfe selon l'Agence internationale de l'énergie, 11 décembre 2026",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-31",
+    "flashcards": [
+      {
+        "question": "Pourquoi des réserves de pétrole basses rendent-elles les prix plus nerveux ?",
+        "answer": "Il y a peu de barils pour compenser une coupure. La moindre alerte fait donc bondir les prix."
+      }
+    ]
+  },
+  {
+    "slug": "afrique-du-sud-les-sacs-plastiques-devront-etre-100-recycles-des-le-1er-janvier",
+    "title": "Afrique du Sud : les sacs plastiques devront être 100 % recyclés dès le 1er janvier",
+    "summary": "À partir du 1er janvier 2027, les sacs de caisse en plastique vendus en Afrique du Sud devront être faits uniquement de plastique recyclé. C'est la dernière marche d'une règle adoptée en 2021. Le 24 décembre 2026, le gouvernement a aussi proposé des contrôles plus stricts, car il faut encore pouvoir prouver ce que contient un sac.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La part de plastique recyclé exigée est passée de 50 % en 2023 à 75 % en 2025, puis à 100 % au 1er janvier 2027.",
+      "Une première infraction peut coûter jusqu'à 5 millions de rands d'amende ou cinq ans de prison.",
+      "Un projet publié le 24 décembre 2026 prévoit une autorisation pour chaque type de sac et une vérification par un organisme tiers."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Trois marches en quatre ans",
+        "text": "L'Afrique du Sud n'interdit pas le sac plastique. Elle impose ce qu'il contient. Depuis janvier 2023, les sacs de caisse et les sacs plats devaient compter au moins 50 % de plastique recyclé. Le seuil est monté à 75 % en 2025. Il passe à 100 % le 1er janvier 2027. La règle vaut pour les sacs fabriqués dans le pays comme pour les sacs importés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que « recyclé » veut dire ici",
+        "text": "Le texte vise le plastique dit « post-consommation » : une matière déjà utilisée par des ménages, des commerces ou des usines, et qui ne peut plus servir à son usage prévu. La définition est assez large. Elle inclut aussi les retours de la chaîne de distribution, et certaines chutes de fabrication si elles contiennent déjà du plastique recyclé de ce type."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des sanctions lourdes, des contrôles à renforcer",
+        "text": "Une première infraction expose à une amende allant jusqu'à 5 millions de rands ou à cinq ans de prison. En cas de récidive, le maximum monte à 10 millions de rands ou dix ans de prison. Le 24 décembre 2026, le ministre du Commerce, Parks Tau, a publié un projet complémentaire. Chaque type de sac devrait être autorisé. Les sacs porteraient un numéro d'autorisation et leur pourcentage de recyclé. Un organisme tiers vérifierait le tout. Ce n'est encore qu'une proposition."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des enseignes disent être prêtes",
+        "text": "Le fabricant Transpaco affirmait en octobre fournir déjà des sacs 100 % recyclés à la plupart de ses clients. Les distributeurs TFG et Boxer disent eux aussi respecter la norme. Ce sont des déclarations d'entreprises : les articles consultés ne donnent pas de bilan officiel de la conformité du marché."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi imposer du recyclé",
+        "text": "Recycler ne suffit pas si personne n'achète la matière obtenue. En obligeant les fabricants de sacs à en utiliser, l'État crée une demande garantie. C'est l'un des buts affichés du ministère de l'Environnement, avec la réduction des déchets envoyés en décharge. Le besoin est réel : en 2020, le pays a produit environ 1,55 million de tonnes de déchets plastiques et en a recyclé 301 000, soit à peu près un cinquième, selon un rapport du centre de recherche public CSIR cité par deux universitaires."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que la règle ne règle pas",
+        "text": "Un sac recyclé reste un sac plastique : jeté dans la nature, il pollue comme un autre. La règle agit sur la fabrication, pas sur le ramassage des déchets. Elle ne fixe pas non plus de baisse du nombre de sacs distribués. Son effet dépendra donc aussi de la collecte, qui relève des collectivités locales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bizcommunity — les sacs plastiques sud-africains devront être 100 % recyclés, 31 décembre 2026",
+        "url": "https://www.bizcommunity.com/article/south-africas-plastic-bag-regulations-require-100-recyclate-content-from-tomorrow-859783a"
+      },
+      {
+        "label": "Cape Business News — sacs plastiques : 100 % de contenu recyclé exigé en 2027, septembre 2026",
+        "url": "https://cbn.co.za/industry-news/recycling-waste-management-news/south-african-plastic-bag-regulations-100-recycled-content-required-by-2027/"
+      },
+      {
+        "label": "The Conversation Africa via AllAfrica — le recyclage du plastique en Afrique du Sud, novembre 2026",
+        "url": "https://allafrica.com/stories/202611200099.html"
+      },
+      {
+        "label": "Gouvernement sud-africain — communiqué du ministère de l'Environnement sur les règles des sacs plastiques, 18 avril 2021",
+        "url": "https://www.gov.za/speeches/amendments-plastic-bag-regulations-published-implementation-18-apr-2021-0000"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-24",
+    "flashcards": [
+      {
+        "question": "Quelle part de plastique recyclé les sacs de caisse sud-africains doivent-ils contenir au 1er janvier 2027 ?",
+        "answer": "100 %, contre 75 % depuis 2025 et 50 % depuis 2023."
+      },
+      {
+        "question": "Pourquoi imposer du plastique recyclé dans les sacs peut-il aider le recyclage ?",
+        "answer": "Parce que cela crée une demande garantie : recycler ne suffit pas si personne n'achète la matière obtenue."
+      }
+    ]
+  },
+  {
+    "slug": "bangladesh-fevrier-2016-81-millions-de-dollars-voles-a-une-banque-centrale",
+    "title": "Bangladesh, février 2016 : 81 millions de dollars volés à une banque centrale",
+    "summary": "Des pirates entrent dans le réseau de la banque centrale du Bangladesh et envoient de faux ordres de virement à la Réserve fédérale de New York. Ils visent 951 millions de dollars. Trente ordres sur trente-cinq sont bloqués, mais 81 millions finissent aux Philippines, en partie dans des casinos.",
+    "topic": "finance",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En février 2016, des pirates ont envoyé 35 faux ordres au nom de la banque centrale du Bangladesh. Cinq sont passés, pour 101 millions de dollars.",
+      "20 millions partis au Sri Lanka ont été récupérés. Les 81 autres sont allés aux Philippines, qui en ont rendu environ 15 en novembre 2016.",
+      "La justice américaine accuse un Nord-Coréen, présumé innocent. Dix ans après, le Bangladesh se bat encore pour récupérer le reste."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des ordres qui semblent vrais",
+        "text": "Une banque centrale garde souvent une partie de ses réserves à l'étranger. Celle du Bangladesh a un compte à la Réserve fédérale de New York. Pour déplacer cet argent, elle envoie des messages par Swift, le réseau que les banques utilisent pour se transmettre des ordres. Début février 2016, 35 ordres arrivent à New York. Ils portent les bons identifiants. Mais ils viennent de pirates."
+      },
+      {
+        "kind": "fait",
+        "heading": "Entrés par un simple courriel",
+        "text": "Selon le ministère américain de la Justice, le groupe a d'abord envoyé des courriels piégés à la banque. Une fois dans son réseau, il a atteint les ordinateurs reliés à Swift. Il n'a donc pas eu besoin de forcer la banque de New York. Il lui a suffi de parler à la place de son client."
+      },
+      {
+        "kind": "fait",
+        "heading": "Trente ordres bloqués, cinq acceptés",
+        "text": "Les pirates visaient 951 millions de dollars. New York bloque 30 ordres et en laisse passer cinq, pour 101 millions. Vingt millions partent au Sri Lanka. Une faute dans le nom du bénéficiaire éveille les soupçons et l'argent est récupéré. Les 81 millions restants arrivent aux Philippines, sur des comptes ouverts à la banque RCBC sous de fausses identités."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'argent passe par les casinos",
+        "text": "Une partie des fonds circule ensuite dans des casinos philippins, ce qui rend la piste difficile à suivre. Un organisateur de jeux en restitue environ 15 millions. En septembre 2016, un tribunal philippin les attribue au Bangladesh, qui les récupère en novembre. En 2019, une ancienne directrice d'agence de RCBC est la première personne condamnée dans l'affaire, pour blanchiment. Son avocat parle d'un bouc émissaire. La banque RCBC nie sa responsabilité et accuse la banque centrale du Bangladesh d'avoir mal protégé ses systèmes."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un suspect nord-coréen",
+        "text": "En septembre 2018, Washington rend publique une plainte pénale contre Park Jin Hyok, un programmeur nord-coréen. Il est accusé d'avoir fait partie du groupe de pirates Lazarus, relié par les enquêteurs à la Corée du Nord. Ce sont des accusations : le ministère rappelle qu'il est présumé innocent tant qu'un tribunal ne l'a pas condamné."
+      },
+      {
+        "kind": "fait",
+        "heading": "Dix ans après, l'affaire continue",
+        "text": "En septembre 2025, un tribunal de Dacca a ordonné la confiscation de 81 millions chez RCBC. Mais une décision prise au Bangladesh ne suffit pas à faire revenir l'argent. Une procédure se poursuit aux États-Unis. En août 2026, le Bangladesh avait refusé un accord portant sur la moitié de la somme."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce vol a changé",
+        "text": "Il éclaire les piratages de banques qui font encore l'actualité, à Singapour ou en Inde. Le maillon faible n'était pas Swift lui-même, mais un ordinateur connecté au réseau. En 2016, Swift a donc lancé un programme de sécurité pour ses clients, avec 16 contrôles obligatoires. L'affaire pose aussi une question toujours ouverte : quand un ordre a l'air authentique, jusqu'où la banque qui le reçoit doit-elle douter ?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministère américain de la Justice – Plainte contre Park Jin Hyok, 6 septembre 2018 (en anglais)",
+        "url": "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and"
+      },
+      {
+        "label": "Yahoo – La Fed de New York défend ses procédures, mai 2016 (en anglais)",
+        "url": "https://www.yahoo.com/tech/york-fed-defends-fund-transfer-bangladesh-heist-013933346--sector.html"
+      },
+      {
+        "label": "Radio Free Asia – Bangladesh Sues Philippine Bank, février 2019 (en anglais)",
+        "url": "https://www.rfa.org/english/news/korea/sues-02042019143458.html"
+      },
+      {
+        "label": "Inside Asian Gaming – Décision de la justice de New York, janvier 2023 (en anglais)",
+        "url": "https://asgam.com/2023/01/17/us-court-denies-motion-to-dismiss-complaint-against-bank-over-2016-cyberheist-that-saw-us81-million-lost-to-philippines-casinos/"
+      },
+      {
+        "label": "Dhaka Tribune – Un tribunal ordonne la saisie des 81 millions, septembre 2025 (en anglais)",
+        "url": "https://www.dhakatribune.com/business/392024/court-orders-81m-to-be-seized-from-filipino-bank"
+      },
+      {
+        "label": "The Business Standard – Le point sur la procédure, août 2026 (en anglais)",
+        "url": "https://www.tbsnews.net/bangladesh/cenbank-ends-us-law-firms-contract-reserve-theft-case-1528891"
+      },
+      {
+        "label": "Swift – Contrôles de sécurité obligatoires, 27 septembre 2016 (en anglais)",
+        "url": "https://www.swift.com/insights/press-releases/swift-introduces-mandatory-customer-security-requirements-and-an-associated-assurance-framework"
+      },
+      {
+        "label": "The Daily Star – Un tribunal philippin ordonne la restitution de 15 millions, septembre 2016 (en anglais)",
+        "url": "https://www.thedailystar.net/node/1286389"
+      },
+      {
+        "label": "Dhaka Tribune – Le Bangladesh récupère 15,25 millions, novembre 2016 (en anglais)",
+        "url": "https://www.dhakatribune.com/bangladesh/9502/bangladesh-retrieves-15.25m-cyber-heist-fund"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "À quoi sert le réseau Swift ?",
+        "answer": "Les banques l'utilisent pour se transmettre des ordres, par exemple pour déplacer de l'argent."
+      },
+      {
+        "question": "Combien les pirates ont-ils obtenu lors du vol de la banque centrale du Bangladesh en 2016 ?",
+        "answer": "101 millions de dollars sont partis. 20 millions ont été récupérés au Sri Lanka. 81 millions sont allés aux Philippines, qui en ont rendu environ 15."
+      },
+      {
+        "question": "Comment les pirates sont-ils entrés dans la banque centrale du Bangladesh ?",
+        "answer": "Par des courriels piégés, puis en atteignant les ordinateurs reliés à Swift."
+      },
+      {
+        "question": "Qu'a fait Swift après le vol de 2016 ?",
+        "answer": "Il a lancé un programme de sécurité pour ses clients, avec 16 contrôles obligatoires."
+      }
+    ]
+  },
+  {
+    "slug": "etats-unis-1943-la-piece-d-un-cent-passe-a-l-acier-pour-garder-le-cuivre-des",
+    "title": "États-Unis, 1943 : la pièce d'un cent passe à l'acier pour garder le cuivre des obus",
+    "summary": "En pleine guerre, le cuivre manque pour les munitions. Washington le retire de sa plus petite pièce et frappe plus d'un milliard de cents en acier zingué. Ils rouillent et se confondent avec une autre pièce : l'essai ne dure qu'un an.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "En décembre 1942, le Congrès autorise la Monnaie à chercher d'autres matières pour le cent. La frappe en acier recouvert de zinc commence le 27 février 1943.",
+      "Plus d'un milliard de pièces sortent de trois ateliers. Le cuivre épargné équivaut à 1,25 million d'obus, selon le Musée national de la Seconde Guerre mondiale.",
+      "Le public se plaint de la rouille et de la confusion avec la pièce de dix cents. Dès 1944, on refait des cents avec des douilles récupérées."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Le cuivre part à la guerre",
+        "text": "Avant la guerre, la pièce d'un cent est en bronze, un alliage composé à 95 % de cuivre. Or il faut du cuivre pour les munitions. En décembre 1942, le Congrès autorise la Monnaie américaine à changer de matière."
+      },
+      {
+        "kind": "fait",
+        "heading": "Du verre à l'acier",
+        "text": "Les essais ont commencé dès 1941. Des industriels de la chimie et du verre, comme DuPont ou Blue Ridge Glass, y participent. Blue Ridge fabrique même un cent en verre. L'acier finit par l'emporter, avec une fine couche de zinc pour retarder la rouille. La production démarre le 27 février 1943."
+      },
+      {
+        "kind": "fait",
+        "heading": "Plus d'un milliard de pièces",
+        "text": "Les ateliers de Philadelphie, Denver et San Francisco s'y mettent tous. Philadelphie en frappe à elle seule 684 628 670. Selon le Musée national américain de la Seconde Guerre mondiale, l'opération libère assez de cuivre pour 1,25 million d'obus d'artillerie."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une pièce qui rouille",
+        "text": "Neuve, la pièce est si blanche qu'on la prend pour un « dime », qui vaut dix fois plus. Usée, elle devient terne. Le métal est mal protégé sur la tranche, là où la découpe traverse le zinc, et il rouille vite dans les poches. Les plaintes s'accumulent. De 1944 à 1946, la Monnaie récupère des douilles d'obus pour refaire des cents, puis revient à la recette d'avant-guerre."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'erreur qui vaut une fortune",
+        "text": "Quelques pièces de 1943 sont pourtant en cuivre. Des flans de l'ancien modèle seraient restés dans les machines au moment du changement. On en connaît environ 40, d'après la Monnaie américaine. L'une d'elles s'est vendue 82 500 dollars en 1996. Pour repérer un faux grossier, un aimant suffit : il attire l'acier, pas le cuivre."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "À partir du 1er janvier 2027, les États-Unis taxent à 15 % le cuivre raffiné importé, au nom de la sécurité nationale. En 1943, ils cherchaient déjà à protéger ce métal, mais autrement : en s'en passant là où c'était possible. L'épisode montre qu'un État peut changer la matière d'un objet courant quand il le faut. Il montre aussi qu'un remplaçant a ses défauts, et que l'ancien métal revient dès que la pression baisse."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Monnaie des États-Unis – What's So Special About the 1943 Copper Penny?",
+        "url": "https://www.usmint.gov/news/press-releases/19990308-special-1943-copper-penny"
+      },
+      {
+        "label": "CoinWeek – 1943 Lincoln Steel Cent, history and value",
+        "url": "https://coinweek.com/1943-lincoln-steel-cent-history-value/"
+      },
+      {
+        "label": "PCGS – Why Was the 1943 Steel Cent Made?",
+        "url": "https://www.pcgs.com/news/why-was-the-1943-steel-cent-made"
+      },
+      {
+        "label": "Wikipédia (en anglais) – 1943 steel cent",
+        "url": "https://en.wikipedia.org/wiki/1943_steel_cent"
+      },
+      {
+        "label": "Maison-Blanche – mesures sur le cuivre raffiné, 30 décembre 2026",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+      },
+      {
+        "label": "Musée national américain de la Seconde Guerre mondiale – US Money in World War II",
+        "url": "https://www.nationalww2museum.org/war/articles/united-states-money-in-world-war-ii"
+      },
+      {
+        "label": "PCGS CoinFacts – cent en acier de 1943, Philadelphie",
+        "url": "https://www.pcgs.com/coinfacts/coin/detail/2711"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "obus-epargnes",
+        "kind": "stat",
+        "headline": "Le cuivre des petites pièces, l'équivalent de 1,25 million d'obus",
+        "source": {
+          "label": "Musée national américain de la Seconde Guerre mondiale – US Money in World War II",
+          "url": "https://www.nationalww2museum.org/war/articles/united-states-money-in-world-war-ii"
+        },
+        "asOf": "1943-12-31",
+        "imageQuery": "artillery shells factory 1943",
+        "measure": {
+          "value": 1.25,
+          "unit": "million d'obus",
+          "label": "Production permise par le cuivre épargné",
+          "scope": "Obus d'artillerie américains",
+          "period": "Seconde Guerre mondiale",
+          "decimals": 2
+        },
+        "context": "Estimation donnée par le Musée national américain de la Seconde Guerre mondiale."
+      },
+      {
+        "id": "cents-philadelphie",
+        "kind": "stat",
+        "headline": "Un seul atelier a frappé des centaines de millions de cents en acier",
+        "source": {
+          "label": "PCGS CoinFacts – cent en acier de 1943, Philadelphie",
+          "url": "https://www.pcgs.com/coinfacts/coin/detail/2711"
+        },
+        "asOf": "1943-12-31",
+        "imageQuery": "1943 steel cent",
+        "measure": {
+          "value": 684628670,
+          "unit": "pièces",
+          "label": "Cents en acier zingué frappés",
+          "scope": "Atelier de Philadelphie",
+          "period": "1943",
+          "decimals": 0
+        },
+        "context": "Avec Denver et San Francisco, le total dépasse un milliard."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Pourquoi les États-Unis ont-ils frappé des cents en acier en 1943 ?",
+        "answer": "Pour garder le cuivre, dont l'armée avait besoin pour ses munitions."
+      },
+      {
+        "question": "De quoi était recouvert le cent américain en acier de 1943 ?",
+        "answer": "D'une fine couche de zinc, destinée à retarder la rouille."
+      },
+      {
+        "question": "Quels défauts le public reprochait-il au cent en acier ?",
+        "answer": "Il rouillait vite et on le confondait avec le dime, la pièce de dix cents."
+      },
+      {
+        "question": "Avec quoi a-t-on refait des cents américains de 1944 à 1946 ?",
+        "answer": "Avec des douilles d'obus récupérées."
+      },
+      {
+        "question": "Pourquoi certains cents de 1943 en cuivre valent-ils très cher ?",
+        "answer": "Parce qu'on n'en connaît qu'environ 40, sans doute frappés par erreur."
+      }
+    ]
+  },
+  {
+    "slug": "irlande-4-mars-2002-quinze-centimes-par-sac-plastique-et-les-caisses-changent-en",
+    "title": "Irlande, 4 mars 2002 : quinze centimes par sac plastique, et les caisses changent en un an",
+    "summary": "L'Irlande distribuait 1,2 milliard de sacs plastiques par an. Une petite taxe payée à la caisse fait chuter leur usage d'environ 90 %. Plus de vingt ans après, l'effet tient pour les sacs de caisse. Pour les sachets très fins, souvent exemptés, on ne sait pas vraiment.",
+    "topic": "recyclage",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le 4 mars 2002, chaque sac plastique distribué en caisse coûte 15 centimes au client. L'usage passe de 328 à 21 sacs par personne.",
+      "L'habitude revient un peu : 31 sacs par personne en 2006. Le gouvernement relève la taxe à 22 centimes en 2007.",
+      "En 2024, l'Irlande ne compte plus qu'un sac de 15 à 49 microns par habitant. L'usage des sachets très fins, lui, est mal mesuré."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Des sacs gratuits, partout",
+        "text": "Avant la taxe, les magasins irlandais donnent environ 1,2 milliard de sacs par an, soit 328 par habitant. La plupart sont importés. En 2001, ils représentent environ 5 % des détritus relevés dans le pays."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une taxe que l'on voit",
+        "text": "Une étude commandée par l'État conseille une taxe discrète, d'environ 3,5 centimes, payée par les fabricants. Le ministre de l'Environnement, Noel Dempsey, choisit l'inverse : 15 centimes, payés par le client, à la caisse. Les commerçants craignent d'être accusés de gonfler les prix. Les bouchers s'inquiètent pour l'hygiène. Les sacs pour aliments en vrac seront exemptés s'ils respectent une taille maximale."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un an après",
+        "text": "La taxe entre en vigueur le 4 mars 2002. À la fin de l'année, l'usage est tombé à 21 sacs par personne. Une étude universitaire parle d'une baisse de l'ordre de 90 %. Gérer la taxe coûte peu, environ 3 % des recettes, car elle passe par le circuit de la TVA. En 2003, un sondage trouve 91 % d'opinions favorables."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'habitude revient, la taxe monte",
+        "text": "L'effet s'émousse. En 2006, on remonte à 31 sacs par personne. Le 1er juillet 2007, la taxe passe donc à 22 centimes. À la fin de 2016, l'État estime l'usage à 8 sacs par personne. L'argent alimente un fonds pour l'environnement : environ 200 millions d'euros entre 2002 et 2013."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que l'on mesure mal",
+        "text": "Selon Eurostat, l'Irlande ne compte plus en 2024 qu'un sac de 15 à 49 microns d'épaisseur par habitant. Pour les sachets de moins de 15 microns, la prudence s'impose : Eurostat affiche exactement 229,5 millions d'unités chaque année de 2018 à 2024. Un nombre aussi figé ressemble à une estimation reconduite, pas à un comptage. On ne peut donc pas dire si leur usage monte ou baisse. Or les sachets pour aliments en vrac échappent à la taxe s'ils sont assez petits. Autre limite : les sacs en papier ne sont pas taxés."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "L'Europe cherche toujours à réduire ses emballages. Le cas irlandais montre qu'un prix faible, mais visible, peut changer un geste quotidien en moins d'un an. Il montre aussi que l'effet peut s'user, et qu'une exemption laisse une partie des sacs hors du regard. Une nuance : la taxe visait d'abord les détritus. Elle ne dit pas si les sacs réutilisables ou en papier qui ont pris le relais polluent moins."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parlement irlandais – réponse sur la taxe sur les sacs plastiques, 23 mai 2017",
+        "url": "https://www.oireachtas.ie/en/debates/question/2017-05-23/593/"
+      },
+      {
+        "label": "Parlement irlandais – réponse sur la taxe sur les sacs plastiques, 25 octobre 2005",
+        "url": "https://www.oireachtas.ie/en/debates/question/2005-10-25/550/"
+      },
+      {
+        "label": "Convery, McDonnell et Ferreira, Environmental and Resource Economics – étude de la taxe irlandaise",
+        "url": "https://link.springer.com/article/10.1007/s10640-006-9059-2"
+      },
+      {
+        "label": "Institut pour une politique européenne de l'environnement (IEEP) – Plastic bag levy in Ireland",
+        "url": "https://ieep.eu/uploads/articles/attachments/0817a609-f2ed-4db0-8ae0-05f1d75fbaa4/IE%20Plastic%20Bag%20Levy%20final.pdf"
+      },
+      {
+        "label": "Eurostat – consommation de sacs en plastique légers, données 2024",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspcb/default/table"
+      }
+    ],
+    "kind": "recit",
+    "flashcards": [
+      {
+        "question": "Combien coûtait un sac plastique en caisse en Irlande à partir du 4 mars 2002 ?",
+        "answer": "Quinze centimes d'euro, payés par le client."
+      },
+      {
+        "question": "Quel a été l'effet immédiat de la taxe irlandaise sur les sacs plastiques ?",
+        "answer": "L'usage est tombé de 328 à 21 sacs par personne et par an."
+      },
+      {
+        "question": "Pourquoi l'Irlande a-t-elle relevé sa taxe sur les sacs en 2007 ?",
+        "answer": "Parce que l'usage remontait : 31 sacs par personne en 2006."
+      },
+      {
+        "question": "Pourquoi connaît-on mal l'usage des sachets très fins en Irlande ?",
+        "answer": "Eurostat affiche exactement le même nombre chaque année de 2018 à 2024 : cela ressemble à une estimation reconduite, pas à un comptage."
+      },
+      {
+        "question": "Quel était le premier but de la taxe irlandaise sur les sacs ?",
+        "answer": "Réduire les détritus dans la nature."
+      }
+    ]
+  },
+  {
+    "slug": "vallee-de-la-meuse-decembre-1930-cinq-jours-de-brouillard-plus-de-60-morts",
+    "title": "Vallée de la Meuse, décembre 1930 : cinq jours de brouillard, plus de 60 morts",
+    "summary": "Près de Liège, un brouillard froid stagne au-dessus des usines et des gens meurent en quelques heures. On accuse la météo, la grippe, même des gaz de guerre. L'enquête finit par désigner les fumées de charbon, mais aucune usine n'est jugée responsable.",
+    "topic": "environnement",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Dans la première semaine de décembre 1930, plus de 60 personnes meurent entre Huy et Seraing, en Belgique. Engis est la commune la plus touchée.",
+      "Les experts concluent que des composés soufrés issus du charbon, piégés par la météo, sont les principaux responsables. Une autre thèse, celle du fluor, a été défendue en 1937.",
+      "Aucune usine n'est poursuivie. Les autorités créent une alerte météo et retouchent les règles de contrôle, sans imposer de baisse durable de la pollution."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un brouillard qui brûle la gorge",
+        "text": "Début décembre 1930, le brouillard couvre une bonne partie de l'Europe de l'Ouest. Entre Huy et Liège, il est différent. Les habitants toussent, suffoquent, vomissent. Le bétail tombe malade aussi, et des éleveurs le mènent sur les hauteurs. Les 4 et 5 décembre, plus de 60 personnes meurent, surtout des gens âgés ou déjà fragiles. Les autorités n'ont jamais donné de bilan définitif."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une vallée remplie d'usines",
+        "text": "Sur une vingtaine de kilomètres se serrent huit usines à zinc, six cokeries, cinq aciéries, deux usines d'engrais et de nombreux charbonnages. Ces jours-là, il n'y a presque pas de vent."
+      },
+      {
+        "kind": "fait",
+        "heading": "La météo d'abord accusée",
+        "text": "Dès le 6 décembre, un responsable sanitaire de la province attribue les décès au brouillard et au froid. D'autres parlent de grippe, d'un volcan ou d'obus à gaz allemands. Le médecin Pierre Nolf réplique : « Le brouillard pur ne peut tuer personne. » Dans la presse, les soupçons se tournent vers les usines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Ce que trouvent les experts",
+        "text": "Le parquet de Liège ouvre une enquête, avec autopsies d'hommes et d'animaux. Le professeur Jean Firket publie les conclusions en 1931. Une inversion de température, avec de l'air froid bloqué sous de l'air plus doux, a retenu les fumées au sol. Les experts mettent surtout en cause les composés soufrés du charbon. Ils estiment que 71 tonnes de dioxyde de soufre et plus de 210 tonnes de poussières étaient rejetées chaque jour, un chiffre sans doute sous-évalué."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un débat, pas de coupable",
+        "text": "En 1937, le Danois Kaj Roholm défend une autre piste : des gaz fluorés sortis des usines. La justice, elle, prononce un non-lieu pour toute usine déterminée. Les suites restent limitées. L'Institut météorologique avertit désormais par télégramme les communes et les industriels quand les mêmes conditions reviennent. Un arrêté royal du 10 août 1933 modifie aussi le contrôle des usines : un bourgmestre ne peut demander l'arrêt d'une usine pour raison de santé publique sans le rapport préalable d'un fonctionnaire technique."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'avertissement pour Londres",
+        "text": "D'après le Brussels Times, le rapport de 1931 prévenait qu'un épisode semblable à Londres ferait plus de 3 000 morts. En décembre 1952, le grand smog londonien en tue entre 4 000 et 12 000, selon les estimations."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi cette histoire éclaire l'actualité",
+        "text": "La pollution de l'air tue toujours en Europe, mais de façon plus diffuse. L'Agence européenne pour l'environnement attribue environ 222 000 décès prématurés aux particules fines dans l'Union européenne en 2024. Le chiffre baisse nettement depuis 2005. En 1930, il avait fallu des morts groupées pour qu'on regarde les cheminées. Aujourd'hui, ce sont les statistiques qui rendent ces morts visibles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Université de Liège (ORBi) – Première semaine de décembre 1930, un brouillard…",
+        "url": "https://orbi.uliege.be/bitstream/2268/323657/1/Premiere_semaine_de_decembre_1930_un_bro.pdf"
+      },
+      {
+        "label": "Université de Liège (ORBi) – Brouillards mortels de la vallée de la Meuse",
+        "url": "https://orbi.uliege.be/bitstream/2268/323658/1/Brouillards_mortels_de_la_vallee_de_la_M.pdf"
+      },
+      {
+        "label": "Nature, décembre 1930 – note sur le brouillard de la Meuse",
+        "url": "https://www.nature.com/articles/126940b0.pdf"
+      },
+      {
+        "label": "The Brussels Times – The mysterious Meuse Valley fog disaster",
+        "url": "https://www.brusselstimes.com/belgium/820683/today-in-history-the-mysterious-meuse-valley-fog-disaster/"
+      },
+      {
+        "label": "Wikipédia (en anglais) – 1930 Meuse Valley fog",
+        "url": "https://en.wikipedia.org/wiki/1930_Meuse_Valley_fog"
+      },
+      {
+        "label": "Agence européenne pour l'environnement – décès attribuables aux particules fines, 23 novembre 2026",
+        "url": "https://www.eea.europa.eu/en/newsroom/news/updated-data-shows-over-220-000-premature-deaths-attributable-to-fine-particle-air-pollution"
+      }
+    ],
+    "kind": "recit",
+    "dataCards": [
+      {
+        "id": "piege-dans-la-vallee",
+        "kind": "explication",
+        "headline": "Comment la vallée s'est transformée en piège à fumées",
+        "source": {
+          "label": "Université de Liège (ORBi) – Première semaine de décembre 1930, un brouillard…",
+          "url": "https://orbi.uliege.be/bitstream/2268/323657/1/Premiere_semaine_de_decembre_1930_un_bro.pdf"
+        },
+        "asOf": "1931-12-31",
+        "imageQuery": "valley fog temperature inversion",
+        "steps": [
+          {
+            "label": "Les usines",
+            "text": "Zinc, acier, coke et engrais se concentrent sur une vingtaine de kilomètres.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le temps",
+            "text": "Un anticyclone s'installe, avec des vents très faibles.",
+            "nature": "fait"
+          },
+          {
+            "label": "Le couvercle",
+            "text": "Une inversion de température retient l'air froid et les fumées au fond de la vallée.",
+            "nature": "fait"
+          },
+          {
+            "label": "Les victimes",
+            "text": "Les plus fragiles s'étouffent : plus de 60 morts, surtout les 4 et 5 décembre.",
+            "nature": "fait"
+          }
+        ],
+        "layout": "sequence"
+      },
+      {
+        "id": "particules-fines-2024",
+        "kind": "stat",
+        "headline": "La pollution de l'air tue encore, loin des regards",
+        "source": {
+          "label": "Agence européenne pour l'environnement – décès attribuables aux particules fines, 23 novembre 2026",
+          "url": "https://www.eea.europa.eu/en/newsroom/news/updated-data-shows-over-220-000-premature-deaths-attributable-to-fine-particle-air-pollution"
+        },
+        "asOf": "2024-12-31",
+        "imageQuery": "air quality monitoring station",
+        "measure": {
+          "value": 222000,
+          "unit": "décès prématurés",
+          "label": "Attribués aux particules fines PM2,5",
+          "scope": "Union européenne à 27",
+          "period": "2024",
+          "decimals": 0
+        },
+        "context": "Estimation de l'Agence européenne pour l'environnement, au-dessus du seuil de l'OMS de 5 µg/m³."
+      }
+    ],
+    "flashcards": [
+      {
+        "question": "Que s'est-il passé dans la vallée de la Meuse en décembre 1930 ?",
+        "answer": "Un brouillard mêlé de fumées d'usines a tué plus de 60 personnes près de Liège."
+      },
+      {
+        "question": "Qu'est-ce qu'une inversion de température ?",
+        "answer": "De l'air froid reste bloqué au sol sous de l'air plus doux, ce qui retient les fumées."
+      },
+      {
+        "question": "Quels polluants les experts belges ont-ils mis en cause en 1931 ?",
+        "answer": "Surtout les composés soufrés produits par la combustion du charbon."
+      },
+      {
+        "question": "Une usine a-t-elle été condamnée après le brouillard de la Meuse ?",
+        "answer": "Non. La justice a prononcé un non-lieu pour toute usine déterminée."
+      },
+      {
+        "question": "Combien de décès les particules fines ont-elles causés dans l'UE en 2024 ?",
+        "answer": "Environ 222 000 décès prématurés, selon l'Agence européenne pour l'environnement."
+      }
+    ]
+  },
+  {
     "slug": "nigeria-apres-un-crash-qui-a-tue-cinq-personnes-la-compagnie-xejet-cloue-ses",
     "title": "Nigeria : après un crash qui a tué cinq personnes, la compagnie XEJet cloue ses avions",
     "summary": "La compagnie nigériane XEJet a suspendu tous ses vols réguliers le 30 décembre 2026. Deux jours plus tôt, l'un de ses avions s'était écrasé près d'Owerri, dans le sud-est du pays. Les cinq membres d'équipage sont morts, la dernière à l'hôpital. Il n'y avait aucun passager. La cause reste inconnue.",

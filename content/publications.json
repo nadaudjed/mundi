@@ -1,5 +1,436 @@
 [
   {
+    "slug": "artemis-iii-la-fusee-attend-au-pas-de-tir-son-test-anti-fuites-des-le-6-janvier",
+    "title": "Artemis III : la fusée attend au pas de tir son test anti-fuites, dès le 6 janvier",
+    "summary": "Le 28 décembre 2026, la NASA a amené au pas de tir une version raccourcie de sa fusée lunaire SLS. Au plus tôt le 6 janvier, elle la remplira de carburant glacé et jouera un compte à rebours presque complet, sans allumer les moteurs. But : vérifier de nouveaux raccords, après des fuites d'hydrogène qui ont gêné les deux premières missions Artemis.",
+    "topic": "sciences-societe",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La fusée est arrivée au pas de tir 39B, en Floride, après environ dix heures de trajet.",
+      "Le compte à rebours s'arrêtera 30 secondes avant un décollage fictif, puis repartira de 10 minutes.",
+      "Les nouveaux raccords utilisent deux joints au lieu d'un pour mieux retenir l'hydrogène."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Une fusée sans sa pointe",
+        "text": "L'engin sorti de son hangar le 28 décembre n'est pas complet. Il réunit le grand réservoir central et les deux propulseurs à poudre fixés sur ses côtés. Il manque le vaisseau Orion, où s'installeront les astronautes. Le trajet jusqu'au pas de tir 39B, au centre spatial Kennedy, fait 4,2 miles, soit un peu moins de 7 km. Il a duré environ dix heures."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'hydrogène, un passager difficile",
+        "text": "La fusée brûle de l'hydrogène liquide, un carburant très froid dont les molécules minuscules s'échappent par la moindre fente. En septembre 2022, une fuite a fait annuler une tentative de lancement d'Artemis I. En février 2026, une autre a interrompu une répétition d'Artemis II, un peu plus de cinq minutes avant la fin. Les deux missions ont fini par décoller."
+      },
+      {
+        "kind": "fait",
+        "heading": "Deux joints au lieu d'un",
+        "text": "Les fuites venaient du même endroit : les raccords qui relient les tuyaux du sol à la base de la fusée, et qui se détachent au décollage. Ils ont été redessinés avec deux joints de tailles différentes. Selon un ingénieur de la NASA, l'ancien modèle exigeait un alignement très précis ; le nouveau tolère mieux les écarts."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un décollage joué pour de faux",
+        "text": "Le test commencera par l'arrivée de l'équipe, près de 33 heures avant l'heure fictive du lancement. Après le remplissage viendront les dix dernières minutes, les plus délicates. À 30 secondes de la fin, le système au sol passera la main à un système automatique. Le test doit vérifier ce passage, puis le chronomètre s'arrêtera. Il sera ensuite remis à 10 minutes pour d'autres essais. Les moteurs ne s'allumeront pas."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Pourquoi tester si tôt",
+        "text": "Trouver une fuite maintenant coûte moins cher qu'au dernier moment, avec quatre astronautes prêts à partir. Les raccords n'ont encore jamais été essayés avec le vrai froid, le vrai débit et la vraie pression. Et la fusée incomplète suffit, car la partie à vérifier se trouve tout en bas."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une mission qui n'ira pas sur la Lune",
+        "text": "Artemis III doit partir en 2027 pour environ quatorze jours autour de la Terre. Randy Bresnik, Andre Douglas, Frank Rubio et l'Italien Luca Parmitano s'entraîneront à amarrer Orion à des versions d'essai des engins lunaires de Blue Origin et SpaceX. Le retour d'astronautes sur la Lune est prévu à partir d'Artemis IV, en 2028."
+      },
+      {
+        "kind": "hypothese",
+        "heading": "Et si ça fuit encore ?",
+        "text": "Une fuite limitée ne serait pas forcément un échec : le test sert à la mesurer. La NASA dit pouvoir revenir à l'ancien raccord si besoin. Mais de nouvelles réparations pourraient décaler le calendrier de 2027. La date du 6 janvier peut elle aussi glisser, par exemple à cause de la météo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — Le compte à rebours du test de remplissage d'Artemis III expliqué (en anglais), 30 décembre 2026",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      },
+      {
+        "label": "NASA — Sortie de la fusée SLS raccourcie d'Artemis III (en anglais), 31 décembre 2026",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+      },
+      {
+        "label": "CBS News — La fusée lunaire de la NASA au pas de tir pour un test (en anglais), 28 décembre 2026",
+        "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/"
+      },
+      {
+        "label": "International Business Times UK — Test de la réparation des fuites d'hydrogène (en anglais)",
+        "url": "https://www.ibtimes.co.uk/nasa-artemis-iii-rocket-hydrogen-leak-test-1841748"
+      }
+    ],
+    "kind": "actualite",
+    "eventDate": "2026-12-28",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'hydrogène liquide fuit-il facilement d'une fusée ?",
+        "answer": "Parce que ses molécules sont minuscules et s'échappent par la moindre fente, surtout aux raccords."
+      }
+    ]
+  },
+  {
+    "slug": "annee-bissextile-pourquoi-2000-a-eu-son-29-fevrier-mais-2100-ne-l-aura-pas",
+    "title": "Année bissextile : pourquoi 2000 a eu son 29 février, mais 2100 ne l'aura pas",
+    "summary": "Un 29 février tous les quatre ans : la règle paraît simple, mais elle est fausse trois fois en quatre siècles. L'année des saisons dure environ 365,2422 jours, pas 365,25. Pour ne pas laisser le printemps glisser dans le calendrier, la réforme de 1582 a supprimé quelques jours bissextiles. 2100 sera la prochaine année concernée.",
+    "topic": "sciences-societe",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "L'année des saisons dure environ 365,2422 jours. Sans jour ajouté, le calendrier se décalerait d'environ 24 jours par siècle.",
+      "Une année divisible par 4 est bissextile, sauf si elle finit un siècle sans être divisible par 400 : 2000 l'était, 2100 ne le sera pas.",
+      "Sur 400 ans, 97 années bissextiles donnent une moyenne de 365,2425 jours. L'écart restant est d'environ un jour en 3 300 ans."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "La Terre ne compte pas en jours entiers",
+        "text": "Le calendrier compte des jours entiers. Les saisons, non. Entre deux printemps, il s'écoule en moyenne 365 jours, 5 heures, 48 minutes et environ 45 secondes, soit 365,2422 jours. Les astronomes parlent d'année tropique. Avec des années de 365 jours tout rond, on perdrait près de six heures à chaque fois. Au bout d'un siècle, le décalage atteindrait environ 24 jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "L'idée de Jules César : un jour tous les quatre ans",
+        "text": "En 46 avant notre ère, Jules César introduit le calendrier julien. Il ajoute un jour tous les quatre ans. L'année dure alors 365,25 jours en moyenne. C'est presque juste, mais un peu trop long : 11 minutes et 14 secondes de trop par an. Cela semble minuscule. Pourtant, en 400 ans, l'erreur atteint environ trois jours."
+      },
+      {
+        "kind": "fait",
+        "heading": "1582 : dix jours disparaissent",
+        "text": "Au XVIe siècle, le printemps commence vers le 11 mars au lieu du 21. Le pape Grégoire XIII corrige le calendrier en deux temps. D'abord, il rattrape le retard : le lendemain du jeudi 4 octobre 1582 devient le vendredi 15 octobre. Ensuite, il change la règle pour éviter que le problème revienne."
+      },
+      {
+        "kind": "fait",
+        "heading": "La règle complète, en trois questions",
+        "text": "L'année est-elle divisible par 4 ? Si non, elle n'est pas bissextile : c'est le cas de 2027. Si oui, termine-t-elle un siècle, comme 1900 ou 2100 ? Si non, elle est bissextile, comme 2028. Si oui, il reste une question : est-elle divisible par 400 ? 1600 et 2000 le sont, donc elles ont eu leur 29 février. 1700, 1800 et 1900 ne le sont pas, et 2100 non plus."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Un petit calcul pour vérifier",
+        "text": "Avec un jour ajouté tous les quatre ans, on aurait 100 années bissextiles en 400 ans. La règle de 1582 en retire trois. Il en reste 97. On divise 97 par 400 et on trouve 0,2425. L'année moyenne du calendrier dure donc 365,2425 jours, contre 365,2422 pour les saisons. L'écart est de moins d'une demi-minute par an."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un calendrier très bon, mais pas parfait",
+        "text": "Cette demi-minute finit par compter. Selon l'Observatoire naval américain, le calendrier aura environ un jour de décalage après quelque 3 300 ans. De plus, la durée de l'année tropique varie elle-même lentement. Autre détail : le printemps ne tombe pas toujours le 21 mars. Aux XIXe et XXe siècles, il a commencé le 20 ou le 21. En 2044, ce sera le 19 mars."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Observatoire naval américain (USNO) – Les années bissextiles (en anglais)",
+        "url": "https://aa.usno.navy.mil/faq/leap_years"
+      },
+      {
+        "label": "IMCCE, Observatoire de Paris – Calendriers, saisons et année tropique",
+        "url": "https://promenade.imcce.fr/fr/pages4/438.html"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Combien de jours dure l'année des saisons, ou année tropique ?",
+        "answer": "Environ 365,2422 jours, soit un peu moins de 365 jours et 6 heures."
+      },
+      {
+        "question": "Quand une année qui termine un siècle est-elle bissextile ?",
+        "answer": "Seulement si elle est divisible par 400. 2000 l'était, 2100 ne le sera pas."
+      },
+      {
+        "question": "Pourquoi dix jours ont-ils disparu du calendrier en 1582 ?",
+        "answer": "Pour ramener le début du printemps vers le 21 mars, car le calendrier de Jules César s'était décalé."
+      },
+      {
+        "question": "Combien y a-t-il d'années bissextiles en 400 ans dans le calendrier actuel ?",
+        "answer": "97, et non 100 : la règle de 1582 en retire trois."
+      }
+    ]
+  },
+  {
+    "slug": "beryllium-le-metal-des-miroirs-de-webb-precieux-et-dangereux-a-respirer",
+    "title": "Béryllium : le métal des miroirs de Webb, précieux et dangereux à respirer",
+    "summary": "Il est léger, très rigide et garde sa forme dans le froid de l'espace : le béryllium porte les miroirs du télescope James Webb. Le monde n'en extrait qu'environ 430 tonnes par an, dont plus de la moitié aux États-Unis. Mais ses poussières peuvent causer une maladie des poumons qu'on ne sait pas guérir.",
+    "topic": "materiaux-critiques",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Le monde a extrait environ 430 tonnes de béryllium en 2025, selon une estimation américaine, dont 230 tonnes aux États-Unis.",
+      "Environ 65 % du béryllium sert à des alliages avec le cuivre, pour des contacts, des connecteurs et des interrupteurs.",
+      "Respirer ses poussières peut provoquer une maladie chronique des poumons, sans remède, et le cancer du poumon."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un miroir qui ne se déforme pas à -220 °C",
+        "text": "Le grand miroir du télescope James Webb est fait de 18 morceaux en béryllium. Chacun mesure 1,32 mètre de large et ne pèse qu'environ 20 kilos. La Nasa a choisi ce métal parce qu'il est très solide pour son poids. Surtout, il garde sa forme quand la température change, et Webb travaille à environ -220 °C. Le béryllium ne sert pas de surface brillante : une très fine couche d'or renvoie la lumière infrarouge."
+      },
+      {
+        "kind": "fait",
+        "heading": "Le plus souvent, on le cache dans du cuivre",
+        "text": "Les miroirs sont une exception. Environ 65 % du béryllium sert à fabriquer des alliages avec du cuivre, selon le service géologique de Finlande. On les trouve dans des contacts, des connecteurs, des interrupteurs ou des relais. D'autres pièces vont aux avions et aux satellites. Sous forme de céramique, il entre aussi dans des radars et des appareils médicaux. Il laisse enfin passer les rayons X, d'où des fenêtres en métal pur pour ces machines."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un tout petit marché, dominé par les États-Unis",
+        "text": "En 2025, les mines du monde ont produit environ 430 tonnes de béryllium, selon l'estimation du service géologique américain. Les États-Unis en ont fourni 230 tonnes. Le Brésil suit avec 80 tonnes, puis la Chine avec 77 et le Nigeria avec 40. La seule source américaine est un gisement de l'Utah, Spor Mountain. On y exploite un minéral appelé bertrandite."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi l'Europe le juge critique",
+        "text": "Le béryllium figure parmi les matières premières critiques de l'Union européenne dans la liste de 2023. Il n'est pas classé « stratégique », une catégorie à part. « Critique » ne veut pas dire que le métal va disparaître. Les ressources connues dépassent 100 000 tonnes, dont environ 60 % aux États-Unis. Le mot signale une matière importante pour l'économie dont l'approvisionnement est risqué."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un danger quand il devient poussière",
+        "text": "Le risque vient surtout de ce qu'on respire dans les ateliers. Le corps de certains travailleurs se met à réagir au béryllium. Ils peuvent alors développer la bérylliose, une maladie chronique des poumons. Elle apparaît parfois des années après l'exposition. On peut la soulager, pas la guérir. Le béryllium est aussi classé cancérogène. Aux États-Unis, la limite est de 0,2 microgramme par mètre cube d'air, en moyenne sur huit heures."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Peut-on s'en passer ?",
+        "text": "Souvent oui, mais avec un prix à payer. D'autres alliages de cuivre peuvent le remplacer, avec de moins bonnes performances. Le titane, l'acier ou l'aluminium très résistant sont possibles pour certaines pièces. Son coût pousse déjà à l'économiser : environ 1 600 dollars par kilo de béryllium contenu dans l'alliage de base, en 2025. Il reste donc là où le poids, la rigidité ou la fiabilité comptent plus que le prix. Les chutes d'usine sont presque toutes recyclées, selon le service géologique de Finlande. Pour les objets usagés, les sources divergent : il indique qu'ils ne le sont pas, alors que son équivalent américain signale du béryllium récupéré aussi dans de vieux déchets."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS – Béryllium, Mineral Commodity Summaries 2026 (en anglais)",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-beryllium.pdf"
+      },
+      {
+        "label": "USGS – Béryllium, Professional Paper 1802-E (en anglais)",
+        "url": "https://pubs.usgs.gov/publication/pp1802E"
+      },
+      {
+        "label": "Nasa – Les miroirs de Webb (en anglais)",
+        "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+      },
+      {
+        "label": "OSHA – Effets du béryllium sur la santé (en anglais)",
+        "url": "https://www.osha.gov/beryllium/health-effects"
+      },
+      {
+        "label": "Service géologique de Finlande (GTK) – Fiche béryllium (en anglais)",
+        "url": "https://gtk.fi/app/uploads/2023/09/Critical_metal_report_Be.pdf"
+      },
+      {
+        "label": "Commission européenne – Matières premières critiques (en anglais)",
+        "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi les miroirs du télescope Webb sont-ils en béryllium ?",
+        "answer": "Parce qu'il est très solide pour son poids et garde sa forme quand la température change."
+      },
+      {
+        "question": "À quoi sert surtout le béryllium ?",
+        "answer": "À fabriquer des alliages avec du cuivre, pour des contacts, des connecteurs ou des interrupteurs."
+      },
+      {
+        "question": "Quel pays extrait le plus de béryllium ?",
+        "answer": "Les États-Unis, avec environ 230 tonnes sur 430 dans le monde en 2025."
+      },
+      {
+        "question": "Qu'est-ce que la bérylliose ?",
+        "answer": "Une maladie chronique des poumons causée par le béryllium respiré. On peut la soulager, pas la guérir."
+      }
+    ]
+  },
+  {
+    "slug": "petrole-la-capacite-de-reserve-ce-coussin-qui-amortit-les-crises-quand-il-existe",
+    "title": "Pétrole : la capacité de réserve, ce coussin qui amortit les crises quand il existe",
+    "summary": "Certains pays producteurs pourraient pomper plus de pétrole qu'ils ne le font. Cette marge s'appelle la capacité de réserve. Elle sert de coussin quand un autre producteur s'arrête. Fin 2026, elle est presque vide, car une partie des puits du Golfe est bloquée par la crise.",
+    "topic": "energie",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "La capacité de réserve est le pétrole qu'un pays pourrait produire vite, mais qu'il garde volontairement sous terre.",
+      "Quand cette marge est faible, les prix intègrent plus de risque, car le marché a moins de quoi remplacer un producteur à l'arrêt.",
+      "Aux États-Unis, l'EIA estime la réserve de l'OPEP à 0,01 million de barils par jour fin 2026, contre 3,43 en moyenne en 2025."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un robinet laissé à moitié fermé",
+        "text": "Un pays peut choisir de produire moins que ce que ses puits permettent. L'OPEP, un groupe de pays exportateurs de pétrole, et ses alliés le font par des accords communs. La différence entre ce qui est possible et ce qui est pompé forme la capacité de réserve. Selon l'EIA, l'agence américaine de statistiques sur l'énergie, seule une poignée de pays de l'OPEP en possède une."
+      },
+      {
+        "kind": "fait",
+        "heading": "Une question de délai",
+        "text": "Pour compter, ce pétrole doit pouvoir arriver vite. Depuis décembre 2025, l'EIA calcule la réserve à partir d'une production atteignable en 90 jours et tenable ensuite. L'Agence internationale de l'énergie, l'AIE, retient elle aussi 90 jours. Une autre page de l'EIA donne une définition différente : 30 jours pour produire ce pétrole, puis au moins 90 jours de production continue. Avant de comparer deux chiffres, il faut donc vérifier la définition et les pays comptés."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi les prix la surveillent",
+        "text": "Imaginons qu'un grand producteur s'arrête. S'il y a de la réserve ailleurs, d'autres peuvent ouvrir leurs robinets. S'il n'y en a pas, rien ne remplace vite les barils perdus. C'est pourquoi les prix du pétrole tendent à inclure une prime de risque quand cette réserve devient faible."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un puits bloqué ne compte pas",
+        "text": "L'EIA sépare deux notions. La capacité maximale durable est ce qu'un pays pourrait atteindre en un an si tout allait bien. La capacité effective retire les pannes et les arrêts subis. Un champ arrêté par un conflit sort donc du calcul. La réserve réelle est ce qui reste entre la capacité effective et la production."
+      },
+      {
+        "kind": "fait",
+        "heading": "Fin 2026, un coussin presque vide",
+        "text": "Les flux par le détroit d'Ormuz restent limités. En novembre, l'EIA compte 3,2 millions de barils par jour de production arrêtée à cause de cette crise. Elle évalue la réserve de l'OPEP à 0,01 million de barils par jour au quatrième trimestre. L'AIE arrive à 0,55 million, mais elle compte aussi les alliés du groupe : les deux chiffres ne couvrent pas les mêmes pays. Les deux agences décrivent une marge très mince."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Ce que ce chiffre ne dit pas",
+        "text": "La capacité de réserve est une estimation, pas une mesure lue sur un compteur. Elle ne dit rien non plus de la route : un pays peut avoir des puits prêts et ne pas pouvoir expédier son pétrole. Enfin, elle diffère des stocks, qui sont du pétrole déjà extrait. Les stocks servent tout de suite mais s'épuisent, alors qu'une réserve de production peut durer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EIA, Today in Energy : nouvelles mesures de la capacité de production de l'OPEP, 19 décembre 2025",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=66904"
+      },
+      {
+        "label": "EIA, What drives crude oil prices: Supply OPEC",
+        "url": "https://www.eia.gov/finance/markets/supply-opec.cfm"
+      },
+      {
+        "label": "EIA, Short-Term Energy Outlook, décembre 2026 (tableau 3d)",
+        "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+      },
+      {
+        "label": "AIE, glossaire du rapport sur le marché pétrolier",
+        "url": "https://www.iea.org/articles/oil-market-report-glossary"
+      },
+      {
+        "label": "AIE, Oil Market Report, décembre 2026",
+        "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que la capacité de réserve pétrolière ?",
+        "answer": "C'est le pétrole qu'un pays pourrait produire rapidement mais qu'il choisit de ne pas pomper."
+      },
+      {
+        "question": "Pourquoi une faible capacité de réserve inquiète-t-elle le marché du pétrole ?",
+        "answer": "Parce que peu de producteurs peuvent alors remplacer vite un pays à l'arrêt. Les prix intègrent donc plus de risque."
+      },
+      {
+        "question": "Quelle différence entre capacité de réserve et stocks de pétrole ?",
+        "answer": "Les stocks sont du pétrole déjà extrait, qui s'épuise. La capacité de réserve est une production supplémentaire possible, qui peut durer."
+      },
+      {
+        "question": "Pourquoi un champ arrêté par un conflit ne compte-t-il pas dans la réserve ?",
+        "answer": "Parce que la capacité effective retire les pannes et les arrêts subis. Ce pétrole n'est pas disponible rapidement."
+      }
+    ]
+  },
+  {
+    "slug": "ozone-il-nous-protege-en-altitude-mais-il-nous-abime-les-poumons-pres-du-sol",
+    "title": "Ozone : il nous protège en altitude, mais il nous abîme les poumons près du sol",
+    "summary": "Le même gaz peut être un bouclier ou un polluant. Très haut, l'ozone filtre les rayons du soleil. À hauteur d'homme, il irrite les poumons et abîme les cultures. Aucune cheminée ne le rejette directement : il se forme dans l'air, sous le soleil, à partir d'autres polluants.",
+    "topic": "environnement",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "status": "published",
+    "reviewedBy": "Vérificateur IA MUNDI (sans relecture humaine)",
+    "aiVerified": true,
+    "keyPoints": [
+      "Environ 90 % de l'ozone de l'atmosphère se trouve en altitude, où il filtre les rayons ultraviolets du soleil.",
+      "Près du sol, l'ozone se forme quand le soleil fait réagir d'autres polluants, venus surtout du trafic, de l'industrie et des solvants.",
+      "L'Agence européenne pour l'environnement estime qu'il a causé 63 000 décès prématurés dans l'Union européenne en 2023."
+    ],
+    "sections": [
+      {
+        "kind": "fait",
+        "heading": "Un gaz, deux étages",
+        "text": "L'ozone est le même gaz partout. Ce qui change, c'est l'endroit. La couche d'ozone se trouve très haut, dans la stratosphère. Elle arrête une partie des ultraviolets, des rayons dangereux pour la peau. Elle contient environ 90 % de l'ozone. Ramenée au niveau du sol, toute cette réserve ne ferait qu'une couche d'environ 3 millimètres."
+      },
+      {
+        "kind": "fait",
+        "heading": "Un polluant que personne n'émet",
+        "text": "L'ozone que nous respirons n'a pas de source directe. On parle de polluant secondaire. Il naît quand le soleil fait réagir des oxydes d'azote, venus surtout du trafic routier, et des composés organiques volatils. Ces derniers viennent des solvants, de l'industrie, mais aussi des plantes. C'est pourquoi les pics arrivent surtout en été, par forte chaleur."
+      },
+      {
+        "kind": "fait",
+        "heading": "Pourquoi la campagne est touchée",
+        "text": "Le polluant voyage pendant qu'il se forme. Les niveaux les plus forts se trouvent souvent à des dizaines de kilomètres des villes. Près des voitures, une autre réaction joue : certains oxydes d'azote détruisent l'ozone. Quand ces oxydes diminuent dans une grande ville, l'ozone peut donc y monter."
+      },
+      {
+        "kind": "fait",
+        "heading": "Des poumons aux champs de blé",
+        "text": "L'ozone gêne la respiration, déclenche l'asthme et réduit la capacité des poumons. L'Agence européenne pour l'environnement lui attribue 63 000 décès prématurés en 2023 dans l'Union. C'est une estimation statistique, pas un décompte de malades identifiés. Il abîme aussi les plantes : plus de 17 millions de tonnes de blé auraient été perdues la même année."
+      },
+      {
+        "kind": "fait",
+        "heading": "Moins de pics, mais un fond qui monte",
+        "text": "En France, les pics ont baissé sur une partie du territoire. Mais l'ozone est le seul polluant de l'air dont la moyenne annuelle a augmenté en vingt ans, selon un bilan officiel de 2022. En Europe aussi, le niveau de fond ne recule pas. Une partie vient de loin. Le méthane, un gaz rejeté notamment par l'élevage, y contribue à grande échelle."
+      },
+      {
+        "kind": "analyse",
+        "heading": "Deux problèmes, deux réponses",
+        "text": "En haut, il faut garder l'ozone. Le protocole de Montréal, signé en 1987, a fait disparaître peu à peu les gaz qui le détruisaient, et la couche se rétablit. En bas, il faut en éviter la formation. Comme on ne peut pas le filtrer à la source, la seule voie est de réduire les polluants qui le fabriquent, en ville, à la campagne et chez les pays voisins."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agence européenne pour l'environnement, Addressing ground-level ozone pollution in Europe",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/addressing-ground-level-ozone-pollution-in-europe"
+      },
+      {
+        "label": "SDES, ministère de la Transition écologique, Pollution à l'ozone, 27 juillet 2022",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/pollution-lozone-une-situation-encore-preoccupante-malgre-des-progres-0"
+      },
+      {
+        "label": "Organisation météorologique mondiale, bulletin sur l'ozone et les UV, septembre 2026",
+        "url": "https://wmo.int/news/media-centre/wmo-bulletin-shows-successes-and-challenges-ozone-layer-recovery"
+      },
+      {
+        "label": "Airparif, Dossier « L'ozone », juillet 2022",
+        "url": "https://www.airparif.fr/sites/default/files/document_publication/Dossier-ozone.pdf"
+      },
+      {
+        "label": "Observatoire européen du climat et de la santé, Ozone troposphérique",
+        "url": "https://climate-adapt.eea.europa.eu/fr/observatory/topics/health-impacts/ground-level-ozone/ground-level-ozone"
+      },
+      {
+        "label": "EPA, Ground-level Ozone Pollution",
+        "url": "https://www.epa.gov/ground-level-ozone-pollution"
+      }
+    ],
+    "kind": "concept",
+    "flashcards": [
+      {
+        "question": "Pourquoi l'ozone en altitude est-il utile ?",
+        "answer": "Il forme une couche qui arrête une partie des rayons ultraviolets du soleil."
+      },
+      {
+        "question": "Pourquoi dit-on que l'ozone près du sol est un polluant secondaire ?",
+        "answer": "Parce qu'il n'est pas rejeté directement. Il se forme dans l'air quand le soleil fait réagir d'autres polluants."
+      },
+      {
+        "question": "Pourquoi les pics d'ozone arrivent-ils surtout en été ?",
+        "answer": "Parce que l'ozone se forme sous l'effet du soleil et des fortes chaleurs."
+      },
+      {
+        "question": "Pourquoi la campagne peut-elle être plus touchée par l'ozone que la ville ?",
+        "answer": "Le polluant voyage pendant qu'il se forme, et près des voitures certains oxydes d'azote détruisent une partie de l'ozone."
+      }
+    ]
+  },
+  {
     "slug": "budget-de-l-onu-comment-se-calcule-la-facture-de-chaque-pays-de-0-001-a-22",
     "title": "Budget de l'ONU : comment se calcule la facture de chaque pays, de 0,001 % à 22 %",
     "summary": "Les États-Unis doivent payer 22 % du budget ordinaire de l'ONU, la Chine 20,004 %, la France 3,858 % et Tuvalu 0,001 %. Ces parts, fixées pour 2025-2027, viennent d'un calcul précis : on part de la richesse de chaque pays, puis on corrige pour les plus pauvres et les plus endettés. Un minimum et un maximum encadrent le résultat.",
